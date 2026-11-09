@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agng-cerg-harness-membrane"
+version = "1.0.0.dev1"
+description = "Successor-only H1 source and output capabilities for CERG-R(ASe)LDLOMLAN"
+requires-python = ">=3.9"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

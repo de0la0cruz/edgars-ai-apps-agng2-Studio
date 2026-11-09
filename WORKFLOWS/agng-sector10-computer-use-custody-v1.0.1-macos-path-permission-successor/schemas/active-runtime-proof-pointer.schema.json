@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/active-runtime-proof-pointer.v1.json",
+  "title": "Sector 10 durable ACTIVE materialization or cutover proof pointer",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "activeConfigSha256", "receiptPath", "receiptSha256", "externalEffectsAuthorized"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"enum": ["SECTOR10_ACTIVE_MATERIALIZATION_PROOF_POINTER", "SECTOR10_ACTIVE_CUTOVER_PROOF_POINTER"]},
+    "activeConfigSha256": {"$ref": "#/$defs/sha256"},
+    "receiptPath": {"$ref": "#/$defs/absolutePath"},
+    "receiptSha256": {"$ref": "#/$defs/sha256"},
+    "externalEffectsAuthorized": {"const": false}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "absolutePath": {"type": "string", "pattern": "^/", "maxLength": 4096}
+  }
+}

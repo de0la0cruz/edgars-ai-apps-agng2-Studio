@@ -1,0 +1,113 @@
+{
+  "schema": "agng.sector10.10.memory-successor-policy.v1",
+  "protocol": "AGNG-SECTOR10.10-24GB-UNIFIED-MEMORY-RECALIBRATION/1.0.0",
+  "policy_status": "CANDIDATE_REQUIRES_PHYSICAL_HOST_BINDING_AND_CANARIES",
+  "predecessor_assumption": {
+    "host_class": "APPLE_SILICON_M4_16GB",
+    "physical_memory_bytes": 17179869184,
+    "disposition": "HISTORICALLY_VALID_INPUT_ASSUMPTION_NOW_SUPERSEDED_NOT_REWRITTEN"
+  },
+  "successor_host": {
+    "host_class": "APPLE_SILICON_M4_24GB",
+    "architecture": "arm64",
+    "chip_family": "Apple M4",
+    "physical_memory_bytes_expected": 25769803776,
+    "marketing_capacity_gb": 24,
+    "binary_capacity_gib": 24,
+    "must_equal_live_sysctl_hw_memsize": true
+  },
+  "interpretation": {
+    "unified_memory_shared_by_cpu_gpu_and_os": true,
+    "physical_capacity_is_not_free_capacity": true,
+    "physical_capacity_is_not_dedicated_vram": true,
+    "memory_capacity_is_not_memory_bandwidth": true,
+    "multiply_old_limits_by_1_5_forbidden": true,
+    "allocate_all_physical_memory_forbidden": true,
+    "fixed_partition_is_constitutional": false,
+    "fixed_parameter_count_ceiling_is_constitutional": false
+  },
+  "admissible_working_set_formula": "physical_memory_bytes - max(measured_host_plus_control_idle_p99_bytes + safety_margin_bytes, minimum_system_reserve_bytes) - in_flight_commit_reserve_bytes",
+  "values_requiring_live_binding": [
+    "measured_host_plus_control_idle_p50_bytes",
+    "measured_host_plus_control_idle_p95_bytes",
+    "measured_host_plus_control_idle_p99_bytes",
+    "safety_margin_bytes",
+    "minimum_system_reserve_bytes",
+    "measured_control_plane_peak_bytes",
+    "in_flight_commit_reserve_bytes",
+    "maximum_swap_delta_bytes_per_canary",
+    "minimum_free_disk_bytes",
+    "phase_specific_peak_bytes",
+    "phase_specific_batch_and_context",
+    "phase_specific_timeouts"
+  ],
+  "standing_low_footprint_caps": {
+    "sector14_coordinator_target_bytes": 67108864,
+    "sector14_native_signer_target_bytes": 33554432,
+    "sector14_watchdog_target_bytes": 33554432,
+    "sector14_docker_verifier_limit_bytes": 134217728,
+    "sector14_transient_spool_limit_bytes": 268435456,
+    "rule": "The host-capacity correction does not automatically enlarge bounded security-control components."
+  },
+  "baseline_profiles_to_retest_not_auto_expand": {
+    "spark_master": "local[2]",
+    "spark_driver_memory": "2g",
+    "spark_shuffle_partitions": 8,
+    "neo4j_heap_initial": "512m",
+    "neo4j_heap_max": "2g",
+    "neo4j_pagecache": "1g"
+  },
+  "workload_phases": [
+    {"id":"CONTROL_ONLY","residents":["Agentastic clients","AEN control","Sector 14 coordinator/watchdog"],"default_exclusions":[]},
+    {"id":"STEADY_GRAPH_QUERY","residents":["Neo4j bounded query","LanceDB reads","LangGraph/LlamaIndex light control"],"default_exclusions":["SPARK_CATALYSIS","LOCAL_MODEL_GENERATION","STORE_COMPACTION"]},
+    {"id":"OLLAMA_EMBED_BATCH","residents":["one pinned embedding model","bounded vector/graph reads"],"default_exclusions":["SPARK_CATALYSIS","MLX_DENSE","STORE_COMPACTION"]},
+    {"id":"LOCAL_MODEL_GENERATION","residents":["one exact measured Ollama or MLX generative profile"],"default_exclusions":["SPARK_CATALYSIS","MLX_DENSE_IF_OLLAMA","OLLAMA_GENERATION_IF_MLX","STORE_COMPACTION"]},
+    {"id":"MLX_DENSE","residents":["one exact MLX kernel/profile"],"default_exclusions":["SPARK_CATALYSIS","OLLAMA_GENERATION","STORE_COMPACTION"]},
+    {"id":"SPARK_CATALYSIS","residents":["bounded Spark JVM/Python","typed Delta/Neo4j projections"],"default_exclusions":["LOCAL_MODEL_GENERATION","MLX_DENSE","STORE_COMPACTION"]},
+    {"id":"STORE_COMPACTION","residents":["one scoped store and verifier"],"default_exclusions":["LOCAL_MODEL_GENERATION","MLX_DENSE","SPARK_CATALYSIS","WRITER_CRITICAL_TRANSITION"]}
+  ],
+  "graduated_model_admission": {
+    "parameter_count_is_not_fit_proof": true,
+    "quantization_label_is_not_fit_proof": true,
+    "automatic_model_pull_forbidden": true,
+    "automatic_model_replacement_forbidden": true,
+    "levels": [
+      "CURRENT_ADMITTED_PROFILE_RETEST",
+      "LARGER_ALREADY_INSTALLED_PROFILE_MICRO_CANARY",
+      "LARGER_PROFILE_FULL_CONTEXT_CANARY",
+      "LARGER_PROFILE_REPRESENTATIVE_GENERATION_CANARY",
+      "OWNER_APPROVED_PROFILE_ADMISSION"
+    ],
+    "required_binding": [
+      "model_name_and_digest",
+      "format_and_quantization_or_precision",
+      "weight_bytes",
+      "context_length",
+      "kv_cache_policy",
+      "batch",
+      "runner_version",
+      "peak_resident_bytes",
+      "memory_pressure_transitions",
+      "swap_delta_bytes",
+      "elapsed_time",
+      "quality_nonregression_result"
+    ]
+  },
+  "disk_policy": {
+    "disk_as_planned_memory_tier": false,
+    "disable_macos_swap": false,
+    "swap_used_is_not_by_itself_failure": true,
+    "sustained_or_unreconciled_swap_growth_blocks_admission": true,
+    "disk_remains_storage_temporary_high_water_and_recovery_gate": true,
+    "silent_context_or_model_offload_forbidden": true
+  },
+  "pressure_response": [
+    "STOP_NEW_HEAVY_ADMISSIONS",
+    "PRESERVE_IN_FLIGHT_EFFECT_IDENTITY",
+    "CHECKPOINT_BOUNDED_REBUILDABLE_WORK",
+    "RELEASE_REBUILDABLE_MODEL_OR_CACHE_RESIDENCY",
+    "RECOMPILE_READY_SET",
+    "RESUME_ONLY_UNDER_CURRENT_PROFILE"
+  ],
+  "success_rule": "No expanded setting becomes active until the exact phase canary and its non-regression gate pass on the live 24 GiB host."
+}

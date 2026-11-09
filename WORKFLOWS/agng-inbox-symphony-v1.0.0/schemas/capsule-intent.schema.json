@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:inbox-symphony:capsule-intent:1.0.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["intent_id", "idempotency_key", "cause_message_id", "target_lane", "work_node_id", "kind", "effect_class", "capsule_sha256", "hop_count", "disposition", "created_from_sequence"],
+  "properties": {
+    "intent_id": {"type": "string", "pattern": "^isint_[0-9a-f]{32}$"}, "idempotency_key": {"$ref": "#/$defs/sha256"}, "cause_message_id": {"oneOf": [{"type": "null"}, {"type": "string", "pattern": "^ismsg_[0-9a-f]{32}$"}]}, "target_lane": {"type": "string", "pattern": "^(MINI|AIR)/[A-Z][A-Z0-9_-]{0,31}$"}, "work_node_id": {"type": "string", "pattern": "^[A-Z][A-Z0-9_.:-]{0,127}$"}, "kind": {"enum": ["READY_WORK", "ATTESTATION_REQUEST", "RESULT_RETURN"]}, "effect_class": {"type": "string", "minLength": 1, "maxLength": 64}, "capsule_sha256": {"$ref": "#/$defs/sha256"}, "hop_count": {"type": "integer", "minimum": 0, "maximum": 8}, "disposition": {"enum": ["READY_TO_DISPATCH", "HELD_FOR_EXISTING_GATE", "DISPATCHED", "ACKNOWLEDGED", "QUARANTINED", "UNKNOWN"]}, "created_from_sequence": {"type": "integer", "minimum": 0}
+  },
+  "$defs": {"sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

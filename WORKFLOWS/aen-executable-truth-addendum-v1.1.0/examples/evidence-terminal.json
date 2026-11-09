@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.1.0",
+  "terminal_id": "terminal_parable_candidate_001",
+  "profile_id": "PARABLE_CANDIDATE_SEALED",
+  "subject_type": "TASK",
+  "subject_id": "arm:A:task:generate-001",
+  "epoch_id": "epoch_successor_candidate",
+  "artifact_digest": "93ffe46f42fb49ec9888e01bc8f6b003a96f9833186ee9a46b11f4d30063aad3",
+  "requirements": [
+    {
+      "requirement_id": "candidate-exact-bytes",
+      "required": true,
+      "requires_independent_verifier": true,
+      "freshness_seconds": 0
+    }
+  ],
+  "observations": [
+    {
+      "requirement_id": "candidate-exact-bytes",
+      "state": "VALID",
+      "epoch_id": "epoch_successor_candidate",
+      "artifact_digest": "93ffe46f42fb49ec9888e01bc8f6b003a96f9833186ee9a46b11f4d30063aad3",
+      "producer_root": "C0",
+      "verifier_root": "A0",
+      "observed_at": "2026-08-13T12:00:00.000Z",
+      "valid_until": null,
+      "evidence_digest": "ee8250fb76e094b34b471f13a73dbbe51d1ae142e9df59d7c0d31ec20f0a0a8e"
+    }
+  ],
+  "unknown_effect_ids": [],
+  "unresolved_core_rows": [],
+  "compiled_state": "GREEN",
+  "compiled_at": "2026-08-13T12:05:00.000Z",
+  "compiler_root": "G0",
+  "independent_verifier_root": "A0",
+  "map_digest": "60be9861750facbfad8758254a2f76c0cfe78d54459a3bc187d49b1401fcd8e8"
+}

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR12_QUERY_EXAMPLE",
+  "query": "archive, factual governor, and structural incompletion",
+  "expectedEvidence": [
+    "REGULAR_EXCHANGE_EXACT",
+    "LEXICAL_FTS5",
+    "ASTSP_STRUCTURAL",
+    "SSE_SEMANTIC"
+  ],
+  "expectedBoundary": "SIMILARITY_IS_NOT_TRUTH_OR_CONTRADICTION"
+}

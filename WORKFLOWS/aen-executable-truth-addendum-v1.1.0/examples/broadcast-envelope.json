@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.1.0",
+  "message_id": "msg_parable_candidate_001",
+  "correlation_id": "corr_parable_001",
+  "causation_id": null,
+  "idempotency_key": "broadcast-parable-candidate-001",
+  "origin_root": "C0",
+  "origin_endpoint": "agentastic://desktop/terminal-c0/C0",
+  "accountable_root": "C0",
+  "recipient_roots": ["A0", "G0"],
+  "arm_id": "A",
+  "epoch_id": "epoch_successor_candidate",
+  "ledger_head_seq": 100,
+  "resource_revisions": {
+    "arm:A:artifact:parable-candidate-001": 1
+  },
+  "task_id": "arm:A:task:generate-001",
+  "package_uri": "cas://sha256/93ffe46f42fb49ec9888e01bc8f6b003a96f9833186ee9a46b11f4d30063aad3",
+  "artifact_digest": "93ffe46f42fb49ec9888e01bc8f6b003a96f9833186ee9a46b11f4d30063aad3",
+  "payload_kind": "RESULT_OFFER",
+  "payload_bytes": "{\"artifact\":\"candidate-parable\",\"state\":\"SEALED\"}",
+  "payload_digest": "a0bbeb8dfb348d6375fdd40e3fcf111ca30a0143a2c9c7c200d150f36054e26f",
+  "authority_digest": "8f76fd501bb68ef71f4e276bc28f29bce1003b0c2c9d9478de81b5bfc0cde1e9",
+  "scope_digest": "5f161c9149882e0e10124bc5dd5c11f0fbe8ec452edd52bcec76b01e9252cb33",
+  "effect_class": "ZERO_EXTERNAL_EFFECT_RESULT_OFFER",
+  "expires_at": "2099-01-01T00:00:00.000Z",
+  "required_receipts": ["DELIVERED", "VERIFIED", "QUEUED"],
+  "contains_executable_instruction": false,
+  "contains_secret": false
+}

@@ -1,0 +1,111 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/aen/GENESIS_ALLOCATION.v0.json",
+  "title": "AGNG AEN unresolved devnet genesis allocation fixture",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "state",
+    "fixtureId",
+    "environmentLabel",
+    "productionParametersApproved",
+    "productionManifest",
+    "productionDecisionState",
+    "resolvedAddresses",
+    "instanceGenesisSha256",
+    "activationAllowed",
+    "baseDenom",
+    "displayExponent",
+    "supply",
+    "allocations"
+  ],
+  "properties": {
+    "schemaVersion": { "const": "agng-aen-genesis-allocation-v0" },
+    "state": { "const": "DEVNET_FIXTURE_UNRESOLVED" },
+    "fixtureId": { "const": "AGNG_DEVNET_GENESIS_ALLOCATION_V0" },
+    "environmentLabel": { "const": "DEVNET / NO EXTERNAL VALUE INTENDED" },
+    "productionParametersApproved": { "const": false },
+    "productionManifest": { "type": "null" },
+    "productionDecisionState": { "const": "OWNER_DECISION_REQUIRED" },
+    "resolvedAddresses": { "type": "null" },
+    "instanceGenesisSha256": { "type": "null" },
+    "activationAllowed": { "const": false },
+    "baseDenom": { "const": "aagng" },
+    "displayExponent": { "const": 18 },
+    "supply": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "authorizedGenesisAmount",
+        "mintedGenesisSupply",
+        "burnedAtGenesis",
+        "postGenesisTotalSupply"
+      ],
+      "properties": {
+        "authorizedGenesisAmount": { "$ref": "#/$defs/positiveAmount" },
+        "mintedGenesisSupply": { "$ref": "#/$defs/positiveAmount" },
+        "burnedAtGenesis": { "$ref": "#/$defs/nonnegativeAmount" },
+        "postGenesisTotalSupply": { "$ref": "#/$defs/positiveAmount" }
+      }
+    },
+    "allocations": {
+      "type": "array",
+      "minItems": 7,
+      "maxItems": 7,
+      "items": { "$ref": "#/$defs/allocation" }
+    }
+  },
+  "$defs": {
+    "positiveAmount": { "type": "string", "pattern": "^[1-9][0-9]*$" },
+    "nonnegativeAmount": { "type": "string", "pattern": "^(0|[1-9][0-9]*)$" },
+    "allocation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "allocationClass",
+        "symbolicRole",
+        "moduleAccount",
+        "amountBaseUnits",
+        "basisPoints",
+        "purpose",
+        "status",
+        "cliffSeconds",
+        "vestingSeconds",
+        "stakingEligible",
+        "governanceEligible",
+        "transferRestriction",
+        "controlModel",
+        "conflictDisclosure",
+        "sourceDecision"
+      ],
+      "properties": {
+        "allocationClass": {
+          "enum": [
+            "FOUNDER_ORIGINATOR_ALLOCATION",
+            "GENESIS_VALIDATOR_BOOTSTRAP_STAKE",
+            "PROTOCOL_TREASURY_ALLOCATION",
+            "COMMUNITY_ECOSYSTEM_ALLOCATION",
+            "FUTURE_VALIDATOR_AND_SECURITY_ALLOCATION",
+            "DEVELOPER_CONTRIBUTOR_ALLOCATION",
+            "DEVNET_LIQUIDITY_FIXTURE"
+          ]
+        },
+        "symbolicRole": { "type": "string", "pattern": "^role:[a-z][a-z0-9_-]+$" },
+        "moduleAccount": { "type": ["string", "null"] },
+        "amountBaseUnits": { "$ref": "#/$defs/positiveAmount" },
+        "basisPoints": { "type": "integer", "minimum": 1, "maximum": 10000 },
+        "purpose": { "type": "string", "minLength": 1 },
+        "status": { "enum": ["liquid", "locked", "bonded", "treasury"] },
+        "cliffSeconds": { "type": "integer", "minimum": 0 },
+        "vestingSeconds": { "type": "integer", "minimum": 0 },
+        "stakingEligible": { "type": "boolean" },
+        "governanceEligible": { "type": "boolean" },
+        "transferRestriction": { "type": "string", "minLength": 1 },
+        "controlModel": { "type": "string", "minLength": 1 },
+        "conflictDisclosure": { "type": "string", "minLength": 1 },
+        "sourceDecision": { "const": "AGNG_DEVNET_TEST_FIXTURE_ONLY" }
+      }
+    }
+  }
+}

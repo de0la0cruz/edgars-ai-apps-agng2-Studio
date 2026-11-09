@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:peach:child-endpoint-registry:v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "accountableRootId", "accountableRootEpoch", "currentFenceSha256", "revision", "children", "issuedAtUtc", "expiresAtUtc", "secretMaterialIncluded"],
+  "properties": {
+    "schemaVersion": {"const": "1.0.0"}, "documentClass": {"const": "PEACH_CHILD_ENDPOINT_REGISTRY"}, "accountableRootId": {"$ref": "#/$defs/root"}, "accountableRootEpoch": {"$ref": "#/$defs/sha"}, "currentFenceSha256": {"$ref": "#/$defs/sha"}, "revision": {"type": "integer", "minimum": 1},
+    "children": {"type": "array", "minItems": 1, "maxItems": 256, "items": {"type": "object", "additionalProperties": false, "required": ["endpointId", "parentEndpointId", "endpointEpoch", "delegationDepth", "status", "delegationReceiptPath", "delegationReceiptSha256", "allowedWorkflowEffectClasses", "inboxRelativePath", "issuedAtUtc", "expiresAtUtc"], "properties": {"endpointId": {"$ref": "#/$defs/endpoint"}, "parentEndpointId": {"$ref": "#/$defs/endpoint"}, "endpointEpoch": {"$ref": "#/$defs/sha"}, "delegationDepth": {"type": "integer", "minimum": 1, "maximum": 8}, "status": {"const": "CURRENT_DELEGATED"}, "delegationReceiptPath": {"type": "string", "minLength": 1}, "delegationReceiptSha256": {"$ref": "#/$defs/sha"}, "allowedWorkflowEffectClasses": {"type": "array", "minItems": 1, "maxItems": 64, "uniqueItems": true, "items": {"type": "string", "pattern": "^[A-Z0-9_]+$"}}, "inboxRelativePath": {"$ref": "#/$defs/rel"}, "issuedAtUtc": {"type": "string", "format": "date-time"}, "expiresAtUtc": {"type": "string", "format": "date-time"}}}},
+    "issuedAtUtc": {"type": "string", "format": "date-time"}, "expiresAtUtc": {"type": "string", "format": "date-time"}, "secretMaterialIncluded": {"const": false}
+  },
+  "$defs": {"endpoint": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]{1,31}$"}, "root": {"enum": ["A0", "C0", "CUR0", "G0"]}, "sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "rel": {"type": "string", "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*\\\\).+$"}}
+}

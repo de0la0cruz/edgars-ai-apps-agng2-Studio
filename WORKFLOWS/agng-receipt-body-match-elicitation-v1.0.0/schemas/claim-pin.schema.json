@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:schema:receipt-body-match-claim-pin:1.0.0",
+  "title": "Claimant pin for BODY_MATCH_REQUIRED",
+  "type": "object",
+  "additionalProperties": true,
+  "required": ["tags", "pins"],
+  "properties": {
+    "tags": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "type": "string" }
+    },
+    "pins": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "bodyClass",
+        "workflowPackageId",
+        "workflowManifestSha256",
+        "successorClaim"
+      ],
+      "properties": {
+        "bodyClass": {
+          "enum": [
+            "WORKFLOW_PKG",
+            "CRITICAL_MAP_SUCCESSOR",
+            "WF_CP_SPINE",
+            "CERG_META",
+            "GENERATIONS_ROUTE",
+            "INCOMING_MAIL",
+            "NONE"
+          ]
+        },
+        "workflowPackageId": { "type": "string", "minLength": 1 },
+        "workflowManifestSha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "bodyPath": { "type": "string", "minLength": 1 },
+        "successorClaim": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["kind", "id"],
+          "properties": {
+            "kind": {
+              "enum": ["STEP_ID", "PLAN_NODE", "ROUTE", "BARRIER_ID", "P9", "OTHER"]
+            },
+            "id": { "type": "string", "minLength": 1 }
+          }
+        },
+        "writeClass": {
+          "enum": [
+            "WF_SUCCESSOR_MAP",
+            "WF_ADDENDUM_PACKAGE",
+            "WF_NEW_VERSION",
+            "WF_STEP_SEAT",
+            "GENERATIONS_ROUTE_ONLY",
+            "NO_WF_WRITE"
+          ]
+        },
+        "successorPolicy": {
+          "enum": ["ALLOWED_LIST", "NONE"]
+        },
+        "allowedSuccessors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["digest"],
+            "properties": {
+              "digest": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+              "label": { "type": "string" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

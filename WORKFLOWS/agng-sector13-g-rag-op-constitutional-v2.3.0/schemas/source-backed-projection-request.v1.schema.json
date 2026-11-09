@@ -1,0 +1,138 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schema/sector13/b2-source-backed-projection-request/v1",
+  "title": "Sector 13 B2 source-backed projection request",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "run_id",
+    "question",
+    "source_archive_contract",
+    "source_canon",
+    "source",
+    "input_export",
+    "expected_class_counts",
+    "explicit_relations",
+    "output"
+  ],
+  "properties": {
+    "schema": {"const": "agng.sector13.b2-source-backed-projection-request.v1"},
+    "run_id": {"type": "string", "minLength": 8},
+    "question": {"type": "string", "minLength": 1, "maxLength": 4096},
+    "source_archive_contract": {"$ref": "#/$defs/fileRef"},
+    "source_canon": {"$ref": "#/$defs/fileRef"},
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["root", "relative_path", "revision_id", "sha256", "bytes"],
+      "properties": {
+        "root": {"const": "CERG-R(ASe)LDLOMLAN SOURCE"},
+        "relative_path": {"type": "string", "minLength": 1},
+        "revision_id": {"type": "string", "minLength": 8},
+        "sha256": {"$ref": "#/$defs/sha256"},
+        "bytes": {"type": "integer", "minimum": 1}
+      }
+    },
+    "input_export": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256", "snapshot_id", "wave_set_id", "legacy_source_locator_unit"],
+      "properties": {
+        "path": {"type": "string", "minLength": 1},
+        "sha256": {"$ref": "#/$defs/sha256"},
+        "snapshot_id": {"type": "string", "minLength": 8},
+        "wave_set_id": {"type": "string", "minLength": 8},
+        "legacy_source_locator_unit": {"const": "UNICODE_CODE_POINT"}
+      }
+    },
+    "expected_class_counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "REGISTRY_LEXICAL",
+        "EXCHANGE_OCCURRENCE",
+        "ASTSP_STRUCTURAL",
+        "SSE_RESONANCE_HYPOTHESIS",
+        "RASE_SPARK_PROPOSAL"
+      ],
+      "properties": {
+        "REGISTRY_LEXICAL": {"type": "integer", "minimum": 1},
+        "EXCHANGE_OCCURRENCE": {"type": "integer", "minimum": 1},
+        "ASTSP_STRUCTURAL": {"type": "integer", "minimum": 1},
+        "SSE_RESONANCE_HYPOTHESIS": {"type": "integer", "minimum": 1},
+        "RASE_SPARK_PROPOSAL": {"type": "integer", "minimum": 1}
+      }
+    },
+    "explicit_relations": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {"$ref": "#/$defs/explicitRelation"}
+    },
+    "output": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "create_once", "durable_store_write"],
+      "properties": {
+        "path": {"type": "string", "minLength": 1},
+        "create_once": {"const": true},
+        "durable_store_write": {"const": false}
+      }
+    }
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "fileRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256"],
+      "properties": {
+        "path": {"type": "string", "minLength": 1},
+        "sha256": {"$ref": "#/$defs/sha256"}
+      }
+    },
+    "supportLocator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "node_id",
+        "revision_id",
+        "relative_path",
+        "offset_unit",
+        "start_offset",
+        "end_offset",
+        "start_line",
+        "end_line",
+        "source_span_digest"
+      ],
+      "properties": {
+        "node_id": {"type": "string", "minLength": 8},
+        "revision_id": {"type": "string", "minLength": 8},
+        "relative_path": {"type": "string", "minLength": 1},
+        "offset_unit": {"const": "UNICODE_CODE_POINT"},
+        "start_offset": {"type": "integer", "minimum": 0},
+        "end_offset": {"type": "integer", "minimum": 1},
+        "start_line": {"type": "integer", "minimum": 1},
+        "end_line": {"type": "integer", "minimum": 1},
+        "source_span_digest": {"$ref": "#/$defs/sha256"}
+      }
+    },
+    "explicitRelation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "source_node_id", "target_node_id", "support_locators"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{7,255}$"},
+        "source_node_id": {"type": "string", "minLength": 8},
+        "target_node_id": {"type": "string", "minLength": 8},
+        "support_locators": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {"$ref": "#/$defs/supportLocator"}
+        }
+      }
+    }
+  }
+}

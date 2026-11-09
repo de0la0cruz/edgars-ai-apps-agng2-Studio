@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector13b/isolated-profile.v1.json",
+  "title": "S13BIsolatedProfile",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "documentClass",
+    "lens",
+    "profile_id",
+    "isolatedReceipt",
+    "contribution",
+    "source_kind",
+    "legacy_s12a_promoted",
+    "record_digest"
+  ],
+  "properties": {
+    "schema": {"const": "agng.sector13b.isolated-profile.v1"},
+    "documentClass": {"const": "S13B_08_ISOLATED_PROFILE"},
+    "lens": {
+      "enum": ["1a_registry", "1b_exchange", "astsp", "sse", "spark_candidate"]
+    },
+    "profile_id": {"type": "string", "minLength": 1},
+    "isolatedReceipt": {"$ref": "#/$defs/sha256"},
+    "contribution": {"type": "integer", "minimum": 1},
+    "source_kind": {"const": "S13B_ISOLATED_MEASUREMENT"},
+    "legacy_s12a_promoted": {"const": false},
+    "evidence_path": {"type": "string", "minLength": 1},
+    "note": {"type": "string"},
+    "record_digest": {"$ref": "#/$defs/sha256"}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+  }
+}

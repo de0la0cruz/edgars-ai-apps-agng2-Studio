@@ -1,0 +1,37 @@
+{
+  "schema": "agng.g0-ping-watcher.execution-receipt.v1",
+  "createdAtUtc": "2026-10-06T21:38:01Z",
+  "issuedBy": "C0",
+  "ownerScope": "build watcher for G0 on MCP bridge for pings; use G0 as external verifier and doer as needed; ttyinject plus backend connect",
+  "terminal": "C0_WATCHER_IMPLEMENTED_LOCALLY_TESTED_BACKEND_CONNECTED_G0_REVIEW_OWED",
+  "host": "Edgar's Mac mini",
+  "workspace": "44AFE989-590C-49C5-91FC-2662076DA6FD",
+  "pane": "5EEDAC42-9329-4519-9F89-38E3A21134BD",
+  "c0Attestation": {
+    "seq": 7702,
+    "eventId": "evt_295b4674844a4a28b43fe3a45184cf53",
+    "eventHash": "4015e0186ff7404cea5ef8cd85ba204bd6f6020ea9c4a5621c4dc8a6cd8782b4",
+    "currentAtReadback": true
+  },
+  "tests": {"command": "node --test WORKFLOWS/agng-g0-bridge-watcher-20261006/watcher.test.mjs", "passed": 21, "failed": 0, "scope": "deterministic local implementation tests, not independent audit"},
+  "backend": {
+    "endpoint": "http://127.0.0.1:8787/bridge/mcp",
+    "actualReadsSucceeded": ["read_cursor_ping", "read_from_cursor"],
+    "observedAtUtc": "2026-10-06T21:37:25.363Z",
+    "existingMessagesBaselinedNotReplayed": true,
+    "upstreamPinnedFilesChanged": false,
+    "tokenLogged": false,
+    "sourceBodyPersisted": false
+  },
+  "watcher": {"pid": 44613, "session": 83402, "status": "OBSERVING", "pollSeconds": 10, "notificationAttemptCapPerProjection": 1, "notificationMinimumIntervalSeconds": 30, "heartbeatAtUtc": "2026-10-06T21:38:01.715Z", "autoStartInstalled": false},
+  "knownLimits": ["mailboxes overwrite between polls; no all-event delivery guarantee", "shared ping sender is not authenticated G0", "projection digest is not original file digest", "ambiguous delivery stops and needs reconciliation", "independent G0 findings still owed"],
+  "g0AuthorityBoundary": "notifications do not repair custody, execute expired plans, start providers, or change local shell policy",
+  "nextExact": "G0_INDEPENDENT_VERIFY_EXACT_WATCHER_MANIFEST_AND_RETURN_FINDINGS_NO_ENGINE_START",
+  "passClaimed": false,
+  "green": false,
+  "live": false,
+  "admitted": false,
+  "integrated": false,
+  "generationComplete": false,
+  "path1Hold": true
+}

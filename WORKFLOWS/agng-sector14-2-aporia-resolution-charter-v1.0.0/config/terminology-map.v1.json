@@ -1,0 +1,26 @@
+{
+  "schema": "agng.sector14.2.terminology-map.v1",
+  "terms": [
+    {
+      "canonical_id": "REGULAR_EXPRESSION_REGISTRY",
+      "tier": "TIER_1A",
+      "human_name": "Regular Expression Registry",
+      "evidence_class": "REGISTRY_LEXICAL",
+      "authority": "CANONICAL_LEXICAL_AUTHORITY_MIRROR",
+      "allowed_aliases": ["Tier 1A", "Expression Registry"],
+      "forbidden_ambiguous_aliases": ["REGEX"]
+    },
+    {
+      "canonical_id": "REGULAR_EXCHANGE_REGISTRY",
+      "tier": "TIER_1B",
+      "human_name": "Regular Exchange Registry",
+      "evidence_class": "EXCHANGE_OCCURRENCE",
+      "authority": "DETERMINISTIC_DERIVED_OPERATIONAL_PROJECTION",
+      "allowed_aliases": ["Tier 1B", "Regular Exchange", "REGEX_WITHIN_RASE_ACRONYM_ONLY"],
+      "forbidden_ambiguous_aliases": ["regex"]
+    }
+  ],
+  "scope_rule": "WITHIN_RASE_PROTOCOL_ACRONYM_REGEX_MEANS_REGULAR_EXCHANGE",
+  "machine_rule": "MACHINE_RECORDS_USE_CANONICAL_IDS_AND_EVIDENCE_CLASSES_NEVER_BARE_REGEX",
+  "collapse_forbidden": true
+}

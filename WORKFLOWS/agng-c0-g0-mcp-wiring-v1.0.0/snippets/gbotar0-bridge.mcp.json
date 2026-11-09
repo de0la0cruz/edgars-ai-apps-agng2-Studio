@@ -1,0 +1,11 @@
+{
+  "gbotar0-bridge": {
+    "type": "stdio",
+    "command": "/Users/edgardelacruz/Desktop/GbotAR0/lib/wf/.venv/bin/python",
+    "args": ["-m", "bridge.stdio"],
+    "env": {
+      "GBOTAR0_HOME": "/Users/edgardelacruz/Desktop/GbotAR0",
+      "PYTHONPATH": "/Users/edgardelacruz/Desktop/GbotAR0/lib"
+    }
+  }
+}

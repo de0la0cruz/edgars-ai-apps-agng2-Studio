@@ -1,0 +1,41 @@
+{
+  "schema": "cerg.perimeter.p6-binding.v1",
+  "packageVersion": "1.1.0",
+  "status": "OWNER_DIRECTED_BOUNDED_PROPOSAL_PATH",
+  "ownerDirection": {
+    "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.context/capp0/CAPP0_PERIMETER_P6_OWNER_DIRECTION.20260918T144513Z.v1.json",
+    "sha256": "41441d611b2a711bb6906d43b8911848b790c03487727e0d3008d3579ec592ee",
+    "bytes": 887
+  },
+  "p5Closure": {
+    "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.context/capp0/CAPP0_PERIMETER_P5_COMPLETE.20260918T141757Z.v1.json",
+    "sha256": "e6cf69d2165d224eef0828e20d4d56b77c68f23a8139dabf55dce8051e459a42",
+    "bytes": 4500
+  },
+  "activation": {
+    "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/state/G0/s13b/LIVE_SECTOR13_G_RAG_OP_CONSTITUTIONAL_CORE.20260917T121232Z.v1.json",
+    "sha256": "1ea662d9b2a28ceaf1911c5c454a3886da011f10037c0bfc8939901582c6789c",
+    "bytes": 12949
+  },
+  "stateRoot": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/state/capp0/cerg-perimeter-v1.1.0",
+  "quarantineRoot": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/state/capp0/cerg-perimeter-v1.1.0/quarantine",
+  "vaultRoot": "/Users/edgardelacruz/CERG-Perimeter-Vault",
+  "draftNamespace": "OWNER-DRAFTS",
+  "allowedOperations": ["cerg_propose_run", "EXPORT_OWNER_DRAFT"],
+  "terminal": "OWNER_ADMISSION_WAIT",
+  "limits": {
+    "maxDraftBytes": 262144,
+    "maxIntentBytes": 16384,
+    "concurrency": 1,
+    "automaticRetries": 0
+  },
+  "effects": {
+    "network": false,
+    "source": false,
+    "registry": false,
+    "core": false,
+    "stores": false,
+    "path1": false
+  },
+  "killSwitch": "ENABLED_FOR_P6_ONLY"
+}

@@ -1,0 +1,23 @@
+# Merge deliberately into each host's ~/.ssh/config. These aliases are proposals.
+# Use real MagicDNS names, users and per-host private-key paths. Never copy keys.
+Host agng-mini
+    HostName MINI_MAGICDNS_NAME
+    User MINI_USER
+    IdentityFile ~/.ssh/id_ed25519_studio_to_mini
+    IdentitiesOnly yes
+    ForwardAgent no
+    StrictHostKeyChecking yes
+    ServerAliveInterval 30
+    ServerAliveCountMax 3
+    ExitOnForwardFailure yes
+
+Host agng-studio
+    HostName STUDIO_MAGICDNS_NAME
+    User STUDIO_USER
+    IdentityFile ~/.ssh/id_ed25519_mini_to_studio
+    IdentitiesOnly yes
+    ForwardAgent no
+    StrictHostKeyChecking yes
+    ServerAliveInterval 30
+    ServerAliveCountMax 3
+    ExitOnForwardFailure yes

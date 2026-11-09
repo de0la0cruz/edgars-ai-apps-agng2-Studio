@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:fork-a:deployment-blocker-rollback:v1",
+  "title": "Fork A exact deployment blocker or rollback receipt",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "status", "deploymentId", "phase", "reasonClass", "effectsAlreadyCommitted", "quarantinedReservations", "completedSafeWork", "resumePredicate", "resumeCommand", "secretMaterialIncluded"],
+  "properties": {
+    "schemaVersion": {"const": "1.0.0"}, "documentClass": {"const": "FORK_A_DEPLOYMENT_BLOCKER_OR_ROLLBACK_RECEIPT"},
+    "status": {"enum": ["EXTERNAL_CEREMONY_PENDING", "TERMINAL_BLOCKER", "AUTOMATIC_ROLLBACK_COMMITTED", "RECONCILIATION_REQUIRED"]},
+    "deploymentId": {"type": "string", "minLength": 1}, "phase": {"type": "string", "minLength": 1}, "reasonClass": {"type": "string", "minLength": 1},
+    "effectsAlreadyCommitted": {"type": "array"}, "quarantinedReservations": {"type": "array"}, "completedSafeWork": {"type": "array"},
+    "resumePredicate": {"type": "string", "minLength": 1}, "resumeCommand": {"type": "string", "minLength": 1}, "secretMaterialIncluded": {"const": false}
+  }
+}

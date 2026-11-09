@@ -1,0 +1,13 @@
+{
+  "schema": "AGNG_GBOTAR0_AIDE_FORWARDER_SEAT_V1",
+  "green": false,
+  "actuator": false,
+  "libWfScripts": "empty-except-README",
+  "writeSectorActionPy": false,
+  "gate": "two-identical-successes-then-compile_forwarder",
+  "candidateAfter2xOnly": ["s13_gap_cp_projection", "gate4_look_n258"],
+  "candidateClass": "LOOK-not-ACT",
+  "noModelInScript": true,
+  "noDaemon": true,
+  "noUnpark": true
+}

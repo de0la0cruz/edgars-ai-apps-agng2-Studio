@@ -1,0 +1,22 @@
+{
+  "protocolVersion": "AGNG-SECTOR10-CUSTODY/1",
+  "operation": "REPORT_ACTUATION",
+  "actionAuthorizationId": "actauth_00000000000000000000000000000001",
+  "actionId": "act_00000000000000000000000000000001",
+  "leaseId": "lease_00000000000000000000000000000001",
+  "reservationId": "actres_00000000000000000000000000000001",
+  "epochId": "epoch_example_non_current",
+  "fence": 1,
+  "scopeDigestSha256": "0000000000000000000000000000000000000000000000000000000000000001",
+  "operationIntentSha256": "d52335f42627dd0318c08c975aac77286bf3de311456044d62b364e6827a6963",
+  "actionEnvelopeSha256": "c7d014ea5206238263704456309952258f65734096c1b3eaf844d02acfd3f063",
+  "expectedFocusDigestSha256": "c886a1fd726b1907480243965ca2aeeff3c08fa7af23489b143cf713f6075c56",
+  "batchIndex": 0,
+  "batchCount": 2,
+  "eventCount": 2,
+  "eventsPosted": 2,
+  "challengeNonce": "00000000000000000000000000000001",
+  "validationReceiptSha256": "a6c27b6c66e78bd643f54bf08b72439378a4b8371427f30ab1a27556b7f7baf7",
+  "result": "POSTED_AWAITING_READBACK",
+  "failureCode": "NONE"
+}

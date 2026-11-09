@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:sector13:operator-evidence:1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "run_id", "kind", "status", "artifact", "bindings"],
+  "properties": {
+    "schema": { "const": "agng.sector13.operator-evidence.v1" },
+    "run_id": { "type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,127}$" },
+    "kind": {
+      "enum": [
+        "ADMISSION",
+        "RESULT_REGISTRY",
+        "RESULT_EXCHANGE",
+        "RESULT_ASTSP",
+        "RESULT_SSE",
+        "RESULT_RASE_SPARK",
+        "CANDIDATE",
+        "AUDIT",
+        "REGISTRATION"
+      ]
+    },
+    "status": {
+      "enum": [
+        "ADMITTED",
+        "ACCEPTED",
+        "PROPOSED_NOT_CANONICAL_NOT_APPROVED",
+        "PASS",
+        "G0_REGISTERED_PROPOSED_NOT_CANONICAL_NOT_APPROVED"
+      ]
+    },
+    "artifact": { "$ref": "#/$defs/artifactRef" },
+    "bindings": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "candidate_sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "audit_sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+      }
+    }
+  },
+  "$defs": {
+    "artifactRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256", "bytes"],
+      "properties": {
+        "path": { "type": "string", "pattern": "^/" },
+        "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "bytes": { "type": "integer", "minimum": 0 }
+      }
+    }
+  }
+}

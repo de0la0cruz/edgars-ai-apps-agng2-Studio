@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:fork-a:deployment:supporting-evidence:v1",
+  "title": "Fork A typed deployment supporting evidence",
+  "oneOf": [
+    {"$ref": "#/$defs/statusReconciliation"}, {"$ref": "#/$defs/hostCapability"},
+    {"$ref": "#/$defs/productionCustody"}, {"$ref": "#/$defs/validatorIndependence"}, {"$ref": "#/$defs/readOnlyPilot"},
+    {"$ref": "#/$defs/blockchain"}, {"$ref": "#/$defs/supabase"}, {"$ref": "#/$defs/bridge"},
+    {"$ref": "#/$defs/netlify"}, {"$ref": "#/$defs/cutover"}, {"$ref": "#/$defs/stabilization"},
+    {"$ref": "#/$defs/rollback"}, {"$ref": "#/$defs/secretScan"}, {"$ref": "#/$defs/audit"}
+  ],
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "base": {"type": "object", "required": ["documentClass", "status"]},
+    "statusReconciliation": {
+      "type": "object", "additionalProperties": true,
+      "required": ["documentClass", "status", "step1BindingSha256", "step2OriginalSha256", "step2OriginalPreserved", "stalePredicate", "successorValue"],
+      "properties": {"documentClass": {"const": "FORK_A_STEP2_STEP1_STATUS_RECONCILIATION"}, "status": {"const": "STEP2_SUCCESSOR_STATUS_RECONCILED_GREEN"}, "step1BindingSha256": {"$ref": "#/$defs/sha256"}, "step2OriginalSha256": {"$ref": "#/$defs/sha256"}, "step2OriginalPreserved": {"const": true}, "stalePredicate": {"const": "step1_owner_hrp_and_seven_public_addresses_bound"}, "successorValue": {"const": true}}
+    },
+    "hostCapability": {
+      "type": "object", "additionalProperties": true,
+      "required": ["documentClass", "status", "fullAenSuitePassed", "processProbePassed", "processProbeSkippedOrWeakened", "sustainedLoadMaximum", "sustainedLoadThreshold", "hermeticHostActive", "netlifyCapabilityActivationId", "netlifyCapabilityExpiresAtUtc", "netlifyCapabilityWasActiveForEveryNetlifyEffect", "netlifyCapabilityRequarantined", "managedDenyBypassed", "selectedCapabilityEvent", "eventAConsumed", "eventBConsumed", "probeReceiptSha256"],
+      "properties": {"documentClass": {"const": "FORK_A_HOST_AND_CAPABILITY_GATE_EVIDENCE"}, "status": {"const": "STEP4_5_STATUS_HOST_AND_CAPABILITY_GREEN"}, "fullAenSuitePassed": {"const": true}, "processProbePassed": {"const": true}, "processProbeSkippedOrWeakened": {"const": false}, "sustainedLoadMaximum": {"type": "number", "exclusiveMaximum": 4.0}, "sustainedLoadThreshold": {"const": 4.0}, "hermeticHostActive": {"const": true}, "netlifyCapabilityActivationId": {"type": "string", "minLength": 1}, "netlifyCapabilityExpiresAtUtc": {"type": "string", "format": "date-time"}, "netlifyCapabilityWasActiveForEveryNetlifyEffect": {"const": true}, "netlifyCapabilityRequarantined": {"const": true}, "managedDenyBypassed": {"const": false}, "selectedCapabilityEvent": {"enum": ["NONE", "EVENT_A", "EVENT_B"]}, "eventAConsumed": {"type": "boolean"}, "eventBConsumed": {"type": "boolean"}, "probeReceiptSha256": {"const": "5f0050641f1c3c3c8567e654678553dccad57219b2e89d8b91b655a18bfb08ee"}}
+    },
+    "productionCustody": {
+      "type": "object", "additionalProperties": true,
+      "required": ["documentClass", "status", "manifestSha256", "keyBackedRoleCount", "hardwareBackedOrIndependentMultisig", "independentMultisigOrHardwareClaim", "localHotSignerOnly", "recoveryQuorumTested", "separationOfDuties", "independentAttestation", "addressesMatchAcceptedGenesis", "secretExportCount"],
+      "properties": {"documentClass": {"const": "FORK_A_PRODUCTION_CUSTODY_EVIDENCE"}, "status": {"const": "PRODUCTION_CUSTODY_GREEN"}, "manifestSha256": {"$ref": "#/$defs/sha256"}, "keyBackedRoleCount": {"const": 5}, "hardwareBackedOrIndependentMultisig": {"const": true}, "independentMultisigOrHardwareClaim": {"const": true}, "localHotSignerOnly": {"const": false}, "recoveryQuorumTested": {"const": true}, "separationOfDuties": {"const": true}, "independentAttestation": {"const": true}, "addressesMatchAcceptedGenesis": {"const": true}, "secretExportCount": {"const": 0}}
+    },
+    "validatorIndependence": {
+      "type": "object", "additionalProperties": true,
+      "required": ["documentClass", "status", "manifestSha256", "validatorCount", "bftFaultTolerance", "independentFailureDomains", "independentAdministratorCount", "duplicateConsensusIdentityCount", "duplicateSignStateWriterCount", "independentAttestation", "matchesAcceptedGenesis"],
+      "properties": {"documentClass": {"const": "FORK_A_VALIDATOR_INDEPENDENCE_EVIDENCE"}, "status": {"const": "VALIDATOR_INDEPENDENCE_GREEN"}, "manifestSha256": {"$ref": "#/$defs/sha256"}, "validatorCount": {"type": "integer", "minimum": 4}, "bftFaultTolerance": {"type": "integer", "minimum": 1}, "independentFailureDomains": {"const": true}, "independentAdministratorCount": {"type": "integer", "minimum": 2}, "duplicateConsensusIdentityCount": {"const": 0}, "duplicateSignStateWriterCount": {"const": 0}, "independentAttestation": {"const": true}, "matchesAcceptedGenesis": {"const": true}}
+    },
+    "readOnlyPilot": {
+      "type": "object", "additionalProperties": true,
+      "required": ["documentClass", "status", "productionUrl", "httpsPassed", "authPassed", "boundedChainStatusPassed", "valueIntentInsertAllowed", "signingPathReachable", "broadcastPathReachable", "fundingEffectCount", "mutationDenialTestPassed"],
+      "properties": {"documentClass": {"const": "FORK_A_PUBLIC_READ_ONLY_PILOT_EVIDENCE"}, "status": {"const": "FORK_A_PUBLIC_READ_ONLY_PILOT_GREEN_AWAITING_PRODUCTION_CUSTODY"}, "productionUrl": {"type": "string", "pattern": "^https://"}, "httpsPassed": {"const": true}, "authPassed": {"const": true}, "boundedChainStatusPassed": {"const": true}, "valueIntentInsertAllowed": {"const": false}, "signingPathReachable": {"const": false}, "broadcastPathReachable": {"const": false}, "fundingEffectCount": {"const": 0}, "mutationDenialTestPassed": {"const": true}}
+    },
+    "blockchain": {
+      "type": "object", "additionalProperties": true,
+      "required": ["documentClass", "status", "chainId", "profile", "binarySha256", "genesisSha256", "acceptedArtifactManifestSha256", "serviceConfigSha256", "serviceActive", "serviceEnabled", "exactBinaryAndGenesis", "heightBefore", "heightAfter", "appHash", "totalSupplyBaseUnits", "sevenAllocationsVerified", "restartRecovery", "validatorRpcPublic", "unsafeRpcPublic", "d1aDisjoint", "singleSignerStateWriter"],
+      "properties": {"documentClass": {"const": "FORK_A_PRODUCTION_BLOCKCHAIN_EVIDENCE"}, "status": {"const": "STEP6_PRODUCTION_BLOCKCHAIN_GREEN"}, "chainId": {"const": "agng-aen-value-1"}, "profile": {"const": "AGNG_AEN_VALUE_V1"}, "binarySha256": {"$ref": "#/$defs/sha256"}, "genesisSha256": {"$ref": "#/$defs/sha256"}, "acceptedArtifactManifestSha256": {"$ref": "#/$defs/sha256"}, "serviceConfigSha256": {"$ref": "#/$defs/sha256"}, "serviceActive": {"const": true}, "serviceEnabled": {"const": true}, "exactBinaryAndGenesis": {"const": true}, "heightBefore": {"type": "integer", "minimum": 1}, "heightAfter": {"type": "integer", "minimum": 2}, "appHash": {"type": "string", "minLength": 16}, "totalSupplyBaseUnits": {"const": "1000000000000000000000000"}, "sevenAllocationsVerified": {"const": true}, "restartRecovery": {"const": true}, "validatorRpcPublic": {"const": false}, "unsafeRpcPublic": {"const": false}, "d1aDisjoint": {"const": true}, "singleSignerStateWriter": {"const": true}}
+    },
+    "supabase": {
+      "type": "object", "additionalProperties": true,
+      "required": ["documentClass", "status", "projectRef", "projectUrl", "migrationSetSha256", "migrationsApplied", "exposedTableWithoutRlsCount", "missingExplicitGrantCount", "twoPrincipalIsolationPassed", "authPassed", "advisorCriticalOrErrorCount", "secretCount"],
+      "properties": {"documentClass": {"const": "FORK_A_SUPABASE_PRODUCTION_EVIDENCE"}, "status": {"const": "STEP7_SUPABASE_PRODUCTION_GREEN"}, "projectRef": {"type": "string", "minLength": 1}, "projectUrl": {"type": "string", "pattern": "^https://"}, "migrationSetSha256": {"$ref": "#/$defs/sha256"}, "migrationsApplied": {"const": true}, "exposedTableWithoutRlsCount": {"const": 0}, "missingExplicitGrantCount": {"const": 0}, "twoPrincipalIsolationPassed": {"const": true}, "authPassed": {"const": true}, "advisorCriticalOrErrorCount": {"const": 0}, "secretCount": {"const": 0}}
+    },
+    "bridge": {
+      "type": "object", "additionalProperties": true,
+      "required": ["documentClass", "status", "serviceActive", "serviceEnabled", "localAiApplicationServiceActive", "localAiApplicationRequestResultPassed", "localAiApplicationRestartPassed", "outboundOnly", "publicInboundRpc", "leastPrivilegeIdentity", "idempotencyPassed", "duplicateDeliveryPassed", "unknownOutcomeQuarantinePassed", "restartRecoveryPassed", "projectionRepairPassed", "secretCount"],
+      "properties": {"documentClass": {"const": "FORK_A_LEDGER_BRIDGE_EVIDENCE"}, "status": {"const": "STEP8_LEDGER_BRIDGE_GREEN"}, "serviceActive": {"const": true}, "serviceEnabled": {"const": true}, "localAiApplicationServiceActive": {"const": true}, "localAiApplicationRequestResultPassed": {"const": true}, "localAiApplicationRestartPassed": {"const": true}, "outboundOnly": {"const": true}, "publicInboundRpc": {"const": false}, "leastPrivilegeIdentity": {"const": true}, "idempotencyPassed": {"const": true}, "duplicateDeliveryPassed": {"const": true}, "unknownOutcomeQuarantinePassed": {"const": true}, "restartRecoveryPassed": {"const": true}, "projectionRepairPassed": {"const": true}, "secretCount": {"const": 0}}
+    },
+    "netlify": {
+      "type": "object", "additionalProperties": true,
+      "required": ["documentClass", "status", "siteId", "deployId", "productionUrl", "productionBuildSha256", "previewPassed", "productionPublished", "httpsPassed", "secretScanningEnabled", "publicBundleSecretCount", "rollbackDeployId"],
+      "properties": {"documentClass": {"const": "FORK_A_NETLIFY_PRODUCTION_EVIDENCE"}, "status": {"const": "STEP9_NETLIFY_PRODUCTION_GREEN"}, "siteId": {"type": "string", "minLength": 1}, "deployId": {"type": "string", "minLength": 1}, "productionUrl": {"type": "string", "pattern": "^https://"}, "productionBuildSha256": {"$ref": "#/$defs/sha256"}, "previewPassed": {"const": true}, "productionPublished": {"const": true}, "httpsPassed": {"const": true}, "secretScanningEnabled": {"const": true}, "publicBundleSecretCount": {"const": 0}, "rollbackDeployId": {"type": "string", "minLength": 1}}
+    },
+    "cutover": {
+      "type": "object", "additionalProperties": true,
+      "required": ["documentClass", "status", "productionUrl", "publicHttpStatus", "canaryCommittedCount", "canaryDuplicateCommittedCount", "chainReadbackMatched", "projectionMatched", "uiReceiptMatched", "supplyUnchanged"],
+      "properties": {"documentClass": {"const": "FORK_A_PUBLIC_CUTOVER_EVIDENCE"}, "status": {"const": "STEP10_PUBLIC_CUTOVER_GREEN"}, "productionUrl": {"type": "string", "pattern": "^https://"}, "publicHttpStatus": {"const": 200}, "canaryCommittedCount": {"const": 1}, "canaryDuplicateCommittedCount": {"const": 0}, "chainReadbackMatched": {"const": true}, "projectionMatched": {"const": true}, "uiReceiptMatched": {"const": true}, "supplyUnchanged": {"const": true}}
+    },
+    "stabilization": {
+      "type": "object", "additionalProperties": true,
+      "required": ["documentClass", "status", "probeCount", "failedProbeCount", "hostRestartRecovery", "bridgeRestartRecovery", "projectionRepair", "backupReadable", "rollbackTested"],
+      "properties": {"documentClass": {"const": "FORK_A_DEPLOYMENT_STABILIZATION_EVIDENCE"}, "status": {"const": "STEP11_STABILIZATION_GREEN"}, "probeCount": {"type": "integer", "minimum": 3}, "failedProbeCount": {"const": 0}, "hostRestartRecovery": {"const": true}, "bridgeRestartRecovery": {"const": true}, "projectionRepair": {"const": true}, "backupReadable": {"const": true}, "rollbackTested": {"const": true}}
+    },
+    "rollback": {
+      "type": "object", "additionalProperties": true,
+      "required": ["documentClass", "status", "maintenanceModeTested", "bridgeFreezeTested", "previousDeployRestoreTested", "databaseRecoveryModeTested", "chainResetForbidden"],
+      "properties": {"documentClass": {"const": "FORK_A_DEPLOYMENT_ROLLBACK_EVIDENCE"}, "status": {"const": "ROLLBACK_READY_GREEN"}, "maintenanceModeTested": {"const": true}, "bridgeFreezeTested": {"const": true}, "previousDeployRestoreTested": {"const": true}, "databaseRecoveryModeTested": {"const": true}, "chainResetForbidden": {"const": true}}
+    },
+    "secretScan": {
+      "type": "object", "additionalProperties": true,
+      "required": ["documentClass", "status", "sourceCount", "buildCount", "publicBundleCount", "logCount", "evidenceCount"],
+      "properties": {"documentClass": {"const": "FORK_A_PUBLIC_BUNDLE_SECRET_SCAN"}, "status": {"const": "ZERO_SECRET_GREEN"}, "sourceCount": {"const": 0}, "buildCount": {"const": 0}, "publicBundleCount": {"const": 0}, "logCount": {"const": 0}, "evidenceCount": {"const": 0}}
+    },
+    "audit": {
+      "type": "object", "additionalProperties": true,
+      "required": ["documentClass", "status", "mismatchCount", "auditorExecutionId", "implementationExecutionId", "publicProbeRechecked", "providerIdsRechecked", "canaryRechecked", "secretScanRechecked", "rollbackRechecked"],
+      "properties": {"documentClass": {"const": "FORK_A_PUBLIC_DEPLOYMENT_INDEPENDENT_AUDIT"}, "status": {"const": "INDEPENDENT_DEPLOYMENT_AUDIT_GREEN"}, "mismatchCount": {"const": 0}, "auditorExecutionId": {"type": "string", "minLength": 1}, "implementationExecutionId": {"type": "string", "minLength": 1}, "publicProbeRechecked": {"const": true}, "providerIdsRechecked": {"const": true}, "canaryRechecked": {"const": true}, "secretScanRechecked": {"const": true}, "rollbackRechecked": {"const": true}}
+    }
+  }
+}

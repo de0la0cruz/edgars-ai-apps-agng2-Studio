@@ -1,0 +1,17 @@
+{
+  "schema_version": "agng-source-folder-calibration-manifest-v1",
+  "base_database_sha256": "6282609efd8f88126b6cf4d7b81e82fa49b95d1125a98b21f51aacde7c5ee9d9",
+  "provenance_note": "Source-folder calibration overlays are separately versioned runtime vocabulary. The 291-file REGEX SOURCE corpus is the live Library / Suite / Registry foundation. The archived 28-file overlay and archived C01-C18 are history, not the live pin.",
+  "overlays": [
+    {
+      "overlay_id": "regex-source-291-calibration",
+      "overlay_version": "2.0.0",
+      "origin": "source_folder_calibration",
+      "filename": "regex-source-291-calibration.v1.json",
+      "sha256": "639f0204d6c9019d9536a553fa7f3ff383f660b2253f1d085bcbc0bfd31c47fa",
+      "bytes": 181206,
+      "file_count": 291,
+      "default_enabled": true
+    }
+  ]
+}

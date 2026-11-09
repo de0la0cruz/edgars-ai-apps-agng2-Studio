@@ -1,0 +1,12 @@
+{
+  "schema": "AGNG_GBOTAR0_AIDE_INCOMING_REFUSE_V1",
+  "green": false,
+  "incomingIsActuator": false,
+  "addressedNeqInFlight": true,
+  "addressedNeqInject": true,
+  "doNowFromIncoming": "FORBIDDEN",
+  "bodyClassIncomingMail": "MISMATCH_WRONG_PLANE",
+  "capsules": "MAIL_NOT_ASSET",
+  "chase": "LOOK-only",
+  "addressedFreshIsWip": true
+}

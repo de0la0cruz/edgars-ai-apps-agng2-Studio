@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:owner:three-counterparty-audit-aggregation:v2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "status", "auditId", "runId", "a0ResultSha256", "c0ResultSha256", "g0ResultSha256", "programEpochId", "finalAtomicTransactionId", "liveHandshakeCount", "liveCustodyTransferCount", "formalDagTransitionCommitCount", "cur0A0", "cur0C0", "cur0G0", "futureModulationConformanceAllRoots", "aggregationLiveEffectCount", "rawSecretCount", "aggregatedAtUtc"],
+  "properties": {
+    "schemaVersion": {"const": "2.0.0"},
+    "documentClass": {"const": "OWNER_THREE_COUNTERPARTY_HANDSHAKE_CUSTODY_AUDIT_AGGREGATION"},
+    "status": {"const": "OWNER_COUNTERPARTY_AUDIT_GREEN_ALL_THREE_BOTH_ENDS_CURRENT"},
+    "auditId": {"type": "string", "minLength": 1},
+    "runId": {"type": "string", "minLength": 1},
+    "a0ResultSha256": {"$ref": "#/$defs/sha"},
+    "c0ResultSha256": {"$ref": "#/$defs/sha"},
+    "g0ResultSha256": {"$ref": "#/$defs/sha"},
+    "programEpochId": {"type": "string", "minLength": 1},
+    "finalAtomicTransactionId": {"type": "string", "minLength": 1},
+    "liveHandshakeCount": {"const": 3},
+    "liveCustodyTransferCount": {"const": 3},
+    "formalDagTransitionCommitCount": {"const": 1},
+    "cur0A0": {"$ref": "#/$defs/cur0A0"},
+    "cur0C0": {"$ref": "#/$defs/cur0C0"},
+    "cur0G0": {"$ref": "#/$defs/cur0G0"},
+    "futureModulationConformanceAllRoots": {"const": true},
+    "aggregationLiveEffectCount": {"const": 0},
+    "rawSecretCount": {"const": 0},
+    "aggregatedAtUtc": {"type": "string", "format": "date-time"}
+  },
+  "$defs": {
+    "sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "pair": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["cur0ReadbackSha256", "counterpartyRoot", "counterpartyReadbackSha256", "canonicalVerifierRoot", "canonicalVerifierAttestationSha256", "handshakeSubjectSha256", "custodyAllocationSubjectSha256", "endpointEquality", "currentAtAuditTime", "verdict"],
+      "properties": {
+        "cur0ReadbackSha256": {"$ref": "#/$defs/sha"},
+        "counterpartyRoot": {"enum": ["A0", "C0", "G0"]},
+        "counterpartyReadbackSha256": {"$ref": "#/$defs/sha"},
+        "canonicalVerifierRoot": {"enum": ["A0", "C0"]},
+        "canonicalVerifierAttestationSha256": {"$ref": "#/$defs/sha"},
+        "handshakeSubjectSha256": {"$ref": "#/$defs/sha"},
+        "custodyAllocationSubjectSha256": {"$ref": "#/$defs/sha"},
+        "endpointEquality": {"const": true},
+        "currentAtAuditTime": {"const": true},
+        "verdict": {"const": "GREEN_BOTH_ENDS_CURRENT"}
+      }
+    },
+    "cur0A0": {"allOf": [{"$ref": "#/$defs/pair"}, {"properties": {"counterpartyRoot": {"const": "A0"}, "canonicalVerifierRoot": {"const": "C0"}}}]},
+    "cur0C0": {"allOf": [{"$ref": "#/$defs/pair"}, {"properties": {"counterpartyRoot": {"const": "C0"}, "canonicalVerifierRoot": {"const": "A0"}}}]},
+    "cur0G0": {"allOf": [{"$ref": "#/$defs/pair"}, {"properties": {"counterpartyRoot": {"const": "G0"}, "canonicalVerifierRoot": {"const": "A0"}}}]}
+  }
+}

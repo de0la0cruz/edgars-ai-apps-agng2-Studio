@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/sector12-5/mini-root-approval.schema.json",
+  "title": "Mini root approval bound to an Air proposal and exact SignDoc",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "protocol", "approvalId", "proposalId", "proposalSha256", "approverRoot", "approvedAtUtc", "expiresAtUtc", "verification", "aen", "signer", "transaction", "standingPolicy", "authorityAssertions"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR12_5_MINI_ROOT_APPROVAL"},
+    "protocol": {"const": "AGNG-SECTOR12.5-AIR-AEN-PUBLICATION-RING/1.0.0"},
+    "approvalId": {"type": "string", "pattern": "^s125approval_[0-9a-f]{32}$"},
+    "proposalId": {"type": "string", "pattern": "^s125prop_[0-9a-f]{32}$"},
+    "proposalSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "approverRoot": {"enum": ["MINI/A0", "MINI/C0", "MINI/G0"]},
+    "approvedAtUtc": {"type": "string", "format": "date-time"},
+    "expiresAtUtc": {"type": "string", "format": "date-time"},
+    "verification": {"type": "object"},
+    "aen": {"type": "object"},
+    "signer": {"type": "object"},
+    "transaction": {"type": "object"},
+    "standingPolicy": {"type": "object"},
+    "authorityAssertions": {"const": {"miniRootApprovalGranted": true, "airApprovalGranted": false, "signaturePresent": false, "broadcastGranted": false}}
+  }
+}

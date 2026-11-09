@@ -1,0 +1,9 @@
+{
+  "tags": ["BODY_MATCH_REQUIRED", "CORRESPONDS"],
+  "pins": {
+    "bodyClass": "WORKFLOW_PKG",
+    "workflowPackageId": "demo",
+    "workflowManifestSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "successorClaim": { "kind": "STEP_ID", "id": "STEP_DEMO" }
+  }
+}

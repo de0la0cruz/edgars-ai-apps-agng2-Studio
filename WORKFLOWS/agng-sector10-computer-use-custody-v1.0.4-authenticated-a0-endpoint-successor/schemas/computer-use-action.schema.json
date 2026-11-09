@@ -1,0 +1,119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/computer-use-action.v1.json",
+  "title": "Native macOS Sector 10 computer-use action",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "actionAuthorizationId", "actionId", "requestedMode", "operationIntentSha256", "lease", "expectedFocus", "action"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "AGNG_COMPUTER_USE_ACTION"},
+    "actionAuthorizationId": {"type": "string", "pattern": "^actauth_[0-9a-f]{32}$"},
+    "actionId": {"type": "string", "pattern": "^act_[0-9a-f]{32}$"},
+    "requestedMode": {"enum": ["DRY_RUN", "LIVE"]},
+    "operationIntentSha256": {
+      "$ref": "#/$defs/sha256",
+      "description": "SHA-256 of canonical lease-independent AGNG_COMPUTER_USE_OPERATION_INTENT bytes for actionId, requestedMode, expectedFocus, and action."
+    },
+    "lease": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["leaseId", "epochId", "fence", "scopeDigestSha256", "expiresAtUtc"],
+      "properties": {
+        "leaseId": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$"},
+        "epochId": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$"},
+        "fence": {"type": "integer", "minimum": 1, "maximum": 9007199254740991},
+        "scopeDigestSha256": {"$ref": "#/$defs/sha256"},
+        "expiresAtUtc": {"type": "string", "format": "date-time", "pattern": "Z$"}
+      }
+    },
+    "expectedFocus": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["consoleUser", "consoleUid", "frontmostBundleId", "frontmostPid", "focusedWindow"],
+      "properties": {
+        "consoleUser": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$"},
+        "consoleUid": {"type": "integer", "minimum": 1, "maximum": 4294967295},
+        "frontmostBundleId": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9.-]{0,254}$"},
+        "frontmostPid": {"type": "integer", "minimum": 1, "maximum": 2147483647},
+        "focusedWindow": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["role", "subrole", "titleSha256", "frameRoundedPoints"],
+          "properties": {
+            "role": {"const": "AXWindow"},
+            "subrole": {"type": "string", "pattern": "^AX[A-Za-z0-9_]{1,126}$"},
+            "titleSha256": {"$ref": "#/$defs/sha256"},
+            "frameRoundedPoints": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["x", "y", "width", "height"],
+              "properties": {
+                "x": {"type": "integer", "minimum": -100000, "maximum": 100000},
+                "y": {"type": "integer", "minimum": -100000, "maximum": 100000},
+                "width": {"type": "integer", "minimum": 1, "maximum": 100000},
+                "height": {"type": "integer", "minimum": 1, "maximum": 100000}
+              }
+            }
+          }
+        }
+      }
+    },
+    "action": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type", "keyChord"],
+          "properties": {
+            "type": {"const": "KEY_CHORD"},
+            "keyChord": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["keyCode", "modifiers", "repeatCount"],
+              "properties": {
+                "keyCode": {"type": "integer", "minimum": 0, "maximum": 127},
+                "modifiers": {"type": "array", "maxItems": 5, "uniqueItems": true, "items": {"enum": ["COMMAND", "CONTROL", "OPTION", "SHIFT", "FUNCTION"]}},
+                "repeatCount": {"type": "integer", "minimum": 1, "maximum": 8}
+              }
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type", "textEntryWithoutClipboard"],
+          "properties": {
+            "type": {"const": "TEXT_ENTRY_WITHOUT_CLIPBOARD"},
+            "textEntryWithoutClipboard": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["text"],
+              "properties": {"text": {"type": "string", "minLength": 1, "maxLength": 512}}
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type", "pointerClick"],
+          "properties": {
+            "type": {"const": "POINTER_CLICK"},
+            "pointerClick": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["x", "y", "button", "clickCount"],
+              "properties": {
+                "x": {"type": "integer", "minimum": -100000, "maximum": 100000},
+                "y": {"type": "integer", "minimum": -100000, "maximum": 100000},
+                "button": {"const": "LEFT"},
+                "clickCount": {"type": "integer", "minimum": 1, "maximum": 2}
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "$defs": {"sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

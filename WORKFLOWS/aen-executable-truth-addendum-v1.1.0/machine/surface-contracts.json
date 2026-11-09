@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.1.0",
+  "contracts": [
+    {
+      "surface": "MODEL_PROVIDER",
+      "arm_id": "A",
+      "authority": "OWNER_RATIFIED_RUNTIME_POLICY_PLUS_ONE_SHOT_EFFECT_PEN_AND_PERMIT",
+      "candidate_fact": "EXACT_RESPONSE_BYTES_PLUS_PROVIDER_PROVENANCE",
+      "commit_evidence": ["provider-response-receipt", "candidate-content-digest"],
+      "does_not_establish": ["architecture-custody", "candidate-admission", "database-persistence", "production-release", "cosmos-commitment"],
+      "unknown_when": ["request-may-have-dispatched-without-provable-response", "provider-result-cannot-bind-to-idempotency-key"],
+      "quarantine_resource": "per-invocation-resource-and-idempotency-key"
+    },
+    {
+      "surface": "SUPABASE_DATA",
+      "arm_id": "A",
+      "authority": "AUTHENTICATED_PRODUCT_POLICY_INTERSECT_RLS_GRANTS_SCHEMA_QUOTA_IDEMPOTENCY",
+      "candidate_fact": "AUTHORIZED_REQUEST_AND_EXPECTED_ROW_POSTSTATE",
+      "commit_evidence": ["database-operation-receipt", "independent-row-readback"],
+      "does_not_establish": ["supabase-control-authority", "netlify-release", "cosmos-commitment"],
+      "unknown_when": ["write-response-lost-after-dispatch", "readback-cannot-disambiguate-idempotency"],
+      "quarantine_resource": "exact-logical-operation-key"
+    },
+    {
+      "surface": "SUPABASE_CONTROL",
+      "arm_id": "A",
+      "authority": "FRESH_ONE_SHOT_OWNER_EFFECT_PERMIT",
+      "candidate_fact": "EXACT_MIGRATION_OR_CONFIGURATION_DIGEST",
+      "commit_evidence": ["provider-apply-receipt", "schema-policy-grant-readback", "security-advisor-readback"],
+      "does_not_establish": ["application-usability", "cosmos-commitment"],
+      "unknown_when": ["control-call-timeout-after-dispatch", "partial-migration-state"],
+      "quarantine_resource": "exact-project-control-target"
+    },
+    {
+      "surface": "NETLIFY",
+      "arm_id": "A",
+      "authority": "FRESH_ONE_SHOT_OWNER_PRODUCTION_PERMIT",
+      "candidate_fact": "JOINED_REPRODUCIBLE_RELEASE_DIGEST",
+      "commit_evidence": ["production-deploy-id", "provider-deploy-state", "public-url-release-digest-readback"],
+      "does_not_establish": ["full-application-usability", "database-correctness", "cosmos-commitment"],
+      "unknown_when": ["production-invocation-response-lost", "deploy-state-or-live-digest-indeterminate"],
+      "quarantine_resource": "exact-netlify-site-and-release-target"
+    },
+    {
+      "surface": "AEN_COSMOS",
+      "arm_id": "TRUNK",
+      "authority": "FRESH_ONE_SHOT_OWNER_CHAIN_PERMIT_AND_CURRENT_SIGNER_CUSTODY",
+      "candidate_fact": "EXACT_SIGNED_TRANSACTION_BYTES",
+      "commit_evidence": ["block-inclusion", "transaction-result-query", "application-state-readback", "next-header-apphash-binding", "restart-recovery"],
+      "does_not_establish": ["public-validator-resilience-from-single-validator-canary", "standing-write-authority"],
+      "unknown_when": ["broadcast-may-have-reached-node-without-queryable-result", "chain-or-rpc-divergence", "apphash-correspondence-unproved"],
+      "quarantine_resource": "exact-chain-id-signer-sequence-and-event-id"
+    }
+  ]
+}

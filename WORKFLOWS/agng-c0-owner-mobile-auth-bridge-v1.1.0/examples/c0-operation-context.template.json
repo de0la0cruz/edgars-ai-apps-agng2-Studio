@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "1.1",
+  "documentClass": "AEN_C0_OPERATION_CONTEXT",
+  "rootId": "C0",
+  "endpointSubject": "agentastic://98C04EC8-C271-4A5E-8179-FCA33F789026/1BAB5740-A4A2-41E8-B91D-2C60BADD55CC/C0",
+  "observedAtUtc": "REPLACE_WITH_FRESH_UTC",
+  "epochId": "epoch_local_20260813_9cb592af",
+  "fence": 1,
+  "aenStatusSha256": "REPLACE_WITH_EXACT_CANONICAL_AEN_STATUS_SHA256",
+  "authorityEvidenceState": "CLAIMED_NOT_ESTABLISHED_REQUIRES_AEN_MCP_READBACK",
+  "taskId": "REPLACE_WITH_CURRENT_TASK_ID",
+  "acceptedCustody": [
+    {
+      "tokenId": "ct_00000000000000000000000000000000",
+      "taskId": "REPLACE_WITH_CURRENT_TASK_ID",
+      "holderRoot": "C0",
+      "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/c0/owner-mobile-bridge",
+      "mode": "WRITE",
+      "epochId": "epoch_local_20260813_9cb592af",
+      "fence": 1000,
+      "state": "ACCEPTED",
+      "expiresAtUtc": "REPLACE_WITH_ACTUAL_TOKEN_EXPIRY_UTC"
+    },
+    {
+      "tokenId": "ct_00000000000000000000000000000001",
+      "taskId": "REPLACE_WITH_CURRENT_TASK_ID",
+      "holderRoot": "C0",
+      "resource": "fs:/var/db/agng-owner-mobile-bridge/requests",
+      "mode": "WRITE",
+      "epochId": "epoch_local_20260813_9cb592af",
+      "fence": 1001,
+      "state": "ACCEPTED",
+      "expiresAtUtc": "REPLACE_WITH_ACTUAL_TOKEN_EXPIRY_UTC"
+    },
+    {
+      "tokenId": "ct_00000000000000000000000000000002",
+      "taskId": "REPLACE_WITH_CURRENT_TASK_ID",
+      "holderRoot": "C0",
+      "resource": "service:pushover",
+      "mode": "EXECUTE",
+      "epochId": "epoch_local_20260813_9cb592af",
+      "fence": 1002,
+      "state": "ACCEPTED",
+      "expiresAtUtc": "REPLACE_WITH_ACTUAL_TOKEN_EXPIRY_UTC"
+    }
+  ],
+  "authorizedOperations": ["OPEN_MOBILE_REQUEST", "WRITE_BRIDGE_STATE", "PUSH_NOTIFICATION"],
+  "notes": "OPENING_TEMPLATE_ONLY_CALLER_PROJECTION_PRESERVE_FRESH_AUTHENTICATED_AEN_MCP_READBACK_SEPARATELY"
+}

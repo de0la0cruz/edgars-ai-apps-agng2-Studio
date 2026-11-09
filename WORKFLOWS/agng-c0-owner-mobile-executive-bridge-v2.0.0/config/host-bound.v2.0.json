@@ -1,0 +1,72 @@
+{
+  "protocol": "AGNG-C0-OWNER-MOBILE-EXECUTIVE-BRIDGE/2.0.0",
+  "baseProtocol": "AEN-TRIAD/1.0.0",
+  "status": "EXECUTIVE_INSTALL_CANDIDATE_NOT_ACTIVE",
+  "host": {
+    "computerName": "Edgars-Air",
+    "osUser": "edgardelacruz",
+    "transport": "OPENSSH_OVER_TAILSCALE",
+    "tailscaleIpv4Source": "AGNG_BRIDGE_TAILSCALE_IPV4",
+    "tailscaleCandidateNotTrusted": "100.85.12.105",
+    "sshHostKeySha256Source": "AGNG_BRIDGE_SSH_HOSTKEY_SHA256",
+    "iphoneTailscaleIpv4Source": "AGNG_BRIDGE_IPHONE_TAILSCALE_IPV4"
+  },
+  "worktreeAbsPath": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2",
+  "bridgeRootAbsPath": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/c0/owner-mobile-bridge",
+  "shortcutName": "AGNG_C0_OwnerAction",
+  "trustedGateway": {
+    "accountName": "_agngmobile",
+    "hostTrustPath": "/etc/agng-owner-mobile-bridge/host-trust.v2.json",
+    "installedSourceRoot": "/usr/local/libexec/agng-owner-mobile-executive-bridge-v2.0.0"
+  },
+  "trustedExecutor": {
+    "accountName": "edgardelacruz",
+    "executionSpool": "/var/db/agng-owner-mobile-bridge/executions",
+    "effectRegistryPath": "/etc/agng-owner-mobile-bridge/effect-registry.v2.json",
+    "launchAgentLabel": "local.aen.owner-mobile-executive-broker"
+  },
+  "agentastic": {
+    "instanceId": "98C04EC8-C271-4A5E-8179-FCA33F789026",
+    "observedSendInstance": "38185",
+    "terminals": {
+      "C0": "1BAB5740-A4A2-41E8-B91D-2C60BADD55CC",
+      "A0": "60C5A837-E8D5-4414-B7EA-E85721EF841D",
+      "G0": "D94C140A-FE85-4DB5-BDE0-BDD41115AC12",
+      "A1": "612102C2-CF69-4FF1-9047-79B3168E6129",
+      "OWNER_TUI": "210B7DE9"
+    }
+  },
+  "aen": {
+    "databaseAbsPath": "/Users/edgardelacruz/.aen-mesh/state/aen-continuity.sqlite3",
+    "expectedEpochId": "epoch_local_20260813_9cb592af",
+    "expectedFence": 1,
+    "authorityEvidenceState": "CLAIMED_NOT_ESTABLISHED_REQUIRES_AEN_MCP_READBACK",
+    "configuredStatusAuthoritative": false,
+    "executiveMigration": "migration/003_owner_mobile_execution.sql",
+    "activeSourceResolution": "OWNER_SEALED_AT_INSTALL",
+    "mobileDelegationRequiresDesktopRatificationOnce": true,
+    "perEffectDesktopApprovalRequiredAfterRatification": false,
+    "roleMapRelativePath": ".agentastic/role-map.v5-triad.json",
+    "stalePointerRelativePath": ".agentastic/role-map-LATEST.path"
+  },
+  "inboxes": {
+    "A0": ".agng/inbox/a0/incoming",
+    "G0": ".agng/inbox/g0/incoming"
+  },
+  "agentasticInboxes": {
+    "A0": ".agentastic/inbox/60C5A837-E8D5-4414-B7EA-E85721EF841D.md",
+    "G0": ".agentastic/inbox/D94C140A-FE85-4DB5-BDE0-BDD41115AC12.md",
+    "A1": ".agentastic/inbox/612102C2-CF69-4FF1-9047-79B3168E6129.md"
+  },
+  "runtime": {
+    "defaultTtlSeconds": 900,
+    "pollMilliseconds": 750,
+    "pushoverTimeoutMilliseconds": 10000,
+    "pushoverCredentialSource": "C0_PROCESS_ENVIRONMENT_OUT_OF_GIT",
+    "statusProjectionAuthoritative": false,
+    "automaticTrustRotation": false,
+    "contextFreshnessSeconds": 300,
+    "minimumNode": "22.13.0",
+    "brokerPollMilliseconds": 500
+  }
+}

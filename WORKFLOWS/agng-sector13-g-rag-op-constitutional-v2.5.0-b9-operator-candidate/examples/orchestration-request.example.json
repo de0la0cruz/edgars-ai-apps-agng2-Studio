@@ -1,0 +1,40 @@
+{
+  "protocol": "AGNG-SECTOR13-G-RAG-OP-CONSTITUTIONAL/2.0.0",
+  "run_id": "sector13-example-run-001",
+  "wave": {
+    "wave_set_id": "rase-wave-set-example",
+    "manifests": [
+      "/ABSOLUTE/PROJECT/PATH/waves/wave-001/manifest.json"
+    ],
+    "manifest_digests": [
+      "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    ],
+    "observed_artifact_count": 0
+  },
+  "components": [
+    {"component_id":"NEO4J","version":"BIND","artifact_digest":"1111111111111111111111111111111111111111111111111111111111111111","required":true,"canary_receipt_digest":"2111111111111111111111111111111111111111111111111111111111111111"},
+    {"component_id":"LLAMAINDEX","version":"BIND","artifact_digest":"1222222222222222222222222222222222222222222222222222222222222222","required":true,"canary_receipt_digest":"2222222222222222222222222222222222222222222222222222222222222222"},
+    {"component_id":"LANGGRAPH","version":"BIND","artifact_digest":"1333333333333333333333333333333333333333333333333333333333333333","required":true,"canary_receipt_digest":"2333333333333333333333333333333333333333333333333333333333333333"},
+    {"component_id":"APACHE_SPARK","version":"3.5.7","artifact_digest":"1444444444444444444444444444444444444444444444444444444444444444","required":true,"canary_receipt_digest":"2444444444444444444444444444444444444444444444444444444444444444"},
+    {"component_id":"PYDANTIC_LINKML","version":"BIND","artifact_digest":"1555555555555555555555555555555555555555555555555555555555555555","required":true,"canary_receipt_digest":"2555555555555555555555555555555555555555555555555555555555555555"},
+    {"component_id":"OLLAMA_MLX","version":"BIND","artifact_digest":"1666666666666666666666666666666666666666666666666666666666666666","required":true,"canary_receipt_digest":"2666666666666666666666666666666666666666666666666666666666666666"},
+    {"component_id":"DELTA_LAKE","version":"3.3.x","artifact_digest":"1777777777777777777777777777777777777777777777777777777777777777","required":true,"canary_receipt_digest":"2777777777777777777777777777777777777777777777777777777777777777"},
+    {"component_id":"LANCEDB","version":"BIND","artifact_digest":"1888888888888888888888888888888888888888888888888888888888888888","required":true,"canary_receipt_digest":"2888888888888888888888888888888888888888888888888888888888882888"}
+  ],
+  "custody": {
+    "writer": "MINI/G0",
+    "aen_epoch": "BIND_LIVE_EPOCH",
+    "aen_fence": "BIND_LIVE_FENCE",
+    "writer_lease_digest": "9999999999999999999999999999999999999999999999999999999999999999"
+  },
+  "source_projection_request": {
+    "path": "/ABSOLUTE/PROJECT/PATH/.agng/state/c0/s13/B2_SOURCE_PROJECTION_REQUEST.json",
+    "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "schema": "agng.sector13.b2-source-backed-projection-request.v1",
+    "version": "1"
+  },
+  "query": "What catalytic synthesis emerges across this closed RASe wave set?",
+  "max_graph_nodes": 240,
+  "max_resonance_neighbors": 24,
+  "output_root": "/ABSOLUTE/PROJECT/PATH/06-synthetic-fan-in/generations/sector-13-g-rag-op"
+}

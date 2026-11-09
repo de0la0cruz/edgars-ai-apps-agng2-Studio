@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "agng.cosmos-il.capsule.v1",
+  "title": "COSMOS-IL Capsule",
+  "type": "object",
+  "required": [
+    "id",
+    "from_lane",
+    "to_lanes",
+    "performative",
+    "source_message_id",
+    "instruction",
+    "compile_ready",
+    "lane_addressed"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "sha256(source_message_id + link_type + target_id + performative + effect_index)"
+    },
+    "from_lane": { "type": "string" },
+    "to_lanes": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+    "owner_lane": { "type": "string" },
+    "performative": {
+      "enum": [
+        "UNLOCK",
+        "BLOCK",
+        "PREDICATE_REQUEST",
+        "PREDICATE_SATISFIED",
+        "GATE_BALLOT",
+        "ATTEST_REQUEST",
+        "ATTEST_VOTE",
+        "DEPENDENT_NOTICE",
+        "MOVEMENT",
+        "HANDOFF",
+        "READ_RECEIPT",
+        "CALIBRATION",
+        "WAIT",
+        "FORUM_POST",
+        "NO_OP"
+      ]
+    },
+    "source_message_id": { "type": "string" },
+    "link_type": {
+      "enum": [
+        "successor",
+        "unlocks",
+        "dependent",
+        "predicate",
+        "gate",
+        "barrier",
+        "attest",
+        "correlated"
+      ]
+    },
+    "target_id": { "type": "string" },
+    "effect_index": { "type": "integer", "minimum": 0 },
+    "work_tree_ids": { "type": "array", "items": { "type": "string" } },
+    "critical_map_ids": { "type": "array", "items": { "type": "string" } },
+    "instruction": {
+      "type": "string",
+      "description": "Operative half only. No reference dump."
+    },
+    "payload_uri": { "type": "string" },
+    "requires_ack": { "type": "boolean" },
+    "hop": { "type": "integer", "minimum": 0, "maximum": 3 },
+    "ts": { "type": "string", "format": "date-time" },
+    "compile_ready": { "type": "boolean" },
+    "lane_addressed": { "type": "boolean" },
+    "dispatchable": {
+      "type": "boolean",
+      "description": "True only when compile_ready AND lane_addressed AND performative is a dispatch performative. Forum never sets this."
+    },
+    "admitted_graph_changed": { "type": "boolean" },
+    "one_shot": { "type": "boolean", "const": true },
+    "permit_id": { "type": "string" },
+    "input_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "execution_allowed": { "type": "boolean" },
+    "consumed": { "type": "boolean" },
+    "kind": { "const": "capsule" },
+    "effects_on_process": { "type": "array" },
+    "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+    "owner_accepted_proposed_links": { "type": "boolean" },
+    "slice_hash": { "type": "string" }
+  }
+}

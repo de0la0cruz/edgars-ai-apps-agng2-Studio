@@ -1,0 +1,64 @@
+{
+  "workflow": {
+    "title": "Example local feature",
+    "intent": "Build and verify a local feature without crossing a production gate"
+  },
+  "work_order": {
+    "title": "Feature work order",
+    "allocation_mode": "AUTO_SAFE",
+    "receipt_quorum": 2
+  },
+  "waves": [
+    {
+      "ordinal": 1,
+      "title": "Independent discovery",
+      "lanes": [
+        { "key": "code", "title": "Code inspection" },
+        { "key": "tests", "title": "Test inspection" }
+      ],
+      "tasks": [
+        {
+          "key": "inspect-code",
+          "lane": "code",
+          "title": "Inspect implementation",
+          "description": "Produce a source-backed implementation capsule",
+          "preferred_root": null,
+          "risk": "LOCAL_LOW",
+          "depends_on": [],
+          "scopes": [{ "resource": "fs:/absolute/project/src", "mode": "READ" }]
+        },
+        {
+          "key": "inspect-tests",
+          "lane": "tests",
+          "title": "Inspect existing tests",
+          "description": "Produce a source-backed test capsule",
+          "preferred_root": null,
+          "risk": "LOCAL_LOW",
+          "depends_on": [],
+          "scopes": [{ "resource": "fs:/absolute/project/tests", "mode": "READ" }]
+        }
+      ]
+    },
+    {
+      "ordinal": 2,
+      "title": "Implementation and verification",
+      "lanes": [{ "key": "build", "title": "Build" }],
+      "tasks": [
+        {
+          "key": "implement",
+          "lane": "build",
+          "title": "Implement feature",
+          "description": "Use both discovery capsules, implement, test, and publish results",
+          "preferred_root": null,
+          "risk": "LOCAL_LOW",
+          "depends_on": ["inspect-code", "inspect-tests"],
+          "scopes": [
+            { "resource": "fs:/absolute/project/src", "mode": "WRITE" },
+            { "resource": "fs:/absolute/project/tests", "mode": "WRITE" },
+            { "resource": "process:/absolute/project/test-runner", "mode": "EXECUTE" }
+          ]
+        }
+      ]
+    }
+  ]
+}

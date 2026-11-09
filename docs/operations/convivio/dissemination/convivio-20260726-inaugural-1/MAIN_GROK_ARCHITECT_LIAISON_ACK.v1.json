@@ -1,0 +1,89 @@
+{
+  "kind": "agng.convivio.dissemination-acknowledgement.v1",
+  "event": "CONVIVIO_DISSEMINATION_ACKNOWLEDGED",
+  "recordedAt": "2026-07-27T00:19:32Z",
+  "liaison": "MAIN_GROK_ARCHITECT_LIAISON",
+  "model": "grok-4.5-build",
+  "sessionId": "019f9e17-335c-7f62-a619-dacbfed94b69",
+  "meeting": "convivio-20260726-inaugural-1",
+  "status": "RECEIVED_AND_INCORPORATED",
+  "verification": {
+    "repository": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2",
+    "minutesPath": "docs/operations/convivio/minutes/20260726T235232Z-FULL_CONVIVIO-convivio-20260726-inaugural-1.md",
+    "minutesAbsolutePath": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/docs/operations/convivio/minutes/20260726T235232Z-FULL_CONVIVIO-convivio-20260726-inaugural-1.md",
+    "minutesSha256Expected": "1aa14f7575cf0a2f55e360b0caf25ec4b104ea7e8e13ba76e887388bf11bf517",
+    "minutesSha256Observed": "1aa14f7575cf0a2f55e360b0caf25ec4b104ea7e8e13ba76e887388bf11bf517",
+    "minutesMatch": true,
+    "packetPath": "docs/operations/convivio/dissemination/convivio-20260726-inaugural-1/MAIN_GROK_ARCHITECT_LIAISON.v1.json",
+    "packetAbsolutePath": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/docs/operations/convivio/dissemination/convivio-20260726-inaugural-1/MAIN_GROK_ARCHITECT_LIAISON.v1.json",
+    "packetSha256Expected": "74831a8f4c102e59d267117f67d497883b488aa27fd389a927d5ff1389c24626",
+    "packetSha256Observed": "74831a8f4c102e59d267117f67d497883b488aa27fd389a927d5ff1389c24626",
+    "packetMatch": true,
+    "packetTarget": "MAIN_GROK_ARCHITECT_LIAISON",
+    "packetTargetMatch": true,
+    "packetMeetingIdMatch": true,
+    "packetMinutesSha256Match": true
+  },
+  "incorporatedMaterialDeltas": {
+    "sharedUnderstanding": [
+      "Terminal target remains SOP_ROUNDTRIP_VERIFIED generation 13 after append-only rebaseline 7\u21928\u21929 then SOP 9\u219213",
+      "One Codex writer exclusive on ten-file Path-B; no known write-set collision with Grok prep",
+      "No Owner one-use before stable HEAD/tree/candidate",
+      "Milestone emojis remain open; not inferred from planning"
+    ],
+    "reconciliationsAffectingGrokAwareness": [
+      {
+        "id": "GROK_HASH_CORRECTION",
+        "disposition": "RESOLVED_BY_ADDITIVE_SUPPLEMENT",
+        "authoritativeCapsuleSha256": "00a9f80322bae78f34f73caabf02e36efd98a5d0257d0d9ebdb76fe1a42c1ee3",
+        "supplementSha256": "a66fff0264fee062eba2e0c30aed2085095f50872c13e140c98ac151b5843b8b"
+      },
+      {
+        "id": "YIELD3_P0_CHAIR_ADJUDICATION",
+        "summary": "Chair current-source adjudication closes journal-present P0 and classifies second as false positive \u2014 temporal reconciliation vs Grok YIELD-3 capsule cutoff; does not rewrite YIELD-3 receipt; Grok holds that Codex Path-B still requires independent v2 audit/commit/release before Grok land work",
+        "grokStance": "Continue to treat Path-B land as gated on Executive/Codex v2 receipt + independent acceptance; not auto-accept from minutes alone"
+      },
+      {
+        "id": "CONVIVIO_REGISTRY_V1",
+        "disposition": "COMMITTED_AND_PEN_RELEASED",
+        "claudeCommit": "1c81b484fad621aec14598daffba32a9e8c01eb1",
+        "semantic": "\ud83d\udfe2 AGNG_CONVIVIO_OPERATIONAL registered as OPEN non-rapport reference-only; eligibility still 13-condition \u2014 do not emit \ud83d\udfe2 until Notary records all four ACKs and commits ledger"
+      },
+      {
+        "id": "CAPACITY",
+        "summary": "Grok four-lane grant held for post-land integration (not idle Convivio work)"
+      },
+      {
+        "id": "PREPARE_AND_RECOVERY_POLICY",
+        "summary": "Unchanged: PREPARE 6943133 usable; c850e42/758aa1d recovery raw transplant banned; fresh Claude-contract adapter later"
+      }
+    ],
+    "deferredNotBlockingConvivioClose": [
+      "Codex v2 final audit/commit/release receipt (additive later; does not accept v2 by silence)",
+      "Final 81-test broker gate result outside cutoff",
+      "Bounded Convivio ledger git commit still COMMIT_PENDING at minutes close"
+    ],
+    "nextCriticalPathAlignedWithMinutes": "Continue Path-B final gate/checkpoint under Executive/Codex; Grok remains RO prep until Executive write-set transfer after Path-B release"
+  },
+  "transmissionState": {
+    "before": "QUEUED",
+    "now": "ACKNOWLEDGED",
+    "notInferredAsGreen": true
+  },
+  "claims": {
+    "greenConvivio": false,
+    "ship": false,
+    "lock": false,
+    "handshake": false,
+    "sourceModified": false,
+    "activation": false,
+    "provider": false
+  },
+  "returnToNotary": {
+    "status": "RECEIVED_AND_INCORPORATED",
+    "liaison": "MAIN_GROK_ARCHITECT_LIAISON",
+    "meeting": "convivio-20260726-inaugural-1",
+    "minutes_sha256": "1aa14f7575cf0a2f55e360b0caf25ec4b104ea7e8e13ba76e887388bf11bf517",
+    "packet_sha256": "74831a8f4c102e59d267117f67d497883b488aa27fd389a927d5ff1389c24626"
+  }
+}

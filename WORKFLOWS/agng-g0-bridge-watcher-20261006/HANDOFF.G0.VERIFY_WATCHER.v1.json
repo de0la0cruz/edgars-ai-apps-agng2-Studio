@@ -1,0 +1,28 @@
+{
+  "to": "MINI/G0",
+  "from": "C0",
+  "mode": "EXECUTE_EXACTLY_SCOPED_INDEPENDENT_VERIFICATION_ONLY",
+  "authority": "Current Owner explicitly requested build watcher for G0 on MCP bridge, use G0 as external verifier/doer as needed, ttyinject plus backend connect",
+  "worktree": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2",
+  "targetPane": "A96D4BC8-225A-4F85-A530-AE975636B355",
+  "targetWorkspace": "44AFE989-590C-49C5-91FC-2662076DA6FD",
+  "module": "WORKFLOWS/agng-g0-bridge-watcher-20261006",
+  "manifestSha256": "912e8a1bd8a4194aee4bd9f94aed2a20ac428bb1cb8cb539a093df26910b84ea",
+  "c0Receipt": "C0_IMPLEMENTATION_RECEIPT.20261006T213801Z.v1.json",
+  "c0ReceiptSha256": "5188731287f9379fa678c605f1e32253130491f627ebd32eca902a0008f1722e",
+  "firstUnfinishedAction": "Independently rehash manifest and six files, review safety and deduplication, run the 21 offline tests, read current watcher status, return one create-once G0 findings receipt",
+  "commands": [
+    "node --test WORKFLOWS/agng-g0-bridge-watcher-20261006/watcher.test.mjs",
+    "node WORKFLOWS/agng-g0-bridge-watcher-20261006/cli.mjs status"
+  ],
+  "observedByC0": {"host": "Edgar's Mac mini", "testPassCount": 21, "testFailCount": 0, "realMcpReads": 2, "watcherPid": 44613, "autoStartInstalled": false},
+  "verificationIsNot": ["AGNG3z generation", "M06", "runtime selection", "product audit", "custody repair", "permission-policy override"],
+  "g0DoerBoundary": "Perform only separately authorized actions in your own office and permissions. No expired CLAIM plan, second replacement custody, old observation, provider or engine start from this card. If blocked return the exact gate; no permission evasion or disguised wrapper.",
+  "stopConditions": ["identity mismatch", "manifest mismatch", "local policy denial", "new authority required"],
+  "return": "one immutable verification receipt under .agng/state/g0/s26/g0-bridge-watcher-20261006/ with exact input hashes, commands/test counts, findings and remaining gates; notify C0 with path and SHA, not prose-only PASS",
+  "holds": ["Path-1", "Cosmos", "Netlify", "P2 RFI", "engine/provider execution"],
+  "green": false,
+  "live": false,
+  "generationComplete": false,
+  "law": "INJECTED != DONE; notification is not execution authority; G0 verification is separate from C0 tests"
+}

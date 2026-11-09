@@ -1,0 +1,143 @@
+{
+  "workflow": {
+    "title": "Sector 9 v1.0.4 pre-lease health successor",
+    "intent": "Freeze and independently verify the immutable v1.0.4 source, guarded-replace the exact installed v1.0.2 runtime with rollback lineage, then require one fresh AEN plus Agentastic plus runtime health receipt with independent C0 and A0 receipts before any bounded runtime lease becomes READY"
+  },
+  "work_orders": [
+    {
+      "key": "sector9-v104-pre-lease-health-successor",
+      "title": "Verify, guarded-install, independently read back, and gate leases on health",
+      "allocation_mode": "OWNER_ONLY",
+      "receipt_quorum": 2,
+      "waves": [
+        {
+          "ordinal": 1,
+          "title": "C0 immutable source freeze",
+          "lanes": [{"key": "c0-source", "title": "C0 source writer"}],
+          "tasks": [{
+            "key": "sector9-v104-c0-source-freeze",
+            "lane": "c0-source",
+            "title": "Freeze and verify the v1.0.4 pre-lease health successor",
+            "description": "Verify immutable v1.0.3 predecessor bytes, hermetic synthetic live-readback tests, package manifest, corrected scheduler graph, exact installed-v1.0.2 lineage, and fail-closed pre-lease health logic. Do not submit, install, restart, open leases, or invoke a provider from this task.",
+            "preferred_root": "C0",
+            "risk": "LOCAL_HIGH",
+            "receipt_quorum": 2,
+            "depends_on": [],
+            "scopes": [
+              {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.4-pre-lease-health-successor", "mode": "WRITE"},
+              {"resource": "process:sector9-v104-package-tests", "mode": "EXECUTE"},
+              {"resource": "artifact:sector9-v104-source-freeze", "mode": "WRITE"}
+            ]
+          }]
+        },
+        {
+          "ordinal": 2,
+          "title": "A0 independent source and rollback audit",
+          "lanes": [{"key": "a0-source-audit", "title": "A0 independent verifier"}],
+          "tasks": [{
+            "key": "sector9-v104-a0-source-audit",
+            "lane": "a0-source-audit",
+            "title": "Independently verify v1.0.4 and guarded v1.0.2 rollback lineage",
+            "description": "Verify exact package bytes, hermetic tests, AEN and Agentastic fail-closed behavior, installed-v1.0.2 receipt and plist bindings, guarded replacement plan, rollback path, and absence of leases or external effects.",
+            "preferred_root": "A0",
+            "risk": "LOCAL_LOW",
+            "receipt_quorum": 2,
+            "depends_on": ["sector9-v104-c0-source-freeze"],
+            "scopes": [
+              {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.4-pre-lease-health-successor", "mode": "READ"},
+              {"resource": "artifact:sector9-v104-source-freeze", "mode": "READ"},
+              {"resource": "artifact:sector9-v104-a0-source-audit", "mode": "WRITE"}
+            ]
+          }]
+        },
+        {
+          "ordinal": 3,
+          "title": "G0 guarded runtime replacement",
+          "lanes": [{"key": "g0-install", "title": "G0 runtime installer"}],
+          "tasks": [{
+            "key": "sector9-v104-g0-guarded-install",
+            "lane": "g0-install",
+            "title": "Guarded-install v1.0.4 over exact installed v1.0.2",
+            "description": "After independent source verification, require exact v1.0.2 receipt and four plist digest readback, stop only the bound Sector 9 labels, archive exact predecessor bytes, stage and atomically replace, start the four local labels, and publish an install receipt. On ambiguity preserve the predecessor and publish typed recovery. Do not open leases or send provider wakes.",
+            "preferred_root": "G0",
+            "risk": "LOCAL_HIGH",
+            "receipt_quorum": 2,
+            "depends_on": ["sector9-v104-a0-source-audit"],
+            "scopes": [
+              {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.4-pre-lease-health-successor", "mode": "READ"},
+              {"resource": "fs:/Users/edgardelacruz/.agng/s9", "mode": "WRITE"},
+              {"resource": "fs:/Users/edgardelacruz/Library/LaunchAgents/local.agng.sector9.redis.plist", "mode": "WRITE"},
+              {"resource": "fs:/Users/edgardelacruz/Library/LaunchAgents/local.agng.sector9.c0.plist", "mode": "WRITE"},
+              {"resource": "fs:/Users/edgardelacruz/Library/LaunchAgents/local.agng.sector9.a0.plist", "mode": "WRITE"},
+              {"resource": "fs:/Users/edgardelacruz/Library/LaunchAgents/local.agng.sector9.g0.plist", "mode": "WRITE"},
+              {"resource": "process:launchctl-sector9-v104", "mode": "EXECUTE"},
+              {"resource": "service:sector9-local-runtime", "mode": "CONTROL"},
+              {"resource": "artifact:sector9-v104-install-receipt", "mode": "WRITE"}
+            ]
+          }]
+        },
+        {
+          "ordinal": 4,
+          "title": "Independent installed-byte readback",
+          "lanes": [{"key": "c0-install-readback", "title": "C0 install verifier"}, {"key": "a0-install-readback", "title": "A0 install verifier"}],
+          "tasks": [
+            {
+              "key": "sector9-v104-c0-install-readback",
+              "lane": "c0-install-readback",
+              "title": "C0 verify installed bytes and rollback lineage",
+              "description": "Read back exact installed source, manifest, receipt, plists, running labels and rollback archive without opening leases.",
+              "preferred_root": "C0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": ["sector9-v104-g0-guarded-install"],
+              "scopes": [{"resource": "fs:/Users/edgardelacruz/.agng/s9", "mode": "READ"}, {"resource": "service:sector9-local-runtime", "mode": "READ"}, {"resource": "artifact:sector9-v104-c0-install-readback", "mode": "WRITE"}]
+            },
+            {
+              "key": "sector9-v104-a0-install-readback",
+              "lane": "a0-install-readback",
+              "title": "A0 independently verify installed bytes and rollback lineage",
+              "description": "Independently read back exact installed source, manifest, receipt, plists, running labels and rollback archive without opening leases.",
+              "preferred_root": "A0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": ["sector9-v104-g0-guarded-install"],
+              "scopes": [{"resource": "fs:/Users/edgardelacruz/.agng/s9", "mode": "READ"}, {"resource": "service:sector9-local-runtime", "mode": "READ"}, {"resource": "artifact:sector9-v104-a0-install-readback", "mode": "WRITE"}]
+            }
+          ]
+        },
+        {
+          "ordinal": 5,
+          "title": "First pre-lease health closure",
+          "lanes": [{"key": "g0-pre-lease-health", "title": "G0 health compiler"}],
+          "tasks": [{
+            "key": "sector9-v104-g0-pre-lease-health",
+            "lane": "g0-pre-lease-health",
+            "title": "Compile fresh pre-lease health receipt with C0 and A0 receipt dependencies",
+            "description": "Use fresh authenticated AEN status and installed Agentastic discovery to require GREEN ledger/triad, all exact C0/A0/G0 terminals in one live instance, exact running Redis and peers, exact installed bytes and rollback lineage, zero runtime leases, and PEACH fallback. Publish the short-lived receipt; it grants no lease by itself.",
+            "preferred_root": "G0",
+            "risk": "LOCAL_LOW",
+            "receipt_quorum": 2,
+            "depends_on": ["sector9-v104-c0-install-readback", "sector9-v104-a0-install-readback"],
+            "scopes": [
+              {"resource": "service:aen-triad-mcp", "mode": "READ"},
+              {"resource": "service:agentastic-live-instance", "mode": "READ"},
+              {"resource": "service:sector9-local-runtime", "mode": "READ"},
+              {"resource": "fs:/Users/edgardelacruz/.agng/s9", "mode": "READ"},
+              {"resource": "artifact:sector9-v104-pre-lease-health", "mode": "WRITE"}
+            ]
+          }]
+        },
+        {
+          "ordinal": 6,
+          "title": "Bounded leases remain locked behind health",
+          "lanes": [{"key": "c0-lease", "title": "C0 bounded lease"}, {"key": "a0-lease", "title": "A0 bounded lease"}, {"key": "g0-lease", "title": "G0 bounded lease"}],
+          "tasks": [
+            {"key": "sector9-v104-c0-runtime-lease", "lane": "c0-lease", "title": "Install one bounded C0 runtime lease", "description": "Only after the fresh pre-lease health task and its two independent receipts close, bind one exact C0 lease and finite permit set. No external surface effects.", "preferred_root": "C0", "risk": "LOCAL_HIGH", "receipt_quorum": 2, "depends_on": ["sector9-v104-g0-pre-lease-health"], "scopes": [{"resource": "fs:/Users/edgardelacruz/.agng/s9/authority/C0.runtime-lease.v1.json", "mode": "WRITE"}, {"resource": "artifact:sector9-v104-pre-lease-health", "mode": "READ"}]},
+            {"key": "sector9-v104-a0-runtime-lease", "lane": "a0-lease", "title": "Install one bounded A0 runtime lease", "description": "Only after the fresh pre-lease health task and its two independent receipts close, bind one exact A0 lease and finite permit set. No external surface effects.", "preferred_root": "A0", "risk": "LOCAL_HIGH", "receipt_quorum": 2, "depends_on": ["sector9-v104-g0-pre-lease-health"], "scopes": [{"resource": "fs:/Users/edgardelacruz/.agng/s9/authority/A0.runtime-lease.v1.json", "mode": "WRITE"}, {"resource": "artifact:sector9-v104-pre-lease-health", "mode": "READ"}]},
+            {"key": "sector9-v104-g0-runtime-lease", "lane": "g0-lease", "title": "Install one bounded G0 runtime lease", "description": "Only after the fresh pre-lease health task and its two independent receipts close, bind one exact G0 lease and finite permit set. No external surface effects.", "preferred_root": "G0", "risk": "LOCAL_HIGH", "receipt_quorum": 2, "depends_on": ["sector9-v104-g0-pre-lease-health"], "scopes": [{"resource": "fs:/Users/edgardelacruz/.agng/s9/authority/G0.runtime-lease.v1.json", "mode": "WRITE"}, {"resource": "artifact:sector9-v104-pre-lease-health", "mode": "READ"}]}
+          ]
+        }
+      ]
+    }
+  ]
+}

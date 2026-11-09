@@ -1,0 +1,20 @@
+FROZEN PLAY — do not expand.
+
+cd /Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2
+
+node /Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-receipt-body-match-elicitation-v1.0.0/scripts/seat-bind.mjs
+
+node /Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-receipt-body-match-elicitation-v1.0.0/scripts/open-body.mjs WORKFLOWS/agng-sector13-does-not-exist/machine/installation-plan.json
+
+node /Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-receipt-body-match-elicitation-v1.0.0/scripts/look-match.mjs WORKFLOWS/agng-receipt-body-match-elicitation-v1.0.0/examples/claim-parent-absent.json
+
+node /Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-receipt-body-match-elicitation-v1.0.0/scripts/look-match.mjs WORKFLOWS/agng-receipt-body-match-elicitation-v1.0.0/examples/claim-corresponds.json
+
+Expect:
+seat-bind → liveBindLeftUntouched true · wroteGbotar0Bind false · sidecar written or SIDECAR_EXISTS · BODY_MATCH_SOT_PRESENT_LOOK_ONLY · green false
+sidecar only: /Users/edgardelacruz/Desktop/GbotAR0/config/worktree.bind.LOOK-SEAT.v1.json
+open-body → CITE_HASH_NOT_OPEN_BODY
+look-match parent-absent → MISMATCH_PARENT_ABSENT
+look-match corresponds → CORRESPONDS · body_match true · green false · next LOOK_ONLY
+
+Report four stdout blocks and sha 5050e369… unchanged. Then stop.

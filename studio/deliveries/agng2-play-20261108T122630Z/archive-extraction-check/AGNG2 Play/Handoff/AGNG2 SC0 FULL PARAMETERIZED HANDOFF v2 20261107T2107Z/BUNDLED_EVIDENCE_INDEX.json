@@ -1,0 +1,75 @@
+{
+  "schema": "agng2.sc0.bundled-evidence-index.v1",
+  "entries": [
+    {
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark FULL MC0 HANDOFF 20261107T204136Z.md",
+      "bundled_path": "BUNDLED_EVIDENCE/MC0_HANDOFF_AND_SC0_WITHDRAWAL.md",
+      "bytes": 10463,
+      "sha256": "1213274f8dfa09f44af01b74b3e905e5d6f7be2fd4ebc2176b64518cc1d8c4cb",
+      "provenance": "EXACT_BYTES_VERIFIED_NOW; content facts retain their original timestamps and scope"
+    },
+    {
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG2 STUDIO TRANSFER PREPARATION ONLY 20261107T205850Z.json",
+      "bundled_path": "BUNDLED_EVIDENCE/STUDIO_TRANSFER_PREPARATION_ONLY.json",
+      "bytes": 4326044,
+      "sha256": "caea2033c6946898ed4a15fdc1a71286af7055931446c03d8774d800da82375d",
+      "provenance": "EXACT_BYTES_VERIFIED_NOW; content facts retain their original timestamps and scope"
+    },
+    {
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/FINAL_STATUS.md",
+      "bundled_path": "BUNDLED_EVIDENCE/CODEX_OFFLINE_FINAL_STATUS.md",
+      "bytes": 5082,
+      "sha256": "e7b1a1aa6b8e86027fad9ef02c2819d0e68f1586f4a29c1495f0dde367743f25",
+      "provenance": "EXACT_BYTES_VERIFIED_NOW; content facts retain their original timestamps and scope"
+    },
+    {
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/CURRENT_ADMISSION_OBSERVATION.json",
+      "bundled_path": "BUNDLED_EVIDENCE/HISTORICAL_ADMISSION_OBSERVATION.json",
+      "bytes": 3161,
+      "sha256": "1033b567739c65e3d6e5ce9a1186248bc5e2f98cb591c3cd0bd363cf47831348",
+      "provenance": "EXACT_BYTES_VERIFIED_NOW; content facts retain their original timestamps and scope"
+    },
+    {
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/SOURCE_READINESS_OBSERVATION.json",
+      "bundled_path": "BUNDLED_EVIDENCE/HISTORICAL_SOURCE_READINESS.json",
+      "bytes": 2782,
+      "sha256": "9079070a1ef5202fbc35f0b2b220a44802511bfdbe4cf08aa3513dba60a6f57d",
+      "provenance": "EXACT_BYTES_VERIFIED_NOW; content facts retain their original timestamps and scope"
+    },
+    {
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/INDEPENDENT_TECHNICAL_REVIEW.md",
+      "bundled_path": "BUNDLED_EVIDENCE/CODEX_INDEPENDENT_REVIEW.md",
+      "bytes": 6608,
+      "sha256": "d4fe74688647c3ce6749e4e8cba09dd4701e309800ff7cd51f7ab9f6af9b57b1",
+      "provenance": "EXACT_BYTES_VERIFIED_NOW; content facts retain their original timestamps and scope"
+    },
+    {
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark RCA NINE PATHS 20261107/ADMISSION_REQUIREMENTS.md",
+      "bundled_path": "BUNDLED_EVIDENCE/HISTORICAL_ADMISSION_REQUIREMENTS.md",
+      "bytes": 10489,
+      "sha256": "c6c620904ca86254308905b185478ebdb3aa89bcd168bcbc1fe82a7b12186a88",
+      "provenance": "EXACT_BYTES_VERIFIED_NOW; content facts retain their original timestamps and scope"
+    },
+    {
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark RCA NINE PATHS 20261107/RCA_REPORT.md",
+      "bundled_path": "BUNDLED_EVIDENCE/NINE_PATHS_RCA.md",
+      "bytes": 9034,
+      "sha256": "784e4866b4458eecd5ea3c2ef2a3d45d8782f0e6645624edbef0ed73941423b9",
+      "provenance": "EXACT_BYTES_VERIFIED_NOW; content facts retain their original timestamps and scope"
+    },
+    {
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark THREE RCA CYCLES 20261107/SUMMARY.md",
+      "bundled_path": "BUNDLED_EVIDENCE/THREE_CYCLES_SUMMARY.md",
+      "bytes": 2732,
+      "sha256": "f8cdfaf92c8280418cee35a7dee0eed4cc45446d7c7aaa572bcf20ffd7c4951d",
+      "provenance": "EXACT_BYTES_VERIFIED_NOW; content facts retain their original timestamps and scope"
+    },
+    {
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark THREE RCA CYCLES 20261107/LESSONS_LEARNED.md",
+      "bundled_path": "BUNDLED_EVIDENCE/THREE_CYCLES_LESSONS.md",
+      "bytes": 2656,
+      "sha256": "7cf0fd0cf06c33ec4f05e3883189b8e0dd9ce0f5518d546c5f965ec56b4d0c33",
+      "provenance": "EXACT_BYTES_VERIFIED_NOW; content facts retain their original timestamps and scope"
+    }
+  ]
+}

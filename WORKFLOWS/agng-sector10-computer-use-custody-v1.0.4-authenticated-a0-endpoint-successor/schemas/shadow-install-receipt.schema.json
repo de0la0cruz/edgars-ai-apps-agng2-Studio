@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/shadow-install-receipt.v1.json",
+  "title": "Sector 10 durable shadow materialization receipt",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "terminal", "packageManifestSha256", "packageVerificationSha256", "runtimeVersionPath", "runtimeConfigPath", "runtimeConfigSha256", "socketPath", "journalDirectory", "launchAgentLabel", "launchAgentPlistPath", "launchAgentPlistSha256", "nodePath", "nodeVersion", "aenAdmissionSha256", "aenAdmissionAssurance", "aenAdmissionCryptographicallyVerifiedByThisPackage", "executableLeasesIssued", "externalEffectsAuthorized", "installedAtUtc"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR10_SHADOW_INSTALL_RECEIPT"},
+    "terminal": {"const": "SECTOR10_SHADOW_MATERIALIZED_NOT_STARTED"},
+    "packageManifestSha256": {"$ref": "#/$defs/sha256"},
+    "packageVerificationSha256": {"$ref": "#/$defs/sha256"},
+    "runtimeVersionPath": {"$ref": "#/$defs/absolutePath"},
+    "runtimeConfigPath": {"$ref": "#/$defs/absolutePath"},
+    "runtimeConfigSha256": {"$ref": "#/$defs/sha256"},
+    "socketPath": {"type": "string", "pattern": "^/", "maxLength": 103},
+    "journalDirectory": {"$ref": "#/$defs/absolutePath"},
+    "launchAgentLabel": {"const": "local.agng.sector10.custodyd"},
+    "launchAgentPlistPath": {"const": "/Users/edgardelacruz/Library/LaunchAgents/local.agng.sector10.custodyd.plist"},
+    "launchAgentPlistSha256": {"$ref": "#/$defs/sha256"},
+    "nodePath": {"$ref": "#/$defs/absolutePath"},
+    "nodeVersion": {"type": "string", "pattern": "^v[0-9]+\\.[0-9]+\\.[0-9]+"},
+    "aenAdmissionSha256": {"$ref": "#/$defs/sha256"},
+    "aenAdmissionAssurance": {"const": "CLAIMED_AEN_CONTEXT_OWNER_PROMPT_BOUND_NOT_CRYPTOGRAPHICALLY_VERIFIED"},
+    "aenAdmissionCryptographicallyVerifiedByThisPackage": {"const": false},
+    "executableLeasesIssued": {"const": false},
+    "externalEffectsAuthorized": {"const": false},
+    "installedAtUtc": {"type": "string", "format": "date-time"}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "absolutePath": {"type": "string", "pattern": "^/", "maxLength": 4096}
+  }
+}

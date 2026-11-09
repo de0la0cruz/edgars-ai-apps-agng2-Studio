@@ -1,0 +1,75 @@
+{
+  "workflow": {
+    "title": "Parallel triad delivery",
+    "intent": "Run implementation and evidence work concurrently, then converge through explicit dependencies"
+  },
+  "work_orders": [
+    {
+      "key": "implementation",
+      "title": "Implementation order",
+      "allocation_mode": "AUTO_SAFE",
+      "receipt_quorum": 2,
+      "waves": [
+        {
+          "ordinal": 1,
+          "title": "Build",
+          "lanes": [{ "key": "code", "title": "Code" }],
+          "tasks": [
+            {
+              "key": "build-feature",
+              "lane": "code",
+              "title": "Build feature",
+              "description": "Implement and validate the local feature",
+              "preferred_root": null,
+              "risk": "LOCAL_LOW",
+              "depends_on": [],
+              "scopes": [{ "resource": "fs:/absolute/project/src", "mode": "WRITE" }]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "evidence",
+      "title": "Evidence order",
+      "allocation_mode": "AUTO_SAFE",
+      "receipt_quorum": 2,
+      "waves": [
+        {
+          "ordinal": 1,
+          "title": "Independent inspection",
+          "lanes": [{ "key": "audit", "title": "Audit" }],
+          "tasks": [
+            {
+              "key": "inspect-contracts",
+              "lane": "audit",
+              "title": "Inspect contracts",
+              "description": "Publish an independent source and test evidence capsule",
+              "preferred_root": null,
+              "risk": "LOCAL_LOW",
+              "depends_on": [],
+              "scopes": [{ "resource": "fs:/absolute/project/contracts", "mode": "READ" }]
+            }
+          ]
+        },
+        {
+          "ordinal": 2,
+          "title": "Convergence",
+          "lanes": [{ "key": "converge", "title": "Converge" }],
+          "tasks": [
+            {
+              "key": "verify-delivery",
+              "lane": "converge",
+              "title": "Verify delivery",
+              "description": "Verify both the implementation and independent evidence",
+              "preferred_root": null,
+              "risk": "LOCAL_LOW",
+              "depends_on": ["build-feature", "inspect-contracts"],
+              "scopes": [{ "resource": "process:/absolute/project/test-runner", "mode": "EXECUTE" }]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

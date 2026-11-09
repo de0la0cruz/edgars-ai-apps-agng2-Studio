@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.1.0",
+  "profiles": [
+    {
+      "profile_id": "PARABLE_CANDIDATE_SEALED",
+      "claim_class": "MODEL_GENERATION_CANDIDATE",
+      "requires_zero_unknown_effects": true,
+      "requires_zero_unresolved_core": true,
+      "requires_joined_evidence": false,
+      "requirements": [
+        { "id": "declared-input-exact", "artifact_bound": true, "epoch_bound": true, "independent": false, "freshness_seconds": 0 },
+        { "id": "runtime-policy-current", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 300 },
+        { "id": "one-shot-provider-permit-consumed", "artifact_bound": true, "epoch_bound": true, "independent": false, "freshness_seconds": 300 },
+        { "id": "provider-invocation-receipt", "artifact_bound": true, "epoch_bound": true, "independent": false, "freshness_seconds": 300 },
+        { "id": "candidate-content-digest", "artifact_bound": true, "epoch_bound": true, "independent": false, "freshness_seconds": 0 },
+        { "id": "provider-provenance", "artifact_bound": true, "epoch_bound": true, "independent": false, "freshness_seconds": 0 },
+        { "id": "candidate-schema-verification", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 0 }
+      ]
+    },
+    {
+      "profile_id": "ARM_A_APPLICATION_USABLE",
+      "claim_class": "APPLICATION_USABILITY",
+      "requires_zero_unknown_effects": true,
+      "requires_zero_unresolved_core": true,
+      "requires_joined_evidence": true,
+      "requirements": [
+        { "id": "joined-release-digest", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 0 },
+        { "id": "production-digest-readback", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 900 },
+        { "id": "supabase-explicit-grants", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 900 },
+        { "id": "supabase-rls-policies", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 900 },
+        { "id": "publishable-secret-key-separation", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 900 },
+        { "id": "browser-exchange-roundtrip", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 900 },
+        { "id": "candidate-persistence-readback", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 900 },
+        { "id": "accessibility-current", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 3600 },
+        { "id": "runtime-current", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 900 }
+      ]
+    },
+    {
+      "profile_id": "ARM_A_RELEASE_LIVE",
+      "claim_class": "NETLIFY_PRODUCTION_RELEASE",
+      "requires_zero_unknown_effects": true,
+      "requires_zero_unresolved_core": true,
+      "requires_joined_evidence": true,
+      "requirements": [
+        { "id": "immutable-release-candidate", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 0 },
+        { "id": "clean-reproducible-build", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 3600 },
+        { "id": "draft-preview-runtime", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 1800 },
+        { "id": "one-shot-production-permit-consumed", "artifact_bound": true, "epoch_bound": true, "independent": false, "freshness_seconds": 900 },
+        { "id": "netlify-deploy-id-readback", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 900 },
+        { "id": "public-url-release-digest-match", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 900 }
+      ]
+    },
+    {
+      "profile_id": "SUPABASE_CONTROL_EFFECT_CLOSED",
+      "claim_class": "SUPABASE_CONTROL_EFFECT",
+      "requires_zero_unknown_effects": true,
+      "requires_zero_unresolved_core": true,
+      "requires_joined_evidence": true,
+      "requirements": [
+        { "id": "exact-migration-or-config-digest", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 0 },
+        { "id": "isolated-dry-run", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 3600 },
+        { "id": "security-review", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 3600 },
+        { "id": "one-shot-control-permit-consumed", "artifact_bound": true, "epoch_bound": true, "independent": false, "freshness_seconds": 900 },
+        { "id": "provider-apply-receipt", "artifact_bound": true, "epoch_bound": true, "independent": false, "freshness_seconds": 900 },
+        { "id": "schema-policy-grant-readback", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 900 },
+        { "id": "security-advisor-readback", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 900 }
+      ]
+    },
+    {
+      "profile_id": "AEN_COSMOS_EVENT_FINAL",
+      "claim_class": "COSMOS_COMMITTED_EVENT",
+      "requires_zero_unknown_effects": true,
+      "requires_zero_unresolved_core": true,
+      "requires_joined_evidence": true,
+      "requirements": [
+        { "id": "chain-id-rpc-genesis-current", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 300 },
+        { "id": "signer-one-shot-authority", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 300 },
+        { "id": "exact-signed-transaction-bytes", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 0 },
+        { "id": "checktx-receipt", "artifact_bound": true, "epoch_bound": true, "independent": false, "freshness_seconds": 300 },
+        { "id": "block-inclusion-and-execution", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 300 },
+        { "id": "transaction-query-readback", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 300 },
+        { "id": "application-state-readback", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 300 },
+        { "id": "next-header-apphash-binding", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 300 },
+        { "id": "restart-recovery-state", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 1800 },
+        { "id": "product-join-sealed", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 0 },
+        { "id": "one-shot-write-authority-closed", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 300 }
+      ]
+    },
+    {
+      "profile_id": "ARM_B_LOCAL_CAPABILITY",
+      "claim_class": "PERSONAL_AGENT_DESKTOP",
+      "requires_zero_unknown_effects": true,
+      "requires_zero_unresolved_core": true,
+      "requires_joined_evidence": true,
+      "requirements": [
+        { "id": "agentastic-owner-surface", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 900 },
+        { "id": "mcp-triad-discovery", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 900 },
+        { "id": "filesystem-scope-capability", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 900 },
+        { "id": "process-scope-capability", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 900 },
+        { "id": "custody-capacity-and-fence-drill", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 1800 },
+        { "id": "restart-recovery-drill", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 1800 },
+        { "id": "owner-map-current", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 900 }
+      ]
+    },
+    {
+      "profile_id": "LOCAL_ADDENDUM_ACTIVE",
+      "claim_class": "PROTOCOL_SUCCESSOR_ACTIVATION",
+      "requires_zero_unknown_effects": true,
+      "requires_zero_unresolved_core": true,
+      "requires_joined_evidence": true,
+      "requirements": [
+        { "id": "baseline-and-backup-digest", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 0 },
+        { "id": "exact-owner-sealed-candidate", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 0 },
+        { "id": "isolated-migration-dry-run", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 3600 },
+        { "id": "v1-regression-green", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 3600 },
+        { "id": "v11-adversarial-tests-green", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 3600 },
+        { "id": "successor-epoch-current", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 900 },
+        { "id": "c0-a0-g0-reattested", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 900 },
+        { "id": "ledger-and-live-map-readback", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 900 },
+        { "id": "restart-recovery-green", "artifact_bound": true, "epoch_bound": true, "independent": true, "freshness_seconds": 1800 }
+      ]
+    }
+  ]
+}

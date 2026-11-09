@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/active-start-permit.v1.json",
+  "title": "Sector 10 durable post-drain ACTIVE start permit",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "terminal", "activeConfigSha256", "packageManifestSha256", "authorizationRecordSha256", "aenCutoverAdmissionSha256", "aenStartAdmissionSha256", "startAdmissionProofSha256", "materializationReceiptSha256", "predecessorBrokerStatusSha256", "predecessorServiceReadbackSha256", "bootoutReadbackSha256", "drainReadbackSha256", "canonicalPlistReplacementSha256", "externalEffectsAuthorized", "issuedAtUtc"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR10_ACTIVE_START_PERMIT"},
+    "terminal": {"const": "ACTIVE_START_PERMITTED_AFTER_EXACT_SHADOW_DRAIN"},
+    "activeConfigSha256": {"$ref": "#/$defs/sha256"},
+    "packageManifestSha256": {"$ref": "#/$defs/sha256"},
+    "authorizationRecordSha256": {"$ref": "#/$defs/sha256"},
+    "aenCutoverAdmissionSha256": {"$ref": "#/$defs/sha256"},
+    "aenStartAdmissionSha256": {"$ref": "#/$defs/sha256"},
+    "startAdmissionProofSha256": {"$ref": "#/$defs/sha256"},
+    "materializationReceiptSha256": {"$ref": "#/$defs/sha256"},
+    "predecessorBrokerStatusSha256": {"$ref": "#/$defs/sha256"},
+    "predecessorServiceReadbackSha256": {"$ref": "#/$defs/sha256"},
+    "bootoutReadbackSha256": {"$ref": "#/$defs/sha256"},
+    "drainReadbackSha256": {"$ref": "#/$defs/sha256"},
+    "canonicalPlistReplacementSha256": {"$ref": "#/$defs/sha256"},
+    "externalEffectsAuthorized": {"const": false},
+    "issuedAtUtc": {"type": "string", "format": "date-time"}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  }
+}

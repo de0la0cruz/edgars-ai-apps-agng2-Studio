@@ -1,0 +1,23 @@
+{
+  "status": "STATIC_READ_OK",
+  "h0Substep": "H0_STATIC_AUDIT_COMPLETE",
+  "clearedFlags": [
+    "BLOCKED_ATTACHMENT_BYTES_UNREAD"
+  ],
+  "sourcePath": "/Users/edgardelacruz/Downloads/membrane.py",
+  "priorIcloudPath": "/Users/edgardelacruz/Library/Mobile Documents/com~apple~CloudDocs/membrane.py",
+  "copiedTo": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/membrane/attachments/membrane.py",
+  "sha256": "7d92caef2d0a1d98846d0472b5c53f6100ad951d535c6db9d50dad478c93af75",
+  "bytes": 29268,
+  "lines": 767,
+  "imported": false,
+  "executed": false,
+  "note": "Static read only. Do not import or execute membrane.py. Prototype is REFERENCE_ONLY. H0 static substep complete; parent lock still owed; not full H0 PASS.",
+  "blueprintSoT": "docs/operations/blueprints/CERG_RASE_LDLOMLAN_HARNESS_MEMBRANE_INTEGRATION_BLUEPRINT.v2.5.md",
+  "blueprintSha256": "5e36fa47d564829f942d62bc04452f2e068df173d7ecd8636bc043370660acac",
+  "atUtc": "2026-09-25T12:50:00Z",
+  "ownerTurns": [
+    "t2392u",
+    "t2393u"
+  ]
+}

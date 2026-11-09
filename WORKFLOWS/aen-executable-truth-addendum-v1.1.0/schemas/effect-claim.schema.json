@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:aen:schema:effect-claim:1.1.0",
+  "title": "AEN one-shot external effect claim",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "claim_id",
+    "arm_id",
+    "surface",
+    "effect_class",
+    "target_resource",
+    "pen_id",
+    "candidate_digest",
+    "expected_poststate_digest",
+    "resource_epoch",
+    "expected_revision",
+    "idempotency_key",
+    "claim_status",
+    "attempt_state",
+    "one_shot",
+    "owner_authorization_id",
+    "terminal_profile",
+    "quarantine"
+  ],
+  "properties": {
+    "schema_version": { "const": "1.1.0" },
+    "claim_id": { "type": "string", "pattern": "^arm:[A-Z][A-Z0-9_-]*:effect:.+" },
+    "predecessor_claim_id": { "type": ["string", "null"] },
+    "arm_id": { "type": "string", "pattern": "^[A-Z][A-Z0-9_-]{0,15}$" },
+    "surface": { "enum": ["NETLIFY", "SUPABASE_DATA", "SUPABASE_CONTROL", "MODEL_PROVIDER", "AEN_COSMOS", "OTHER"] },
+    "effect_class": { "type": "string", "minLength": 1 },
+    "target_resource": { "type": "string", "pattern": "^(arm:[A-Z][A-Z0-9_-]*:|shared:).+" },
+    "pen_id": { "type": "string", "minLength": 1 },
+    "provider_id": { "type": ["string", "null"], "enum": ["CODEX", "CLAUDE", "GROK", null] },
+    "runtime_policy_id": { "type": ["string", "null"] },
+    "candidate_digest": { "$ref": "#/$defs/sha256" },
+    "expected_poststate_digest": { "$ref": "#/$defs/sha256" },
+    "resource_epoch": { "type": "integer", "minimum": 1 },
+    "expected_revision": { "type": "integer", "minimum": 0 },
+    "idempotency_key": { "type": "string", "minLength": 8, "maxLength": 200 },
+    "claim_status": { "enum": ["DRAFT", "INTENT_RATIFIED", "CANDIDATE_SEALED", "PERMITTED", "ATTEMPTING", "READBACK_PENDING", "CLOSED", "QUARANTINED"] },
+    "attempt_state": { "enum": ["NOT_ATTEMPTED", "ATTEMPTING", "KNOWN_NONCOMMIT", "COMMITTED", "UNKNOWN", "RECONCILING"] },
+    "one_shot": { "const": true },
+    "owner_authorization_id": { "type": "string", "minLength": 1 },
+    "executor_root": { "enum": ["C0", "A0", "G0"] },
+    "independent_verifier_root": { "enum": ["C0", "A0", "G0"] },
+    "terminal_profile": { "type": "string", "minLength": 1 },
+    "quarantine": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["required", "reservation_id"],
+      "properties": {
+        "required": { "type": "boolean" },
+        "reservation_id": { "type": ["string", "null"] }
+      }
+    }
+  },
+  "$defs": {
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "attempt_state": { "enum": ["UNKNOWN", "RECONCILING"] } } },
+      "then": {
+        "properties": {
+          "claim_status": { "const": "QUARANTINED" },
+          "quarantine": {
+            "type": "object",
+            "properties": {
+              "required": { "const": true },
+              "reservation_id": { "type": "string", "minLength": 1 }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "surface": { "const": "MODEL_PROVIDER" } } },
+      "then": {
+        "properties": {
+          "provider_id": { "enum": ["CODEX", "CLAUDE", "GROK"] },
+          "runtime_policy_id": { "type": "string", "minLength": 1 },
+          "effect_class": { "const": "MODEL_GENERATION_CANDIDATE_ONLY" }
+        },
+        "required": ["provider_id", "runtime_policy_id"]
+      }
+    }
+  ]
+}

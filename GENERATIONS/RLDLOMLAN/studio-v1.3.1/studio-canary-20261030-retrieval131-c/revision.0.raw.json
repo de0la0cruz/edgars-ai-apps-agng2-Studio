@@ -1,0 +1,231 @@
+{
+  "cleanup_verified": true,
+  "duration_api_ms": 11684,
+  "elapsed_seconds": 11.854,
+  "error_codes": [],
+  "finish_reason": "stop",
+  "format_repair_performed": false,
+  "formatter_schema_errors": 0,
+  "generation_profile": {
+    "api_provider": "firstParty",
+    "auth_method": "claude.ai",
+    "budget_usd_list": 2,
+    "builtin_plugins": [
+      "cc-plugin-agents-md",
+      "cc-plugin-plugin-authoring"
+    ],
+    "cli": {
+      "bytes": 275988512,
+      "path": "/Users/edgardelacruz/Library/Application Support/agng2 Studio/runtime/npm/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe",
+      "sha256": "6b5ec691195e551b02c41df9f7d723f4ea61eaa03c2df90acefe3736f1aeb620",
+      "version": "2.1.312"
+    },
+    "disable_slash_commands": true,
+    "dynamic_schema_rule": "Exact GeneratedCandidate template plus host quote-ID enum at $defs.GeneratedClaim.properties.evidence_ids.items.enum.",
+    "effort": "high",
+    "environment_controls": {
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "8192",
+      "CLAUDE_CODE_MAX_RETRIES": "0",
+      "DISABLE_AUTOUPDATER": "1"
+    },
+    "environment_keys": [
+      "PATH",
+      "HOME",
+      "USER",
+      "LOGNAME",
+      "SHELL",
+      "TMPDIR",
+      "LANG"
+    ],
+    "generation_schema_template_sha256": "416ece7a89c27f81b4170fb1310c63861add97f8b06231642d8249b3ad037bc7",
+    "input_limit_bytes": 131072,
+    "managed_policy_guard": {
+      "contents_read": false,
+      "paths": [
+        "/Library/Application Support/ClaudeCode/managed-settings.json",
+        "/Library/Application Support/ClaudeCode/managed-settings.d",
+        "/Library/Application Support/ClaudeCode/managed-mcp.json",
+        "/Library/Managed Preferences/edgardelacruz/com.anthropic.claudecode.plist",
+        "/Library/Managed Preferences/com.anthropic.claudecode.plist",
+        "/Users/edgardelacruz/.claude/remote-settings.json"
+      ],
+      "policy_overrides": false,
+      "present": false,
+      "rule": "all-known-pinned-macos-policy-paths-absent-v1"
+    },
+    "max_format_repairs": 1,
+    "max_model_messages": 2,
+    "max_output_tokens": 8192,
+    "max_total_output_tokens": 16384,
+    "max_turns": 2,
+    "mcp_servers": [],
+    "model_id": "claude-opus-5-5",
+    "no_chrome": true,
+    "no_session_persistence": true,
+    "output_format": "stream-json",
+    "output_limit_bytes": 1048576,
+    "permission_mode": "dontAsk",
+    "permission_prompts": "none",
+    "provider": "anthropic_claude_cli",
+    "remote_identity_scope": "Hosted service model identifier, not a pinned weight snapshot.",
+    "reported_cli_turns": [
+      2,
+      3
+    ],
+    "retries": 0,
+    "role": "generation_and_revision",
+    "safe_mode": true,
+    "schema": "cerg-studio-claude-generation-profile-v1",
+    "schema_repair_rule": "One evidenced formatter schema correction; preserve schema-valid text, kind, evidence IDs, claim positions and limitations.",
+    "setting_sources": [],
+    "shared_transport": {
+      "bytes": 26150,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/WORKFLOWS/agng-sector26-cerg-studio-runtime-v1.3.1/src/cerg_studio/claude_review.py",
+      "sha256": "5d4fec4a7849e041e32d1f976fe3d553017512f2c54bec3c6a8725f0d1651f7a"
+    },
+    "subscription_type": "max",
+    "system_prompt_sha256": "12695c162fe5418eaa3327669a8e7db299cf79dfe41e30078c835b60d826440b",
+    "timeout_seconds": 540,
+    "tools": [
+      "StructuredOutput"
+    ],
+    "verbose": true
+  },
+  "invocation": {
+    "bytes": 8906,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-c/revision.0.claude-generation.invocation.json",
+    "sha256": "0fc13ba53b2555d7e5b181cf747a2a1fc0f7ee5863f7d936f5508da6c3ab4f33"
+  },
+  "leader_reaped": true,
+  "model_id": "claude-opus-5-5",
+  "model_messages": 1,
+  "provider": "anthropic_claude_cli",
+  "reported_cli_turns": 2,
+  "same_process_group": true,
+  "schema_identity": {
+    "evidence_ids": [
+      "D1Q001",
+      "D1Q002",
+      "D1Q003",
+      "D1Q004",
+      "D1Q005",
+      "D1Q006",
+      "D1Q007",
+      "D1Q008",
+      "D1Q009",
+      "D1Q010",
+      "D1Q011",
+      "D2Q001",
+      "D2Q002",
+      "D2Q003",
+      "D2Q004",
+      "D2Q005",
+      "D2Q006",
+      "D2Q007",
+      "D2Q008",
+      "D2Q009",
+      "D2Q010",
+      "D2Q011",
+      "D2Q012",
+      "D2Q013",
+      "D2Q014",
+      "D2Q015",
+      "D2Q016",
+      "D2Q017",
+      "D2Q018",
+      "D2Q019",
+      "D2Q020",
+      "D2Q021",
+      "D2Q022",
+      "D2Q023",
+      "D2Q024",
+      "D2Q025",
+      "D2Q026",
+      "D2Q027",
+      "D2Q028",
+      "D2Q029",
+      "D2Q030",
+      "D2Q031",
+      "D2Q032",
+      "D3Q001",
+      "D3Q002",
+      "D3Q003",
+      "D3Q004",
+      "D3Q005",
+      "D3Q006",
+      "D3Q007",
+      "D3Q008",
+      "D3Q009",
+      "D3Q010",
+      "D3Q011",
+      "D4Q001",
+      "D4Q002",
+      "D4Q003",
+      "D4Q004",
+      "D4Q005",
+      "D4Q006",
+      "D4Q007"
+    ],
+    "sha256": "7d3a4d03ea964edef1a6e06d7ccbae22eadb3cd6e4f099f6d3f75a2c759035e9",
+    "template_sha256": "416ece7a89c27f81b4170fb1310c63861add97f8b06231642d8249b3ad037bc7"
+  },
+  "stderr_eof": true,
+  "stdout_eof": true,
+  "text": "{\n  \"alternative\": {\n    \"evidence_ids\": [\n      \"D2Q006\",\n      \"D2Q030\",\n      \"D2Q021\"\n    ],\n    \"kind\": \"INFERENCE\",\n    \"text\": \"Within D2, the time-rupture disagreement could be read as a deliberate feature of the method rather than a gap waiting to be fixed. D2 says no disagreement is harmonized and no voice is subordinated. On that reading, the unresolved aporia is preserved on purpose, not left over from incomplete analysis.\"\n  },\n  \"claims\": [\n    {\n      \"evidence_ids\": [\n        \"D2Q003\",\n        \"D2Q001\"\n      ],\n      \"kind\": \"PARAPHRASE\",\n      \"text\": \"D2 says that, within the frozen source boundary, topologicratics names change in the structure of possible relations, stable states and future paths, rather than movement inside a fixed topology. It separately says SOURCE_EXPLICIT means source-backed inside the frozen run boundary, not universally true.\"\n    },\n    {\n      \"evidence_ids\": [\n        \"D3Q010\",\n        \"D3Q004\"\n      ],\n      \"kind\": \"PARAPHRASE\",\n      \"text\": \"D3 says its three branches are an editorial regrouping of the source diagram's four panels. It also says the diagram reports no engine, audit or publication status.\"\n    }\n  ],\n  \"counterpressure\": {\n    \"evidence_ids\": [\n      \"D1Q011\",\n      \"D1Q007\"\n    ],\n    \"kind\": \"INFERENCE\",\n    \"text\": \"D1 limits how far its diagram can be trusted as verification. It says historical source checks reported within A3 were not repeated by this task. It also describes Panel B's explanatory arrows as new interpretations, not inherited relations. So D1's diagram does not independently confirm its upstream claims.\"\n  },\n  \"limitations\": [\n    \"D4's text comes from OCR, which can lose detail, and the PNG's visual meaning (arrows, layout) was not extracted, so its diagram relations cannot be checked from these passages.\",\n    \"D3's SVG visual meaning was not extracted, so arrow directions and node placement are not checked here.\",\n    \"D2's extraction is incomplete: many SPARK card headers appear without their claim bodies, so the content of SPARK-02 through SPARK-10 and VOID-P1 is unknown.\",\n    \"The selected passages do not identify D2's 'source' clauses that say time need not rupture and that time is also ruptured, and do not say whether D2's 'frozen run boundary' and 'frozen source boundary' are the same.\",\n    \"The selected text does not establish whether D3 and D4 are the same rendered diagram, or how either relates to D1's diagram. Shared wording alone does not show a relationship.\"\n  ],\n  \"summary\": {\n    \"evidence_ids\": [\n      \"D1Q006\",\n      \"D2Q003\",\n      \"D2Q021\",\n      \"D3Q001\",\n      \"D3Q004\",\n      \"D4Q004\"\n    ],\n    \"kind\": \"INFERENCE\",\n    \"text\": \"Read separately, each source reports something different. D1, a README, calls its diagram a generated semantic reconstruction and disclaims any mathematical topology. D2 says that, within the frozen source boundary, topologicratics names change in the structure of possible relations; it also says the question of time rupture remains unresolved. D3, an SVG, calls itself a new editorial reading map in which Tree(3) is an edition title. D4, a PNG, contains OCR-recognized text stating that the source graph is cyclic and that Tree(3) is the edition title.\"\n  }\n}\n",
+  "token_usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 49167,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 49167,
+    "cache_read_input_tokens": 1671,
+    "fallback_credit": null,
+    "inference_geo": "global",
+    "input_tokens": 2,
+    "iterations": [],
+    "output_tokens": 1466,
+    "output_tokens_details": {
+      "thinking_tokens": 264
+    },
+    "server_tool_use": {
+      "web_fetch_requests": 0,
+      "web_search_requests": 0
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  },
+  "total_cost_usd_list": 0.42299820000000005,
+  "transport_artifacts": [
+    {
+      "bytes": 114939,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-c/revision.0.claude-generation.request.json",
+      "sha256": "8e74839ac1276321ee51c4e0eb19e5d167c627c09782d191255bf088ba06b022"
+    },
+    {
+      "bytes": 8906,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-c/revision.0.claude-generation.invocation.json",
+      "sha256": "0fc13ba53b2555d7e5b181cf747a2a1fc0f7ee5863f7d936f5508da6c3ab4f33"
+    },
+    {
+      "bytes": 411,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-c/revision.0.claude-generation.transport.json",
+      "sha256": "dcd3aab8785bf54a362b96ebf62d7dd52dfbcdc365e3d88c1b5a0969e87bb41f"
+    },
+    {
+      "bytes": 17786,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-c/revision.0.claude-generation.stdout.jsonl",
+      "sha256": "df858a4f9d2bf86a27131ea10a379f333835c42e5e84a93f9767c583f874984b"
+    },
+    {
+      "bytes": 336,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-c/revision.0.claude-generation.stderr.raw",
+      "sha256": "993096d26345f24e2b52e7760e0c83294e1ce77634ed725b6940461c69def1ee"
+    },
+    {
+      "bytes": 72,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-c/revision.0.claude-generation.started.json",
+      "sha256": "0dc72a5b6542665b023ed4a4e2be2e14ca800596c51c227e8294016fea9d86b2"
+    }
+  ]
+}

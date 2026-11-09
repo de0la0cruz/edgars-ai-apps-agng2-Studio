@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.1",
+  "documentClass": "C0_OWNER_MOBILE_ROOT_STAGE_PLAN",
+  "decision": "YES",
+  "expectedManifestSha256": "REPLACE_WITH_SHA256_OF_MANIFEST_SHA256",
+  "worktreeAbsPath": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2",
+  "gatewayAccountName": "_agngmobile",
+  "c0AccountName": "edgardelacruz",
+  "expectedNodeSha256": "REPLACE_WITH_SHA256_OF_ROOT_SEALED_RUNTIME_NODE",
+  "expectedNodeVersion": "REPLACE_WITH_NODE_VERSION_SUCH_AS_v22.13.0",
+  "expectedArchitecture": "arm64",
+  "tailscaleIpv4": "REPLACE_WITH_CONFIRMED_MAC_TAILSCALE_IPV4",
+  "iphoneTailscaleIpv4": "REPLACE_WITH_CONFIRMED_IPHONE_TAILSCALE_IPV4",
+  "expectedTailnetName": "REPLACE_WITH_CONFIRMED_TAILNET_NAME",
+  "tailscaleSshInterceptionDisabled": true,
+  "sshHostKeySha256": "REPLACE_WITH_PINNED_MAC_HOST_KEY_SHA256",
+  "bridgePublicKeySha256": "REPLACE_WITH_SHA256_OF_EXACT_PUBLIC_KEY_FILE_BYTES",
+  "externalEffectsAuthorized": false,
+  "authorizedAtUtc": "REPLACE_WITH_FRESH_OWNER_UTC"
+}

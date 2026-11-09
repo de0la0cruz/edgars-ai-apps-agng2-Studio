@@ -1,0 +1,61 @@
+{
+  "protocol": "AEN-CRITICAL-MAP/1.0.0",
+  "package_status": "CALIBRATION_CANDIDATE_NOT_ACTIVE",
+  "primary_objective": "JOINED_PRODUCT_GREEN",
+  "root_id": "C0",
+  "endpoint_subject": "agentastic://example-instance/example-terminal/C0",
+  "bridge_state": "AVAILABLE",
+  "canonical_database_path_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "protocol_epoch_id": "epoch-example",
+  "protocol_epoch_fence": 1,
+  "ledger_head": {
+    "seq": 100,
+    "hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+  },
+  "ledger_valid": true,
+  "triad_state": "GREEN",
+  "local_triad_readback": {
+    "owner_report_consumed": true,
+    "ceremonies_replayed": false,
+    "canonical_snapshot_digest": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+  },
+  "pair_states": [
+    { "pair": "A0-C0", "state": "SEALED", "handshake_fence": 1001 },
+    { "pair": "A0-G0", "state": "SEALED", "handshake_fence": 1002 },
+    { "pair": "C0-G0", "state": "SEALED", "handshake_fence": 1003 }
+  ],
+  "triad_readiness": [
+    { "gate": "TRIAD_W8_VALIDATOR_INDEPENDENCE", "state": "GREEN" }
+  ],
+  "path1_chain_state": {
+    "gate": "CHAIN_W8_VALIDATOR_DOMAIN_INDEPENDENCE",
+    "state": "DESKTOP_READBACK_REQUIRED"
+  },
+  "host_pointer_state": {
+    "reported_target": "v4",
+    "ratified_candidate": "v5",
+    "launcher_consumes_pointer": "DESKTOP_READBACK_REQUIRED"
+  },
+  "c0_peach_path_state": {
+    "reported_state": "DORMANT_NONCURRENT_EPOCH",
+    "required_for_current_pair_transport": "DESKTOP_READBACK_REQUIRED"
+  },
+  "surface_gate_bundles": {
+    "AEN_COSMOS": { "state": "PREFLIGHTING", "E3_evidence": "CHAIN_W8_VALIDATOR_DOMAIN_INDEPENDENCE" },
+    "SUPABASE": { "state": "PREFLIGHTING", "E3_evidence": "EXECUTOR_VERIFIER_SEPARATION" },
+    "NETLIFY": { "state": "PREFLIGHTING", "E3_evidence": "DEPLOY_VERIFIER_SEPARATION" },
+    "OTHER_MODEL_PROVIDER": { "state": "PREFLIGHTING", "E3_evidence": "GENERATOR_ADMISSION_VERIFIER_SEPARATION" }
+  },
+  "release_contract_digest": null,
+  "joined_product_state": "PREFLIGHTING",
+  "next_admissible_edges": ["P0_PATH1_DOMAIN_EVIDENCE", "A0_ARM_A_READ_ONLY_AUDIT", "H1_POINTER_CONSUMPTION_CLASSIFIED"],
+  "blocked_edges": [
+    { "edge": "P5_SUCCESSOR_CHAIN_START", "reason": "COSMOS_CHAIN_ADMISSION_GREEN not established" }
+  ],
+  "unknown_effects": [],
+  "external_effects_authorized": false,
+  "canonical_changes_authorized": false,
+  "semantic_outcome_established": false,
+  "custody_transferred": false,
+  "result_terminal": "CRITICAL_MAP_CALIBRATED"
+}

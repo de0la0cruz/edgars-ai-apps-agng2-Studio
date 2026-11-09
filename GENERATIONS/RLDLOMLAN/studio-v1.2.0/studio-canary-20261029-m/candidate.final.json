@@ -1,0 +1,132 @@
+{
+  "allowed_span_ids": [
+    "S060b3d8d53321e035ecf7609",
+    "S7754286a90559c966f71d51d",
+    "Se2fe6a5786329e6c7e94e8e8",
+    "Sac93dc51cd1bb52604a3378e"
+  ],
+  "candidate": {
+    "alternative": {
+      "evidence": [
+        {
+          "quote": "note: parser≠document; precision≠proximity; unmarked≠unordered; the disclaimer is part of the finding",
+          "quote_id": "D1Q001",
+          "span_id": "S060b3d8d53321e035ecf7609"
+        }
+      ],
+      "kind": "INFERENCE",
+      "span_ids": [
+        "S060b3d8d53321e035ecf7609"
+      ],
+      "text": "D1’s parser theory might still align with writer intent if the parser’s assumptions mirror the document’s implicit structure, though this remains unaddressed in the provided evidence."
+    },
+    "claims": [
+      {
+        "evidence": [
+          {
+            "quote": "note: parser≠document; precision≠proximity; unmarked≠unordered; the disclaimer is part of the finding",
+            "quote_id": "D1Q001",
+            "span_id": "S060b3d8d53321e035ecf7609"
+          },
+          {
+            "quote": "Every tree the parser builds is a tree it was built to find. Root, heading, list, fence: four names for four decisions taken before the file was opened, and none of them were made by the writer.\n\nEND RASe Aphorisms — Cycle4 — 9/9",
+            "quote_id": "D1Q010",
+            "span_id": "S7754286a90559c966f71d51d"
+          }
+        ],
+        "kind": "PARAPHRASE",
+        "span_ids": [
+          "S060b3d8d53321e035ecf7609",
+          "S7754286a90559c966f71d51d"
+        ],
+        "text": "D1 asserts that parsers impose structural theories on documents, with census counts reflecting parser assumptions rather than the writer’s intent (D1Q001, D1Q010)."
+      },
+      {
+        "evidence": [
+          {
+            "quote": "1. Fusion orders retrieval. Four surfaces converging is four instruments, not four witnesses — and the word for instruments that share their input is one instrument with four dials.\n\n2. Four surfaces were fused because four were available.",
+            "quote_id": "D2Q002",
+            "span_id": "Se2fe6a5786329e6c7e94e8e8"
+          },
+          {
+            "quote": "That partition is the whole difference between a corpus and its commentary, and it is maintained by directory discipline rather than by anything in the prose.\n\n9. First place is computed over a fixed pool.",
+            "quote_id": "D2Q009",
+            "span_id": "Sac93dc51cd1bb52604a3378e"
+          }
+        ],
+        "kind": "PARAPHRASE",
+        "span_ids": [
+          "Se2fe6a5786329e6c7e94e8e8",
+          "Sac93dc51cd1bb52604a3378e"
+        ],
+        "text": "D2 argues fusion of four surfaces does not equate to four independent witnesses, as instruments share inputs and ranks reflect pool composition rather than objective validity (D2Q002, D2Q009)."
+      }
+    ],
+    "counterpressure": {
+      "evidence": [
+        {
+          "quote": "note: parser≠document; precision≠proximity; unmarked≠unordered; the disclaimer is part of the finding",
+          "quote_id": "D1Q001",
+          "span_id": "S060b3d8d53321e035ecf7609"
+        }
+      ],
+      "kind": "PARAPHRASE",
+      "span_ids": [
+        "S060b3d8d53321e035ecf7609"
+      ],
+      "text": "D1 explicitly notes that the disclaimer is part of the finding, acknowledging that structural inferences are bounded by the instrument’s design limitations (D1Q001)."
+    },
+    "limitations": [
+      "How exact byte ranges (D1Q009) interact with semantic ambiguity in citations remains unresolved.",
+      "The distinction between seed inputs and final outcomes in D2’s framework depends on directory discipline rather than prose content (D2Q008), but this boundary’s enforceability is unspecified.",
+      "D2’s claim that ranks reflect pools rather than external truth (D2Q009) leaves unanswered how corpus-wide patterns emerge when pools are fixed."
+    ],
+    "summary": {
+      "evidence": [
+        {
+          "quote": "note: parser≠document; precision≠proximity; unmarked≠unordered; the disclaimer is part of the finding",
+          "quote_id": "D1Q001",
+          "span_id": "S060b3d8d53321e035ecf7609"
+        },
+        {
+          "quote": "Every tree the parser builds is a tree it was built to find. Root, heading, list, fence: four names for four decisions taken before the file was opened, and none of them were made by the writer.\n\nEND RASe Aphorisms — Cycle4 — 9/9",
+          "quote_id": "D1Q010",
+          "span_id": "S7754286a90559c966f71d51d"
+        },
+        {
+          "quote": "1. Fusion orders retrieval. Four surfaces converging is four instruments, not four witnesses — and the word for instruments that share their input is one instrument with four dials.\n\n2. Four surfaces were fused because four were available.",
+          "quote_id": "D2Q002",
+          "span_id": "Se2fe6a5786329e6c7e94e8e8"
+        },
+        {
+          "quote": "That partition is the whole difference between a corpus and its commentary, and it is maintained by directory discipline rather than by anything in the prose.\n\n9. First place is computed over a fixed pool.",
+          "quote_id": "D2Q009",
+          "span_id": "Sac93dc51cd1bb52604a3378e"
+        }
+      ],
+      "kind": "PARAPHRASE",
+      "span_ids": [
+        "S060b3d8d53321e035ecf7609",
+        "S7754286a90559c966f71d51d",
+        "Se2fe6a5786329e6c7e94e8e8",
+        "Sac93dc51cd1bb52604a3378e"
+      ],
+      "text": "D1 establishes that parser-generated structure reflects pre-decided analytical choices distinct from the document itself (D1Q001, D1Q010). D2 critiques fusion methods, emphasizing that four-surface convergence represents instrument availability and ranks depend on fixed pools rather than external truth (D2Q002, D2Q009)."
+    }
+  },
+  "canonical_derivation": false,
+  "provider": "local_mlx",
+  "raw_generation": {
+    "bytes": 16531,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-m/revision.0.raw.json",
+    "sha256": "875ab28eec0015e4820aecb28c6a0eee3a40cfd7374f83f5678e5f6920d52897"
+  },
+  "run_id": "studio-canary-20261029-m",
+  "schema": "cerg-studio-candidate-v1",
+  "selection": {
+    "bytes": 9185,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-m/selection.json",
+    "sha256": "004d23b28691721c4e0282465c525240b9ceddba7e34ae8a493ceda48a617499"
+  },
+  "status": "PROPOSED_NOT_CANONICAL_NOT_APPROVED"
+}

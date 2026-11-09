@@ -1,0 +1,18 @@
+{
+  "cleanup_verified": true,
+  "elapsed_seconds": 18.325,
+  "error_types": [],
+  "exit_code": 0,
+  "failure": null,
+  "input_bytes_expected": 87980,
+  "input_bytes_sent": 87980,
+  "leader_reaped": true,
+  "observed_descendants": [],
+  "outer_pgid": 43078,
+  "remaining_descendants": [],
+  "same_process_group": true,
+  "stderr_bytes": 336,
+  "stderr_eof": true,
+  "stdout_bytes": 20455,
+  "stdout_eof": true
+}

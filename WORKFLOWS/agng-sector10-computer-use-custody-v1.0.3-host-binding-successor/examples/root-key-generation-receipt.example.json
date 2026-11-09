@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR10_ROOT_KEY_GENERATION_RECEIPT",
+  "terminal": "ROOT_KEY_AND_SELF_ATTESTATION_WRITTEN_PRIVATE_LOCAL_ONLY",
+  "rootId": "C0",
+  "endpointId": "agentastic://98C04EC8-C271-4A5E-8179-FCA33F789026/1BAB5740-A4A2-41E8-B91D-2C60BADD55CC/C0",
+  "keyId": "example-c0-key-not-active",
+  "epochId": "epoch_local_20260813_9cb592af",
+  "candidateConfigSha256": "0000000000000000000000000000000000000000000000000000000000000001",
+  "publicKeySpkiSha256": "0000000000000000000000000000000000000000000000000000000000000002",
+  "privateKeyFileSha256": "0000000000000000000000000000000000000000000000000000000000000003",
+  "attestationSha256": "0000000000000000000000000000000000000000000000000000000000000004",
+  "privateKeyPath": "/Users/edgardelacruz/.agng-sector10/keys/c0/private.example-not-authority.pem",
+  "publicKeyPath": "/Users/edgardelacruz/.agng-sector10/keys/c0/public.example-not-authority.pem",
+  "attestationPath": "/Users/edgardelacruz/.agng-sector10/keys/c0/attestation.example-not-authority.json",
+  "privateKeyValueDisclosed": false,
+  "externalEffectsAuthorized": false
+}

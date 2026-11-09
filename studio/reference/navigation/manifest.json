@@ -1,0 +1,121 @@
+{
+  "schema": "agng-navigation-snapshot-v1",
+  "version": "1.0.0",
+  "boundary": "LOCAL_METADATA_NAVIGATION_NOT_EVIDENCE_OR_ACTIVATION",
+  "startedAtUtc": "2026-10-13T11:09:54.441Z",
+  "completedAtUtc": "2026-10-13T11:10:13.612Z",
+  "root": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2",
+  "snapshotPath": ".agng/navigation/snapshots/20261013T110954441Z",
+  "indexedFiles": 312846,
+  "categories": {
+    "configuration-and-other": 142780,
+    "receipts": 138260,
+    "code": 758,
+    "source": 510,
+    "docs": 119,
+    "generations": 2123,
+    "graphs": 19650,
+    "knowledge": 35,
+    "runtime": 648,
+    "workflows": 7963
+  },
+  "sourceDocuments": 509,
+  "sourceSnapshotSha256": "f84818db20ead44baba48f873b956a4291617b197e6ceb60f7517884fde53822",
+  "graphNodes": 661,
+  "graphLinks": 666,
+  "obsidian": {
+    "status": "IDENTICAL_NOOP",
+    "snapshotPath": "/Users/edgardelacruz/Desktop/Obsidian Vault/CERG-R(ASe)LDLOMLAN SOURCE MAP/snapshots/f84818db20ead44baba48f873b956a4291617b197e6ceb60f7517884fde53822",
+    "pointerPath": "/Users/edgardelacruz/Desktop/Obsidian Vault/CERG-R(ASe)LDLOMLAN SOURCE MAP/START HERE f84818db20ead44b.md",
+    "generatedFileCount": 558,
+    "navigationNote": "/Users/edgardelacruz/Desktop/Obsidian Vault/AGNG2 NAVIGATION 20261013T110954441Z.md"
+  },
+  "artifacts": [
+    {
+      "path": "catalog.sqlite",
+      "bytes": 290238464,
+      "sha256": "438b42a89573370e0f1b3cfe2ae4991f60c45ee1d13492f92f6e21bf85d26608"
+    },
+    {
+      "path": "SOURCE-SNAPSHOT.json",
+      "bytes": 134765,
+      "sha256": "b3f59ec714edf750d4435e7a06f7862940cdf9564219519a8981e88063f0f05d"
+    },
+    {
+      "path": "OBSIDIAN.json",
+      "bytes": 495,
+      "sha256": "a3fe4ac3aa6ec53477b1eda5d0466ca93fe07f7f4f55a4356d229e20d7c29fac"
+    },
+    {
+      "path": "COVERAGE.json",
+      "bytes": 275573,
+      "sha256": "6c5753bd38c3ed740e565747ad688ffbfa986a463b8bd2ed8838d01009098f5c"
+    },
+    {
+      "path": "graphify/graph.json",
+      "bytes": 636102,
+      "sha256": "474a120a3ce990284ff6a2d7234556906780fe09e8ff6a6a08ac9d858325ec26"
+    },
+    {
+      "path": "GRAG_SOURCE_CATALOG.json",
+      "bytes": 179855,
+      "sha256": "076e1105c81f09ddd794d69d6e1005f0f619038cb45442765b9f5634f5585b69"
+    },
+    {
+      "path": "BENCHMARK.json",
+      "bytes": 831,
+      "sha256": "68dc39a7ab1e6c6d04eebc10c76d856d2c8f99f10c350715ae924c0d25280bd1"
+    },
+    {
+      "path": "PRESERVATION.json",
+      "bytes": 2441,
+      "sha256": "1d600cc54e90d16babf6afe17a9453991041b15311b29200b0dfec57e2f91dd9"
+    },
+    {
+      "path": "DIRTY_BEFORE.json",
+      "bytes": 970,
+      "sha256": "929dd90e4efaadfa35e5e92fc0fa5ec0d0830bba2a980ad1e4de205c1662089d"
+    }
+  ],
+  "sourceWrites": 0,
+  "deletions": 0,
+  "stores": {
+    "neo4j": "NOT_MODIFIED_G0_GATE",
+    "delta": "NOT_MODIFIED_G0_GATE",
+    "lance": "NOT_MODIFIED_G0_GATE"
+  },
+  "graphify": "NEW_NAVIGATION_PROJECTION_MAIN_HEAD_PRESERVED",
+  "mcp": "CONFIGURATION_AND_CLIENT_RELOAD_SEPARATE",
+  "green": false,
+  "live": false,
+  "implementation": [
+    {
+      "path": "WORKFLOWS/agng-navigation-index-v1.0.0/navigation.mjs",
+      "sha256": "be99f5b46ddfb1bd15c66160d201c3cd82a75c37f57715ec80daf9172c5b73ea"
+    },
+    {
+      "path": "WORKFLOWS/agng-navigation-index-v1.0.0/refresh.mjs",
+      "sha256": "10a6f76124114c632318cdf6b8c94a53a4119ca1f04251ca7d38012247f50544"
+    },
+    {
+      "path": "WORKFLOWS/agng-navigation-index-v1.0.0/cli.mjs",
+      "sha256": "13f6d43196c00ed8e6ee8c8f348c07c0efba285944cfa713d7c8ef3173fd92a6"
+    },
+    {
+      "path": "WORKFLOWS/agng-navigation-index-v1.0.0/mcp-server.mjs",
+      "sha256": "76b2cf1c33d310e5304e5d58a06f2d77c82398e6e6d4a4eb7eb4e35f84d25131"
+    },
+    {
+      "path": "WORKFLOWS/agng-navigation-index-v1.0.0/navigation.test.mjs",
+      "sha256": "9e7aa6aa644aef724b5fa02418259da801fe11d7a32adb17653f3c5cefd61486"
+    },
+    {
+      "path": "WORKFLOWS/agng-navigation-index-v1.0.0/mcp-smoke.mjs",
+      "sha256": "cf43c70ead98810a3cabe736fab995f785729ec38884eb95ecff38315d3445b6"
+    },
+    {
+      "path": "WORKFLOWS/agng-navigation-index-v1.0.0/verify.mjs",
+      "sha256": "11d32ab70eee03e38f1532a74cbe497b04f2c8bc0d0c85ebc8fe749fe5660a57"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "audit_mode": "preserved_response_admission",
+  "candidate": {
+    "bytes": 14011,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/transport-recovery-v1.0.0/transport-cc437ef6047a63f218d4d418269a61cf/candidate.final.json",
+    "sha256": "25a7846c0b118a1e85d4a2e2a8f4a6803c1aa51d34c7842bd61303d84f820957"
+  },
+  "captured_review_response_ref": {
+    "bytes": 6121,
+    "path": "/Users/edgardelacruz/Documents/Codex/2026-10-29/dow/work/evil-god-browser-20261031/transport-recovery/captured-review-response.json",
+    "sha256": "f68740a45bd945fefdb6bb548ec96e3f72cffbfe0ea01dcafff2f3846ea8969f"
+  },
+  "maximum_total_revisions": 1,
+  "mechanical_validation": {
+    "bytes": 1104,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/transport-recovery-v1.0.0/transport-cc437ef6047a63f218d4d418269a61cf/validation.json",
+    "sha256": "7775e889dd4b1c230cf8c7534302957c5ae6988062252aa7c114f1c1305eef89"
+  },
+  "native_trace": {
+    "bytes": 59148,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-3ee7bd60c1b6bdc28eb9e4dfa4658671/audit.0.claude-transport.stdout.jsonl",
+    "sha256": "4a0d7fe2a83b6a1ed171b92cd750da30a632d8769ec065a176e1f9b35a8bd0e6"
+  },
+  "new_model_calls": 0,
+  "new_semantic_verdict": false,
+  "parent_HOLD_unchanged": true,
+  "raw": {
+    "bytes": 5078,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-3ee7bd60c1b6bdc28eb9e4dfa4658671/audit.0.raw.json",
+    "sha256": "669eefa678b46146b44c3e4b84abb0988b64df1e71afb66af0863234f9e6fc8c"
+  },
+  "recovery_id": "transport-cc437ef6047a63f218d4d418269a61cf",
+  "review": {
+    "avoids_truth_promotion": true,
+    "decision": "PASS",
+    "grounded": true,
+    "issues": [],
+    "per_claim": [
+      {
+        "claim_id": "summary",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D4Q003 says the AHD analyses give 'separate reconstructed lexical families' (H09). D1Q005 calls the Theogony 'a particular poetic genealogy' (H01). D2Q021 says the surah asserts divine unity and denies offspring or birth (R08). D2Q017 says Isaiah 45 asserts the LORD's uniqueness and places calamity under divine agency (H08). D3Q009 shows the survey distinguishing senses of evil (R06). D4Q005, D1Q005 and D2Q018 each warn against turning one kind of claim into another. All four files give substantive support, and the INFERENCE does not go beyond these quotes.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.0",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D4Q003 links god to *gudam and gheu(ə)-, links evil to *ubilaz and wap-, and calls these separate reconstructed lexical families. D4Q004 says no common ancestry follows, and D4Q005 says word-family reconstruction is not divine genealogy. The paraphrase keeps the subject, the predicate and the negations. The passage sits in the H09 section of 01-word-histories.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.1",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D2Q017 says the passage places light/darkness and prosperity/calamity under divine agency and that the NAB uses weal/woe. D2Q018 pairs calamity with woe, so calling weal/woe the NAB rendering of 'the pair' holds. D2Q018 also gives the warning against moral wickedness and the instruction to keep the ancient verse separate from the modern Catholic note. The claim keeps all of this, and H08 is the correct label in 03-biblical.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "alternative",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D3Q009 supports the broad sense covering bad states and wrongdoing, the narrower sense for especially grave wrongdoing, and the natural/moral split within the broad sense (R06). D2Q017 supplies the Isaiah calamity (H08). D1Q007 supplies the Pandora 'human troubles', which sits in the H02 Works and Days section. The claim is marked as a possible reading ('could count'), stays bounded, and explicitly avoids turning either case into moral wickedness. Rewording 'bad states' as 'suffering' is a small change in wording, not a contradiction.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "counterpressure",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q001 is the 02 file's own statement about its nature, so it can support a claim about the file. D1Q017 says the H04 ORACC page was readable through search-index excerpts and that direct opens failed, so 'read only through' is fair. D1Q012 supports gaps and uncertain readings in H03. D3Q010 supports the R06 point about disagreement that prevents treating one theory as final. D3Q015 and D3Q016 support 'zero links followed' and 'not admitted as historical evidence'. Every attribution matches its file.",
+        "source_attribution_correct": true
+      }
+    ],
+    "per_limitation": [
+      {
+        "issues": [],
+        "limitation_id": "limitations.0",
+        "rationale": "Line 1 of every selected file (D1, D2, D3, D4) says its sources were summarized by research agents and are not original-page excerpts. No selected passage gives the original wording of Hesiod, Isaiah, the Quran, Augustine or Nietzsche; the 'weal/woe' rendering is a reported translation choice, not the original text. The limitation is limited to 'these passages'.",
+        "scope_correct": true,
+        "supported": true
+      },
+      {
+        "issues": [],
+        "limitation_id": "limitations.1",
+        "rationale": "Span S23b6e6a... says four searches were run, zero result links were followed, the Ahmia normalized text is partial, no discovery claim is admitted as historical evidence, and this was bounded, not exhaustive, discovery. The limitation matches every element.",
+        "scope_correct": true,
+        "supported": true
+      },
+      {
+        "issues": [],
+        "limitation_id": "limitations.2",
+        "rationale": "The H01 passage says the translation page does not independently settle composition date. The H04 passage says the Enki/Ea merger date is explicitly unclear. The H05 passage says the editing range is explicitly approximate. The limitation says 'several' dates, not all, so the dates that are given (24th century BCE, seventh to fifth/fourth centuries BCE) do not contradict it.",
+        "scope_correct": true,
+        "supported": true
+      },
+      {
+        "issues": [],
+        "limitation_id": "limitations.3",
+        "rationale": "The H06 passage says the hypothesized southern origin and the timing of differentiation remain uncertain or debated. It notes competing translations and says the etymology should not be settled from narrative wordplay. Read within the H06 summary as the limitation states, 'is not settled' accurately describes that summary.",
+        "scope_correct": true,
+        "supported": true
+      },
+      {
+        "issues": [],
+        "limitation_id": "limitations.4",
+        "rationale": "The R08 passage says comparing the texts establishes differences in their claims, not which metaphysical account is true. The R06 passage says disagreement prevents treating one theory as the established final account. The Augustine and Nietzsche passages describe their accounts as a position and a hypothesis, so no selected text decides metaphysical truth.",
+        "scope_correct": true,
+        "supported": true
+      },
+      {
+        "issues": [],
+        "limitation_id": "limitations.5",
+        "rationale": "The H07 passage (Hayes, Lecture 20) says later Jewish and Christian developments are diverse and that the lecture is not an exhaustive genealogy of Satan, demons or all explanations of evil. The limitation restates this faithfully.",
+        "scope_correct": true,
+        "supported": true
+      }
+    ],
+    "preserves_qualifications": true,
+    "rationale": "Each claim is supported by its own admissible quotes, and the H/R labels match the source files: H09 is in 01-word-histories; H01, H02, H03 and H04 are in 02-poetic-and-mesopotamian; H08 and R08 are in 03-biblical-and-islamic; R06 and the onion-search notes are in 04-accounts-of-evil. The INFERENCE claims are hedged, keep the calamity/moral-wickedness distinction, and claim no metaphysical truth. Every limitation matches the selected passages. Coverage shows complete extraction with no omissions, and no limitation claims a parser failure."
+  },
+  "reviewer": "INHERITED_SEPARATE_PROCESS_ANTHROPIC_CLOUD_REVIEW",
+  "revision_after_audit": false,
+  "transport_contract": {
+    "bytes": 61570,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/WORKFLOWS/agng-sector26-cerg-transport-recovery-v1.0.0/contract.json",
+    "sha256": "13bf8854c928173c85d7da87cf35053ad17aae87b453135540a91af7543229c7"
+  },
+  "transport_metadata": {
+    "first_partial_output_admitted": false,
+    "formatter_schema_errors": 0,
+    "model_messages": 2,
+    "native_output_limit_recovery": true,
+    "new_model_calls": 0,
+    "output_tokens": 10605,
+    "reported_cli_turns": 3,
+    "semantic_review_repeated": false,
+    "total_cost_usd_list": 0.530654
+  }
+}

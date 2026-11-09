@@ -1,0 +1,12 @@
+agng2 Studio — packaging plan
+Owner requested after completing the 1,000-essay edition, 2026-10-28.
+
+Produce a compressed essentials working-tree snapshot for an Apple Silicon Mac Studio. The Studio has not been accessed or measured. This is package creation and a setup handoff, not remote installation or activation.
+
+Carry application and package source, dependency locks, migrations, mock fixtures, tests, configuration examples, documentation, workflow source/contracts including located sectors, thin harness source, compact Graphify navigation evidence, and the completed essay edition. Include separately labeled reference source for the external GbotAR0 MCP bridge and sector definitions. Preserve exact code and contract bytes; do not rewrite pinned manifests to disguise relocation.
+
+Exclude live credentials, private keys, populated environment files, authentication caches, provider caches, node_modules, compiled build outputs, Python environments, model weights, running database/queue/signing/custody state, full Git history, large raw graphs, and the private full corpus. Keep a bounded exclusion inventory and explain which functionality needs these restored or re-established on Studio.
+
+The mock owner web application is the initial playable route. S13/S26 real generation remains separately governed by fresh host-specific bindings, source revisions, same-run lens evidence, resources and admission. Preserve historical STOP and source-only states as historical evidence; never turn copying into admission.
+
+Future coordination: native macOS SSH carried over Tailscale, distinct machine identities and credentials, loopback-bound application endpoints, no public bridge, no shared live SQLite/Redis database through iCloud. Use a single custody authority and versioned message/receipt transfer. Prepare templates and acceptance steps; establish and test bilateral links only once both machines are reachable and configured.

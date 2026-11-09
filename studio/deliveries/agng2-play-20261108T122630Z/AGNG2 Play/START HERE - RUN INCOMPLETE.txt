@@ -1,0 +1,23 @@
+AGNG2 Play - saved application and handoff
+
+THE ONE-MILLION-ESSAY RUN IS NOT COMPLETE.
+The verified November 7 SC0 handoff records 0 accepted genuine essays for that run.
+The included historical TreeInfinity export contains 1,000 direct drafts; they are
+not counted as accepted outputs of the million-essay run.
+
+Double-click AGNG Play.app to open the existing Studio installation on this Mac.
+Open AGNG Play.command is an alternative. The app uses the installed Studio at:
+/Users/edgardelacruz/Desktop/agng2/agng2 Studio
+This is an installed-app launcher, not a portable self-contained engine.
+See README.md for the original launcher instructions. Its installed runtime and
+services must be available. Starting a research run is a separate browser action.
+
+Handoff/ preserves the verified current SC0 handoff and its exact evidence.
+Generations/ preserves the historical 1,000-draft edition with its provenance.
+Evidence/Save state.json records what was and was not verified in this save.
+SHA256SUMS.txt and PACKAGE_MANIFEST.json bind all packaged bytes.
+
+Production still needs the current Mini source/application transfer, full source
+preparation and the authentic Studio generation controls described in the handoff.
+No paid generation or million-essay completion is claimed by this export.
+iCloud local placement and actual upload completion are checked separately.

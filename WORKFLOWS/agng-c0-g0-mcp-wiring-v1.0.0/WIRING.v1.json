@@ -1,0 +1,52 @@
+{
+  "schema": "agng.c0-g0-mcp-wiring.v1",
+  "version": "1.0.0",
+  "terminal": "WIRED_NOT_GREEN",
+  "productGreen": false,
+  "live": false,
+  "path1": "HOLD",
+  "agng3zGenerated": false,
+  "purpose": "Minimal lawful C0↔G0 MCP path so C0 can work when Gate4 blocks Face tty-inject. Not a triad GREEN claim. Not AGNG3z GENERATED.",
+  "notRelayLookSocket": true,
+  "roots": ["C0", "A0", "G0"],
+  "refuseMiniLabelsAsAenRoot": ["M-A0", "M-C0", "M-G0"],
+  "servers": {
+    "gbotar0-bridge": {
+      "transport": "stdio",
+      "commandEndsWith": "/GbotAR0/lib/wf/.venv/bin/python",
+      "args": ["-m", "bridge.stdio"],
+      "envKeysOnly": ["GBOTAR0_HOME", "PYTHONPATH"],
+      "secret": false,
+      "notAenRoot": true
+    },
+    "aen-triad": {
+      "role": "peer-ledger",
+      "c0Launcher": "WORKFLOWS/aen-triad-mcp-workflow/bin/aen-triad-codex-launch.mjs",
+      "sharedCodexMustOmitAenRootId": true,
+      "reason": "Shared Codex config is read by C0, C1, and C2. Hardcoding AEN_ROOT_ID=C0 would give children C0 identity."
+    }
+  },
+  "tools": {
+    "gate4HoldAllowed": [
+      "bridge_status",
+      "ping_from_cursor",
+      "read_from_cursor",
+      "read_cursor_ping",
+      "aen_status"
+    ],
+    "gate4HoldForbidden": [
+      "ping_grok",
+      "lane_send",
+      "lane_wave",
+      "triad_fire"
+    ],
+    "g0ToC0FileChannel": ["ping_cursor"],
+    "facePaste": ["ping_grok"]
+  },
+  "worktreeConfigs": [".mcp.json", ".cursor/mcp.json"],
+  "reload": {
+    "C0": "Restart the Codex session on the C0 pane, or /mcp, so gbotar0-bridge and aen-triad reload. Do not Face-inject.",
+    "A0": "Reload project MCP in the A0 Claude session so .mcp.json gbotar0-bridge is connected. Do not Face-inject.",
+    "G0": "Grok Bot user-bridge is the HTTP hop. Confirm with bridge_status. gbotar0 ping-cursor is the file-channel check. Do not paste the auth header."
+  }
+}

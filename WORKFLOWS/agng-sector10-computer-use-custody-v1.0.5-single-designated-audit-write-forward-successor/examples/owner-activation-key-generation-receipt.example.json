@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR10_OWNER_ACTIVATION_KEY_GENERATION_RECEIPT",
+  "terminal": "PROCEDURAL_OWNER_ACTIVATION_KEY_WRITTEN_PRIVATE_LOCAL_ONLY",
+  "keyId": "example-owner-key-not-registered",
+  "candidateConfigSha256": "0000000000000000000000000000000000000000000000000000000000000003",
+  "publicKeySpkiSha256": "0000000000000000000000000000000000000000000000000000000000000001",
+  "privateKeyFileSha256": "0000000000000000000000000000000000000000000000000000000000000002",
+  "privateKeyPath": "/Users/edgardelacruz/.agng-sector10/keys/owner/private.example-not-authority.pem",
+  "publicKeyPath": "/Users/edgardelacruz/.agng-sector10/keys/owner/public.example-not-authority.pem",
+  "canonicalAenOwnerKeyEstablished": false,
+  "privateKeyValueDisclosed": false,
+  "externalEffectsAuthorized": false
+}

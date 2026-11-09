@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "agng-aen-runtime-profile-v0",
+  "selector": "AGNG_AEN_PROFILE",
+  "architectureBuildMarker": true,
+  "defaultProfile": "disabled",
+  "allowedProfiles": ["disabled", "local_devnet"],
+  "localDevnetActivation": {
+    "state": "BLOCKED_A1",
+    "testAttestationSha256": null,
+    "nodeBinarySha256": null,
+    "instanceGenesisSha256": null
+  },
+  "implementationStage": "A1_POLICY_PIN_PARTIAL",
+  "effectiveCapabilities": {
+    "node": false,
+    "rpc": false,
+    "wallet": false,
+    "externalWallet": false,
+    "signing": false,
+    "nativePos": false,
+    "stakingActions": false,
+    "stakingUi": false,
+    "governanceActions": false,
+    "governanceUi": false,
+    "tokenFactory": false,
+    "onChainArt": false,
+    "dex": false,
+    "artifactExchange": false,
+    "exactOutputSwap": false,
+    "nativeEvmRepresentation": false,
+    "stark": false
+  },
+  "externalAuthoritiesEnabled": {
+    "publicRpc": false,
+    "publicTestnet": false,
+    "mainnet": false,
+    "realValue": false,
+    "bridge": false,
+    "custody": false,
+    "hostedWallet": false,
+    "sale": false,
+    "airdrop": false,
+    "externalLiquidity": false,
+    "cloudLoopbackProxy": false
+  },
+  "runtimeRootPolicy": {
+    "requiredAtA2": true,
+    "absolutePathRequired": true,
+    "ownerOnlyPermissionsRequired": true,
+    "outsideRepositoryRequired": true,
+    "outsideSyncedRootsRequired": true
+  }
+}

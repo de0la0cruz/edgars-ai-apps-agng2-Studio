@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "agng://schemas/M07ReleaseReachabilityReceipt.schema.v1.json",
+  "title": "M07ReleaseReachabilityReceipt",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "terminal",
+    "run_id",
+    "source_snapshot_sha256",
+    "root_ids",
+    "reachable_ids",
+    "releasable_ids",
+    "retained_ids",
+    "missing_ids",
+    "receipt_sha256"
+  ],
+  "properties": {
+    "terminal": {
+      "enum": ["M07_RELEASE_REACHABILITY_COMPLETE", "M07_REACHABILITY_INSUFFICIENT"]
+    },
+    "run_id": {"type": "string", "minLength": 1, "maxLength": 160},
+    "source_snapshot_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "root_ids": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+    "reachable_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+    "releasable_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+    "retained_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+    "missing_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+    "receipt_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  }
+}

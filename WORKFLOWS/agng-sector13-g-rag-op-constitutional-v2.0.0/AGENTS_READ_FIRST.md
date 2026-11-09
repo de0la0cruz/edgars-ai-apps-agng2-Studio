@@ -1,0 +1,30 @@
+# Sector 13 constitutional instructions
+
+Read this file, the root project instructions, `config/policy.v2.0.json`, and
+`machine/authority-matrix.json` before touching this package.
+
+1. This package completely supersedes the unaccepted Sector 13 v1 candidate.
+   Do not activate, merge, or import v1 runtime code.
+2. Preserve all live Sector 12, Sector 12A, Sector 12.5, AEN, Agentastic,
+   custody, and WRITE_FORWARD contracts unless this package explicitly adds a
+   narrower rule.
+3. All eight entries in `config/constitutional-stack.v2.0.json` are
+   mandatory. There is no degraded mode and no adapter bypass.
+4. Only `MINI/G0`, through `gragctl`, may commit durable Neo4j, Delta, or
+   LanceDB state.
+5. LlamaIndex LLM path extraction and arbitrary text-to-Cypher are disabled.
+6. Ollama must remain on loopback. No cloud model is a transparent fallback.
+7. Spark runs as a bounded discrete batch, never as an unbounded background
+   loop.
+8. Neo4j stores admitted graph state, not source canon and not epistemic truth.
+9. LanceDB is disposable and rebuildable. Delta is a processing ledger, not a
+   second source filesystem.
+10. Never mutate source, registry, completed-wave, previous-candidate, or canon
+    bytes.
+11. Never publish private corpus text, embeddings, or candidate prose to the
+    public AEN chain.
+12. On missing paths, credentials, model digests, component locks, live AEN
+    epoch/fence, or root acceptance, stop and report the exact missing gate.
+
+Package success is not live success. Only the host-bound activation procedure
+may emit `LIVE_SECTOR13_G_RAG_OP_CONSTITUTIONAL_CORE`.

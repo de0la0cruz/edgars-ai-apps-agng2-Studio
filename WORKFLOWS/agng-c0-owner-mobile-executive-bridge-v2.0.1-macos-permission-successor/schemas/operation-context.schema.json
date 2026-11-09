@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aen.local/schemas/c0-operation-context-v2.0.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "rootId", "endpointSubject", "observedAtUtc", "epochId", "fence", "aenStatusSha256", "authorityEvidenceState", "taskId", "acceptedCustody", "authorizedOperations"],
+  "properties": {
+    "schemaVersion": { "const": "2.0" },
+    "documentClass": { "const": "AEN_C0_OPERATION_CONTEXT" },
+    "rootId": { "const": "C0" },
+    "endpointSubject": { "const": "agentastic://98C04EC8-C271-4A5E-8179-FCA33F789026/1BAB5740-A4A2-41E8-B91D-2C60BADD55CC/C0" },
+    "observedAtUtc": { "type": "string", "format": "date-time" },
+    "epochId": { "const": "epoch_local_20260813_9cb592af" },
+    "fence": { "const": 1 },
+    "aenStatusSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "authorityEvidenceState": { "const": "CLAIMED_NOT_ESTABLISHED_REQUIRES_AEN_MCP_READBACK" },
+    "taskId": { "type": "string", "minLength": 3 },
+    "acceptedCustody": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["tokenId", "taskId", "holderRoot", "resource", "mode", "epochId", "fence", "state", "expiresAtUtc"],
+        "properties": {
+          "tokenId": { "type": "string", "pattern": "^ct_[0-9a-f]{32}$" },
+          "taskId": { "type": "string", "minLength": 3 },
+          "holderRoot": { "const": "C0" },
+          "resource": { "type": "string", "minLength": 3 },
+          "mode": { "enum": ["WRITE", "EXECUTE", "CONTROL"] },
+          "epochId": { "const": "epoch_local_20260813_9cb592af" },
+          "fence": { "type": "integer", "minimum": 1 },
+          "state": { "const": "ACCEPTED" },
+          "expiresAtUtc": { "type": "string", "format": "date-time" }
+        }
+      }
+    },
+    "authorizedOperations": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "enum": ["OPEN_MOBILE_REQUEST", "ADMIT_MOBILE_RESPONSE", "WRITE_BRIDGE_STATE", "PUSH_NOTIFICATION", "WRITE_INBOX:A0", "WRITE_INBOX:G0", "WRITE_INBOX:A1"] }
+    },
+    "notes": { "type": "string" }
+  }
+}

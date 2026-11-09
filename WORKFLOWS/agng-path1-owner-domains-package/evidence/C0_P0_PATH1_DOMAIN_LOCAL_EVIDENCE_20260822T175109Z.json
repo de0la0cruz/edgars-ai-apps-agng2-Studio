@@ -1,0 +1,106 @@
+{
+  "documentClass": "C0_P0_PATH1_DOMAIN_LOCAL_EVIDENCE",
+  "schemaVersion": "1.0.0",
+  "issuedAt": "2026-08-22T17:51:09Z",
+  "authorRoot": "C0",
+  "terminalId": "AEE67133-F446-4FEC-9FC6-FF4292DD6C26",
+  "workspace": "8355550C-58A3-48C4-8A7B-78AD0D350644",
+  "ledger": "~/.aen-mesh/state/aen-continuity.sqlite3",
+  "ledgerSnapshot": {
+    "headSeq": 4277,
+    "triadState": "GREEN",
+    "path1On": true,
+    "externalEffectCount": 0,
+    "path1ChainStarted": false
+  },
+  "mapNode": "P0_PATH1_DOMAIN_EVIDENCE",
+  "priorWrite": {
+    "path": "WORKFLOWS/agng-path1-owner-domains-package/evidence/C0_P0_PATH1_DOMAIN_READBACK_20260822T174538Z.json",
+    "sha256": "3634a12e59247801de6c50dd5bc840869eb8c87c7ec19eff0b9db9a842241aa2"
+  },
+  "purpose": "Extend P0 with local workspace evidence for Domains 2-4. These records are source-backed local readback only; they do not establish live provider control, an Owner contact, validator admission, or chain-start authorization.",
+  "sourceRecords": [
+    {
+      "path": "WORKFLOWS/agng-path1-owner-domains-package/evidence/domain2_spec.md",
+      "role": "local domain specification"
+    },
+    {
+      "path": "WORKFLOWS/agng-path1-owner-domains-package/evidence/domain3_spec.md",
+      "role": "local domain specification"
+    },
+    {
+      "path": "WORKFLOWS/agng-path1-owner-domains-package/evidence/domain4_spec.md",
+      "role": "local domain specification"
+    },
+    {
+      "path": "WORKFLOWS/agng-path1-owner-domains-package/evidence/01_C0_PATH1_DOMAIN_INFRASTRUCTURE_PROGRESS_20260813.md",
+      "role": "historical local infrastructure progress record"
+    },
+    {
+      "path": "WORKFLOWS/agng-path1-owner-domains-package/evidence/OWNER_DOMAIN_PLAN_SELECTION_RECONCILIATION_20260813.md",
+      "role": "historical local Owner topology reconciliation"
+    }
+  ],
+  "domains": {
+    "DOMAIN_2_VULTR_ATLANTA": {
+      "requestedHost": "66.42.90.166",
+      "localRecordFacts": [
+        "The local specification identifies Vultr Atlanta and Ubuntu 24.04 at 66.42.90.166.",
+        "The local progress record describes host hardening without a chain runtime.",
+        "The local specification says the Vultr-only administrator credential, distinct confirmation contact, and future successor validator identity remain pending.",
+        "No validator key is recorded as existing in the local specification."
+      ],
+      "liveProviderReadback": "NOT_PERFORMED_BY_C0",
+      "unresolved": [
+        "provider account/control-plane ownership and current instance state",
+        "dedicated administrator-key possession and test receipt",
+        "distinct Owner-verifiable confirmation contact",
+        "current cost and availability"
+      ]
+    },
+    "DOMAIN_3_LINODE_CHICAGO": {
+      "requestedInstanceId": "102742618",
+      "localRecordFacts": [
+        "The local specification identifies Akamai Linode Chicago instance 102742618 and Ubuntu 24.04.",
+        "The local progress record describes host hardening without a chain runtime.",
+        "The local specification says a distinct confirmation contact and future successor validator identity remain pending.",
+        "No validator key is recorded as existing in the local specification."
+      ],
+      "liveProviderReadback": "NOT_PERFORMED_BY_C0",
+      "unresolved": [
+        "provider account/control-plane ownership and current instance state",
+        "distinct Owner-verifiable confirmation contact",
+        "current cost and availability"
+      ]
+    },
+    "DOMAIN_4_HETZNER": {
+      "requestedHost": null,
+      "localRecordFacts": [
+        "The local specification records no Hetzner host, project, or server.",
+        "The local progress record records Owner MFA enabled and no project or server created.",
+        "No purchase, plan selection, region selection, price confirmation, administrator credential, contact, or validator identity is recorded."
+      ],
+      "liveProviderReadback": "NOT_PERFORMED_BY_C0",
+      "unresolved": [
+        "exact plan, region, displayed recurring price, IPv4 charge, and terms",
+        "Owner action-time purchase confirmation",
+        "dedicated Hetzner-only administrator credential",
+        "distinct Owner-verifiable confirmation contact",
+        "future successor validator identity"
+      ],
+      "prohibitedActionObserved": "No Hetzner purchase or provisioning performed."
+    }
+  },
+  "stamp": {
+    "requiredForThisLocalLeg": false,
+    "requestFiled": false,
+    "reason": "This artifact is a local evidence extension; no provider-side stamp target or Owner contact was supplied."
+  },
+  "p0Classification": "P0_LOCAL_EVIDENCE_EXTENDED_NONTERMINAL",
+  "p0TerminalEstablished": false,
+  "p1RosterSealed": false,
+  "chainStartPermit": "NOT_REQUESTED",
+  "broadcast": false,
+  "secretsIncluded": false,
+  "nextWrite": "Continue only with independently sourced provider/control-plane readback or an Owner-authorized stamp request; keep P1 roster sealing and all chain effects gated."
+}

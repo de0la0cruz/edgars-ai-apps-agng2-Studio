@@ -1,0 +1,16 @@
+{
+  "schema": "cerg.perimeter.phase-proof.v1",
+  "phase": "P2",
+  "status": "OFFLINE_CONTRACT_PASS",
+  "recordedAt": "2026-09-17T22:30:27Z",
+  "command": "node --test --test-concurrency=1 tests/contracts.test.mjs tests/refs-policy.test.mjs",
+  "exitCode": 0,
+  "tests": 39,
+  "pass": 39,
+  "fail": 0,
+  "stdout": "✔ strict parser accepts standard JSON and canonicalizes (0.831167ms)\n✔ strict reject duplicate (0.143ms)\n✔ strict reject decoded duplicate (0.055792ms)\n✔ strict reject prototype (0.047167ms)\n✔ strict reject constructor (0.046792ms)\n✔ strict reject infinity (0.048166ms)\n✔ strict reject trailing (0.0395ms)\n✔ strict reject trailing comma (0.041583ms)\n✔ strict reject leading zero (0.049208ms)\n✔ strict reject surrogate (0.113291ms)\n✔ strict reject escape (0.06275ms)\n✔ strict reject BOM (0.066083ms)\n✔ strict reject control (0.060334ms)\n✔ fatal UTF8 and byte/depth caps (9.397709ms)\n✔ JCS known numeric vector and recursive UTF16 order (0.8185ms)\n✔ canonical rejects non-JSON values and never invokes getters (0.24525ms)\n✔ schema dialect fails on unsupported keywords and formats (0.133667ms)\n✔ schema rejects extras and validates enum/union/integer/UTC (0.933583ms)\n✔ all five typed offline envelopes pass (0.882291ms)\n✔ semantic/shape reject digest (0.1695ms)\n✔ semantic/shape reject actor class (0.188375ms)\n✔ semantic/shape reject source write (0.125917ms)\n✔ semantic/shape reject registry write (0.176625ms)\n✔ semantic/shape reject green claim (0.126042ms)\n✔ semantic/shape reject G0 write (0.119916ms)\n✔ semantic/shape reject external bit (0.1205ms)\n✔ semantic/shape reject impersonation (0.104667ms)\n✔ semantic/shape reject private data (0.093375ms)\n✔ semantic/shape reject expired (0.39675ms)\n✔ semantic/shape reject no expiry (0.147875ms)\n✔ semantic/shape reject future issued (0.118458ms)\n✔ semantic/shape reject operation (0.08625ms)\n✔ semantic/shape reject unknown field (0.082ms)\n✔ semantic/shape reject path escape (0.101709ms)\n✔ semantic/shape reject source ref (0.137875ms)\n✔ safe reference byte/digest checks and bounded file reads (2.769833ms)\n✔ unsafe path encodings refused (0.1055ms)\n✔ offline binding is deny-only (0.637208ms)\n✔ unknown and stale telemetry are not zero budget (0.15775ms)\nℹ tests 39\nℹ suites 0\nℹ pass 39\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 114.395792\n",
+  "scope": "Strict contracts and deny-only offline policy; not provider wire adapters or activation.",
+  "green": false,
+  "live": false,
+  "next": "P3_FIXTURE_ADAPTERS"
+}

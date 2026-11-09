@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "agng-aen-economic-parameters-v0",
+  "fixtureId": "AGNG_TEST_ECONOMY_V0",
+  "environmentLabel": "DEVNET / NO EXTERNAL VALUE INTENDED",
+  "productionParametersApproved": false,
+  "productionParameters": null,
+  "nativeBaseDenom": "aagng",
+  "supplyTransition": "S_next=S_current+issuance-base_fee_burn-slashing_burn-explicit_burn",
+  "discretionaryPostGenesisMint": false,
+  "externalBridge": false,
+  "baseFee": {
+    "requiredPositiveForIncludedUserTransactions": true,
+    "burnBasisPointsRequired": 10000,
+    "implementationVerified": false,
+    "preInclusionRejectionPaysOrBurns": false
+  },
+  "issuance": {
+    "enabled": false,
+    "annualCapBasisPoints": null,
+    "perEpochCapBaseUnits": null,
+    "adminBypassMint": false
+  },
+  "productionAllocation": {
+    "totalSupplyBaseUnits": null,
+    "founderBasisPoints": null,
+    "validatorBootstrapBasisPoints": null,
+    "vestingDecision": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "@agng/db",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./schema": "./src/schema.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run tests",
+    "migrate": "node --import tsx src/migrate.ts",
+    "seed": "node --import tsx src/seed.ts",
+    "create-user": "node --import tsx src/create-user.ts",
+    "terminology:install": "node --import tsx src/install-terminology.ts"
+  },
+  "dependencies": {
+    "@agng/regex-ontology": "workspace:*",
+    "@agng/shared": "workspace:*",
+    "better-auth": "1.6.23",
+    "drizzle-orm": "0.45.2",
+    "postgres": "3.4.9"
+  }
+}

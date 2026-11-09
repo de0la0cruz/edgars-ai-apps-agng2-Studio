@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aen.local/schemas/c0-owner-mobile-request-commit-v1.1.json",
+  "title": "Committed request digest receipt",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "requestId", "requestSha256", "committedAtUtc"],
+  "properties": {
+    "schemaVersion": { "const": "1.1" },
+    "documentClass": { "const": "C0_OWNER_MOBILE_REQUEST_COMMIT" },
+    "requestId": { "type": "string", "pattern": "^C0-[0-9]{8}T[0-9]{6}Z-[0-9a-f]{32}$" },
+    "requestSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "committedAtUtc": { "type": "string", "format": "date-time" }
+  }
+}

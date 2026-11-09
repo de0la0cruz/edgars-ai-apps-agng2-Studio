@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/atomic-handoff.v1.json",
+  "title": "Executable Sector 10 WRITE_FORWARD ATOMIC_HANDOFF payload",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["predecessorLeaseId", "successorAcceptanceId", "successorClaimSha256", "successorAuthorizationEnvelopeSha256", "predecessorCheckpointSha256", "predecessorReadbackId", "predecessorReadbackReceiptSha256"],
+  "properties": {
+    "predecessorLeaseId": {"type": "string", "pattern": "^lease_[0-9a-f]{32}$"},
+    "successorAcceptanceId": {"type": "string", "pattern": "^handoff_[0-9a-f]{32}$"},
+    "successorClaimSha256": {"$ref": "#/$defs/sha256"},
+    "successorAuthorizationEnvelopeSha256": {"$ref": "#/$defs/sha256"},
+    "predecessorCheckpointSha256": {"$ref": "#/$defs/sha256"},
+    "predecessorReadbackId": {"type": "string", "pattern": "^readback_[0-9a-f]{32}$"},
+    "predecessorReadbackReceiptSha256": {"$ref": "#/$defs/sha256"}
+  },
+  "$defs": {"sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

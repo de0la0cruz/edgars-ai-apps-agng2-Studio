@@ -1,0 +1,14 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/shared" },
+    { "path": "packages/regex-ontology" },
+    { "path": "packages/document-processing" },
+    { "path": "packages/retrieval" },
+    { "path": "packages/db" },
+    { "path": "packages/dropbox" },
+    { "path": "packages/ai" },
+    { "path": "apps/worker" },
+    { "path": "apps/web" }
+  ]
+}

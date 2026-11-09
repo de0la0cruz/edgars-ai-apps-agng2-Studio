@@ -1,0 +1,20 @@
+{
+  "attempt": 0,
+  "elapsed_seconds": 12.829,
+  "exit_code": 0,
+  "host_measurement": {
+    "boot_sha256": "2749a7a7428972742826d4a87f316ce9938eec428b08a7aff4938616c217b4d0",
+    "disk_free_bytes": 1789913178112,
+    "free_inactive_speculative_bytes": 54820519936,
+    "measured_at": "2026-10-30T03:29:32.782001+00:00",
+    "physical_memory_bytes": 103079215104,
+    "required_available_memory_bytes": 34359738368,
+    "resource_basis": "Local 32B generation; selected-evidence review uses the authorized Claude cloud account",
+    "source": "sysctl+vm_stat+disk_usage"
+  },
+  "pid": 52552,
+  "process_group": 52552,
+  "process_group_observed_gone": true,
+  "stage": "lenses",
+  "timeout": false
+}

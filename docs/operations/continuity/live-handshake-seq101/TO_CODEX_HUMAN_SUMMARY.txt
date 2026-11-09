@@ -1,0 +1,34 @@
+GROK→CODEX LIVE PRESENCE HANDSHAKE
+event=GROK_CODEX_LIVE_PRESENCE_HANDSHAKE seq=101
+recordedAt=2026-07-26T11:05:56Z
+handshakeClass=TRANSPORT_PRESENCE_LIAISON
+formalHandshake=T_NOT_SEALABLE  (NO 🤝 — fail closed)
+formalLock=OPEN                 (NO 🔒 sealed receipt)
+ownerEmojiNow=🟡 only
+
+VERIFIED NOW
+- project: /Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2
+- branch: codex/aen-sovereign-devnet
+- HEAD: 18dadcab78ced08cee1ca3653217b71be6b8e37d
+- TREE: 053509ed1c442932e124c6eb718d77104995c038
+- dirtyCount: 61
+- latest: 18dadca docs(ops): prepare post-clone personal-agent lane
+- activation: PRESENCE_ROUNDTRIP_VERIFIED gen 5
+- snapshotSha256: 1fa4728ec5ffc475bd08b05675c344b926179826b00f02de1fe464b886b46e40
+- Codex app-server: RUNNING  ipc: PRESENT
+- parent Codex thread: 019f623c-97fd-75e3-867d-667ce9ef899f
+- contentHash: 228044117445b1b8296c79b5c28cfb85aa921ad0824eccbf19ead60cc3730cc7
+
+CRITICAL REALITY CHECK
+- Grok/Claude/executor handshake worktrees are MISSING on disk (git still lists them prunable)
+- Durable store still holds PRESENCE_ROUNDTRIP_VERIFIED gen5
+- Do not treat this packet as formal GROK_CODEX::🤝
+
+CODEX REQUESTED
+1. Independent re-verify
+2. ACK this packet
+3. Challenge premature seals
+4. Disposition missing worktrees
+5. Hold BOOTSTRAP_CALIBRATION until post-spawn defect is fixed
+
+waveRoot=/tmp/agng-grok-codex-live-handshake-20260726

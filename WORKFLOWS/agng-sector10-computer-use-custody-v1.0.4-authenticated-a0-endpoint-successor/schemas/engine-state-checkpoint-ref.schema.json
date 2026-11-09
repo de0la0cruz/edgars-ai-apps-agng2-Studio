@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/engine-state-checkpoint-ref.v1.json",
+  "title": "Sector 10 content-addressed engine-state checkpoint reference",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["documentClass", "stateSha256", "fileName", "byteLength"],
+  "properties": {
+    "documentClass": {"const": "SECTOR10_ENGINE_STATE_CHECKPOINT_REF"},
+    "stateSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "fileName": {"type": "string", "pattern": "^[0-9a-f]{64}\\.state\\.json$"},
+    "byteLength": {"type": "integer", "minimum": 2, "maximum": 16777216}
+  },
+  "description": "fileName must equal stateSha256 + '.state.json'; runtime also verifies canonical bytes, private regular-file metadata, exact length and digest."
+}

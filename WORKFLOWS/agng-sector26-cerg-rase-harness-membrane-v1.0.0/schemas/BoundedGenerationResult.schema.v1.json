@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "agng://schemas/BoundedGenerationResult.schema.v1.json",
+  "title": "BoundedGenerationResult",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "terminal",
+    "run_id",
+    "resource_admission_sha256",
+    "profile_sha256",
+    "candidate_sha256",
+    "stage",
+    "insufficiency_reason",
+    "provider_calls",
+    "provider_spend_usd",
+    "durable_registration_performed"
+  ],
+  "properties": {
+    "terminal": {"enum": ["EXACT_RESULT", "INSUFFICIENT_EVIDENCE"]},
+    "run_id": {"type": "string", "minLength": 1},
+    "resource_admission_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "profile_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "candidate_sha256": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"},
+    "stage": {
+      "oneOf": [
+        {"type": "null"},
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["terminal", "path", "sha256", "bytes", "replayed"],
+          "properties": {
+            "terminal": {"const": "EXACT_RESULT"},
+            "path": {"type": "string", "minLength": 1},
+            "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+            "bytes": {"type": "integer", "minimum": 0},
+            "replayed": {"type": "boolean"}
+          }
+        }
+      ]
+    },
+    "insufficiency_reason": {"type": ["string", "null"]},
+    "provider_calls": {"const": 0},
+    "provider_spend_usd": {"const": 0.0},
+    "durable_registration_performed": {"const": false}
+  }
+}

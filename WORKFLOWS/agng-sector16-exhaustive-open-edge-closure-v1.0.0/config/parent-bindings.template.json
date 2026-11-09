@@ -1,0 +1,48 @@
+{
+  "schema": "agng.sector16.parent-bindings.v1",
+  "binding_status": "TEMPLATE_REQUIRES_LIVE_RESOLUTION",
+  "canonical_host": "MINI",
+  "authority": {
+    "coordinator": "MINI/C0",
+    "registrar": "MINI/G0",
+    "auditor": "MINI/A0",
+    "approval_roots": ["MINI/A0", "MINI/C0", "MINI/G0"]
+  },
+  "known_candidate_package_sha256": {
+    "sector11": "ca1cee64bd91833ef90b0e764789c892ed3d68a7bc28396c6cd9f8e70c7199f1",
+    "sector12": "21264bf457787b17d0b1ef0ed1fb7002876daab9dd3be3af209ecba5424cf5e7",
+    "sector12_5": "ae72ce9cdb886eaab079231b7e5d551af7ba48dd7d1f8b08c9856aa004bb3230",
+    "sector13": "fb6f1d1def3670caab5e7e84d7da213ab51ab10e620bb0be8d590be7dca579e6",
+    "sector13a": "3513afa5d89ef8d33b76d955b4d251562eee87ae24d0c69192b4ca965040a0d3",
+    "sector13b": "fd83c55da9f20a9cc8d81be0df7b7e83c17173e5e082cfaddad23bd6e7193290",
+    "sector14": "5fda68edfc5b5321552bcf0c1d3b4fd1b841af5ba290e8f6e748ab264c16d8f4",
+    "sector14_2": "d0278efb8638d70d4a9b8b695f1c333006933c645f3833807d009d03ca2f6ecb"
+  },
+  "known_constitutional_artifact_sha256": {
+    "sector14_2_aporia_register": "39e9a16e00c73eecfea6cdc22da11c782cf497c3475634a3dcec2b1913a5d7d5",
+    "sector14_2_invariant_topologies": "f05ec20c1242f7281a7ea4423050c1ad5759a4d86f73490e41eb52ef83ddd37e",
+    "owner_twenty_sector_table": "849ea15f5d819afbad90d31ba1933347a0b263f27e077e5cce523806d2260444",
+    "open_problems": "4b621b541320cb1ed4bff8e53df0677d2c980604eeb3b02f7ddb44bff742bb8f",
+    "frozen_engine_state": "fcc62052ff86d0fb6f66872bc0ba70469a5e2ada7d17634410e30bd4d10c6302",
+    "frozen_engine_ledger": "1cde3cff38cd0615cfb54c37593be51f404d300c5ebe41d40603302a1544154d",
+    "spark057_063": "b4d29ee9811419c90af7fe526657a3e24a19b2b006c43a1597b75a3c15dda6c8"
+  },
+  "live_fields_required": [
+    "project_root",
+    "role_map_digest",
+    "source_snapshot_id",
+    "source_manifest_digest",
+    "active_registry_digest",
+    "active_sector_statuses",
+    "current_aen_epoch",
+    "current_aen_fence",
+    "current_chain_id",
+    "current_writer_identity",
+    "current_attestation_assurance_profile"
+  ],
+  "rules": [
+    "Candidate package hashes are locators, not proof of adoption.",
+    "Resolve every live field from the current host and receipt chain.",
+    "A conflicting live binding blocks Sector 16; it is never silently normalized."
+  ]
+}

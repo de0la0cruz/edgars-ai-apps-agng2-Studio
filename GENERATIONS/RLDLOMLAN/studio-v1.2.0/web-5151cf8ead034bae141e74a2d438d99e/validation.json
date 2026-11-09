@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "bytes": 10231,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/web-5151cf8ead034bae141e74a2d438d99e/candidate.final.json",
+    "sha256": "0ab00f6f5bc9eeb6c91449b25f24c088d053ecb8d45261c5b621ec73d778f74a"
+  },
+  "canonical_admission": false,
+  "checks": [
+    "five_real_lens_results",
+    "exact_source_revisions",
+    "exact_span_membership",
+    "closed_candidate_schema",
+    "raw_generation_identity",
+    "verified_cloud_generation_final_only",
+    "stage_artifact_hashes",
+    "evidence_worker_gone_before_generation",
+    "embedding_worker_unloaded_before_generation"
+  ],
+  "independent_semantic_audit": false,
+  "result": "PASS",
+  "run_id": "web-5151cf8ead034bae141e74a2d438d99e",
+  "semantic_truth_verified": false
+}

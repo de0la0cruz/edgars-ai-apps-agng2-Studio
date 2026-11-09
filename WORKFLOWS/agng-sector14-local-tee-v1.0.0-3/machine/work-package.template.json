@@ -1,0 +1,172 @@
+{
+  "protocol": "AGNG-SECTOR14-WORK-PACKAGE/1.0.0",
+  "status": "DRAFT_UNBOUND_TEMPLATE",
+  "allocation_mode": "OWNER_ONLY_UNTIL_ADOPTION",
+  "owner_authorization_digest_sha256": null,
+  "predecessor_event_head_digest_sha256": null,
+  "work_order": "SECTOR14_CONSTITUTIONAL_CUTOVER",
+  "waves": [
+    {
+      "wave": 1,
+      "name": "READ_ONLY_DISCOVERY",
+      "tasks": [
+        {
+          "task_id": "S14-W1-C0-DISCOVER",
+          "owner": "MINI/C0",
+          "effect": "READ_ONLY",
+          "output": "host-facts-candidate"
+        },
+        {
+          "task_id": "S14-W1-A0-INDEPENDENT-DISCOVER",
+          "owner": "MINI/A0",
+          "effect": "READ_ONLY",
+          "output": "host-facts-audit"
+        },
+        {
+          "task_id": "S14-W1-G0-OPEN-RECORD",
+          "owner": "MINI/G0",
+          "effect": "LOCAL_LOW_APPEND_ONLY_DRAFT",
+          "output": "unbound-host-binding-and-enforcement-candidate-draft"
+        }
+      ]
+    },
+    {
+      "wave": 2,
+      "name": "BUILD_AND_SHADOW",
+      "tasks": [
+        {
+          "task_id": "S14-W2-C0-BUILD",
+          "owner": "MINI/C0",
+          "effect": "LOCAL_HIGH_STAGED",
+          "output": "native-binaries-and-verifier-image"
+        },
+        {
+          "task_id": "S14-W2-A0-AUDIT",
+          "owner": "MINI/A0",
+          "effect": "READ_ONLY",
+          "output": "independent-package-and-build-audit"
+        }
+      ]
+    },
+    {
+      "wave": 3,
+      "name": "OWNER_KEY_AND_POLICY_CEREMONY",
+      "tasks": [
+        {
+          "task_id": "S14-W3-SEP-ENROLL",
+          "owner": "OWNER_WITH_MINI/C0",
+          "effect": "LOCAL_HIGH_HARDWARE_IDENTITY",
+          "output": "sep-enrollment-record"
+        },
+        {
+          "task_id": "S14-W3-G0-BIND",
+          "owner": "MINI/G0",
+          "effect": "LOCAL_HIGH_APPEND_ONLY",
+          "output": "host-binding-candidate"
+        }
+      ]
+    },
+    {
+      "wave": 4,
+      "name": "FAILURE_CANARIES",
+      "tasks": [
+        {
+          "task_id": "S14-W4-C0-CANARIES",
+          "owner": "MINI/C0",
+          "effect": "LOCAL_HIGH_SHADOW",
+          "output": "canary-receipts"
+        },
+        {
+          "task_id": "S14-W4-A0-VERIFY-CANARIES",
+          "owner": "MINI/A0",
+          "effect": "READ_ONLY",
+          "output": "canary-audit"
+        },
+        {
+          "task_id": "S14-W4-REAL-SHADOW-INTERVAL",
+          "owner": "BOUND_MINI_COORDINATOR_SHADOW_ONLY",
+          "effect": "LOCAL_HIGH_SHADOW_3600_SECONDS",
+          "output": "real-shadow-scheduled-interval-receipt"
+        }
+      ]
+    },
+    {
+      "wave": 5,
+      "name": "ADOPT_AND_CUT_OVER",
+      "tasks": [
+        {
+          "task_id": "S14-W5-OWNER-ADOPT",
+          "owner": "OWNER_AND_ALL_MINI_ROOTS",
+          "effect": "OWNER_ONLY_CONSTITUTIONAL",
+          "output": "signed-adoption"
+        },
+        {
+          "task_id": "S14-W5-G0-STAGE-SCHEMA",
+          "owner": "MINI/G0",
+          "effect": "LOCAL_HIGH_APPEND_ONLY",
+          "output": "staged-schema-adoption-receipt"
+        },
+        {
+          "task_id": "S14-W5-A0-VERIFY-SQL-GATES",
+          "owner": "MINI/A0",
+          "effect": "READ_ONLY",
+          "output": "independent-staged-sql-gate-audit"
+        },
+        {
+          "task_id": "S14-W5-G0-AUTHENTICATE-ENFORCEMENT",
+          "owner": "MINI/G0",
+          "effect": "LOCAL_HIGH_APPEND_ONLY",
+          "output": "authenticated-enforcement-admission-proof"
+        },
+        {
+          "task_id": "S14-W5-C0-PREPARE-IMMUTABLE-CUTOVER-BYTES",
+          "owner": "MINI/C0_WITH_EXPLICIT_LOCAL_ADMIN_OWNER_CUSTODY_STEP",
+          "effect": "LOCAL_HIGH_PREPARE_NO_AUTHORITY_SWITCH",
+          "output": "fsynced-prepared-marker-runtime-plists-adapters-node-and-evaluator"
+        },
+        {
+          "task_id": "S14-W5-A0-AUDIT-PREPARED-CUTOVER",
+          "owner": "MINI/A0",
+          "effect": "READ_ONLY",
+          "output": "independent-prepared-byte-custody-and-resume-audit"
+        },
+        {
+          "task_id": "S14-W5-G0-DATABASE-CUTOVER",
+          "owner": "MINI/G0",
+          "effect": "LOCAL_HIGH_ATOMIC_DATABASE_ONLY_FAIL_CLOSED_CUTOVER",
+          "output": "current-binding-enforced-runtime-pointer-and-cutover-event"
+        },
+        {
+          "task_id": "S14-W5-C0-SWITCH-LAUNCHD-AND-POSTCHECK",
+          "owner": "MINI/C0_WITH_G0_DATABASE_POINTER",
+          "effect": "LOCAL_HIGH_POSTCOMMIT_PROCESS_SWITCH",
+          "output": "fsynced-complete-marker-or-red-cutover-runtime-mismatch"
+        }
+      ]
+    },
+    {
+      "wave": 6,
+      "name": "FIRST_ENFORCED_TRIAD_AND_CHAIN_FINALITY",
+      "tasks": [
+        {
+          "task_id": "S14-W6-HOURLY-SLOT",
+          "owner": "BOUND_MINI_COORDINATOR_WITH_G0_ADMISSION",
+          "effect": "LOCAL_HIGH_STANDING_POLICY",
+          "output": "first-enforced-triad-admission"
+        },
+        {
+          "task_id": "S14-W6-CHAIN-CANARY",
+          "owner": "MINI_ROOTS_VIA_SECTOR12_5",
+          "effect": "EXTERNAL_STANDING_POLICY",
+          "output": "finalized-attestation-commitment"
+        },
+        {
+          "task_id": "S14-W6-G0-ACTIVATE",
+          "owner": "MINI/G0",
+          "effect": "LOCAL_HIGH_APPEND_ONLY",
+          "output": "sector14-final-activation-record"
+        }
+      ]
+    }
+  ]
+}

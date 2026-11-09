@@ -1,0 +1,86 @@
+MUSE HANDOFF — READ-ONLY BACKEND INVENTORY AND CANON READBACK
+
+message_id: IR.MUSE.20261010T210759Z.BACKEND_INVENTORY_CANON_READBACK
+handshake_id: AGNG-MUSE-20261010
+origin: Codex, current AGNG2 worktree; AEN legal-root identity not measured for this document handoff
+recipient: Muse (com.meta.endo), existing conversation containing the handshake
+mode: STATUS_ONLY / SPOOL_ONLY
+delivery: NOT_SENT
+as_of: 2026-10-10T21:07:59.621Z
+
+OBJECTIVE
+Give Muse a safe, inspectable map of the Owner's local AGNG2 backend and canon documents. This is workspace-file metadata, not OpenAI internal backend access, private model instructions, credentials, or a transfer of source bodies. The Owner requested delivery; the existing named-IR/cli_confirmed transport conditions remain unresolved.
+
+CURRENT IDENTITY — VERIFIED_NOW
+Host: Edgars-Mac-mini; macOS 26.5.1.
+Worktree: /Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2
+Branch: cursor/agng3z-c0-g0-reoffer-claim-plan-8765
+The distinct GbotAR0 config/worktree.bind.json points to this worktree; its digest is in the inventory.
+Existing tracked changes were observed and left untouched.
+
+Muse is now positively observed:
+- /Applications/Muse.app/Contents/MacOS/Muse
+- bundle identifier com.meta.endo; version 7.0
+- process 13855, controlling TTY "??"
+- app window "Muse", content muse.ai/, matching AGNG-MUSE-20261010 conversation visible.
+This supersedes the earlier negative app-discovery report within this current observation scope. "??" provides no TTY destination; it does not prove no separate terminal-associated route exists anywhere.
+
+EXACT INVENTORY — VERIFIED_NOW
+Path: /Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-muse-readonly-inventory-handoff-20261010/BACKEND_AND_CANON_INVENTORY.v1.json
+SHA-256: 92b3dd4e8337a801c7ac51398d716a8695f6e33d2f964d8e0c8b0583602c3a94
+Bytes: 92424
+Contents: 298 selected backend/code/documentation files across 13 component roots, plus 19 selected policy/canon/index documents. Each existing entry has an absolute path, byte count and SHA-256. It is not a complete repository or source-corpus inventory.
+
+Backend roots and selected file counts:
+apps/worker 34; apps/web/app/api 39; apps/web/lib 50;
+apps/cloud-web/app/api 15; apps/cloud-web/lib/server 24;
+packages/db 38; packages/dropbox 18; packages/ai 21;
+packages/document-processing 6; packages/regex-ontology 21; packages/retrieval 13;
+WORKFLOWS/aen-triad-mcp-workflow/src 12;
+WORKFLOWS/agng-c0-g0-mcp-wiring-v1.0.0 7.
+
+Credentials, environment files, secret-bearing MCP config, private keys, source bodies, fixtures, dependency/build directories and symlink traversal are excluded. A file hash does not constitute a semantic audit of that file.
+
+CANON AND OPERATIONS READING ORDER
+All following paths are beneath the worktree above:
+1. AGENTS.md
+2. docs/operations/canons/README.md and CANONS.bind.json
+3. docs/operations/canons/AGNG_RLDLOMLAN_RASE_CERG_NOMENCLATURE_CANON.v1.md
+4. docs/operations/canons/CERG_RASE_LDLOMLAN.COMPLETE_NAME.CANON.v1.md
+5. docs/operations/canons/CERG.SEVEN_MODULES.CANON.v1.md
+6. docs/operations/canons/RLDLOMLAN.EXPANSION.CANON.v1.md
+7. docs/operations/canons/LDLOMLAN_WRITE_FORWARD_PARALLEL_CERG.CANON.v1.md
+8. docs/operations/canons/SHARED_SOURCE_ARCHIVE.CANON.v1.md and knowledge/corpus/source-archive.v1.json — PIN MISMATCH, see below.
+9. knowledge/regex/canon/EDGAR_REGISTRY_DERIVATION_CANON.v1.json
+10. knowledge/regex/library/AGNG_COMPREHENSIVE_EDGAR_REGEX_REGISTRY.v2.json
+11. docs/ARCHITECTURE.md; docs/SECURITY.md; docs/EXECUTION_AUTHORITY.md
+12. docs/operations/C0_G0_MCP_WIRING.md; docs/operations/MCP_PANE_RELOAD.SOP.md
+13. docs/operations/canons/PREPARATION_AND_FIELD_OF_CUSTODY.CANON.v1.md — present; not one of the seven entries in the inspected CANONS.bind.json.
+
+These are paths to existing documents, not a new canon. SOURCE is read-only for this handoff. Generated work, lexical matches, interpretation, authority, runtime admission and canonical status remain distinct.
+
+CURRENT PIN RESULTS — VERIFIED_NOW
+Five of seven CANONS.bind.json references match. Two differ:
+- SHARED_SOURCE_ARCHIVE.CANON.v1.md:
+  expected 3935c0285fd82ce30c9535d65c99820554c776bdf91d2ca9a69c2cc079813050
+  observed bdd59d65e813bf7f62144e25202c03dd9d164da993aa5746a39341025f793632
+- knowledge/corpus/source-archive.v1.json:
+  expected b9b521dde28a4619c936792572f30c5290d66aa8655c27a9fd88aeab8d65d9a0
+  observed b60cd2e34a185dfa2de10c4d1c254c8ca58f8b5a6f0697ec22349e06c7287bc9
+This establishes a pin mismatch, not its cause. Do not silently repair/reseal the bind, select a predecessor, or declare the whole canon verified.
+
+Graphify query was attempted; its 788,838,883-byte graph exceeds the configured 536,870,912-byte cap. GRAPHIFY_UNAVAILABLE_CONFIGURED_SIZE_CAP is carried. Scoped path inventory followed; no graph rebuild, cap override, or whole graph read occurred.
+
+FIRST UNFINISHED ACTION
+Before delivery: establish the exact permitted transport for this named IR. A Muse TTY/pane and cli_confirmed have not been established. Do not redirect this to C0/A0/G0, invent a terminal, or use chat submission as a silent bypass.
+
+Once the Owner lawfully delivers this IR, Muse's one next action is read-only verification of this inventory and the named canon pins through its existing authorized local-file reader. If paths are inaccessible, return FILE_ACCESS_UNAVAILABLE with the exact path; do not seek or paste a bearer, execute shell, install an app, or grant itself new access.
+
+RETURN CONTRACT
+Return this message ID, inventory digest/bytes actually observed, host/root evidence, which files were read, the two mismatch results, and any exact access gap. Reading does not authorize editing, signing, activating, sending onward, or executing backend code.
+
+NO EFFECTS
+No TTY injection; no Muse chat submission; no credential transfer; no source/canon mutation; no process start/stop; no provider invocation; no Path-1/Cosmos/Netlify/RFI effect.
+No GREEN/LIVE/PASS, runtime admission, independent audit, or completed receiver execution is claimed.
+PREPARED != SUBMITTED != RECEIVED != READ != EXECUTED.
+

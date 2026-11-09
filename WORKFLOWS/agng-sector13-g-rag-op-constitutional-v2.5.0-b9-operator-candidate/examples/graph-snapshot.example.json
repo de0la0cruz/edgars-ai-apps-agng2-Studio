@@ -1,0 +1,60 @@
+{
+  "id": "graph-snapshot-example-001",
+  "snapshot_id": "graph-snapshot-example-001",
+  "wave_set_id": "rase-wave-set-example",
+  "schema_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "source_digest": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "nodes": [
+    {
+      "id": "registry-entry-example-001",
+      "kind": "REGISTRY_ENTRY",
+      "evidence_class": "REGISTRY_LEXICAL",
+      "content_digest": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "schema_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "snapshot_id": "graph-snapshot-example-001",
+      "wave_set_id": "rase-wave-set-example",
+      "admission_status": "VALIDATED",
+      "locator": {
+        "locator_kind": "REGISTRY",
+        "registry_digest": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+        "json_pointer": "/entries/example",
+        "content_digest": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+      }
+    },
+    {
+      "id": "source-chunk-example-0001",
+      "kind": "CHUNK",
+      "evidence_class": "SOURCE_EXPLICIT",
+      "content_digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "schema_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "snapshot_id": "graph-snapshot-example-001",
+      "wave_set_id": "rase-wave-set-example",
+      "admission_status": "VALIDATED",
+      "locator": {
+        "locator_kind": "SOURCE",
+        "revision_id": "source-revision-example",
+        "relative_path": "example.md",
+        "start_byte": 0,
+        "end_byte": 80,
+        "start_line": 1,
+        "end_line": 3,
+        "content_digest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-occurrence-example-001",
+      "source_node_id": "registry-entry-example-001",
+      "target_node_id": "source-chunk-example-0001",
+      "edge_kind": "OCCURS_IN",
+      "evidence_class": "EXCHANGE_OCCURRENCE",
+      "explicit_in_source": true,
+      "content_digest": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "schema_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "snapshot_id": "graph-snapshot-example-001",
+      "wave_set_id": "rase-wave-set-example",
+      "admission_status": "VALIDATED"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "allowed_span_ids": [
+    "S8000120560daa57fe81871d6",
+    "S79372f0162d615eb6a37c688",
+    "S8ee2dff43d9d588438e048e1",
+    "S943c551a38f41c93a1556736",
+    "S43104143e0db1750a9439b60",
+    "S860392b5434b398afccd92f6",
+    "S682f5f8993271821a455acd6",
+    "S70c6adcca04d0a5c6af83baf"
+  ],
+  "candidate": {
+    "alternative": {
+      "evidence": [
+        {
+          "quote": "The final deliverable is Generations, produced as a structured series of:\n\n* aphorisms\n* aporias\n* metas\n* claims\n* protected voids\n* generated voids\n* short essays\n\nThis is not to be written as a monograph.",
+          "quote_id": "D1Q054",
+          "span_id": "S70c6adcca04d0a5c6af83baf"
+        },
+        {
+          "quote": "Nevertheless, the completed body should collectively attain the conceptual density, evidentiary sufficiency, internal architecture, and breadth of a monograph. It should contain enough arti",
+          "quote_id": "D1Q055",
+          "span_id": "S70c6adcca04d0a5c6af83baf"
+        }
+      ],
+      "kind": "INFERENCE",
+      "span_ids": [
+        "S70c6adcca04d0a5c6af83baf"
+      ],
+      "text": "A different reading puts the weight on \"collectively\": the monograph-level standards apply to \"the completed body\", not to each item. On this reading, \"not a monograph\" relaxes the demands on individual pieces. A single aphorism, aporia or void would not need to be dense, sufficiently evidenced or architecturally complete by itself, and no one continuous argument would be required. The passage does not say whether individual items carry any standard of their own."
+    },
+    "claims": [
+      {
+        "evidence": [
+          {
+            "quote": "The final deliverable is Generations, produced as a structured series of:\n\n* aphorisms\n* aporias\n* metas\n* claims\n* protected voids\n* generated voids\n* short essays\n\nThis is not to be written as a monograph.",
+            "quote_id": "D1Q054",
+            "span_id": "S70c6adcca04d0a5c6af83baf"
+          }
+        ],
+        "kind": "PARAPHRASE",
+        "span_ids": [
+          "S70c6adcca04d0a5c6af83baf"
+        ],
+        "text": "The questionnaire says the final deliverable is Generations. It is to be produced as a structured series of aphorisms, aporias, metas, claims, protected voids, generated voids and short essays."
+      },
+      {
+        "evidence": [
+          {
+            "quote": "The final deliverable is Generations, produced as a structured series of:\n\n* aphorisms\n* aporias\n* metas\n* claims\n* protected voids\n* generated voids\n* short essays\n\nThis is not to be written as a monograph.",
+            "quote_id": "D1Q054",
+            "span_id": "S70c6adcca04d0a5c6af83baf"
+          },
+          {
+            "quote": "Nevertheless, the completed body should collectively attain the conceptual density, evidentiary sufficiency, internal architecture, and breadth of a monograph. It should contain enough arti",
+            "quote_id": "D1Q055",
+            "span_id": "S70c6adcca04d0a5c6af83baf"
+          }
+        ],
+        "kind": "PARAPHRASE",
+        "span_ids": [
+          "S70c6adcca04d0a5c6af83baf"
+        ],
+        "text": "The questionnaire says the deliverable is not to be written as a monograph. It then says that the completed body should nevertheless collectively attain a monograph's conceptual density, evidentiary sufficiency, internal architecture and breadth."
+      }
+    ],
+    "counterpressure": {
+      "evidence": [
+        {
+          "quote": "Nevertheless, the completed body should collectively attain the conceptual density, evidentiary sufficiency, internal architecture, and breadth of a monograph. It should contain enough arti",
+          "quote_id": "D1Q055",
+          "span_id": "S70c6adcca04d0a5c6af83baf"
+        },
+        {
+          "quote": "The object is therefore not simply to catalogue what the corpus already says about these three registers, but to discover what the corpus makes possible to ask once their semantic relations are treated as a system.\n\n⸻\n\n3. Final deliverable",
+          "quote_id": "D1Q053",
+          "span_id": "S70c6adcca04d0a5c6af83baf"
+        }
+      ],
+      "kind": "INFERENCE",
+      "span_ids": [
+        "S70c6adcca04d0a5c6af83baf"
+      ],
+      "text": "The selected window breaks off in the middle of a sentence (\"It should contain enough arti\"), so later requirements or exceptions may be missing. The questionnaire also says the object is not simply to catalogue what the corpus already says, but to discover what the corpus makes it possible to ask. That framing may shape the deliverable in ways the excerpt does not show."
+    },
+    "limitations": [
+      "The questionnaire text stops at \"It should contain enough arti\", so the rest of the deliverable specification is not available.",
+      "The source calls Generations the \"final\" deliverable. Nothing in the selected text sets out a separate \"next\" or interim deliverable.",
+      "Seven of the eight selected windows are copies of retrieval code (retrieve_asrr) and say nothing about the questionnaire's deliverable.",
+      "The passage does not define the listed forms (for example, metas, protected voids and generated voids), their length, proportions or order, or how many items there should be.",
+      "Nothing selected says how the monograph-level standards (density, evidentiary sufficiency, architecture, breadth) would be judged or met, or whether they apply to individual items as well as the whole body."
+    ],
+    "summary": {
+      "evidence": [
+        {
+          "quote": "The final deliverable is Generations, produced as a structured series of:\n\n* aphorisms\n* aporias\n* metas\n* claims\n* protected voids\n* generated voids\n* short essays\n\nThis is not to be written as a monograph.",
+          "quote_id": "D1Q054",
+          "span_id": "S70c6adcca04d0a5c6af83baf"
+        },
+        {
+          "quote": "Nevertheless, the completed body should collectively attain the conceptual density, evidentiary sufficiency, internal architecture, and breadth of a monograph. It should contain enough arti",
+          "quote_id": "D1Q055",
+          "span_id": "S70c6adcca04d0a5c6af83baf"
+        }
+      ],
+      "kind": "INFERENCE",
+      "span_ids": [
+        "S70c6adcca04d0a5c6af83baf"
+      ],
+      "text": "In the selected D1 passage, the AGNG2 owner questionnaire names a \"final\" deliverable, not a \"next\" one. It calls that deliverable Generations: a structured series of aphorisms, aporias, metas, claims, protected voids, generated voids and short essays. The \"not a monograph\" clause seems to rule out the monograph as a written form. The passage then says the completed body should still collectively reach monograph-level density, evidentiary sufficiency, internal architecture and breadth."
+    }
+  },
+  "canonical_derivation": false,
+  "provider": "anthropic_claude_cli",
+  "raw_generation": {
+    "bytes": 10971,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.0/web-bad358c6635e55093ca2da5c29ee9549/revision.0.raw.json",
+    "sha256": "abdf527ce3e510034cb55e3f3b76b85fbbcbcc9097d0992ca95a633b4d779350"
+  },
+  "run_id": "web-bad358c6635e55093ca2da5c29ee9549",
+  "schema": "cerg-studio-candidate-v1",
+  "selection": {
+    "bytes": 28282,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.0/web-bad358c6635e55093ca2da5c29ee9549/selection.json",
+    "sha256": "799b5af1c01bd7842fb8c8220e4c72fd99d79599392197b315d09a6e543b3b73"
+  },
+  "status": "PROPOSED_NOT_CANONICAL_NOT_APPROVED"
+}

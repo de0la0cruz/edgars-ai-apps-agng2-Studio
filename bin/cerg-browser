@@ -1,0 +1,5 @@
+#!/bin/bash
+set -euo pipefail
+umask 077
+studio="$(cd "$(dirname "$0")/.." && pwd)"
+exec "$studio/runtime/sector13-g-rag-op-constitutional-v2.6.1/env/bin/python" "$studio/studio/browser-launcher.py" "$@"

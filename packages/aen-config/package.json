@@ -1,0 +1,17 @@
+{
+  "name": "@agng/aen-config",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "vitest run tests",
+    "typecheck": "tsc -p tsconfig.json --noEmit --pretty false",
+    "verify": "node --import tsx src/verify-cli.ts"
+  },
+  "dependencies": {
+    "zod": "4.4.3"
+  }
+}

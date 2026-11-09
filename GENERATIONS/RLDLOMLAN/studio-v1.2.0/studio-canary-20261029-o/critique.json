@@ -1,0 +1,73 @@
+{
+  "candidate": {
+    "bytes": 9590,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-o/candidate.json",
+    "sha256": "e48fb1f3c99af72ed0df4dfac27c083052065072a10757c794bb4ef9c8e70460"
+  },
+  "legacy_A0_claimed": false,
+  "raw": {
+    "bytes": 13168,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-o/critique.0.raw.json",
+    "sha256": "cdd42883108c3249a88f81b1d0029835465d2455e9be17d637959285c9c01407"
+  },
+  "review": {
+    "avoids_truth_promotion": true,
+    "decision": "REVISE",
+    "grounded": false,
+    "issues": [
+      "summary: the parenthetical lists '(census, typed blocks, trees, byte ranges)' as parser output that D1 treats as a record of the instrument's own conditions. The admissible quotes D1Q002 and D1Q004 cover only the census and typing. Trees (aphorism 9) and byte ranges (aphorism 8) have no admissible quote for this claim.",
+      "summary: byte ranges are also mischaracterized. In D1, an exact byte range means precision about position without content. D1 does not call it a record of the instrument's own conditions.",
+      "summary: 'ordering a fixed pool' uses the phrase 'fixed pool', which appears in D2 aphorism 9's first sentence. That sentence is not in the admissible quote D2Q010, which begins at 'Change the pool'.",
+      "counterpressure: labeled PARAPHRASE, but it says 'the objection depends on shared input, not on fusion as such.' D2 says neither of these things. The shared-input wording ('They read the same bytes') is in D2Q008, which is not admissible for this claim. 'Not on fusion as such' has no quote at all.",
+      "counterpressure: 'a rank stays valid for its pool' adds a claim of validity. D2Q010 says only that the winner changes 'without a single score being wrong' and that a rank is 'a statement about the pool'."
+    ],
+    "per_claim": [
+      {
+        "claim_id": "summary",
+        "grounded": false,
+        "issues": [
+          "The parenthetical's 'trees, byte ranges' has no admissible quote. D1Q002 and D1Q004 cover only the census and typing.",
+          "D1 aphorism 8 treats byte ranges as exact about position but not about meaning. It does not call them a report of the instrument's own conditions.",
+          "'Fixed pool' is not in D2Q010."
+        ],
+        "rationale": "D1Q002 says the census is the parser's theory in public form ('read as counts, believed as structure'). D1Q004 says an untyped range shows 'which syntax it required and not what the passage asserted' and that 'an instrument reports its own conditions first.' These support the census and typed-block parts. Nothing admissible supports extending this to trees or byte ranges, so the parenthetical attaches the property to subjects without quoted support. D2Q002 ('Fusion orders retrieval', 'four instruments, not four witnesses', instruments sharing input are 'one instrument with four dials') supports 'not independent corroboration.' D2Q010 supports 'a statement about the pool, and never yet about the world.' The 'fixed pool' wording comes from a sentence outside the quote. Attributions to D1 and D2 are correct, but the claim has unsupported clauses.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.0",
+        "grounded": true,
+        "issues": [],
+        "rationale": "The first sentence restates D1Q004 closely: when no statement is typed in a range, the parser 'has told you which syntax it required and not what the passage asserted.' The second sentence restates D1Q008: 'Where the parser finds no headings it has found no marks, and reporting that as unorganised converts a fact about notation into a verdict about thought.' Subject, predicate, negation and direction all match. Both quotes come from the Cycle4 ASTsp Structure file, which is D1.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.1",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D2Q002 directly supports 'four instruments, not four witnesses.' D2Q007 gives the condition: 'would multiply confidence if the surfaces were independent.' D2Q008 gives the outcome for the actual surfaces: 'They read the same bytes. What multiplies is not confidence but the number of places the same reading is written down.' Turning 'if' into 'only if' is backed by D2Q008, which says confidence does not multiply for surfaces that are not independent. The 'because' link follows the source's juxtaposition of the two sentences. All quotes are from the Cycle6 Spark Fusion file, which is D2.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "alternative",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q007 supports the D1 paraphrase: 'Where a lane states what it does not claim, that sentence is the finding; the numbers above it are the material the sentence is about.' D2Q003 ('The remainder is kept so the result cannot be mistaken for clean') together with D2Q004 ('A dossier that retains its weakest surviving evidence has stated its own margin') supports 'keeping the remainder states a dossier's margin.' The conclusion is clearly marked as 'Another reading' and hedged with 'may.' It is a bounded inference: D1 keeps the numbers as material, and D2 keeps the remainder as margin. It does not contradict either source's roles or conditions. Attributions are correct.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "counterpressure",
+        "grounded": false,
+        "issues": [
+          "'The objection depends on shared input, not on fusion as such' is an interpretation labeled PARAPHRASE. The shared-input sentence is in D2Q008, which is not admissible here, and 'not on fusion as such' has no quote.",
+          "'A rank stays valid for its pool' adds a validity claim beyond 'without a single score being wrong' and 'a statement about the pool'.",
+          "'D2 qualifies its own skepticism' is the author's framing, not something D2 states."
+        ],
+        "rationale": "D2Q007 does give a conditional ('would multiply confidence if the surfaces were independent'), and D1Q009 does say 'the exactness is deliberate' and 'Precision about position buys nothing about content.' The D1 sentence is therefore a faithful paraphrase. The D2 clauses go beyond what the admissible quotes state. D2Q007 does not mention shared input or say the objection is separate from fusion itself. D2Q010 says scores are not wrong and that a rank is about the pool, but not that the rank 'stays valid.' The claim also drops 'never yet about the world,' the qualifier that limits D2Q010. Because the claim is labeled PARAPHRASE, these added interpretive clauses are unsupported statements. Attributions to D1 and D2 are correct.",
+        "source_attribution_correct": true
+      }
+    ],
+    "preserves_qualifications": true,
+    "rationale": "Two claims (claims.0 and claims.1) are faithful attributed paraphrases of their admissible quotes. The 'alternative' claim is a hedged, bounded inference and is consistent with D1Q007, D2Q003 and D2Q004. Two claims fail. The summary lists parser outputs (trees, byte ranges) that have no admissible quote, and it gives byte ranges a role D1 does not give them. The counterpressure claim is labeled PARAPHRASE but adds interpretations: that the objection depends on shared input and not on fusion as such, and that a rank 'stays valid.' The shared-input support exists only in a quote that is not admissible for that claim. Source titles match their paths in all claims. The limitations section correctly keeps the NON_CANONICAL status, the lack of empirical demonstration, and the unestablished link between D1 and D2, and no claim treats the aphorisms as established external truth. Because at least one clause in two claims is unsupported, the decision is REVISE."
+  },
+  "reviewer": "SEPARATE_PROCESS_CONTEXT_ANTHROPIC_CLOUD_REVIEW"
+}

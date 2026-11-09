@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector13b/frozen-probe-thresholds.v1.json",
+  "title": "FrozenProbeScoringThresholds",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "documentClass",
+    "status",
+    "activeForAcceptance",
+    "packageVersion",
+    "frozenProbeSet",
+    "ownerAuthorization",
+    "inventoryThresholdBind",
+    "ownerApprovedBaselineSha256",
+    "proposalBasis",
+    "thresholds",
+    "passRequires",
+    "notLive",
+    "notGreen",
+    "notAdopted"
+  ],
+  "properties": {
+    "schema": { "const": "agng.sector13b.frozen-probe-scoring-thresholds.v1" },
+    "documentClass": { "const": "S13B_08_FROZEN_PROBE_SCORING_THRESHOLDS" },
+    "status": { "type": "string", "minLength": 1 },
+    "activeForAcceptance": { "type": "boolean" },
+    "packageVersion": { "const": "1.1.0" },
+    "frozenProbeSet": { "$ref": "#/$defs/probeSet" },
+    "ownerAuthorization": { "$ref": "#/$defs/ownerAuthorization" },
+    "inventoryThresholdBind": { "$ref": "#/$defs/inventoryThresholdBind" },
+    "ownerApprovedBaselineSha256": {
+      "anyOf": [
+        { "$ref": "#/$defs/sha256" },
+        { "type": "null" }
+      ]
+    },
+    "proposalBasis": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source", "zeroToleranceApplied", "strictUntilOwnerReview", "notMeasuredBaseline"],
+      "properties": {
+        "source": { "type": "string", "minLength": 1 },
+        "zeroToleranceApplied": { "const": true },
+        "strictUntilOwnerReview": { "const": true },
+        "notMeasuredBaseline": { "const": true }
+      }
+    },
+    "thresholds": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/threshold" }
+    },
+    "passRequires": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["allThresholdsPass", "zeroToleranceFailures", "nonRegression", "separateObservationProducer"],
+      "properties": {
+        "allThresholdsPass": { "const": true },
+        "zeroToleranceFailures": { "const": 0 },
+        "nonRegression": { "const": "PASS" },
+        "separateObservationProducer": { "const": true }
+      }
+    },
+    "notLive": { "const": true },
+    "notGreen": { "const": true },
+    "notAdopted": { "const": true }
+  },
+  "$defs": {
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "probeSet": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256", "calibrationCount", "holdoutCount"],
+      "properties": {
+        "path": { "type": "string", "minLength": 1 },
+        "sha256": { "$ref": "#/$defs/sha256" },
+        "calibrationCount": { "const": 4 },
+        "holdoutCount": { "const": 8 }
+      }
+    },
+    "ownerAuthorization": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256", "fork"],
+      "properties": {
+        "path": { "type": "string", "minLength": 1 },
+        "sha256": { "$ref": "#/$defs/sha256" },
+        "fork": { "const": "A_AUTHORIZE_PACKAGE_SUCCESSOR" }
+      }
+    },
+    "inventoryThresholdBind": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256", "terminal", "substitutedForSemanticThresholds"],
+      "properties": {
+        "path": { "type": "string", "minLength": 1 },
+        "sha256": { "$ref": "#/$defs/sha256" },
+        "terminal": { "type": "string", "minLength": 1 },
+        "substitutedForSemanticThresholds": { "const": false }
+      }
+    },
+    "threshold": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["metric_id", "op", "value"],
+      "properties": {
+        "metric_id": { "type": "string", "minLength": 1 },
+        "op": { "enum": [">=", "<=", "=="] },
+        "value": { "type": "number" }
+      }
+    }
+  }
+}

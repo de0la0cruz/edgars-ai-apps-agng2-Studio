@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:aen:schema:critical-map:1.0.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "protocol",
+    "package_version",
+    "status",
+    "primary_objective",
+    "primary_objective_contract",
+    "planning_start",
+    "inherits_active_protocol",
+    "compatible_candidate",
+    "external_effects_authorized",
+    "canonical_changes_authorized",
+    "identity",
+    "namespaces",
+    "surface_gate_semantics",
+    "joined_execution_order",
+    "evidence_classes",
+    "nodes",
+    "forbidden_edges",
+    "required_parallel_frontier",
+    "reported_status_claims"
+  ],
+  "properties": {
+    "$schema": { "type": "string" },
+    "protocol": { "const": "AEN-CRITICAL-MAP/1.0.0" },
+    "package_version": { "const": "1.0.0" },
+    "status": { "const": "CALIBRATION_CANDIDATE_NOT_ACTIVE" },
+    "primary_objective": { "const": "JOINED_PRODUCT_GREEN" },
+    "primary_objective_contract": { "type": "string", "minLength": 1 },
+    "planning_start": {
+      "type": "object",
+      "required": ["owner_report", "classification", "consume_if_readback_confirms", "replay_completed_ceremonies", "does_not_establish"]
+    },
+    "inherits_active_protocol": { "const": "AEN-TRIAD/1.0.0" },
+    "compatible_candidate": { "const": "AEN-EXECUTABLE-TRUTH/1.1.0" },
+    "external_effects_authorized": { "const": false },
+    "canonical_changes_authorized": { "const": false },
+    "identity": {
+      "type": "object",
+      "required": ["owner", "host", "accountable_roots", "model_brand_confers_role", "cursor_in_triad_denominator"]
+    },
+    "namespaces": {
+      "type": "object",
+      "required": ["TRIAD_W8_VALIDATOR_INDEPENDENCE", "CHAIN_W8_VALIDATOR_DOMAIN_INDEPENDENCE", "unqualified_W8_allowed_in_dependency"]
+    },
+    "surface_gate_semantics": {
+      "type": "object",
+      "required": ["common", "E3_VALIDATORS_INDEPENDENT", "gate_reuse_across_surface_or_claim"]
+    },
+    "joined_execution_order": {
+      "type": "array",
+      "minItems": 10,
+      "uniqueItems": true,
+      "items": { "type": "string" }
+    },
+    "evidence_classes": {
+      "type": "array",
+      "minItems": 5,
+      "uniqueItems": true,
+      "items": { "type": "string" }
+    },
+    "nodes": {
+      "type": "array",
+      "minItems": 35,
+      "items": {
+        "type": "object",
+        "required": ["id", "lane", "title", "effect_class", "depends_on", "terminal"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[A-Z][A-Z0-9_]+$" },
+          "lane": { "type": "string" },
+          "title": { "type": "string" },
+          "effect_class": { "type": "string" },
+          "depends_on": { "type": "array", "uniqueItems": true, "items": { "type": "string" } },
+          "conditional_dependencies": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["node", "when"],
+              "properties": { "node": { "type": "string" }, "when": { "type": "string" } }
+            }
+          },
+          "owner_gate": { "type": "string" },
+          "authorized_by_this_package": { "type": "boolean" },
+          "terminal": { "type": "string" }
+        }
+      }
+    },
+    "forbidden_edges": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "prefixItems": [{ "type": "string" }, { "type": "string" }],
+        "minItems": 2,
+        "maxItems": 2
+      }
+    },
+    "required_parallel_frontier": { "type": "array", "minItems": 3, "items": { "type": "string" } },
+    "reported_status_claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["claim", "evidence_class", "required_readback"]
+      }
+    }
+  }
+}

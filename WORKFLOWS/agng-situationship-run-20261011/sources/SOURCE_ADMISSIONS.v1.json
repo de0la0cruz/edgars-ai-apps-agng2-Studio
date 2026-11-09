@@ -1,0 +1,896 @@
+{
+  "schema": "agng.situationship.source-admissions/1.0",
+  "run": "agng-situationship",
+  "status": "SCOPED_SOURCE_ADMISSIONS_ONLY_RESEARCH_NOT_STARTED",
+  "binding_axiomatic_name": "• AntiGod_:_NotGod •",
+  "admission_boundary": "ADMITTED here means run-local permission to support the stated bounded research claims under the Owner-approved direct draft; not S26, Registry, runtime or canonical admission.",
+  "provenance": [
+    "DIRECT_CODEX_OWNER_REVIEW_DRAFT",
+    "NOT_S26_AUDITED",
+    "NOT_CANONICAL",
+    "NOT_GRAPH_ADMITTED"
+  ],
+  "evidence_classes": [
+    "OWNER_NARRATED_EXPERIENCE",
+    "SOURCE_EXPLICIT_STATEMENT",
+    "PHILOSOPHICAL_INTERPRETATION",
+    "PROJECTION_AS_NONDIAGNOSTIC_ANALYTICAL_CATEGORY",
+    "EXTERNAL_HISTORICAL_OR_EMPIRICAL_SCHOLARSHIP",
+    "GENERATED_LITERARY_ANALYSIS",
+    "PROVISIONAL_OR_UNRESOLVED_CONCLUSION"
+  ],
+  "admitted_record_count": 16,
+  "unique_corpus_file_count": 3,
+  "owner_survey_record_count": 1,
+  "external_record_count": 11,
+  "derivative_record_count": 1,
+  "independent_audit_completed": false,
+  "records": [
+    {
+      "access_date": "2026-10-11",
+      "admission_status": "ADMITTED",
+      "admitted_by": "C0, authenticated run-local evidence admission office only",
+      "admission_evidence": {
+        "workflow_id": "wf_0869644d71af484596873a786c6a594c",
+        "task_id": "task_cd275de8aced428f8348a282a862cc07",
+        "owner_approval_seq": 7738,
+        "owner_approval_event_hash": "e34f9c9d9638eb5070ddc6282ac4218e4a7aeffb17f94ee242dbdd6aca308438",
+        "custody_accepted_seq": 7742,
+        "write_fence": 4455,
+        "review_type": "C0_SOURCE_REVIEW_NOT_INDEPENDENT_AUDIT"
+      },
+      "supersedes": null,
+      "source_id": "C01",
+      "title": "A.G. N.G. — Situationship Owner Survey, v1.0; selected seed and conceptual operator",
+      "author_or_responsible_body": "Owner; assistant transcription preserving substantive text",
+      "source_type": "OWNER_NARRATION_AND_PHILOSOPHICAL_QUESTIONS",
+      "date_version": "2026-10-11 v1.0 normalized transcription",
+      "location": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-owner-survey-20261011/execution-request-20261011/OWNER_SCOPE_TRANSCRIPTION.txt",
+      "provenance_class": "CORPUS_NATIVE_OWNER_PROVIDED",
+      "classification": "CORPUS_NATIVE_OWNER_PROVIDED",
+      "scope_of_relevance": "Narrator's self-description, seed, and nonliteral central problem; scope instructions remain instructions, not evidence of metaphysical truth.",
+      "exact_passages_used": [
+        {
+          "window_id": "C01-W1",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "faff044d38daa732ca35b6263e67a620f5f7d308950ba8b732debbd20be4eacf"
+        },
+        {
+          "window_id": "C01-W2",
+          "file": "OPERATOR_WINDOW.v1.json",
+          "span_id": "d393746a47ed9b681c150e061181faf3b6111d77f6eb51444de163e1c782932c"
+        }
+      ],
+      "citation_locator": [
+        {
+          "window_id": "C01-W1",
+          "physical_lf_lines": [
+            35,
+            42
+          ],
+          "utf8_byte_range": [
+            2515,
+            3114
+          ]
+        },
+        {
+          "window_id": "C01-W2",
+          "physical_lf_lines": [
+            88,
+            137
+          ],
+          "utf8_byte_range": [
+            5462,
+            7428
+          ]
+        }
+      ],
+      "verification_status": "FROZEN_ORIGINAL_BYTES_AND_SELECTED_WINDOWS_VERIFIED",
+      "notes": "The transcription is not a byte-identical export of the chat. The narrative establishes only what the speaker says, not necessity, another person's intentions, an objectively established relationship or divinity.",
+      "sha256": "f9f57dc8f52fde027340f3821c61940100018dcb29b62718972fd9eaac36179e",
+      "byte_length": 16261,
+      "edition_translation": "2026-10-11 v1.0 normalized transcription",
+      "rights_access_limits": "Owner-supplied/private archive; internal authorized review only. No public redistribution authorized. Unreviewed remainder is retained for byte identity, not admitted.",
+      "frozen_witness": "witnesses/C01.snapshot.v1.json",
+      "admitted_scope": "Narrator's self-description, seed, and nonliteral central problem; scope instructions remain instructions, not evidence of metaphysical truth.",
+      "disallowed_uses": [
+        "No search/identification of named person; no public seed query; no diagnoses or other-person factual claims; no inference that removing a name disproves an entity.",
+        "No S26, Registry, canonical, graph, clinical, or public authority follows from this admission."
+      ]
+    },
+    {
+      "access_date": "2026-10-11",
+      "admission_status": "ADMITTED",
+      "admitted_by": "C0, authenticated run-local evidence admission office only",
+      "admission_evidence": {
+        "workflow_id": "wf_0869644d71af484596873a786c6a594c",
+        "task_id": "task_cd275de8aced428f8348a282a862cc07",
+        "owner_approval_seq": 7738,
+        "owner_approval_event_hash": "e34f9c9d9638eb5070ddc6282ac4218e4a7aeffb17f94ee242dbdd6aca308438",
+        "custody_accepted_seq": 7742,
+        "write_fence": 4455,
+        "review_type": "C0_SOURCE_REVIEW_NOT_INDEPENDENT_AUDIT"
+      },
+      "supersedes": null,
+      "source_id": "C02",
+      "title": "A Sextych of Grief; Grief, in the Morning",
+      "author_or_responsible_body": "Edgar E. Delacruz, as internally credited",
+      "source_type": "POETRY",
+      "date_version": "Poem dated 2025-04-23; file says 25Apr2025, introductory date 2025-04-26",
+      "location": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE/A Sextych in Grief v.1 Delacruz poetry 25Apr2025.txt",
+      "provenance_class": "CORPUS_NATIVE_PRIMARY_LITERARY",
+      "classification": "CORPUS_NATIVE_PRIMARY_LITERARY",
+      "scope_of_relevance": "Poem's explicit distinction between hurt and love, and narrator's description of a wandering record rather than a healing map.",
+      "exact_passages_used": [
+        {
+          "window_id": "C02-W1",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "cf429a19f40dd788ecfe4759ec07de09ec1b00550904e9312e64c651befdcc06"
+        },
+        {
+          "window_id": "C02-W2",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "10e75e638edcdf3a45ae6e1f63d6ebe3a0ad1bb66bc286c60cfe75fa5a0d6a17"
+        }
+      ],
+      "citation_locator": [
+        {
+          "window_id": "C02-W1",
+          "physical_lf_lines": [
+            1,
+            14
+          ],
+          "utf8_byte_range": [
+            0,
+            400
+          ]
+        },
+        {
+          "window_id": "C02-W2",
+          "physical_lf_lines": [
+            70,
+            81
+          ],
+          "utf8_byte_range": [
+            1165,
+            1372
+          ]
+        }
+      ],
+      "verification_status": "FROZEN_ORIGINAL_BYTES_AND_SELECTED_WINDOWS_VERIFIED",
+      "notes": "Dates conflict across filename, introduction and poem; preserve each rather than invent a unified publication date. Literary speaker is not independently verified biography.",
+      "sha256": "d1feafb6aebe692f1fb54272b7e00c60e438fc50ab8f1b70b90e3d633b658d22",
+      "byte_length": 9242,
+      "edition_translation": "Poem dated 2025-04-23; file says 25Apr2025, introductory date 2025-04-26",
+      "rights_access_limits": "Owner-supplied/private archive; internal authorized review only. No public redistribution authorized. Unreviewed remainder is retained for byte identity, not admitted.",
+      "frozen_witness": "witnesses/C02.snapshot.v1.json",
+      "admitted_scope": "Poem's explicit distinction between hurt and love, and narrator's description of a wandering record rather than a healing map.",
+      "disallowed_uses": [
+        "No identification with the survey's named person, no universal psychology of grief, no allegation about another person, no compulsory-healing claim.",
+        "No S26, Registry, canonical, graph, clinical, or public authority follows from this admission."
+      ]
+    },
+    {
+      "access_date": "2026-10-11",
+      "admission_status": "ADMITTED",
+      "admitted_by": "C0, authenticated run-local evidence admission office only",
+      "admission_evidence": {
+        "workflow_id": "wf_0869644d71af484596873a786c6a594c",
+        "task_id": "task_cd275de8aced428f8348a282a862cc07",
+        "owner_approval_seq": 7738,
+        "owner_approval_event_hash": "e34f9c9d9638eb5070ddc6282ac4218e4a7aeffb17f94ee242dbdd6aca308438",
+        "custody_accepted_seq": 7742,
+        "write_fence": 4455,
+        "review_type": "C0_SOURCE_REVIEW_NOT_INDEPENDENT_AUDIT"
+      },
+      "supersedes": null,
+      "source_id": "C03",
+      "title": "• AntiGod_ : ⁻⁻NotGod •, v10 — attributed narrative stratum",
+      "author_or_responsible_body": "Owner-attributed speaker, within a mixed-source compilation",
+      "source_type": "TRANSCRIPT_WITHIN_COMPOSITE",
+      "date_version": "v10; header Aug 13–18, 2026; selected narrative dated Aug 14 in context",
+      "location": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE/•  AntiGod_ - ⁻⁻NotGod  •, v10.txt",
+      "provenance_class": "CORPUS_NATIVE_ATTRIBUTED_NARRATIVE",
+      "classification": "CORPUS_NATIVE_ATTRIBUTED_NARRATIVE",
+      "scope_of_relevance": "Self-described forgetting/preparation and bounded degrees of freedom; header establishes internal attribution only.",
+      "exact_passages_used": [
+        {
+          "window_id": "C03-W0",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "e5b98c6d73923d3fa32ce2e0c7f31bebb2269a51feadfbb85a5adbc61994648d"
+        },
+        {
+          "window_id": "C03-W1",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "b8e557706b8dad7906f689bb0ecb01dafb4aa7beff518f887811d95fa1341f11"
+        },
+        {
+          "window_id": "C03-W2",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "39c433add2c83ae7e4e0aaa4f946abe708d192877ad2533a5f380fb9ebd4ccf7"
+        }
+      ],
+      "citation_locator": [
+        {
+          "window_id": "C03-W0",
+          "physical_lf_lines": [
+            1,
+            8
+          ],
+          "utf8_byte_range": [
+            0,
+            2389
+          ]
+        },
+        {
+          "window_id": "C03-W1",
+          "physical_lf_lines": [
+            1301,
+            1301
+          ],
+          "utf8_byte_range": [
+            100559,
+            100616
+          ]
+        },
+        {
+          "window_id": "C03-W2",
+          "physical_lf_lines": [
+            1301,
+            1301
+          ],
+          "utf8_byte_range": [
+            104071,
+            104136
+          ]
+        }
+      ],
+      "verification_status": "FROZEN_ORIGINAL_BYTES_AND_SELECTED_WINDOWS_VERIFIED",
+      "notes": "Nearby context was inspected; admission is limited to the two exact narrative sentences and header. The surrounding file includes later/generated interpretation. Full archive authorship is not inferred from its header.",
+      "sha256": "b9036e63c8fd25f4a33c86871ebc129423dbec1bfcc99a9b5c5cf2543f9484da",
+      "byte_length": 253558,
+      "edition_translation": "v10; header Aug 13–18, 2026; selected narrative dated Aug 14 in context",
+      "rights_access_limits": "Owner-supplied/private archive; internal authorized review only. No public redistribution authorized. Unreviewed remainder is retained for byte identity, not admitted.",
+      "frozen_witness": "witnesses/C03_C04.snapshot.v1.json",
+      "admitted_scope": "Self-described forgetting/preparation and bounded degrees of freedom; header establishes internal attribution only.",
+      "disallowed_uses": [
+        "No empirical theorem of free will, no clinical or physical claim, no promotion of all compilation material to Owner-authored primary evidence.",
+        "No S26, Registry, canonical, graph, clinical, or public authority follows from this admission."
+      ]
+    },
+    {
+      "access_date": "2026-10-11",
+      "admission_status": "ADMITTED",
+      "admitted_by": "C0, authenticated run-local evidence admission office only",
+      "admission_evidence": {
+        "workflow_id": "wf_0869644d71af484596873a786c6a594c",
+        "task_id": "task_cd275de8aced428f8348a282a862cc07",
+        "owner_approval_seq": 7738,
+        "owner_approval_event_hash": "e34f9c9d9638eb5070ddc6282ac4218e4a7aeffb17f94ee242dbdd6aca308438",
+        "custody_accepted_seq": 7742,
+        "write_fence": 4455,
+        "review_type": "C0_SOURCE_REVIEW_NOT_INDEPENDENT_AUDIT"
+      },
+      "supersedes": null,
+      "source_id": "C04",
+      "title": "• AntiGod_ : ⁻⁻NotGod •, v10 — AG:NG rulings stratum",
+      "author_or_responsible_body": "Unresolved contributor; assistant-style/derivative formulation in composite",
+      "source_type": "DERIVATIVE_INTERPRETATION",
+      "date_version": "v10 observed revision, distinct from its attributed narrative stratum",
+      "location": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE/•  AntiGod_ - ⁻⁻NotGod  •, v10.txt",
+      "provenance_class": "CORPUS_CONTAINED_DERIVATIVE_NOT_PRIMARY",
+      "classification": "CORPUS_CONTAINED_DERIVATIVE_NOT_PRIMARY",
+      "scope_of_relevance": "Evidence that this compilation contains these later formulations about forgetting, duty, safety and happenstance, not evidence that those formulations are true or canonically adopted.",
+      "exact_passages_used": [
+        {
+          "window_id": "C04-W1",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "03af67cb95dff35e6aeb74dddc05812ba62644acf1c578d51ea5eac74b552101"
+        }
+      ],
+      "citation_locator": [
+        {
+          "window_id": "C04-W1",
+          "physical_lf_lines": [
+            2065,
+            2073
+          ],
+          "utf8_byte_range": [
+            143199,
+            144179
+          ]
+        }
+      ],
+      "verification_status": "FROZEN_ORIGINAL_BYTES_AND_SELECTED_WINDOWS_VERIFIED",
+      "notes": "Authorship and formal adoption are unresolved. Admitted only as a derivative comparison object. Corpus containment does not transform generated interpretation into primary evidence.",
+      "sha256": "b9036e63c8fd25f4a33c86871ebc129423dbec1bfcc99a9b5c5cf2543f9484da",
+      "byte_length": 253558,
+      "edition_translation": "v10 observed revision, distinct from its attributed narrative stratum",
+      "rights_access_limits": "Owner-supplied/private archive; internal authorized review only. No public redistribution authorized. Unreviewed remainder is retained for byte identity, not admitted.",
+      "frozen_witness": "witnesses/C03_C04.snapshot.v1.json",
+      "admitted_scope": "Evidence that this compilation contains these later formulations about forgetting, duty, safety and happenstance, not evidence that those formulations are true or canonically adopted.",
+      "disallowed_uses": [
+        "Never cite as an original axiom, independent evidence of the Owner's belief, canonical ruling, or empirical causal relation.",
+        "No S26, Registry, canonical, graph, clinical, or public authority follows from this admission."
+      ]
+    },
+    {
+      "access_date": "2026-10-11",
+      "admission_status": "ADMITTED",
+      "admitted_by": "C0, authenticated run-local evidence admission office only",
+      "admission_evidence": {
+        "workflow_id": "wf_0869644d71af484596873a786c6a594c",
+        "task_id": "task_cd275de8aced428f8348a282a862cc07",
+        "owner_approval_seq": 7738,
+        "owner_approval_event_hash": "e34f9c9d9638eb5070ddc6282ac4218e4a7aeffb17f94ee242dbdd6aca308438",
+        "custody_accepted_seq": 7742,
+        "write_fence": 4455,
+        "review_type": "C0_SOURCE_REVIEW_NOT_INDEPENDENT_AUDIT"
+      },
+      "supersedes": null,
+      "source_id": "C05",
+      "title": "Heir to Nothing, Sum of All",
+      "author_or_responsible_body": "Not specified in inspected file; no attribution inferred",
+      "source_type": "POETRY",
+      "date_version": "Undated exact filesystem revision",
+      "location": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE/Heir to Nothing, Sum of All.txt",
+      "provenance_class": "CORPUS_NATIVE_TEXT_AUTHORSHIP_UNRESOLVED",
+      "classification": "CORPUS_NATIVE_TEXT_AUTHORSHIP_UNRESOLVED",
+      "scope_of_relevance": "Literal poetic formulations of nonzero nothingness, grace and the tension around freedom/constraint.",
+      "exact_passages_used": [
+        {
+          "window_id": "C05-W1",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "9559b1866577f189cdeab63905aaa3f040a14929f4307c041483de127408e60f"
+        },
+        {
+          "window_id": "C05-W2",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "ee69b50fdf4c0e5a0728bd04630f3b7efd1441fcf996ddcee201ceb8fc7b32c3"
+        }
+      ],
+      "citation_locator": [
+        {
+          "window_id": "C05-W1",
+          "physical_lf_lines": [
+            69,
+            73
+          ],
+          "utf8_byte_range": [
+            5084,
+            5508
+          ]
+        },
+        {
+          "window_id": "C05-W2",
+          "physical_lf_lines": [
+            79,
+            79
+          ],
+          "utf8_byte_range": [
+            6102,
+            6245
+          ]
+        }
+      ],
+      "verification_status": "FROZEN_ORIGINAL_BYTES_AND_SELECTED_WINDOWS_VERIFIED",
+      "notes": "Authorship/date remain unresolved but the anonymous textual witness is verified. U+2028 and physical LF breaks are preserved; a physical LF line is not necessarily a poetic line.",
+      "sha256": "1505f288fdfb9c8a61057d813a063a3fd408f6f384a84d251adb0375078cedc5",
+      "byte_length": 6245,
+      "edition_translation": "Undated exact filesystem revision",
+      "rights_access_limits": "Owner-supplied/private archive; internal authorized review only. No public redistribution authorized. Unreviewed remainder is retained for byte identity, not admitted.",
+      "frozen_witness": "witnesses/C05.snapshot.v1.json",
+      "admitted_scope": "Literal poetic formulations of nonzero nothingness, grace and the tension around freedom/constraint.",
+      "disallowed_uses": [
+        "No physical vacuum/quantum claim, no diagnosis, no assertion that the narrator must be the Owner, no promotion of poetic grace to metaphysical fact.",
+        "No S26, Registry, canonical, graph, clinical, or public authority follows from this admission."
+      ]
+    },
+    {
+      "access_date": "2026-10-11",
+      "admission_status": "ADMITTED",
+      "admitted_by": "C0, authenticated run-local evidence admission office only",
+      "admission_evidence": {
+        "workflow_id": "wf_0869644d71af484596873a786c6a594c",
+        "task_id": "task_cd275de8aced428f8348a282a862cc07",
+        "owner_approval_seq": 7738,
+        "owner_approval_event_hash": "e34f9c9d9638eb5070ddc6282ac4218e4a7aeffb17f94ee242dbdd6aca308438",
+        "custody_accepted_seq": 7742,
+        "write_fence": 4455,
+        "review_type": "C0_SOURCE_REVIEW_NOT_INDEPENDENT_AUDIT"
+      },
+      "supersedes": null,
+      "source_id": "E01",
+      "title": "Dionysius the Areopagite: On the Divine Names and the Mystical Theology",
+      "author_or_responsible_body": "Pseudo-Dionysius; translated by C. E. Rolt",
+      "source_type": "TRANSLATED_PRIMARY_TEXT",
+      "date_version": "CCEL Rolt PDF; exact printing date not reverified",
+      "location": "https://ccel.org/ccel/r/rolt/dionysius/cache/dionysius.pdf",
+      "provenance_class": "EXTERNAL",
+      "classification": "PRIMARY_TRANSLATION",
+      "scope_of_relevance": "Affirmation/negation and noncategorical theological discourse",
+      "exact_passages_used": [
+        {
+          "external_excerpt_id": "E01",
+          "file": "EXTERNAL_EXCERPTS.v1.json",
+          "excerpt_sha256": "24dcce0171ee75f00c479dc717dcb61ec021095be01942bc1d048608510d02ba",
+          "locator": "Mystical Theology III and V; printed pp. 143–144 for V, PDF pages 148–149 (1-based)",
+          "short_quote": "nor is It one, nor is It unity"
+        }
+      ],
+      "citation_locator": "Mystical Theology III and V; printed pp. 143–144 for V, PDF pages 148–149 (1-based)",
+      "verification_status": "SELECTED_PASSAGES_REOPENED_SHORT_EXCERPT_MATCHED_WHITESPACE_ONLY_NOT_FULL_WORK_AUDIT",
+      "notes": "Selected translation paragraphs read; notes kept distinct from Rolt's explanatory apparatus. Negative predication remains theological discourse about the cause of all, not an experimental demonstration of nonexistence.",
+      "sha256": "195601044f2034afec6f128f15431446f6858c9fd65f57940f0473d6e874d584",
+      "byte_length": 1617446,
+      "body_hash_scope": "Retrieved representation; full body not stored. Frozen exact selected excerpt is separately hashed.",
+      "edition_translation": "CCEL Rolt PDF; exact printing date not reverified",
+      "rights_access_limits": "Publicly accessible reading; only brief quotation retained, at most 25 quoted words per source in this packet. No full article redistribution. Reopen cited sections for independent audit.",
+      "admitted_scope": "Affirmation/negation and noncategorical theological discourse",
+      "disallowed_uses": [
+        "Do not equate negating divine predicates with disproving an entity; do not treat this as the Owner's philosophy or an endorsement of the erotic operator.",
+        "No historical influence established by resemblance. External scholarship does not establish what AG:NG claims."
+      ]
+    },
+    {
+      "access_date": "2026-10-11",
+      "admission_status": "ADMITTED",
+      "admitted_by": "C0, authenticated run-local evidence admission office only",
+      "admission_evidence": {
+        "workflow_id": "wf_0869644d71af484596873a786c6a594c",
+        "task_id": "task_cd275de8aced428f8348a282a862cc07",
+        "owner_approval_seq": 7738,
+        "owner_approval_event_hash": "e34f9c9d9638eb5070ddc6282ac4218e4a7aeffb17f94ee242dbdd6aca308438",
+        "custody_accepted_seq": 7742,
+        "write_fence": 4455,
+        "review_type": "C0_SOURCE_REVIEW_NOT_INDEPENDENT_AUDIT"
+      },
+      "supersedes": null,
+      "source_id": "E02",
+      "title": "The Joyful Wisdom",
+      "author_or_responsible_body": "Friedrich Nietzsche; translated by Thomas Common",
+      "source_type": "TRANSLATED_PRIMARY_TEXT",
+      "date_version": "1910 translation; Project Gutenberg ebook 52124 representation read 2026-10-11",
+      "location": "https://www.gutenberg.org/files/52124/52124-h/52124-h.htm",
+      "provenance_class": "EXTERNAL",
+      "classification": "PRIMARY_TRANSLATION",
+      "scope_of_relevance": "Death-of-God discourse and the loss of inherited orientation",
+      "exact_passages_used": [
+        {
+          "external_excerpt_id": "E02",
+          "file": "EXTERNAL_EXCERPTS.v1.json",
+          "excerpt_sha256": "d3b0faccbd00f5ddcca468de52c3283ee71223086caf65ce986cba53d8a6d4bb",
+          "locator": "Book III §§124–125; especially §125, printed pp. 167–169",
+          "short_quote": "God is dead! God remains dead!"
+        }
+      ],
+      "citation_locator": "Book III §§124–125; especially §125, printed pp. 167–169",
+      "verification_status": "SELECTED_PASSAGES_REOPENED_SHORT_EXCERPT_MATCHED_WHITESPACE_ONLY_NOT_FULL_WORK_AUDIT",
+      "notes": "Read the episode including the unbelieving crowd and the madman's statement that he has come too early. Narrative voices and historical-philosophical interpretation must remain distinct.",
+      "sha256": "a05b25aa8ee0300887863d97d975aa9a48d472e4e36add5fdfef05c6ef8e4f24",
+      "byte_length": 593070,
+      "body_hash_scope": "Retrieved representation; full body not stored. Frozen exact selected excerpt is separately hashed.",
+      "edition_translation": "1910 translation; Project Gutenberg ebook 52124 representation read 2026-10-11",
+      "rights_access_limits": "Publicly accessible reading; only brief quotation retained, at most 25 quoted words per source in this packet. No full article redistribution. Reopen cited sections for independent audit.",
+      "admitted_scope": "Death-of-God discourse and the loss of inherited orientation",
+      "disallowed_uses": [
+        "Not a literal report of a deity's biological death, a disproof of an entity, or a simple endorsement of nihilism. No influence on Owner established.",
+        "No historical influence established by resemblance. External scholarship does not establish what AG:NG claims."
+      ]
+    },
+    {
+      "access_date": "2026-10-11",
+      "admission_status": "ADMITTED",
+      "admitted_by": "C0, authenticated run-local evidence admission office only",
+      "admission_evidence": {
+        "workflow_id": "wf_0869644d71af484596873a786c6a594c",
+        "task_id": "task_cd275de8aced428f8348a282a862cc07",
+        "owner_approval_seq": 7738,
+        "owner_approval_event_hash": "e34f9c9d9638eb5070ddc6282ac4218e4a7aeffb17f94ee242dbdd6aca308438",
+        "custody_accepted_seq": 7742,
+        "write_fence": 4455,
+        "review_type": "C0_SOURCE_REVIEW_NOT_INDEPENDENT_AUDIT"
+      },
+      "supersedes": null,
+      "source_id": "E03",
+      "title": "Suppressing unwanted memories by executive control",
+      "author_or_responsible_body": "Michael C. Anderson and Collin Green",
+      "source_type": "EMPIRICAL_ARTICLE",
+      "date_version": "2001; Nature 410:366–369; DOI 10.1038/35066572",
+      "location": "https://memorycontrol.net/ag2001.pdf",
+      "provenance_class": "EXTERNAL",
+      "classification": "PRIMARY_EMPIRICAL",
+      "scope_of_relevance": "Laboratory retrieval suppression",
+      "exact_passages_used": [
+        {
+          "external_excerpt_id": "E03",
+          "file": "EXTERNAL_EXCERPTS.v1.json",
+          "excerpt_sha256": "bcf98005a01a235e2ffb3247bb726cefde9d4e685e3f5f4cfa071c8750b16ae9",
+          "locator": "p. 366 opening paragraphs and task description; pp. 366–367 and Fig. 1",
+          "short_quote": "the later recall of the rejected memory becomes more difﬁcult"
+        }
+      ],
+      "citation_locator": "p. 366 opening paragraphs and task description; pp. 366–367 and Fig. 1",
+      "verification_status": "SELECTED_PASSAGES_REOPENED_SHORT_EXCERPT_MATCHED_WHITESPACE_ONLY_NOT_FULL_WORK_AUDIT",
+      "notes": "Selected method/result windows reviewed, not a meta-analysis. Word-pair retrieval performance is the bounded measure. PDF fi ligature retained in excerpt.",
+      "sha256": "e2c4ed7b5f32a8bf32415344d83f83637f29b77b7f73a99611fdb8112a7c3b45",
+      "byte_length": 134218,
+      "body_hash_scope": "Retrieved representation; full body not stored. Frozen exact selected excerpt is separately hashed.",
+      "edition_translation": "2001; Nature 410:366–369; DOI 10.1038/35066572",
+      "rights_access_limits": "Publicly accessible reading; only brief quotation retained, at most 25 quoted words per source in this packet. No full article redistribution. Reopen cited sections for independent audit.",
+      "admitted_scope": "Laboratory retrieval suppression",
+      "disallowed_uses": [
+        "No claim of memory erasure, treatment efficacy, successful forgetting of a person, philosophical liberation, or validation of all Freudian repression.",
+        "No historical influence established by resemblance. External scholarship does not establish what AG:NG claims."
+      ]
+    },
+    {
+      "access_date": "2026-10-11",
+      "admission_status": "ADMITTED",
+      "admitted_by": "C0, authenticated run-local evidence admission office only",
+      "admission_evidence": {
+        "workflow_id": "wf_0869644d71af484596873a786c6a594c",
+        "task_id": "task_cd275de8aced428f8348a282a862cc07",
+        "owner_approval_seq": 7738,
+        "owner_approval_event_hash": "e34f9c9d9638eb5070ddc6282ac4218e4a7aeffb17f94ee242dbdd6aca308438",
+        "custody_accepted_seq": 7742,
+        "write_fence": 4455,
+        "review_type": "C0_SOURCE_REVIEW_NOT_INDEPENDENT_AUDIT"
+      },
+      "supersedes": null,
+      "source_id": "E04",
+      "title": "Reconsolidation of episodic memories: A subtle reminder triggers integration of new information",
+      "author_or_responsible_body": "Almut Hupbach, Rebecca Gomez, Oliver Hardt, Lynn Nadel",
+      "source_type": "EMPIRICAL_ARTICLE",
+      "date_version": "2007; Learning & Memory 14:47–53; DOI 10.1101/lm.365707",
+      "location": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1838545/",
+      "provenance_class": "EXTERNAL",
+      "classification": "PRIMARY_EMPIRICAL_ABSTRACT_ONLY",
+      "scope_of_relevance": "Updating and contamination of episodic recall",
+      "exact_passages_used": [
+        {
+          "external_excerpt_id": "E04",
+          "file": "EXTERNAL_EXCERPTS.v1.json",
+          "excerpt_sha256": "4911db4c8b72a097f2f1a55a7b2b180be4f3d8d2d7e59163c8e30592c6526bd0",
+          "locator": "Abstract: reminder/list learning and delayed versus immediate recall conditions",
+          "short_quote": "the reminder did not moderate the number of items recalled"
+        }
+      ],
+      "citation_locator": "Abstract: reminder/list learning and delayed versus immediate recall conditions",
+      "verification_status": "SELECTED_PASSAGES_REOPENED_SHORT_EXCERPT_MATCHED_WHITESPACE_ONLY_NOT_FULL_WORK_AUDIT",
+      "notes": "Abstract reviewed. Reminder-related intrusions and unchanged recalled-item count are distinct outcomes; methods/results outside the abstract are not represented as fully appraised.",
+      "sha256": "33f542789f92691b4600294610b112b3bf00aea265464ce792051c42657832a1",
+      "byte_length": 164241,
+      "body_hash_scope": "Retrieved representation; full body not stored. Frozen exact selected excerpt is separately hashed.",
+      "edition_translation": "2007; Learning & Memory 14:47–53; DOI 10.1101/lm.365707",
+      "rights_access_limits": "Publicly accessible reading; only brief quotation retained, at most 25 quoted words per source in this packet. No full article redistribution. Reopen cited sections for independent audit.",
+      "admitted_scope": "Updating and contamination of episodic recall",
+      "disallowed_uses": [
+        "Not proof of therapeutic reconsolidation, autobiographical erasure, a universal reconsolidation mechanism, or a diagnosis. Replication review remains unresolved.",
+        "No historical influence established by resemblance. External scholarship does not establish what AG:NG claims."
+      ]
+    },
+    {
+      "access_date": "2026-10-11",
+      "admission_status": "ADMITTED",
+      "admitted_by": "C0, authenticated run-local evidence admission office only",
+      "admission_evidence": {
+        "workflow_id": "wf_0869644d71af484596873a786c6a594c",
+        "task_id": "task_cd275de8aced428f8348a282a862cc07",
+        "owner_approval_seq": 7738,
+        "owner_approval_event_hash": "e34f9c9d9638eb5070ddc6282ac4218e4a7aeffb17f94ee242dbdd6aca308438",
+        "custody_accepted_seq": 7742,
+        "write_fence": 4455,
+        "review_type": "C0_SOURCE_REVIEW_NOT_INDEPENDENT_AUDIT"
+      },
+      "supersedes": null,
+      "source_id": "E05",
+      "title": "Can I Trust You Without Committing to You?: Examining Situationships Status, Multimodal Communication, and Trust",
+      "author_or_responsible_body": "Michael Langlais and Faith Davidson",
+      "source_type": "EMPIRICAL_ARTICLE",
+      "date_version": "Published 2026-05-07; Sexuality & Culture; DOI 10.1007/s12119-026-10592-9",
+      "location": "https://link.springer.com/article/10.1007/s12119-026-10592-9",
+      "provenance_class": "EXTERNAL",
+      "classification": "PRIMARY_EMPIRICAL",
+      "scope_of_relevance": "Contemporary operationalization of situationships",
+      "exact_passages_used": [
+        {
+          "external_excerpt_id": "E05",
+          "file": "EXTERNAL_EXCERPTS.v1.json",
+          "excerpt_sha256": "de274b79de6b6fc7575286c087b6e8931217b6b2d19425f4caefc2f90b385f5c",
+          "locator": "Abstract; Methods/Participants; Limitations and Future Research",
+          "short_quote": "romantic relationships marked by ambiguity and an absence of clear labels or commitment"
+        }
+      ],
+      "citation_locator": "Abstract; Methods/Participants; Limitations and Future Research",
+      "verification_status": "SELECTED_PASSAGES_REOPENED_SHORT_EXCERPT_MATCHED_WHITESPACE_ONLY_NOT_FULL_WORK_AUDIT",
+      "notes": "Selected sections reviewed: 261 respondents, 468 reported relationships; retrospective, cross-sectional convenience sample, mostly young, White and female. Associations do not establish causality or population universality.",
+      "sha256": "6bc27bdbdaba6048fa9922169e39ee880ad90db81aa6a38791f531938f2347ea",
+      "byte_length": 447329,
+      "body_hash_scope": "Retrieved representation; full body not stored. Frozen exact selected excerpt is separately hashed.",
+      "edition_translation": "Published 2026-05-07; Sexuality & Culture; DOI 10.1007/s12119-026-10592-9",
+      "rights_access_limits": "Publicly accessible reading; only brief quotation retained, at most 25 quoted words per source in this packet. No full article redistribution. Reopen cited sections for independent audit.",
+      "admitted_scope": "Contemporary operationalization of situationships",
+      "disallowed_uses": [
+        "Do not infer an actual mutual relationship, the named person's intentions, or the Owner's diagnosis or trust scores. Do not turn the operational definition into a universal essence.",
+        "No historical influence established by resemblance. External scholarship does not establish what AG:NG claims."
+      ]
+    },
+    {
+      "access_date": "2026-10-11",
+      "admission_status": "ADMITTED",
+      "admitted_by": "C0, authenticated run-local evidence admission office only",
+      "admission_evidence": {
+        "workflow_id": "wf_0869644d71af484596873a786c6a594c",
+        "task_id": "task_cd275de8aced428f8348a282a862cc07",
+        "owner_approval_seq": 7738,
+        "owner_approval_event_hash": "e34f9c9d9638eb5070ddc6282ac4218e4a7aeffb17f94ee242dbdd6aca308438",
+        "custody_accepted_seq": 7742,
+        "write_fence": 4455,
+        "review_type": "C0_SOURCE_REVIEW_NOT_INDEPENDENT_AUDIT"
+      },
+      "supersedes": null,
+      "source_id": "E06",
+      "title": "Meister Eckhart",
+      "author_or_responsible_body": "Amber L. Griffioen",
+      "source_type": "ACADEMIC_REFERENCE_OR_SCHOLARSHIP",
+      "date_version": "Stanford Encyclopedia of Philosophy, Fall 2025 archived edition; copyright 2023",
+      "location": "https://plato.stanford.edu/archives/fall2025/entries/meister-eckhart/",
+      "provenance_class": "EXTERNAL",
+      "classification": "SECONDARY_PHILOSOPHICAL",
+      "scope_of_relevance": "Theological detachment and its non-instrumental limits",
+      "exact_passages_used": [
+        {
+          "external_excerpt_id": "E06",
+          "file": "EXTERNAL_EXCERPTS.v1.json",
+          "excerpt_sha256": "cd7abda789ed9fc9279c350325c123ba9faf5837c17e6fc13648055d85962485",
+          "locator": "§6 on being and intellect; §9.1 on detachment and de-imaging",
+          "short_quote": "God should not be sought for the sake of any reward"
+        }
+      ],
+      "citation_locator": "§6 on being and intellect; §9.1 on detachment and de-imaging",
+      "verification_status": "SELECTED_PASSAGES_REOPENED_SHORT_EXCERPT_MATCHED_WHITESPACE_ONLY_NOT_FULL_WORK_AUDIT",
+      "notes": "Academic secondary interpretation, not direct review of the medieval sermon editions. Preserve the differing perspectives on God as being/intellect/no-thing.",
+      "sha256": "a9fabdb1411b1e87a3dd0237d9f2d601a627a85ede5f2de9de3a76fe90bf7817",
+      "byte_length": 140220,
+      "body_hash_scope": "Retrieved representation; full body not stored. Frozen exact selected excerpt is separately hashed.",
+      "edition_translation": "Stanford Encyclopedia of Philosophy, Fall 2025 archived edition; copyright 2023",
+      "rights_access_limits": "Publicly accessible reading; only brief quotation retained, at most 25 quoted words per source in this packet. No full article redistribution. Reopen cited sections for independent audit.",
+      "admitted_scope": "Theological detachment and its non-instrumental limits",
+      "disallowed_uses": [
+        "Do not quote an uninspected sermon as a primary source; no claim that Eckhart taught empirical divine nonexistence or identical doctrine to the Owner.",
+        "No historical influence established by resemblance. External scholarship does not establish what AG:NG claims."
+      ]
+    },
+    {
+      "access_date": "2026-10-11",
+      "admission_status": "ADMITTED",
+      "admitted_by": "C0, authenticated run-local evidence admission office only",
+      "admission_evidence": {
+        "workflow_id": "wf_0869644d71af484596873a786c6a594c",
+        "task_id": "task_cd275de8aced428f8348a282a862cc07",
+        "owner_approval_seq": 7738,
+        "owner_approval_event_hash": "e34f9c9d9638eb5070ddc6282ac4218e4a7aeffb17f94ee242dbdd6aca308438",
+        "custody_accepted_seq": 7742,
+        "write_fence": 4455,
+        "review_type": "C0_SOURCE_REVIEW_NOT_INDEPENDENT_AUDIT"
+      },
+      "supersedes": null,
+      "source_id": "E07",
+      "title": "Jacques Lacan",
+      "author_or_responsible_body": "Adrian Johnston",
+      "source_type": "ACADEMIC_REFERENCE_OR_SCHOLARSHIP",
+      "date_version": "Stanford Encyclopedia of Philosophy; substantive revision 2026-01-16",
+      "location": "https://plato.stanford.edu/entries/lacan/",
+      "provenance_class": "EXTERNAL",
+      "classification": "SECONDARY_PHILOSOPHICAL",
+      "scope_of_relevance": "Theoretical distinction among need, demand, desire and object-cause",
+      "exact_passages_used": [
+        {
+          "external_excerpt_id": "E07",
+          "file": "EXTERNAL_EXCERPTS.v1.json",
+          "excerpt_sha256": "0383b7d3abcdf28592e4a198198af11db1a11fe1b68f251d4531cf5b6f064505",
+          "locator": "§2.4.1 Need-Demand-Desire and §2.4.3 Objet petit a",
+          "short_quote": "object-cause of desire"
+        }
+      ],
+      "citation_locator": "§2.4.1 Need-Demand-Desire and §2.4.3 Objet petit a",
+      "verification_status": "SELECTED_PASSAGES_REOPENED_SHORT_EXCERPT_MATCHED_WHITESPACE_ONLY_NOT_FULL_WORK_AUDIT",
+      "notes": "Selected sections reviewed. A psychoanalytic conceptual vocabulary is not an empirical diagnosis or a warrant to override a narrator's avowed non-love.",
+      "sha256": "b6a502c21fe29ce6eac966c3a3998e185273189c298d25b2cc65211327076dd5",
+      "byte_length": 117162,
+      "body_hash_scope": "Retrieved representation; full body not stored. Frozen exact selected excerpt is separately hashed.",
+      "edition_translation": "Stanford Encyclopedia of Philosophy; substantive revision 2026-01-16",
+      "rights_access_limits": "Publicly accessible reading; only brief quotation retained, at most 25 quoted words per source in this packet. No full article redistribution. Reopen cited sections for independent audit.",
+      "admitted_scope": "Theoretical distinction among need, demand, desire and object-cause",
+      "disallowed_uses": [
+        "Do not identify Lacanian registers with para-real/mixed/real by vocabulary alone; no claim of direct primary-text review or hidden motive.",
+        "No historical influence established by resemblance. External scholarship does not establish what AG:NG claims."
+      ]
+    },
+    {
+      "access_date": "2026-10-11",
+      "admission_status": "ADMITTED",
+      "admitted_by": "C0, authenticated run-local evidence admission office only",
+      "admission_evidence": {
+        "workflow_id": "wf_0869644d71af484596873a786c6a594c",
+        "task_id": "task_cd275de8aced428f8348a282a862cc07",
+        "owner_approval_seq": 7738,
+        "owner_approval_event_hash": "e34f9c9d9638eb5070ddc6282ac4218e4a7aeffb17f94ee242dbdd6aca308438",
+        "custody_accepted_seq": 7742,
+        "write_fence": 4455,
+        "review_type": "C0_SOURCE_REVIEW_NOT_INDEPENDENT_AUDIT"
+      },
+      "supersedes": null,
+      "source_id": "E08",
+      "title": "Jacques Derrida",
+      "author_or_responsible_body": "Leonard Lawlor",
+      "source_type": "ACADEMIC_REFERENCE_OR_SCHOLARSHIP",
+      "date_version": "Stanford Encyclopedia of Philosophy; substantive revision 2021-08-27; current representation accessed 2026-10-11",
+      "location": "https://plato.stanford.edu/entries/derrida/",
+      "provenance_class": "EXTERNAL",
+      "classification": "SECONDARY_PHILOSOPHICAL",
+      "scope_of_relevance": "Denegation and the limits of treating negation as simple deletion",
+      "exact_passages_used": [
+        {
+          "external_excerpt_id": "E08",
+          "file": "EXTERNAL_EXCERPTS.v1.json",
+          "excerpt_sha256": "0ddc8939fd5dc053e9b501b64bec1760b056c07c12959409728c7843bf828728",
+          "locator": "§3, paragraphs beginning Now, let us go to another and The fundamental question then (retrieved lines 120–123)",
+          "short_quote": "how to deny and yet also not deny"
+        }
+      ],
+      "citation_locator": "§3, paragraphs beginning Now, let us go to another and The fundamental question then (retrieved lines 120–123)",
+      "verification_status": "SELECTED_PASSAGES_REOPENED_SHORT_EXCERPT_MATCHED_WHITESPACE_ONLY_NOT_FULL_WORK_AUDIT",
+      "notes": "Selected explanatory paragraphs reviewed. Lawlor is the source of this account; Derrida's primary essay is not represented as directly inspected.",
+      "sha256": "a594f29e9832ddc40425b05df8ebf7341e64e8fee2fb247c383b811c124ab342",
+      "byte_length": 106693,
+      "body_hash_scope": "Retrieved representation; full body not stored. Frozen exact selected excerpt is separately hashed.",
+      "edition_translation": "Stanford Encyclopedia of Philosophy; substantive revision 2021-08-27; current representation accessed 2026-10-11",
+      "rights_access_limits": "Publicly accessible reading; only brief quotation retained, at most 25 quoted words per source in this packet. No full article redistribution. Reopen cited sections for independent audit.",
+      "admitted_scope": "Denegation and the limits of treating negation as simple deletion",
+      "disallowed_uses": [
+        "Do not infer that saying 'not love' secretly proves love; neither deconstruction nor this summary proves a transcendent remainder exists.",
+        "No historical influence established by resemblance. External scholarship does not establish what AG:NG claims."
+      ]
+    },
+    {
+      "access_date": "2026-10-11",
+      "admission_status": "ADMITTED",
+      "admitted_by": "C0, authenticated run-local evidence admission office only",
+      "admission_evidence": {
+        "workflow_id": "wf_0869644d71af484596873a786c6a594c",
+        "task_id": "task_cd275de8aced428f8348a282a862cc07",
+        "owner_approval_seq": 7738,
+        "owner_approval_event_hash": "e34f9c9d9638eb5070ddc6282ac4218e4a7aeffb17f94ee242dbdd6aca308438",
+        "custody_accepted_seq": 7742,
+        "write_fence": 4455,
+        "review_type": "C0_SOURCE_REVIEW_NOT_INDEPENDENT_AUDIT"
+      },
+      "supersedes": null,
+      "source_id": "E09",
+      "title": "Gianni Vattimo",
+      "author_or_responsible_body": "Matthew Edward Harris",
+      "source_type": "ACADEMIC_REFERENCE_OR_SCHOLARSHIP",
+      "date_version": "Internet Encyclopedia of Philosophy current page; revision date not supplied in inspected page",
+      "location": "https://iep.utm.edu/vattimo/",
+      "provenance_class": "EXTERNAL",
+      "classification": "SECONDARY_PHILOSOPHICAL",
+      "scope_of_relevance": "Weakening, inherited tradition and charity",
+      "exact_passages_used": [
+        {
+          "external_excerpt_id": "E09",
+          "file": "EXTERNAL_EXCERPTS.v1.json",
+          "excerpt_sha256": "5a45211bf046c1a8738dd71db0534e4336c6a9dfa18977b1757a9f6223b256e1",
+          "locator": "§3.c–d Verwindung; §4.b kenosis; §5 Ethics, paragraphs on caritas",
+          "short_quote": "caritas is the limit of secularisation"
+        }
+      ],
+      "citation_locator": "§3.c–d Verwindung; §4.b kenosis; §5 Ethics, paragraphs on caritas",
+      "verification_status": "SELECTED_PASSAGES_REOPENED_SHORT_EXCERPT_MATCHED_WHITESPACE_ONLY_NOT_FULL_WORK_AUDIT",
+      "notes": "Selected sections reviewed. Christianity and caritas remain positive commitments in this interpretation, not incidental synonyms for all negation.",
+      "sha256": "947bddb6c2dfcb18d814d99ba7a5a8b98f2fe8539631d36ff9fc34cf7a836471",
+      "byte_length": 79722,
+      "body_hash_scope": "Retrieved representation; full body not stored. Frozen exact selected excerpt is separately hashed.",
+      "edition_translation": "Internet Encyclopedia of Philosophy current page; revision date not supplied in inspected page",
+      "rights_access_limits": "Publicly accessible reading; only brief quotation retained, at most 25 quoted words per source in this packet. No full article redistribution. Reopen cited sections for independent audit.",
+      "admitted_scope": "Weakening, inherited tradition and charity",
+      "disallowed_uses": [
+        "Not empirical history of all religions, proof of divinity, or authority to identify AG:NG with Vattimo. The primary Belief text was not inspected.",
+        "No historical influence established by resemblance. External scholarship does not establish what AG:NG claims."
+      ]
+    },
+    {
+      "access_date": "2026-10-11",
+      "admission_status": "ADMITTED",
+      "admitted_by": "C0, authenticated run-local evidence admission office only",
+      "admission_evidence": {
+        "workflow_id": "wf_0869644d71af484596873a786c6a594c",
+        "task_id": "task_cd275de8aced428f8348a282a862cc07",
+        "owner_approval_seq": 7738,
+        "owner_approval_event_hash": "e34f9c9d9638eb5070ddc6282ac4218e4a7aeffb17f94ee242dbdd6aca308438",
+        "custody_accepted_seq": 7742,
+        "write_fence": 4455,
+        "review_type": "C0_SOURCE_REVIEW_NOT_INDEPENDENT_AUDIT"
+      },
+      "supersedes": null,
+      "source_id": "E10",
+      "title": "Agency and Sovereignty: Georges Bataille's Anti-Humanist Conception of Child",
+      "author_or_responsible_body": "Sharon Hunter",
+      "source_type": "ACADEMIC_REFERENCE_OR_SCHOLARSHIP",
+      "date_version": "2020; Journal of Philosophy of Education 54(5):1186–1200; DOI 10.1111/1467-9752.12455; repository PDF uses pre-pagination pp. 1–15",
+      "location": "https://strathprints.strath.ac.uk/73760/1/Hunter_JPE_2020_Agency_and_sovereignty_Georges_Batailles_antihumanist_conception_of_child.pdf",
+      "provenance_class": "EXTERNAL",
+      "classification": "SECONDARY_PHILOSOPHICAL",
+      "scope_of_relevance": "Taboo/transgression interdependence, sovereignty and purposive agency",
+      "exact_passages_used": [
+        {
+          "external_excerpt_id": "E10",
+          "file": "EXTERNAL_EXCERPTS.v1.json",
+          "excerpt_sha256": "732c0ef3cf49cfcb1c4706f5f92e376c03816d447ed64e00d026d51576128f34",
+          "locator": "Repository PDF pp. 7–10 (1-based), especially p. 8 paragraph beginning A slack reading of Bataille",
+          "short_quote": "transgression reinforces and conﬁrms taboo"
+        }
+      ],
+      "citation_locator": "Repository PDF pp. 7–10 (1-based), especially p. 8 paragraph beginning A slack reading of Bataille",
+      "verification_status": "SELECTED_PASSAGES_REOPENED_SHORT_EXCERPT_MATCHED_WHITESPACE_ONLY_NOT_FULL_WORK_AUDIT",
+      "notes": "Selected philosophical paragraphs reviewed; childhood-education conclusions are outside admitted scope. The quote retained is Hunter's account, not a claim of direct Bataille-edition review. PDF fi ligature retained.",
+      "sha256": "46f89fc995a1b2032c3d21430b2b6f61a5fac21e6200e9a3c8b8df34e597a716",
+      "byte_length": 148095,
+      "body_hash_scope": "Retrieved representation; full body not stored. Frozen exact selected excerpt is separately hashed.",
+      "edition_translation": "2020; Journal of Philosophy of Education 54(5):1186–1200; DOI 10.1111/1467-9752.12455; repository PDF uses pre-pagination pp. 1–15",
+      "rights_access_limits": "Publicly accessible reading; only brief quotation retained, at most 25 quoted words per source in this packet. No full article redistribution. Reopen cited sections for independent audit.",
+      "admitted_scope": "Taboo/transgression interdependence, sovereignty and purposive agency",
+      "disallowed_uses": [
+        "Do not import the paper's pedagogical proposals into personal or sexual conduct. No equation of transgression with destruction of all limits, no empirical universality, no primary Bataille admission.",
+        "No historical influence established by resemblance. External scholarship does not establish what AG:NG claims."
+      ]
+    },
+    {
+      "access_date": "2026-10-11",
+      "admission_status": "ADMITTED",
+      "admitted_by": "C0, authenticated run-local evidence admission office only",
+      "admission_evidence": {
+        "workflow_id": "wf_0869644d71af484596873a786c6a594c",
+        "task_id": "task_cd275de8aced428f8348a282a862cc07",
+        "owner_approval_seq": 7738,
+        "owner_approval_event_hash": "e34f9c9d9638eb5070ddc6282ac4218e4a7aeffb17f94ee242dbdd6aca308438",
+        "custody_accepted_seq": 7742,
+        "write_fence": 4455,
+        "review_type": "C0_SOURCE_REVIEW_NOT_INDEPENDENT_AUDIT"
+      },
+      "supersedes": null,
+      "source_id": "E11",
+      "title": "Regulation of Romantic Love Feelings: Preconceptions, Strategies, and Feasibility",
+      "author_or_responsible_body": "Sandra J. E. Langeslag and Jan W. van Strien",
+      "source_type": "EMPIRICAL_ARTICLE",
+      "date_version": "2016-08-16; PLOS ONE 11(8):e0161087; DOI 10.1371/journal.pone.0161087",
+      "location": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0161087",
+      "provenance_class": "EXTERNAL",
+      "classification": "PRIMARY_EMPIRICAL",
+      "scope_of_relevance": "Bounded experimental distinction between felt attachment and infatuation",
+      "exact_passages_used": [
+        {
+          "external_excerpt_id": "E11",
+          "file": "EXTERNAL_EXCERPTS.v1.json",
+          "excerpt_sha256": "d2644f63489cd0552020d6341c0ad76d747b3ad8db8fa5115a98c74da39c1287",
+          "locator": "Abstract; Study 2 Methods/Participants and Results; Discussion limitation paragraphs",
+          "short_quote": "love down-regulation decreased subjective feelings of infatuation and attachment"
+        }
+      ],
+      "citation_locator": "Abstract; Study 2 Methods/Participants and Results; Discussion limitation paragraphs",
+      "verification_status": "SELECTED_PASSAGES_REOPENED_SHORT_EXCERPT_MATCHED_WHITESPACE_ONLY_NOT_FULL_WORK_AUDIT",
+      "notes": "Selected sections reviewed. Study 2 recruited 40 young adults, with 36 in EEG analyses; exploratory findings and mixed EEG patterns limit generalization.",
+      "sha256": "0889e2cbde29b1d5f67aed2798abe1422913668a480ab82e13cacfb22d05ece1",
+      "byte_length": 322558,
+      "body_hash_scope": "Retrieved representation; full body not stored. Frozen exact selected excerpt is separately hashed.",
+      "edition_translation": "2016-08-16; PLOS ONE 11(8):e0161087; DOI 10.1371/journal.pone.0161087",
+      "rights_access_limits": "Publicly accessible reading; only brief quotation retained, at most 25 quoted words per source in this packet. No full article redistribution. Reopen cited sections for independent audit.",
+      "admitted_scope": "Bounded experimental distinction between felt attachment and infatuation",
+      "disallowed_uses": [
+        "Not clinical advice, an obligation to regulate feelings, evidence of successful healing, or a universal definition of love/attachment.",
+        "No historical influence established by resemblance. External scholarship does not establish what AG:NG claims."
+      ]
+    }
+  ]
+}

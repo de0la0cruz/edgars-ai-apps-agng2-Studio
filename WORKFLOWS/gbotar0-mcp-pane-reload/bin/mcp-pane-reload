@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# Thin bridge → GbotAR0 face. Do not invent panes. Do not attest as Relay.
+exec /Users/edgardelacruz/Desktop/GbotAR0/bin/gbotar0 mcp-pane-reload "$@"

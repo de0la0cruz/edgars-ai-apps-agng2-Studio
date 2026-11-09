@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR10_ENDPOINT_REBIND_WRITE_FORWARD_PLAN",
+  "protocol": "AGNG-SECTOR10-COMPUTER-USE-CUSTODY/1.0.0",
+  "packageVersion": "1.0.6",
+  "status": "WORK_PACKAGE_CANDIDATE_NOT_SUBMITTED",
+  "precondition": "ONE_A0_V105_VERDICT_PUBLISHED_AND_EXACTLY_CONSUMED",
+  "waves": [
+    {
+      "ordinal": 1,
+      "name": "DISJOINT_FACTUAL_BINDING_REPAIR",
+      "parallel": [
+        "C0_EXACT_AEN_ENDPOINT_DELTA",
+        "A0_CURRENT_ENDPOINT_AND_SELF_TERMINAL_FACT",
+        "G0_LIVE_AGENTASTIC_PANE_AND_RESOURCE_FACT"
+      ]
+    },
+    {
+      "ordinal": 2,
+      "name": "MECHANICAL_REBIND_JOIN",
+      "serial": ["C0_EXACT_HOST_BINDING_CANDIDATE_JOIN"]
+    }
+  ],
+  "consumedSemanticAuditCount": 1,
+  "semanticAuditTasksInThisPlan": 0,
+  "w1ThroughW7Authorized": false,
+  "installAuthorized": false,
+  "tccMutationAuthorized": false,
+  "launchAgentMutationAuthorized": false,
+  "providerInvocationAuthorized": false,
+  "externalEffectsAuthorized": false
+}
+

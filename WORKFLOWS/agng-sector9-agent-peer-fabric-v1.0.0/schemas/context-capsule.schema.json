@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:sector9:context-capsule:1.0",
+  "title": "Sector 9 context capsule",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "layer", "createdAtUtc", "producerRoot", "contentType", "content"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR9_CONTEXT_CAPSULE"},
+    "layer": {"enum": ["L0", "L1", "L2", "L3", "L4"]},
+    "createdAtUtc": {"type": "string", "format": "date-time"},
+    "producerRoot": {"enum": ["C0", "A0", "G0"]},
+    "contentType": {"enum": ["application/json", "text/plain"]},
+    "baseCapsuleSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "content": {},
+    "redactions": {"type": "array", "items": {"type": "string", "maxLength": 80}, "maxItems": 32}
+  }
+}

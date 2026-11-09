@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "agng://sector12.5/live-header-verification-evidence/1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "status", "requestSha256", "adapterNonce", "bindingSha256", "predecessorManifestSha256", "executableSha256", "policySha256", "sourceSha256", "result", "cryptographicHeaderVerificationPerformed", "completeLightClient", "productInclusionProven", "gate4Pass", "green", "live"],
+  "properties": {
+    "schemaVersion": { "const": "1.0" },
+    "documentClass": { "const": "SECTOR12_5_LIVE_HEADER_VERIFICATION_EVIDENCE" },
+    "status": { "const": "LIVE_HEADER_CRYPTOGRAPHIC_VERIFICATION_EXECUTED_PRODUCT_INCLUSION_NOT_PROVEN" },
+    "requestSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "adapterNonce": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "bindingSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "predecessorManifestSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "executableSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "policySha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "sourceSha256": {
+      "type": "object",
+      "minProperties": 2,
+      "additionalProperties": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+    },
+    "result": { "$ref": "complete-light-client-result.schema.json" },
+    "cryptographicHeaderVerificationPerformed": { "const": true },
+    "completeLightClient": { "const": true },
+    "productInclusionProven": { "const": false },
+    "gate4Pass": { "const": false },
+    "green": { "const": false },
+    "live": { "const": false }
+  }
+}

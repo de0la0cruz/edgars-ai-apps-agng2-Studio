@@ -1,0 +1,162 @@
+{
+  "schemaVersion": "1.0.0",
+  "createdAtUtc": "2026-10-06T16:33:39.830Z",
+  "taskId": "task_ec3d76ce4f3c4693b643de7e8d492131",
+  "workflowId": "wf_2e325d37fc104e2f84f38935589b9519",
+  "ownerRequestId": "req_8162075b96eb4150a4db23a091239383",
+  "signedWorkPackageDigest": "83343448dd079f5e919c792694915974e1532274cc31c1c6664c672c7e0a2c78",
+  "ownerApprovedSeq": 7663,
+  "decision": "SCOPE_CORRECTED_OFFLINE_IMPLEMENTATION_COMPLETE_NOT_AUDIT_PASS",
+  "supersedesCandidate": {
+    "manifestSha256": "3eb2b2eb7e538d3cc024f474f846a58a504087b23b399bb5084360e526834aa6",
+    "preserved": true
+  },
+  "scopeCorrection": {
+    "predecessorOriginalTokenIntersections": 1,
+    "correctedOriginalTokenIntersections": 0,
+    "originalTaskScopesChanged": false,
+    "oldTaskScopesChanged": false
+  },
+  "tests": {
+    "runs": 3,
+    "testsPerRun": 94,
+    "failed": 0,
+    "skipped": 0,
+    "offlineOnly": true,
+    "predecessorPinsUnchanged": 60
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 5502,
+      "sha256": "67a3a8b1c3581ccdfcbc62ecf38abce12c0c3f8601b63916f4527b527b2c9b89"
+    },
+    {
+      "path": "adapter.test.mjs",
+      "bytes": 3141,
+      "sha256": "df6378b4325dfb891729da2a45c6cc237a2b82667776f0b88b78331ccc24fc29"
+    },
+    {
+      "path": "apply-scopes.json",
+      "bytes": 12008,
+      "sha256": "747e2f964e619ef06c8dcc369ba3380680de108048fc9bfd95f2de836221a0a4"
+    },
+    {
+      "path": "authenticated-live-adapter",
+      "bytes": 69,
+      "sha256": "011f284e8232ef6d89707b06b537e3e46468addd770aed504aa433b2a5f53783"
+    },
+    {
+      "path": "baseline.json",
+      "bytes": 69513,
+      "sha256": "05cadf187fd2d414c9fc620a354f2f92880ba2711f16680be626a19f2767e3ac"
+    },
+    {
+      "path": "common.mjs",
+      "bytes": 657,
+      "sha256": "4fe4c4b6beb3e795619252d434aaf524c073d3e632fbd5b16583b1d07152f8b9"
+    },
+    {
+      "path": "evidence/offline-tests.run1.txt",
+      "bytes": 7450,
+      "sha256": "f7946ba4cfbc8157a46edc213b847945ff0b07d65a6a34ff74199802716943d7"
+    },
+    {
+      "path": "evidence/offline-tests.run2.txt",
+      "bytes": 7447,
+      "sha256": "5affb9524667b7977ff25e1241260a2a7e7515082eb214bee7e2a705a6c0a497"
+    },
+    {
+      "path": "evidence/offline-tests.run3.txt",
+      "bytes": 7417,
+      "sha256": "b7f9c5f3d4e51f5fe65ff9df9ce8637d2029b6f1346b1fbb8227ba878724b10a"
+    },
+    {
+      "path": "fixture.mjs",
+      "bytes": 10105,
+      "sha256": "72e2c19cb35b7ce72b180fa0b55593b8067ecc98ead9ec02c99fc45f5faff88b"
+    },
+    {
+      "path": "live-entry.mjs",
+      "bytes": 3202,
+      "sha256": "e71034f021c5ea1c9a4482da243b5830842a18d60bc0da16d7b8a7f16d5163a1"
+    },
+    {
+      "path": "live-gates.mjs",
+      "bytes": 11782,
+      "sha256": "c3ae85ac69facc94c5d01591e71aa2185c2ea70e6a0cc4351b4b61a8a0be3309"
+    },
+    {
+      "path": "offline-fixture-test-runner",
+      "bytes": 45,
+      "sha256": "f23a08b9b80d77970806be49b171a7202befac3cf83a968d91681c4fe2ed715e"
+    },
+    {
+      "path": "offline-fixture-test-runner.mjs",
+      "bytes": 3443,
+      "sha256": "e587487ac35ecd795b69bd2eed04fff0e59b94b5fadfb68fd255ba85913b1c59"
+    },
+    {
+      "path": "package.json",
+      "bytes": 136,
+      "sha256": "033dea65190d8f6307807774f2aec63c56e7492ebb3414004ecc7c90441b0cf4"
+    },
+    {
+      "path": "policy.mjs",
+      "bytes": 1593,
+      "sha256": "6a0c00d4e494939dc14ea9c47ad96a1d2ad6a0820c073407b547b8f2390c4a9d"
+    },
+    {
+      "path": "predecessor-apply-scopes.json",
+      "bytes": 11769,
+      "sha256": "119dde7b67f8a0af38a205277871d9b675627bdc322c1cf7c50e4d1085f4c9cb"
+    },
+    {
+      "path": "predecessors.json",
+      "bytes": 9172,
+      "sha256": "54431b5fb6477913a0313d1623b90e0f30031dd6b2ad3a487236aa3387709f5a"
+    },
+    {
+      "path": "process-identity.mjs",
+      "bytes": 3541,
+      "sha256": "4e45c287280d66a32bf6ee7d9d7b6be0925215ddd10e39f3e58bea89029effe3"
+    },
+    {
+      "path": "reconcile.mjs",
+      "bytes": 19336,
+      "sha256": "4dd89533677299b195d3f5fccc4f3d7a91e41b5a69e4f68997af68396d1a72ed"
+    },
+    {
+      "path": "reconcile.test.mjs",
+      "bytes": 16165,
+      "sha256": "bc584e243a43c6ce49dec91a1e146ed83c9f55d5e4a728e1dfc469a85ee95e35"
+    },
+    {
+      "path": "suite.mjs",
+      "bytes": 60,
+      "sha256": "0c1f9cd0a4f14372b0c4b906674128d799e19131a701c25f61645d4272b1ed5f"
+    }
+  ],
+  "blockingImplementationMissList": [],
+  "remainingGates": [
+    "DESIGNATED_A0_CHANGED_CONTRACT_AUDIT",
+    "AUDIT_TRANSPORT_QUORUM",
+    "G0_SEPARATELY_SIGNED_APPLY_CUSTODY",
+    "G0_AUTHENTICATED_PLAN_AND_EXACT_RECONCILIATION",
+    "ORIGINAL_TASK_START_AND_FRESH_M06"
+  ],
+  "liveApplied": false,
+  "applicationReady": false,
+  "passClaimed": false,
+  "admitted": false,
+  "integrated": false,
+  "green": false,
+  "live": false,
+  "productGreen": false,
+  "productLive": false,
+  "generationComplete": false,
+  "engineStarted": false,
+  "providerStarted": false,
+  "path1Hold": true,
+  "runtimeStop": "STOP_THIS_AUDIT_BOUND_RUNTIME_SELECTION_NOT_DEFINED"
+}

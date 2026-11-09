@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "agng-aen-deployment-ratchet-v1",
+  "recordedAt": "2026-07-20T12:08:45Z",
+  "instruction": {
+    "parent": {
+      "identity": "agng-three-deployment-live-ratchet-v1",
+      "sha256": "06da620ee6e93f6f76e9ca1cf4feb8f5ea82997e2b5e64db5b81c23e5b190546"
+    },
+    "addendum": {
+      "identity": "agng-three-deployment-live-ratchet-source-correction-v1",
+      "sha256": "6c52268ed086d987a544eda6b7c1b7ed9deebc7b3eb50b7d8cae23481be99d42",
+      "reviewedParentSha256": "06da620ee6e93f6f76e9ca1cf4feb8f5ea82997e2b5e64db5b81c23e5b190546"
+    },
+    "precedence": "ADDENDUM_NARROWLY_CORRECTS_PARENT"
+  },
+  "observedState": {
+    "aen": "A1_POLICY_PIN_PARTIAL_IMPLEMENTED_NOT_RUNNABLE",
+    "d0": {
+      "milestone": "LIVE_PROXY_UNPRIVILEGED",
+      "evidence": "LIVE_VERIFIED",
+      "lessonState": "OPEN"
+    },
+    "d1a": "NOT_DEPLOYED",
+    "d1": "NOT_DEPLOYED",
+    "i1": "NOT_DEPLOYED",
+    "d2": "NOT_DEPLOYED"
+  },
+  "milestoneVocabulary": {
+    "d1a": "AEN_CHAIN_BOOTSTRAP_DEPLOYED_AUDIT_PENDING",
+    "d1": "BLOCKCHAIN_LOCAL_DEVNET_LIVE_VERIFIED_OPEN",
+    "i1": "INTEGRATION_CANARY_DEPLOYED_AUDIT_PENDING",
+    "d2": "FULL_APPLICATION_PREVIEW_LIVE_VERIFIED_OPEN"
+  },
+  "d1aEntryGate": [
+    "EXACT_SOURCE_COMMITTED",
+    "REPRODUCIBLE_BUILD_AND_SBOM_GREEN",
+    "BINARY_OR_IMAGE_AND_SANITIZED_GENESIS_BOUND_TO_COMMIT",
+    "RUNTIME_KEYS_AND_STATE_OUTSIDE_SYNCHRONIZED_ROOTS",
+    "ACTUAL_SOCKETS_LOOPBACK_ONLY",
+    "ALL_USER_TRANSACTION_AND_SIGNING_AUTHORITY_DISABLED"
+  ],
+  "executionBoundary": {
+    "nodeMayLaunchFromA1": false,
+    "userTransactionsMayActivateAtD1a": false,
+    "d1aCompositionPolicy": "SEPARATELY_VERSIONED_COMETBFT_ONLY_CGO_DISABLED_ALLOWED",
+    "stackV0Target": "LATER_D1_COSMOS_SDK_EVM_TARGET",
+    "d1aMayClaimLiveVerified": false,
+    "i1MayClaimD2Acceptance": false,
+    "publicAenAllowed": false,
+    "realValueAllowed": false,
+    "cloudToAenTransactionPathAllowed": false
+  }
+}

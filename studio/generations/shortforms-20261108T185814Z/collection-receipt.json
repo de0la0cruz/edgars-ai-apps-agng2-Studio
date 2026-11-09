@@ -1,0 +1,163 @@
+{
+  "schema": "agng.astra-shortforms.delivery.v1",
+  "observed_at_utc": "2026-11-08T19:13:35.229490+00:00",
+  "authoring_model": "gpt-6-astra",
+  "reasoning_effort": "ultra",
+  "owner_selection": "Use Astra Ultra for all 1,766 items",
+  "total": 1766,
+  "normalized_duplicate_bodies": 0,
+  "sections": [
+    {
+      "kind": "maxims",
+      "filename": "astra-maxims.txt",
+      "source_prefix": "M",
+      "output_prefix": "M",
+      "expected": 101,
+      "title": "I. 101 MAXIMS",
+      "source_sha256": "b1a8739a56d8761377c1827c133e64a68d83edaf9c0375b64f5d0017c8b545c1",
+      "word_count": 1314,
+      "min_words": 8,
+      "max_words": 19,
+      "repeated_openings": [
+        [
+          "give a guest",
+          1
+        ],
+        [
+          "return borrowed things",
+          1
+        ],
+        [
+          "when you correct",
+          1
+        ],
+        [
+          "do not make",
+          1
+        ],
+        [
+          "a shared table",
+          1
+        ],
+        [
+          "put the limit",
+          1
+        ],
+        [
+          "give your best",
+          1
+        ],
+        [
+          "credit the person",
+          1
+        ]
+      ]
+    },
+    {
+      "kind": "apothegms",
+      "filename": "astra-apothegms.txt",
+      "source_prefix": "C",
+      "output_prefix": "A",
+      "expected": 666,
+      "title": "II. 666 APOTHEGMS",
+      "source_sha256": "c0528be1cc79849eda794f43ad096e7bf08e6e3744d26346f10fc60e631d8a9a",
+      "word_count": 8896,
+      "min_words": 8,
+      "max_words": 18,
+      "repeated_openings": [
+        [
+          "a person s",
+          9
+        ],
+        [
+          "an institution s",
+          3
+        ],
+        [
+          "the person who",
+          3
+        ],
+        [
+          "someone else s",
+          3
+        ],
+        [
+          "the right to",
+          2
+        ],
+        [
+          "the generous interpretation",
+          2
+        ],
+        [
+          "a person can",
+          2
+        ],
+        [
+          "the stranger s",
+          2
+        ]
+      ]
+    },
+    {
+      "kind": "paradoxes",
+      "filename": "astra-paradoxes.txt",
+      "source_prefix": "P",
+      "output_prefix": "P",
+      "expected": 999,
+      "title": "III. 999 PARADOXES",
+      "source_sha256": "6ff01082de3b5025a7e103d7c76be7406323aec15ffb1475ca173658c2cfa8df",
+      "word_count": 17680,
+      "min_words": 11,
+      "max_words": 22,
+      "repeated_openings": [
+        [
+          "he wanted to",
+          10
+        ],
+        [
+          "she wanted to",
+          10
+        ],
+        [
+          "a person can",
+          4
+        ],
+        [
+          "she refused to",
+          3
+        ],
+        [
+          "she learned to",
+          3
+        ],
+        [
+          "he wanted a",
+          3
+        ],
+        [
+          "the family kept",
+          3
+        ],
+        [
+          "she made the",
+          3
+        ]
+      ]
+    }
+  ],
+  "provider_roles": {
+    "maxims": "OpenAI Astra",
+    "apothegms": "OpenAI Astra",
+    "paradoxes": "OpenAI Astra"
+  },
+  "registry_derived": false,
+  "million_essay_run_output": false,
+  "utf8_bytes": 189985,
+  "sha256": "f424d0cd97b545be3470ae93c0902bcae6b8b4dbbf37a3a45873fbd08b820e25",
+  "local_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/studio/generations/shortforms-20261108T185814Z/AGNG - 1766 Short Forms - Astra Ultra - 20261108T185814Z.txt",
+  "desktop_path": "/Users/edgardelacruz/Desktop/agng2/Generations/AGNG - 1766 Short Forms - Astra Ultra - 20261108T185814Z.txt",
+  "icloud_path": "/Users/edgardelacruz/Library/Mobile Documents/com~apple~CloudDocs/AGNG2/Generations/AGNG - 1766 Short Forms - Astra Ultra - 20261108T185814Z.txt",
+  "destination_byte_readbacks": "PASS",
+  "icloud_upload": "NOT_YET_OBSERVED"
+}

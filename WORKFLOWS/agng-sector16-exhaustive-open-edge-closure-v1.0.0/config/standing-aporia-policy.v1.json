@@ -1,0 +1,20 @@
+{
+  "schema": "agng.sector16.standing-aporia-policy.v1",
+  "protocol": "AGNG-SECTOR16-EXHAUSTIVE-OPEN-EDGE-CLOSURE/1.0.0",
+  "disposition": "TERMINAL_PRESERVED_NOT_ACTIONABLE_OPEN_WORK",
+  "classes": [
+    {"id":"A-SR","members":"APORIA-SR-01 through APORIA-SR-06","count":6},
+    {"id":"A-RD","members":"SALIENT plus APORIA-RD-01 through APORIA-RD-13","count":14},
+    {"id":"A-SYS","members":"APORIA-SYS-01 through APORIA-SYS-24","count":24},
+    {"id":"A-ENG","members":"Q-043, Q-044, Q-045 protected engine pairs","count":3},
+    {"id":"A-KOAN-SEAM","members":"Series 1 Cross-Cycle Seams","count":9},
+    {"id":"A-KOAN-W2","members":"Wave 2 question transforms","count":7}
+  ],
+  "rules": [
+    "A standing aporia is a typed terminal object, not an unfinished task.",
+    "No executor may delete, synthesize away, or mark one pole false merely to reach green.",
+    "A koan transform is not an additional inventory row.",
+    "Only the eight SYS rows inside the 104-row inventory require new Sector 16 dispositions.",
+    "Future evidence may create a successor observation without erasing the preserved aporia."
+  ]
+}

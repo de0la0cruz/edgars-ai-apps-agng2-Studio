@@ -1,0 +1,91 @@
+{
+  "candidate": {
+    "bytes": 7527,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-l/candidate.json",
+    "sha256": "d9b0d7d9ac536ff86385fb55e406ebb95915d3858f2b73e351c4083000e3a032"
+  },
+  "legacy_A0_claimed": false,
+  "raw": {
+    "bytes": 14451,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-l/critique.0.raw.json",
+    "sha256": "c54111683f170a8ae031d2a2e12b604629222f5cb3c4a48126fc061e45585c33"
+  },
+  "review": {
+    "avoids_truth_promotion": false,
+    "decision": "REVISE",
+    "grounded": false,
+    "issues": [
+      "summary: says both documents emphasise 'the limitations of parsing'. D2's admissible quotes are about fusion, instruments and shared bytes, not parsing, so D1's subject is wrongly applied to D2.",
+      "claims.0: changes 'that theory's only public form' to 'the only form' and drops the qualifier 'public'.",
+      "claims.0: 'imposes a theory' and 'rather than the document's content' are not in the admissible quotes D1Q002 and D1Q003. 'parser≠document' and 'built to find' appear only in quotes this claim does not cite.",
+      "claims.1: drops the condition 'instruments that share their input' and turns 'Fusion orders retrieval' into 'fusion creates a single instrument-like system'. The admissible quotes do not show that fusion creates anything.",
+      "claims.1: adds 'or conclusive'. The quote says only 'cannot be mistaken for clean'.",
+      "alternative: the D1 and D2 quotes are only 'note:' metadata lines, which cannot support a content claim on their own.",
+      "alternative: 'parser≠document' does not reject the claim that 'parsing is essential for structure', so there is a mismatch. The opposing readings are not drawn from the sources (strawman), and 'explicitly reject' overstates what the quotes say.",
+      "counterpressure: drops the condition in D2Q007 that agreement 'would multiply confidence if the surfaces were independent'. The claim states unconditionally that agreement does not multiply confidence, which contradicts that condition.",
+      "counterpressure: 'challenging the idea that fusion increases certainty' moves the point from 'agreement across surfaces' to 'fusion' without admissible support.",
+      "The draft leaves out important source qualifications: both documents are marked PROPOSED_NOT_CANONICAL_NOT_APPROVED; D1 says 'the disclaimer is part of the finding' and 'unmarked≠unordered'; and D2 says 'rank orders a pool' and 'seed≠result'.",
+      "The limitations are generic. They describe what the texts do not cover but do not state the sources' own counterpoints, such as D2's line that a rank is 'a statement about the pool, and never yet about the world'.",
+      "There is no substantive alternative reading: the 'alternative' section only sets up a reading the documents themselves reject."
+    ],
+    "per_claim": [
+      {
+        "claim_id": "summary",
+        "grounded": false,
+        "issues": [
+          "Says both documents stress 'limitations of parsing', but D2's quotes (D2Q002, D2Q008) are about fusing instruments that share an input, not parsing.",
+          "'Substantive truth claims' is a loose summary. D1Q002 says 'read as counts, believed as structure' and D2Q002 says 'instruments, not witnesses'; neither speaks of truth claims."
+        ],
+        "rationale": "D1Q002 and D1Q010 support D1 treating parser output as the parser's theory and decisions. D2Q002 and D2Q008 support D2's view that fused surfaces are instruments that share an input ('one instrument with four dials', 'read the same bytes'). The claim's opening clause applies 'the limitations of parsing' to both documents, which wrongly gives D1's subject to D2. The later split ('D2 on fusion') is closer to the quotes. The shared caution is loosely supported, but the first clause misattributes the subject.",
+        "source_attribution_correct": false
+      },
+      {
+        "claim_id": "claims.0",
+        "grounded": false,
+        "issues": [
+          "'Only form' drops the qualifier 'public' from 'that theory's only public form'.",
+          "'Imposes a theory' turns 'a parser is a theory' into an action that D1Q002 does not state.",
+          "'Rather than the document's content' is not in D1Q002 or D1Q003."
+        ],
+        "rationale": "D1Q002 says a parser 'is a theory of a document with no way to state its own theory, so the census is that theory's only public form — read as counts, believed as structure.' The attribution to D1 is correct. The claim, however, changes 'is a theory' to 'imposes a theory' and drops 'public'. It also adds a contrast with the document's content, which the admissible quotes don't make. D1Q003 is about heading depth recording patience and does not support any part of the claim. The relationship is not preserved.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.1",
+        "grounded": false,
+        "issues": [
+          "Drops the condition 'instruments that share their input' and wrongly makes fusion the cause of a single instrument.",
+          "D2Q002 says 'Fusion orders retrieval'; the claim instead says fusion 'creates a single instrument-like system'.",
+          "'Or conclusive' is added; D2Q003 says only 'cannot be mistaken for clean'."
+        ],
+        "rationale": "D2Q002 says that four converging surfaces are 'four instruments, not four witnesses', and that 'the word for instruments that share their input is one instrument with four dials.' The 'one instrument' point depends on the instruments sharing an input. The claim drops that condition and makes fusion the cause. D2Q003 supports keeping the remainder so the result 'cannot be mistaken for clean', but the claim adds 'conclusive'. The attribution to D2 is correct; the relationship and its scope are not preserved.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "alternative",
+        "grounded": false,
+        "issues": [
+          "Rests only on 'note:' metadata header lines, which cannot support a content claim on their own.",
+          "'Parser≠document' does not reject the reading that 'parsing is essential for structure'; the claim misreads the note.",
+          "The alternative readings are set up by the drafter rather than drawn from the sources, and 'explicitly reject these interpretations' overstates the quotes."
+        ],
+        "rationale": "D2Q001 does contain 'fusion≠corroboration', which fits rejecting 'fusion as a necessary method for corroboration'. D1Q001's 'parser≠document' separates the parser from the document. It says nothing about whether parsing is essential for structure, so it does not reject that reading. Both quotes are metadata notes, not body text. The inference ends by saying both texts 'explicitly reject' readings that are not shown to come from the sources. It is not a bounded, well-supported interpretation, and it offers no real alternative reading.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "counterpressure",
+        "grounded": false,
+        "issues": [
+          "Drops the condition in D2Q007 that agreement 'would multiply confidence if the surfaces were independent', which turns a conditional statement into an unconditional one.",
+          "Leaves out the stated reason, 'They read the same bytes'.",
+          "Changes the subject from 'agreement across surfaces' to 'fusion increases certainty'."
+        ],
+        "rationale": "D2Q007 and D2Q008 together say that agreement 'would multiply confidence if the surfaces were independent. They read the same bytes. What multiplies is not confidence but the number of places the same reading is written down.' The source says confidence fails to multiply because the surfaces share their input. The claim says flatly that agreement across surfaces does not multiply confidence. That contradicts the source's conditional, which says agreement would multiply confidence if the surfaces were independent. The closing clause about fusion and certainty also changes the subject without admissible support. The attribution to D2 is correct, but a key condition is lost.",
+        "source_attribution_correct": true
+      }
+    ],
+    "preserves_qualifications": false,
+    "rationale": "All five claims have problems. Some apply a property to the wrong subject, as when the summary attributes parsing limitations to D2. Others drop qualifiers or conditions: 'public' in claims.0, 'share their input' in claims.1, and 'if the surfaces were independent' in counterpressure. Some add wording the quotes don't contain: 'imposes', 'rather than content', 'conclusive', and the switch from 'fusion orders retrieval' to fusion creating a system. The 'alternative' claim rests only on metadata notes and doesn't connect them to the readings it says are rejected. Source titles do match their paths, but source qualifications such as the non-canonical status and 'the disclaimer is part of the finding' are not preserved. Dropping conditions makes conditional source statements read as unconditional findings, which counts as truth promotion."
+  },
+  "reviewer": "SEPARATE_PROCESS_CONTEXT_ANTHROPIC_CLOUD_REVIEW"
+}

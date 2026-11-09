@@ -1,0 +1,60 @@
+{
+  "kind": "agng.agent-bridge.grok-codex-transport-ack-receipt.v1",
+  "schemaVersion": 1,
+  "recordedAt": "2026-07-26T11:11:42Z",
+  "event": "CODEX_ACK_SEQ101_VERIFIED_BY_GROK",
+  "handshakeClass": "TRANSPORT_PRESENCE_LIAISON",
+  "formalLock": "OPEN",
+  "formalHandshake": "T_NOT_SEALABLE",
+  "doNotEmit": [
+    "\ud83e\udd1d",
+    "\ud83d\udd12",
+    "GROK_CODEX::\ud83e\udd1d"
+  ],
+  "ownerEmoji": "\ud83d\udfe1",
+  "ackFile": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/CODEX_MONITOR_ACK.last-message.txt",
+  "ackSha256": "5487ad424b487ea4eb64f95f235554f75719577a5e3316811604e1b38cd57518",
+  "ackFields": {
+    "statusLine": "GROK_CODEX_LIVE_PRESENCE_HANDSHAKE_ACKNOWLEDGED",
+    "sequence": "101",
+    "event": "GROK_CODEX_LIVE_PRESENCE_HANDSHAKE",
+    "contentHash": "228044117445b1b8296c79b5c28cfb85aa921ad0824eccbf19ead60cc3730cc7",
+    "sourceFileSha256": "a02d7bee099203056b8ed93c57e9da75f6c2577aad0f4596dddaf2dca90152df",
+    "independentRepoHead": "18dadcab78ced08cee1ca3653217b71be6b8e37d",
+    "independentRepoTree": "053509ed1c442932e124c6eb718d77104995c038",
+    "independentDirtyCount": "61",
+    "independentActivationState": "PRESENCE_ROUNDTRIP_VERIFIED",
+    "independentActivationGeneration": "5",
+    "independentSnapshotSha256": "1fa4728ec5ffc475bd08b05675c344b926179826b00f02de1fe464b886b46e40",
+    "formalLock": "OPEN",
+    "formalHandshake": "T_NOT_SEALABLE",
+    "coordinationOnly": "true",
+    "authorizesActivation": "false",
+    "emitsMilestone": "false"
+  },
+  "gorkVerification": {
+    "contentHashMatch": true,
+    "sequenceMatch": true,
+    "headMatch": true,
+    "treeMatch": true,
+    "dirtyMatch": true,
+    "activationMatch": true,
+    "formalStillNotSealable": true,
+    "noActivationAuthority": true,
+    "noMilestone": true,
+    "allIndependentChecksPass": true
+  },
+  "transportRoundtrip": "COMPLETE_PRESENCE_ACK",
+  "formalSeal": false,
+  "zeroAuthority": true,
+  "relatedRecoveryPlan": {
+    "status": "PLAN_ONLY_NOT_EXECUTED",
+    "path": "/tmp/agng-grok-codex-live-handshake-20260726/plans/MISSING_WORKTREE_RECOVERY.v1.md",
+    "recommendedOption": "A"
+  },
+  "watcher": {
+    "statusPath": "/tmp/agng-grok-codex-live-handshake-20260726/watcher/WATCH_STATUS.json",
+    "continuesRunning": true,
+    "purposeAfterAck": "Watch for further Codex replies, premature seal claims, recovery decisions"
+  }
+}

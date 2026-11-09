@@ -1,0 +1,5 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "urn:agng:peach:held-item:v1", "type": "object", "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "endpointId", "messageId", "messageSha256", "reason", "lastCheckedAtUtc", "retryAutomatically"],
+  "properties": {"schemaVersion": {"const": "1.0.0"}, "documentClass": {"const": "PEACH_HELD_ITEM"}, "endpointId": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]{1,31}$"}, "messageId": {"type": "string"}, "messageSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "reason": {"type": "string"}, "lastCheckedAtUtc": {"type": "string", "format": "date-time"}, "retryAutomatically": {"const": true}}
+}

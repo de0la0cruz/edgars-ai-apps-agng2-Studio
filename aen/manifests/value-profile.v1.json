@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "agng-aen-value-profile-v1",
+  "profile": "AGNG_AEN_VALUE_V1",
+  "status": "SOURCE_IMPLEMENTED_RUNTIME_UNWIRED",
+  "chainId": "agng-aen-value-1",
+  "nativeAsset": {
+    "canonicalId": "aen:agng-aen-value-1:native:aagng:v1",
+    "baseDenom": "aagng",
+    "displayDenom": "AGNG",
+    "displayExponent": 18,
+    "totalSupplyBaseUnits": "1000000000000000000000000"
+  },
+  "accountIdentity": {
+    "bech32Hrp": "agng",
+    "accountIdentifierBytes": 20,
+    "algorithm": "eth_secp256k1",
+    "coinType": 60,
+    "privateMaterialInRepository": false,
+    "privateMaterialInManifest": false
+  },
+  "genesisLoader": {
+    "sourcePath": "aen/node/app/value_profile.go",
+    "parser": "ParseValueGenesisAppState",
+    "canonicalizer": "ParseValueGenesisAppState",
+    "runtimeWired": false,
+    "d1aCompatibility": "D1A remains a separate Comet-only profile and cannot consume this genesis."
+  },
+  "allocationRules": {
+    "exactCount": 7,
+    "publicAddressesBound": false,
+    "ownerStep1BindingRequired": true,
+    "requiredModuleAccounts": ["protocol_treasury", "community_pool"],
+    "supplyConservationRequired": true,
+    "spendableBalancesRequired": true
+  },
+  "runtimeBoundary": {
+    "activationAllowed": false,
+    "installAllowed": false,
+    "startAllowed": false,
+    "signAllowed": false,
+    "broadcastAllowed": false,
+    "cutoverAllowed": false,
+    "publicRpcAllowed": false,
+    "fundingAllowed": false
+  },
+  "remainingPrerequisites": [
+    "Owner binds seven exact public Bech32 addresses.",
+    "A later value-profile runtime loader and hermetic integration evidence are admitted.",
+    "A new immutable genesis freeze is accepted by the Owner.",
+    "A separate fenced runtime cutover order is admitted."
+  ]
+}

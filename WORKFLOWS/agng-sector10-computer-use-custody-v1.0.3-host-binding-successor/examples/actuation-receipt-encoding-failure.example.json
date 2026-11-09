@@ -1,0 +1,9 @@
+{
+  "actuationOutcomeEstablished": false,
+  "custodyTransferred": false,
+  "documentClass": "AGNG_COMPUTER_USE_ACTUATION_RECEIPT_ENCODING_FAILURE",
+  "errorCode": "RECEIPT_ENCODING_FAILED",
+  "schemaVersion": "1.0",
+  "semanticOutcomeEstablished": false,
+  "terminal": "ACTUATION_RECEIPT_ENCODING_FAILED_QUERY_BROKER"
+}

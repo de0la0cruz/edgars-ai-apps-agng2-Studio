@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "1.1.0",
+  "documentClass": "PEACH_WATCHER_ROOT_CONFIG",
+  "status": "DORMANT_AWAITING_CURRENT_HANDSHAKE_CUSTODY",
+  "protocolId": "AGNG_ROOT_AGNOSTIC_PEACH_INBOX_WATCHER_V1_1",
+  "rootId": "REPLACE_WITH_A0_C0_CUR0_OR_G0",
+  "rootEpoch": "REPLACE_WITH_64_LOWERCASE_HEX",
+  "controlRoot": "REPLACE_WITH_ABSOLUTE_LOCAL_DOT_AGNG_PARENT",
+  "paths": {
+    "inboxFlat": ".agng/inbox/REPLACE_ROOT",
+    "inboxIncoming": ".agng/inbox/REPLACE_ROOT/incoming",
+    "inboxReceipts": ".agng/inbox/REPLACE_ROOT/receipts",
+    "inboxQuarantine": ".agng/inbox/REPLACE_ROOT/quarantine",
+    "outboxPending": ".agng/outbox/REPLACE_ROOT/pending",
+    "outboxDelivered": ".agng/outbox/REPLACE_ROOT/delivered",
+    "stateRoot": ".agng/state/REPLACE_ROOT/peach-watcher",
+    "ledgerBacklog": ".agng/ledger/backlog/REPLACE_ROOT"
+  },
+  "flatInboxIngress": {
+    "mode": "BASELINE_EXISTING_THEN_AUTOPUBLISH_NEW_REFERENTIAL_ONLY",
+    "baselineRequiredBeforeWatcherStart": true,
+    "autoPublishNewReferentialMessages": true,
+    "requireExactSidecar": true,
+    "retainFlatSource": true,
+    "maximumEntriesPerDrain": 128,
+    "nonReferentialAutoExecutionAllowed": false
+  },
+  "trustRoots": [
+    {"id": "AGNG_PROJECT", "absolutePath": "REPLACE_WITH_ABSOLUTE_PROJECT_ROOT"}
+  ],
+  "peerInboxRoutes": [
+    {"rootId": "REPLACE_WITH_CURRENT_COUNTERPARTY_ROOT", "incomingAbsolutePath": "REPLACE_WITH_ABSOLUTE_COUNTERPARTY_INCOMING_INBOX"}
+  ],
+  "handshakeCustodyGate": {
+    "state": "DORMANT_NOT_CURRENT",
+    "proofBundlePath": "REPLACE_WITH_ABSOLUTE_PROOF_BUNDLE_PATH",
+    "proofBundleSha256": "REPLACE_WITH_64_LOWERCASE_HEX",
+    "currentFenceSha256": "REPLACE_WITH_64_LOWERCASE_HEX",
+    "expiresAtUtc": "REPLACE_WITH_RFC3339_UTC"
+  },
+  "allowedWorkflowEffectClasses": ["READ_ONLY_AUDIT", "LOCAL_SOURCE_AND_TEST", "OWNER_AUTHORIZED_BOUNDED_EFFECT"],
+  "polling": {"activeIntervalMs": 15000, "maximumIdleIntervalMs": 120000, "stabilityWindowMs": 1000},
+  "loadBarrier": {"enabled": true, "oneMinuteMaximumForHeavy": 4, "safetyAndTransportExempt": true},
+  "executorBridge": {"mode": "ROOT_AGENT_READY_QUEUE", "messageSuppliedCommandAllowed": false},
+  "chainAnchorAdapter": {"state": "PENDING_IMPLEMENTATION", "typedTransactionRequired": true, "memoTransferFallbackAllowed": false},
+  "secretMaterialIncluded": false
+}

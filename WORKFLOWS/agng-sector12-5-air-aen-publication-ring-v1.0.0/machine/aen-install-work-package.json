@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR12_5_AEN_INSTALL_WORK_PACKAGE",
+  "protocol": "AGNG-SECTOR12.5-AIR-AEN-PUBLICATION-RING/1.0.0",
+  "status": "OWNER_ISSUED_UNPUBLISHED_SUCCESSOR",
+  "workPackageId": "s12-5-air-aen-publication-ring-v1",
+  "objective": "Enable all nine Air lanes to author allowlisted real AEN publications and broadcast immutable Mini-approved signed transactions while Mini A0/C0/G0 retain sole approval and key custody.",
+  "requiredEndpoints": {"mini": 9, "air": 9, "airPublicationAuthors": 9, "miniApprovers": ["MINI/A0", "MINI/C0", "MINI/G0"]},
+  "requiredInputs": ["LIVE_SECTOR11_TOPOLOGY", "LIVE_AEN_CHAIN_ADMISSION", "FOUR_PUBLIC_RPC_BINDING", "PINNED_AEND_BINARY_AND_SOURCE", "EXACT_PUBLICATION_MSG_AND_QUERY_BINDING", "MINI_SIGNER_PARTITIONS", "CURRENT_LIGHT_CLIENT_TRUST"],
+  "authorizedLocalEffects": ["APPEND_ONLY_PACKAGE_INSTALL", "AGENT_INSTRUCTION_IMPORT", "CURRENT_SESSION_ADOPTION_RELAY"],
+  "authorizedChainEffectsAfterAllGates": ["ONE_AIR_G0_ALLOWLISTED_NONVALUE_CANARY", "ROUTINE_ALLOWLISTED_AEN_PUBLICATION_AFTER_EXACT_MINI_DOMAIN_ROOT_APPROVAL"],
+  "forbiddenEffects": ["BANK_TRANSFER", "STAKING", "DISTRIBUTION", "GOVERNANCE", "VALIDATOR_OR_CONSENSUS", "EVIDENCE_OR_SLASHING", "MINT", "UPGRADE", "AUTHZ", "FEEGRANT", "GROUP", "IBC", "CONTRACT_ADMIN_OR_MIGRATION", "NEW_MESSAGE_TYPE", "AIR_KEY_CUSTODY", "AIR_APPROVAL", "UNKNOWN_AUTO_RETRY"],
+  "writeMode": "WRITE_FORWARD"
+}

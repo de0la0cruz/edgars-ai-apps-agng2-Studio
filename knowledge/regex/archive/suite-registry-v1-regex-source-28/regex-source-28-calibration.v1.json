@@ -1,0 +1,1084 @@
+{
+  "schema_version": "agng-source-folder-calibration-v1",
+  "overlay_id": "regex-source-28-calibration",
+  "overlay_version": "1.0.0",
+  "origin": "source_folder_calibration",
+  "created": "2026-08-18",
+  "default_enabled": true,
+  "source_folder": "REGEX SOURCE",
+  "file_count": 28,
+  "base_database_sha256": "6282609efd8f88126b6cf4d7b81e82fa49b95d1125a98b21f51aacde7c5ee9d9",
+  "authorization": {
+    "basis": "owner_direct_instruction",
+    "authorized_on": "2026-08-18",
+    "instruction": "Update REGEX from every file in REGEX SOURCE. Careful calibrated update. Add gaps, nuances, new criteria. Do not blindly overwrite."
+  },
+  "register_discipline": {
+    "category_regex_or_anchored_cooccurrence": true,
+    "anchor_families": [
+      "AG:NG",
+      "para-real",
+      "monad",
+      "archive"
+    ],
+    "corpus_names_are_lexical_correspondences_not_truth_verdicts": true,
+    "no_fifteenth_category": true,
+    "no_generic_article_noun_promotion": true
+  },
+  "provenance_note": "Additive source-folder calibration from the owner-supplied 28-file REGEX SOURCE directory. Successor copies of AntiGod, NotGod, and joined-name volumes do not replace audited C01-C18 identities. New Holobrain, HoloGenesis, Holographic Bitcoin, and TET-join phrases are lexical occurrence only.",
+  "surface_variant_policy": {
+    "unicode_whitespace": true,
+    "hyphen_and_unicode_dash_separators": true,
+    "case_insensitive": true,
+    "note": "Only declared surface forms are authoritative. Matcher permits Unicode whitespace and hyphen or dash separators."
+  },
+  "sources": [
+    {
+      "filename": "AntiGod v1.txt",
+      "sha256": "a668f86a9f666b520f43f25823b65239e419d5f3bd3ca9c573b46088d392599a",
+      "bytes": 392974,
+      "unicode_logical_line_count": 6215,
+      "word_count": 55080,
+      "family": "antigod_volume",
+      "relation_to_audited_contract": "successor_copy_not_c01_c17_replacement"
+    },
+    {
+      "filename": "AntiGod v2.txt",
+      "sha256": "a9004c349c0181c9c3158a2610787c78c56403490f2fa157aa546db2d076f837",
+      "bytes": 314432,
+      "unicode_logical_line_count": 4464,
+      "word_count": 46743,
+      "family": "antigod_volume",
+      "relation_to_audited_contract": "successor_copy_not_c01_c17_replacement"
+    },
+    {
+      "filename": "AntiGod v3.txt",
+      "sha256": "8eb60023c19ae3b4795231d6dcf9619113bab67d60b5962cd3521fb595d90537",
+      "bytes": 172222,
+      "unicode_logical_line_count": 5634,
+      "word_count": 25805,
+      "family": "antigod_volume",
+      "relation_to_audited_contract": "successor_copy_not_c01_c17_replacement"
+    },
+    {
+      "filename": "AntiGod v4.txt",
+      "sha256": "1e6a8c1f75d47eeae902fa6600c8258c1a92761deaf365931d5a482a35441677",
+      "bytes": 148540,
+      "unicode_logical_line_count": 6025,
+      "word_count": 22859,
+      "family": "antigod_volume",
+      "relation_to_audited_contract": "successor_copy_not_c01_c17_replacement"
+    },
+    {
+      "filename": "AntiGod v5.txt",
+      "sha256": "ca3038e9a18fbaae13c87ce529cab707eccff7318bc48a0b135fc1d017ab34ec",
+      "bytes": 149761,
+      "unicode_logical_line_count": 5155,
+      "word_count": 22314,
+      "family": "antigod_volume",
+      "relation_to_audited_contract": "successor_copy_not_c01_c17_replacement"
+    },
+    {
+      "filename": "Holobrain and Hologenesis 11May2025 2.txt",
+      "sha256": "56a671af729360c17ab5ada6c1b91a041714a66122727d9a376256c159760626",
+      "bytes": 1265393,
+      "unicode_logical_line_count": 33613,
+      "word_count": 180579,
+      "family": "holobrain_hologenesis",
+      "relation_to_audited_contract": "new_family_not_in_c01_c18"
+    },
+    {
+      "filename": "Holobrain and Hologenesis 11May2025.txt",
+      "sha256": "318bc61c34160d3b99df8d5df1fe6470080a4203b83488ad0fc88fd664ef01ac",
+      "bytes": 1618891,
+      "unicode_logical_line_count": 48638,
+      "word_count": 229391,
+      "family": "holobrain_hologenesis",
+      "relation_to_audited_contract": "new_family_not_in_c01_c18"
+    },
+    {
+      "filename": "JS VIII Book 1 Holographic Bitcoin 17Apr2025.txt",
+      "sha256": "18b0440e01cb92fabb3981e0afa20afa5ff0c427cf10a4ed52dc4ea8610ef6dc",
+      "bytes": 1314235,
+      "unicode_logical_line_count": 12660,
+      "word_count": 189648,
+      "family": "holographic_bitcoin",
+      "relation_to_audited_contract": "new_family_not_in_c01_c18"
+    },
+    {
+      "filename": "NotGod v1.txt",
+      "sha256": "eb5301661ad1bf2cbd5204444105ad96205d8ea0bf41b25968cb360589f72df7",
+      "bytes": 421875,
+      "unicode_logical_line_count": 2467,
+      "word_count": 70872,
+      "family": "notgod_volume",
+      "relation_to_audited_contract": "successor_copy_not_c03_c09_c18_replacement"
+    },
+    {
+      "filename": "NotGod v2.txt",
+      "sha256": "43c15a9778a1994e416aa829c5a62bbcceb7aeea902e74f7578cf3c0f0578632",
+      "bytes": 488871,
+      "unicode_logical_line_count": 1735,
+      "word_count": 83934,
+      "family": "notgod_volume",
+      "relation_to_audited_contract": "successor_copy_not_c03_c09_c18_replacement"
+    },
+    {
+      "filename": "NotGod v3.txt",
+      "sha256": "fdefa93e935a28a880de5b9174a474145ab414f16d14ce60fa9bf7a421253da0",
+      "bytes": 348865,
+      "unicode_logical_line_count": 3385,
+      "word_count": 56892,
+      "family": "notgod_volume",
+      "relation_to_audited_contract": "successor_copy_not_c03_c09_c18_replacement"
+    },
+    {
+      "filename": "NotGod v4.txt",
+      "sha256": "8dc6bea54ee31a65ca2e429a7bce98d52bf64b34f678ea8b3f8f36d29a7cf5d2",
+      "bytes": 429415,
+      "unicode_logical_line_count": 4371,
+      "word_count": 72281,
+      "family": "notgod_volume",
+      "relation_to_audited_contract": "successor_copy_not_c03_c09_c18_replacement"
+    },
+    {
+      "filename": "NotGod v5.txt",
+      "sha256": "e67c839fee6badb983118190b483ea8f50c2e1c81d0635f273923076156267e8",
+      "bytes": 464097,
+      "unicode_logical_line_count": 2161,
+      "word_count": 80277,
+      "family": "notgod_volume",
+      "relation_to_audited_contract": "successor_copy_not_c03_c09_c18_replacement"
+    },
+    {
+      "filename": "NotGod v6.txt",
+      "sha256": "24a2fbbf8a71b3f1fe4420eb3830057999ac5aefa75e72a555e08308c3d5de42",
+      "bytes": 451095,
+      "unicode_logical_line_count": 3582,
+      "word_count": 74686,
+      "family": "notgod_volume",
+      "relation_to_audited_contract": "successor_copy_not_c03_c09_c18_replacement"
+    },
+    {
+      "filename": "NotGod v7.txt",
+      "sha256": "e82f129d72f1056e766eea9272cebc25234d5d76448fcd8af3a19a7fec4b0229",
+      "bytes": 352964,
+      "unicode_logical_line_count": 7975,
+      "word_count": 51066,
+      "family": "notgod_volume",
+      "relation_to_audited_contract": "successor_copy_not_c03_c09_c18_replacement"
+    },
+    {
+      "filename": "NotGod v8.txt",
+      "sha256": "1da6305a19464f202e54167377ca01447b8dead6a51d61fa8734546150a1bb73",
+      "bytes": 227610,
+      "unicode_logical_line_count": 3205,
+      "word_count": 37213,
+      "family": "notgod_volume",
+      "relation_to_audited_contract": "successor_copy_not_c03_c09_c18_replacement"
+    },
+    {
+      "filename": "TET and Holobrain 1May2025 4.txt",
+      "sha256": "e88fb523bd87f34642923e048c8936d6389d213fa90c1bed766afecf8b4175ce",
+      "bytes": 3525258,
+      "unicode_logical_line_count": 99805,
+      "word_count": 479066,
+      "family": "tet_holobrain_join",
+      "relation_to_audited_contract": "new_family_not_in_c01_c18"
+    },
+    {
+      "filename": "Transcendent Encryption Theory Summary in many Parts EDelacruz 29Apr2025.txt",
+      "sha256": "1674b43dbe84b0b679d9294cf71d6c95e73a71516b1cf7c87eed7b415477bfa6",
+      "bytes": 195257,
+      "unicode_logical_line_count": 4102,
+      "word_count": 24620,
+      "family": "tet_summary",
+      "relation_to_audited_contract": "new_family_canonical_tet_already_bound"
+    },
+    {
+      "filename": "•  AntiGod_ - ⁻⁻NotGod  •, v1.txt",
+      "sha256": "b6765fff3cc8c4b6cf3472546d814295a3d936fb963701991e93bab1a3a0651b",
+      "bytes": 220066,
+      "unicode_logical_line_count": 6488,
+      "word_count": 35587,
+      "family": "joined_agng_volume",
+      "relation_to_audited_contract": "successor_or_later_volume_not_c10_c16_replacement"
+    },
+    {
+      "filename": "•  AntiGod_ - ⁻⁻NotGod  •, v10.txt",
+      "sha256": "2a9034145e880ad5e341ff176cd64f750f95b4fded43fdbfd93a713088032679",
+      "bytes": 202911,
+      "unicode_logical_line_count": 4263,
+      "word_count": 27657,
+      "family": "joined_agng_volume",
+      "relation_to_audited_contract": "successor_or_later_volume_not_c10_c16_replacement"
+    },
+    {
+      "filename": "•  AntiGod_ - ⁻⁻NotGod  •, v2.txt",
+      "sha256": "c5cbb08667133739888b9f49c15e7a45b139620a591172e4b2d3ab30268db133",
+      "bytes": 392510,
+      "unicode_logical_line_count": 3278,
+      "word_count": 57258,
+      "family": "joined_agng_volume",
+      "relation_to_audited_contract": "successor_or_later_volume_not_c10_c16_replacement"
+    },
+    {
+      "filename": "•  AntiGod_ - ⁻⁻NotGod  •, v3.txt",
+      "sha256": "a450d4f0222ce64324108c07379c1ff7ea6fe34db5637ec66684fa077760f2f6",
+      "bytes": 579632,
+      "unicode_logical_line_count": 2717,
+      "word_count": 82409,
+      "family": "joined_agng_volume",
+      "relation_to_audited_contract": "successor_or_later_volume_not_c10_c16_replacement"
+    },
+    {
+      "filename": "•  AntiGod_ - ⁻⁻NotGod  •, v4.txt",
+      "sha256": "bb4f02026a05341926dc0d13045300eede8f3947981a8059925624fa00057b36",
+      "bytes": 301160,
+      "unicode_logical_line_count": 4935,
+      "word_count": 43884,
+      "family": "joined_agng_volume",
+      "relation_to_audited_contract": "successor_or_later_volume_not_c10_c16_replacement"
+    },
+    {
+      "filename": "•  AntiGod_ - ⁻⁻NotGod  •, v5.txt",
+      "sha256": "e71968e9e97507a81c7a3e9b1eea6f9b7f0759aa997acd23042d7e79b92948cf",
+      "bytes": 243718,
+      "unicode_logical_line_count": 5252,
+      "word_count": 35078,
+      "family": "joined_agng_volume",
+      "relation_to_audited_contract": "successor_or_later_volume_not_c10_c16_replacement"
+    },
+    {
+      "filename": "•  AntiGod_ - ⁻⁻NotGod  •, v6.txt",
+      "sha256": "596949c3b01206b9c945855fec0d6afb0a21e4d7049c2a82475696a6e4614fb7",
+      "bytes": 219565,
+      "unicode_logical_line_count": 5659,
+      "word_count": 31388,
+      "family": "joined_agng_volume",
+      "relation_to_audited_contract": "successor_or_later_volume_not_c10_c16_replacement"
+    },
+    {
+      "filename": "•  AntiGod_ - ⁻⁻NotGod  •, v7.txt",
+      "sha256": "cfc440d870c9fe6417f80c2cbaded13242a040ab8b683a7e33b53604421df4d0",
+      "bytes": 201151,
+      "unicode_logical_line_count": 6874,
+      "word_count": 28125,
+      "family": "joined_agng_volume",
+      "relation_to_audited_contract": "successor_or_later_volume_not_c10_c16_replacement"
+    },
+    {
+      "filename": "•  AntiGod_ - ⁻⁻NotGod  •, v8.txt",
+      "sha256": "7ac631404c2848588e59251a5881653b0213d9b9678d1c7b79ad5f10253a27aa",
+      "bytes": 252630,
+      "unicode_logical_line_count": 7428,
+      "word_count": 34322,
+      "family": "joined_agng_volume",
+      "relation_to_audited_contract": "successor_or_later_volume_not_c10_c16_replacement"
+    },
+    {
+      "filename": "•  AntiGod_ - ⁻⁻NotGod  •, v9.txt",
+      "sha256": "1216883838b8f6ac0433f4e9db625fc9d6f5801dfd764c46a9d4c292a3e03789",
+      "bytes": 249904,
+      "unicode_logical_line_count": 5850,
+      "word_count": 35539,
+      "family": "joined_agng_volume",
+      "relation_to_audited_contract": "successor_or_later_volume_not_c10_c16_replacement"
+    }
+  ],
+  "terms": [
+    {
+      "canonical_term": "HoloGenesis",
+      "surface_forms": [
+        {
+          "value": "HoloGenesis",
+          "relationship": "canonical"
+        },
+        {
+          "value": "Holo Genesis",
+          "relationship": "alias"
+        },
+        {
+          "value": "HoloGenesis 2",
+          "relationship": "alias"
+        },
+        {
+          "value": "HoloGenesis 2.0",
+          "relationship": "alias"
+        }
+      ],
+      "categories": [
+        "physics_information_and_cosmology",
+        "register_architecture"
+      ],
+      "scopes": [
+        "recommended_high_specificity_alternation",
+        "curated_architecture_alternation",
+        "defined_terms_alternation",
+        "comprehensive_named_phrases_alternation"
+      ],
+      "specificity": "high",
+      "origin": "source_folder_calibration",
+      "overlay_version": "1.0.0",
+      "match_policy": {
+        "mode": "high_specificity_phrase",
+        "ranking": "normal",
+        "requires_system_anchor": false
+      },
+      "merge_into_existing": false,
+      "rationale": "Names the Holobrain-family civic or product heading as a lexical correspondence, not a live activation or company verdict.",
+      "evidence": [
+        "Holobrain and Hologenesis 11May2025 2.txt:L114",
+        "Holobrain and Hologenesis 11May2025 2.txt:L14655"
+      ]
+    },
+    {
+      "canonical_term": "HoloBrain",
+      "surface_forms": [
+        {
+          "value": "HoloBrain",
+          "relationship": "canonical"
+        },
+        {
+          "value": "HoloBrain system",
+          "relationship": "alias"
+        },
+        {
+          "value": "Holo-Brain",
+          "relationship": "alias"
+        }
+      ],
+      "categories": [
+        "physics_information_and_cosmology",
+        "phenomenology_attention_and_situation"
+      ],
+      "scopes": [
+        "recommended_high_specificity_alternation",
+        "curated_architecture_alternation",
+        "defined_terms_alternation",
+        "comprehensive_named_phrases_alternation"
+      ],
+      "specificity": "high",
+      "origin": "source_folder_calibration",
+      "overlay_version": "1.0.0",
+      "match_policy": {
+        "mode": "high_specificity_phrase",
+        "ranking": "normal",
+        "requires_system_anchor": false
+      },
+      "merge_into_existing": false,
+      "rationale": "Names the Holobrain system heading attested in the May 2025 Holobrain copies without claiming a runtime.",
+      "evidence": [
+        "Holobrain and Hologenesis 11May2025 2.txt:L7636",
+        "TET and Holobrain 1May2025 4.txt:L12485"
+      ]
+    },
+    {
+      "canonical_term": "HoloGenesis White Paper",
+      "surface_forms": [
+        {
+          "value": "HoloGenesis White Paper",
+          "relationship": "canonical"
+        },
+        {
+          "value": "HoloGenesis whitepaper",
+          "relationship": "alias"
+        },
+        {
+          "value": "HoloGenesis White Paper outline",
+          "relationship": "alias"
+        }
+      ],
+      "categories": [
+        "archive_trace_information_and_artifact",
+        "register_architecture"
+      ],
+      "scopes": [
+        "recommended_high_specificity_alternation",
+        "curated_architecture_alternation",
+        "defined_terms_alternation",
+        "comprehensive_named_phrases_alternation"
+      ],
+      "specificity": "high",
+      "origin": "source_folder_calibration",
+      "overlay_version": "1.0.0",
+      "match_policy": {
+        "mode": "high_specificity_phrase",
+        "ranking": "normal",
+        "requires_system_anchor": false
+      },
+      "merge_into_existing": false,
+      "rationale": "Distinct document-title surface for the HoloGenesis white paper outline, not a sealed product path.",
+      "evidence": [
+        "Holobrain and Hologenesis 11May2025 2.txt:L31936",
+        "TET and Holobrain 1May2025 4.txt:L56107"
+      ]
+    },
+    {
+      "canonical_term": "HoloGenesis system",
+      "surface_forms": [
+        {
+          "value": "HoloGenesis system",
+          "relationship": "canonical"
+        }
+      ],
+      "categories": [
+        "physics_information_and_cosmology",
+        "register_architecture"
+      ],
+      "scopes": [
+        "recommended_high_specificity_alternation",
+        "curated_architecture_alternation",
+        "defined_terms_alternation",
+        "comprehensive_named_phrases_alternation"
+      ],
+      "specificity": "high",
+      "origin": "source_folder_calibration",
+      "overlay_version": "1.0.0",
+      "match_policy": {
+        "mode": "high_specificity_phrase",
+        "ranking": "normal",
+        "requires_system_anchor": false
+      },
+      "merge_into_existing": false,
+      "rationale": "System-scale HoloGenesis heading kept separate from the shorter HoloGenesis name.",
+      "evidence": [
+        "Holobrain and Hologenesis 11May2025 2.txt:L25291"
+      ]
+    },
+    {
+      "canonical_term": "Strategic Takeaways for HoloGenesis",
+      "surface_forms": [
+        {
+          "value": "Strategic Takeaways for HoloGenesis",
+          "relationship": "canonical"
+        }
+      ],
+      "categories": [
+        "discipline_and_method",
+        "register_architecture"
+      ],
+      "scopes": [
+        "recommended_high_specificity_alternation",
+        "curated_architecture_alternation",
+        "defined_terms_alternation",
+        "comprehensive_named_phrases_alternation"
+      ],
+      "specificity": "high",
+      "origin": "source_folder_calibration",
+      "overlay_version": "1.0.0",
+      "match_policy": {
+        "mode": "high_specificity_phrase",
+        "ranking": "normal",
+        "requires_system_anchor": false
+      },
+      "merge_into_existing": false,
+      "rationale": "Section heading attested in both Holobrain copies; methodological, not a verdict.",
+      "evidence": [
+        "Holobrain and Hologenesis 11May2025 2.txt:L23503"
+      ]
+    },
+    {
+      "canonical_term": "Strategic Synthesis for HoloGenesis",
+      "surface_forms": [
+        {
+          "value": "Strategic Synthesis for HoloGenesis",
+          "relationship": "canonical"
+        }
+      ],
+      "categories": [
+        "discipline_and_method",
+        "register_architecture"
+      ],
+      "scopes": [
+        "recommended_high_specificity_alternation",
+        "curated_architecture_alternation",
+        "defined_terms_alternation",
+        "comprehensive_named_phrases_alternation"
+      ],
+      "specificity": "high",
+      "origin": "source_folder_calibration",
+      "overlay_version": "1.0.0",
+      "match_policy": {
+        "mode": "high_specificity_phrase",
+        "ranking": "normal",
+        "requires_system_anchor": false
+      },
+      "merge_into_existing": false,
+      "rationale": "Companion synthesis heading in the Holobrain family.",
+      "evidence": [
+        "Holobrain and Hologenesis 11May2025 2.txt:L24006"
+      ]
+    },
+    {
+      "canonical_term": "HOLOGENESIS 20-YEAR ROADMAP",
+      "surface_forms": [
+        {
+          "value": "HOLOGENESIS 20-YEAR ROADMAP",
+          "relationship": "canonical"
+        }
+      ],
+      "categories": [
+        "register_architecture",
+        "archive_trace_information_and_artifact"
+      ],
+      "scopes": [
+        "recommended_high_specificity_alternation",
+        "curated_architecture_alternation",
+        "defined_terms_alternation",
+        "comprehensive_named_phrases_alternation"
+      ],
+      "specificity": "high",
+      "origin": "source_folder_calibration",
+      "overlay_version": "1.0.0",
+      "match_policy": {
+        "mode": "high_specificity_phrase",
+        "ranking": "normal",
+        "requires_system_anchor": false
+      },
+      "merge_into_existing": false,
+      "rationale": "Roadmap heading from the TET-Holobrain join file; lexical plan-name only.",
+      "evidence": [
+        "TET and Holobrain 1May2025 4.txt:L44653"
+      ]
+    },
+    {
+      "canonical_term": "Holographic Bitcoin",
+      "surface_forms": [
+        {
+          "value": "Holographic Bitcoin",
+          "relationship": "canonical"
+        }
+      ],
+      "categories": [
+        "physics_information_and_cosmology",
+        "archive_trace_information_and_artifact"
+      ],
+      "scopes": [
+        "recommended_high_specificity_alternation",
+        "curated_architecture_alternation",
+        "defined_terms_alternation",
+        "comprehensive_named_phrases_alternation"
+      ],
+      "specificity": "high",
+      "origin": "source_folder_calibration",
+      "overlay_version": "1.0.0",
+      "match_policy": {
+        "mode": "high_specificity_phrase",
+        "ranking": "normal",
+        "requires_system_anchor": false
+      },
+      "merge_into_existing": false,
+      "rationale": "Title phrase from JS VIII Book 1; lexical correspondence, not a wallet or chain claim.",
+      "evidence": [
+        "JS VIII Book 1 Holographic Bitcoin 17Apr2025.txt:L1"
+      ]
+    },
+    {
+      "canonical_term": "Holographic Execution Blueprint",
+      "surface_forms": [
+        {
+          "value": "Holographic Execution Blueprint",
+          "relationship": "canonical"
+        }
+      ],
+      "categories": [
+        "discipline_and_method",
+        "register_architecture"
+      ],
+      "scopes": [
+        "recommended_high_specificity_alternation",
+        "curated_architecture_alternation",
+        "defined_terms_alternation",
+        "comprehensive_named_phrases_alternation"
+      ],
+      "specificity": "high",
+      "origin": "source_folder_calibration",
+      "overlay_version": "1.0.0",
+      "match_policy": {
+        "mode": "high_specificity_phrase",
+        "ranking": "normal",
+        "requires_system_anchor": false
+      },
+      "merge_into_existing": false,
+      "rationale": "Blueprint heading in the Holobrain family; not an executable start permit.",
+      "evidence": [
+        "Holobrain and Hologenesis 11May2025 2.txt:L18093"
+      ]
+    },
+    {
+      "canonical_term": "Shadow Execution Blueprint",
+      "surface_forms": [
+        {
+          "value": "Shadow Execution Blueprint",
+          "relationship": "canonical"
+        }
+      ],
+      "categories": [
+        "discipline_and_method",
+        "hygiene_and_operational_protocol"
+      ],
+      "scopes": [
+        "recommended_high_specificity_alternation",
+        "curated_architecture_alternation",
+        "defined_terms_alternation",
+        "comprehensive_named_phrases_alternation"
+      ],
+      "specificity": "high",
+      "origin": "source_folder_calibration",
+      "overlay_version": "1.0.0",
+      "match_policy": {
+        "mode": "high_specificity_phrase",
+        "ranking": "normal",
+        "requires_system_anchor": false
+      },
+      "merge_into_existing": false,
+      "rationale": "Shadow-blueprint heading kept distinct from holographic execution.",
+      "evidence": [
+        "Holobrain and Hologenesis 11May2025 2.txt:L19391"
+      ]
+    },
+    {
+      "canonical_term": "Recursive Consent Archive",
+      "surface_forms": [
+        {
+          "value": "Recursive Consent Archive",
+          "relationship": "canonical"
+        }
+      ],
+      "categories": [
+        "archive_trace_information_and_artifact",
+        "ethics_good_conscience_and_conduct"
+      ],
+      "scopes": [
+        "recommended_high_specificity_alternation",
+        "curated_architecture_alternation",
+        "defined_terms_alternation",
+        "comprehensive_named_phrases_alternation"
+      ],
+      "specificity": "high",
+      "origin": "source_folder_calibration",
+      "overlay_version": "1.0.0",
+      "match_policy": {
+        "mode": "high_specificity_phrase",
+        "ranking": "normal",
+        "requires_system_anchor": false
+      },
+      "merge_into_existing": false,
+      "rationale": "Archive-family heading that is specific enough to promote without the generic noun archive.",
+      "evidence": [
+        "Holobrain and Hologenesis 11May2025 2.txt:L32302"
+      ]
+    },
+    {
+      "canonical_term": "Para-real prompt",
+      "surface_forms": [
+        {
+          "value": "Para-real prompt",
+          "relationship": "canonical"
+        }
+      ],
+      "categories": [
+        "register_architecture",
+        "phenomenology_attention_and_situation"
+      ],
+      "scopes": [
+        "recommended_high_specificity_alternation",
+        "curated_architecture_alternation",
+        "defined_terms_alternation",
+        "comprehensive_named_phrases_alternation"
+      ],
+      "specificity": "high",
+      "origin": "source_folder_calibration",
+      "overlay_version": "1.0.0",
+      "match_policy": {
+        "mode": "high_specificity_phrase",
+        "ranking": "normal",
+        "requires_system_anchor": true
+      },
+      "merge_into_existing": false,
+      "rationale": "Anchored para-real operational heading from NotGod v6; not a truth verdict about the para-real.",
+      "evidence": [
+        "NotGod v6.txt:L1980"
+      ]
+    },
+    {
+      "canonical_term": "Para-real complement",
+      "surface_forms": [
+        {
+          "value": "Para-real complement",
+          "relationship": "canonical"
+        }
+      ],
+      "categories": [
+        "register_architecture",
+        "phenomenology_attention_and_situation"
+      ],
+      "scopes": [
+        "recommended_high_specificity_alternation",
+        "curated_architecture_alternation",
+        "defined_terms_alternation",
+        "comprehensive_named_phrases_alternation"
+      ],
+      "specificity": "high",
+      "origin": "source_folder_calibration",
+      "overlay_version": "1.0.0",
+      "match_policy": {
+        "mode": "high_specificity_phrase",
+        "ranking": "normal",
+        "requires_system_anchor": true
+      },
+      "merge_into_existing": false,
+      "rationale": "Complement heading paired with para-real prompt; lexical role, not a metaphysical close.",
+      "evidence": [
+        "NotGod v6.txt:L2278"
+      ]
+    },
+    {
+      "canonical_term": "Archive Entry II",
+      "surface_forms": [
+        {
+          "value": "Archive Entry II",
+          "relationship": "canonical"
+        }
+      ],
+      "categories": [
+        "archive_trace_information_and_artifact",
+        "register_architecture"
+      ],
+      "scopes": [
+        "recommended_high_specificity_alternation",
+        "curated_architecture_alternation",
+        "defined_terms_alternation",
+        "comprehensive_named_phrases_alternation"
+      ],
+      "specificity": "high",
+      "origin": "source_folder_calibration",
+      "overlay_version": "1.0.0",
+      "match_policy": {
+        "mode": "high_specificity_phrase",
+        "ranking": "normal",
+        "requires_system_anchor": false
+      },
+      "merge_into_existing": false,
+      "rationale": "Numbered archive-entry heading from later joined-name volumes.",
+      "evidence": [
+        "•  AntiGod_ - ⁻⁻NotGod  •, v4.txt:L2746",
+        "•  AntiGod_ - ⁻⁻NotGod  •, v5.txt:L35"
+      ]
+    },
+    {
+      "canonical_term": "Rhizomic Cross-Link",
+      "surface_forms": [
+        {
+          "value": "Rhizomic Cross-Link",
+          "relationship": "canonical"
+        }
+      ],
+      "categories": [
+        "topology_relation_and_change",
+        "archive_trace_information_and_artifact"
+      ],
+      "scopes": [
+        "recommended_high_specificity_alternation",
+        "curated_architecture_alternation",
+        "defined_terms_alternation",
+        "comprehensive_named_phrases_alternation"
+      ],
+      "specificity": "high",
+      "origin": "source_folder_calibration",
+      "overlay_version": "1.0.0",
+      "match_policy": {
+        "mode": "high_specificity_phrase",
+        "ranking": "normal",
+        "requires_system_anchor": false
+      },
+      "merge_into_existing": false,
+      "rationale": "Section heading attested throughout AntiGod v2; relation marker, not an identity merge.",
+      "evidence": [
+        "AntiGod v2.txt:L480",
+        "AntiGod v2.txt:L1195"
+      ]
+    },
+    {
+      "canonical_term": "Unified Execution Matrix for Transcendent Encryption Theory",
+      "surface_forms": [
+        {
+          "value": "Unified Execution Matrix for Transcendent Encryption Theory",
+          "relationship": "canonical"
+        }
+      ],
+      "categories": [
+        "discipline_and_method",
+        "physics_information_and_cosmology"
+      ],
+      "scopes": [
+        "recommended_high_specificity_alternation",
+        "curated_architecture_alternation",
+        "defined_terms_alternation",
+        "comprehensive_named_phrases_alternation"
+      ],
+      "specificity": "high",
+      "origin": "source_folder_calibration",
+      "overlay_version": "1.0.0",
+      "match_policy": {
+        "mode": "high_specificity_phrase",
+        "ranking": "normal",
+        "requires_system_anchor": false
+      },
+      "merge_into_existing": false,
+      "rationale": "TET execution-matrix heading from Holobrain copies; does not replace the already-bound TET canonical.",
+      "evidence": [
+        "Holobrain and Hologenesis 11May2025 2.txt:L2874"
+      ]
+    },
+    {
+      "canonical_term": "Canonical Completion Register for Transcendent Encryption Theory",
+      "surface_forms": [
+        {
+          "value": "Canonical Completion Register for Transcendent Encryption Theory",
+          "relationship": "canonical"
+        }
+      ],
+      "categories": [
+        "register_architecture",
+        "archive_trace_information_and_artifact"
+      ],
+      "scopes": [
+        "recommended_high_specificity_alternation",
+        "curated_architecture_alternation",
+        "defined_terms_alternation",
+        "comprehensive_named_phrases_alternation"
+      ],
+      "specificity": "high",
+      "origin": "source_folder_calibration",
+      "overlay_version": "1.0.0",
+      "match_policy": {
+        "mode": "high_specificity_phrase",
+        "ranking": "normal",
+        "requires_system_anchor": false
+      },
+      "merge_into_existing": false,
+      "rationale": "TET completion-register heading; register name only.",
+      "evidence": [
+        "Holobrain and Hologenesis 11May2025 2.txt:L3734"
+      ]
+    },
+    {
+      "canonical_term": "HoloGenesis Dispatches",
+      "surface_forms": [
+        {
+          "value": "HoloGenesis Dispatches",
+          "relationship": "canonical"
+        }
+      ],
+      "categories": [
+        "archive_trace_information_and_artifact",
+        "register_architecture"
+      ],
+      "scopes": [
+        "recommended_high_specificity_alternation",
+        "curated_architecture_alternation",
+        "defined_terms_alternation",
+        "comprehensive_named_phrases_alternation"
+      ],
+      "specificity": "high",
+      "origin": "source_folder_calibration",
+      "overlay_version": "1.0.0",
+      "match_policy": {
+        "mode": "high_specificity_phrase",
+        "ranking": "normal",
+        "requires_system_anchor": false
+      },
+      "merge_into_existing": false,
+      "rationale": "Named dispatch series heading in the Holobrain family.",
+      "evidence": [
+        "Holobrain and Hologenesis 11May2025 2.txt:L8852"
+      ]
+    },
+    {
+      "canonical_term": "HoloGenesis Founder Metrics",
+      "surface_forms": [
+        {
+          "value": "HoloGenesis Founder Metrics",
+          "relationship": "canonical"
+        },
+        {
+          "value": "HoloGenesis Founder Metrics & Diagnostic Tracker",
+          "relationship": "alias"
+        }
+      ],
+      "categories": [
+        "hygiene_and_operational_protocol",
+        "register_architecture"
+      ],
+      "scopes": [
+        "recommended_high_specificity_alternation",
+        "curated_architecture_alternation",
+        "defined_terms_alternation",
+        "comprehensive_named_phrases_alternation"
+      ],
+      "specificity": "high",
+      "origin": "source_folder_calibration",
+      "overlay_version": "1.0.0",
+      "match_policy": {
+        "mode": "high_specificity_phrase",
+        "ranking": "normal",
+        "requires_system_anchor": false
+      },
+      "merge_into_existing": false,
+      "rationale": "Metrics-tracker heading; operational name, not a live dashboard.",
+      "evidence": [
+        "Holobrain and Hologenesis 11May2025 2.txt:L14294"
+      ]
+    },
+    {
+      "canonical_term": "Building HoloBrain",
+      "surface_forms": [
+        {
+          "value": "Building HoloBrain",
+          "relationship": "canonical"
+        }
+      ],
+      "categories": [
+        "discipline_and_method",
+        "phenomenology_attention_and_situation"
+      ],
+      "scopes": [
+        "recommended_high_specificity_alternation",
+        "curated_architecture_alternation",
+        "defined_terms_alternation",
+        "comprehensive_named_phrases_alternation"
+      ],
+      "specificity": "high",
+      "origin": "source_folder_calibration",
+      "overlay_version": "1.0.0",
+      "match_policy": {
+        "mode": "high_specificity_phrase",
+        "ranking": "normal",
+        "requires_system_anchor": false
+      },
+      "merge_into_existing": false,
+      "rationale": "Playlist or program heading attached to HoloBrain, kept as its own surface.",
+      "evidence": [
+        "Holobrain and Hologenesis 11May2025 2.txt:L8455"
+      ]
+    },
+    {
+      "canonical_term": "Ritual Chamber Paradigm",
+      "surface_forms": [
+        {
+          "value": "Ritual Chamber Paradigm",
+          "relationship": "canonical"
+        }
+      ],
+      "categories": [
+        "phenomenology_attention_and_situation",
+        "register_architecture"
+      ],
+      "scopes": [
+        "recommended_high_specificity_alternation",
+        "curated_architecture_alternation",
+        "defined_terms_alternation",
+        "comprehensive_named_phrases_alternation"
+      ],
+      "specificity": "high",
+      "origin": "source_folder_calibration",
+      "overlay_version": "1.0.0",
+      "match_policy": {
+        "mode": "high_specificity_phrase",
+        "ranking": "normal",
+        "requires_system_anchor": false
+      },
+      "merge_into_existing": false,
+      "rationale": "HoloGenesis 2.0 heading for the ritual-chamber framing; methodological, non-clinical.",
+      "evidence": [
+        "Holobrain and Hologenesis 11May2025 2.txt:L14655"
+      ]
+    }
+  ],
+  "criteria": [
+    {
+      "id": "SF28-C01",
+      "statement": "Successor copies in REGEX SOURCE do not replace audited C01-C18 identities.",
+      "rationale": "All 28 file digests differ from the pinned C01-C18 sha256 values, including AntiGod v5.txt versus C17."
+    },
+    {
+      "id": "SF28-C02",
+      "statement": "The two 11May2025 Holobrain copies are related attestations, not two truths.",
+      "rationale": "318bc61c… and 56a671af… differ in bytes and line count; both contribute lexical surfaces."
+    },
+    {
+      "id": "SF28-C03",
+      "statement": "The TET canonical remains bound; only the Transcendental inflection is added.",
+      "rationale": "transcendent encryption theory already exists in the composed vocabulary."
+    },
+    {
+      "id": "SF28-C04",
+      "statement": "Promotion requires a category regex or an anchored co-occurrence with AG:NG, para-real, monad, or archive.",
+      "rationale": "Owner register discipline for this update."
+    },
+    {
+      "id": "SF28-C05",
+      "statement": "Corpus names are lexical correspondences, not truth verdicts.",
+      "rationale": "Hits establish occurrence only."
+    },
+    {
+      "id": "SF28-C06",
+      "statement": "Do not add a fifteenth category.",
+      "rationale": "Corpus-17 and base contracts retain fourteen categories."
+    },
+    {
+      "id": "SF28-C07",
+      "statement": "Do not promote generic article-plus-noun forms such as the monad, the archive, or the para-real.",
+      "rationale": "Those remain unanchored generics even when frequent."
+    },
+    {
+      "id": "SF28-C08",
+      "statement": "This overlay is not host, install, start, lease, or cutover authority.",
+      "rationale": "Arm A product path remains IDENTITY_BOUND_PRODUCT_PATH_NOT_SEALED."
+    }
+  ],
+  "left_as_is": [
+    {
+      "artifact": "Phenomenological_Differential_Topologics_Regex_Database.json",
+      "reason": "Immutable preserved ontology file."
+    },
+    {
+      "artifact": "Phenomenological_Differential_Topologics_Regex_Guide.md",
+      "reason": "Immutable preserved ontology file."
+    },
+    {
+      "artifact": "Phenomenological_Differential_Topologics_Terms.txt",
+      "reason": "Immutable preserved ontology file."
+    },
+    {
+      "artifact": "knowledge/regex/manifest.json",
+      "reason": "Authoritative version not replaced."
+    },
+    {
+      "artifact": "field-modulation.v1.json",
+      "reason": "Pinned twelve-term calibration still works."
+    },
+    {
+      "artifact": "seed-corpus-terminology.v1.json",
+      "reason": "Pinned seed layer still works."
+    },
+    {
+      "artifact": "corpus17-critical-terminology.v1.json",
+      "reason": "Pinned C01-C17 correction still works."
+    },
+    {
+      "artifact": "notgod-v5-c18-extension.v1.json",
+      "reason": "Pinned C18 source-boundary still works."
+    },
+    {
+      "artifact": "generic the monad / the archive / the para-real",
+      "reason": "Unanchored generics; not promoted."
+    },
+    {
+      "artifact": "Transcendental Encryption Theory surface",
+      "reason": "Already bound as its own lexical identity; not overwritten as a TET alias."
+    }
+  ]
+}

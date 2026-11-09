@@ -1,0 +1,166 @@
+{
+  "workflow": {
+    "title": "Sector 10 v1.0.5 single designated audit and immediate WRITE_FORWARD release",
+    "intent": "Apply the Owner single-designated-audit ruling to the frozen v1.0.4 authenticated-A0-endpoint candidate: one A0 semantic audit only, transport receipts without peer re-audit, then immediate disjoint C0/A0/G0 WRITE_FORWARD work orders without entering W1-W7"
+  },
+  "work_orders": [
+    {
+      "key": "sector10-v105-single-designated-audit-write-forward-release",
+      "title": "Audit once at the frozen endpoint boundary, receipt once, then WRITE_FORWARD",
+      "allocation_mode": "OWNER_ONLY",
+      "receipt_quorum": 2,
+      "waves": [
+        {
+          "ordinal": 1,
+          "title": "One independent semantic audit for the frozen v1.0.4 tuple",
+          "lanes": [
+            {
+              "key": "a0-designated-audit",
+              "title": "A0 single designated endpoint-namespace semantic audit"
+            }
+          ],
+          "tasks": [
+            {
+              "key": "sector10-v105-a0-single-designated-endpoint-audit",
+              "lane": "a0-designated-audit",
+              "title": "Audit the frozen A0 identity and terminal-namespace tuple exactly once",
+              "description": "A0 is the sole independent semantic auditor for the exact tuple defined by machine/single-designated-audit-contract.v1.0.5.json SHA 37a4958f11847e253ec75ce909e02663f611d3261691bb60a715e03cd1ceb639. Verify the frozen v1.0.4 candidate manifest SHA 7798cf6919227413c0d5fe02af7079747c53fa2cd327148eb0c5ab06e9f195fa, source baseline b9c6c03eed86889ecbfb7f86101310bd635e3804a3a08e3a73cb2331c818488e, current AEN identity, authenticated A0 endpoint, distinct live TERMINAL resource and bound predecessor evidence. Publish one admissible PASS or typed non-success. C0 and G0 may exact-byte receive/verify the publication but must not repeat this semantic audit. Do not attest, edit candidate bytes, install, enter W1-W7 or emit an external effect.",
+              "preferred_root": "A0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": [],
+              "scopes": [
+                {
+                  "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.4-authenticated-a0-endpoint-successor",
+                  "mode": "READ"
+                },
+                {
+                  "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.5-single-designated-audit-write-forward-successor/machine/single-designated-audit-contract.v1.0.5.json",
+                  "mode": "READ"
+                },
+                {
+                  "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/fork-a/a0/path1/A0_V103_L18_BREAKS_A0_BROKER_ACCESS_L53_IS_CORRECT.v1.json",
+                  "mode": "READ"
+                },
+                {
+                  "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/fork-a/g0/w8/G0_SECTOR10_V103_AGENTASTIC_BINDING_READBACK.20260816T112542Z.v1.json",
+                  "mode": "READ"
+                },
+                {
+                  "resource": "service:aen-publication-pub_d0c6041965d74ae197505f4eb9b1b1bf",
+                  "mode": "READ"
+                },
+                {
+                  "resource": "process:agentastic-dev-a0-designated-audit-read-only",
+                  "mode": "EXECUTE"
+                },
+                {
+                  "resource": "service:aen-triad-mcp-current-status",
+                  "mode": "READ"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ordinal": 2,
+          "title": "Immediate nonduplicative WRITE_FORWARD rotation after the single audit",
+          "lanes": [
+            {
+              "key": "c0-release",
+              "title": "C0 release and successor routing"
+            },
+            {
+              "key": "a0-rotation",
+              "title": "A0 auditor-custody release and next-order handoff"
+            },
+            {
+              "key": "g0-currentness",
+              "title": "G0 root-specific currentness and operations successor readiness"
+            }
+          ],
+          "tasks": [
+            {
+              "key": "sector10-v105-c0-write-forward-release",
+              "lane": "c0-release",
+              "title": "Fan out the one audit verdict and author the narrow next successor",
+              "description": "Consume the designated A0 verdict and its exact-byte transport quorum without re-performing its semantic checks. If PASS, publish SINGLE_DESIGNATED_AUDIT_CLOSED_WRITE_FORWARD_RELEASED and prepare the narrow next Sector 10 admitted successor; if typed non-success, prepare only its narrow repair successor. This is a transport/release and successor-authoring task, not another audit. Do not install, enter W1-W7 or emit an external effect.",
+              "preferred_root": "C0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": [
+                "sector10-v105-a0-single-designated-endpoint-audit"
+              ],
+              "scopes": [
+                {
+                  "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.5-single-designated-audit-write-forward-successor",
+                  "mode": "READ"
+                },
+                {
+                  "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/c0/sector10/v105-single-audit-write-forward",
+                  "mode": "WRITE"
+                },
+                {
+                  "resource": "service:aen-triad-mcp-current-status",
+                  "mode": "READ"
+                }
+              ]
+            },
+            {
+              "key": "sector10-v105-a0-auditor-write-forward-rotation",
+              "lane": "a0-rotation",
+              "title": "Release A0 audit custody and route the next independent work order",
+              "description": "After the designated verdict closes, record audit-custody release and route A0 immediately to its next dependency-ready admitted WRITE_FORWARD order. Do not repeat the endpoint audit. This is handoff/transport evidence only and cannot establish a new predicate, install, enter W1-W7 or emit an external effect.",
+              "preferred_root": "A0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": [
+                "sector10-v105-a0-single-designated-endpoint-audit"
+              ],
+              "scopes": [
+                {
+                  "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/a0/sector10/v105-auditor-write-forward-rotation",
+                  "mode": "WRITE"
+                },
+                {
+                  "resource": "service:aen-triad-mcp-current-status",
+                  "mode": "READ"
+                }
+              ]
+            },
+            {
+              "key": "sector10-v105-g0-root-currentness-write-forward",
+              "lane": "g0-currentness",
+              "title": "Perform G0-only live-pane currentness and prepare operations successor readiness",
+              "description": "After the designated A0 semantic verdict closes, verify only G0's own current authenticated endpoint, observed G0 live terminal resource, capacity and host-operations readiness. Do not repeat A0's identity/terminal-namespace semantic audit. Publish the distinct root-currentness predicate and its narrow operations successor readiness. No install, materialization, start, W1-W7 or external effect.",
+              "preferred_root": "G0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": [
+                "sector10-v105-a0-single-designated-endpoint-audit"
+              ],
+              "scopes": [
+                {
+                  "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.5-single-designated-audit-write-forward-successor",
+                  "mode": "READ"
+                },
+                {
+                  "resource": "process:agentastic-dev-g0-currentness-read-only",
+                  "mode": "EXECUTE"
+                },
+                {
+                  "resource": "service:aen-triad-mcp-current-status",
+                  "mode": "READ"
+                },
+                {
+                  "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/g0/sector10/v105-root-currentness-write-forward",
+                  "mode": "WRITE"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

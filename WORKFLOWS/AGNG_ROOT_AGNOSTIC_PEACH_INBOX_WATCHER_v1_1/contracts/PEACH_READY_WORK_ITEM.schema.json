@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:peach:ready-work-item:v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "status", "rootId", "messageId", "messageSha256", "semanticIdempotencyKey", "correlationId", "priorityRank", "sortKey", "resolvedPackagePath", "resolvedManifestPath", "manifestSha256", "resolvedEntrypointPath", "entrypointSha256", "resolvedAuthorityPath", "resolvedScopePath", "workflowClass", "requestedTerminal", "requestedWorkflowEffectClass", "authoritySha256", "scopeSha256", "maximumExternalEffectCount", "createdAtUtc"],
+  "properties": {
+    "schemaVersion": {"const": "1.0.0"}, "documentClass": {"const": "PEACH_READY_WORK_ITEM"}, "status": {"const": "READY_UNCLAIMED"}, "rootId": {"enum": ["A0", "C0", "CUR0", "G0"]}, "messageId": {"type": "string"}, "messageSha256": {"$ref": "#/$defs/sha"}, "semanticIdempotencyKey": {"$ref": "#/$defs/sha"}, "correlationId": {"type": "string"}, "priorityRank": {"type": "integer", "minimum": 0, "maximum": 4}, "sortKey": {"type": "string"}, "resolvedPackagePath": {"type": "string", "pattern": "^/"}, "resolvedManifestPath": {"type": "string", "pattern": "^/"}, "manifestSha256": {"$ref": "#/$defs/sha"}, "resolvedEntrypointPath": {"type": "string", "pattern": "^/"}, "entrypointSha256": {"$ref": "#/$defs/sha"}, "resolvedAuthorityPath": {"type": "string", "pattern": "^/"}, "resolvedScopePath": {"type": "string", "pattern": "^/"}, "workflowClass": {"type": "string"}, "requestedTerminal": {"type": "string"}, "requestedWorkflowEffectClass": {"type": "string"}, "authoritySha256": {"$ref": "#/$defs/sha"}, "scopeSha256": {"$ref": "#/$defs/sha"}, "maximumExternalEffectCount": {"type": "integer", "minimum": 0}, "createdAtUtc": {"type": "string", "format": "date-time"}
+  },
+  "$defs": {"sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

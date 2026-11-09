@@ -1,0 +1,8 @@
+{
+  "schemaVersion": "2.0",
+  "documentClass": "OWNER_MOBILE_EXECUTIVE_DELEGATION_REVOCATION",
+  "action": "REVOKE_OWNER_MOBILE_EXECUTIVE_DELEGATION",
+  "delegationId": "omd_88888888888888888888888888888888",
+  "reason": "Owner revoked the bounded mobile execution window.",
+  "revokedAtUtc": "2026-08-14T14:00:00.000Z"
+}

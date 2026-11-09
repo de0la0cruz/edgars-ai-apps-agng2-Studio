@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector16/owner-decision-profile.v1.json",
+  "title": "Sector 16 Owner Decision Profile",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "protocol", "decision_profile_id", "ratification_mechanism", "scope", "decisions", "expressly_not_authorized"],
+  "properties": {
+    "schema": {"const": "agng.sector16.owner-decision-profile.v1"},
+    "protocol": {"const": "AGNG-SECTOR16-EXHAUSTIVE-OPEN-EDGE-CLOSURE/1.0.0"},
+    "decision_profile_id": {"const": "S16-OWNER-BATCH-001"},
+    "ratification_mechanism": {"const": "PASTE_AND_EXECUTE_IDENTICAL_OWNER_PROMPT"},
+    "scope": {"type": "string", "minLength": 20},
+    "decisions": {
+      "type": "array",
+      "minItems": 20,
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "decision", "applies_to", "effect"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^OD-[0-9]{3}$"},
+          "decision": {"type": "string", "pattern": "^[A-Z0-9_]+$"},
+          "applies_to": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string"}},
+          "effect": {"type": "string", "minLength": 20}
+        }
+      }
+    },
+    "expressly_not_authorized": {"type": "array", "minItems": 10, "uniqueItems": true, "items": {"type": "string"}}
+  }
+}

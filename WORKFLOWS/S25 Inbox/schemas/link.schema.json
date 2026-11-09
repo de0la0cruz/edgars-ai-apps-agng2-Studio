@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "agng.cosmos-il.link.v1",
+  "title": "COSMOS-IL Link",
+  "type": "object",
+  "required": ["type", "target"],
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "enum": [
+        "successor",
+        "unlocks",
+        "dependent",
+        "predicate",
+        "gate",
+        "barrier",
+        "attest",
+        "correlated"
+      ],
+      "description": "Do not emit type=unrelated. Absence of a link is unrelated."
+    },
+    "target": { "type": "string" },
+    "target_lane": { "type": "string" },
+    "target_kind": {
+      "enum": ["message", "work_tree_node", "critical_map_node", "lane", "fact"]
+    },
+    "condition": { "type": "string" },
+    "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+    "attest_required": { "type": "boolean" },
+    "quorum": { "type": "array", "items": { "type": "string" } },
+    "k_of_n": { "type": "integer", "minimum": 1 }
+  }
+}

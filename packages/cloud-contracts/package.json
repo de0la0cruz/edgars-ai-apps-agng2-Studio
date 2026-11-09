@@ -1,0 +1,23 @@
+{
+  "name": "@agng/cloud-contracts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./deletion": "./src/deletion.ts",
+    "./jobs": "./src/jobs.ts",
+    "./member-device": "./src/member-device.ts",
+    "./protocol": "./src/protocol.ts",
+    "./public-models": "./src/public-models.ts",
+    "./quotas": "./src/quotas.ts",
+    "./signing": "./src/signing.ts"
+  },
+  "scripts": {
+    "test": "vitest run tests",
+    "typecheck": "tsc -p tsconfig.json --noEmit --pretty false"
+  },
+  "dependencies": {
+    "zod": "4.4.3"
+  }
+}

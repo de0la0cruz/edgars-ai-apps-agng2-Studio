@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "3.0.0",
+  "documentClass": "FORK_A_SOFTWARE_CUSTODY_DRIFT_EVENT",
+  "status": "DRIFT_OBSERVED_SIGNING_FROZEN",
+  "eventId": "REPLACE_WITH_CREATE_ONCE_EVENT_ID",
+  "chainId": "agng-aen-value-1",
+  "affectedSignerScopeSha256": "REPLACE_WITH_64_LOWERCASE_HEX",
+  "category": "REPLACE_WITH_EXACT_ENUM",
+  "expectedSha256": "REPLACE_WITH_64_LOWERCASE_HEX",
+  "observedSha256": "REPLACE_WITH_DIFFERENT_64_LOWERCASE_HEX",
+  "lastGreenReceiptSha256": "REPLACE_WITH_64_LOWERCASE_HEX",
+  "firstObservedAtUtc": "REPLACE_WITH_RFC3339_UTC",
+  "freezeResult": "COMMITTED",
+  "newSigningAllowed": false,
+  "unknownOutcomeQuarantined": true,
+  "successorReceiptRequired": true,
+  "secretExportCount": 0,
+  "hardwareDependencyCount": 0
+}

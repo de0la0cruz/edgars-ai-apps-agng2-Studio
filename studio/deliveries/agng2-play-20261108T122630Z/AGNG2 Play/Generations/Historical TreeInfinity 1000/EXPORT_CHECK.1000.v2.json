@@ -1,0 +1,114 @@
+{
+  "status": "COMPLETE_COUNT_DIRECT_DRAFT_NOT_INDEPENDENTLY_AUDITED",
+  "actual_count": 1000,
+  "requested_count": 1000,
+  "remaining": 0,
+  "words": 76677,
+  "min_words": 61,
+  "max_words": 89,
+  "source_witnesses_verified": 12,
+  "citations_checked": 1674,
+  "exact_duplicate_bodies": 0,
+  "exact_duplicate_titles": 0,
+  "fivegram_overlap_threshold": 0.15,
+  "fivegram_overlap_candidates": [],
+  "prior350_preserved": true,
+  "independent_audit": false,
+  "canonical": false,
+  "s26_audited": false,
+  "source_mutated": false,
+  "remote_sync_verified": false,
+  "exports": [
+    {
+      "filename": "AGNG_TREE_INFINITY_1000_SHORT_ESSAYS.txt",
+      "local_path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/outputs/agng-tree-infinity-1000-essays-20261012T194940Z/AGNG_TREE_INFINITY_1000_SHORT_ESSAYS.txt",
+      "icloud_local_path": "/Users/edgardelacruz/Library/Mobile Documents/com~apple~CloudDocs/agng-tree-infinity-1000-essays-20261012T194940Z/AGNG_TREE_INFINITY_1000_SHORT_ESSAYS.txt",
+      "sha256": "36d236847a631effa591c16c3dd069d5748e3fb265b28f340017e03cdf365e2b",
+      "bytes": 595285
+    },
+    {
+      "filename": "AGNG_TREE_INFINITY_TITLE_INDEX.txt",
+      "local_path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/outputs/agng-tree-infinity-1000-essays-20261012T194940Z/AGNG_TREE_INFINITY_TITLE_INDEX.txt",
+      "icloud_local_path": "/Users/edgardelacruz/Library/Mobile Documents/com~apple~CloudDocs/agng-tree-infinity-1000-essays-20261012T194940Z/AGNG_TREE_INFINITY_TITLE_INDEX.txt",
+      "sha256": "50d9f57fac4af87ad223527bb58a077a3347eb482f89e8380ae573cf5247e2fc",
+      "bytes": 69435
+    },
+    {
+      "filename": "SOURCE_MANIFEST.v5.json",
+      "local_path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/outputs/agng-tree-infinity-1000-essays-20261012T194940Z/SOURCE_MANIFEST.v5.json",
+      "icloud_local_path": "/Users/edgardelacruz/Library/Mobile Documents/com~apple~CloudDocs/agng-tree-infinity-1000-essays-20261012T194940Z/SOURCE_MANIFEST.v5.json",
+      "sha256": "cc5b9c9641d2c04a6b78c1cdbc0cff90f0ceeef5e7ee5832b2a0d8c98d2a9104",
+      "bytes": 78492
+    },
+    {
+      "filename": "AGNG_TREE_INFINITY_VOLUME_01_ESSAYS_0001_0100.txt",
+      "local_path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/outputs/agng-tree-infinity-1000-essays-20261012T194940Z/AGNG_TREE_INFINITY_VOLUME_01_ESSAYS_0001_0100.txt",
+      "icloud_local_path": "/Users/edgardelacruz/Library/Mobile Documents/com~apple~CloudDocs/agng-tree-infinity-1000-essays-20261012T194940Z/AGNG_TREE_INFINITY_VOLUME_01_ESSAYS_0001_0100.txt",
+      "sha256": "df0403018a1540e2f6896f52a99b04dfe65d2d5e2b300336fd8e6164c6674ac2",
+      "bytes": 55682
+    },
+    {
+      "filename": "AGNG_TREE_INFINITY_VOLUME_02_ESSAYS_0101_0200.txt",
+      "local_path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/outputs/agng-tree-infinity-1000-essays-20261012T194940Z/AGNG_TREE_INFINITY_VOLUME_02_ESSAYS_0101_0200.txt",
+      "icloud_local_path": "/Users/edgardelacruz/Library/Mobile Documents/com~apple~CloudDocs/agng-tree-infinity-1000-essays-20261012T194940Z/AGNG_TREE_INFINITY_VOLUME_02_ESSAYS_0101_0200.txt",
+      "sha256": "311d5d6c39e2ab4ead033e702905739dc740be4f73f8baff61a8d80fdeeaec23",
+      "bytes": 53332
+    },
+    {
+      "filename": "AGNG_TREE_INFINITY_VOLUME_03_ESSAYS_0201_0300.txt",
+      "local_path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/outputs/agng-tree-infinity-1000-essays-20261012T194940Z/AGNG_TREE_INFINITY_VOLUME_03_ESSAYS_0201_0300.txt",
+      "icloud_local_path": "/Users/edgardelacruz/Library/Mobile Documents/com~apple~CloudDocs/agng-tree-infinity-1000-essays-20261012T194940Z/AGNG_TREE_INFINITY_VOLUME_03_ESSAYS_0201_0300.txt",
+      "sha256": "278002e1f99feb918c04067d77677cadae81748b98cf4de37b23bf07cf369e4f",
+      "bytes": 51835
+    },
+    {
+      "filename": "AGNG_TREE_INFINITY_VOLUME_04_ESSAYS_0301_0400.txt",
+      "local_path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/outputs/agng-tree-infinity-1000-essays-20261012T194940Z/AGNG_TREE_INFINITY_VOLUME_04_ESSAYS_0301_0400.txt",
+      "icloud_local_path": "/Users/edgardelacruz/Library/Mobile Documents/com~apple~CloudDocs/agng-tree-infinity-1000-essays-20261012T194940Z/AGNG_TREE_INFINITY_VOLUME_04_ESSAYS_0301_0400.txt",
+      "sha256": "c1e9be6dda0211263051e22c4172fa45574d39b9ad90c700620f273e506794d7",
+      "bytes": 57723
+    },
+    {
+      "filename": "AGNG_TREE_INFINITY_VOLUME_05_ESSAYS_0401_0500.txt",
+      "local_path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/outputs/agng-tree-infinity-1000-essays-20261012T194940Z/AGNG_TREE_INFINITY_VOLUME_05_ESSAYS_0401_0500.txt",
+      "icloud_local_path": "/Users/edgardelacruz/Library/Mobile Documents/com~apple~CloudDocs/agng-tree-infinity-1000-essays-20261012T194940Z/AGNG_TREE_INFINITY_VOLUME_05_ESSAYS_0401_0500.txt",
+      "sha256": "b6542db3221004d8f53d0f507e412afd6ef3d2cd6e2e1bbd281d9dbf74bb244d",
+      "bytes": 63434
+    },
+    {
+      "filename": "AGNG_TREE_INFINITY_VOLUME_06_ESSAYS_0501_0600.txt",
+      "local_path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/outputs/agng-tree-infinity-1000-essays-20261012T194940Z/AGNG_TREE_INFINITY_VOLUME_06_ESSAYS_0501_0600.txt",
+      "icloud_local_path": "/Users/edgardelacruz/Library/Mobile Documents/com~apple~CloudDocs/agng-tree-infinity-1000-essays-20261012T194940Z/AGNG_TREE_INFINITY_VOLUME_06_ESSAYS_0501_0600.txt",
+      "sha256": "9af5a94fb35188745bf8d4273086bee03ca840c551bfaf895fac4279a12594e6",
+      "bytes": 63261
+    },
+    {
+      "filename": "AGNG_TREE_INFINITY_VOLUME_07_ESSAYS_0601_0700.txt",
+      "local_path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/outputs/agng-tree-infinity-1000-essays-20261012T194940Z/AGNG_TREE_INFINITY_VOLUME_07_ESSAYS_0601_0700.txt",
+      "icloud_local_path": "/Users/edgardelacruz/Library/Mobile Documents/com~apple~CloudDocs/agng-tree-infinity-1000-essays-20261012T194940Z/AGNG_TREE_INFINITY_VOLUME_07_ESSAYS_0601_0700.txt",
+      "sha256": "947066b2c08a9f01d565d43f8941276267cf0e42425cceb0cf9ec95e695712e8",
+      "bytes": 61822
+    },
+    {
+      "filename": "AGNG_TREE_INFINITY_VOLUME_08_ESSAYS_0701_0800.txt",
+      "local_path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/outputs/agng-tree-infinity-1000-essays-20261012T194940Z/AGNG_TREE_INFINITY_VOLUME_08_ESSAYS_0701_0800.txt",
+      "icloud_local_path": "/Users/edgardelacruz/Library/Mobile Documents/com~apple~CloudDocs/agng-tree-infinity-1000-essays-20261012T194940Z/AGNG_TREE_INFINITY_VOLUME_08_ESSAYS_0701_0800.txt",
+      "sha256": "163f8c43c122ecbbf257547dca295457d6cfa3b2b7080268a41738419689f6e2",
+      "bytes": 61433
+    },
+    {
+      "filename": "AGNG_TREE_INFINITY_VOLUME_09_ESSAYS_0801_0900.txt",
+      "local_path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/outputs/agng-tree-infinity-1000-essays-20261012T194940Z/AGNG_TREE_INFINITY_VOLUME_09_ESSAYS_0801_0900.txt",
+      "icloud_local_path": "/Users/edgardelacruz/Library/Mobile Documents/com~apple~CloudDocs/agng-tree-infinity-1000-essays-20261012T194940Z/AGNG_TREE_INFINITY_VOLUME_09_ESSAYS_0801_0900.txt",
+      "sha256": "cf8d83f5d5160d5644eeb932caf7c95def16f161821dec3ff276f19bb61a963a",
+      "bytes": 63010
+    },
+    {
+      "filename": "AGNG_TREE_INFINITY_VOLUME_10_ESSAYS_0901_1000.txt",
+      "local_path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/outputs/agng-tree-infinity-1000-essays-20261012T194940Z/AGNG_TREE_INFINITY_VOLUME_10_ESSAYS_0901_1000.txt",
+      "icloud_local_path": "/Users/edgardelacruz/Library/Mobile Documents/com~apple~CloudDocs/agng-tree-infinity-1000-essays-20261012T194940Z/AGNG_TREE_INFINITY_VOLUME_10_ESSAYS_0901_1000.txt",
+      "sha256": "7fba8f88c9a6a31460551fea0c7b92f855ff31bfdd3bb0b6546943823048d872",
+      "bytes": 60846
+    }
+  ]
+}

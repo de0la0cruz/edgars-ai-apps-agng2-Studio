@@ -1,0 +1,24 @@
+{
+  "schema": "agng.harness.grind.v1",
+  "defaults": {
+    "maxTurns": 12,
+    "maxMinutes": 20,
+    "maxLocalJobs": 1,
+    "maxContextTokensHint": 8192,
+    "childInheritsSlice": true,
+    "unloadIdleLocal": true
+  },
+  "refuseWhen": [
+    "ollama_not_serving_and_task_requires_local",
+    "second_local_inference_already_running",
+    "host_free_disk_below_20GiB"
+  ],
+  "doesNotAuthorize": [
+    "product GREEN",
+    "product LIVE",
+    "Path-1 lift",
+    "J0 freeze",
+    "source archive writes",
+    "provider dispatch"
+  ]
+}

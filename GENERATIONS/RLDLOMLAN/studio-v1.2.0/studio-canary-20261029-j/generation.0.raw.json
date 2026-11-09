@@ -1,0 +1,28 @@
+{
+  "elapsed_seconds": 21.403,
+  "finish_reason": "stop",
+  "max_tokens": 4096,
+  "memory": {
+    "active_after_bytes": 54,
+    "active_before_bytes": 8,
+    "cache_after_bytes": 0,
+    "peak_bytes": 20351379520
+  },
+  "model": {
+    "license": "apache-2.0",
+    "local_only": true,
+    "manifest_sha256": "307316f8924445c8e3a8b99a8a51e6164e357855f39c797745faacd22457ea14",
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/runtime/studio-models/qwen3-32b-mlx-4bit",
+    "quantization": "4bit",
+    "repo_id": "Qwen/Qwen3-32B-MLX-4bit",
+    "revision": "ceb4c4aad0164033af0c8dd37a0641693d0d6321"
+  },
+  "seed": 0,
+  "text": "```json\n{\n  \"summary\": {\n    \"text\": \"Both documents emphasize the limitations of parsing as a structural and interpretive tool, with D1 focusing on parser-generated structure and D2 on fusion of multiple sources and the risks of conflating presence with significance.\",\n    \"kind\": \"PARAPHRASE\",\n    \"evidence_ids\": [\"D1Q002\", \"D1Q010\", \"D2Q002\", \"D2Q008\"]\n  },\n  \"claims\": [\n    {\n      \"text\": \"D1 states that a parser’s census is a theory with no way to self-reveal, and heading depth reflects the writer’s patience rather than structural depth.\",\n      \"kind\": \"PARAPHRASE\",\n      \"evidence_ids\": [\"D1Q001\", \"D1Q002\", \"D1Q003\"]\n    },\n    {\n      \"text\": \"D2 explains that fusion involves multiple instruments sharing input and that reciprocal rank does not distinguish between vocabulary and subject, only presence.\",\n      \"kind\": \"PARAPHRASE\",\n      \"evidence_ids\": [\"D2Q002\", \"D2Q005\", \"D2Q007\"]\n    }\n  ],\n  \"alternative\": {\n    \"text\": \"An alternative interpretation is that D1 critiques parser structure as predetermined, while D2 critiques fusion as overemphasizing agreement and conflating instruments with independent witnesses.\",\n    \"kind\": \"INFERENCE\",\n    \"evidence_ids\": [\"D1Q010\", \"D2Q002\", \"D2Q007\"]\n  },\n  \"counterpressure\": {\n    \"text\": \"D1 qualifies that parser structure is not the writer’s intention, and D2 notes that fusion cannot reveal the shelf from which instruments were taken.\",\n    \"kind\": \"INFERENCE\",\n    \"evidence_ids\": [\"D1Q001\", \"D1Q010\", \"D2Q003\"]\n  },\n  \"limitations\": [\n    \"The documents do not provide explicit methods for verifying the parser’s assumptions or fusion processes.\",\n    \"Neither source directly addresses how to interpret conflicting parser outputs or fusion results.\",\n    \"The distinction between vocabulary and subject in reciprocal rank is not elaborated with examples.\",\n    \"Neither document provides a framework for evaluating the reliability of the 'remainder' or 'seed' as evidence.\"\n  ]\n}\n```",
+  "token_usage": {
+    "completion_tokens": 515,
+    "prompt_tokens": 8787,
+    "total_tokens": 9302
+  },
+  "unloaded": true
+}

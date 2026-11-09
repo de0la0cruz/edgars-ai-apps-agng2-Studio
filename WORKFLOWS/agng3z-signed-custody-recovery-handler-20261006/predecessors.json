@@ -1,0 +1,13 @@
+{
+  "WORKFLOWS/aen-triad-mcp-workflow/src/service.js": "f2abea320c97b061c3752b34f110c5064b6859a48a4844a3c913710c0573cf68",
+  "WORKFLOWS/aen-triad-mcp-workflow/src/mcp-server.js": "55698175df98991dceacb55469d349acfd20af08866a8ab583b49d2f1596c62c",
+  "WORKFLOWS/aen-triad-mcp-workflow/src/cli.js": "285b6a61d7603429387decedaad0fd823fc7468a9bbccd2079c0b4d99365725f",
+  "WORKFLOWS/aen-triad-mcp-workflow/src/ledger.js": "884ca3596838960e66e19835fd8ba5fa896dbab398b7bd2250224008598c0328",
+  "WORKFLOWS/aen-triad-mcp-workflow/src/owner-key.js": "ad111a145cc285a7e501a2cf571fae1483a721fb21bea3693430a329e26ac668",
+  "WORKFLOWS/aen-triad-mcp-workflow/src/util.js": "1938f44a6a6a0912a05140196487bb99f51c0c2112562a3f4dbace6931def720",
+  "WORKFLOWS/aen-triad-mcp-workflow/src/constants.js": "36b41314512f2e3a9746d6db0a71e6cc15b21c6a3a32f9e601632ce24a3350ea",
+  "WORKFLOWS/aen-triad-mcp-workflow/migrations/001_init.sql": "a38dcf1d8e33e058814ae13c41f811cbafa948ba856195702c7578a9e213d9d0",
+  "WORKFLOWS/aen-triad-mcp-workflow/scripts/custody-recovery-once.mjs": "2af5479c4d84e6376a238bf511bf14a610d41bb21075cfa40b0cd39494df0fea",
+  "docs/ARCHITECTURE.md": "b664d6223e62fd266ec0b75d969da92d33f732f0c3a343cb14f46eac062bc4e6",
+  "docs/SECURITY.md": "6cf66efa6fc6dc055b74f9d7d713ea6c32bccab81bfcea3b947da6353b5fae0f"
+}

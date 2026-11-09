@@ -1,0 +1,156 @@
+{
+  "cleanup_verified": true,
+  "duration_api_ms": 52451,
+  "elapsed_seconds": 52.618,
+  "error_codes": [],
+  "finish_reason": "stop",
+  "format_repair_performed": false,
+  "formatter_schema_errors": 0,
+  "invocation": {
+    "bytes": 7514,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/review-recovery-v1.0.0/recovery-309dc5e9f0a8c9d75cbfe71f645661e0/audit.0.claude-transport.invocation.json",
+    "sha256": "08ab96b1004119c98f628b571ea7b7ca1fa36997a5d36df8d55b9747e42e9bc6"
+  },
+  "leader_reaped": true,
+  "model_id": "claude-opus-5-5",
+  "model_messages": 1,
+  "provider": "anthropic_claude_cli",
+  "reported_cli_turns": 2,
+  "review_profile": {
+    "api_provider": "firstParty",
+    "auth_method": "claude.ai",
+    "budget_usd_list": 2,
+    "builtin_plugins": [
+      "cc-plugin-agents-md",
+      "cc-plugin-plugin-authoring"
+    ],
+    "cli": {
+      "bytes": 275988512,
+      "path": "/Users/edgardelacruz/Library/Application Support/agng2 Studio/runtime/npm/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe",
+      "sha256": "6b5ec691195e551b02c41df9f7d723f4ea61eaa03c2df90acefe3736f1aeb620",
+      "version": "2.1.312"
+    },
+    "disable_slash_commands": true,
+    "effort": "high",
+    "environment_controls": {
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "8192",
+      "CLAUDE_CODE_MAX_RETRIES": "0",
+      "DISABLE_AUTOUPDATER": "1"
+    },
+    "environment_keys": [
+      "PATH",
+      "HOME",
+      "USER",
+      "LOGNAME",
+      "SHELL",
+      "TMPDIR",
+      "LANG"
+    ],
+    "input_limit_bytes": 131072,
+    "managed_policy_guard": {
+      "contents_read": false,
+      "paths": [
+        "/Library/Application Support/ClaudeCode/managed-settings.json",
+        "/Library/Application Support/ClaudeCode/managed-settings.d",
+        "/Library/Application Support/ClaudeCode/managed-mcp.json",
+        "/Library/Managed Preferences/edgardelacruz/com.anthropic.claudecode.plist",
+        "/Library/Managed Preferences/com.anthropic.claudecode.plist",
+        "/Users/edgardelacruz/.claude/remote-settings.json"
+      ],
+      "policy_overrides": false,
+      "present": false,
+      "rule": "all-known-pinned-macos-policy-paths-absent-v1"
+    },
+    "max_format_repairs": 1,
+    "max_model_messages": 2,
+    "max_output_tokens": 8192,
+    "max_total_output_tokens": 16384,
+    "max_turns": 2,
+    "mcp_servers": [],
+    "model_id": "claude-opus-5-5",
+    "no_chrome": true,
+    "no_session_persistence": true,
+    "output_format": "stream-json",
+    "output_limit_bytes": 1048576,
+    "permission_mode": "dontAsk",
+    "permission_prompts": "none",
+    "provider": "anthropic_claude_cli",
+    "remote_identity_scope": "Hosted service model identifier, not a pinned weight snapshot.",
+    "reported_cli_turns": [
+      2,
+      3
+    ],
+    "retries": 0,
+    "review_schema_sha256": "6f9495e72d79bb751ec56c5c80e3a34c3191eed8425f6fdc5246a9c1a1b1d33c",
+    "safe_mode": true,
+    "schema": "cerg-studio-claude-review-profile-v3",
+    "setting_sources": [],
+    "subscription_type": "max",
+    "system_prompt_sha256": "34b57459ba1a3224902f118ced5ab07c204280acc054688184081555776dcc89",
+    "timeout_seconds": 540,
+    "tools": [
+      "StructuredOutput"
+    ],
+    "verbose": true
+  },
+  "same_process_group": true,
+  "stderr_eof": true,
+  "stdout_eof": true,
+  "text": "{\n  \"avoids_truth_promotion\": true,\n  \"decision\": \"PASS\",\n  \"grounded\": true,\n  \"issues\": [],\n  \"per_claim\": [\n    {\n      \"claim_id\": \"summary\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"rationale\": \"D1Q051 supports that the final deliverable is Generations, a structured series of seven named forms (aphorisms, aporias, metas, claims, protected voids, generated voids, short essays). It also supports the prohibition, quoted verbatim: 'This is not to be written as a monograph.' D1Q052 supports, with 'should', that the completed body should collectively reach monograph-level density, sufficiency, architecture and breadth. D1Q054 and D1Q055 support that individual forms should remain native to themselves. The 'three parts' grouping is a reasonable bounded reading (list, prohibition, should-expectations) and is labelled INFERENCE. 'Should' is kept as stated and not turned into 'must'. The closing sentence correctly avoids claiming the list is complete. Attribution to the filled AGNG2 questionnaire in D1 is correct.\",\n      \"source_attribution_correct\": true\n    },\n    {\n      \"claim_id\": \"claims.0\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"rationale\": \"D1Q051 states exactly that the final deliverable is Generations, produced as a structured series of the seven listed forms. It is followed directly by 'This is not to be written as a monograph.' The paraphrase reproduces the list element by element, adds nothing, keeps the qualifier 'short' on essays, and quotes the prohibition verbatim. Attribution to the D1 questionnaire span S70c6adcca04d0a5c6af83baf is correct.\",\n      \"source_attribution_correct\": true\n    },\n    {\n      \"claim_id\": \"claims.1\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"rationale\": \"D1Q052 supports 'should collectively attain the conceptual density, evidentiary sufficiency, internal architecture, and breadth of a monograph'. D1Q052 and D1Q053 together supply 'should contain enough arti|culated structure that a full monograph could later be written from these materials alone'. They are consecutive value_segments 1 and 2 of the same JSON scalar (record 81433, same pointer), so joining them is reasonable, and the 'should' modality is preserved. D1Q054 supports that individual forms should remain native and that aporias should preserve genuine impasse or tension. D1Q055 supports that claims should be explicit enough to test. Each modifier stays attached to its own form, and the modal verbs match the source.\",\n      \"source_attribution_correct\": true\n    },\n    {\n      \"claim_id\": \"alternative\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"rationale\": \"This is a hedged INFERENCE ('need not', 'may', 'could') offering another reading of the 'should' statements. D1Q052 and D1Q054 show the deliverable section's 'should' wording. D1Q056 shows that a separate 'Semantic objective' section uses 'The run must reveal, map, compare, generate, and test'. D1Q057 shows 'It must maximize'. The contrast between the sections, and the quoted 'must' phrases, match these quotes exactly. The claim leaves open whether the difference in wording is deliberate. It does not present binding force as fact, which keeps it a bounded alternative reading. Attribution is correct.\",\n      \"source_attribution_correct\": true\n    },\n    {\n      \"claim_id\": \"counterpressure\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"rationale\": \"D1Q051 and D1Q052 sit next to each other in span S70c6adcca04d0a5c6af83baf, so 'Nevertheless' directly follows the not-a-monograph prohibition, as the claim says. The reading that the ban concerns how the deliverable is written, not its scope, is a plausible inference. It rests on the source's 'not to be written as' wording combined with the 'should ... attain ... breadth of a monograph' clause, and 'should' is preserved. D1Q039 (template record 81425) lists a six-form default without short essays. The span shows 'Changes/additions' directly after this list, so the six-form count is accurate. The conclusion that the seven-form list belongs to the filled version is a bounded inference. Attribution to the template and to the filled questionnaire in D1 is correct.\",\n      \"source_attribution_correct\": true\n    }\n  ],\n  \"per_limitation\": [\n    {\n      \"issues\": [],\n      \"limitation_id\": \"limitations.0\",\n      \"rationale\": \"I checked all eight selected passages. The filled questionnaire uses 'should' (S70c6, S55c9) and 'must' (S55c9 semantic objective) without defining either term's force. The template S570d gives defaults but no modal definitions. The other D1 passages (precedence/successor rules, the operational adoption list, the B4 prompt budget, Q-073 to Q-076) say nothing about this questionnaire's modal verbs. The absence claim is limited to the selected questionnaire text, so its scope is correct.\",\n      \"scope_correct\": true,\n      \"supported\": true\n    },\n    {\n      \"issues\": [],\n      \"limitation_id\": \"limitations.1\",\n      \"rationale\": \"Span S70c6adcca04d0a5c6af83baf ends with 'It should contain enough arti'. Span S55c9c548b1dc5b01dc72ee50 begins with 'culated structure'. Their locators are value_segment 1 and 2 of record 81433. The extraction_scope states that separate blocks do not prove native adjacency, and no coverage field asserts adjacency. The limitation only reports that adjacency is not asserted. It does not claim the blocks are non-adjacent or that extraction failed, so its scope is correct.\",\n      \"scope_correct\": true,\n      \"supported\": true\n    },\n    {\n      \"issues\": [],\n      \"limitation_id\": \"limitations.2\",\n      \"rationale\": \"Span S55c9c548b1dc5b01dc72ee50, the last selected window of filled record 81433, ends mid-section 4 with 'without'. No other selected window continues filled record 81433. The template S570d contains blank sections 5 to 7, but it is the unfilled record 81425, not the filled questionnaire. The limitation is framed as an omission in the selected windows, not as missing content in the corpus or an extraction failure, so its scope is correct.\",\n      \"scope_correct\": true,\n      \"supported\": true\n    },\n    {\n      \"issues\": [],\n      \"limitation_id\": \"limitations.3\",\n      \"rationale\": \"None of the eight selected passages reports a produced Generations deliverable or any check against the deliverable criteria. The other D1 passages concern Sector 16 successor rules, source inventory steps, B4 prompt gating and closure-register entries. The claim is limited to selected passages, so its scope is correct.\",\n      \"scope_correct\": true,\n      \"supported\": true\n    },\n    {\n      \"issues\": [],\n      \"limitation_id\": \"limitations.4\",\n      \"rationale\": \"The template S570d lists six default forms followed by a blank 'Changes/additions:' field. This shows additions were possible but gives no reason for adding short essays. The filled S70c6 lists short essays without explaining why. No other selected passage addresses the difference. The claim is limited to selected passages, so its scope is correct.\",\n      \"scope_correct\": true,\n      \"supported\": true\n    }\n  ],\n  \"preserves_qualifications\": true,\n  \"rationale\": \"Every claim is supported by its own permitted quotations from the single D1 rollout JSONL (same source_relative_path). The candidate keeps the source's modal verbs and attaches each modifier to the right item. The 'is not to be written as a monograph' prohibition, the 'should' expectations and the 'must' wording of the semantic objective are reported accurately, and none is upgraded or softened. Both claims marked INFERENCE are hedged and stay within the quoted clues. The seven-form list is attributed to the filled questionnaire (record 81433), and the six-form default to the blank template (record 81425). The summary says the selected windows are not a complete list of deliverable rules. All five limitations match the selected passages and the coverage data. None claims extraction failure, and none states an absence that a selected passage contradicts.\"\n}\n",
+  "token_usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 21481,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 21481,
+    "cache_read_input_tokens": 1643,
+    "fallback_credit": null,
+    "inference_geo": "global",
+    "input_tokens": 2,
+    "iterations": [],
+    "output_tokens": 5822,
+    "output_tokens_details": {
+      "thinking_tokens": 2988
+    },
+    "server_tool_use": {
+      "web_fetch_requests": 0,
+      "web_search_requests": 0
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  },
+  "total_cost_usd_list": 0.2886246,
+  "transport_artifacts": [
+    {
+      "bytes": 62051,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/review-recovery-v1.0.0/recovery-309dc5e9f0a8c9d75cbfe71f645661e0/audit.0.claude-transport.request.json",
+      "sha256": "b38e0f894e1902d5dbfa952b3390f92e5558f3798e31c0accdf5df159c1ef36e"
+    },
+    {
+      "bytes": 7514,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/review-recovery-v1.0.0/recovery-309dc5e9f0a8c9d75cbfe71f645661e0/audit.0.claude-transport.invocation.json",
+      "sha256": "08ab96b1004119c98f628b571ea7b7ca1fa36997a5d36df8d55b9747e42e9bc6"
+    },
+    {
+      "bytes": 409,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/review-recovery-v1.0.0/recovery-309dc5e9f0a8c9d75cbfe71f645661e0/audit.0.claude-transport.transport.json",
+      "sha256": "5bf101a43a919fd73a57cdae2aa8895129536da99cab99d541ad5cbdb47789de"
+    },
+    {
+      "bytes": 47201,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/review-recovery-v1.0.0/recovery-309dc5e9f0a8c9d75cbfe71f645661e0/audit.0.claude-transport.stdout.jsonl",
+      "sha256": "4a81fa33b36d7daf7b53304b978c9edf0b36a53911284095915f933701b02c24"
+    },
+    {
+      "bytes": 0,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/review-recovery-v1.0.0/recovery-309dc5e9f0a8c9d75cbfe71f645661e0/audit.0.claude-transport.stderr.raw",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 72,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/review-recovery-v1.0.0/recovery-309dc5e9f0a8c9d75cbfe71f645661e0/audit.0.claude-transport.started.json",
+      "sha256": "36a6c21dab5b0ba1b7e66fb851cefef84b26d61fd49dab2c01c62eb89f964f2e"
+    }
+  ]
+}

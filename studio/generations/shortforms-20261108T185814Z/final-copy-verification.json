@@ -1,0 +1,47 @@
+{
+  "checks": [
+    {
+      "location": "local_path",
+      "counts": {
+        "M": 101,
+        "A": 666,
+        "P": 999
+      },
+      "total": 1766,
+      "continuous_ids": true,
+      "sha256_match": true,
+      "pass": true
+    },
+    {
+      "location": "desktop_path",
+      "counts": {
+        "M": 101,
+        "A": 666,
+        "P": 999
+      },
+      "total": 1766,
+      "continuous_ids": true,
+      "sha256_match": true,
+      "pass": true
+    },
+    {
+      "location": "icloud_path",
+      "counts": {
+        "M": 101,
+        "A": 666,
+        "P": 999
+      },
+      "total": 1766,
+      "continuous_ids": true,
+      "sha256_match": true,
+      "pass": true
+    }
+  ],
+  "sha256": "f424d0cd97b545be3470ae93c0902bcae6b8b4dbbf37a3a45873fbd08b820e25",
+  "normalized_duplicate_bodies": 0,
+  "near_wording_screen": {
+    "shared_four_word_candidate_pairs": 114,
+    "sequence_similarity_threshold": 0.82,
+    "flagged_pairs": 0
+  }
+}

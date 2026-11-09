@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR10_RECOVERY_RECEIPT",
+  "protocol": "AGNG-SECTOR10-CUSTODY/1",
+  "recoveryId": "recovery_00000000000000000000000000000001",
+  "originalLeaseId": "lease_00000000000000000000000000000001",
+  "failureClass": "SIMULATED_CLIENT_CRASH_BEFORE_EFFECT",
+  "prestate": "ACTIVE",
+  "injectionPoint": "before the disposable fixture rename",
+  "expectedTerminal": "KNOWN_NONCOMMIT",
+  "observedTerminal": "KNOWN_NONCOMMIT",
+  "resourcesAfter": [
+    {
+      "resourceId": "FILESET:f9e62133f05fec2ee4f3f0a2043459c67b2de3ffd5d6f2e3c3d26f3901e3a13d",
+      "state": "AVAILABLE"
+    }
+  ],
+  "retryPerformed": false,
+  "recoveryRootId": "A0",
+  "recoveryEndpointId": "agentastic://98C04EC8-C271-4A5E-8179-FCA33F789026/7816818C-CC4A-4BDB-A505-D4BEF16B8E34/A0",
+  "recoveryIssuerSha256": "000000000000000000000000000000000000000000000000000000000000000a",
+  "aenRecoveryBindingSha256": "000000000000000000000000000000000000000000000000000000000000000b",
+  "independentVerifierRootId": "A0",
+  "evidenceSha256": "0000000000000000000000000000000000000000000000000000000000000008",
+  "journalHeadSha256": "0000000000000000000000000000000000000000000000000000000000000009",
+  "observedAtUtc": "2026-08-15T00:00:03Z",
+  "productionEffectUsed": false
+}

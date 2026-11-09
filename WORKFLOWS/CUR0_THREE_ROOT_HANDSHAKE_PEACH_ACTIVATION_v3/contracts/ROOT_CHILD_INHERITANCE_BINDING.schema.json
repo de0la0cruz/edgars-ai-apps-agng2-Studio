@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:cur0:root-child-inheritance-binding:v3",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "canonicalRootPair", "rootHandshakeSubjectSha256", "rootCustodyAllocationSubjectSha256", "programEpochId", "rootGeneration", "rootFenceSha256", "childRoot", "childId", "childScopeIsSubsetOfRootScope", "inheritedBidirectionally", "newRootHandshakeCount", "newCustodyAllocationCount", "currentRootAuthoritativeReadbackSha256", "staleOnRootAdvanceFreezeOrRevocation"],
+  "properties": {
+    "schemaVersion": {"const": "3.0.0"},
+    "documentClass": {"const": "ROOT_CHILD_INHERITED_HANDSHAKE_CUSTODY_BINDING"},
+    "canonicalRootPair": {"enum": ["CUR0_A0", "CUR0_C0", "CUR0_G0"]},
+    "rootHandshakeSubjectSha256": {"$ref": "#/$defs/sha"},
+    "rootCustodyAllocationSubjectSha256": {"$ref": "#/$defs/sha"},
+    "programEpochId": {"type": "string", "minLength": 1},
+    "rootGeneration": {"type": ["string", "integer"]},
+    "rootFenceSha256": {"$ref": "#/$defs/sha"},
+    "childRoot": {"enum": ["CUR0", "A0", "C0", "G0"]},
+    "childId": {"type": "string", "minLength": 1},
+    "childScopeIsSubsetOfRootScope": {"const": true},
+    "inheritedBidirectionally": {"const": true},
+    "newRootHandshakeCount": {"const": 0},
+    "newCustodyAllocationCount": {"const": 0},
+    "currentRootAuthoritativeReadbackSha256": {"$ref": "#/$defs/sha"},
+    "staleOnRootAdvanceFreezeOrRevocation": {"const": true}
+  },
+  "$defs": {"sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

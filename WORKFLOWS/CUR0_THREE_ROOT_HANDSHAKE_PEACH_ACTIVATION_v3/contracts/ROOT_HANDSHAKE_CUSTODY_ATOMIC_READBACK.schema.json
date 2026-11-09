@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:cur0:root-handshake-custody-atomic-readback:v3",
+  "type": "object",
+  "additionalProperties": true,
+  "required": ["schemaVersion", "authoritative", "actionId", "committedOutput", "environment", "simulated", "subjectSha256", "stateBackendRevision", "readbackEventId", "atomic", "programEpochId", "programEpochState", "canonicalRootPairs", "liveHandshakeCount", "liveCustodyTransferCount", "formalDagTransitionCommitCount", "pairCandidateCount", "fullCurrentReadinessCount", "degradedReadinessCount", "unknownOrQuarantinedRequiredStateCount", "rootHandshakeSubjects", "rootCustodyAllocationSubjects", "finalAtomicTransactionId", "childCreatedRootHandshakeCount", "childCreatedCustodyAllocationCount", "rawSecretCount"],
+  "properties": {
+    "schemaVersion": {"const": "3.0.0"},
+    "authoritative": {"const": true},
+    "actionId": {"enum": ["COMMIT_ATOMIC_THREE_ROOT_HANDSHAKES_AND_CUSTODY", "REREAD_ATOMIC_ACTIVATION", "SEAL_CUR0_COMPLETION_RECEIPT"]},
+    "committedOutput": {"type": "string", "minLength": 1},
+    "environment": {"const": "LIVE"},
+    "simulated": {"const": false},
+    "subjectSha256": {"$ref": "#/$defs/sha"},
+    "stateBackendRevision": {"type": ["string", "integer"]},
+    "readbackEventId": {"type": "string", "minLength": 1},
+    "atomic": {"const": true},
+    "programEpochId": {"type": "string", "minLength": 1},
+    "programEpochState": {"const": "CURRENT_LIVE"},
+    "canonicalRootPairs": {"const": ["CUR0_A0", "CUR0_C0", "CUR0_G0"]},
+    "liveHandshakeCount": {"const": 3},
+    "liveCustodyTransferCount": {"const": 3},
+    "formalDagTransitionCommitCount": {"const": 1},
+    "pairCandidateCount": {"const": 3},
+    "fullCurrentReadinessCount": {"const": 3},
+    "degradedReadinessCount": {"const": 0},
+    "unknownOrQuarantinedRequiredStateCount": {"const": 0},
+    "rootHandshakeSubjects": {"$ref": "#/$defs/pairSubjects"},
+    "rootCustodyAllocationSubjects": {"$ref": "#/$defs/pairSubjects"},
+    "finalAtomicTransactionId": {"type": "string", "minLength": 1},
+    "childCreatedRootHandshakeCount": {"const": 0},
+    "childCreatedCustodyAllocationCount": {"const": 0},
+    "rawSecretCount": {"const": 0}
+  },
+  "$defs": {
+    "sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "pairSubjects": {"type": "object", "additionalProperties": false, "required": ["CUR0_A0", "CUR0_C0", "CUR0_G0"], "properties": {"CUR0_A0": {"$ref": "#/$defs/sha"}, "CUR0_C0": {"$ref": "#/$defs/sha"}, "CUR0_G0": {"$ref": "#/$defs/sha"}}}
+  }
+}

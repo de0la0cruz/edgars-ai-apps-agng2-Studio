@@ -1,0 +1,32 @@
+{
+  "schema": "AGNG_GBOTAR0_AIDE_ENTRY_V1",
+  "protocol": "AGNG-RECEIPT-BODY-MATCH/1.0.0",
+  "green": false,
+  "actuator": false,
+  "host": "MINI",
+  "audience": ["Relay", "REGEX", "L1"],
+  "wake": {
+    "ifMeasureDigestUnchanged": "SILENCE",
+    "else": "gap",
+    "neverDefault": "orient",
+    "afterAbsence": ["resume-check", "gap"]
+  },
+  "forbid": [
+    "orient-every-wake",
+    "lane_wave-from-check",
+    "decide-FIRE-until-Owner-yes",
+    "full-summon-novel",
+    "incoming-as-DO-NOW",
+    "tight-resend-after-land",
+    "may-act-then-inject",
+    "chat-as-inbox",
+    "invent-GREEN",
+    "relative-WORKFLOWS-from-gbotar0-cwd"
+  ],
+  "bodyMatch": {
+    "elicitOnlyIf": ["BODY_MATCH_REQUIRED", "pins-present"],
+    "else": "IDLE",
+    "historicalSuccessorFilenameElicits": false
+  },
+  "nextIfIdKnown": "land"
+}

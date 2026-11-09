@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "2.0",
+  "emptyRouteClasses": [
+    "LOCAL_DANGEROUS",
+    "LOCAL_PUBLISH_PREP",
+    "OWNER_TEXT_EDIT",
+    "OTHER"
+  ],
+  "routesByEffectClass": {
+    "LOCAL_DANGEROUS": ["", "ROUTE:C0", "ROUTE:A0", "ROUTE:TRIAD"],
+    "LOCAL_PUBLISH_PREP": ["", "ROUTE:C0", "ROUTE:A0", "ROUTE:G0", "ROUTE:TRIAD", "ROUTE:A0,G0"],
+    "OWNER_TEXT_EDIT": ["", "ROUTE:C0", "ROUTE:A0", "ROUTE:G0", "ROUTE:A1", "ROUTE:TRIAD", "ROUTE:A0,G0", "ROUTE:A0,A1"],
+    "OTHER": ["", "ROUTE:C0", "ROUTE:A0"],
+    "A1_UI_PEN_REQUEST": ["ROUTE:A1", "ROUTE:A0,A1", "ROUTE:A0", "ROUTE:C0"],
+    "AEN_EXTERNAL_REQUEST": ["ROUTE:G0"],
+    "AEN_SIGN_REQUEST": ["ROUTE:G0"],
+    "AEN_BROADCAST_REQUEST": ["ROUTE:G0"],
+    "NETLIFY_PREVIEW_REQUEST": ["ROUTE:G0"],
+    "NETLIFY_PROD_REQUEST": ["ROUTE:G0"],
+    "SUPABASE_MUTATION_REQUEST": ["ROUTE:G0"],
+    "MODEL_GENERATE_CANDIDATE_REQUEST": ["ROUTE:G0"]
+  },
+  "forbiddenRouteFragments": ["CUR0", "Cursor", "A2", "C3", "G2", "G3"],
+  "triadRoots": ["A0", "C0", "G0"],
+  "a1IsRoot": false,
+  "zeroEffectClasses": ["OTHER"],
+  "providerGenerationEffectClassPresent": true,
+  "statusProjectionAuthoritative": false,
+  "automaticTrustRotation": false,
+  "mobileApprovalMode": "EXECUTING_ONE_SHOT_OWNER_DELEGATION",
+  "mobileApprovalEstablishesExactE4": true,
+  "automaticExecutionOnApprove": true,
+  "ambientExternalEffectsAuthorized": false,
+  "separatePermitBoundaries": [
+    "AEN_SIGN_REQUEST!=AEN_BROADCAST_REQUEST",
+    "NETLIFY_PREVIEW_REQUEST!=NETLIFY_PROD_REQUEST",
+    "MODEL_GENERATE_CANDIDATE_REQUEST!=CANDIDATE_ADMISSION"
+  ],
+  "mobilePredicateTransfersCustody": false,
+  "autoLoopExcludedDocumentClasses": ["WORK_PACKAGE", "CUSTODY_ALLOCATION"]
+}

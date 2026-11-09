@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "agng://sector12.5/complete-light-client-request/1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "policySha256", "chain", "checkpoint", "targetHeight", "nowUtc", "storeDirectory"],
+  "properties": {
+    "schemaVersion": { "const": "1.0" },
+    "documentClass": { "const": "SECTOR12_5_COMPLETE_LIGHT_CLIENT_REQUEST" },
+    "policySha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "chain": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["chainId", "genesisSha256"],
+      "properties": {
+        "chainId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "genesisSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+      }
+    },
+    "checkpoint": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["height", "blockHash", "acceptedAtUtc", "ownerAcceptanceReceiptSha256"],
+      "properties": {
+        "height": { "type": "integer", "minimum": 1 },
+        "blockHash": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "acceptedAtUtc": { "type": "string", "format": "date-time" },
+        "ownerAcceptanceReceiptSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+      }
+    },
+    "targetHeight": { "type": "integer", "minimum": 2 },
+    "nowUtc": { "type": "string", "format": "date-time" },
+    "storeDirectory": { "type": "string", "minLength": 1, "maxLength": 4096 }
+  }
+}

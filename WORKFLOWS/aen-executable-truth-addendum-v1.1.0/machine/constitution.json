@@ -1,0 +1,243 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:aen:constitution:executable-truth:1.1.0",
+  "protocol": "AEN-EXECUTABLE-TRUTH/1.1.0",
+  "packageVersion": "1.1.0",
+  "inherits": {
+    "protocol": "AEN-TRIAD/1.0.0",
+    "minimumPackageVersion": "1.0.0",
+    "mode": "ADDITIVE_SUCCESSOR"
+  },
+  "activation": {
+    "initialStatus": "CANDIDATE_NOT_ACTIVE",
+    "requiresExactManifestDigest": true,
+    "requiresFreshOwnerRatification": true,
+    "requiresTriadAdoptionReceipt": true,
+    "requiresSuccessorEpoch": true,
+    "impliesExternalEffects": false
+  },
+  "identity": {
+    "owner": "OWNER",
+    "host": "AGENTASTIC",
+    "accountableRoots": ["C0", "A0", "G0"],
+    "optionalBoundedEndpoints": ["CUR0", "CUR1"],
+    "rootEquality": true,
+    "brandConfersPermanentRole": false,
+    "childScopeRule": "STRICT_SUBSET_OR_EQUAL_TO_SEALED_PARENT_DELEGATION"
+  },
+  "authorityStages": [
+    "INTENT_RATIFICATION",
+    "EXACT_CANDIDATE_SEAL",
+    "ONE_SHOT_EFFECT_PERMIT"
+  ],
+  "custody": {
+    "standingEligibilityIsActiveCustody": false,
+    "activePenRequiredForMutation": true,
+    "claimTransaction": "BEGIN_IMMEDIATE",
+    "claimChecks": [
+      "CURRENT_PROTOCOL_EPOCH",
+      "CURRENT_ENDPOINT_ATTESTATION",
+      "CURRENT_DELEGATION",
+      "STANDING_ELIGIBILITY",
+      "FACTUAL_PREREQUISITES",
+      "EXPECTED_RESOURCE_REVISION",
+      "NO_INCOMPATIBLE_ACTIVE_PEN",
+      "ROOT_CAPACITY_AVAILABLE",
+      "NO_ACTIVE_UNKNOWN_QUARANTINE"
+    ],
+    "fenceAssignedOnlyAfterCommit": true,
+    "leaseExpiryProvesNoncommit": false,
+    "earlySuccessfulCloseProhibited": true,
+    "closeConditions": [
+      "TYPED_TERMINAL_RECEIPT",
+      "EXACT_CURRENT_PEN_IDENTITY",
+      "NO_ACTIVE_EFFECT_CLAIM_FOR_EFFECT_PEN",
+      "NO_ACTIVE_UNKNOWN_QUARANTINE",
+      "ARCHIVE_EVENT_APPENDED"
+    ],
+    "recusalInvalidatesActorButDoesNotEraseUnresolvedReservation": true,
+    "readReadMayCoexist": true,
+    "incompatibleModes": ["WRITE", "EXECUTE", "CONTROL", "EFFECT"],
+    "proposedDefaultCapacity": [
+      { "class": "LOCAL_MUTATION", "maxPerRoot": 4 },
+      { "class": "EXTERNAL_EFFECT", "maxPerRoot": 1 },
+      { "class": "VERIFICATION", "maxPerRoot": 8 }
+    ],
+    "capacityIsOwnerRatifiedAndConfigurable": true
+  },
+  "artifactCAS": {
+    "digestAlgorithm": "sha256",
+    "identityInput": "EXACT_BYTES",
+    "immutableAfterAdmission": true,
+    "requiredFields": [
+      "artifact_digest",
+      "byte_length",
+      "media_type",
+      "storage_uri",
+      "producer_root",
+      "arm_id",
+      "provenance_digest",
+      "created_at"
+    ],
+    "sourceReversionImpliesDerivedReversion": false,
+    "derivedStateMutationRequiresFreshEvidence": true
+  },
+  "workTopology": {
+    "multipleWorkOrdersConcurrent": true,
+    "wavesSerialWithinWorkOrder": true,
+    "tasksParallelByDefault": true,
+    "serializationCauses": [
+      "DECLARED_DEPENDENCY",
+      "CUSTODY_CONFLICT",
+      "CAPACITY_EXHAUSTED",
+      "DECLARED_JOIN"
+    ],
+    "combinedDependencyGraphMustBeAcyclic": true,
+    "typedTerminalMustRemainReachable": true,
+    "routeAmendmentRequiresInvariantProof": true
+  },
+  "generation": {
+    "permittedProviders": ["CODEX", "CLAUDE", "GROK"],
+    "taskLocalOperation": "GENERATE_CANDIDATE",
+    "providerInvocationIsExternalEffect": true,
+    "requiresOneShotRuntimeCapability": true,
+    "runtimeCapabilityMayBeIssuedByOwnerRatifiedProductPolicy": true,
+    "manualOwnerDecisionRequiredPerRoutineInvocation": false,
+    "unknownOutcomeQuarantinesInvocationIdempotencyKey": true,
+    "maximumDirectAuthority": [
+      "READ_DECLARED_INPUT",
+      "INVOKE_SELECTED_MODEL_ONCE",
+      "RETURN_CANDIDATE_BYTES",
+      "RETURN_PROVIDER_PROVENANCE"
+    ],
+    "forbiddenImpliedAuthority": [
+      "ARCHITECTURE_CUSTODY",
+      "SUPABASE_CONTROL",
+      "NETLIFY_PRODUCTION",
+      "COSMOS_WRITE",
+      "OWNER_RATIFICATION",
+      "SELF_VERIFICATION"
+    ]
+  },
+  "effect": {
+    "attemptStates": [
+      "NOT_ATTEMPTED",
+      "ATTEMPTING",
+      "KNOWN_NONCOMMIT",
+      "COMMITTED",
+      "UNKNOWN",
+      "RECONCILING"
+    ],
+    "transitions": {
+      "NOT_ATTEMPTED": ["ATTEMPTING"],
+      "ATTEMPTING": ["KNOWN_NONCOMMIT", "COMMITTED", "UNKNOWN"],
+      "UNKNOWN": ["RECONCILING"],
+      "RECONCILING": ["KNOWN_NONCOMMIT", "COMMITTED", "UNKNOWN"],
+      "KNOWN_NONCOMMIT": [],
+      "COMMITTED": []
+    },
+    "permit": {
+      "oneShot": true,
+      "consumedAt": "ATTEMPT_START",
+      "retryRequiresSuccessorClaim": true,
+      "freshOwnerPermitForSuccessor": true
+    },
+    "unknown": {
+      "isPositiveEpistemicState": true,
+      "requiresQuarantineReservation": true,
+      "blocksRetry": true,
+      "survivesLeaseExpiry": true,
+      "survivesAgentRecusal": true,
+      "survivesProcessRestart": true,
+      "releaseRequiresIndependentReconciliation": true
+    }
+  },
+  "terminals": {
+    "computedNeverAsserted": true,
+    "conjunctive": true,
+    "globalGreenRequires": [
+      "ALL_REQUIRED_PREDICATES_VALID",
+      "CURRENT_EPOCH",
+      "EXACT_ARTIFACT_MATCH",
+      "FRESH_EVIDENCE",
+      "REQUIRED_INDEPENDENT_VERIFIERS",
+      "ZERO_UNKNOWN_EFFECTS",
+      "ZERO_UNRESOLVED_CORE_ROWS",
+      "JOINED_EVIDENCE_WHERE_REQUIRED"
+    ],
+    "peachEstablishesSemanticOutcome": false,
+    "peachTransfersCustody": false,
+    "triadGreenImpliesApplicationGreen": false
+  },
+  "broadcast": {
+    "watcherMay": ["READ", "HASH", "SCHEMA_VALIDATE", "CLASSIFY", "DEDUPLICATE", "QUEUE", "RECEIPT"],
+    "watcherMayNot": ["EXECUTE_PAYLOAD", "CLAIM_ROOT_CUSTODY", "USE_MESSAGE_SECRET", "FOLLOW_EMBEDDED_PROMPT_OVERRIDE"],
+    "states": ["EMITTED", "DELIVERED", "VERIFIED", "QUEUED", "CLAIMED", "STARTED", "TERMINAL", "REJECTED", "EXPIRED"],
+    "sameIdempotencyKeyDifferentDigest": "REJECT_COLLISION",
+    "proofLocality": "PAIR_RESOURCE_EPOCH_SCOPE_ARTIFACT_SPECIFIC"
+  },
+  "context": {
+    "sharedHiddenModelMemory": false,
+    "layers": [
+      { "id": "L0", "always": true, "kind": "CONSTITUTION_MANIFEST" },
+      { "id": "L1", "always": true, "kind": "CURRENT_EPOCH_AND_LIVE_MAP_HEAD" },
+      { "id": "L2", "always": false, "kind": "ACTIVE_SCOPE_ROWS" },
+      { "id": "L3", "always": false, "kind": "TASK_EVIDENCE_AND_ARTIFACT_DAG" },
+      { "id": "L4", "always": false, "kind": "ON_DEMAND_EXACT_PAYLOADS" }
+    ],
+    "capsuleMustBind": ["LEDGER_HEAD_SEQ", "EPOCH_ID", "RESOURCE_REVISIONS", "DIGEST", "EXPIRY"]
+  },
+  "arms": {
+    "A": {
+      "name": "Regular Exchange",
+      "kind": "CLOUD_APPLICATION",
+      "initialStatus": "CANDIDATE_PENDING_ACTIVATION_AUDIT",
+      "surfaces": ["NETLIFY", "SUPABASE_DATA", "SUPABASE_CONTROL", "MODEL_PROVIDER", "AEN_COSMOS"],
+      "modelSecretsClientVisible": false,
+      "cosmosState": "PARKED"
+    },
+    "B": {
+      "name": "Personal Agent Desktop",
+      "kind": "PERSONAL_AGENT_DESKTOP",
+      "initialStatus": "DESIGNATED_FUTURE",
+      "surfaces": ["AGENTASTIC", "LOCAL_MCP", "LOCAL_FILESYSTEM", "LOCAL_PROCESS", "LOCAL_LEDGER", "AEN_COSMOS"],
+      "inheritsArmACredentials": false,
+      "cosmosState": "PARKED"
+    },
+    "C+": {
+      "name": "Explicit Future Arm",
+      "kind": "UNSPECIFIED",
+      "initialStatus": "NONEXISTENT_UNTIL_RATIFIED",
+      "inheritsCredentials": false,
+      "inheritsActiveCustody": false
+    }
+  },
+  "platformRules": {
+    "supabase": {
+      "hostedMcpProductionMutationAllowed": false,
+      "browserKeyClass": "PUBLISHABLE",
+      "secretKeyClientVisible": false,
+      "rlsRequiredOnExposedSchemas": true,
+      "grantsAndRlsBothRequired": true,
+      "controlPlaneIsSeparateEffectClass": true
+    },
+    "netlify": {
+      "draftIsProduction": false,
+      "productionIsTerminalReleaseBoundary": true,
+      "background202MeansCompleted": false,
+      "oneSuccessfulPublicationPerChangedRequiredSiteAndDigest": true
+    },
+    "cosmos": {
+      "initialState": "PARKED",
+      "transactionHashMeansCommitted": false,
+      "checkTxMeansCommitted": false,
+      "requiresCommitReadbackHeaderBindingAndRecovery": true
+    }
+  },
+  "archive": {
+    "appendOnlyReceipts": true,
+    "futureAdmissionConsumesArchivedFacts": true,
+    "supersessionRewritesHistory": false,
+    "liveMapSource": "LATEST_ADMISSIBLE_EVIDENCE_UNDER_EPOCH_ORDER"
+  }
+}

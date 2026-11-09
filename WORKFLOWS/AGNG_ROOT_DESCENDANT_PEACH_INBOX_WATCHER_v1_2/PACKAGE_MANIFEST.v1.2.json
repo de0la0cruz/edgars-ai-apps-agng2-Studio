@@ -1,0 +1,750 @@
+{
+  "schemaVersion": "1.2.0",
+  "documentClass": "AGNG_ROOT_DESCENDANT_PEACH_INBOX_WATCHER_PACKAGE_MANIFEST",
+  "packageId": "AGNG_ROOT_DESCENDANT_PEACH_INBOX_WATCHER_V1_2",
+  "protocolId": "AGNG_ROOT_DESCENDANT_PEACH_INBOX_WATCHER_V1_2",
+  "supersedesPackageId": "AGNG_ROOT_AGNOSTIC_PEACH_INBOX_WATCHER_V1_1",
+  "status": "SEALED_EXECUTABLE_REFERENCE_PACKAGE_NOT_INSTALLED",
+  "generatedAtUtc": "2026-08-12T08:49:03Z",
+  "payloadFileCount": 120,
+  "payloadByteCount": 233772,
+  "payloadAggregateSerialization": "LC_ALL=C lexical path order; one UTF-8 line per payload file: <sha256><two spaces><decimal bytes><two spaces><package-relative path><LF>",
+  "payloadAggregateSha256": "c22dbc4cb345b8eaa8cff333d44ad85896bc98fd42333a7239f31564fcd017f0",
+  "sidecarSerialization": "<sha256><two spaces><same-directory basename><LF>",
+  "manifestSelfIncluded": false,
+  "manifestSidecarIncluded": false,
+  "deterministicArchiveIncludedInPayload": false,
+  "payload": [
+    {
+      "path": "OWNER_ROOT_AND_DESCENDANT_PEACH_WATCHER_AUTHORIZATION.v1.2.md",
+      "sha256": "f22163bb27f9b910656301cb8403e5628349d2cbd686740f72cca0470804c8fe",
+      "bytes": 3072,
+      "mode": "0644"
+    },
+    {
+      "path": "OWNER_ROOT_AND_DESCENDANT_PEACH_WATCHER_AUTHORIZATION.v1.2.md.sha256",
+      "sha256": "f3627e300755a6a5ed4352aa5e7c9fb502fb9b807185e50d027d8f3244e153b4",
+      "bytes": 128,
+      "mode": "0644"
+    },
+    {
+      "path": "PEACH_REFERENTIAL_MESSAGING_CONSTITUTION.v1.2.md",
+      "sha256": "7d5e42aa6e016750a368ed27ded8c807af06b2d6b664bed2e194d1774c813202",
+      "bytes": 4421,
+      "mode": "0644"
+    },
+    {
+      "path": "PEACH_REFERENTIAL_MESSAGING_CONSTITUTION.v1.2.md.sha256",
+      "sha256": "e95b8de1394370ac12cc03866a06149145f3b2c224c02d847a6c17b011e90cab",
+      "bytes": 115,
+      "mode": "0644"
+    },
+    {
+      "path": "README.md",
+      "sha256": "3cd5bd3b607e3147b41539422948d710b918b8cbac8d92277391e7be859b1f28",
+      "bytes": 3007,
+      "mode": "0644"
+    },
+    {
+      "path": "README.md.sha256",
+      "sha256": "572b586c5252a122ac8d38891bac4b4c701ef37d252c467949f20bc05c0841f7",
+      "bytes": 76,
+      "mode": "0644"
+    },
+    {
+      "path": "bin/admit-result-reference.mjs",
+      "sha256": "00b84585191134c1d4f8581836562088b95664b0e808632082a24a8d951d518a",
+      "bytes": 4222,
+      "mode": "0644"
+    },
+    {
+      "path": "bin/admit-result-reference.mjs.sha256",
+      "sha256": "db8341cf34507dba2bdec97c46e60825766c92ca717d04cef60211f01bd03de7",
+      "bytes": 93,
+      "mode": "0644"
+    },
+    {
+      "path": "bin/build-package-manifest.mjs",
+      "sha256": "5034133a98c357cc8713fbde617eefd239d3bad50f6c7e041f2e4322862379d1",
+      "bytes": 4375,
+      "mode": "0644"
+    },
+    {
+      "path": "bin/build-package-manifest.mjs.sha256",
+      "sha256": "280d56ea1037bcd7aaad1969b44ea148a3248a48b33e74fa6bdf436242a30c7f",
+      "bytes": 93,
+      "mode": "0644"
+    },
+    {
+      "path": "bin/claim-ready-item.mjs",
+      "sha256": "8311ba6d19b2c96295572782a6f5b80a751df76752ce351b74c83ec980f6da79",
+      "bytes": 5963,
+      "mode": "0644"
+    },
+    {
+      "path": "bin/claim-ready-item.mjs.sha256",
+      "sha256": "536b81011d664c380b42179d175f3036cca7305fe2a23cd237ac4dd7ebcaa0bb",
+      "bytes": 87,
+      "mode": "0644"
+    },
+    {
+      "path": "bin/common.mjs",
+      "sha256": "3c5a4417b18d871d5b21fd1c747db51cbdb7b596b860bad906fc1413774e2738",
+      "bytes": 42633,
+      "mode": "0644"
+    },
+    {
+      "path": "bin/common.mjs.sha256",
+      "sha256": "b30bbae5f66a4068483f33c3a7a705c4bc441470138649b7e3d8c152268184d0",
+      "bytes": 77,
+      "mode": "0644"
+    },
+    {
+      "path": "bin/complete-ready-item.mjs",
+      "sha256": "3762a74cd0e22bf28caf8afe73e3f0f18c109d732a5b55c53ea83a474f0092d4",
+      "bytes": 7079,
+      "mode": "0644"
+    },
+    {
+      "path": "bin/complete-ready-item.mjs.sha256",
+      "sha256": "aee8c2502e8a23f848ea1950b7219cd09d29e1eb899b2f826ffd1ea9e784f6ba",
+      "bytes": 90,
+      "mode": "0644"
+    },
+    {
+      "path": "bin/emit-peach-reference.mjs",
+      "sha256": "e841345612fff642037489ca4d81509af79f2b2a114db8fd39c8b520f2d859bd",
+      "bytes": 7459,
+      "mode": "0644"
+    },
+    {
+      "path": "bin/emit-peach-reference.mjs.sha256",
+      "sha256": "8c11d5d58fb18041617fe5b2e94be00cba4e60471ec5d87c02d3d4361fcac4b8",
+      "bytes": 91,
+      "mode": "0644"
+    },
+    {
+      "path": "bin/flat-inbox-ingress.mjs",
+      "sha256": "239e9c35acaf6d88b575fa727e8101fbad496181353be1d4451ef231443bc2ee",
+      "bytes": 11119,
+      "mode": "0644"
+    },
+    {
+      "path": "bin/flat-inbox-ingress.mjs.sha256",
+      "sha256": "fb4cfd052fb60a88a104aa8aba4d4747602380f4648215b091cd2192e359c01f",
+      "bytes": 89,
+      "mode": "0644"
+    },
+    {
+      "path": "bin/manage-flat-inbox-ingress.mjs",
+      "sha256": "50cee70bda8c26986ba9e601f40d3ed3ba63f3dc168f49d81797e3b9e373e284",
+      "bytes": 1036,
+      "mode": "0644"
+    },
+    {
+      "path": "bin/manage-flat-inbox-ingress.mjs.sha256",
+      "sha256": "ab729190b22131de85f725cd0697971ed95d91ce660561b6e0d9046bdcf61fe1",
+      "bytes": 96,
+      "mode": "0644"
+    },
+    {
+      "path": "bin/peach-watcher.mjs",
+      "sha256": "3350a35e0bfb4a18d07a81497170125c3c2d706e8a42c0225474ef34e49616a2",
+      "bytes": 26177,
+      "mode": "0644"
+    },
+    {
+      "path": "bin/peach-watcher.mjs.sha256",
+      "sha256": "2a5d03f90a77bc225b929db8151ef0ed154cfaf9a269e5f3dfc741791a0e4acc",
+      "bytes": 84,
+      "mode": "0644"
+    },
+    {
+      "path": "bin/render-supervisor.mjs",
+      "sha256": "31975c4d573614f50e38b73af1ac98f89d9e1bc8f7d6bdd7a95142a893643ece",
+      "bytes": 3912,
+      "mode": "0644"
+    },
+    {
+      "path": "bin/render-supervisor.mjs.sha256",
+      "sha256": "a97f841f2f2a1b737475d45005a9c2ab249c21fd08efb22866cfcf33e5949cce",
+      "bytes": 88,
+      "mode": "0644"
+    },
+    {
+      "path": "bin/self-test.mjs",
+      "sha256": "2ff518bff52b72f5afc269af36d90e1e54b794822787e77406aab903b48bc0d1",
+      "bytes": 18200,
+      "mode": "0644"
+    },
+    {
+      "path": "bin/self-test.mjs.sha256",
+      "sha256": "30eb5c3de45fb62eea7ae07047823cb2edcf2090d1bacfa30c03b167fee7a56f",
+      "bytes": 80,
+      "mode": "0644"
+    },
+    {
+      "path": "bin/verify-package.mjs",
+      "sha256": "f268c096d3110035de49f2d33508faa9b625d173e264b821b9c929327290f4ff",
+      "bytes": 5854,
+      "mode": "0644"
+    },
+    {
+      "path": "bin/verify-package.mjs.sha256",
+      "sha256": "b063ed6b89d0897e6bbb615499911d5ca9793413a4baf47e45847d724247429d",
+      "bytes": 85,
+      "mode": "0644"
+    },
+    {
+      "path": "canary/OWNER_NO_EFFECT_REFERENTIAL_CANARY_AUTHORITY.v1.md",
+      "sha256": "9999f13eb0a631a5026dce9f968a7582824fc5043dfeb4bb25a954b99da13892",
+      "bytes": 796,
+      "mode": "0644"
+    },
+    {
+      "path": "canary/OWNER_NO_EFFECT_REFERENTIAL_CANARY_AUTHORITY.v1.md.sha256",
+      "sha256": "dd425446b0ebf580fe1e5a86df349012ed38b218a9fa008db4cc84b9e084268c",
+      "bytes": 117,
+      "mode": "0644"
+    },
+    {
+      "path": "canary/PACKAGE_MANIFEST.canary.json",
+      "sha256": "a7f475f156893e0d8d25aff796c0c7facd868315bec5cd948096de598e84dab2",
+      "bytes": 755,
+      "mode": "0644"
+    },
+    {
+      "path": "canary/PACKAGE_MANIFEST.canary.json.sha256",
+      "sha256": "915d5dbb7cf1da8ffa2d07250bd5fbce56395b28f132600ce12ce2282368b465",
+      "bytes": 95,
+      "mode": "0644"
+    },
+    {
+      "path": "canary/REFERENTIAL_CANARY_WORK_ORDER.v1.md",
+      "sha256": "b08c277caf7aa1f6344f89d5a10beb88275153cf2fe846a84c81761fc7762f94",
+      "bytes": 1213,
+      "mode": "0644"
+    },
+    {
+      "path": "canary/REFERENTIAL_CANARY_WORK_ORDER.v1.md.sha256",
+      "sha256": "1fe9d2963d77035aac6d447239001dcd7a18deda5608cb60b48d19b98150d556",
+      "bytes": 102,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_ADMITTED_DEPENDENCY_RECEIPT.schema.json",
+      "sha256": "02be91ab64e35fbdcec90bb3bcf4d0d39cc34cfb406ac504b1c22b25d0ea1ed9",
+      "bytes": 965,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_ADMITTED_DEPENDENCY_RECEIPT.schema.json.sha256",
+      "sha256": "4cbb50b3da7305dc606e897aae7670495dd0a051796e9610e1629284ee3572ff",
+      "bytes": 112,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_CHILD_ENDPOINT_DELEGATION_RECEIPT.schema.json",
+      "sha256": "2beb4cf3da5253098e1240666462e83af1fcea18eaa933fbc718ed916e7e18a7",
+      "bytes": 2244,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_CHILD_ENDPOINT_DELEGATION_RECEIPT.schema.json.sha256",
+      "sha256": "d931ffbab2f3be13030e831a9a6c3fc22e823c49bf18efb27597a56524d5654d",
+      "bytes": 118,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_CHILD_ENDPOINT_REGISTRY.schema.json",
+      "sha256": "c883b8ace566910b44143412e84902fbf7f240f5dc834c1d9ca29b66f8fbf04d",
+      "bytes": 2173,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_CHILD_ENDPOINT_REGISTRY.schema.json.sha256",
+      "sha256": "b698c7486e2d1093b82d0595321f03c1d0304366b290673ad88c2a97fe2ad61d",
+      "bytes": 108,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_EXECUTION_RESULT_REFERENCE.schema.json",
+      "sha256": "8f18403cc8ac4e9a64212a4aaebc2a845c765ece9c6949bc02f5500334133048",
+      "bytes": 1677,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_EXECUTION_RESULT_REFERENCE.schema.json.sha256",
+      "sha256": "b169081e0457c76020f0262f90bacf0f57819d6361d986f9ff5678027e8d8b63",
+      "bytes": 111,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_FLAT_INBOX_BASELINE.schema.json",
+      "sha256": "97550a99bbe4d19c3d60a0e60afcd26d18227c4ea1786286d144a04dba0a1ddd",
+      "bytes": 1396,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_FLAT_INBOX_BASELINE.schema.json.sha256",
+      "sha256": "c52a4a2e82f02182dc566d7bae6ae8b8fddaf4cd7f59159212cfe0a576dd87fc",
+      "bytes": 104,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_FLAT_INBOX_BRIDGE_REPORT.schema.json",
+      "sha256": "06c249da761fc48562b160522e0d634809b97852bc530532387ad6e254698e49",
+      "bytes": 1402,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_FLAT_INBOX_BRIDGE_REPORT.schema.json.sha256",
+      "sha256": "a5f3cec2f3b5b3720bfb476773ad693c37bcdac809aac1b8f3649eceb5a515c7",
+      "bytes": 109,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_FLAT_INBOX_INGRESS_CURSOR.schema.json",
+      "sha256": "7dad0e1c05bc24c5cdbdf97a5599ecb26f1a9b430e9cc7b8815ee600cbcb19c7",
+      "bytes": 1281,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_FLAT_INBOX_INGRESS_CURSOR.schema.json.sha256",
+      "sha256": "df692517c78af5d41637c4816feacbd301b5072b0acb5231abd4b3035a95e025",
+      "bytes": 110,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_FLAT_INBOX_INGRESS_DISPOSITION.schema.json",
+      "sha256": "d8f57725fce44f484f53dabe866d47df69541c56426bc8aa03b02cb114774f9b",
+      "bytes": 1172,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_FLAT_INBOX_INGRESS_DISPOSITION.schema.json.sha256",
+      "sha256": "dce3515cb89ff77f56075169c3109517e19f9142a104b01e84c3019c5e834cf9",
+      "bytes": 115,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_HELD_ITEM.schema.json",
+      "sha256": "157c59009bfc53c589ce361b6c47ff77d87c8fe2e280558413b8bd98b00bcae5",
+      "bytes": 701,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_HELD_ITEM.schema.json.sha256",
+      "sha256": "dd5fc71a30eb2539bb0f4326acacd3ecdcb81ab6b2b84a444e13ce062cedd9b9",
+      "bytes": 94,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_INBOX_CURSOR.schema.json",
+      "sha256": "3666f9c70eb44dd3843eca8948ada3289597508a4b7ccc7677ae40a32f933fe4",
+      "bytes": 1553,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_INBOX_CURSOR.schema.json.sha256",
+      "sha256": "12ccd4b2a6c3540036016359013039c7bd9b48f2df0effd8646a7ab4e5240185",
+      "bytes": 97,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_INBOX_DRAIN_REPORT.schema.json",
+      "sha256": "5189d7ff4b8aeb80641e57322b7654126b621776d7d43f14355a159628dfd46a",
+      "bytes": 2277,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_INBOX_DRAIN_REPORT.schema.json.sha256",
+      "sha256": "9b9339607316d5bc3109017f58d117bd018606a79d3da09727218241f0ad90ec",
+      "bytes": 103,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_INDEPENDENT_PAIR_CURRENTNESS_ATTESTATION.schema.json",
+      "sha256": "aec1b0e7b84d7b1032e9269d5b6e5bf7a4c603b6e5c699dd4d638886c1ed3d90",
+      "bytes": 1704,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_INDEPENDENT_PAIR_CURRENTNESS_ATTESTATION.schema.json.sha256",
+      "sha256": "6a82bcf1826e5786f501510108545bbfa78f3f5bc0a369f0db13c8248f6bb828",
+      "bytes": 125,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_LEDGER_BACKLOG_ENTRY.schema.json",
+      "sha256": "6dca15480ad944eb48f9dffca2e247a42b6679905cd77fc52c7778957315fa52",
+      "bytes": 1503,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_LEDGER_BACKLOG_ENTRY.schema.json.sha256",
+      "sha256": "342a1168ee4caa2a09be36ade47e5f606201758389be491935d40ab788a8a6d3",
+      "bytes": 105,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_LOCAL_EXECUTION_EVENT.schema.json",
+      "sha256": "a8f9852a38911fb2861d737941fb55b146c49e33828e751513b129823e4a8e45",
+      "bytes": 1104,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_LOCAL_EXECUTION_EVENT.schema.json.sha256",
+      "sha256": "3f67ca59779a442cd36585009e25cacc191876ff0357b5dd700208b09d876da5",
+      "bytes": 106,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_QUARANTINE_RECORD.schema.json",
+      "sha256": "6cdc15d0d0caa4c7031425288a3027b4f58d5e1be31eec17b095d68df24b13d5",
+      "bytes": 796,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_QUARANTINE_RECORD.schema.json.sha256",
+      "sha256": "200609b32e2cfc0a02410998d1b221d6a359149e201cc312b74067d8d07be5f7",
+      "bytes": 102,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_RAW_QUARANTINE_TERMINAL.schema.json",
+      "sha256": "bde244ea977b2cb45b5643f4403eebb68eb02de76cf0c090468dd62ffc0fb152",
+      "bytes": 728,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_RAW_QUARANTINE_TERMINAL.schema.json.sha256",
+      "sha256": "f883f35c67e425f38bdde17dfe1d299ae2790e36438ec0ad28122a1dcf5dff50",
+      "bytes": 108,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_READY_WORK_CLAIM.schema.json",
+      "sha256": "b6c779bf8a82028b76e41eaac9fd4b9d36c76d2340500bb7679eebd9cc6da9a7",
+      "bytes": 1499,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_READY_WORK_CLAIM.schema.json.sha256",
+      "sha256": "17796b2ad1c9a0a4c2432023f0e3e54a3b1e0b1f8675b9c2fa451dac4dab1191",
+      "bytes": 101,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_READY_WORK_COMPLETION.schema.json",
+      "sha256": "f2ade40ea3278f8eaeefeb568e7d06f289fc7b28a004c80c0319ca947d1a46ce",
+      "bytes": 1467,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_READY_WORK_COMPLETION.schema.json.sha256",
+      "sha256": "6feba5e353297127c21832616cc00139c4cc49a7df13eecc73d17738b0d3d0d6",
+      "bytes": 106,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_READY_WORK_ITEM.schema.json",
+      "sha256": "3bbbd6d6a6adba853f7dae368729b979d56d23e179c42030274762844094fbb3",
+      "bytes": 1929,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_READY_WORK_ITEM.schema.json.sha256",
+      "sha256": "fdce1011a8ad44d7c331e9fb7d51147322e11a0c04bcdbcb10253bdec9df2330",
+      "bytes": 100,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_RECEIVER_DISPOSITION.schema.json",
+      "sha256": "5e07221ee6ad101f86d8a3ffb91bca3b3c3f383ad4b115524a72f9f338c32051",
+      "bytes": 1747,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_RECEIVER_DISPOSITION.schema.json.sha256",
+      "sha256": "4f8b6d8982bfb352cea6d2b39b3f2822b3bda65cab7c4a4e4f3b0b5397cda51e",
+      "bytes": 105,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_REFERENTIAL_INBOX_MESSAGE.schema.json",
+      "sha256": "44a83f0862866976e5eeaaf90c7f92928e945d8f2c3fd7ab15b408c44489d306",
+      "bytes": 5265,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_REFERENTIAL_INBOX_MESSAGE.schema.json.sha256",
+      "sha256": "73a0d52de4fef79a8b015e373e693cad5900205b5aeeb2a2053f822ed0359cc1",
+      "bytes": 110,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_ROOT_HANDSHAKE_CUSTODY_PROOF_BUNDLE.schema.json",
+      "sha256": "a2cf156f7a6ae1dc245c95a8bc938f0d51eda8aea37166f47a721c506d27cbb1",
+      "bytes": 2136,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_ROOT_HANDSHAKE_CUSTODY_PROOF_BUNDLE.schema.json.sha256",
+      "sha256": "16be671a3cfd4afb2b8e7a2f9d33b564ab903b1aa9427512919d08c141eb331b",
+      "bytes": 120,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_WATCHER_ENDPOINT_CONFIG.schema.json",
+      "sha256": "24ec59d412fbb3a5247ca01004292ddaf6798e586bd5be288be81585b0063359",
+      "bytes": 6553,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_WATCHER_ENDPOINT_CONFIG.schema.json.sha256",
+      "sha256": "70928ec688d6d8049e94faaba4e9346871b9ffb76055f8520fe714b79b95cdcf",
+      "bytes": 108,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_WATCHER_HEARTBEAT.schema.json",
+      "sha256": "78d8d9695c099106d8142578fbe1157d274f162042ee77d749a7df13c192e5a5",
+      "bytes": 1404,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_WATCHER_HEARTBEAT.schema.json.sha256",
+      "sha256": "39e35a95522ca1e6675f061fc72fa86e5046d9033cccac2f33c7cc0d014ed50f",
+      "bytes": 102,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_WATCHER_INSTALLATION_RECEIPT.schema.json",
+      "sha256": "8519693d1f6c33d5f13788e3dd538988846a594f2a933caec16415321f804cac",
+      "bytes": 3138,
+      "mode": "0644"
+    },
+    {
+      "path": "contracts/PEACH_WATCHER_INSTALLATION_RECEIPT.schema.json.sha256",
+      "sha256": "a7a5cec613d19d6d8cf4a2ab5f32301a7fad4fbfcc6f5f0bd0f74e53d7be8ff1",
+      "bytes": 113,
+      "mode": "0644"
+    },
+    {
+      "path": "execution/ENDPOINT_AGENT_OPERATIONS.v1.2.md",
+      "sha256": "4d8d66db10b6152ab509b120e312f8d0c47ef0b0d25bd5666b95a8bd4aa9e36e",
+      "bytes": 842,
+      "mode": "0644"
+    },
+    {
+      "path": "execution/ENDPOINT_AGENT_OPERATIONS.v1.2.md.sha256",
+      "sha256": "3a52f3f16972a830c0282e98398fe2446ed0dac9090d1ed093a27ff1324fbb1d",
+      "bytes": 100,
+      "mode": "0644"
+    },
+    {
+      "path": "execution/PASTE_THIS_TO_ANY_HANDSHAKE_ENDPOINT.v1.2.md",
+      "sha256": "0233995b32d81df73f8754b30e4a8f42b583951b165d00d885e525f579e242d9",
+      "bytes": 2096,
+      "mode": "0644"
+    },
+    {
+      "path": "execution/PASTE_THIS_TO_ANY_HANDSHAKE_ENDPOINT.v1.2.md.sha256",
+      "sha256": "b52aea1bec33c1b0a4b4fc254c35efc94d8afc515a17bee6491e186f7290d355",
+      "bytes": 111,
+      "mode": "0644"
+    },
+    {
+      "path": "execution/PASTE_THIS_TO_REPAIR_ENDPOINT_INGRESS.v1.2.md",
+      "sha256": "d2304a50b65515b682bfc2070c1a0d4adfa5b5879918362b96af8daffb1d5ed7",
+      "bytes": 915,
+      "mode": "0644"
+    },
+    {
+      "path": "execution/PASTE_THIS_TO_REPAIR_ENDPOINT_INGRESS.v1.2.md.sha256",
+      "sha256": "08d36d2eedb3d5917080d202ef750402dd1da7c261f34250dd320148d7c1208c",
+      "bytes": 112,
+      "mode": "0644"
+    },
+    {
+      "path": "execution/ROOT_AND_DESCENDANT_INSTALL_AND_OPERATION_WAVES.v1.2.md",
+      "sha256": "781c1e8c62d5c8f65d8f5fa1872a647917d1cee5bbd2bd899a2ffdfc77b77783",
+      "bytes": 3886,
+      "mode": "0644"
+    },
+    {
+      "path": "execution/ROOT_AND_DESCENDANT_INSTALL_AND_OPERATION_WAVES.v1.2.md.sha256",
+      "sha256": "d2bdb7645edf53242f1d7be23e5e6594c6ae7ebaee07067f568c7be552628615",
+      "bytes": 122,
+      "mode": "0644"
+    },
+    {
+      "path": "execution/ROOT_AND_DESCENDANT_PEACH_WATCHER_MACHINE_ORDER.v1.2.json",
+      "sha256": "7c1d936e132c0009f75c04c2fb11451d6e33dc41fc0ee877c5355b04fc08fc03",
+      "bytes": 2523,
+      "mode": "0644"
+    },
+    {
+      "path": "execution/ROOT_AND_DESCENDANT_PEACH_WATCHER_MACHINE_ORDER.v1.2.json.sha256",
+      "sha256": "6fa40376dd5bfa76ec20b24a6d00a9bb8cfd277c7e8c28e271f700811af1d7a5",
+      "bytes": 124,
+      "mode": "0644"
+    },
+    {
+      "path": "research/RESEARCH_AND_PROTOCOL_DECISIONS.v1.2.md",
+      "sha256": "f88fb0aadfdb7e51e4c59ba17d731061dbd74cc6e76fe9c50088823ee3728936",
+      "bytes": 1780,
+      "mode": "0644"
+    },
+    {
+      "path": "research/RESEARCH_AND_PROTOCOL_DECISIONS.v1.2.md.sha256",
+      "sha256": "20973a462b61e81e4cf60f2cea185cf8fbae80d8e90252aec210e842a3e76930",
+      "bytes": 106,
+      "mode": "0644"
+    },
+    {
+      "path": "service/INSTALLATION_AND_SUPERVISION.md",
+      "sha256": "5f5afba6233b6a97196f15ba9a9023b90ef0d6eacde51a3c88b310ad975165a4",
+      "bytes": 1383,
+      "mode": "0644"
+    },
+    {
+      "path": "service/INSTALLATION_AND_SUPERVISION.md.sha256",
+      "sha256": "923b8b4313b9d4bdbb70b573078fa26226887f08d6c6a0cb2b846dafc1c241b0",
+      "bytes": 98,
+      "mode": "0644"
+    },
+    {
+      "path": "templates/KNOWN_CHILD_ENDPOINT_BINDINGS.v1.json",
+      "sha256": "8790eebd2e857a662d3bece4c2f1f9e411a3e76885d4a650ee37afc2349e6775",
+      "bytes": 568,
+      "mode": "0644"
+    },
+    {
+      "path": "templates/KNOWN_CHILD_ENDPOINT_BINDINGS.v1.json.sha256",
+      "sha256": "5a1716e5548e89583e2927399ea28235337f660628fa243e50545f5d73137aba",
+      "bytes": 104,
+      "mode": "0644"
+    },
+    {
+      "path": "templates/PEACH_CHILD_ENDPOINT_DELEGATION_RECEIPT.draft.json",
+      "sha256": "7748d13f987441d4116a95e08fcba417f36182fd78ef5aa79d82aa8dbab31c04",
+      "bytes": 1108,
+      "mode": "0644"
+    },
+    {
+      "path": "templates/PEACH_CHILD_ENDPOINT_DELEGATION_RECEIPT.draft.json.sha256",
+      "sha256": "d10e074e6d7953cc91e849b36ef03209f44838cd98ab0f0e4cdd87c486c750cf",
+      "bytes": 117,
+      "mode": "0644"
+    },
+    {
+      "path": "templates/PEACH_CHILD_ENDPOINT_REGISTRY.draft.json",
+      "sha256": "c222493af64bc2fdadd4d5b4c33d12f9f8381f65528026552309c499d0704e70",
+      "bytes": 1053,
+      "mode": "0644"
+    },
+    {
+      "path": "templates/PEACH_CHILD_ENDPOINT_REGISTRY.draft.json.sha256",
+      "sha256": "6b4951fee1dbc0500b9d69ea4d553d7034a64893d7c1d153825ed669206f31fe",
+      "bytes": 107,
+      "mode": "0644"
+    },
+    {
+      "path": "templates/PEACH_EXECUTION_RESULT_REFERENCE.draft.json",
+      "sha256": "07f08f053c75ab1314ff178a02ce4914887d17c88faa67024aa6b5b4f82dd047",
+      "bytes": 966,
+      "mode": "0644"
+    },
+    {
+      "path": "templates/PEACH_EXECUTION_RESULT_REFERENCE.draft.json.sha256",
+      "sha256": "6eb632e50c955798377f2cef7c8ddb1cdc22c40282b1b93206068f67f7977eb4",
+      "bytes": 110,
+      "mode": "0644"
+    },
+    {
+      "path": "templates/PEACH_REFERENTIAL_INBOX_MESSAGE.draft.json",
+      "sha256": "af62b1ca8905e400ba86b570734b98563a6601ab77c8ef461ceccd43eb7e82cd",
+      "bytes": 2497,
+      "mode": "0644"
+    },
+    {
+      "path": "templates/PEACH_REFERENTIAL_INBOX_MESSAGE.draft.json.sha256",
+      "sha256": "d534d1884af2670f45c57bd33181bf8542e20abe0f0ce88c4a314c687a99b992",
+      "bytes": 109,
+      "mode": "0644"
+    },
+    {
+      "path": "templates/PEACH_ROOT_HANDSHAKE_CUSTODY_PROOF_BUNDLE.draft.json",
+      "sha256": "99485c3788a68e31349901ce9bcf6055249b61637c1625b9ca32959ea4486c8e",
+      "bytes": 1222,
+      "mode": "0644"
+    },
+    {
+      "path": "templates/PEACH_ROOT_HANDSHAKE_CUSTODY_PROOF_BUNDLE.draft.json.sha256",
+      "sha256": "162e15088d8c0a4cdbe1ffb36e04b9d25105cab9312e81382b7cd7d0e98d7ca4",
+      "bytes": 119,
+      "mode": "0644"
+    },
+    {
+      "path": "templates/PEACH_WATCHER_ENDPOINT_CONFIG.draft.json",
+      "sha256": "1361e48387bc46dfffa9a144754d0ead70c6fbda5fe949545fb624b0035540e2",
+      "bytes": 3062,
+      "mode": "0644"
+    },
+    {
+      "path": "templates/PEACH_WATCHER_ENDPOINT_CONFIG.draft.json.sha256",
+      "sha256": "456ef5c98e8e24973bfc4e943ca4ec23ae6b62a94dc8902f0fd81d523085b27b",
+      "bytes": 107,
+      "mode": "0644"
+    },
+    {
+      "path": "templates/PEACH_WATCHER_INSTALLATION_RECEIPT.draft.json",
+      "sha256": "cf2469455d2a613a32ccbe90c970874072f9776e0dde0a2783eb6b4efd785da5",
+      "bytes": 1520,
+      "mode": "0644"
+    },
+    {
+      "path": "templates/PEACH_WATCHER_INSTALLATION_RECEIPT.draft.json.sha256",
+      "sha256": "3c81a9ca4447b458a01858a7fd85459418d2f55d56b06f6e8fa6b279d7329e30",
+      "bytes": 112,
+      "mode": "0644"
+    },
+    {
+      "path": "verification/BUILD_AND_TEST_EVIDENCE.v1.2.json",
+      "sha256": "fb1e2450e1a5c2f6c3f00c427600c177e22ecb43d41164a22b2efe7a23b046a4",
+      "bytes": 2290,
+      "mode": "0644"
+    },
+    {
+      "path": "verification/BUILD_AND_TEST_EVIDENCE.v1.2.json.sha256",
+      "sha256": "f9815a2c7780e5ab63e7329bc3fb7fc5dd7e94d8490eaaa3363bc077f7f6f038",
+      "bytes": 100,
+      "mode": "0644"
+    },
+    {
+      "path": "verification/PACKAGE_FORMAT_AND_REPRODUCIBILITY.md",
+      "sha256": "2bf0c975401d514fc8c3beeed8f09ef96514a93e2e31a9d92d5fcc74be43208d",
+      "bytes": 714,
+      "mode": "0644"
+    },
+    {
+      "path": "verification/PACKAGE_FORMAT_AND_REPRODUCIBILITY.md.sha256",
+      "sha256": "671d330c0fccfc14d1ee1f740a15296afc3a601f4861b7c8d89bec47edcd9a90",
+      "bytes": 104,
+      "mode": "0644"
+    }
+  ],
+  "authorityBoundary": {
+    "installsItself": false,
+    "startsItself": false,
+    "executesMessageSuppliedCommands": false,
+    "replaysHistoricalFlatInbox": false,
+    "createsHandshakeOrCustody": false,
+    "childMayMintHandshakeOrCustody": false,
+    "childMayExpandParentAuthority": false,
+    "createsChainAuthority": false
+  },
+  "secretMaterialIncluded": false
+}

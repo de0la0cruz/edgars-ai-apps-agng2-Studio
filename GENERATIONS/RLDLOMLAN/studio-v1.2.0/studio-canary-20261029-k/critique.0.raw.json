@@ -1,0 +1,126 @@
+{
+  "cleanup_verified": true,
+  "elapsed_seconds": 37.956,
+  "error_codes": [
+    "CLAUDE_TRANSPORT_NOT_VERIFIED"
+  ],
+  "finish_reason": "hold",
+  "invocation": {
+    "bytes": 6034,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-k/critique.0.claude-transport.invocation.json",
+    "sha256": "bf5923724adca4375abb0b6623d4c824a13586307145bbf8e180d968a65df3d6"
+  },
+  "leader_reaped": true,
+  "model_id": "claude-opus-5-5",
+  "provider": "anthropic_claude_cli",
+  "review_profile": {
+    "api_provider": "firstParty",
+    "auth_method": "claude.ai",
+    "budget_usd_list": 2,
+    "builtin_plugins": [
+      "cc-plugin-agents-md",
+      "cc-plugin-plugin-authoring"
+    ],
+    "cli": {
+      "bytes": 275988512,
+      "path": "/Users/edgardelacruz/Library/Application Support/agng2 Studio/runtime/npm/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe",
+      "sha256": "6b5ec691195e551b02c41df9f7d723f4ea61eaa03c2df90acefe3736f1aeb620",
+      "version": "2.1.312"
+    },
+    "disable_slash_commands": true,
+    "effort": "high",
+    "environment_controls": {
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "8192",
+      "CLAUDE_CODE_MAX_RETRIES": "0",
+      "DISABLE_AUTOUPDATER": "1"
+    },
+    "environment_keys": [
+      "PATH",
+      "HOME",
+      "USER",
+      "LOGNAME",
+      "SHELL",
+      "TMPDIR",
+      "LANG"
+    ],
+    "input_limit_bytes": 131072,
+    "managed_policy_guard": {
+      "contents_read": false,
+      "paths": [
+        "/Library/Application Support/ClaudeCode/managed-settings.json",
+        "/Library/Application Support/ClaudeCode/managed-settings.d",
+        "/Library/Application Support/ClaudeCode/managed-mcp.json",
+        "/Library/Managed Preferences/edgardelacruz/com.anthropic.claudecode.plist",
+        "/Library/Managed Preferences/com.anthropic.claudecode.plist",
+        "/Users/edgardelacruz/.claude/remote-settings.json"
+      ],
+      "policy_overrides": false,
+      "present": false,
+      "rule": "all-known-pinned-macos-policy-paths-absent-v1"
+    },
+    "max_output_tokens": 8192,
+    "max_turns": 1,
+    "mcp_servers": [],
+    "model_id": "claude-opus-5-5",
+    "model_messages": 1,
+    "no_chrome": true,
+    "no_session_persistence": true,
+    "output_format": "stream-json",
+    "output_limit_bytes": 1048576,
+    "permission_mode": "dontAsk",
+    "permission_prompts": "none",
+    "provider": "anthropic_claude_cli",
+    "remote_identity_scope": "Hosted service model identifier, not a pinned weight snapshot.",
+    "reported_cli_turns": 2,
+    "retries": 0,
+    "review_schema_sha256": "13f981f22801b004447e646d328b3445c276096630455ac44b93e5788b19c8ed",
+    "safe_mode": true,
+    "schema": "cerg-studio-claude-review-profile-v1",
+    "setting_sources": [],
+    "subscription_type": "max",
+    "system_prompt_sha256": "9d73dacc2fce0a6a77ded713655fdfe8babc6ffa0a52a4c35971a7d3679134f3",
+    "timeout_seconds": 540,
+    "tools": [
+      "StructuredOutput"
+    ],
+    "verbose": true
+  },
+  "same_process_group": true,
+  "stderr_eof": true,
+  "stdout_eof": true,
+  "text": "",
+  "token_usage": {},
+  "transport_artifacts": [
+    {
+      "bytes": 31187,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-k/critique.0.claude-transport.request.json",
+      "sha256": "b7222abc0877e2f959396de8b81c2a0f95f5d0ce574ddc5ddd9d257725ac2440"
+    },
+    {
+      "bytes": 6034,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-k/critique.0.claude-transport.invocation.json",
+      "sha256": "bf5923724adca4375abb0b6623d4c824a13586307145bbf8e180d968a65df3d6"
+    },
+    {
+      "bytes": 409,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-k/critique.0.claude-transport.transport.json",
+      "sha256": "37ad44fee767298bf21fc23f9edd39bd61a5553b0d12d466efb4aa928f9d4a7d"
+    },
+    {
+      "bytes": 22952,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-k/critique.0.claude-transport.stdout.jsonl",
+      "sha256": "ce84c6a79c640cf5659b0e2994f0705e00e4fda0c1d37058206bee5fba0bfdbc"
+    },
+    {
+      "bytes": 0,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-k/critique.0.claude-transport.stderr.raw",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 72,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-k/critique.0.claude-transport.started.json",
+      "sha256": "d95e60b909a8efaa04e8576f5674bb04cdd99bd8304dc0abd91d384278885954"
+    }
+  ]
+}

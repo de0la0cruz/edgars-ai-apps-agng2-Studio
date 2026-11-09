@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "kind": "agng.aen.operator-identifier-vectors.v1",
+  "accepted": [
+    "aen-runtime-test-1",
+    "123e4567-e89b-42d3-a456-426614174000",
+    "aen-registry-0000000000000000000000000001"
+  ],
+  "rejected": [
+    "runtime-1",
+    "AEN-runtime-test-1",
+    "aen_runtime_test_1",
+    "-aen-runtime-test-1",
+    "aen-runtime-test-1-",
+    "aen.runtime.test.1",
+    "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  ]
+}

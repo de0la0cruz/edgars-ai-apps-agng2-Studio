@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR12_EMBEDDING_PROFILE",
+  "status": "HOST_BINDING_REQUIRED",
+  "profileId": "agng-embeddinggemma-local-v1",
+  "provider": "OLLAMA_LOOPBACK",
+  "endpoint": "http://127.0.0.1:11434",
+  "model": "embeddinggemma:latest",
+  "modelDigest": "HOST_FILL_EXACT_64_CHARACTER_OLLAMA_MODEL_DIGEST",
+  "dimensions": 768,
+  "normalization": "L2",
+  "truncate": false,
+  "productionEligibleAfterEvaluation": false,
+  "notes": "The installed model digest, dimension, corpus-language benchmark, and acceptance set must be frozen before activation. A Max-tier coding subscription is not an embedding model binding."
+}

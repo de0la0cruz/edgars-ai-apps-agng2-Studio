@@ -1,0 +1,24 @@
+{
+  "schema": "agng.sector16.overlap-groups.v1",
+  "inventory_sha256": "7df237355acb5e7a13bdd317f3c5ae524e9166a752905261e146cabc72ccbacd",
+  "rule": "One evidence operation may satisfy several rows, but every one of the 104 row identities receives its own result and terminal disposition.",
+  "groups": [
+    {"id":"OG-01","rows":["Q-001","Q-006","Q-024","Q-036"],"subject":"semantic subject versus register"},
+    {"id":"OG-02","rows":["Q-007","Q-042"],"subject":"category taxonomy versus index"},
+    {"id":"OG-03","rows":["Q-011","Q-016","H-009"],"subject":"Query 057 text restoration"},
+    {"id":"OG-04","rows":["Q-008","H-009"],"subject":"Query 057 rerun or rebind"},
+    {"id":"OG-05","rows":["Q-014","Q-015","H-007"],"subject":"source recatalog and iCloud"},
+    {"id":"OG-06","rows":["Q-017","Q-059","Q-072"],"subject":"shared locator and discipline type"},
+    {"id":"OG-07","rows":["Q-020","Q-032"],"subject":"meta-displacement and para prefix"},
+    {"id":"OG-08","rows":["Q-033","Q-052"],"subject":"virial sense split"},
+    {"id":"OG-09","rows":["Q-030","H-008"],"subject":"Path-1 and SPARK 060"},
+    {"id":"OG-10","rows":["Q-034","H-008"],"subject":"SPARK 057-063 maps"},
+    {"id":"OG-11","rows":["Q-046","Q-056","Q-062","Q-067"],"subject":"epistemic axes"},
+    {"id":"OG-12","rows":["Q-048","Q-069"],"subject":"eight-item lists"},
+    {"id":"OG-13","rows":["Q-053","G-006"],"subject":"two 7.1-7.5 blocks"},
+    {"id":"OG-14","rows":["Q-061","G-005"],"subject":"key and TET continuation"},
+    {"id":"OG-15","rows":["G-004","Q-076"],"subject":"Center of My Affairs"},
+    {"id":"OG-16","rows":["Q-013"],"subject":"iCloud mirror status"},
+    {"id":"OG-17","rows":["Q-027"],"subject":"S02 live receipt precedence"}
+  ]
+}

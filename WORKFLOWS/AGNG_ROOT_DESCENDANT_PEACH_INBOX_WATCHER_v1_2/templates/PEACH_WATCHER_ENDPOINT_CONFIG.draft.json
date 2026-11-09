@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.2.0",
+  "documentClass": "PEACH_WATCHER_ENDPOINT_CONFIG",
+  "status": "DORMANT_AWAITING_CURRENT_HANDSHAKE_CUSTODY",
+  "protocolId": "AGNG_ROOT_DESCENDANT_PEACH_INBOX_WATCHER_V1_2",
+  "endpointId": "REPLACE_WITH_ROOT_OR_REGISTERED_CHILD_ENDPOINT",
+  "endpointClass": "REPLACE_WITH_ROOT_OR_CHILD",
+  "accountableRootId": "REPLACE_WITH_A0_C0_CUR0_OR_G0",
+  "endpointEpoch": "REPLACE_WITH_64_LOWERCASE_HEX",
+  "accountableRootEpoch": "REPLACE_WITH_64_LOWERCASE_HEX",
+  "controlRoot": "REPLACE_WITH_ABSOLUTE_LOCAL_CONTROL_ROOT",
+  "paths": {
+    "inboxFlat": ".agng/inbox/REPLACE_ENDPOINT_LOWERCASE",
+    "inboxIncoming": ".agng/inbox/REPLACE_ENDPOINT_LOWERCASE/incoming",
+    "inboxReceipts": ".agng/inbox/REPLACE_ENDPOINT_LOWERCASE/receipts",
+    "inboxQuarantine": ".agng/inbox/REPLACE_ENDPOINT_LOWERCASE/quarantine",
+    "outboxPending": ".agng/outbox/REPLACE_ENDPOINT_LOWERCASE/pending",
+    "outboxDelivered": ".agng/outbox/REPLACE_ENDPOINT_LOWERCASE/delivered",
+    "stateRoot": ".agng/state/REPLACE_ENDPOINT_LOWERCASE/peach-watcher",
+    "ledgerBacklog": ".agng/ledger/backlog/REPLACE_ENDPOINT_LOWERCASE"
+  },
+  "flatInboxIngress": {"mode": "BASELINE_EXISTING_THEN_AUTOPUBLISH_NEW_REFERENTIAL_ONLY", "baselineRequiredBeforeWatcherStart": true, "autoPublishNewReferentialMessages": true, "requireExactSidecar": true, "retainFlatSource": true, "maximumEntriesPerDrain": 128, "nonReferentialAutoExecutionAllowed": false},
+  "trustRoots": [{"id": "AGNG_PROJECT", "absolutePath": "REPLACE_WITH_ABSOLUTE_PROJECT_ROOT"}],
+  "peerInboxRoutes": [{"endpointId": "REPLACE_WITH_PEER_ENDPOINT", "endpointClass": "REPLACE_WITH_ROOT_OR_CHILD", "accountableRootId": "REPLACE_WITH_PEER_ACCOUNTABLE_ROOT", "endpointEpoch": "REPLACE_WITH_64_LOWERCASE_HEX", "incomingAbsolutePath": "REPLACE_WITH_ABSOLUTE_PEER_INCOMING_INBOX", "childDelegationReceiptPathOrNull": null, "childDelegationReceiptSha256OrNull": null}],
+  "handshakeCustodyGate": {"state": "DORMANT_NOT_CURRENT", "proofBundlePath": "REPLACE_WITH_ACCOUNTABLE_ROOT_PROOF_BUNDLE_PATH", "proofBundleSha256": "REPLACE_WITH_64_LOWERCASE_HEX", "currentFenceSha256": "REPLACE_WITH_64_LOWERCASE_HEX", "expiresAtUtc": "REPLACE_WITH_RFC3339_UTC"},
+  "childDelegationGate": {"state": "REPLACE_WITH_NOT_APPLICABLE_ROOT_ENDPOINT_CURRENT_INHERITED_OR_DORMANT", "registryPathOrNull": null, "registrySha256OrNull": null, "delegationReceiptPathOrNull": null, "delegationReceiptSha256OrNull": null, "parentFenceSha256OrNull": null, "expiresAtUtcOrNull": null},
+  "allowedWorkflowEffectClasses": ["READ_ONLY_AUDIT", "LOCAL_SOURCE_AND_TEST"],
+  "polling": {"activeIntervalMs": 15000, "maximumIdleIntervalMs": 120000, "stabilityWindowMs": 1000},
+  "loadBarrier": {"enabled": true, "oneMinuteMaximumForHeavy": 4, "safetyAndTransportExempt": true},
+  "executorBridge": {"mode": "ENDPOINT_AGENT_READY_QUEUE", "messageSuppliedCommandAllowed": false},
+  "chainAnchorAdapter": {"state": "PENDING_IMPLEMENTATION", "typedTransactionRequired": true, "memoTransferFallbackAllowed": false},
+  "secretMaterialIncluded": false
+}

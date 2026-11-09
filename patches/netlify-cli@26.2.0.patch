@@ -1,0 +1,707 @@
+diff --git a/dist/commands/deploy/deploy.js b/dist/commands/deploy/deploy.js
+index 4522d7a..90e33d1 100644
+--- a/dist/commands/deploy/deploy.js
++++ b/dist/commands/deploy/deploy.js
+@@ -7,7 +7,6 @@ import inquirer from 'inquirer';
+ import { parseAllHeaders } from '@netlify/headers-parser';
+ import { parseAllRedirects } from '@netlify/redirect-parser';
+ import prettyjson from 'prettyjson';
+-import { cancelDeploy } from '../../lib/api.js';
+ import { getRunBuildOptions, runBuild, } from '../../lib/build.js';
+ import { getBootstrapURL } from '../../lib/edge-functions/bootstrap.js';
+ import { featureFlags as edgeFunctionsFeatureFlags } from '../../lib/edge-functions/consts.js';
+@@ -18,6 +17,7 @@ import { detectFrameworkSettings, getDefaultConfig } from '../../utils/build-inf
+ import { NETLIFY_CYAN_HEX, NETLIFYDEVERR, NETLIFYDEVLOG, chalk, logAndThrowError, exit, getToken, log, logJson, warn, } from '../../utils/command-helpers.js';
+ import { DEFAULT_CONCURRENT_HASH, DEFAULT_DEPLOY_TIMEOUT } from '../../utils/deploy/constants.js';
+ import { deploySite } from '../../utils/deploy/deploy-site.js';
++import { containDeployFailure, loadAgngGuard, rememberBeforeBlobsAttestation, rememberControlAuthority } from '../../utils/deploy/agng-guard.js';
+ import { uploadSourceZip } from '../../utils/deploy/upload-source-zip.js';
+ import { getEnvelopeEnv } from '../../utils/env/index.js';
+ import { getFunctionsManifestPath, getInternalFunctionsDir } from '../../utils/functions/index.js';
+@@ -408,34 +408,17 @@ skipFunctionsCache,
+ title, deployId: existingDeployId, }) => {
+     let results;
+     let deployId = existingDeployId;
++    let providerSkewProtectionToken;
+     let uploadSourceZipResult;
+     try {
+-        // We won't have a deploy ID if we run the command with `--no-build`.
+-        // In this case, we must create the deploy.
+-        if (!deployId) {
+-            if (deployToProduction) {
+-                await prepareProductionDeploy({ siteData, api, options, command });
+-            }
+-            const draft = options.draft || (!deployToProduction && !alias);
+-            const createDeployBody = {
+-                draft,
+-                branch: alias,
+-                include_upload_url: options.uploadSourceZip,
+-                deploy_source: process.env.NETLIFY_DEPLOY_SOURCE || 'cli',
+-            };
+-            const createDeployResponse = await api.createSiteDeploy({ siteId, title, body: createDeployBody });
+-            deployId = createDeployResponse.id;
+-            if (options.uploadSourceZip &&
+-                createDeployResponse.source_zip_upload_url &&
+-                createDeployResponse.source_zip_filename) {
+-                uploadSourceZipResult = await uploadSourceZip({
+-                    sourceDir: site.root,
+-                    uploadUrl: createDeployResponse.source_zip_upload_url,
+-                    filename: createDeployResponse.source_zip_filename,
+-                    statusCb: silent ? () => { } : deployProgressCb(),
+-                });
+-            }
+-        }
++        if (deployId !== undefined)
++            throw new Error('agng-netlify-deploy-guard:preallocated-deploy-forbidden');
++        const agngGuard = await loadAgngGuard();
++        const preProviderGuardEnvironment = { ...process.env };
++        delete preProviderGuardEnvironment.DEPLOY_ID;
++        delete preProviderGuardEnvironment.NETLIFY_SKEW_PROTECTION_TOKEN;
++        delete preProviderGuardEnvironment.NEXT_DEPLOYMENT_ID;
++        Object.freeze(preProviderGuardEnvironment);
+         const internalFunctionsFolder = await getInternalFunctionsDir({ base: site.root, packagePath, ensureExists: true });
+         await command.netlify.frameworksAPIPaths.functions.ensureExists();
+         // The order of the directories matter: zip-it-and-ship-it will prioritize
+@@ -449,26 +432,91 @@ title, deployId: existingDeployId, }) => {
+         const manifestPath = skipFunctionsCache ? null : await getFunctionsManifestPath({ base: site.root, packagePath });
+         const redirectsPath = `${deployFolder}/_redirects`;
+         const headersPath = `${deployFolder}/_headers`;
+-        const { redirects } = await parseAllRedirects({
+-            configRedirects: config.redirects,
+-            redirectsFiles: [redirectsPath],
+-            minimal: true,
++        const frozenControls = agngGuard.freezeNetlifyControlFiles({
++            controlPaths: { _headers: headersPath, _redirects: redirectsPath },
++            repositoryRoot: process.cwd(),
++        });
++        const postBuildConfig = {
++            headers: config.headers === undefined ? null : structuredClone(config.headers),
++            redirects: config.redirects === undefined ? null : structuredClone(config.redirects),
++        };
++        let controlAuthority;
++        try {
++            const { redirects, errors: redirectErrors } = await parseAllRedirects({
++                configRedirects: postBuildConfig.redirects ?? [],
++                redirectsFiles: frozenControls.snapshotPaths._redirects === null ? [] : [frozenControls.snapshotPaths._redirects],
++                minimal: true,
++            });
++            const { headers, errors: headerErrors } = await parseAllHeaders({
++                configHeaders: postBuildConfig.headers ?? [],
++                headersFiles: frozenControls.snapshotPaths._headers === null ? [] : [frozenControls.snapshotPaths._headers],
++                minimal: true,
++            });
++            if (redirectErrors.length !== 0 || headerErrors.length !== 0)
++                throw new Error('agng-netlify-deploy-guard:control-file-parse-errors');
++            config.redirects = redirects;
++            config.headers = headers;
++            controlAuthority = {
++                parseErrorCounts: { headers: headerErrors.length, redirects: redirectErrors.length },
++                parsedConfig: { headers: structuredClone(headers), redirects: structuredClone(redirects) },
++                postBuildConfig,
++                rawControlFiles: frozenControls.finalize(),
++            };
++            rememberControlAuthority(controlAuthority);
++        }
++        finally {
++            frozenControls.cleanup();
++        }
++        const blobRoot = resolve(site.root, packagePath ?? '');
++        const preProviderBlobPayload = {
++            blobRoots: {
++                legacy: resolve(blobRoot, '.netlify/blobs/deploy'),
++                regional: resolve(blobRoot, '.netlify/deploy/v1/blobs/deploy'),
++                v1: resolve(blobRoot, '.netlify/v1/blobs/deploy'),
++            },
++            environment: preProviderGuardEnvironment,
++            repositoryRoot: process.cwd(),
++            unitId: preProviderGuardEnvironment.AGNG_NETLIFY_GUARD_UNIT,
++        };
++        const preProviderBlobs = await agngGuard.freezeNetlifyRegionalBlobPayload(preProviderBlobPayload);
++        const createDeployResponse = await agngGuard.executeGuardedProviderAllocation({
++            guard: async () => agngGuard.guardNetlifyBeforeProviderDeployCreation({
++                beforeBlobs: preProviderBlobs.attestation,
++                controlAuthority,
++                environment: preProviderGuardEnvironment,
++                repositoryRoot: process.cwd(),
++                siteId,
++                sourceZipRequested: options.uploadSourceZip === true,
++                unitId: preProviderGuardEnvironment.AGNG_NETLIFY_GUARD_UNIT,
++                uploadConfig: config,
++            }),
++            allocate: async () => {
++                if (deployToProduction) {
++                    await prepareProductionDeploy({ siteData, api, options, command });
++                }
++                const draft = options.draft || (!deployToProduction && !alias);
++                const createDeployBody = {
++                    draft,
++                    branch: alias,
++                    include_upload_url: false,
++                    deploy_source: process.env.NETLIFY_DEPLOY_SOURCE || 'cli',
++                };
++                return api.createSiteDeploy({ siteId, title, body: createDeployBody });
++            },
+         });
+-        config.redirects = redirects;
+-        const { headers } = await parseAllHeaders({
+-            configHeaders: config.headers,
+-            headersFiles: [headersPath],
+-            minimal: true,
++        deployId = createDeployResponse.id;
++        providerSkewProtectionToken = createDeployResponse.skew_protection_token;
++        const guardEnvironment = Object.freeze({
++            ...preProviderGuardEnvironment,
++            DEPLOY_ID: deployId,
++            NETLIFY_SKEW_PROTECTION_TOKEN: providerSkewProtectionToken,
++            NEXT_DEPLOYMENT_ID: providerSkewProtectionToken,
+         });
+-        config.headers = headers;
+-        await uploadDeployBlobs({
+-            deployId,
+-            siteId,
+-            silent,
+-            options,
+-            cachedConfig: command.netlify.cachedConfig,
+-            packagePath: command.workspacePackage,
++        const frozenBlobs = await agngGuard.freezeNetlifyRegionalBlobPayload({
++            ...preProviderBlobPayload,
++            environment: guardEnvironment,
+         });
++        rememberBeforeBlobsAttestation(frozenBlobs.attestation, frozenBlobs.entries);
+         results = await deploySite(command, api, siteId, deployFolder, {
+             // @ts-expect-error FIXME
+             config,
+@@ -479,6 +527,7 @@ title, deployId: existingDeployId, }) => {
+             syncFileLimit: SYNC_FILE_LIMIT,
+             // pass an existing deployId to update
+             deployId,
++            guardEnvironment,
+             filter: getDeployFilesFilter({ site, deployFolder }),
+             workingDir: command.workingDir,
+             manifestPath,
+@@ -487,10 +536,12 @@ title, deployId: existingDeployId, }) => {
+         });
+     }
+     catch (error) {
+-        if (deployId) {
+-            await cancelDeploy({ api, deployId });
+-        }
+-        return reportDeployError({ error: error, failAndExit: logAndThrowError });
++        const containedError = await containDeployFailure({
++            cancel: async () => api.cancelSiteDeploy({ deploy_id: deployId }),
++            deployId,
++            error,
++        });
++        return reportDeployError({ error: containedError, failAndExit: logAndThrowError });
+     }
+     const siteUrl = results.deploy.ssl_url || results.deploy.url;
+     const deployUrl = results.deploy.deploy_ssl_url || results.deploy.deploy_url;
+@@ -973,6 +1024,10 @@ const anonymousDeploy = async (options, command) => {
+     log('');
+ };
+ export const deploy = async (options, command) => {
++    if (process.env.AGNG_NETLIFY_GUARD_UNIT !== undefined &&
++        (options.build || options.uploadSourceZip)) {
++        throw new Error('agng-netlify-deploy-guard:guarded-build-or-source-zip-forbidden');
++    }
+     const { workingDir } = command;
+     const { api, site, siteInfo } = command.netlify;
+     const alias = options.alias || options.branch;
+@@ -1001,6 +1052,22 @@ export const deploy = async (options, command) => {
+     await command.authenticate(options.auth);
+-    const siteData = await ensureSiteExists(options, command, site, siteInfo);
+-    const siteId = siteData.id;
++    let siteData = await ensureSiteExists(options, command, site, siteInfo);
++    let siteId = siteData.id;
++    if (process.env.AGNG_NETLIFY_DEPLOY_MODE === 'live-proxy-v1') {
++        const exactSiteId = process.env.NETLIFY_SITE_ID;
++        if (process.env.AGNG_NETLIFY_GUARD_UNIT !== 'member' ||
++            exactSiteId !== '742a0fab-3c8f-4df7-af56-bea812128f1b' ||
++            siteData.name !== 'agng-preview-member') {
++            throw new Error('agng-netlify-deploy-guard:live-proxy-site-input-invalid');
++        }
++        const exactSiteData = await api.getSite({ siteId: exactSiteId });
++        if (exactSiteData.id !== exactSiteId ||
++            exactSiteData.name !== 'agng-preview-member' ||
++            exactSiteData.ssl_url !== 'https://agng-preview-member.netlify.app') {
++            throw new Error('agng-netlify-deploy-guard:live-proxy-provider-site-invalid');
++        }
++        siteData = exactSiteData;
++        siteId = exactSiteId;
++    }
+     if (options.trigger) {
+         return triggerDeploy({ api, options, siteData, siteId });
+     }
+@@ -1067,8 +1138,11 @@ export const deploy = async (options, command) => {
+         }
+         catch (error) {
+             // The build has failed, so let's cancel the deploy we created.
+-            await cancelDeploy({ api, deployId });
+-            throw error;
++            throw await containDeployFailure({
++                cancel: async () => api.cancelSiteDeploy({ deploy_id: deployId }),
++                deployId,
++                error,
++            });
+         }
+     }
+     else {
+@@ -1097,4 +1171,4 @@ export const deploy = async (options, command) => {
+         exit();
+     }
+ };
+-//# sourceMappingURL=deploy.js.map
+\ No newline at end of file
++//# sourceMappingURL=deploy.js.map
+diff --git a/dist/utils/deploy/agng-guard.js b/dist/utils/deploy/agng-guard.js
+new file mode 100644
+index 0000000..ad8888c
+--- /dev/null
++++ b/dist/utils/deploy/agng-guard.js
+@@ -0,0 +1,258 @@
++import { createHash } from 'node:crypto';
++import { closeSync, constants as fsConstants, fstatSync, lstatSync, openSync, readFileSync, realpathSync, } from 'node:fs';
++import { lstat, readFile } from 'node:fs/promises';
++import { dirname, isAbsolute, resolve, sep } from 'node:path';
++
++export const AGNG_GUARDED_DEPLOY_PATCH = 'AGNG_GUARDED_DEPLOY_PATCH_V1';
++
++const MODULE_ENV = 'AGNG_NETLIFY_GUARD_MODULE';
++const MODULE_SHA_ENV = 'AGNG_NETLIFY_GUARD_MODULE_SHA256';
++const CORE_MODULE_ENV = 'AGNG_NETLIFY_GUARD_CORE_MODULE';
++const CORE_MODULE_SHA_ENV = 'AGNG_NETLIFY_GUARD_CORE_MODULE_SHA256';
++const NONCE_ENV = 'AGNG_NETLIFY_GUARD_NONCE';
++const UNIT_ENV = 'AGNG_NETLIFY_GUARD_UNIT';
++const EXPECTED_MODULE_SUFFIX = [
++    'apps',
++    'cloud-web',
++    'netlify',
++    'artifact-guard',
++    'index.js',
++].join(sep);
++const CORE_MODULE_RELATIVE_IMPORT = '../../scripts/netlify-safe-baseline-core.mjs';
++const EXPECTED_CORE_MODULE_SUFFIX = ['apps', 'cloud-web', 'scripts', 'netlify-safe-baseline-core.mjs'].join(sep);
++const MAX_GUARD_SOURCE_BYTES = 1024 * 1024;
++
++const fail = (code) => {
++    throw new Error(`agng-netlify-deploy-guard:${code}`);
++};
++
++const sha256 = (value) => createHash('sha256').update(value).digest('hex');
++
++const requiredEnvironment = (name, pattern) => {
++    const value = process.env[name];
++    if (typeof value !== 'string' || !pattern.test(value)) {
++        fail(`${name.toLowerCase()}-invalid`);
++    }
++    return value;
++};
++
++let loadedGuard;
++let beforeBlobsAttestation;
++let frozenBlobEntries;
++let controlAuthority;
++
++const stableSourceBytes = (path, expectedHash, code) => {
++    let descriptor;
++    try {
++        descriptor = openSync(path, fsConstants.O_RDONLY | fsConstants.O_NOFOLLOW);
++    }
++    catch {
++        fail(`${code}-open-failed`);
++    }
++    try {
++        const before = fstatSync(descriptor, { bigint: true });
++        const pathBefore = lstatSync(path, { bigint: true });
++        if (!before.isFile() || before.nlink !== 1n || before.size > BigInt(MAX_GUARD_SOURCE_BYTES) || before.dev !== pathBefore.dev || before.ino !== pathBefore.ino || before.mode !== pathBefore.mode || before.nlink !== pathBefore.nlink || before.size !== pathBefore.size || before.mtimeNs !== pathBefore.mtimeNs || before.ctimeNs !== pathBefore.ctimeNs) {
++            fail(`${code}-identity-invalid`);
++        }
++        const source = readFileSync(descriptor);
++        const after = fstatSync(descriptor, { bigint: true });
++        const pathAfter = lstatSync(path, { bigint: true });
++        if (source.byteLength !== Number(before.size) || before.dev !== after.dev || before.ino !== after.ino || before.mode !== after.mode || before.nlink !== after.nlink || before.size !== after.size || before.mtimeNs !== after.mtimeNs || before.ctimeNs !== after.ctimeNs || after.dev !== pathAfter.dev || after.ino !== pathAfter.ino || after.mode !== pathAfter.mode || after.nlink !== pathAfter.nlink || after.size !== pathAfter.size || after.mtimeNs !== pathAfter.mtimeNs || after.ctimeNs !== pathAfter.ctimeNs || sha256(source) !== expectedHash) {
++            fail(`${code}-content-invalid`);
++        }
++        return source;
++    }
++    finally {
++        closeSync(descriptor);
++    }
++};
++
++const importVerifiedGuardGraph = async (afterVerifiedRead) => {
++    const modulePath = requiredEnvironment(MODULE_ENV, /\S/u);
++    const expectedHash = requiredEnvironment(MODULE_SHA_ENV, /^[0-9a-f]{64}$/u);
++    const coreModulePath = requiredEnvironment(CORE_MODULE_ENV, /\S/u);
++    const expectedCoreHash = requiredEnvironment(CORE_MODULE_SHA_ENV, /^[0-9a-f]{64}$/u);
++    requiredEnvironment(NONCE_ENV, /^[0-9a-f]{64}$/u);
++    requiredEnvironment(UNIT_ENV, /^(?:member|device|deletion-storage|retention)$/u);
++    const expectedCorePath = resolve(dirname(modulePath), CORE_MODULE_RELATIVE_IMPORT);
++    if (!isAbsolute(modulePath) || !resolve(modulePath).endsWith(`${sep}${EXPECTED_MODULE_SUFFIX}`) || !isAbsolute(coreModulePath) || !resolve(coreModulePath).endsWith(`${sep}${EXPECTED_CORE_MODULE_SUFFIX}`) || resolve(coreModulePath) !== expectedCorePath || realpathSync(modulePath) !== resolve(modulePath) || realpathSync(coreModulePath) !== resolve(coreModulePath)) {
++        fail('guard-module-path-invalid');
++    }
++    const source = stableSourceBytes(modulePath, expectedHash, 'guard-module');
++    const coreSource = stableSourceBytes(coreModulePath, expectedCoreHash, 'guard-core-module');
++    if (afterVerifiedRead !== undefined)
++        await afterVerifiedRead();
++    const sourceText = source.toString('utf8');
++    const quotedImport = JSON.stringify(CORE_MODULE_RELATIVE_IMPORT);
++    if (sourceText.split(quotedImport).length !== 2 || /from\s+["'](?!node:|\.\.\/\.\.\/scripts\/netlify-safe-baseline-core\.mjs)/u.test(sourceText)) {
++        fail('guard-module-graph-invalid');
++    }
++    const coreUrl = `data:text/javascript;base64,${coreSource.toString('base64')}`;
++    const capturedGuardSource = sourceText.replace(quotedImport, JSON.stringify(coreUrl));
++    if (capturedGuardSource.includes(quotedImport))
++        fail('guard-module-graph-rewrite-invalid');
++    const imported = await import(`data:text/javascript;base64,${Buffer.from(capturedGuardSource, 'utf8').toString('base64')}`);
++    for (const name of [
++        'freezeNetlifyControlFiles',
++        'freezeNetlifyRegionalBlobPayload',
++        'sanitizeNetlifyDeployConfig',
++        'guardNetlifyBeforeProviderDeployCreation',
++        'materializeNetlifyProviderDeployConfig',
++        'guardNetlifyPreUpload',
++        'executeGuardedProviderAllocation',
++        'executeGuardedProviderWritePipeline',
++    ]) {
++        if (typeof imported[name] !== 'function')
++            fail(`guard-export-${name}-missing`);
++    }
++    return imported;
++};
++
++export const loadAgngGuard = async () => {
++    if (loadedGuard !== undefined)
++        return loadedGuard;
++    const imported = await importVerifiedGuardGraph();
++    loadedGuard = imported;
++    return loadedGuard;
++};
++
++export const loadAgngGuardWithReadHookForTest = async (afterVerifiedRead) => {
++    if (process.env.NODE_ENV !== 'test' || typeof afterVerifiedRead !== 'function')
++        fail('guard-test-hook-forbidden');
++    return importVerifiedGuardGraph(afterVerifiedRead);
++};
++
++const immutableBody = async (fileObject) => {
++    if (fileObject === null || typeof fileObject !== 'object') {
++        fail('upload-file-object-invalid');
++    }
++    if (fileObject.body !== undefined) {
++        if (typeof fileObject.body === 'string' || Buffer.isBuffer(fileObject.body)) {
++            return Buffer.from(fileObject.body);
++        }
++        if (fileObject.body instanceof Uint8Array) {
++            return Buffer.from(fileObject.body);
++        }
++        fail('upload-body-type-invalid');
++    }
++    if (typeof fileObject.filepath !== 'string' || !isAbsolute(fileObject.filepath)) {
++        fail('upload-filepath-invalid');
++    }
++    const fileStat = await lstat(fileObject.filepath);
++    if (!fileStat.isFile() || fileStat.isSymbolicLink()) {
++        fail('upload-file-source-invalid');
++    }
++    return readFile(fileObject.filepath);
++};
++
++const expectedDigest = (hash) => {
++    if (/^[0-9a-f]{40}$/u.test(hash))
++        return 'sha1';
++    if (/^[0-9a-f]{64}$/u.test(hash))
++        return 'sha256';
++    fail('upload-hash-key-invalid');
++};
++
++export const freezeUploadMap = async (shaMap) => {
++    if (shaMap === null || typeof shaMap !== 'object' || Array.isArray(shaMap)) {
++        fail('upload-sha-map-invalid');
++    }
++    for (const [hash, fileObjects] of Object.entries(shaMap)) {
++        if (!Array.isArray(fileObjects) || fileObjects.length === 0) {
++            fail('upload-sha-entry-invalid');
++        }
++        const algorithm = expectedDigest(hash);
++        for (const fileObject of fileObjects) {
++            const body = await immutableBody(fileObject);
++            if (createHash(algorithm).update(body).digest('hex') !== hash) {
++                fail('upload-body-hash-mismatch');
++            }
++            fileObject.body = body;
++            delete fileObject.filepath;
++        }
++    }
++};
++
++export const frozenPayloadMap = (shaMap, { functions = false } = {}) => {
++    const bytes = {};
++    const hashes = {};
++    for (const fileObjects of Object.values(shaMap)) {
++        for (const fileObject of fileObjects) {
++            if (!Buffer.isBuffer(fileObject.body) || typeof fileObject.normalizedPath !== 'string') {
++                fail('frozen-upload-object-invalid');
++            }
++            const path = functions ? `${fileObject.normalizedPath}.zip` : fileObject.normalizedPath;
++            if (Object.hasOwn(bytes, path)) {
++                fail('frozen-upload-path-duplicate');
++            }
++            bytes[path] = fileObject.body;
++            hashes[path] = sha256(fileObject.body);
++        }
++    }
++    return { bytes, hashes };
++};
++
++export const rememberBeforeBlobsAttestation = (attestation, entries) => {
++    if (attestation === null || typeof attestation !== 'object') {
++        fail('before-blobs-attestation-invalid');
++    }
++    if (!Array.isArray(entries) || !Object.isFrozen(entries)) {
++        fail('frozen-blob-entries-invalid');
++    }
++    beforeBlobsAttestation = attestation;
++    frozenBlobEntries = entries;
++};
++
++export const getBeforeBlobsAttestation = () => {
++    if (beforeBlobsAttestation === undefined) {
++        fail('before-blobs-attestation-missing');
++    }
++    return beforeBlobsAttestation;
++};
++
++export const getFrozenBlobEntries = () => {
++    if (frozenBlobEntries === undefined) {
++        fail('frozen-blob-entries-missing');
++    }
++    return frozenBlobEntries;
++};
++
++export const rememberControlAuthority = (value) => {
++    if (value === null || typeof value !== 'object' || Array.isArray(value))
++        fail('control-authority-invalid');
++    controlAuthority = value;
++};
++
++export const getControlAuthority = () => {
++    if (controlAuthority === undefined)
++        fail('control-authority-missing');
++    return controlAuthority;
++};
++
++const containedDeployIds = new Set();
++
++export const containDeployFailure = async ({ cancel, deployId, error }) => {
++    if (typeof cancel !== 'function') {
++        fail('deploy-failure-cancel-invalid');
++    }
++    if (deployId === undefined) {
++        return error;
++    }
++    if (typeof deployId !== 'string' || !/^[0-9a-f]{24}$/u.test(deployId)) {
++        fail('deploy-failure-id-invalid');
++    }
++    if (!containedDeployIds.has(deployId)) {
++        try {
++            await cancel();
++            containedDeployIds.add(deployId);
++        }
++        catch (cancellationError) {
++            throw new AggregateError(
++                [error, cancellationError],
++                'agng-netlify-deploy-guard:deploy-failure-cancellation-failed',
++            );
++        }
++    }
++    return error;
++};
+diff --git a/dist/utils/deploy/deploy-site.js b/dist/utils/deploy/deploy-site.js
+index 93fa4f4..14a46e8 100644
+--- a/dist/utils/deploy/deploy-site.js
++++ b/dist/utils/deploy/deploy-site.js
+@@ -1,7 +1,7 @@
+ import { rm } from 'fs/promises';
+-import { getVersion as getNetlifyBuildVersion } from '@netlify/build';
++import { getVersion as getNetlifyBuildVersion, uploadFrozenBlobs } from '@netlify/build';
+ import cleanDeep from 'clean-deep';
+-import { warn } from '../command-helpers.js';
++import { getToken, warn } from '../command-helpers.js';
+ import { DEFAULT_CONCURRENT_HASH, DEFAULT_CONCURRENT_UPLOAD, DEFAULT_DEPLOY_TIMEOUT, DEFAULT_MAX_RETRY, DEFAULT_SYNC_LIMIT, } from './constants.js';
+ import { hashConfig } from './hash-config.js';
+ import hashFiles from './hash-files.js';
+@@ -10,6 +10,8 @@ import { deployFileNormalizer, getDbMigrationsDistPathIfExists, getDeployConfigP
+ import uploadFiles from './upload-files.js';
+ import { getUploadList, waitForDeploy, waitForDiff } from './util.js';
+ import { temporaryDirectory } from '../temporary-file.js';
++import { AGNG_GUARDED_DEPLOY_PATCH, freezeUploadMap, frozenPayloadMap, getBeforeBlobsAttestation, getControlAuthority, getFrozenBlobEntries, loadAgngGuard, } from './agng-guard.js';
++export { AGNG_GUARDED_DEPLOY_PATCH };
+ const buildStatsString = (possibleParts) => {
+     const parts = possibleParts.filter(Boolean);
+     const message = parts.slice(0, -1).join(', ');
+@@ -41,12 +43,23 @@ siteRoot,
+ // @ts-expect-error TS(2525) FIXME: Initializer provides no value for this binding ele... Remove this comment to see the full error message
+ skipFunctionsCache, statusCb = () => {
+     /* default to noop */
+-}, syncFileLimit = DEFAULT_SYNC_LIMIT, tmpDir = temporaryDirectory(), workingDir, }) => {
++}, syncFileLimit = DEFAULT_SYNC_LIMIT, tmpDir = temporaryDirectory(), workingDir, guardEnvironment, }) => {
+     statusCb({
+         type: 'hashing',
+         msg: `Hashing files...`,
+         phase: 'start',
+     });
++    const agngGuard = await loadAgngGuard();
++    const guardedConfig = await agngGuard.sanitizeNetlifyDeployConfig(config, {
++        environment: guardEnvironment,
++        repositoryRoot: process.cwd(),
++    });
++    await agngGuard.materializeNetlifyProviderDeployConfig({
++        environment: guardEnvironment,
++        repositoryRoot: process.cwd(),
++        unitId: guardEnvironment.AGNG_NETLIFY_GUARD_UNIT,
++        workingDir,
++    });
+     const edgeFunctionsDistPath = await getEdgeFunctionsDistPathIfExists(workingDir);
+     const deployConfigPath = await getDeployConfigPathIfExists(workingDir);
+     const dbMigrationsDistPath = await getDbMigrationsDistPathIfExists(workingDir);
+@@ -70,10 +83,11 @@ skipFunctionsCache, statusCb = () => {
+             skipFunctionsCache,
+             rootDir: siteRoot,
+         }),
+-        hashConfig({ config }),
++        hashConfig({ config: guardedConfig }),
+     ]);
+-    const files = { ...staticFiles, [configFile.normalizedPath]: configFile.hash };
+-    const filesShaMap = { ...staticShaMap, [configFile.hash]: [configFile] };
++    const safeBaseline = guardEnvironment.AGNG_NETLIFY_DEPLOY_MODE === 'safe-baseline-v1';
++    const files = safeBaseline ? { ...staticFiles } : { ...staticFiles, [configFile.normalizedPath]: configFile.hash };
++    const filesShaMap = safeBaseline ? { ...staticShaMap } : { ...staticShaMap, [configFile.hash]: [configFile] };
+     const edgeFunctionsCount = Object.keys(files).filter(isEdgeFunctionFile).length;
+     const filesCount = Object.keys(files).length - edgeFunctionsCount;
+     const functionsCount = Object.keys(functions).length;
+@@ -129,19 +143,68 @@ For more information, visit https://ntl.fyi/cli-native-modules.`);
+             build_version: getNetlifyBuildVersion(),
+         },
+     });
+-    let deploy = await api.updateSiteDeploy(deployParams);
+-    if (deployParams.body.async)
+-        deploy = await waitForDiff(api, deploy.id, siteId, deployTimeout);
+-    const { required: requiredFiles, required_functions: requiredFns } = deploy;
+-    statusCb({
+-        type: 'create-deploy',
+-        msg: `CDN requesting ${requiredFiles.length} files${Array.isArray(requiredFns) ? ` and ${requiredFns.length} functions` : ''}`,
+-        phase: 'stop',
++    await Promise.all([freezeUploadMap(filesShaMap), freezeUploadMap(fnShaMap)]);
++    const frozenFiles = frozenPayloadMap(filesShaMap);
++    const frozenFunctions = frozenPayloadMap(fnShaMap, { functions: true });
++    const providerFileNames = Object.keys(files);
++    const { registered: registeredDeploy, requested: uploadList } = await agngGuard.executeGuardedProviderWritePipeline({
++        guard: async () => agngGuard.guardNetlifyPreUpload({
++            beforeBlobs: getBeforeBlobsAttestation(),
++            commit: guardEnvironment.AGNG_ARTIFACT_GUARD_COMMIT,
++            controlAuthority: getControlAuthority(),
++            deployBody: deployParams.body,
++            environment: guardEnvironment,
++            files: frozenFiles.bytes,
++            fnConfig,
++            frozenFileShaMap: frozenFiles.hashes,
++            frozenFunctionShaMap: frozenFunctions.hashes,
++            functions: frozenFunctions.bytes,
++            guardInvocationId: guardEnvironment.AGNG_ARTIFACT_GUARD_INVOCATION_ID,
++            nonce: guardEnvironment.AGNG_NETLIFY_GUARD_NONCE,
++            providerDeployId: deployId,
++            providerAuthorities: {
++                blobs: getBeforeBlobsAttestation().regionalBlobs?.files ?? [],
++                dbMigrations: providerFileNames.filter((name) => name.startsWith('.netlify/internal/db/migrations/')),
++                edgeFunctions: providerFileNames.filter((name) => name.startsWith('.netlify/internal/edge-functions/') || name.startsWith('.netlify/deploy-config/')),
++            },
++            repositoryRoot: process.cwd(),
++            schedules: functionSchedules,
++            serializedConfigBody: configFile.body,
++            siteId,
++            unitId: guardEnvironment.AGNG_NETLIFY_GUARD_UNIT,
++            uploadConfig: guardedConfig,
++        }),
++        uploadBlobs: async () => {
++            const [token] = await getToken();
++            await uploadFrozenBlobs(getFrozenBlobEntries(), Object.freeze({
++                apiURL: `${api.scheme}://${api.host}`,
++                deployID: deployId,
++                region: 'us-east-2',
++                siteID: siteId,
++                token: token ?? '',
++            }));
++        },
++        registerDeploy: async () => {
++            let registered = await api.updateSiteDeploy(deployParams);
++            if (deployParams.body.async)
++                registered = await waitForDiff(api, registered.id, siteId, deployTimeout);
++            return registered;
++        },
++        uploadRequested: async (registered) => {
++            const { required: requiredFiles, required_functions: requiredFns } = registered;
++            statusCb({
++                type: 'create-deploy',
++                msg: `CDN requesting ${requiredFiles.length} files${Array.isArray(requiredFns) ? ` and ${requiredFns.length} functions` : ''}`,
++                phase: 'stop',
++            });
++            const filesUploadList = getUploadList(requiredFiles, filesShaMap);
++            const functionsUploadList = getUploadList(requiredFns, fnShaMap);
++            const requested = [...filesUploadList, ...functionsUploadList];
++            await uploadFiles(api, deployId, requested, { concurrentUpload, statusCb, maxRetry });
++            return requested;
++        },
+     });
+-    const filesUploadList = getUploadList(requiredFiles, filesShaMap);
+-    const functionsUploadList = getUploadList(requiredFns, fnShaMap);
+-    const uploadList = [...filesUploadList, ...functionsUploadList];
+-    await uploadFiles(api, deployId, uploadList, { concurrentUpload, statusCb, maxRetry });
++    let deploy = registeredDeploy;
+     statusCb({
+         type: 'wait-for-deploy',
+         msg: 'Waiting for deploy to go live...',
+@@ -161,4 +224,4 @@ For more information, visit https://ntl.fyi/cli-native-modules.`);
+     };
+     return deployManifest;
+ };
+-//# sourceMappingURL=deploy-site.js.map
+\ No newline at end of file
++//# sourceMappingURL=deploy-site.js.map
+diff --git a/dist/utils/deploy/hash-fns.js b/dist/utils/deploy/hash-fns.js
+index 878b706..ada770a 100644
+--- a/dist/utils/deploy/hash-fns.js
++++ b/dist/utils/deploy/hash-fns.js
+@@ -111,6 +111,7 @@ const hashFns = async (command, directories, { concurrentHash, functionsConfig,
+     const fnConfig = functionZips
+         .filter((func) => Boolean(func.displayName ||
+         func.generator ||
++        func.eventSubscriptions ||
+         func.routes ||
+         func.buildData ||
+         func.priority ||
+@@ -122,6 +123,7 @@ const hashFns = async (command, directories, { concurrentHash, functionsConfig,
+         ...funcs,
+         [curr.name]: {
+             display_name: curr.displayName,
++            event_subscriptions: curr.eventSubscriptions,
+             excluded_routes: curr.excludedRoutes,
+             generator: curr.generator,
+             memory: curr.memory,
+diff --git a/dist/utils/feature-flags.js b/dist/utils/feature-flags.js
+index b31b7d4..929f018 100644
+--- a/dist/utils/feature-flags.js
++++ b/dist/utils/feature-flags.js
+@@ -1,3 +1,4 @@
++export const AGNG_ZISI_INSTRUMENTATION_DISABLED = 'AGNG_ZISI_INSTRUMENTATION_DISABLED_V1';
+ /**
+  * Allows us to check if a feature flag is enabled for a site.
+  * Due to versioning of the cli, and the desire to remove flags from
+@@ -13,6 +14,7 @@ export const isFeatureFlagEnabled = (flagName, siteInfo) => Boolean(siteInfo.fea
+  */
+ export const getFeatureFlagsFromSiteInfo = (siteInfo) => ({
+     ...siteInfo.feature_flags,
++    zisi_add_instrumentation_loader: false,
+     // see https://github.com/netlify/pod-dev-foundations/issues/581#issuecomment-1731022753
+     zisi_golang_use_al2: isFeatureFlagEnabled('cli_golang_use_al2', siteInfo),
+     netlify_build_frameworks_api: true,

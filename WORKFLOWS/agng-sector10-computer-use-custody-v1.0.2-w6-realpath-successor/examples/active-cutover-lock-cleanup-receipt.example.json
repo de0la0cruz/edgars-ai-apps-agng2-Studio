@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR10_ACTIVE_CUTOVER_LOCK_CLEANUP_RECEIPT",
+  "terminal": "ACTIVE_RUNTIME_ESTABLISHED_LOCK_CLEANUP_RECONCILIATION_REQUIRED",
+  "activeConfigSha256": "0000000000000000000000000000000000000000000000000000000000000001",
+  "authorizationRecordSha256": "0000000000000000000000000000000000000000000000000000000000000002",
+  "successfulCutoverReceiptPath": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/receipts/active-cutover.example.json",
+  "successfulCutoverReceiptSha256": "0000000000000000000000000000000000000000000000000000000000000003",
+  "lockPath": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/receipts/active-cutover-lock.0000000000000000000000000000000000000000000000000000000000000001.json",
+  "failureCode": "ACTIVE_CUTOVER_LOCK_RELEASE_FAILED",
+  "failureMessageSha256": "0000000000000000000000000000000000000000000000000000000000000004",
+  "activeOutcomeEstablished": true,
+  "lockCleanupEstablished": false,
+  "ownerAenReconciliationRequired": true,
+  "externalEffectsAuthorized": false,
+  "recordedAtUtc": "2000-01-01T00:00:00Z"
+}

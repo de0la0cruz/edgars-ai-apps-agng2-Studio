@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "COSMOS_IL_LINK_TYPES",
+  "types": ["successor", "unlocks", "dependent", "predicate", "gate", "barrier", "attest", "correlated"],
+  "unrelated": "absence-of-edge",
+  "graphOps": ["unlock", "satisfy_predicate", "request_attestation", "lift_barrier", "emit_capsule", "wait"],
+  "silenceIsFirstClass": true,
+  "neverInventTopology": true
+}

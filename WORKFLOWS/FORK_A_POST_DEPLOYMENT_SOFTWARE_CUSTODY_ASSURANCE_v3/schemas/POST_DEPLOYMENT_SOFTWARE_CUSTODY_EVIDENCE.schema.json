@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:fork-a:post-deployment-software-custody-evidence:v3",
+  "title": "Fork A post-deployment custody independent evidence",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "status", "manifestSha256", "custodyMode", "onChainMultisig", "chainSignatureThreshold", "policyApprovalThreshold", "keyBackedRoleCount", "addressMatchCount", "validSoftwareChallengeSignatureCount", "keyringEncryptedAtRestCount", "recoveryAddressMatchCount", "softwareOnly", "hardwareDependencyCount", "secretExportCount", "unresolvedDriftCount", "implementationExecutionId", "auditExecutionId", "implementationReceiptSha256", "independentAuditReceiptSha256", "independentAuditMismatchCount", "continuousAssuranceActive", "createdAtUtc"],
+  "properties": {
+    "schemaVersion": {"const": "3.0.0"}, "documentClass": {"const": "FORK_A_POST_DEPLOYMENT_SOFTWARE_CUSTODY_EVIDENCE"}, "status": {"const": "POST_DEPLOYMENT_CUSTODY_INDEPENDENT_AUDIT_GREEN"},
+    "manifestSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "custodyMode": {"const": "ADDRESS_PRESERVING_ENCRYPTED_KEYRINGS_WITH_POLICY_QUORUM"}, "onChainMultisig": {"const": false}, "chainSignatureThreshold": {"const": 1}, "policyApprovalThreshold": {"type": "integer", "minimum": 2},
+    "keyBackedRoleCount": {"const": 5}, "addressMatchCount": {"const": 5}, "validSoftwareChallengeSignatureCount": {"const": 5}, "keyringEncryptedAtRestCount": {"const": 5}, "recoveryAddressMatchCount": {"const": 5}, "softwareOnly": {"const": true}, "hardwareDependencyCount": {"const": 0}, "secretExportCount": {"const": 0}, "unresolvedDriftCount": {"const": 0},
+    "implementationExecutionId": {"type": "string", "minLength": 8}, "auditExecutionId": {"type": "string", "minLength": 8}, "implementationReceiptSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "independentAuditReceiptSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "independentAuditMismatchCount": {"const": 0}, "continuousAssuranceActive": {"const": true}, "createdAtUtc": {"type": "string", "format": "date-time"}
+  }
+}

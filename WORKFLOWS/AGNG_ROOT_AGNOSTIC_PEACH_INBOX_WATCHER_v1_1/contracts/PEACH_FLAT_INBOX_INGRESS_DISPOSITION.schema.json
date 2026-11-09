@@ -1,0 +1,6 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "urn:agng:peach:flat-inbox-ingress-disposition:v1", "type": "object", "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "rootId", "sourceFilename", "sourceSha256", "status", "reason", "messageIdOrNull", "incomingPathOrNull", "sourceRetained", "semanticEffectCount", "recordedAtUtc", "secretMaterialIncluded"],
+  "properties": {"schemaVersion": {"const": "1.0.0"}, "documentClass": {"const": "PEACH_FLAT_INBOX_INGRESS_DISPOSITION"}, "rootId": {"enum": ["A0", "C0", "CUR0", "G0"]}, "sourceFilename": {"type": "string"}, "sourceSha256": {"$ref": "#/$defs/sha"}, "status": {"enum": ["PUBLISHED_READY_LAST", "IDENTICAL_ALREADY_PUBLISHED", "QUARANTINED"]}, "reason": {"type": "string", "minLength": 1}, "messageIdOrNull": {"type": ["string", "null"]}, "incomingPathOrNull": {"type": ["string", "null"]}, "sourceRetained": {"const": true}, "semanticEffectCount": {"const": 0}, "recordedAtUtc": {"type": "string", "format": "date-time"}, "secretMaterialIncluded": {"const": false}},
+  "$defs": {"sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

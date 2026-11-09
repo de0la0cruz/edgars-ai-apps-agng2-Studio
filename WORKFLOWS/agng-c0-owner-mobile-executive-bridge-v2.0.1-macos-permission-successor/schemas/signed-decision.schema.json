@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aen.local/schemas/c0-owner-mobile-signed-decision-v2.0.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["payload", "signatureAlgorithm", "signerPublicKeySha256", "signatureBase64url"],
+  "properties": {
+    "payload": { "$ref": "#/$defs/payload" },
+    "signatureAlgorithm": { "const": "Ed25519" },
+    "signerPublicKeySha256": { "$ref": "#/$defs/sha256" },
+    "signatureBase64url": { "type": "string", "pattern": "^[A-Za-z0-9_-]{86}$" }
+  },
+  "$defs": {
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "nullableSha256": { "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/sha256" }] },
+    "payload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schemaVersion", "documentClass", "protocol", "requestId", "requestSha256", "requestSnapshot", "requestSnapshotSha256", "requestNonce", "policySha256", "serverCommittedAtUtc", "serverDeadlineUtc", "testOnly", "status", "terminal", "responseEnvelopeSha256", "ownerMobileDecisionAuthenticated", "executingPredicate", "ownerMobileDelegationId", "e4Established", "oneShotExecutionAuthorized", "automaticDispatchRequired", "custodyTransferred", "externalEffectAuthorized", "semanticOutcomeEstablished"],
+      "properties": {
+        "schemaVersion": { "const": "2.0" },
+        "documentClass": { "const": "C0_OWNER_MOBILE_SIGNED_DECISION_PAYLOAD" },
+        "protocol": { "const": "AGNG-C0-OWNER-MOBILE-EXECUTIVE-BRIDGE/2.0.1" },
+        "requestId": { "type": "string", "pattern": "^C0-[0-9]{8}T[0-9]{6}Z-[0-9a-f]{32}$" },
+        "requestSha256": { "$ref": "#/$defs/sha256" },
+        "requestSnapshot": { "$ref": "committed-request.schema.json" },
+        "requestSnapshotSha256": { "$ref": "#/$defs/sha256" },
+        "requestNonce": { "type": "string", "pattern": "^[0-9a-f]{32}$" },
+        "policySha256": { "$ref": "#/$defs/sha256" },
+        "serverCommittedAtUtc": { "type": "string", "format": "date-time" },
+        "serverDeadlineUtc": { "type": "string", "format": "date-time" },
+        "testOnly": { "type": "boolean" },
+        "status": { "enum": ["APPROVED", "DENIED", "MODIFIED", "NEED_INFO", "EXPIRED", "QUARANTINED"] },
+        "terminal": { "enum": ["OWNER_MOBILE_DECISION_APPROVED", "OWNER_MOBILE_DECISION_DENIED", "MODIFIED_CANDIDATE", "NEED_INFO", "EXPIRED", "QUARANTINED"] },
+        "responseEnvelopeSha256": { "$ref": "#/$defs/nullableSha256" },
+        "route": { "type": "string" },
+        "canonicalRoute": { "type": "string" },
+        "response": { "$ref": "response-envelope.schema.json" },
+        "responseCanonicalSha256": { "$ref": "#/$defs/sha256" },
+        "bodySha256": { "$ref": "#/$defs/sha256" },
+        "bodyBytes": { "type": "integer", "minimum": 0, "maximum": 4096 },
+        "reasonCodes": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string", "pattern": "^[A-Z0-9_:-]{1,160}$" } },
+        "rawResponseStored": { "const": false },
+        "ownerMobileDecisionAuthenticated": { "type": "boolean" },
+        "executingPredicate": { "type": "boolean" },
+        "ownerMobileDelegationId": { "oneOf": [{ "type": "null" }, { "type": "string", "pattern": "^omd_[0-9a-f]{32}$" }] },
+        "e4Established": { "type": "boolean" },
+        "oneShotExecutionAuthorized": { "type": "boolean" },
+        "automaticDispatchRequired": { "type": "boolean" },
+        "custodyTransferred": { "const": false },
+        "externalEffectAuthorized": { "type": "boolean" },
+        "semanticOutcomeEstablished": { "const": false }
+      }
+    }
+  }
+}

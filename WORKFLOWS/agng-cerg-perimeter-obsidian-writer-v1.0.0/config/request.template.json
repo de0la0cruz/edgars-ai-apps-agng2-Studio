@@ -1,0 +1,26 @@
+{
+  "schema": "cerg.perimeter.obsidian-projection-request.v1",
+  "tenantId": null,
+  "requestId": null,
+  "runId": null,
+  "expectedHost": null,
+  "expectedBoot": null,
+  "expiresAt": null,
+  "binding": {
+    "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.context/capp0/CAPP0_PERIMETER_OBSIDIAN_TARGET_BINDING.20260918T110639Z.v1/BINDING.json",
+    "sha256": "5772d153624e6475000ad03c58a05cea901e40a4b2b0e73f6de961bd744236b3",
+    "bytes": 8236
+  },
+  "activation": null,
+  "checkpoint": null,
+  "generationRoot": null,
+  "stateRoot": null,
+  "policy": {
+    "privacy": "LOCAL_ONLY_EXACT_RESULT",
+    "collision": "CREATE_ONCE_DRIFT_HOLD",
+    "attachments": "DENY",
+    "maxOutputBytes": null,
+    "minFreeMemoryBytes": null,
+    "minFreeDiskBytes": null
+  }
+}

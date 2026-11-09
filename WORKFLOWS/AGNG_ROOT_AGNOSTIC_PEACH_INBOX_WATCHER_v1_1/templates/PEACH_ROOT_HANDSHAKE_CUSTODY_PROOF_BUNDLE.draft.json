@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "PEACH_ROOT_HANDSHAKE_CUSTODY_PROOF_BUNDLE",
+  "rootId": "REPLACE_WITH_A0_C0_CUR0_OR_G0",
+  "rootEpoch": "REPLACE_WITH_64_LOWERCASE_HEX",
+  "currentFenceSha256": "REPLACE_WITH_64_LOWERCASE_HEX",
+  "issuedAtUtc": "REPLACE_WITH_RFC3339_UTC",
+  "expiresAtUtc": "REPLACE_WITH_RFC3339_UTC",
+  "currentPairs": [
+    {
+      "pairId": "REPLACE_WITH_CANONICAL_ROOT_PAIR_ID",
+      "counterpartyRoot": "REPLACE_WITH_COUNTERPARTY_ROOT",
+      "rootHandshakeSubjectSha256": "REPLACE_WITH_64_LOWERCASE_HEX",
+      "rootCustodyAllocationSubjectSha256": "REPLACE_WITH_64_LOWERCASE_HEX",
+      "localEndpointReadbackSha256": "REPLACE_WITH_64_LOWERCASE_HEX",
+      "counterpartyEndpointReadbackSha256": "REPLACE_WITH_64_LOWERCASE_HEX",
+      "endpointEquality": true,
+      "currentAtProofTime": true,
+      "handshakeIncludesCustodyAllocation": true,
+      "independentVerifierRoot": "REPLACE_WITH_ELIGIBLE_NONPARTY_ROOT",
+      "independentVerifierAttestationPath": "REPLACE_WITH_ABSOLUTE_OR_CONTROL_ROOT_RELATIVE_ATTESTATION_PATH",
+      "independentVerifierAttestationSha256": "REPLACE_WITH_64_LOWERCASE_HEX",
+      "selfVerified": false
+    }
+  ],
+  "secretMaterialIncluded": false
+}

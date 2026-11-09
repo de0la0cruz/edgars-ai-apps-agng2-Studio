@@ -1,0 +1,155 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:cerg:perimeter:draft:yc-qm:v1",
+  "title": "DRAFT yc-qm — shape only, not authorization",
+  "$comment": "Unadmitted draft. Operation-specific semantic validators and full request/response schemas remain P2 work.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "principal",
+    "session_id",
+    "proposal_id",
+    "requested_scope",
+    "intent",
+    "requested_product",
+    "requested_version",
+    "activation_ref",
+    "candidate_refs",
+    "requested_effect",
+    "human_approval_ref",
+    "qm_cannot_authorize",
+    "status"
+  ],
+  "properties": {
+    "schema": {
+      "const": "cerg.yc-qm-proposal.v1"
+    },
+    "principal": {
+      "type": "string",
+      "minLength": 1
+    },
+    "session_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "proposal_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"
+    },
+    "requested_scope": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "intent": {
+      "type": "string",
+      "minLength": 1
+    },
+    "requested_product": {
+      "const": "CERG-R(ASe)LDLOMLAN"
+    },
+    "requested_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "activation_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "sha256",
+        "bytes"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "pattern": "^/"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        }
+      }
+    },
+    "candidate_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path",
+          "sha256",
+          "bytes"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "pattern": "^/"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "bytes": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          }
+        }
+      }
+    },
+    "requested_effect": {
+      "enum": [
+        "PLAN_ONLY",
+        "RUN_PROPOSAL",
+        "EXPORT_PROPOSAL"
+      ]
+    },
+    "human_approval_ref": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "path",
+            "sha256",
+            "bytes"
+          ],
+          "properties": {
+            "path": {
+              "type": "string",
+              "pattern": "^/"
+            },
+            "sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "bytes": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            }
+          }
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "qm_cannot_authorize": {
+      "const": true
+    },
+    "status": {
+      "const": "OWNER_ADMISSION_WAIT"
+    }
+  }
+}
+

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "4.0.0",
+  "documentClass": "OPEN_VERDICT_CANONICAL_VERIFIER_REQUEST",
+  "requestId": "FILL_UNIQUE_REQUEST_ID",
+  "auditId": "FILL_AUDIT_ID",
+  "supersedesPriorRequestId": null,
+  "canonicalRootPair": "FILL_PAIR",
+  "parties": ["CUR0", "FILL_COUNTERPARTY_ROOT"],
+  "requesterRoot": "CUR0",
+  "canonicalVerifierRoot": "FILL_A0_OR_C0",
+  "cur0EndpointReadbackFileSha256": "FILL_64_HEX",
+  "counterpartyEndpointReadbackFileSha256": "FILL_64_HEX",
+  "cur0PairStateSha256": "FILL_64_HEX",
+  "counterpartyPairStateSha256": "FILL_64_HEX",
+  "programEpochId": "FILL_CURRENT_EPOCH",
+  "generation": 1,
+  "fenceTokenSha256": "FILL_64_HEX",
+  "requestedVerdictDomain": ["VERIFIED_CURRENT_MATCH", "CANNOT_ATTEST_VERIFIED_CURRENT_MATCH", "FAILED_DIVERGENT_ENDPOINT_STATE", "FAILED_HANDSHAKE_WITHOUT_CUSTODY", "FAILED_COUNTER_EPOCH_OR_FENCE_MISMATCH", "QUARANTINED_UNKNOWN"],
+  "verifierMustAcquireBothReadbacksIndependently": true,
+  "notBeforeUtc": "FILL_RFC3339",
+  "expiresAtUtc": "FILL_RFC3339",
+  "rawSecretCount": 0
+}

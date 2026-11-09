@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "agng.cerg-rase-harness-membrane.ConceptSenseObservation.v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["observation_id", "witness_id", "span_ids", "surface_form", "gloss", "scope", "nearby_contrast", "mapping_status", "provenance_sha256", "external_reference_id"],
+  "properties": {
+    "observation_id": {"type": "string", "minLength": 1},
+    "witness_id": {"type": "string", "minLength": 1},
+    "span_ids": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": "^[0-9a-f]{64}$"}},
+    "surface_form": {"type": "string", "minLength": 1},
+    "gloss": {"type": "string", "minLength": 1},
+    "scope": {"type": "string", "minLength": 1},
+    "nearby_contrast": {"type": "string", "minLength": 1},
+    "mapping_status": {"enum": ["SOURCE_EXPLICIT_MAPPING", "EDITORIAL_MAPPING", "EXTERNAL_REFERENCE_MAPPING", "MODEL_PROPOSED_MAPPING", "OWNER_ADMITTED_INTERPRETIVE_MAPPING", "RELATION_UNKNOWN"]},
+    "provenance_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "external_reference_id": {"type": ["string", "null"]}
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "predecessorLeaseId": "lease_00000000000000000000000000000001",
+  "successorClaim": {
+    "requestId": "request_example_handoff_non_authority_0001",
+    "idempotencyKey": "idempotency_example_handoff_non_authority_0001",
+    "payloadSha256": "6e7bae9db8e23f48d80752d669e477aa0a5e83b97c34094a8019111e32c91cfe",
+    "rootId": "A0",
+    "endpointId": "agentastic://98C04EC8-C271-4A5E-8179-FCA33F789026/7816818C-CC4A-4BDB-A505-D4BEF16B8E34/A0",
+    "workOrderId": "workorder_example_handoff_not_current",
+    "taskId": "task_example_handoff_not_current",
+    "protocolEpoch": "epoch_local_20260813_9cb592af",
+    "aenBindingSha256": "0000000000000000000000000000000000000000000000000000000000000002",
+    "operationClass": "LOCAL_FIXTURE_HANDOFF_ONLY",
+    "operationIntentSha256": "0000000000000000000000000000000000000000000000000000000000000003",
+    "expectedPoststateSha256": "0000000000000000000000000000000000000000000000000000000000000004",
+    "readbackClass": "FILE_DIGEST",
+    "priorityClass": "NORMAL",
+    "leaseTtlMs": 30000,
+    "hardTtlMs": 120000,
+    "resources": [
+      {
+        "resourceId": "FILESET:f9e62133f05fec2ee4f3f0a2043459c67b2de3ffd5d6f2e3c3d26f3901e3a13d",
+        "mode": "EXCLUSIVE_WRITE",
+        "units": 1
+      }
+    ]
+  }
+}

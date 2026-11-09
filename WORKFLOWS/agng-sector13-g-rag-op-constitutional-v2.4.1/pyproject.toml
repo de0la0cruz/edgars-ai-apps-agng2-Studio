@@ -1,0 +1,34 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "agng-grag-op"
+version = "2.4.1"
+description = "Constitutional Graph-RAG orchestration facade for RASe"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "pydantic>=2.11,<3",
+  "jsonschema>=4.25,<5",
+  "linkml>=1.9,<2",
+  "langgraph>=1.2,<1.3",
+  "langgraph-checkpoint-sqlite>=3.1,<3.2",
+  "llama-index-core>=0.14,<0.15",
+  "llama-index-graph-stores-neo4j>=0.5,<0.6",
+  "neo4j>=6,<7",
+  "lancedb>=0.37,<0.38",
+  "pyarrow>=20,<24",
+  "numpy>=2,<3",
+  "mlx>=0.32,<0.33",
+  "pyspark==3.5.7",
+  "delta-spark>=3.3,<3.4"
+]
+
+[project.scripts]
+gragctl = "agng_grag_op.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/agng_grag_op"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

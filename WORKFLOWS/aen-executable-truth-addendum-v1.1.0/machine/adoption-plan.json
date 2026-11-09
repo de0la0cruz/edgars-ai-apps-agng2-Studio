@@ -1,0 +1,158 @@
+{
+  "plan_id": "arm:TRUNK:adoption:executable-truth-1.1.0",
+  "protocol_candidate": "AEN-EXECUTABLE-TRUTH/1.1.0",
+  "status": "CANDIDATE_NOT_ACTIVE",
+  "owner_authorization_stages": [
+    "AUDIT_INTENT",
+    "EXACT_ADOPTION_CANDIDATE_SEAL",
+    "LOCAL_SUCCESSOR_ACTIVATION"
+  ],
+  "external_effects_included": false,
+  "work_orders": [
+    {
+      "work_order_id": "wo-baseline-and-audit",
+      "title": "Capture baseline and audit installed topology",
+      "waves": [
+        {
+          "ordinal": 1,
+          "title": "Immutable baseline",
+          "parallel_default": false,
+          "tasks": [
+            {
+              "task_key": "capture-baseline",
+              "operation": "READ_AND_PACKAGE",
+              "scopes": ["shared:local-ledger", "shared:installed-v1-source"],
+              "terminal_profile": "BASELINE_CAPTURED",
+              "owner_gate": "AUDIT_INTENT"
+            }
+          ]
+        },
+        {
+          "ordinal": 2,
+          "title": "Parallel factual audits",
+          "parallel_default": true,
+          "tasks": [
+            {
+              "task_key": "audit-mcp-and-ledger",
+              "operation": "READ_VERIFY",
+              "scopes": ["shared:mcp-bridge", "shared:local-ledger"]
+            },
+            {
+              "task_key": "audit-arm-a-source-runtime",
+              "operation": "READ_VERIFY",
+              "scopes": ["arm:A:source", "arm:A:runtime-config"]
+            },
+            {
+              "task_key": "audit-supabase-security",
+              "operation": "READ_VERIFY",
+              "scopes": ["arm:A:supabase:data-policy", "arm:A:supabase:control-metadata"]
+            },
+            {
+              "task_key": "audit-netlify-topology",
+              "operation": "READ_VERIFY",
+              "scopes": ["arm:A:netlify:config", "arm:A:netlify:deploy-metadata"]
+            },
+            {
+              "task_key": "audit-cosmos-interface",
+              "operation": "READ_VERIFY",
+              "scopes": ["shared:aen-cosmos:activation-candidate"]
+            },
+            {
+              "task_key": "audit-arm-b-host",
+              "operation": "READ_VERIFY",
+              "scopes": ["arm:B:agentastic", "arm:B:filesystem", "arm:B:process"]
+            }
+          ]
+        },
+        {
+          "ordinal": 3,
+          "title": "Joined audit terminal",
+          "parallel_default": false,
+          "tasks": [
+            {
+              "task_key": "compile-audit",
+              "operation": "JOIN_AND_VERIFY",
+              "depends_on": [
+                "audit-mcp-and-ledger",
+                "audit-arm-a-source-runtime",
+                "audit-supabase-security",
+                "audit-netlify-topology",
+                "audit-cosmos-interface",
+                "audit-arm-b-host"
+              ],
+              "terminal_profile": "AUDIT_EVIDENCE_CLOSED"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_order_id": "wo-implement-successor",
+      "title": "Implement and activate local successor",
+      "depends_on_terminal": "AUDIT_EVIDENCE_CLOSED",
+      "waves": [
+        {
+          "ordinal": 1,
+          "title": "Candidate implementation",
+          "parallel_default": true,
+          "tasks": [
+            { "task_key": "integrate-migration-loader", "operation": "LOCAL_WRITE", "scopes": ["shared:installed-v1-source:ledger"] },
+            { "task_key": "integrate-contract-service", "operation": "LOCAL_WRITE", "scopes": ["shared:installed-v1-source:service"] },
+            { "task_key": "integrate-owner-map-ui", "operation": "LOCAL_WRITE", "scopes": ["shared:installed-v1-source:tui"] },
+            { "task_key": "integrate-schemas-prompts", "operation": "LOCAL_WRITE", "scopes": ["shared:installed-v1-source:docs-config"] }
+          ]
+        },
+        {
+          "ordinal": 2,
+          "title": "Seal exact adoption candidate",
+          "parallel_default": false,
+          "tasks": [
+            {
+              "task_key": "seal-adoption-candidate",
+              "operation": "CONTENT_SEAL",
+              "depends_on": [
+                "integrate-migration-loader",
+                "integrate-contract-service",
+                "integrate-owner-map-ui",
+                "integrate-schemas-prompts"
+              ],
+              "owner_gate": "EXACT_ADOPTION_CANDIDATE_SEAL"
+            }
+          ]
+        },
+        {
+          "ordinal": 3,
+          "title": "Isolated dry-run and independent verification",
+          "parallel_default": true,
+          "tasks": [
+            { "task_key": "dry-run-migration", "operation": "ISOLATED_EXECUTE", "scopes": ["scratch:restored-ledger"] },
+            { "task_key": "run-v1-regression", "operation": "ISOLATED_EXECUTE", "scopes": ["scratch:source-copy"] },
+            { "task_key": "run-v11-adversarial-tests", "operation": "ISOLATED_EXECUTE", "scopes": ["scratch:source-copy"] },
+            { "task_key": "verify-terminal-reachability", "operation": "READ_VERIFY", "scopes": ["shared:adoption-graph"] }
+          ]
+        },
+        {
+          "ordinal": 4,
+          "title": "Local activation seam",
+          "parallel_default": false,
+          "tasks": [
+            {
+              "task_key": "activate-local-successor",
+              "operation": "LOCAL_CONTROL",
+              "owner_gate": "LOCAL_SUCCESSOR_ACTIVATION",
+              "scopes": ["shared:canonical-ledger", "shared:installed-v1-source"],
+              "terminal_profile": "LOCAL_ADDENDUM_ACTIVE"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "postcondition": {
+    "local_protocol_may_be_active": true,
+    "netlify_production_is_green": false,
+    "supabase_control_is_green": false,
+    "aen_cosmos_is_green": false,
+    "arm_activation_requires_separate_work_order": true
+  }
+}

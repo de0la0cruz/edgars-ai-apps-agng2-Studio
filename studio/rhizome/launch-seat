@@ -1,0 +1,20 @@
+#!/bin/sh
+set -eu
+RHIZOME_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd -P)
+RHIZOME_ROOT=$(CDPATH= cd -- "$RHIZOME_DIR/../.." && pwd -P)
+RHIZOME_SEAT=${1:?Usage: launch-seat S-C0|S-A0|S-M0|S-G0}
+case "$RHIZOME_SEAT" in S-m0) RHIZOME_SEAT=S-M0;; s-G0) RHIZOME_SEAT=S-G0;; esac
+case "$RHIZOME_SEAT" in S-C0|S-A0|S-M0|S-G0) ;; *) echo 'Unknown Studio seat' >&2; exit 64;; esac
+cd "$RHIZOME_ROOT"
+export RHIZOME_SEAT
+printf '\033]0;%s\007' "$RHIZOME_SEAT"
+RHIZOME_PROMPT=$(cat "$RHIZOME_DIR/$RHIZOME_SEAT-bootstrap.txt")
+case "$RHIZOME_SEAT" in
+  S-C0)
+    exec /opt/homebrew/bin/codex -C "$RHIZOME_ROOT" \
+      -c "mcp_servers.studio-rhizome.command=\"$RHIZOME_DIR/run-mcp\"" \
+      -c 'mcp_servers.studio-rhizome.args=["--seat","S-C0"]' "$RHIZOME_PROMPT" ;;
+  S-A0) exec /opt/homebrew/bin/claude "$RHIZOME_PROMPT" ;;
+  S-M0) exec /Users/edgardelacruz/.local/bin/vibe --workdir "$RHIZOME_ROOT" "$RHIZOME_PROMPT" ;;
+  S-G0) exec /Users/edgardelacruz/.grok/bin/grok --cwd "$RHIZOME_ROOT" "$RHIZOME_PROMPT" ;;
+esac

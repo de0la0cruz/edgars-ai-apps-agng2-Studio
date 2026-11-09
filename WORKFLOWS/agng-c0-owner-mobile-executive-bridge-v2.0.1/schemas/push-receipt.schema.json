@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aen.local/schemas/c0-owner-mobile-push-receipt-v2.0.json",
+  "title": "Pushover transport receipt",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "state", "recordedAtUtc", "provesDeviceDelivery", "provesHumanReceipt", "provesOwnerApproval"],
+  "properties": {
+    "schemaVersion": { "const": "2.0" },
+    "documentClass": { "const": "C0_OWNER_MOBILE_PUSH_RECEIPT" },
+    "state": { "enum": ["PUSH_SKIPPED_DRY_RUN", "PUSH_PREREQUISITE_UNAVAILABLE", "PUSH_QUEUED", "NOTIFICATION_DELIVERY_UNKNOWN", "PUSH_REJECTED_RATE_LIMIT", "PUSH_REJECTED"] },
+    "recordedAtUtc": { "type": "string", "format": "date-time" },
+    "reason": { "type": "string", "minLength": 1, "maxLength": 256 },
+    "httpStatus": { "type": "integer", "minimum": 100, "maximum": 599 },
+    "pushoverRequestId": { "type": "string", "pattern": "^[A-Za-z0-9-]{8,80}$" },
+    "quota": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "limit": { "type": "string", "pattern": "^[0-9]+$" },
+        "remaining": { "type": "string", "pattern": "^[0-9]+$" },
+        "reset": { "type": "string", "pattern": "^[0-9]+$" }
+      }
+    },
+    "responseStatus": { "oneOf": [{ "type": "null" }, { "type": "integer" }] },
+    "provesDeviceDelivery": { "const": false },
+    "provesHumanReceipt": { "const": false },
+    "provesOwnerApproval": { "const": false },
+    "receiptSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+  },
+  "oneOf": [
+    {
+      "properties": { "state": { "const": "PUSH_SKIPPED_DRY_RUN" } },
+      "not": { "anyOf": [
+        { "required": ["reason"] }, { "required": ["httpStatus"] }, { "required": ["pushoverRequestId"] },
+        { "required": ["quota"] }, { "required": ["responseStatus"] }, { "required": ["receiptSha256"] }
+      ] }
+    },
+    {
+      "required": ["reason", "receiptSha256"],
+      "properties": { "state": { "const": "PUSH_PREREQUISITE_UNAVAILABLE" } },
+      "not": { "anyOf": [
+        { "required": ["httpStatus"] }, { "required": ["pushoverRequestId"] },
+        { "required": ["quota"] }, { "required": ["responseStatus"] }
+      ] }
+    },
+    {
+      "required": ["httpStatus", "pushoverRequestId", "quota", "receiptSha256"],
+      "properties": { "state": { "const": "PUSH_QUEUED" } },
+      "not": { "anyOf": [{ "required": ["reason"] }, { "required": ["responseStatus"] }] }
+    },
+    {
+      "required": ["reason", "receiptSha256"],
+      "properties": { "state": { "const": "NOTIFICATION_DELIVERY_UNKNOWN" } },
+      "not": { "anyOf": [{ "required": ["pushoverRequestId"] }, { "required": ["responseStatus"] }] }
+    },
+    {
+      "required": ["httpStatus", "quota", "responseStatus", "receiptSha256"],
+      "properties": { "state": { "enum": ["PUSH_REJECTED_RATE_LIMIT", "PUSH_REJECTED"] } },
+      "not": { "anyOf": [{ "required": ["reason"] }, { "required": ["pushoverRequestId"] }] }
+    }
+  ]
+}

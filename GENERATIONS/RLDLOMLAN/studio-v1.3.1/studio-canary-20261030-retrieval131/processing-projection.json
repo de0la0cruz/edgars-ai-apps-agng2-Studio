@@ -1,0 +1,1394 @@
+{
+  "adjacency": "NO_NATIVE_ADJACENCY_CLAIM",
+  "mapping": [
+    {
+      "derivative_end_byte": 51,
+      "derivative_start_byte": 0,
+      "extraction_sha256": "f5915fa1db81287be7733b2db53a8d71ed7cb9211bf74bea11509d9253fb932f",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":1,\"line_start\":1,\"segment\":1}",
+      "original_sha256": "41fa83423f2c6ff76ea3c786b0fd6eea01f6061ce74c28ffd71d4c1145220683",
+      "processing_end_byte": 51,
+      "processing_file": {
+        "bytes": 1882,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/006acef25bbb968c652704a391bbfbf2f075ae07fb9b3e51dd6b967decdef12c.txt",
+        "sha256": "e87e4903e8c08fff23a3f4ca9610d90b45b92bda6ccf798fb94e4d0c8976a3de"
+      },
+      "processing_start_byte": 0,
+      "source_id": "006acef25bbb968c652704a391bbfbf2f075ae07fb9b3e51dd6b967decdef12c",
+      "span_id": "S3051f84e7f80ef5c760ead85",
+      "text_sha256": "eb170042ca3801c514553631f33dee127d2dec3e889ce60a74e1d5782f0fb4fd"
+    },
+    {
+      "derivative_end_byte": 189,
+      "derivative_start_byte": 52,
+      "extraction_sha256": "f5915fa1db81287be7733b2db53a8d71ed7cb9211bf74bea11509d9253fb932f",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":3,\"line_start\":3,\"segment\":1}",
+      "original_sha256": "41fa83423f2c6ff76ea3c786b0fd6eea01f6061ce74c28ffd71d4c1145220683",
+      "processing_end_byte": 190,
+      "processing_file": {
+        "bytes": 1882,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/006acef25bbb968c652704a391bbfbf2f075ae07fb9b3e51dd6b967decdef12c.txt",
+        "sha256": "e87e4903e8c08fff23a3f4ca9610d90b45b92bda6ccf798fb94e4d0c8976a3de"
+      },
+      "processing_start_byte": 53,
+      "source_id": "006acef25bbb968c652704a391bbfbf2f075ae07fb9b3e51dd6b967decdef12c",
+      "span_id": "Sacc9226241b1c28e3a446e4b",
+      "text_sha256": "eb170042ca3801c514553631f33dee127d2dec3e889ce60a74e1d5782f0fb4fd"
+    },
+    {
+      "derivative_end_byte": 993,
+      "derivative_start_byte": 190,
+      "extraction_sha256": "f5915fa1db81287be7733b2db53a8d71ed7cb9211bf74bea11509d9253fb932f",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":5,\"line_start\":5,\"segment\":1}",
+      "original_sha256": "41fa83423f2c6ff76ea3c786b0fd6eea01f6061ce74c28ffd71d4c1145220683",
+      "processing_end_byte": 995,
+      "processing_file": {
+        "bytes": 1882,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/006acef25bbb968c652704a391bbfbf2f075ae07fb9b3e51dd6b967decdef12c.txt",
+        "sha256": "e87e4903e8c08fff23a3f4ca9610d90b45b92bda6ccf798fb94e4d0c8976a3de"
+      },
+      "processing_start_byte": 192,
+      "source_id": "006acef25bbb968c652704a391bbfbf2f075ae07fb9b3e51dd6b967decdef12c",
+      "span_id": "S6af8306cf1ddb57c04e2dae6",
+      "text_sha256": "eb170042ca3801c514553631f33dee127d2dec3e889ce60a74e1d5782f0fb4fd"
+    },
+    {
+      "derivative_end_byte": 1381,
+      "derivative_start_byte": 994,
+      "extraction_sha256": "f5915fa1db81287be7733b2db53a8d71ed7cb9211bf74bea11509d9253fb932f",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":7,\"line_start\":7,\"segment\":1}",
+      "original_sha256": "41fa83423f2c6ff76ea3c786b0fd6eea01f6061ce74c28ffd71d4c1145220683",
+      "processing_end_byte": 1384,
+      "processing_file": {
+        "bytes": 1882,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/006acef25bbb968c652704a391bbfbf2f075ae07fb9b3e51dd6b967decdef12c.txt",
+        "sha256": "e87e4903e8c08fff23a3f4ca9610d90b45b92bda6ccf798fb94e4d0c8976a3de"
+      },
+      "processing_start_byte": 997,
+      "source_id": "006acef25bbb968c652704a391bbfbf2f075ae07fb9b3e51dd6b967decdef12c",
+      "span_id": "Sa7323510522383984089dfc0",
+      "text_sha256": "eb170042ca3801c514553631f33dee127d2dec3e889ce60a74e1d5782f0fb4fd"
+    },
+    {
+      "derivative_end_byte": 1631,
+      "derivative_start_byte": 1382,
+      "extraction_sha256": "f5915fa1db81287be7733b2db53a8d71ed7cb9211bf74bea11509d9253fb932f",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":9,\"line_start\":9,\"segment\":1}",
+      "original_sha256": "41fa83423f2c6ff76ea3c786b0fd6eea01f6061ce74c28ffd71d4c1145220683",
+      "processing_end_byte": 1635,
+      "processing_file": {
+        "bytes": 1882,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/006acef25bbb968c652704a391bbfbf2f075ae07fb9b3e51dd6b967decdef12c.txt",
+        "sha256": "e87e4903e8c08fff23a3f4ca9610d90b45b92bda6ccf798fb94e4d0c8976a3de"
+      },
+      "processing_start_byte": 1386,
+      "source_id": "006acef25bbb968c652704a391bbfbf2f075ae07fb9b3e51dd6b967decdef12c",
+      "span_id": "S678d39bb1e0c7a9bb07c6fb5",
+      "text_sha256": "eb170042ca3801c514553631f33dee127d2dec3e889ce60a74e1d5782f0fb4fd"
+    },
+    {
+      "derivative_end_byte": 1877,
+      "derivative_start_byte": 1632,
+      "extraction_sha256": "f5915fa1db81287be7733b2db53a8d71ed7cb9211bf74bea11509d9253fb932f",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":11,\"line_start\":11,\"segment\":1}",
+      "original_sha256": "41fa83423f2c6ff76ea3c786b0fd6eea01f6061ce74c28ffd71d4c1145220683",
+      "processing_end_byte": 1882,
+      "processing_file": {
+        "bytes": 1882,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/006acef25bbb968c652704a391bbfbf2f075ae07fb9b3e51dd6b967decdef12c.txt",
+        "sha256": "e87e4903e8c08fff23a3f4ca9610d90b45b92bda6ccf798fb94e4d0c8976a3de"
+      },
+      "processing_start_byte": 1637,
+      "source_id": "006acef25bbb968c652704a391bbfbf2f075ae07fb9b3e51dd6b967decdef12c",
+      "span_id": "S08ca56bda064b6973954cbbd",
+      "text_sha256": "eb170042ca3801c514553631f33dee127d2dec3e889ce60a74e1d5782f0fb4fd"
+    },
+    {
+      "derivative_end_byte": 462,
+      "derivative_start_byte": 420,
+      "extraction_sha256": "9091254d74e453d2b443eff175f67197fd5a26b702fb20ecbfcf4c70a0d274d9",
+      "native_locator_json": "{\"kind\":\"pages_paragraph\",\"locator_basis\":\"converted_document_paragraph\",\"paragraph\":17,\"segment\":1}",
+      "original_sha256": "0057ea99b74dc07b8e303ea713882dd6cf4a728363983a90de205a4c6745b00a",
+      "processing_end_byte": 42,
+      "processing_file": {
+        "bytes": 2339,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3"
+      },
+      "processing_start_byte": 0,
+      "source_id": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d",
+      "span_id": "Se3f047c68179f6b4ae099264",
+      "text_sha256": "28ab7097a596ab7f2c737b779a8dc85b7b2f201593fd9b98d381ebe0ed58d197"
+    },
+    {
+      "derivative_end_byte": 567,
+      "derivative_start_byte": 463,
+      "extraction_sha256": "9091254d74e453d2b443eff175f67197fd5a26b702fb20ecbfcf4c70a0d274d9",
+      "native_locator_json": "{\"kind\":\"pages_paragraph\",\"locator_basis\":\"converted_document_paragraph\",\"paragraph\":18,\"segment\":1}",
+      "original_sha256": "0057ea99b74dc07b8e303ea713882dd6cf4a728363983a90de205a4c6745b00a",
+      "processing_end_byte": 148,
+      "processing_file": {
+        "bytes": 2339,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3"
+      },
+      "processing_start_byte": 44,
+      "source_id": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d",
+      "span_id": "S4ebc648b329015dc1dfa95fe",
+      "text_sha256": "28ab7097a596ab7f2c737b779a8dc85b7b2f201593fd9b98d381ebe0ed58d197"
+    },
+    {
+      "derivative_end_byte": 669,
+      "derivative_start_byte": 597,
+      "extraction_sha256": "9091254d74e453d2b443eff175f67197fd5a26b702fb20ecbfcf4c70a0d274d9",
+      "native_locator_json": "{\"kind\":\"pages_paragraph\",\"locator_basis\":\"converted_document_paragraph\",\"paragraph\":20,\"segment\":1}",
+      "original_sha256": "0057ea99b74dc07b8e303ea713882dd6cf4a728363983a90de205a4c6745b00a",
+      "processing_end_byte": 222,
+      "processing_file": {
+        "bytes": 2339,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3"
+      },
+      "processing_start_byte": 150,
+      "source_id": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d",
+      "span_id": "S3e77d3ee0c7abcacb7d13bf5",
+      "text_sha256": "28ab7097a596ab7f2c737b779a8dc85b7b2f201593fd9b98d381ebe0ed58d197"
+    },
+    {
+      "derivative_end_byte": 1699,
+      "derivative_start_byte": 926,
+      "extraction_sha256": "9091254d74e453d2b443eff175f67197fd5a26b702fb20ecbfcf4c70a0d274d9",
+      "native_locator_json": "{\"kind\":\"pages_paragraph\",\"locator_basis\":\"converted_document_paragraph\",\"paragraph\":29,\"segment\":1}",
+      "original_sha256": "0057ea99b74dc07b8e303ea713882dd6cf4a728363983a90de205a4c6745b00a",
+      "processing_end_byte": 997,
+      "processing_file": {
+        "bytes": 2339,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3"
+      },
+      "processing_start_byte": 224,
+      "source_id": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d",
+      "span_id": "S88d67011862216ae82ea6736",
+      "text_sha256": "28ab7097a596ab7f2c737b779a8dc85b7b2f201593fd9b98d381ebe0ed58d197"
+    },
+    {
+      "derivative_end_byte": 1798,
+      "derivative_start_byte": 1773,
+      "extraction_sha256": "9091254d74e453d2b443eff175f67197fd5a26b702fb20ecbfcf4c70a0d274d9",
+      "native_locator_json": "{\"kind\":\"pages_paragraph\",\"locator_basis\":\"converted_document_paragraph\",\"paragraph\":33,\"segment\":1}",
+      "original_sha256": "0057ea99b74dc07b8e303ea713882dd6cf4a728363983a90de205a4c6745b00a",
+      "processing_end_byte": 1024,
+      "processing_file": {
+        "bytes": 2339,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3"
+      },
+      "processing_start_byte": 999,
+      "source_id": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d",
+      "span_id": "S50af52c7c97bd54ee58206bf",
+      "text_sha256": "28ab7097a596ab7f2c737b779a8dc85b7b2f201593fd9b98d381ebe0ed58d197"
+    },
+    {
+      "derivative_end_byte": 2222,
+      "derivative_start_byte": 2166,
+      "extraction_sha256": "9091254d74e453d2b443eff175f67197fd5a26b702fb20ecbfcf4c70a0d274d9",
+      "native_locator_json": "{\"kind\":\"pages_paragraph\",\"locator_basis\":\"converted_document_paragraph\",\"paragraph\":49,\"segment\":1}",
+      "original_sha256": "0057ea99b74dc07b8e303ea713882dd6cf4a728363983a90de205a4c6745b00a",
+      "processing_end_byte": 1082,
+      "processing_file": {
+        "bytes": 2339,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3"
+      },
+      "processing_start_byte": 1026,
+      "source_id": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d",
+      "span_id": "S250fd0d315a15a71c9646ec1",
+      "text_sha256": "28ab7097a596ab7f2c737b779a8dc85b7b2f201593fd9b98d381ebe0ed58d197"
+    },
+    {
+      "derivative_end_byte": 2511,
+      "derivative_start_byte": 2475,
+      "extraction_sha256": "9091254d74e453d2b443eff175f67197fd5a26b702fb20ecbfcf4c70a0d274d9",
+      "native_locator_json": "{\"kind\":\"pages_paragraph\",\"locator_basis\":\"converted_document_paragraph\",\"paragraph\":59,\"segment\":1}",
+      "original_sha256": "0057ea99b74dc07b8e303ea713882dd6cf4a728363983a90de205a4c6745b00a",
+      "processing_end_byte": 1120,
+      "processing_file": {
+        "bytes": 2339,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3"
+      },
+      "processing_start_byte": 1084,
+      "source_id": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d",
+      "span_id": "S0351ce9d083e3d0eb76aa4e1",
+      "text_sha256": "28ab7097a596ab7f2c737b779a8dc85b7b2f201593fd9b98d381ebe0ed58d197"
+    },
+    {
+      "derivative_end_byte": 2690,
+      "derivative_start_byte": 2512,
+      "extraction_sha256": "9091254d74e453d2b443eff175f67197fd5a26b702fb20ecbfcf4c70a0d274d9",
+      "native_locator_json": "{\"kind\":\"pages_paragraph\",\"locator_basis\":\"converted_document_paragraph\",\"paragraph\":61,\"segment\":1}",
+      "original_sha256": "0057ea99b74dc07b8e303ea713882dd6cf4a728363983a90de205a4c6745b00a",
+      "processing_end_byte": 1300,
+      "processing_file": {
+        "bytes": 2339,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3"
+      },
+      "processing_start_byte": 1122,
+      "source_id": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d",
+      "span_id": "S84d1e360a092832de0486e69",
+      "text_sha256": "28ab7097a596ab7f2c737b779a8dc85b7b2f201593fd9b98d381ebe0ed58d197"
+    },
+    {
+      "derivative_end_byte": 2792,
+      "derivative_start_byte": 2756,
+      "extraction_sha256": "9091254d74e453d2b443eff175f67197fd5a26b702fb20ecbfcf4c70a0d274d9",
+      "native_locator_json": "{\"kind\":\"pages_paragraph\",\"locator_basis\":\"converted_document_paragraph\",\"paragraph\":67,\"segment\":1}",
+      "original_sha256": "0057ea99b74dc07b8e303ea713882dd6cf4a728363983a90de205a4c6745b00a",
+      "processing_end_byte": 1338,
+      "processing_file": {
+        "bytes": 2339,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3"
+      },
+      "processing_start_byte": 1302,
+      "source_id": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d",
+      "span_id": "S46fa22939e5ad31d92ea385b",
+      "text_sha256": "28ab7097a596ab7f2c737b779a8dc85b7b2f201593fd9b98d381ebe0ed58d197"
+    },
+    {
+      "derivative_end_byte": 3267,
+      "derivative_start_byte": 3231,
+      "extraction_sha256": "9091254d74e453d2b443eff175f67197fd5a26b702fb20ecbfcf4c70a0d274d9",
+      "native_locator_json": "{\"kind\":\"pages_paragraph\",\"locator_basis\":\"converted_document_paragraph\",\"paragraph\":83,\"segment\":1}",
+      "original_sha256": "0057ea99b74dc07b8e303ea713882dd6cf4a728363983a90de205a4c6745b00a",
+      "processing_end_byte": 1376,
+      "processing_file": {
+        "bytes": 2339,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3"
+      },
+      "processing_start_byte": 1340,
+      "source_id": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d",
+      "span_id": "S346a41b111061581f9294de7",
+      "text_sha256": "28ab7097a596ab7f2c737b779a8dc85b7b2f201593fd9b98d381ebe0ed58d197"
+    },
+    {
+      "derivative_end_byte": 3333,
+      "derivative_start_byte": 3268,
+      "extraction_sha256": "9091254d74e453d2b443eff175f67197fd5a26b702fb20ecbfcf4c70a0d274d9",
+      "native_locator_json": "{\"kind\":\"pages_paragraph\",\"locator_basis\":\"converted_document_paragraph\",\"paragraph\":85,\"segment\":1}",
+      "original_sha256": "0057ea99b74dc07b8e303ea713882dd6cf4a728363983a90de205a4c6745b00a",
+      "processing_end_byte": 1443,
+      "processing_file": {
+        "bytes": 2339,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3"
+      },
+      "processing_start_byte": 1378,
+      "source_id": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d",
+      "span_id": "Sfd1eb833e5812a271e747820",
+      "text_sha256": "28ab7097a596ab7f2c737b779a8dc85b7b2f201593fd9b98d381ebe0ed58d197"
+    },
+    {
+      "derivative_end_byte": 3438,
+      "derivative_start_byte": 3402,
+      "extraction_sha256": "9091254d74e453d2b443eff175f67197fd5a26b702fb20ecbfcf4c70a0d274d9",
+      "native_locator_json": "{\"kind\":\"pages_paragraph\",\"locator_basis\":\"converted_document_paragraph\",\"paragraph\":91,\"segment\":1}",
+      "original_sha256": "0057ea99b74dc07b8e303ea713882dd6cf4a728363983a90de205a4c6745b00a",
+      "processing_end_byte": 1481,
+      "processing_file": {
+        "bytes": 2339,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3"
+      },
+      "processing_start_byte": 1445,
+      "source_id": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d",
+      "span_id": "S5655ea8a062168201bf7b8c0",
+      "text_sha256": "28ab7097a596ab7f2c737b779a8dc85b7b2f201593fd9b98d381ebe0ed58d197"
+    },
+    {
+      "derivative_end_byte": 3655,
+      "derivative_start_byte": 3604,
+      "extraction_sha256": "9091254d74e453d2b443eff175f67197fd5a26b702fb20ecbfcf4c70a0d274d9",
+      "native_locator_json": "{\"kind\":\"pages_paragraph\",\"locator_basis\":\"converted_document_paragraph\",\"paragraph\":97,\"segment\":1}",
+      "original_sha256": "0057ea99b74dc07b8e303ea713882dd6cf4a728363983a90de205a4c6745b00a",
+      "processing_end_byte": 1534,
+      "processing_file": {
+        "bytes": 2339,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3"
+      },
+      "processing_start_byte": 1483,
+      "source_id": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d",
+      "span_id": "Scf60349ecfab38a92f16b681",
+      "text_sha256": "28ab7097a596ab7f2c737b779a8dc85b7b2f201593fd9b98d381ebe0ed58d197"
+    },
+    {
+      "derivative_end_byte": 3800,
+      "derivative_start_byte": 3656,
+      "extraction_sha256": "9091254d74e453d2b443eff175f67197fd5a26b702fb20ecbfcf4c70a0d274d9",
+      "native_locator_json": "{\"kind\":\"pages_paragraph\",\"locator_basis\":\"converted_document_paragraph\",\"paragraph\":99,\"segment\":1}",
+      "original_sha256": "0057ea99b74dc07b8e303ea713882dd6cf4a728363983a90de205a4c6745b00a",
+      "processing_end_byte": 1680,
+      "processing_file": {
+        "bytes": 2339,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3"
+      },
+      "processing_start_byte": 1536,
+      "source_id": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d",
+      "span_id": "S034369494abbadffdd38aaf9",
+      "text_sha256": "28ab7097a596ab7f2c737b779a8dc85b7b2f201593fd9b98d381ebe0ed58d197"
+    },
+    {
+      "derivative_end_byte": 3993,
+      "derivative_start_byte": 3887,
+      "extraction_sha256": "9091254d74e453d2b443eff175f67197fd5a26b702fb20ecbfcf4c70a0d274d9",
+      "native_locator_json": "{\"kind\":\"pages_paragraph\",\"locator_basis\":\"converted_document_paragraph\",\"paragraph\":107,\"segment\":1}",
+      "original_sha256": "0057ea99b74dc07b8e303ea713882dd6cf4a728363983a90de205a4c6745b00a",
+      "processing_end_byte": 1788,
+      "processing_file": {
+        "bytes": 2339,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3"
+      },
+      "processing_start_byte": 1682,
+      "source_id": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d",
+      "span_id": "Sa5d8bf47f7b3a494d64c7ec7",
+      "text_sha256": "28ab7097a596ab7f2c737b779a8dc85b7b2f201593fd9b98d381ebe0ed58d197"
+    },
+    {
+      "derivative_end_byte": 4103,
+      "derivative_start_byte": 4067,
+      "extraction_sha256": "9091254d74e453d2b443eff175f67197fd5a26b702fb20ecbfcf4c70a0d274d9",
+      "native_locator_json": "{\"kind\":\"pages_paragraph\",\"locator_basis\":\"converted_document_paragraph\",\"paragraph\":113,\"segment\":1}",
+      "original_sha256": "0057ea99b74dc07b8e303ea713882dd6cf4a728363983a90de205a4c6745b00a",
+      "processing_end_byte": 1826,
+      "processing_file": {
+        "bytes": 2339,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3"
+      },
+      "processing_start_byte": 1790,
+      "source_id": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d",
+      "span_id": "S6890e7141b4a92e6decd6dc9",
+      "text_sha256": "28ab7097a596ab7f2c737b779a8dc85b7b2f201593fd9b98d381ebe0ed58d197"
+    },
+    {
+      "derivative_end_byte": 4190,
+      "derivative_start_byte": 4104,
+      "extraction_sha256": "9091254d74e453d2b443eff175f67197fd5a26b702fb20ecbfcf4c70a0d274d9",
+      "native_locator_json": "{\"kind\":\"pages_paragraph\",\"locator_basis\":\"converted_document_paragraph\",\"paragraph\":115,\"segment\":1}",
+      "original_sha256": "0057ea99b74dc07b8e303ea713882dd6cf4a728363983a90de205a4c6745b00a",
+      "processing_end_byte": 1914,
+      "processing_file": {
+        "bytes": 2339,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3"
+      },
+      "processing_start_byte": 1828,
+      "source_id": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d",
+      "span_id": "Sbaec1869ef8bb92d5e1496ab",
+      "text_sha256": "28ab7097a596ab7f2c737b779a8dc85b7b2f201593fd9b98d381ebe0ed58d197"
+    },
+    {
+      "derivative_end_byte": 4446,
+      "derivative_start_byte": 4410,
+      "extraction_sha256": "9091254d74e453d2b443eff175f67197fd5a26b702fb20ecbfcf4c70a0d274d9",
+      "native_locator_json": "{\"kind\":\"pages_paragraph\",\"locator_basis\":\"converted_document_paragraph\",\"paragraph\":129,\"segment\":1}",
+      "original_sha256": "0057ea99b74dc07b8e303ea713882dd6cf4a728363983a90de205a4c6745b00a",
+      "processing_end_byte": 1952,
+      "processing_file": {
+        "bytes": 2339,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3"
+      },
+      "processing_start_byte": 1916,
+      "source_id": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d",
+      "span_id": "Sedcafdb3536f8369a1ab3458",
+      "text_sha256": "28ab7097a596ab7f2c737b779a8dc85b7b2f201593fd9b98d381ebe0ed58d197"
+    },
+    {
+      "derivative_end_byte": 5717,
+      "derivative_start_byte": 5572,
+      "extraction_sha256": "9091254d74e453d2b443eff175f67197fd5a26b702fb20ecbfcf4c70a0d274d9",
+      "native_locator_json": "{\"kind\":\"pages_paragraph\",\"locator_basis\":\"converted_document_paragraph\",\"paragraph\":169,\"segment\":1}",
+      "original_sha256": "0057ea99b74dc07b8e303ea713882dd6cf4a728363983a90de205a4c6745b00a",
+      "processing_end_byte": 2099,
+      "processing_file": {
+        "bytes": 2339,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3"
+      },
+      "processing_start_byte": 1954,
+      "source_id": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d",
+      "span_id": "S0cbd6b1ec47af92f51e50e46",
+      "text_sha256": "28ab7097a596ab7f2c737b779a8dc85b7b2f201593fd9b98d381ebe0ed58d197"
+    },
+    {
+      "derivative_end_byte": 6213,
+      "derivative_start_byte": 6092,
+      "extraction_sha256": "9091254d74e453d2b443eff175f67197fd5a26b702fb20ecbfcf4c70a0d274d9",
+      "native_locator_json": "{\"kind\":\"pages_paragraph\",\"locator_basis\":\"converted_document_paragraph\",\"paragraph\":185,\"segment\":1}",
+      "original_sha256": "0057ea99b74dc07b8e303ea713882dd6cf4a728363983a90de205a4c6745b00a",
+      "processing_end_byte": 2222,
+      "processing_file": {
+        "bytes": 2339,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3"
+      },
+      "processing_start_byte": 2101,
+      "source_id": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d",
+      "span_id": "Sedeb1597038064ccb0c28904",
+      "text_sha256": "28ab7097a596ab7f2c737b779a8dc85b7b2f201593fd9b98d381ebe0ed58d197"
+    },
+    {
+      "derivative_end_byte": 6466,
+      "derivative_start_byte": 6351,
+      "extraction_sha256": "9091254d74e453d2b443eff175f67197fd5a26b702fb20ecbfcf4c70a0d274d9",
+      "native_locator_json": "{\"kind\":\"pages_paragraph\",\"locator_basis\":\"converted_document_paragraph\",\"paragraph\":193,\"segment\":1}",
+      "original_sha256": "0057ea99b74dc07b8e303ea713882dd6cf4a728363983a90de205a4c6745b00a",
+      "processing_end_byte": 2339,
+      "processing_file": {
+        "bytes": 2339,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3"
+      },
+      "processing_start_byte": 2224,
+      "source_id": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d",
+      "span_id": "S2e1c0a6a9e07cc1e367ff56c",
+      "text_sha256": "28ab7097a596ab7f2c737b779a8dc85b7b2f201593fd9b98d381ebe0ed58d197"
+    },
+    {
+      "derivative_end_byte": 768,
+      "derivative_start_byte": 46,
+      "extraction_sha256": "bfbeb1b071e3e226e68d0b2e5336ac11a214dbef8da74cf0bc992f48cd42feed",
+      "native_locator_json": "{\"element\":2,\"kind\":\"svg_element\",\"segment\":1}",
+      "original_sha256": "1f043c994cfa4da51370a578421640cbe1e0cb8db2ce0ca8e691673e91b085bf",
+      "processing_end_byte": 722,
+      "processing_file": {
+        "bytes": 1313,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b.txt",
+        "sha256": "747feff17a50bd2c2b20ddedb0229876c6994c387c646fedc6f08a064b8ae9f6"
+      },
+      "processing_start_byte": 0,
+      "source_id": "c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b",
+      "span_id": "Sc93c1b84ceabbb6b617abda6",
+      "text_sha256": "4f31778a7cb028d3e6a5fd9669478edd10e4b5954cdef0ccd8a75231c4d86ab6"
+    },
+    {
+      "derivative_end_byte": 894,
+      "derivative_start_byte": 815,
+      "extraction_sha256": "bfbeb1b071e3e226e68d0b2e5336ac11a214dbef8da74cf0bc992f48cd42feed",
+      "native_locator_json": "{\"element\":4,\"kind\":\"svg_element\",\"segment\":1}",
+      "original_sha256": "1f043c994cfa4da51370a578421640cbe1e0cb8db2ce0ca8e691673e91b085bf",
+      "processing_end_byte": 803,
+      "processing_file": {
+        "bytes": 1313,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b.txt",
+        "sha256": "747feff17a50bd2c2b20ddedb0229876c6994c387c646fedc6f08a064b8ae9f6"
+      },
+      "processing_start_byte": 724,
+      "source_id": "c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b",
+      "span_id": "Se75e32bb5e54ef2e7fd7f94d",
+      "text_sha256": "4f31778a7cb028d3e6a5fd9669478edd10e4b5954cdef0ccd8a75231c4d86ab6"
+    },
+    {
+      "derivative_end_byte": 1350,
+      "derivative_start_byte": 1298,
+      "extraction_sha256": "bfbeb1b071e3e226e68d0b2e5336ac11a214dbef8da74cf0bc992f48cd42feed",
+      "native_locator_json": "{\"element\":27,\"kind\":\"svg_element\",\"segment\":1}",
+      "original_sha256": "1f043c994cfa4da51370a578421640cbe1e0cb8db2ce0ca8e691673e91b085bf",
+      "processing_end_byte": 857,
+      "processing_file": {
+        "bytes": 1313,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b.txt",
+        "sha256": "747feff17a50bd2c2b20ddedb0229876c6994c387c646fedc6f08a064b8ae9f6"
+      },
+      "processing_start_byte": 805,
+      "source_id": "c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b",
+      "span_id": "Se629d156e147c60f9dafb3ca",
+      "text_sha256": "4f31778a7cb028d3e6a5fd9669478edd10e4b5954cdef0ccd8a75231c4d86ab6"
+    },
+    {
+      "derivative_end_byte": 1531,
+      "derivative_start_byte": 1497,
+      "extraction_sha256": "bfbeb1b071e3e226e68d0b2e5336ac11a214dbef8da74cf0bc992f48cd42feed",
+      "native_locator_json": "{\"element\":32,\"kind\":\"svg_element\",\"segment\":1}",
+      "original_sha256": "1f043c994cfa4da51370a578421640cbe1e0cb8db2ce0ca8e691673e91b085bf",
+      "processing_end_byte": 893,
+      "processing_file": {
+        "bytes": 1313,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b.txt",
+        "sha256": "747feff17a50bd2c2b20ddedb0229876c6994c387c646fedc6f08a064b8ae9f6"
+      },
+      "processing_start_byte": 859,
+      "source_id": "c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b",
+      "span_id": "Sbfdf2aa167e0529f81de76e0",
+      "text_sha256": "4f31778a7cb028d3e6a5fd9669478edd10e4b5954cdef0ccd8a75231c4d86ab6"
+    },
+    {
+      "derivative_end_byte": 2006,
+      "derivative_start_byte": 1965,
+      "extraction_sha256": "bfbeb1b071e3e226e68d0b2e5336ac11a214dbef8da74cf0bc992f48cd42feed",
+      "native_locator_json": "{\"element\":46,\"kind\":\"svg_element\",\"segment\":1}",
+      "original_sha256": "1f043c994cfa4da51370a578421640cbe1e0cb8db2ce0ca8e691673e91b085bf",
+      "processing_end_byte": 936,
+      "processing_file": {
+        "bytes": 1313,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b.txt",
+        "sha256": "747feff17a50bd2c2b20ddedb0229876c6994c387c646fedc6f08a064b8ae9f6"
+      },
+      "processing_start_byte": 895,
+      "source_id": "c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b",
+      "span_id": "S96e7d5908fbf44f48e202e1c",
+      "text_sha256": "4f31778a7cb028d3e6a5fd9669478edd10e4b5954cdef0ccd8a75231c4d86ab6"
+    },
+    {
+      "derivative_end_byte": 2287,
+      "derivative_start_byte": 2232,
+      "extraction_sha256": "bfbeb1b071e3e226e68d0b2e5336ac11a214dbef8da74cf0bc992f48cd42feed",
+      "native_locator_json": "{\"element\":53,\"kind\":\"svg_element\",\"segment\":1}",
+      "original_sha256": "1f043c994cfa4da51370a578421640cbe1e0cb8db2ce0ca8e691673e91b085bf",
+      "processing_end_byte": 993,
+      "processing_file": {
+        "bytes": 1313,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b.txt",
+        "sha256": "747feff17a50bd2c2b20ddedb0229876c6994c387c646fedc6f08a064b8ae9f6"
+      },
+      "processing_start_byte": 938,
+      "source_id": "c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b",
+      "span_id": "Sd1f7983a4e93b8badfe516ae",
+      "text_sha256": "4f31778a7cb028d3e6a5fd9669478edd10e4b5954cdef0ccd8a75231c4d86ab6"
+    },
+    {
+      "derivative_end_byte": 2534,
+      "derivative_start_byte": 2508,
+      "extraction_sha256": "bfbeb1b071e3e226e68d0b2e5336ac11a214dbef8da74cf0bc992f48cd42feed",
+      "native_locator_json": "{\"element\":61,\"kind\":\"svg_element\",\"segment\":1}",
+      "original_sha256": "1f043c994cfa4da51370a578421640cbe1e0cb8db2ce0ca8e691673e91b085bf",
+      "processing_end_byte": 1021,
+      "processing_file": {
+        "bytes": 1313,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b.txt",
+        "sha256": "747feff17a50bd2c2b20ddedb0229876c6994c387c646fedc6f08a064b8ae9f6"
+      },
+      "processing_start_byte": 995,
+      "source_id": "c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b",
+      "span_id": "Sa57fd5cec8ca34d22e96b87c",
+      "text_sha256": "4f31778a7cb028d3e6a5fd9669478edd10e4b5954cdef0ccd8a75231c4d86ab6"
+    },
+    {
+      "derivative_end_byte": 2628,
+      "derivative_start_byte": 2603,
+      "extraction_sha256": "bfbeb1b071e3e226e68d0b2e5336ac11a214dbef8da74cf0bc992f48cd42feed",
+      "native_locator_json": "{\"element\":65,\"kind\":\"svg_element\",\"segment\":1}",
+      "original_sha256": "1f043c994cfa4da51370a578421640cbe1e0cb8db2ce0ca8e691673e91b085bf",
+      "processing_end_byte": 1048,
+      "processing_file": {
+        "bytes": 1313,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b.txt",
+        "sha256": "747feff17a50bd2c2b20ddedb0229876c6994c387c646fedc6f08a064b8ae9f6"
+      },
+      "processing_start_byte": 1023,
+      "source_id": "c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b",
+      "span_id": "Sc1cbe379674865965aafc90a",
+      "text_sha256": "4f31778a7cb028d3e6a5fd9669478edd10e4b5954cdef0ccd8a75231c4d86ab6"
+    },
+    {
+      "derivative_end_byte": 2733,
+      "derivative_start_byte": 2708,
+      "extraction_sha256": "bfbeb1b071e3e226e68d0b2e5336ac11a214dbef8da74cf0bc992f48cd42feed",
+      "native_locator_json": "{\"element\":70,\"kind\":\"svg_element\",\"segment\":1}",
+      "original_sha256": "1f043c994cfa4da51370a578421640cbe1e0cb8db2ce0ca8e691673e91b085bf",
+      "processing_end_byte": 1075,
+      "processing_file": {
+        "bytes": 1313,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b.txt",
+        "sha256": "747feff17a50bd2c2b20ddedb0229876c6994c387c646fedc6f08a064b8ae9f6"
+      },
+      "processing_start_byte": 1050,
+      "source_id": "c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b",
+      "span_id": "Sbee918a62265cf72641bb393",
+      "text_sha256": "4f31778a7cb028d3e6a5fd9669478edd10e4b5954cdef0ccd8a75231c4d86ab6"
+    },
+    {
+      "derivative_end_byte": 3349,
+      "derivative_start_byte": 3235,
+      "extraction_sha256": "bfbeb1b071e3e226e68d0b2e5336ac11a214dbef8da74cf0bc992f48cd42feed",
+      "native_locator_json": "{\"element\":81,\"kind\":\"svg_element\",\"segment\":1}",
+      "original_sha256": "1f043c994cfa4da51370a578421640cbe1e0cb8db2ce0ca8e691673e91b085bf",
+      "processing_end_byte": 1191,
+      "processing_file": {
+        "bytes": 1313,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b.txt",
+        "sha256": "747feff17a50bd2c2b20ddedb0229876c6994c387c646fedc6f08a064b8ae9f6"
+      },
+      "processing_start_byte": 1077,
+      "source_id": "c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b",
+      "span_id": "S047b4903c0e5ed26b77486b4",
+      "text_sha256": "4f31778a7cb028d3e6a5fd9669478edd10e4b5954cdef0ccd8a75231c4d86ab6"
+    },
+    {
+      "derivative_end_byte": 3470,
+      "derivative_start_byte": 3350,
+      "extraction_sha256": "bfbeb1b071e3e226e68d0b2e5336ac11a214dbef8da74cf0bc992f48cd42feed",
+      "native_locator_json": "{\"element\":82,\"kind\":\"svg_element\",\"segment\":1}",
+      "original_sha256": "1f043c994cfa4da51370a578421640cbe1e0cb8db2ce0ca8e691673e91b085bf",
+      "processing_end_byte": 1313,
+      "processing_file": {
+        "bytes": 1313,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b.txt",
+        "sha256": "747feff17a50bd2c2b20ddedb0229876c6994c387c646fedc6f08a064b8ae9f6"
+      },
+      "processing_start_byte": 1193,
+      "source_id": "c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b",
+      "span_id": "S3c6bc27a9b6f073f4e5fd87e",
+      "text_sha256": "4f31778a7cb028d3e6a5fd9669478edd10e4b5954cdef0ccd8a75231c4d86ab6"
+    },
+    {
+      "derivative_end_byte": 123,
+      "derivative_start_byte": 46,
+      "extraction_sha256": "9f3a771275b0f3b3fe8643e823601e2ce61ee309cfe0811047901f7c17add7ec",
+      "native_locator_json": "{\"bbox\":[64,107,951,24],\"bbox_units\":\"pixels\",\"confidence_mean\":90.014,\"image\":1,\"image_size\":[2000,2300],\"kind\":\"image_ocr\",\"language\":\"eng\",\"ocr_line\":2,\"segment\":1}",
+      "original_sha256": "6278a3cd5470c4185bdd27821b9b550f0649d9f41478e56eb6c71ac44d1f2cc8",
+      "processing_end_byte": 77,
+      "processing_file": {
+        "bytes": 658,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4.txt",
+        "sha256": "be1c547089a7008eac29a08b2732474d5df6bb2e5729799ebabdc9a9afd3a61c"
+      },
+      "processing_start_byte": 0,
+      "source_id": "dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4",
+      "span_id": "S05b4be9100d7ef5e1c0d4cdf",
+      "text_sha256": "88315575fc71860b558ec87713e788607e500df1a1a29b8ef2c629b29713eb7a"
+    },
+    {
+      "derivative_end_byte": 554,
+      "derivative_start_byte": 502,
+      "extraction_sha256": "9f3a771275b0f3b3fe8643e823601e2ce61ee309cfe0811047901f7c17add7ec",
+      "native_locator_json": "{\"bbox\":[133,1100,561,21],\"bbox_units\":\"pixels\",\"confidence_mean\":96.389,\"image\":1,\"image_size\":[2000,2300],\"kind\":\"image_ocr\",\"language\":\"eng\",\"ocr_line\":19,\"segment\":1}",
+      "original_sha256": "6278a3cd5470c4185bdd27821b9b550f0649d9f41478e56eb6c71ac44d1f2cc8",
+      "processing_end_byte": 131,
+      "processing_file": {
+        "bytes": 658,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4.txt",
+        "sha256": "be1c547089a7008eac29a08b2732474d5df6bb2e5729799ebabdc9a9afd3a61c"
+      },
+      "processing_start_byte": 79,
+      "source_id": "dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4",
+      "span_id": "S65286e20965ea9b9f26c6500",
+      "text_sha256": "88315575fc71860b558ec87713e788607e500df1a1a29b8ef2c629b29713eb7a"
+    },
+    {
+      "derivative_end_byte": 799,
+      "derivative_start_byte": 765,
+      "extraction_sha256": "9f3a771275b0f3b3fe8643e823601e2ce61ee309cfe0811047901f7c17add7ec",
+      "native_locator_json": "{\"bbox\":[1066,414,458,23],\"bbox_units\":\"pixels\",\"confidence_mean\":96.357,\"image\":1,\"image_size\":[2000,2300],\"kind\":\"image_ocr\",\"language\":\"eng\",\"ocr_line\":29,\"segment\":1}",
+      "original_sha256": "6278a3cd5470c4185bdd27821b9b550f0649d9f41478e56eb6c71ac44d1f2cc8",
+      "processing_end_byte": 167,
+      "processing_file": {
+        "bytes": 658,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4.txt",
+        "sha256": "be1c547089a7008eac29a08b2732474d5df6bb2e5729799ebabdc9a9afd3a61c"
+      },
+      "processing_start_byte": 133,
+      "source_id": "dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4",
+      "span_id": "Sfac17029daa4a160d48e8782",
+      "text_sha256": "88315575fc71860b558ec87713e788607e500df1a1a29b8ef2c629b29713eb7a"
+    },
+    {
+      "derivative_end_byte": 1271,
+      "derivative_start_byte": 1230,
+      "extraction_sha256": "9f3a771275b0f3b3fe8643e823601e2ce61ee309cfe0811047901f7c17add7ec",
+      "native_locator_json": "{\"bbox\":[1074,1205,437,22],\"bbox_units\":\"pixels\",\"confidence_mean\":96.269,\"image\":1,\"image_size\":[2000,2300],\"kind\":\"image_ocr\",\"language\":\"eng\",\"ocr_line\":43,\"segment\":1}",
+      "original_sha256": "6278a3cd5470c4185bdd27821b9b550f0649d9f41478e56eb6c71ac44d1f2cc8",
+      "processing_end_byte": 210,
+      "processing_file": {
+        "bytes": 658,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4.txt",
+        "sha256": "be1c547089a7008eac29a08b2732474d5df6bb2e5729799ebabdc9a9afd3a61c"
+      },
+      "processing_start_byte": 169,
+      "source_id": "dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4",
+      "span_id": "S187611dcfa36d5bf44d88757",
+      "text_sha256": "88315575fc71860b558ec87713e788607e500df1a1a29b8ef2c629b29713eb7a"
+    },
+    {
+      "derivative_end_byte": 1524,
+      "derivative_start_byte": 1469,
+      "extraction_sha256": "9f3a771275b0f3b3fe8643e823601e2ce61ee309cfe0811047901f7c17add7ec",
+      "native_locator_json": "{\"bbox\":[124,1576,612,22],\"bbox_units\":\"pixels\",\"confidence_mean\":96.309,\"image\":1,\"image_size\":[2000,2300],\"kind\":\"image_ocr\",\"language\":\"eng\",\"ocr_line\":49,\"segment\":1}",
+      "original_sha256": "6278a3cd5470c4185bdd27821b9b550f0649d9f41478e56eb6c71ac44d1f2cc8",
+      "processing_end_byte": 267,
+      "processing_file": {
+        "bytes": 658,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4.txt",
+        "sha256": "be1c547089a7008eac29a08b2732474d5df6bb2e5729799ebabdc9a9afd3a61c"
+      },
+      "processing_start_byte": 212,
+      "source_id": "dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4",
+      "span_id": "S8358b20856ffac2a6813018c",
+      "text_sha256": "88315575fc71860b558ec87713e788607e500df1a1a29b8ef2c629b29713eb7a"
+    },
+    {
+      "derivative_end_byte": 1771,
+      "derivative_start_byte": 1745,
+      "extraction_sha256": "9f3a771275b0f3b3fe8643e823601e2ce61ee309cfe0811047901f7c17add7ec",
+      "native_locator_json": "{\"bbox\":[984,1577,267,16],\"bbox_units\":\"pixels\",\"confidence_mean\":96.499,\"image\":1,\"image_size\":[2000,2300],\"kind\":\"image_ocr\",\"language\":\"eng\",\"ocr_line\":57,\"segment\":1}",
+      "original_sha256": "6278a3cd5470c4185bdd27821b9b550f0649d9f41478e56eb6c71ac44d1f2cc8",
+      "processing_end_byte": 295,
+      "processing_file": {
+        "bytes": 658,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4.txt",
+        "sha256": "be1c547089a7008eac29a08b2732474d5df6bb2e5729799ebabdc9a9afd3a61c"
+      },
+      "processing_start_byte": 269,
+      "source_id": "dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4",
+      "span_id": "Sf07b4ec0ec4b2507672b9ace",
+      "text_sha256": "88315575fc71860b558ec87713e788607e500df1a1a29b8ef2c629b29713eb7a"
+    },
+    {
+      "derivative_end_byte": 1879,
+      "derivative_start_byte": 1854,
+      "extraction_sha256": "9f3a771275b0f3b3fe8643e823601e2ce61ee309cfe0811047901f7c17add7ec",
+      "native_locator_json": "{\"bbox\":[984,1816,230,16],\"bbox_units\":\"pixels\",\"confidence_mean\":96.107,\"image\":1,\"image_size\":[2000,2300],\"kind\":\"image_ocr\",\"language\":\"eng\",\"ocr_line\":62,\"segment\":1}",
+      "original_sha256": "6278a3cd5470c4185bdd27821b9b550f0649d9f41478e56eb6c71ac44d1f2cc8",
+      "processing_end_byte": 322,
+      "processing_file": {
+        "bytes": 658,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4.txt",
+        "sha256": "be1c547089a7008eac29a08b2732474d5df6bb2e5729799ebabdc9a9afd3a61c"
+      },
+      "processing_start_byte": 297,
+      "source_id": "dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4",
+      "span_id": "S12d88cb7a13db10b402f0602",
+      "text_sha256": "88315575fc71860b558ec87713e788607e500df1a1a29b8ef2c629b29713eb7a"
+    },
+    {
+      "derivative_end_byte": 1977,
+      "derivative_start_byte": 1880,
+      "extraction_sha256": "9f3a771275b0f3b3fe8643e823601e2ce61ee309cfe0811047901f7c17add7ec",
+      "native_locator_json": "{\"bbox\":[98,1913,1070,22],\"bbox_units\":\"pixels\",\"confidence_mean\":96.685,\"image\":1,\"image_size\":[2000,2300],\"kind\":\"image_ocr\",\"language\":\"eng\",\"ocr_line\":63,\"segment\":1}",
+      "original_sha256": "6278a3cd5470c4185bdd27821b9b550f0649d9f41478e56eb6c71ac44d1f2cc8",
+      "processing_end_byte": 421,
+      "processing_file": {
+        "bytes": 658,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4.txt",
+        "sha256": "be1c547089a7008eac29a08b2732474d5df6bb2e5729799ebabdc9a9afd3a61c"
+      },
+      "processing_start_byte": 324,
+      "source_id": "dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4",
+      "span_id": "S89ea5b826b18817728958e6e",
+      "text_sha256": "88315575fc71860b558ec87713e788607e500df1a1a29b8ef2c629b29713eb7a"
+    },
+    {
+      "derivative_end_byte": 2368,
+      "derivative_start_byte": 2254,
+      "extraction_sha256": "9f3a771275b0f3b3fe8643e823601e2ce61ee309cfe0811047901f7c17add7ec",
+      "native_locator_json": "{\"bbox\":[91,2182,1203,20],\"bbox_units\":\"pixels\",\"confidence_mean\":94.895,\"image\":1,\"image_size\":[2000,2300],\"kind\":\"image_ocr\",\"language\":\"eng\",\"ocr_line\":68,\"segment\":1}",
+      "original_sha256": "6278a3cd5470c4185bdd27821b9b550f0649d9f41478e56eb6c71ac44d1f2cc8",
+      "processing_end_byte": 537,
+      "processing_file": {
+        "bytes": 658,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4.txt",
+        "sha256": "be1c547089a7008eac29a08b2732474d5df6bb2e5729799ebabdc9a9afd3a61c"
+      },
+      "processing_start_byte": 423,
+      "source_id": "dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4",
+      "span_id": "Sa9a18bfcfbd93898312e491e",
+      "text_sha256": "88315575fc71860b558ec87713e788607e500df1a1a29b8ef2c629b29713eb7a"
+    },
+    {
+      "derivative_end_byte": 2488,
+      "derivative_start_byte": 2369,
+      "extraction_sha256": "9f3a771275b0f3b3fe8643e823601e2ce61ee309cfe0811047901f7c17add7ec",
+      "native_locator_json": "{\"bbox\":[63,2255,1174,19],\"bbox_units\":\"pixels\",\"confidence_mean\":96.086,\"image\":1,\"image_size\":[2000,2300],\"kind\":\"image_ocr\",\"language\":\"eng\",\"ocr_line\":69,\"segment\":1}",
+      "original_sha256": "6278a3cd5470c4185bdd27821b9b550f0649d9f41478e56eb6c71ac44d1f2cc8",
+      "processing_end_byte": 658,
+      "processing_file": {
+        "bytes": 658,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4.txt",
+        "sha256": "be1c547089a7008eac29a08b2732474d5df6bb2e5729799ebabdc9a9afd3a61c"
+      },
+      "processing_start_byte": 539,
+      "source_id": "dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4",
+      "span_id": "S31d70c04c4ec0f63875b7ccc",
+      "text_sha256": "88315575fc71860b558ec87713e788607e500df1a1a29b8ef2c629b29713eb7a"
+    }
+  ],
+  "processing_selection": {
+    "registry": {
+      "id": "agng-comprehensive-edgar-regex-registry",
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/knowledge/regex/library/AGNG_COMPREHENSIVE_EDGAR_REGEX_REGISTRY.v2.json",
+      "sha256": "e333601177d87bb2755c4c61dd6f4582430abd6730b6bb4cbc3763cc9cde7027",
+      "version": "2.0.0"
+    },
+    "run_id": "studio-canary-20261030-retrieval131",
+    "snapshot_sha256": "d29a16faf01360ff157568ee3d1f1ace8ab6033f1498cee8c204897d699990a9",
+    "sources": [
+      {
+        "bytes": 1882,
+        "relative_path": "006acef25bbb968c652704a391bbfbf2f075ae07fb9b3e51dd6b967decdef12c.txt",
+        "sha256": "e87e4903e8c08fff23a3f4ca9610d90b45b92bda6ccf798fb94e4d0c8976a3de",
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/006acef25bbb968c652704a391bbfbf2f075ae07fb9b3e51dd6b967decdef12c.txt"
+      },
+      {
+        "bytes": 2339,
+        "relative_path": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3",
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt"
+      },
+      {
+        "bytes": 1313,
+        "relative_path": "c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b.txt",
+        "sha256": "747feff17a50bd2c2b20ddedb0229876c6994c387c646fedc6f08a064b8ae9f6",
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b.txt"
+      },
+      {
+        "bytes": 658,
+        "relative_path": "dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4.txt",
+        "sha256": "be1c547089a7008eac29a08b2732474d5df6bb2e5729799ebabdc9a9afd3a61c",
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4.txt"
+      }
+    ],
+    "spans": [
+      {
+        "end_byte": 51,
+        "line_end": 1,
+        "line_start": 1,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/006acef25bbb968c652704a391bbfbf2f075ae07fb9b3e51dd6b967decdef12c.txt",
+        "source_relative_path": "006acef25bbb968c652704a391bbfbf2f075ae07fb9b3e51dd6b967decdef12c.txt",
+        "source_sha256": "e87e4903e8c08fff23a3f4ca9610d90b45b92bda6ccf798fb94e4d0c8976a3de",
+        "span_id": "S3051f84e7f80ef5c760ead85",
+        "start_byte": 0,
+        "text": "# AGNG Tree(3) topology — description and status\n"
+      },
+      {
+        "end_byte": 190,
+        "line_end": 4,
+        "line_start": 4,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/006acef25bbb968c652704a391bbfbf2f075ae07fb9b3e51dd6b967decdef12c.txt",
+        "source_relative_path": "006acef25bbb968c652704a391bbfbf2f075ae07fb9b3e51dd6b967decdef12c.txt",
+        "source_sha256": "e87e4903e8c08fff23a3f4ca9610d90b45b92bda6ccf798fb94e4d0c8976a3de",
+        "span_id": "Sacc9226241b1c28e3a446e4b",
+        "start_byte": 53,
+        "text": "`AGNG_TREE3_TOPOLOGY.svg` and `.png` are a new, three-panel semantic diagram. They do not overwrite the supplied `AGNG_TOPOLOGY(3).svg`.\n"
+      },
+      {
+        "end_byte": 995,
+        "line_end": 7,
+        "line_start": 7,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/006acef25bbb968c652704a391bbfbf2f075ae07fb9b3e51dd6b967decdef12c.txt",
+        "source_relative_path": "006acef25bbb968c652704a391bbfbf2f075ae07fb9b3e51dd6b967decdef12c.txt",
+        "source_sha256": "e87e4903e8c08fff23a3f4ca9610d90b45b92bda6ccf798fb94e4d0c8976a3de",
+        "span_id": "S6af8306cf1ddb57c04e2dae6",
+        "start_byte": 192,
+        "text": "**Alt text:** Three panels distinguish correction, transfer, and limits. Panel A shows possibility and discernment revising one another, discernment and act/consequence revising one another, act/consequence leaving a trace, trace returning into possibility and judgment, and other-person response entering that return. Situated body, environment, capacity, and timing form a context strip. Return can distort, and release remains possible. Panel B shows scoped source support becoming an interpretive relation and then a record; a terminating bar prevents automatic inference from inscription to admission or action. Panel C separates protected nonresolution, newly generated questions, and unavailable evidence. A footer asks what relational possibilities change and which identity criterion survives.\n"
+      },
+      {
+        "end_byte": 1384,
+        "line_end": 10,
+        "line_start": 10,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/006acef25bbb968c652704a391bbfbf2f075ae07fb9b3e51dd6b967decdef12c.txt",
+        "source_relative_path": "006acef25bbb968c652704a391bbfbf2f075ae07fb9b3e51dd6b967decdef12c.txt",
+        "source_sha256": "e87e4903e8c08fff23a3f4ca9610d90b45b92bda6ccf798fb94e4d0c8976a3de",
+        "span_id": "Sa7323510522383984089dfc0",
+        "start_byte": 997,
+        "text": "**Status:** Generated semantic reconstruction. No mathematical topology, proven independence of axes, Graphify export, institutional admission, or newly executed source-recovery claim. Panel A's six paths retain the inherited SVG's eight directed relations. Panel B's explanatory arrows are new interpretations supported by A3-022–025, 027, and 030. Panel C has no equivalence arrows.\n"
+      },
+      {
+        "end_byte": 1635,
+        "line_end": 13,
+        "line_start": 13,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/006acef25bbb968c652704a391bbfbf2f075ae07fb9b3e51dd6b967decdef12c.txt",
+        "source_relative_path": "006acef25bbb968c652704a391bbfbf2f075ae07fb9b3e51dd6b967decdef12c.txt",
+        "source_sha256": "e87e4903e8c08fff23a3f4ca9610d90b45b92bda6ccf798fb94e4d0c8976a3de",
+        "span_id": "S678d39bb1e0c7a9bb07c6fb5",
+        "start_byte": 1386,
+        "text": "**Coordinates:** The new diagram names current A3 entry IDs/current A3 LF coordinates and inherited SVG XML line numbers. The original SVG's printed composite locators still refer to its named AGNG(1).txt source and have not been silently migrated.\n"
+      },
+      {
+        "end_byte": 1882,
+        "line_end": 16,
+        "line_start": 16,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/006acef25bbb968c652704a391bbfbf2f075ae07fb9b3e51dd6b967decdef12c.txt",
+        "source_relative_path": "006acef25bbb968c652704a391bbfbf2f075ae07fb9b3e51dd6b967decdef12c.txt",
+        "source_sha256": "e87e4903e8c08fff23a3f4ca9610d90b45b92bda6ccf798fb94e4d0c8976a3de",
+        "span_id": "S08ca56bda064b6973954cbbd",
+        "start_byte": 1637,
+        "text": "**Rendering and inspection:** Rendered with `/usr/bin/inkscape` using `--export-type=png --export-filename=...`; inspected as a PNG. Source and A3 were read completely. Historical source checks reported within A3 were not repeated by this task.\n"
+      },
+      {
+        "end_byte": 42,
+        "line_end": 1,
+        "line_start": 1,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_relative_path": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3",
+        "span_id": "Se3f047c68179f6b4ae099264",
+        "start_byte": 0,
+        "text": "- This is a posting collection, not canon."
+      },
+      {
+        "end_byte": 148,
+        "line_end": 3,
+        "line_start": 3,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_relative_path": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3",
+        "span_id": "S4ebc648b329015dc1dfa95fe",
+        "start_byte": 44,
+        "text": "- SOURCE_EXPLICIT means source-backed inside the frozen run boundary; it does not mean universally true."
+      },
+      {
+        "end_byte": 222,
+        "line_end": 5,
+        "line_start": 5,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_relative_path": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3",
+        "span_id": "S3e77d3ee0c7abcacb7d13bf5",
+        "start_byte": 150,
+        "text": "- META describes the lens or evidence dependency, not the corpus itself."
+      },
+      {
+        "end_byte": 997,
+        "line_end": 7,
+        "line_start": 7,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_relative_path": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3",
+        "span_id": "S88d67011862216ae82ea6736",
+        "start_byte": 224,
+        "text": "Within the frozen source boundary, topologicratics names change in the structure of possible relations, stable states, and future paths rather than movement inside a fixed topology. The corpus figures that change as a temporal seam, while preserving an unresolved aporia: one passage says time need not rupture and another says that, in a truly topologicratic event, time is also ruptured. It also distinguishes shared event-form from equal significance and refuses an accelerative reading by directing the stance toward a bounded suffering node. The meaning-map therefore keeps source-explicit claims and aphorisms separate from aporias, metas, protected absences, and visibly declined generated links; no disagreement is harmonized and no hypothesis is promoted to truth."
+      },
+      {
+        "end_byte": 1024,
+        "line_end": 9,
+        "line_start": 9,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_relative_path": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3",
+        "span_id": "S50af52c7c97bd54ee58206bf",
+        "start_byte": 999,
+        "text": "SOURCE-BACKED CLAIM CARDS"
+      },
+      {
+        "end_byte": 1082,
+        "line_end": 11,
+        "line_start": 11,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_relative_path": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3",
+        "span_id": "S250fd0d315a15a71c9646ec1",
+        "start_byte": 1026,
+        "text": "Shared event-form does not establish equal significance."
+      },
+      {
+        "end_byte": 1120,
+        "line_end": 13,
+        "line_start": 13,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_relative_path": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3",
+        "span_id": "S0351ce9d083e3d0eb76aa4e1",
+        "start_byte": 1084,
+        "text": "SPARK-01 · CLAIM · SOURCE_EXPLICIT"
+      },
+      {
+        "end_byte": 1300,
+        "line_end": 15,
+        "line_start": 15,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_relative_path": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3",
+        "span_id": "S84d1e360a092832de0486e69",
+        "start_byte": 1122,
+        "text": "Topologicratics concerns the power by which the structure of possible relations, stable states and future paths can itself change — not motion within an already given topology."
+      },
+      {
+        "end_byte": 1338,
+        "line_end": 17,
+        "line_start": 17,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_relative_path": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3",
+        "span_id": "S46fa22939e5ad31d92ea385b",
+        "start_byte": 1302,
+        "text": "SPARK-02 · CLAIM · SOURCE_EXPLICIT"
+      },
+      {
+        "end_byte": 1376,
+        "line_end": 19,
+        "line_start": 19,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_relative_path": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3",
+        "span_id": "S346a41b111061581f9294de7",
+        "start_byte": 1340,
+        "text": "SPARK-04 · CLAIM · SOURCE_EXPLICIT"
+      },
+      {
+        "end_byte": 1443,
+        "line_end": 21,
+        "line_start": 21,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_relative_path": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3",
+        "span_id": "Sfd1eb833e5812a271e747820",
+        "start_byte": 1378,
+        "text": "A topologicratic event is not a literal rupture of physical time."
+      },
+      {
+        "end_byte": 1481,
+        "line_end": 23,
+        "line_start": 23,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_relative_path": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3",
+        "span_id": "S5655ea8a062168201bf7b8c0",
+        "start_byte": 1445,
+        "text": "SPARK-05 · CLAIM · SOURCE_EXPLICIT"
+      },
+      {
+        "end_byte": 1534,
+        "line_end": 25,
+        "line_start": 25,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_relative_path": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3",
+        "span_id": "Scf60349ecfab38a92f16b681",
+        "start_byte": 1483,
+        "text": "SPARK-06 · APORIA · SOURCE_EXPLICIT_CONTRADICTION"
+      },
+      {
+        "end_byte": 1680,
+        "line_end": 27,
+        "line_start": 27,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_relative_path": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3",
+        "span_id": "S034369494abbadffdd38aaf9",
+        "start_byte": 1536,
+        "text": "Whether a topologicratic event ruptures time remains unresolved: the source says time need not rupture and elsewhere says time is also ruptured."
+      },
+      {
+        "end_byte": 1788,
+        "line_end": 29,
+        "line_start": 29,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_relative_path": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3",
+        "span_id": "Sa5d8bf47f7b3a494d64c7ec7",
+        "start_byte": 1682,
+        "text": "Shared event-form does not imply equal significance, while the differentiating criterion remains withheld."
+      },
+      {
+        "end_byte": 1826,
+        "line_end": 31,
+        "line_start": 31,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_relative_path": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3",
+        "span_id": "S6890e7141b4a92e6decd6dc9",
+        "start_byte": 1790,
+        "text": "SPARK-08 · CLAIM · SOURCE_EXPLICIT"
+      },
+      {
+        "end_byte": 1914,
+        "line_end": 33,
+        "line_start": 33,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_relative_path": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3",
+        "span_id": "Sbaec1869ef8bb92d5e1496ab",
+        "start_byte": 1828,
+        "text": "Do not advance or accelerate topologicratic events; become the bounded suffering node."
+      },
+      {
+        "end_byte": 1952,
+        "line_end": 35,
+        "line_start": 35,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_relative_path": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3",
+        "span_id": "Sedcafdb3536f8369a1ab3458",
+        "start_byte": 1916,
+        "text": "SPARK-10 · CLAIM · SOURCE_EXPLICIT"
+      },
+      {
+        "end_byte": 2099,
+        "line_end": 37,
+        "line_start": 37,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_relative_path": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3",
+        "span_id": "S0cbd6b1ec47af92f51e50e46",
+        "start_byte": 1954,
+        "text": "RASE_SPARK introduces zero new source locators; its contribution is form-assignment and disciplined refusal, not an independent evidentiary base."
+      },
+      {
+        "end_byte": 2222,
+        "line_end": 39,
+        "line_start": 39,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_relative_path": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3",
+        "span_id": "Sedeb1597038064ccb0c28904",
+        "start_byte": 2101,
+        "text": "Topologicratics concerns change in the structure of possible relations — not movement inside an already given topology."
+      },
+      {
+        "end_byte": 2339,
+        "line_end": 41,
+        "line_start": 41,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_relative_path": "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d.txt",
+        "source_sha256": "46ebceb08144f8a18587e4b79b78b8874ff47471c33ffff793ea8073e22001f3",
+        "span_id": "S2e1c0a6a9e07cc1e367ff56c",
+        "start_byte": 2224,
+        "text": "Yet the source leaves an aporia: time need not rupture; elsewhere, time is also ruptured. No voice is subordinated."
+      },
+      {
+        "end_byte": 722,
+        "line_end": 1,
+        "line_start": 1,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b.txt",
+        "source_relative_path": "c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b.txt",
+        "source_sha256": "747feff17a50bd2c2b20ddedb0229876c6994c387c646fedc6f08a064b8ae9f6",
+        "span_id": "Sc93c1b84ceabbb6b617abda6",
+        "start_byte": 0,
+        "text": "A new editorial reading map in three branches: Relations, Claims, and Transformations and limits. The Relations panel preserves the attached source diagram’s five-node cyclic feedback graph, with possibility and discernment reciprocal, discernment and action reciprocal, action returning through trace to possibility and discernment, and another person’s response feeding trace. Three claim classes have distinct burdens and are not the three registers. State changes do not establish changes of relational grammar. Protected voids, generated questions, access gaps and non-exhaustion remain distinct. Tree(3) is an edition title, not a mathematical result. This diagram reports no engine, audit or publication status."
+      },
+      {
+        "end_byte": 803,
+        "line_end": 3,
+        "line_start": 3,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b.txt",
+        "source_relative_path": "c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b.txt",
+        "source_sha256": "747feff17a50bd2c2b20ddedb0229876c6994c387c646fedc6f08a064b8ae9f6",
+        "span_id": "Se75e32bb5e54ef2e7fd7f94d",
+        "start_byte": 724,
+        "text": "Editorial tree · feedback retained · interpretations, not physical mechanisms"
+      },
+      {
+        "end_byte": 857,
+        "line_end": 5,
+        "line_start": 5,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b.txt",
+        "source_relative_path": "c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b.txt",
+        "source_sha256": "747feff17a50bd2c2b20ddedb0229876c6994c387c646fedc6f08a064b8ae9f6",
+        "span_id": "Se629d156e147c60f9dafb3ca",
+        "start_byte": 805,
+        "text": "Care and boundaries may require now, not yet, or no."
+      },
+      {
+        "end_byte": 893,
+        "line_end": 7,
+        "line_start": 7,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b.txt",
+        "source_relative_path": "c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b.txt",
+        "source_sha256": "747feff17a50bd2c2b20ddedb0229876c6994c387c646fedc6f08a064b8ae9f6",
+        "span_id": "Sbfdf2aa167e0529f81de76e0",
+        "start_byte": 859,
+        "text": "These are not the three registers."
+      },
+      {
+        "end_byte": 936,
+        "line_end": 9,
+        "line_start": 9,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b.txt",
+        "source_relative_path": "c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b.txt",
+        "source_sha256": "747feff17a50bd2c2b20ddedb0229876c6994c387c646fedc6f08a064b8ae9f6",
+        "span_id": "S96e7d5908fbf44f48e202e1c",
+        "start_byte": 895,
+        "text": "A lived good does not by itself establish"
+      },
+      {
+        "end_byte": 993,
+        "line_end": 11,
+        "line_start": 11,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b.txt",
+        "source_relative_path": "c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b.txt",
+        "source_sha256": "747feff17a50bd2c2b20ddedb0229876c6994c387c646fedc6f08a064b8ae9f6",
+        "span_id": "Sd1f7983a4e93b8badfe516ae",
+        "start_byte": 938,
+        "text": "This does not establish a change of relational grammar."
+      },
+      {
+        "end_byte": 1021,
+        "line_end": 13,
+        "line_start": 13,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b.txt",
+        "source_relative_path": "c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b.txt",
+        "source_sha256": "747feff17a50bd2c2b20ddedb0229876c6994c387c646fedc6f08a064b8ae9f6",
+        "span_id": "Sa57fd5cec8ca34d22e96b87c",
+        "start_byte": 995,
+        "text": "Do not invent a controller"
+      },
+      {
+        "end_byte": 1048,
+        "line_end": 15,
+        "line_start": 15,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b.txt",
+        "source_relative_path": "c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b.txt",
+        "source_sha256": "747feff17a50bd2c2b20ddedb0229876c6994c387c646fedc6f08a064b8ae9f6",
+        "span_id": "Sc1cbe379674865965aafc90a",
+        "start_byte": 1023,
+        "text": "Its answer is not thereby"
+      },
+      {
+        "end_byte": 1075,
+        "line_end": 17,
+        "line_start": 17,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b.txt",
+        "source_relative_path": "c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b.txt",
+        "source_sha256": "747feff17a50bd2c2b20ddedb0229876c6994c387c646fedc6f08a064b8ae9f6",
+        "span_id": "Sbee918a62265cf72641bb393",
+        "start_byte": 1050,
+        "text": "It is not a sacred limit."
+      },
+      {
+        "end_byte": 1191,
+        "line_end": 19,
+        "line_start": 19,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b.txt",
+        "source_relative_path": "c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b.txt",
+        "source_sha256": "747feff17a50bd2c2b20ddedb0229876c6994c387c646fedc6f08a064b8ae9f6",
+        "span_id": "S047b4903c0e5ed26b77486b4",
+        "start_byte": 1077,
+        "text": "SVG = attached AGNG_TOPOLOGY(2).svg. Exact relations above follow SVG; companion-text links belong to the archive."
+      },
+      {
+        "end_byte": 1313,
+        "line_end": 21,
+        "line_start": 21,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b.txt",
+        "source_relative_path": "c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b.txt",
+        "source_sha256": "747feff17a50bd2c2b20ddedb0229876c6994c387c646fedc6f08a064b8ae9f6",
+        "span_id": "S3c6bc27a9b6f073f4e5fd87e",
+        "start_byte": 1193,
+        "text": "Generated for this edition · Source locators from earlier composites are not silently transferred to these attachments."
+      },
+      {
+        "end_byte": 77,
+        "line_end": 1,
+        "line_start": 1,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4.txt",
+        "source_relative_path": "dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4.txt",
+        "source_sha256": "be1c547089a7008eac29a08b2732474d5df6bb2e5729799ebabdc9a9afd3a61c",
+        "span_id": "S05b4be9100d7ef5e1c0d4cdf",
+        "start_byte": 0,
+        "text": "Editorial tree - feedback retained - interpretations, not physical mechanisms"
+      },
+      {
+        "end_byte": 131,
+        "line_end": 3,
+        "line_start": 3,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4.txt",
+        "source_relative_path": "dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4.txt",
+        "source_sha256": "be1c547089a7008eac29a08b2732474d5df6bb2e5729799ebabdc9a9afd3a61c",
+        "span_id": "S65286e20965ea9b9f26c6500",
+        "start_byte": 79,
+        "text": "Care and boundaries may require now, not yet, or no."
+      },
+      {
+        "end_byte": 167,
+        "line_end": 5,
+        "line_start": 5,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4.txt",
+        "source_relative_path": "dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4.txt",
+        "source_sha256": "be1c547089a7008eac29a08b2732474d5df6bb2e5729799ebabdc9a9afd3a61c",
+        "span_id": "Sfac17029daa4a160d48e8782",
+        "start_byte": 133,
+        "text": "These are not the three registers."
+      },
+      {
+        "end_byte": 210,
+        "line_end": 7,
+        "line_start": 7,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4.txt",
+        "source_relative_path": "dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4.txt",
+        "source_sha256": "be1c547089a7008eac29a08b2732474d5df6bb2e5729799ebabdc9a9afd3a61c",
+        "span_id": "S187611dcfa36d5bf44d88757",
+        "start_byte": 169,
+        "text": "A lived good does not by itself establish"
+      },
+      {
+        "end_byte": 267,
+        "line_end": 9,
+        "line_start": 9,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4.txt",
+        "source_relative_path": "dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4.txt",
+        "source_sha256": "be1c547089a7008eac29a08b2732474d5df6bb2e5729799ebabdc9a9afd3a61c",
+        "span_id": "S8358b20856ffac2a6813018c",
+        "start_byte": 212,
+        "text": "This does not establish a change of relational grammar."
+      },
+      {
+        "end_byte": 295,
+        "line_end": 11,
+        "line_start": 11,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4.txt",
+        "source_relative_path": "dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4.txt",
+        "source_sha256": "be1c547089a7008eac29a08b2732474d5df6bb2e5729799ebabdc9a9afd3a61c",
+        "span_id": "Sf07b4ec0ec4b2507672b9ace",
+        "start_byte": 269,
+        "text": "Do not invent a controller"
+      },
+      {
+        "end_byte": 322,
+        "line_end": 13,
+        "line_start": 13,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4.txt",
+        "source_relative_path": "dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4.txt",
+        "source_sha256": "be1c547089a7008eac29a08b2732474d5df6bb2e5729799ebabdc9a9afd3a61c",
+        "span_id": "S12d88cb7a13db10b402f0602",
+        "start_byte": 297,
+        "text": "It is not a sacred limit."
+      },
+      {
+        "end_byte": 421,
+        "line_end": 15,
+        "line_start": 15,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4.txt",
+        "source_relative_path": "dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4.txt",
+        "source_sha256": "be1c547089a7008eac29a08b2732474d5df6bb2e5729799ebabdc9a9afd3a61c",
+        "span_id": "S89ea5b826b18817728958e6e",
+        "start_byte": 324,
+        "text": "Unfinished knowledge has different causes; one kind must not be silently substituted for another."
+      },
+      {
+        "end_byte": 537,
+        "line_end": 17,
+        "line_start": 17,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4.txt",
+        "source_relative_path": "dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4.txt",
+        "source_sha256": "be1c547089a7008eac29a08b2732474d5df6bb2e5729799ebabdc9a9afd3a61c",
+        "span_id": "Sa9a18bfcfbd93898312e491e",
+        "start_byte": 423,
+        "text": "SVG = attached AGNG_TOPOLOGY(2).svg. Exact relations above follow SVG; companion-text links belong to the archive."
+      },
+      {
+        "end_byte": 658,
+        "line_end": 19,
+        "line_start": 19,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/processing-inputs/dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4.txt",
+        "source_relative_path": "dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4.txt",
+        "source_sha256": "be1c547089a7008eac29a08b2732474d5df6bb2e5729799ebabdc9a9afd3a61c",
+        "span_id": "S31d70c04c4ec0f63875b7ccc",
+        "start_byte": 539,
+        "text": "Generated for this edition - Source locators from earlier composites are not silently transferred to these attachments."
+      }
+    ]
+  },
+  "schema": "cerg-selected-block-processing-v1",
+  "scope": "SELECTED_EXTRACTED_TEXT_ONLY",
+  "selection": {
+    "bytes": 81913,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131/selection.json",
+    "sha256": "b78870ef3444231578216bc5adb25bbbd8ec3408f3a3c67cd0c786f8852e8d7f"
+  }
+}

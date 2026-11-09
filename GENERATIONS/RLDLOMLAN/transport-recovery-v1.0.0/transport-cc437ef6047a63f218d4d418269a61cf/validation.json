@@ -1,0 +1,26 @@
+{
+  "candidate": {
+    "bytes": 14011,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/transport-recovery-v1.0.0/transport-cc437ef6047a63f218d4d418269a61cf/candidate.final.json",
+    "sha256": "25a7846c0b118a1e85d4a2e2a8f4a6803c1aa51d34c7842bd61303d84f820957"
+  },
+  "candidate_payload_sha256": "647e3dda8a0cf60a846eeda8c8ddd7c09996375e61d89a4f7db2b670e053df8b",
+  "checks": [
+    "exact_source_revisions",
+    "closed_candidate_schema",
+    "native_generation_and_revision",
+    "exact_quote_membership",
+    "unchanged_candidate_payload",
+    "protected_revision_fields",
+    "six_inherited_executed_stage_receipts"
+  ],
+  "independent_semantic_audit": false,
+  "parent_candidate": {
+    "bytes": 13687,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-3ee7bd60c1b6bdc28eb9e4dfa4658671/candidate.final.json",
+    "sha256": "821abf97d7644f5b3be9924aec91c8cfd20b56077da5c47bd5bc6b6e46699959"
+  },
+  "recovery_id": "transport-cc437ef6047a63f218d4d418269a61cf",
+  "result": "PASS",
+  "semantic_truth_verified": false
+}

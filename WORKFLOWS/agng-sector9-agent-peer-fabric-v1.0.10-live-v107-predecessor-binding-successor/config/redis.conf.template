@@ -1,0 +1,22 @@
+# Materialized by `agng-sector9 install`; tokens are substituted from the
+# verified host configuration. No TCP listener and no package secret.
+bind 127.0.0.1 -::1
+port 0
+protected-mode yes
+daemonize no
+supervised no
+dir {{REDIS_DATA_DIR}}
+dbfilename sector9.rdb
+appendonly yes
+appendfilename sector9.aof
+appendfsync everysec
+save 900 1
+save 300 10
+maxmemory 256mb
+maxmemory-policy noeviction
+unixsocket {{REDIS_SOCKET}}
+unixsocketperm 700
+databases 1
+loglevel notice
+logfile {{REDIS_LOG}}
+user default on nopass ~sector9:* +ping +echo +get +set +del +exists +expire +incr +hset +hget +hgetall +xadd +xlen +xrange +xrevrange +xgroup +xreadgroup +xack +xautoclaim +eval

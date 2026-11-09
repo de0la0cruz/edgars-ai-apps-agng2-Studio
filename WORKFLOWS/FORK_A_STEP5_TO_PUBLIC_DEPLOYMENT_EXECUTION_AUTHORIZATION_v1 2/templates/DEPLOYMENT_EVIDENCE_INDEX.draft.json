@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "FORK_A_PUBLIC_DEPLOYMENT_EVIDENCE_INDEX_DRAFT",
+  "status": "MUST_NOT_BE_RELABELED_GREEN_WITHOUT_LIVE_READBACKS",
+  "fixedIdentity": {"profile": "AGNG_AEN_VALUE_V1", "chainId": "agng-aen-value-1", "baseDenom": "aagng", "totalSupplyBaseUnits": "1000000000000000000000000"},
+  "greenPredicates": {
+    "accepted_step3_step4_lineage_verified": false,
+    "step2_successor_status_reconciled": false,
+    "hermetic_host_processprobe_and_capability_green": false,
+    "production_custody_green": false,
+    "validator_independence_green": false,
+    "production_blockchain_service_green": false,
+    "supabase_migrations_rls_grants_auth_green": false,
+    "local_bridge_idempotency_and_restart_green": false,
+    "netlify_preview_and_production_green": false,
+    "exact_one_canary_committed_and_projected": false,
+    "public_https_application_and_ledger_readback_green": false,
+    "rollback_backup_monitoring_and_reboot_recovery_green": false,
+    "zero_secret_or_cross_profile_effect": false
+  },
+  "source": {"commitOid": null, "treeOid": null, "clean": null},
+  "paths": {"step1Binding": null, "step2Original": null, "step2StatusReconciliation": null, "step3Result": null, "step4Acceptance": null, "hostCapabilityEvidence": null, "productionCustodyEvidence": null, "validatorIndependenceEvidence": null, "productionCustodyManifest": null, "validatorSetManifest": null, "deploymentIntent": null, "blockchainEvidence": null, "supabaseEvidence": null, "bridgeEvidence": null, "netlifyEvidence": null, "readOnlyPilotEvidence": null, "cutoverEvidence": null, "stabilizationEvidence": null, "rollbackEvidence": null, "migrationManifest": null, "productionBuildManifest": null, "serviceConfigManifest": null, "rollbackPlan": null, "publicBundleSecretScan": null, "independentAudit": null},
+  "targets": {"localHostId": null, "productionHome": null, "supabaseProjectRef": null, "supabaseUrl": null, "netlifySiteId": null, "netlifyDeployId": null, "netlifyProductionUrl": null, "blockchainServiceId": null, "bridgeServiceId": null},
+  "canary": {"sourceAllocationClass": "DEVNET_LIQUIDITY_FIXTURE", "destinationAllocationClass": "DEVELOPER_CONTRIBUTOR_ALLOCATION", "sourceAddress": null, "destinationAddress": null, "denom": "aagng", "amountBaseUnits": "1", "feeBaseUnits": null, "idempotencyKey": null, "transactionHash": null, "commitHeight": null, "committedCount": null, "duplicateCommittedCount": null, "sourcePreBalance": null, "sourcePostBalance": null, "destinationPreBalance": null, "destinationPostBalance": null, "totalSupplyAfter": null, "projectionMatches": false},
+  "liveProbes": {"publicUrl": null, "publicHttpStatus": null, "https": false, "chainStatusUrl": null, "chainId": null, "heightBefore": null, "heightAfter": null, "appHash": null, "validatorRpcPubliclyReachable": null, "unsafeRpcPubliclyReachable": null},
+  "stabilization": {"startedAtUtc": null, "endedAtUtc": null, "probeCount": null, "failedProbeCount": null, "hostRestartRecovery": false, "bridgeRestartRecovery": false, "projectionRepair": false, "backupReadable": false, "rollbackTested": false},
+  "secretCounts": {"source": null, "build": null, "publicBundle": null, "logs": null, "evidence": null}
+}

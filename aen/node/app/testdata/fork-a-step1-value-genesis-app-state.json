@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "agng-aen-value-genesis-app-state-v1",
+  "profile": "AGNG_AEN_VALUE_V1",
+  "chainId": "agng-aen-value-1",
+  "nativeAssetCanonicalId": "aen:agng-aen-value-1:native:aagng:v1",
+  "bank": {
+    "baseDenom": "aagng",
+    "displayDenom": "AGNG",
+    "displayExponent": 18,
+    "spendable": true,
+    "totalSupplyBaseUnits": "1000000000000000000000000",
+    "allocations": [
+      {
+        "allocationClass": "FOUNDER_ORIGINATOR_ALLOCATION",
+        "accountAddress": "agng13tsshmvnut2u4awt2857xpdduxx6k0zp9a7qj3",
+        "amountBaseUnits": "100000000000000000000000",
+        "moduleAccount": null
+      },
+      {
+        "allocationClass": "GENESIS_VALIDATOR_BOOTSTRAP_STAKE",
+        "accountAddress": "agng1xhhnycf5pgyznq7qgaq30a7qs8rnzrlzn3rx94",
+        "amountBaseUnits": "100000000000000000000000",
+        "moduleAccount": null
+      },
+      {
+        "allocationClass": "PROTOCOL_TREASURY_ALLOCATION",
+        "accountAddress": "agng19q9fgknytdp9q9cz5t773f4jc5v0l0thgfn0d6",
+        "amountBaseUnits": "200000000000000000000000",
+        "moduleAccount": "protocol_treasury"
+      },
+      {
+        "allocationClass": "COMMUNITY_ECOSYSTEM_ALLOCATION",
+        "accountAddress": "agng1ys8kpk3jcxy37vrz30rhhawve97lwdlse2anvc",
+        "amountBaseUnits": "200000000000000000000000",
+        "moduleAccount": "community_pool"
+      },
+      {
+        "allocationClass": "FUTURE_VALIDATOR_AND_SECURITY_ALLOCATION",
+        "accountAddress": "agng138cpcu05h5r0a8sr9m6lv5f0wfqy6n59dkc7p3",
+        "amountBaseUnits": "150000000000000000000000",
+        "moduleAccount": null
+      },
+      {
+        "allocationClass": "DEVELOPER_CONTRIBUTOR_ALLOCATION",
+        "accountAddress": "agng1pawkxf63d9z0829vjyq53j0s6mxqz9yf2q7y9e",
+        "amountBaseUnits": "100000000000000000000000",
+        "moduleAccount": null
+      },
+      {
+        "allocationClass": "DEVNET_LIQUIDITY_FIXTURE",
+        "accountAddress": "agng1sv697zdpyhht352fnyjyxnl88xsqs043x6tqxu",
+        "amountBaseUnits": "150000000000000000000000",
+        "moduleAccount": null
+      }
+    ]
+  }
+}

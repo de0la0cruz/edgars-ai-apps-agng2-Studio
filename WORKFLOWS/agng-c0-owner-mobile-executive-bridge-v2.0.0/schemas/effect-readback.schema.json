@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aen.local/schemas/owner-mobile-effect-readback-v2.0.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "effectClass", "surface", "operation", "environment", "idempotencyKey", "result", "observedPoststateSha256", "observedAtUtc", "providerReceiptReference"],
+  "properties": {
+    "schemaVersion": { "const": "2.0" },
+    "documentClass": { "const": "OWNER_MOBILE_EFFECT_READBACK" },
+    "effectClass": { "enum": ["AEN_EXTERNAL_REQUEST", "AEN_SIGN_REQUEST", "AEN_BROADCAST_REQUEST", "NETLIFY_PREVIEW_REQUEST", "NETLIFY_PROD_REQUEST", "SUPABASE_MUTATION_REQUEST", "MODEL_GENERATE_CANDIDATE_REQUEST"] },
+    "surface": { "enum": ["AEN_COSMOS", "NETLIFY", "SUPABASE", "MODEL_PROVIDER"] },
+    "operation": { "enum": ["EXTERNAL_ACTION", "SIGN", "BROADCAST", "PREVIEW", "PROD_DEPLOY", "CONTROL_EFFECT", "GENERATE_CANDIDATE"] },
+    "environment": { "enum": ["LOCAL", "PREVIEW", "STAGING", "PRODUCTION"] },
+    "idempotencyKey": { "type": "string", "pattern": "^idem_[0-9a-f]{32}$" },
+    "result": { "enum": ["COMMITTED", "KNOWN_NONCOMMIT", "UNKNOWN"] },
+    "observedPoststateSha256": { "$ref": "#/$defs/sha256" },
+    "observedAtUtc": { "type": "string", "format": "date-time" },
+    "providerReceiptReference": { "type": "string", "maxLength": 256, "pattern": "^[A-Za-z0-9._:/-]*$" }
+  },
+  "$defs": { "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" } }
+}

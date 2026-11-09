@@ -1,0 +1,19 @@
+{
+  "name": "agng-sector11-dual-host-mirror-fabric",
+  "version": "1.0.0",
+  "description": "Fail-closed Mini-authoritative, Air-mirror execution fabric for eighteen host-qualified Agentastic endpoints",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "bin": {
+    "agng-sector11": "./src/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "verify": "node scripts/verify-package.mjs",
+    "check": "npm test && npm run verify",
+    "manifest:write": "node scripts/generate-manifest.mjs"
+  }
+}

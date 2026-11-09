@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:aen:schema:context-capsule:1.1.0",
+  "title": "AEN layered context capsule",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "capsule_id",
+    "layer",
+    "arm_id",
+    "epoch_id",
+    "valid_at_head_seq",
+    "resource_revisions",
+    "payload",
+    "payload_digest",
+    "references",
+    "created_at",
+    "expires_at",
+    "producer_root"
+  ],
+  "properties": {
+    "schema_version": { "const": "1.1.0" },
+    "capsule_id": { "type": "string", "pattern": "^capsule_.+" },
+    "layer": { "enum": ["L0", "L1", "L2", "L3", "L4"] },
+    "arm_id": { "type": "string", "pattern": "^[A-Z][A-Z0-9_-]{0,15}$" },
+    "epoch_id": { "type": "string", "minLength": 1 },
+    "valid_at_head_seq": { "type": "integer", "minimum": 0 },
+    "resource_revisions": { "type": "object", "additionalProperties": { "type": "integer", "minimum": 0 } },
+    "payload": {},
+    "payload_digest": { "$ref": "#/$defs/sha256" },
+    "references": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["uri", "digest", "required"],
+        "properties": {
+          "uri": { "type": "string", "minLength": 1 },
+          "digest": { "$ref": "#/$defs/sha256" },
+          "required": { "type": "boolean" }
+        }
+      }
+    },
+    "created_at": { "type": "string", "format": "date-time" },
+    "expires_at": { "type": "string", "format": "date-time" },
+    "producer_root": { "enum": ["C0", "A0", "G0"] }
+  },
+  "$defs": {
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+  }
+}

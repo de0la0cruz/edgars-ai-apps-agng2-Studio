@@ -1,0 +1,46 @@
+{
+  "schema": "agng-rx.capp0.delivery-receipt.v1",
+  "recordedAtUtc": "2026-10-10T09:04:44Z",
+  "project": "AGNG RX",
+  "message_id": "IR.C0.AGNG_RX.20261010T090159Z",
+  "sender": "Capp0",
+  "recipient": "Agentastic M-C0",
+  "hostMeasured": "Edgars-Mac-mini",
+  "worktree": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2",
+  "scope": "WORKFLOWS/agng-rx-v0.1.0/",
+  "creationStatus": "RESEARCH_BRIEF_CREATED",
+  "deliveryStatus": "QUEUED_IN_VISIBLE_M_C0_TUI",
+  "executionStatus": "NOT_YET_OBSERVED",
+  "transport": {
+    "application": "dev.agentastic.Agentastic",
+    "method": "native computer-use paste followed by Tab queue",
+    "targetVerified": "M-C0 tab selected in the named AGNG2 workspace; terminal displayed Codex and expected worktree",
+    "pasteResult": "Clipboard-read timeout; reconciled before further action by observing Pasted Content in the composer",
+    "queueProof": "After one Tab press, Queued follow-up inputs displayed the Capp0 -> M-C0 line with the exact message_id and AGNG RX purpose; composer cleared",
+    "fullMessageByteEqualityVerifiedFromTail": false,
+    "handoffBodyOnDiskDigestVerified": true,
+    "duplicateSend": false,
+    "interruptedExistingWork": false,
+    "recipientAcknowledgementObserved": false
+  },
+  "artifacts": [
+    {"path": "README.md", "sha256": "4b265d125a32191f4445f7ba0d958b31e35b5359fb80a2155ab567c7d379c8f3", "bytes": 4567},
+    {"path": "SOURCE_REGISTER.md", "sha256": "c110674c7ffd9aaf9e29ed1ddaa034fbf81a073f58fe3f61da35de58da51a9d5", "bytes": 2397},
+    {"path": "C0_HANDOFF.md", "sha256": "3df0b8f9239004ba2d28e56d51799cbab3556997701417d14ca0433f1b31629c", "bytes": 2324}
+  ],
+  "checksRun": [
+    {"command": "shasum -a 256 README.md SOURCE_REGISTER.md C0_HANDOFF.md", "result": "PASS; all 3 digests recorded"},
+    {"command": "node --input-type=module -e <exact-byte SHA256, whitespace and message_id assertions>", "result": "PASS; 3/3 exact-byte checks, no trailing whitespace, named message_id present"}
+  ],
+  "limits": [
+    "This receipt proves brief creation and a visible queued handoff, not consumption or research completion.",
+    "No independent medical review or safety clearance is claimed.",
+    "No private health transcript was placed in the packet.",
+    "Graphify unavailable due graph size cap; no graph rebuild performed."
+  ],
+  "next": "M-C0 reads the exact handoff and writes one bounded literature review plus execution receipt within this package.",
+  "sourceOrCanonMutation": false,
+  "runtimeActivation": false,
+  "green": false,
+  "live": false
+}

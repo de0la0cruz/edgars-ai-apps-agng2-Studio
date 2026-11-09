@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "agng-aen-stark-reservation-v0",
+  "mode": "DISABLED",
+  "selectedProofSystem": null,
+  "selectedVerifier": null,
+  "registryDomain": "AEN_ONLY",
+  "directStarkObjective": true,
+  "silentWrapperFallbackAllowed": false,
+  "zeroKnowledgeApproved": false,
+  "privateWitnessesAllowed": false,
+  "inputPolicies": {
+    "publicChainState": "PUBLIC_AEN_CHAIN_STATE_ONLY",
+    "declassifiedArtifact": "PUBLIC_S2_OR_LATER_AFTER_RECORDED_APPROVAL_AND_MIXING",
+    "privateOrForeignDomains": "ALWAYS_FORBIDDEN"
+  },
+  "sharedRegistryWith": {
+    "uol": false,
+    "ocl": false,
+    "dril": false
+  },
+  "forbiddenInputs": [
+    "S0",
+    "S1",
+    "PRIVATE_S2",
+    "PRIVATE_ARCHIVE_IDENTIFIER",
+    "UOL_IDENTIFIER",
+    "OCL_IDENTIFIER",
+    "DRIL_IDENTIFIER",
+    "WALLET_SECRET",
+    "IDENTITY_LINK"
+  ],
+  "reservedStatements": [
+    {
+      "id": "AGNG_PUBLIC_MINT_STRUCTURAL_COMPLIANCE_V1",
+      "status": "RESERVED_INACTIVE",
+      "inputPolicy": "DECLASSIFIED_PUBLIC_ARTIFACT"
+    },
+    {
+      "id": "AGNG_SUPPLY_TRANSITION_V1",
+      "status": "RESERVED_INACTIVE",
+      "inputPolicy": "PUBLIC_AEN_CHAIN_STATE"
+    },
+    {
+      "id": "AGNG_MARKET_BATCH_SETTLEMENT_V1",
+      "status": "RESERVED_INACTIVE",
+      "inputPolicy": "PUBLIC_AEN_CHAIN_STATE"
+    },
+    {
+      "id": "AGNG_AEN_GENESIS_RECONCILIATION_V1",
+      "status": "RESERVED_INACTIVE",
+      "inputPolicy": "PUBLIC_AEN_CHAIN_STATE"
+    },
+    {
+      "id": "AGNG_AEN_AMM_ARITHMETIC_V1",
+      "status": "RESERVED_INACTIVE",
+      "inputPolicy": "PUBLIC_AEN_CHAIN_STATE"
+    },
+    {
+      "id": "AGNG_AEN_ARTIFACT_CHUNK_ROOT_V1",
+      "status": "RESERVED_INACTIVE",
+      "inputPolicy": "DECLASSIFIED_PUBLIC_ARTIFACT"
+    }
+  ],
+  "nonClaims": [
+    "truth",
+    "authorship",
+    "identity",
+    "consent",
+    "rights",
+    "legal_compliance",
+    "safety_or_clinical_validity",
+    "canonical_status",
+    "market_fairness_or_value",
+    "pos_consensus",
+    "whole_system_post_quantum_security"
+  ]
+}

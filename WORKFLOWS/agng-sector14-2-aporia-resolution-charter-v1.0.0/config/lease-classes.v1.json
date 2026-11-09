@@ -1,0 +1,12 @@
+{
+  "schema": "agng.sector14.2.lease-classes.v1",
+  "universal_expiry_forbidden": true,
+  "classes": [
+    {"id": "LOCAL_REBUILDABLE", "reclaimable_after_expiry": true, "idempotency_required": true, "unknown_effect_quarantine": false},
+    {"id": "LOCAL_CANDIDATE", "reclaimable_after_expiry": true, "idempotency_required": true, "unknown_effect_quarantine": false},
+    {"id": "DURABLE_G0_WRITE", "reclaimable_after_expiry": false, "singleton_writer_required": true, "fence_ceremony_required": true},
+    {"id": "EXTERNAL_EFFECT", "reclaimable_after_expiry": false, "unknown_effect_quarantine": true, "outcome_readback_required": true},
+    {"id": "PUBLIC_CHAIN_EFFECT", "reclaimable_after_expiry": false, "unknown_effect_quarantine": true, "tx_hash_and_finality_required": true}
+  ],
+  "unknown_effect_terminal": "EXTERNAL_EFFECT_QUARANTINE"
+}

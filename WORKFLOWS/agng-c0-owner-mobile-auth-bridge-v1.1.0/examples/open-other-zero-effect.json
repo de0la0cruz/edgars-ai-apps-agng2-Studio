@@ -1,0 +1,11 @@
+{
+  "schemaVersion": "1.1",
+  "documentClass": "C0_OWNER_MOBILE_OPEN_SPEC",
+  "mode": "BINARY",
+  "effectClass": "OTHER",
+  "subjectSummary": "Zero-effect classification or independent A0 audit only; no mutation or provider invocation",
+  "allowedRoutes": ["", "ROUTE:A0"],
+  "suggestedRoute": "ROUTE:A0",
+  "priority": 0,
+  "pushSafe": true
+}

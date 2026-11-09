@@ -1,0 +1,37 @@
+name: agng-corpus-architect
+
+services:
+  postgres:
+    image: postgres:18.4-alpine
+    environment:
+      POSTGRES_DB: agng
+      POSTGRES_PASSWORD: agng
+      POSTGRES_USER: agng
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U agng -d agng"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    ports:
+      - "127.0.0.1:5432:5432"
+    restart: unless-stopped
+    volumes:
+      - agng_postgres:/var/lib/postgresql
+
+  redis:
+    image: redis:8.2.7-alpine
+    command: ["redis-server", "--appendonly", "yes", "--maxmemory-policy", "noeviction"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    ports:
+      - "127.0.0.1:6379:6379"
+    restart: unless-stopped
+    volumes:
+      - agng_redis:/data
+
+volumes:
+  agng_postgres:
+  agng_redis:

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.3.0",
+  "documentClass": "PEACH_ROOT_COREAD_DECISION_BATCH",
+  "endpointId": "A0",
+  "rootRuntimeInstanceId": "FILL_CURRENT_ROOT_RUNTIME_INSTANCE_ID",
+  "batchSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "checkpoint": "AFTER_TOOL_RESULT",
+  "decisions": [
+    {
+      "messageSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "disposition": "EXECUTE_AT_NEXT_SAFE_EDGE",
+      "rationale": "FILL_WITH_EVIDENCE_BOUND_ROOT_JUDGMENT",
+      "affectedSurfaces": [],
+      "scheduledEdgeOrNull": "BEFORE_COMMIT",
+      "parallelGate": {
+        "authorityCurrent": false,
+        "dependenciesCurrent": false,
+        "writeAndEffectSurfacesDisjoint": false,
+        "executorCapacityAvailable": false,
+        "sharedAtomicCasOrPlanHeadMutation": false
+      }
+    }
+  ],
+  "decidedAtUtc": "1970-01-01T00:00:00.000Z",
+  "secretMaterialIncluded": false
+}

@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR12_5_ACTIVATION_RECORD",
+  "protocol": "AGNG-SECTOR12.5-AIR-AEN-PUBLICATION-RING/1.0.0",
+  "state": "LIVE_AIR_PUBLICATION_RING",
+  "chainBindingSha256": "REPLACE_WITH_LIVE_CHAIN_BINDING_SHA256",
+  "sector11TopologySha256": "REPLACE_WITH_LIVE_SECTOR11_TOPOLOGY_SHA256",
+  "canaryFinalityReceiptSha256": "REPLACE_WITH_AIR_G0_CANARY_FINALITY_SHA256",
+  "eligibleAirEndpoints": ["AIR/A0", "AIR/C0", "AIR/G0", "AIR/REPLACE_CHILD_1", "AIR/REPLACE_CHILD_2", "AIR/REPLACE_CHILD_3", "AIR/REPLACE_CHILD_4", "AIR/REPLACE_CHILD_5", "AIR/REPLACE_CHILD_6"],
+  "miniApprovers": ["MINI/A0", "MINI/C0", "MINI/G0"],
+  "activatedAtUtc": "REPLACE_WITH_ACTUAL_UTC",
+  "authorityChangedOnlyAsEnumerated": true
+}

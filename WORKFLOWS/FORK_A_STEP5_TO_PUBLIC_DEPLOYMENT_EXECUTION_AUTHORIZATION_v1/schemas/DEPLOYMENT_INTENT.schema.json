@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:fork-a:step5:deployment-intent:v1",
+  "title": "Fork A immutable production deployment intent",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "status", "deploymentId", "authorizationSha256", "step3ResultSha256", "step4AcceptanceSha256", "acceptedCandidateSha256", "source", "targets", "topology", "artifacts", "canary", "rollback", "createdAtUtc", "expiresAtUtc"],
+  "properties": {
+    "schemaVersion": {"const": "1.0.0"},
+    "documentClass": {"const": "FORK_A_STEP5_IMMUTABLE_DEPLOYMENT_INTENT"},
+    "status": {"const": "STEP5_DEPLOYMENT_INTENT_GREEN"},
+    "deploymentId": {"type": "string", "pattern": "^fork-a-deploy-[0-9a-f]{32}$"},
+    "authorizationSha256": {"$ref": "#/$defs/sha256"},
+    "step3ResultSha256": {"$ref": "#/$defs/sha256"},
+    "step4AcceptanceSha256": {"$ref": "#/$defs/sha256"},
+    "acceptedCandidateSha256": {"$ref": "#/$defs/sha256"},
+    "source": {
+      "type": "object", "additionalProperties": false, "required": ["commitOid", "treeOid", "clean"],
+      "properties": {"commitOid": {"$ref": "#/$defs/oid"}, "treeOid": {"$ref": "#/$defs/oid"}, "clean": {"const": true}}
+    },
+    "targets": {
+      "type": "object", "additionalProperties": false, "required": ["localHostId", "productionHome", "supabaseProjectRef", "supabaseUrl", "netlifySiteId", "netlifyProductionUrl", "serviceManager"],
+      "properties": {
+        "localHostId": {"type": "string", "minLength": 1}, "productionHome": {"type": "string", "minLength": 1},
+        "supabaseProjectRef": {"type": "string", "minLength": 1}, "supabaseUrl": {"type": "string", "format": "uri", "pattern": "^https://"},
+        "netlifySiteId": {"type": "string", "minLength": 1}, "netlifyProductionUrl": {"type": "string", "format": "uri", "pattern": "^https://"},
+        "serviceManager": {"enum": ["launchd", "systemd"]}
+      }
+    },
+    "topology": {"const": "INDEPENDENT_VALIDATOR_PRODUCTION_WITH_HARDWARE_OR_MULTISIG_CUSTODY_AND_OUTBOUND_BRIDGE"},
+    "artifacts": {
+      "type": "object", "additionalProperties": false, "required": ["binarySha256", "genesisSha256", "migrationSetSha256", "productionBuildSha256", "serviceConfigSha256", "rollbackPlanSha256", "productionCustodyManifestSha256", "validatorSetManifestSha256"],
+      "properties": {"binarySha256": {"$ref": "#/$defs/sha256"}, "genesisSha256": {"$ref": "#/$defs/sha256"}, "migrationSetSha256": {"$ref": "#/$defs/sha256"}, "productionBuildSha256": {"$ref": "#/$defs/sha256"}, "serviceConfigSha256": {"$ref": "#/$defs/sha256"}, "rollbackPlanSha256": {"$ref": "#/$defs/sha256"}, "productionCustodyManifestSha256": {"$ref": "#/$defs/sha256"}, "validatorSetManifestSha256": {"$ref": "#/$defs/sha256"}}
+    },
+    "canary": {
+      "type": "object", "additionalProperties": false, "required": ["sourceAllocationClass", "destinationAllocationClass", "denom", "amountBaseUnits", "maximumFeeBaseUnits", "idempotencyKey"],
+      "properties": {
+        "sourceAllocationClass": {"const": "DEVNET_LIQUIDITY_FIXTURE"}, "destinationAllocationClass": {"const": "DEVELOPER_CONTRIBUTOR_ALLOCATION"},
+        "denom": {"const": "aagng"}, "amountBaseUnits": {"const": "1"}, "maximumFeeBaseUnits": {"const": "1000000000000"}, "idempotencyKey": {"$ref": "#/$defs/sha256"}
+      }
+    },
+    "rollback": {"type": "object", "required": ["previousNetlifyDeployId", "maintenanceModeTested", "bridgeFreezeTested", "databaseRollbackMode", "chainResetForbidden"]},
+    "createdAtUtc": {"type": "string", "format": "date-time"},
+    "expiresAtUtc": {"type": "string", "format": "date-time"}
+  },
+  "$defs": {"sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "oid": {"type": "string", "pattern": "^[0-9a-f]{40,64}$"}}
+}

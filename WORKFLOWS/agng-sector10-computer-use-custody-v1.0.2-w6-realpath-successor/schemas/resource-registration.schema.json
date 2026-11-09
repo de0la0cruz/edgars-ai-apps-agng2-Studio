@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/resource-registration.v1.json",
+  "title": "Executable REGISTER_RESOURCE_INSTANCE payload",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["resourceId", "templateId", "capacity", "allowedModes", "metadata", "registrationEvidenceSha256"],
+  "properties": {
+    "resourceId": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9:._/@+-]{0,255}$", "not": {"pattern": ":\\*$"}},
+    "templateId": {"enum": ["FILESET:*", "PROCESS_GROUP:*", "EXTERNAL_EFFECT:*"]},
+    "capacity": {"type": "integer", "minimum": 1, "maximum": 10000},
+    "allowedModes": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"enum": ["SNAPSHOT_READ", "SHARED_READ", "EXCLUSIVE_WRITE", "EXCLUSIVE", "COUNTED"]}},
+    "metadata": {"type": ["object", "null"]},
+    "registrationEvidenceSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"templateId": {"const": "FILESET:*"}}, "required": ["templateId"]},
+      "then": {
+        "properties": {
+          "resourceId": {"pattern": "^FILESET:[0-9a-f]{64}$"},
+          "metadata": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["paths", "renameBoundary", "caseSensitive", "worktreeRealpathSha256"],
+            "properties": {
+              "paths": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1, "maxLength": 4096, "not": {"pattern": "(^/|(^|/)\\.\\.(/|$))"}}},
+              "renameBoundary": {"type": ["string", "null"], "maxLength": 4096},
+              "caseSensitive": {"type": "boolean"},
+              "worktreeRealpathSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {"properties": {"templateId": {"const": "PROCESS_GROUP:*"}}, "required": ["templateId"]},
+      "then": {
+        "properties": {
+          "resourceId": {"pattern": "^PROCESS_GROUP:[A-Za-z0-9][A-Za-z0-9._-]{0,127}$"},
+          "metadata": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["pid", "processGroupId", "sessionId", "launchEvidenceSha256"],
+            "properties": {
+              "pid": {"type": "integer", "minimum": 1},
+              "processGroupId": {"type": "integer", "minimum": 1},
+              "sessionId": {"type": "integer", "minimum": 1},
+              "launchEvidenceSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {"properties": {"templateId": {"const": "EXTERNAL_EFFECT:*"}}, "required": ["templateId"]},
+      "then": {
+        "properties": {
+          "resourceId": {"pattern": "^EXTERNAL_EFFECT:[A-Z][A-Z0-9_]{1,63}:req_[0-9a-f]{32}$"},
+          "metadata": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["surface", "requestId", "targetSha256", "idempotencyKeySha256", "aenPermitSha256"],
+            "properties": {
+              "surface": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]{1,63}$"},
+              "requestId": {"type": "string", "pattern": "^req_[0-9a-f]{32}$"},
+              "targetSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+              "idempotencyKeySha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+              "aenPermitSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+            }
+          }
+        }
+      }
+    }
+  ]
+}

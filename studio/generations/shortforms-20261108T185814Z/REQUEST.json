@@ -1,0 +1,31 @@
+{
+  "schema": "agng.shortforms.request.v1",
+  "requested_at_utc": "2026-11-08",
+  "counts": {
+    "maxims": 101,
+    "apothegms": 666,
+    "paradoxes": 999,
+    "total": 1766
+  },
+  "selected_authoring_model": "gpt-6-astra",
+  "selected_reasoning_effort": "ultra",
+  "latest_owner_selection": "Use Astra Ultra for all 1,766 items",
+  "original_provider_assignment": "Superseded by the owner's explicit all-Astra selection",
+  "agent_tasks": {
+    "maxims": "/root/astra_maxims",
+    "apothegms": "/root/astra_apothegms",
+    "paradoxes": "/root/astra_paradoxes"
+  },
+  "format": "One UTF-8 .txt file in the owner's iCloud AGNG2/Generations folder",
+  "scope": "Direct original literary writing",
+  "registry_derived": false,
+  "million_essay_run": false,
+  "app": {
+    "readiness": "Studio service ready at http://127.0.0.1:3000/studio",
+    "native_window_open": "UNVERIFIED_NATIVE_CONTROL_HOST_UNAVAILABLE",
+    "browser_open": "UNVERIFIED_BROWSER_CONTROL_HOST_UNAVAILABLE"
+  },
+  "graphify": "GRAPHIFY_UNAVAILABLE: no graphify-out/graph.json in this Studio copy",
+  "external_mistral_generation_calls": 0,
+  "external_grok_generation_calls": 0
+}

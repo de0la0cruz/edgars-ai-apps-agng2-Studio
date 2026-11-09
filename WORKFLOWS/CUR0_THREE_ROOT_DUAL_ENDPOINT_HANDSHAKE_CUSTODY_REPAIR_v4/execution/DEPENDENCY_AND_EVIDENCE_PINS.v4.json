@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "4.0.0",
+  "documentClass": "CUR0_V4_PREDECESSOR_AND_DISCOVERY_PINS",
+  "packageVerificationRequiresExternalArchives": false,
+  "executionRequiresLocatedAndVerifiedActualEvidence": true,
+  "predecessorPackages": [
+    {
+      "name": "CUR0_THREE_ROOT_HANDSHAKE_PEACH_ACTIVATION_v3.tar.gz",
+      "archiveSha256": "9a3f98698843225436be39df287ccb471e08ac85d32e6b990c7c2e683aab6a49",
+      "internalManifestPath": "CUR0_THREE_ROOT_HANDSHAKE_PEACH_ACTIVATION_v3/verification/PACKAGE_MANIFEST.v3.json",
+      "internalManifestSha256": "5bafe3943283610b1fa22d0bd864352c852367576517d19bffdbd7959f2b2d3e"
+    },
+    {
+      "name": "CUR0_COUNTERPARTY_INDEPENDENT_AUDIT_v2.tar.gz",
+      "archiveSha256": "e57f6312db01444ca8f9e9f301a99ef1f0cf064de345dead7088d7de54112173",
+      "internalManifestPath": "CUR0_COUNTERPARTY_INDEPENDENT_AUDIT_v2/PACKAGE_MANIFEST.v2.json",
+      "internalManifestSha256": "2e8c0c721a5d0b7924d5566e49d9f07d37bd02d9cd042885e77d67586cdc1e99"
+    },
+    {
+      "name": "CUR0_OWNER_AUDIT_AND_CUSTODY_MODULATION_v1.tar.gz",
+      "archiveSha256": "eac3c083e4440242ecfd09b1894deabf6188072401c19cb13d4b5931ce43bab1",
+      "internalManifestPath": "CUR0_OWNER_AUDIT_AND_CUSTODY_MODULATION_v1/PACKAGE_MANIFEST.v1.json",
+      "internalManifestSha256": "0ad6763b5b2e54fdef10f8474c9e40a1795e1194cd2483ad6e8eb27ce4dccde1"
+    }
+  ],
+  "reportedRcaDiscoveryLeads": {
+    "cur0G0HandshakeSubjectSha256Prefix": "3b7aad42",
+    "cur0G0CustodySubjectSha256Prefix": "d7545693",
+    "actualA0AdverseAttestationSha256Prefix": "161ee266",
+    "quarantinedG0SearchRecordNotAttestationSha256Prefix": "5e50555f",
+    "prefixesAreAcceptancePins": false,
+    "fullExactBytesAndSha256Required": true
+  }
+}

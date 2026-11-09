@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector10.10/critical-path-input.v1.json",
+  "title": "Sector 10.10 measured 21-sector DAG input",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "profile_id", "admitted_working_set_bytes", "reserved_resources", "nodes"],
+  "properties": {
+    "schema": {"const": "agng.sector10.10.critical-path-input.v1"},
+    "profile_id": {"type": "string", "minLength": 1},
+    "admitted_working_set_bytes": {"type": "integer", "minimum": 1},
+    "reserved_resources": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "nodes": {
+      "type": "array", "minItems": 21, "maxItems": 21,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["seat_id", "status", "dependencies", "measured_duration_ms", "measured_peak_bytes", "exclusive_resources", "writer_surfaces", "effect_class", "receipt_sha256"],
+        "properties": {
+          "seat_id": {"type": "string"},
+          "status": {"enum": ["READY", "BLOCKED", "COMPLETE", "UNKNOWN_EFFECT", "DORMANT_FENCED", "HISTORICAL_SUPERSEDED"]},
+          "dependencies": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+          "measured_duration_ms": {"type": "integer", "minimum": 0},
+          "measured_peak_bytes": {"type": "integer", "minimum": 0},
+          "exclusive_resources": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+          "writer_surfaces": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+          "effect_class": {"enum": ["LOCAL_REBUILDABLE", "LOCAL_DURABLE", "EXTERNAL_REVERSIBLE", "EXTERNAL_IRREVERSIBLE", "NONE"]},
+          "receipt_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+        }
+      }
+    }
+  }
+}

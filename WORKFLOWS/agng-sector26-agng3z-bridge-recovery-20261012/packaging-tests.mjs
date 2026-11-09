@@ -1,0 +1,32 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import {sha,reference,FLAGS} from '../agng-sector26-agng3z-producer-input-successor-20261004/common.mjs';
+import {LEDGER,ledgerContinuity} from './append-only-ledger.mjs';
+import {verifyManifest} from './verify-manifest.mjs';
+const first=Buffer.from('{"run":"original"}\n');
+const ref=(b,p=LEDGER)=>({path:p,bytes:b.length,sha256:sha(b)});
+test('identical ledger remains historical, not provider-policy admission',()=>{const r=ledgerContinuity(ref(first),ref(first),first);assert.equal(r.addedRecords,0);assert.equal(r.executionAdmission,false);assert.equal(r.providerPolicyReconciled,false);});
+test('new full-file pin preserves exact prefix and records additions only',()=>{const b=Buffer.concat([first,Buffer.from('{"run":"later","status":"NON_CANONICAL"}\n')]);const r=ledgerContinuity(ref(first),ref(b),b);assert.equal(r.addedRecords,1);assert.equal(r.historicalPrefix.sha256,sha(first));assert.equal(r.classification,'APPEND_ONLY_HISTORY_PRESERVED');assert.equal(r.providerPolicyReconciled,false);});
+test('ledger exception cannot repin another dependency',()=>assert.throws(()=>ledgerContinuity(ref(first,'/fixture/other'),ref(first),first),/LEDGER_PATH_ONLY/));
+test('changed historical bytes fail even if later JSON is valid',()=>{const b=Buffer.from('{"run":"replaced"}\n');assert.throws(()=>ledgerContinuity(ref(first),ref(b),b));});
+test('shortened ledger fails',()=>{const b=first.subarray(0,first.length-1);assert.throws(()=>ledgerContinuity(ref(first),ref(b),b),/LEDGER_PREFIX_SIZE/);});
+test('current pin must match exact supplied bytes',()=>assert.throws(()=>ledgerContinuity(ref(first),{...ref(first),sha256:'0'.repeat(64)},first),/LEDGER_CURRENT_PIN/));
+for(const [name,tail]of Object.entries({incomplete:'{"x":1}',invalid:'invalid\n',array:'[]\n',null:'null\n',empty:'\n',duplicate:'{"x":1,"x":2}\n'}))test('reject append '+name,()=>{const b=Buffer.concat([first,Buffer.from(tail)]);assert.throws(()=>ledgerContinuity(ref(first),ref(b),b));});
+function fixture(change=()=>{}){
+ const base=process.env.AGNG_TEST_TMP;assert.ok(base&&path.isAbsolute(base));
+ const root=fs.realpathSync(fs.mkdtempSync(base+'/package-'));
+ const code=root+'/fixture.mjs';fs.writeFileSync(code,'// inert fixture\n',{mode:0o600});
+ const node=reference(code),m={phase:'OFFLINE_CANDIDATE_ONLY',...FLAGS,independentAudit:false,runtimeSelected:false,files:[node],dependencies:[],node};
+ change({root,code,m});
+ const file=root+'/MANIFEST.v1.json';fs.writeFileSync(file,JSON.stringify(m),{mode:0o600});
+ return {root,code,file,manifest:reference(file)};
+}
+test('closed offline fixture verifies without admission',()=>{const f=fixture();const r=verifyManifest(f.file,f.manifest.sha256);assert.equal(r.files,1);assert.equal(r.green,false);assert.equal(r.engineStarts,0);});
+test('manifest digest substitution fails',()=>{const f=fixture();assert.throws(()=>verifyManifest(f.file,'0'.repeat(64)),/MANIFEST_PIN/);});
+test('changed candidate bytes fail',()=>{const f=fixture();fs.writeFileSync(f.code,'// changed');assert.throws(()=>verifyManifest(f.file,f.manifest.sha256));});
+test('unlisted file fails',()=>{const f=fixture();fs.writeFileSync(f.root+'/extra.txt','extra');assert.throws(()=>verifyManifest(f.file,f.manifest.sha256),/UNLISTED_OR_MISSING_FILE/);});
+test('unlisted directory fails',()=>{const f=fixture();fs.mkdirSync(f.root+'/nested');assert.throws(()=>verifyManifest(f.file,f.manifest.sha256),/FLAT_PHYSICAL_PACKAGE_ONLY/);});
+test('symlink entry fails',()=>{const f=fixture();fs.symlinkSync(f.code,f.root+'/alias');assert.throws(()=>verifyManifest(f.file,f.manifest.sha256),/FLAT_PHYSICAL_PACKAGE_ONLY/);});
+for(const flag of ['admitted','green','live','independentAudit','runtimeSelected'])test('reject authority promotion '+flag,()=>{const f=fixture(({m})=>{m[flag]=true;});assert.throws(()=>verifyManifest(f.file,f.manifest.sha256),/CANDIDATE_ONLY/);});

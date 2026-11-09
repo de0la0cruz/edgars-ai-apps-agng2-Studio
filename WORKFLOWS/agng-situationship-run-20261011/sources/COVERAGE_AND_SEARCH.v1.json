@@ -1,0 +1,103 @@
+{
+  "schema": "agng.situationship.coverage-and-search/1.0",
+  "observed_date": "2026-10-11",
+  "stage": "SOURCE_PREPARATION_ONLY",
+  "archive": {
+    "root": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE",
+    "metadata_count": 328,
+    "formats": {
+      ".txt": 310,
+      "[none]": 1,
+      ".zip": 1,
+      ".html": 1,
+      ".sha256": 1,
+      ".svg": 1,
+      ".json": 13
+    },
+    "metadata_inventory_file": "ARCHIVE_METADATA_INVENTORY.v1.json",
+    "file_count_is_not_read_count": true,
+    "selected_admitted_unique_files": 3,
+    "additional_partially_inspected_unadmitted_file": "C06",
+    "all_other_files": "NOT_CONTENT_REVIEWED_IN_THIS_TASK",
+    "format_limits": {
+      "txt": "Selected windows of 4 files inspected; 3 distinct files have admitted windows. Not whole-file or whole-archive reading.",
+      "zip": "Metadata inventoried; archive not expanded, internal formats/membership unknown.",
+      "html": "Metadata inventoried; local HTML not parsed for this task.",
+      "svg": "Metadata inventoried; no visual/text content review.",
+      "json": "Metadata inventoried; not treated as substantive corpus claims.",
+      "sha256": "Metadata inventoried; side-file presence is not verification of a source.",
+      "no_extension": "Metadata inventoried; format unclassified, content pending."
+    }
+  },
+  "graphify": {
+    "decision": "GRAPHIFY_UNAVAILABLE_UNDER_CURRENT_CONFIGURED_SIZE_CAP",
+    "graph_bytes": 788838883,
+    "loader_cap_bytes": 536870912,
+    "concept_absence_established": false,
+    "raw_graph_read": false,
+    "rebuild": false,
+    "cap_raised": false,
+    "fallback": "Owner-approved targeted repository/source reads for noncanonical direct draft; no Registry-derived compliance claim."
+  },
+  "public_web": {
+    "query_requests": 20,
+    "count_basis": "Executed web-search batches: 4+4+3+2+3+2+2; direct opens and finds additional.",
+    "log_precision": "Family-level summary of first 18 requests, not a lossless verbatim query log. Last two strings below are verbatim. Actual inspected URLs and passage locators are in SOURCE_ADMISSIONS and EXTERNAL_EXCERPTS.",
+    "query_families": [
+      "Pseudo-Dionysius Mystical Theology, Rolt translation, affirmation and negation",
+      "Freud Mourning and Melancholia, university-hosted primary PDF",
+      "Bataille eroticism, transgression and taboo, publisher/academic sources",
+      "Anderson and Green retrieval suppression; Hupbach episodic reconsolidation and replication",
+      "Eckhart in academic reference works and primary-sermon leads",
+      "Vattimo Belief, weak thought, kenosis and charity; university-press/IEP leads",
+      "Lacan need/demand/desire and object-cause in academic reference works",
+      "Derrida negative theology, denial and How to Avoid Speaking",
+      "Love regulation experimental study and ambiguous relationships"
+    ],
+    "verbatim_final_queries": [
+      "\"Bataille\" \"transgression\" \"taboo\" site.cambridge.org/core",
+      "\"Agency and Sovereignty\" \"Georges Bataille\" author"
+    ],
+    "admitted_external_records": 11,
+    "actual_surfaces": [
+      "Public publisher article pages (Springer Nature, PLOS)",
+      "PMC open article page",
+      "Author-hosted primary PDF (memorycontrol.net)",
+      "Institutional repository (University of Strathclyde)",
+      "CCEL public historical translation",
+      "Project Gutenberg historical translation",
+      "Stanford Encyclopedia of Philosophy (current and archived pages)",
+      "Internet Encyclopedia of Philosophy"
+    ],
+    "not_claimed": [
+      "Entire-web coverage",
+      "Closed JSTOR/publisher access",
+      "Google Scholar session/index coverage",
+      "Hidden/private/dark-web access",
+      "Complete research on every named interlocutor",
+      "Current meta-analysis or systematic clinical review"
+    ],
+    "access_failures": [
+      "Freud Penn PDF: no readable text passage reviewed",
+      "Bataille library PDF: timeout",
+      "OUP article and chapter: internal open errors; Hunter repository succeeded",
+      "PMC replication: CAPTCHA"
+    ],
+    "privacy": {
+      "personal_seed_queried": false,
+      "named_person_queried": false,
+      "identifying_investigation": false
+    }
+  },
+  "component_coverage": {
+    "Registry": "NOT_LOADED_OR_MUTATED; no Registry-derived status",
+    "Exchange": "NOT_EXECUTED_OR_MUTATED",
+    "Graphify": "Navigation attempted, blocked by configured cap; approved fallback used",
+    "S13": "NO_RUNTIME_ROUTE_CLAIM",
+    "S26": "NOT_EXECUTED_NOT_AUDITED",
+    "RASe": "No same-run five-terminal evidence claimed",
+    "Research": "NOT_STARTED_SEPARATE_TASK",
+    "Generations": "NOT_STARTED_PENDING_RESEARCH_AUDIT"
+  },
+  "assurance": "C0 author/source checks only; independent Research and Generation audits remain unperformed."
+}

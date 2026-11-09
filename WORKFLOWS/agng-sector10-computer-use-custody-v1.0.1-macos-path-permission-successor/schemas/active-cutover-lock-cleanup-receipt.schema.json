@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/active-cutover-lock-cleanup-receipt.v1.json",
+  "title": "Sector 10 successful ACTIVE cutover with unresolved singleton cleanup",
+  "description": "The ACTIVE outcome is established, but the cutover lock was not safely removed. Repeat cutover is forbidden; only lock reconciliation remains.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "terminal", "activeConfigSha256", "authorizationRecordSha256", "successfulCutoverReceiptPath", "successfulCutoverReceiptSha256", "lockPath", "failureCode", "failureMessageSha256", "activeOutcomeEstablished", "lockCleanupEstablished", "ownerAenReconciliationRequired", "externalEffectsAuthorized", "recordedAtUtc"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR10_ACTIVE_CUTOVER_LOCK_CLEANUP_RECEIPT"},
+    "terminal": {"const": "ACTIVE_RUNTIME_ESTABLISHED_LOCK_CLEANUP_RECONCILIATION_REQUIRED"},
+    "activeConfigSha256": {"$ref": "#/$defs/sha256"},
+    "authorizationRecordSha256": {"$ref": "#/$defs/sha256"},
+    "successfulCutoverReceiptPath": {"$ref": "#/$defs/absolutePath"},
+    "successfulCutoverReceiptSha256": {"$ref": "#/$defs/sha256"},
+    "lockPath": {"$ref": "#/$defs/absolutePath"},
+    "failureCode": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]{1,127}$"},
+    "failureMessageSha256": {"$ref": "#/$defs/sha256"},
+    "activeOutcomeEstablished": {"const": true},
+    "lockCleanupEstablished": {"const": false},
+    "ownerAenReconciliationRequired": {"const": true},
+    "externalEffectsAuthorized": {"const": false},
+    "recordedAtUtc": {"type": "string", "format": "date-time"}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "absolutePath": {"type": "string", "pattern": "^/", "maxLength": 4096}
+  }
+}

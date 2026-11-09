@@ -1,0 +1,54 @@
+{
+  "$schema": "https://agng.local/schemas/aen/a1/source-acquisition-receipt.v1.json",
+  "schemaVersion": 1,
+  "kind": "agng.aen.a1.source-acquisition-receipt.v1",
+  "status": "SOURCE_IDENTITY_AND_ARCHIVE_ENVELOPE_RECONCILED",
+  "repository": "https://github.com/cosmos/evm.git",
+  "tag": "v0.7.0",
+  "commit": "f4ab9a3e3fbe353468327d5cacda94b33b41ed11",
+  "tree": "b92397783999d67d210c7577498fa4cffce9fe5b",
+  "commitTimestamp": "2026-05-05T17:03:43-04:00",
+  "cleanCheckoutVerified": true,
+  "currentCodeloadObservation": {
+    "url": "https://codeload.github.com/cosmos/evm/tar.gz/refs/tags/v0.7.0",
+    "bytes": 5384362,
+    "sha256": "cfa98e8715db1108ef2c58359d2a0814049136d54681e876235fd4a4c4a7caa1",
+    "topLevelPrefix": "evm-0.7.0/",
+    "extractedFileCount": 1435
+  },
+  "priorManifestObservation": {
+    "sha256": "28726510565700a2cf857c3daef6c9f9d25dfe07533661a57c39a3993ccf64de",
+    "bytes": null,
+    "reproduced": false,
+    "disposition": "HISTORICAL_ENVELOPE_OBSERVATION_NOT_CURRENT_SOURCE_IDENTITY"
+  },
+  "deterministicGitArchive": {
+    "command": "git -C $SOURCE_DIR archive --format=tar.gz --prefix=cosmos-evm-v0.7.0/ f4ab9a3e3fbe353468327d5cacda94b33b41ed11 > cosmos-evm-v0.7.0.tar.gz",
+    "bytes": 5386624,
+    "sha256": "7b6d27609679749510546bdb637ea3ecfa9edf282e842ccb1bbb06c0d050d2d2",
+    "independentRunCount": 3,
+    "allRunsByteIdentical": true,
+    "topLevelPrefix": "cosmos-evm-v0.7.0/",
+    "extractedFileCount": 1435
+  },
+  "contentComparison": {
+    "method": "extract both archives, normalize only the top-level directory name, then recursively compare file bytes and paths",
+    "result": "BYTE_IDENTICAL_SOURCE_CONTENT",
+    "meaning": "The current codeload envelope and deterministic git archive encode the same selected tree, but their archive bytes and top-level prefixes differ."
+  },
+  "buildInputPolicy": {
+    "authoritativeIdentity": "commit plus Git tree",
+    "transportEnvelope": "deterministic git archive",
+    "remoteAddForbidden": true,
+    "mutableTagAsBuildInputForbidden": true,
+    "networkFetchDuringCompileForbidden": true
+  },
+  "reconciliation": {
+    "status": "COMPLETE_AT_A1",
+    "historicalObservationPreserved": true,
+    "historicalBytesReproduced": false,
+    "selectedBuildIdentity": "commit f4ab9a3e3fbe353468327d5cacda94b33b41ed11 plus tree b92397783999d67d210c7577498fa4cffce9fe5b",
+    "selectedTransportEnvelopeSha256": "7b6d27609679749510546bdb637ea3ecfa9edf282e842ccb1bbb06c0d050d2d2",
+    "meaning": "The historical codeload hash remains evidence of an earlier envelope. The selected build contract now binds immutable commit/tree identity and the independently reproducible git-archive envelope without claiming the earlier bytes were reproduced."
+  }
+}

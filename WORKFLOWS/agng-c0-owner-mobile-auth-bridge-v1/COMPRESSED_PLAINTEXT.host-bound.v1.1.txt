@@ -1,0 +1,512 @@
+================================================================================
+AGNG C0 OWNER MOBILE AUTH BRIDGE v1.1 — HOST-BOUND COMPRESSED PLAIN TEXT
+Package successor of: WORKFLOWS/agng-c0-owner-mobile-auth-bridge-v1
+This file: COMPRESSED_PLAINTEXT.host-bound.v1.1.txt
+Supersedes compressed v1 for THIS host/worktree only. v1 files stay immutable.
+Class: TEXT-ONLY AUDITABLE WORKFLOW (no live secrets, no auto-install)
+Terminal (spec): C0_OWNER_MOBILE_BRIDGE_SPEC_AUDITED_READY_TO_INSTALL
+Terminal (live, later): C0_OWNER_MOBILE_BRIDGE_LIVE_SMOKE_GREEN
+Does NOT unpark E1/E3/E5/E6/E7. Does NOT mint E4. Does NOT start/sign/broadcast.
+================================================================================
+
+0. PURPOSE (THIS CHECKOUT ONLY)
+--------------------------------
+Two-way Owner authorization pipe on Edgars-Air for one worktree:
+  Agentastic C0 (need Owner predicate) --Pushover/APNs--> Owner iPhone
+  iPhone (Approve/Deny/Edit/Route) --Tailscale SSH--> this worktree's state files
+Lead notifier: C0 only.
+Routable peers: A0, G0 (triad roots), A1 (non-root UI pen).
+Not a fourth root. Not Cursor-owned. Not A1-owned. Not auto sign/broadcast/deploy.
+Phone APPROVED ≠ aenmesh OWNER_APPROVED ≠ E4 GREEN ≠ Cosmos/Netlify/Supabase effect.
+
+Why this exists here: Owner is often away from the AEN owner TUI
+(terminal 210B7DE9). This pipe captures a requestId-scoped human predicate
+so C0 can admit + hand off. Cryptographic Owner seals still happen only on
+the owner CLI/TUI (TTY, AEN_ROOT_ID unset). G0 cannot forge OWNER_APPROVED.
+
+1. PARTICIPANTS (LIVE BINDINGS 2026-08-14 — CONFIRM BEFORE INSTALL)
+-------------------------------------------------------------------
+Worktree (exact):
+  /Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2
+OS user: edgardelacruz
+Host: Edgars-Air
+Agentastic instance UUID (from live endpoint subjects):
+  98C04EC8-C271-4A5E-8179-FCA33F789026
+Agentastic send instance (observed): 38185
+AEN DB: /Users/edgardelacruz/.aen-mesh/state/aen-continuity.sqlite3
+Epoch: epoch_local_20260813_9cb592af  fence=1  status=CURRENT
+Triad state at last G0 aen_status: GREEN pairs SEALED; W5–W8 GREEN.
+Surfaces: PARKED except E4. Per-exact-E-claim release is in force
+  (docs/EXECUTION_AUTHORITY.md live-ratchet 2026-08-14).
+
+C0  LEAD. Codex. Source / blockchain-bridge / application integration.
+    endpoint: agentastic://98C04EC8-C271-4A5E-8179-FCA33F789026/1BAB5740-A4A2-41E8-B91D-2C60BADD55CC/C0
+    terminal: 1BAB5740-A4A2-41E8-B91D-2C60BADD55CC
+    inbox:    .agng/inbox/c0/incoming/
+    Agentastic inbox: .agentastic/inbox/1BAB5740-A4A2-41E8-B91D-2C60BADD55CC.md
+    Opens this pipe. Admits replies. Emits referential handoffs.
+    Does not write A0/G0/A1 held scopes. Does not self-approve E4.
+
+A0  PEER ROOT. Claude. Independent audit / Owner-facing verification.
+    endpoint: agentastic://98C04EC8-C271-4A5E-8179-FCA33F789026/60C5A837-E8D5-4414-B7EA-E85721EF841D/A0
+    terminal: 60C5A837-E8D5-4414-B7EA-E85721EF841D
+    inbox:    .agng/inbox/a0/incoming/
+    Agentastic inbox: .agentastic/inbox/60C5A837-E8D5-4414-B7EA-E85721EF841D.md
+    Validator of pair C0-G0 only. Accountable Claude-domain root for A1.
+    When ROUTE:A0: audit/verify exact bytes. Never opens this pipe as lead.
+    Never self-validates A0-G0 or G0 readiness.
+
+G0  PEER ROOT. Grok. External-provider / public-deployment lane + A0-C0 validator.
+    endpoint: agentastic://98C04EC8-C271-4A5E-8179-FCA33F789026/D94C140A-FE85-4DB5-BDE0-BDD41115AC12/G0
+    terminal: D94C140A-FE85-4DB5-BDE0-BDD41115AC12
+    inbox:    .agng/inbox/g0/incoming/
+    fork-a:   .agng/fork-a/g0/w8/
+    Agentastic inbox: .agentastic/inbox/D94C140A-FE85-4DB5-BDE0-BDD41115AC12.md
+    Validator of pair A0-C0 and of A0 W5–W8 only.
+    When ROUTE:G0: verify + E-gates; execute only if that exact surface is
+    READY and remaining gates green. Standing: file-transport every AEN
+    approval/result back to C0 source. Auto-loop (session-lived) may approve
+    C0 WORK_PACKAGE + CUSTODY_ALLOCATION only — NEVER EXTERNAL_ACTION,
+    chain/sign/broadcast/deploy, or this mobile pipe.
+    Cannot mint OWNER_APPROVED via MCP.
+
+A1  NON-ROOT UI PEN. Claude. role_id=A1.UI_BUILDER. Not a triad root.
+    terminal (current): 612102C2-CF69-4FF1-9047-79B3168E6129
+    Agentastic inbox: .agentastic/inbox/612102C2-CF69-4FF1-9047-79B3168E6129.md
+    Identity source: .agentastic/a1-launch/A1_BOOTSTRAP.md
+                     .context/a1-ui-builder/role/A1_ROLE_PROJECTION_AND_WORK_ORDER.txt
+    Accountable root: A0. Dispatcher / admitter: G0.
+    Standing pen: ordinary UI source under current WO + lease + fence.
+    NO triad / PEACH ceremony / custody mint / validator / chain / E-gate /
+    Netlify / Supabase / secret / aen_* authority.
+    When ROUTE:A1: bounded UI/pen write only, exact allowed paths.
+    Never opens this pipe. Never receives AEN_* / NETLIFY_* / SUPABASE_* /
+    AEN_SIGN / AEN_BROADCAST. Such a route → QUARANTINED.
+    A1 silence never blocks triad progress.
+
+CUR0 / Cursor  OFF THIS PIPE. v5 class BOUNDED_HARD_PEN; requiredForProgress=false.
+    Distinct from A1. Cursor silence never blocks this bridge.
+
+Owner  Sole human. iPhone = mobile predicate. Owner TUI 210B7DE9 = Ed25519
+    aenmesh owner approve --confirm <req_*> (TTY; env -u AEN_ROOT_ID).
+    Both can exist; they are not interchangeable.
+
+2. LOCAL BINDINGS (CONFIRM; NOT SECRETS)
+----------------------------------------
+Role-map topology: .agentastic/role-map.v5-triad.json
+  status=CURRENT_TRIAD_SOURCE_TOPOLOGY  canonicalRoots=[A0,C0,G0]
+  A1 is EXTRA-TRIAD — not listed in v5; do not invent a fourth root.
+DO NOT follow .agentastic/role-map-LATEST.path for this bridge.
+  Observed 2026-08-14: LATEST.path → role-map.v4.json (stale terminals,
+  e.g. G0 42857D4B). v4 is historical. Live terminals are §1.
+
+Bridge root (this worktree only):
+  .agng/state/c0/owner-mobile-bridge/
+  abs: $HOME/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/c0/owner-mobile-bridge
+Shortcut name (exact): AGNG_C0_OwnerAction
+Pushover app (suggested): AGNG-C0-Owner-Gate  (tokens outside git)
+requestId: C0-<UTC compact Z>-<8 hex>   e.g. C0-20260814T165300Z-a1b2c3d4
+  Always C0-prefixed (C0 is lead), even when suggestedRoute=ROUTE:A1.
+
+Tailscale IPv4: CANDIDATE 100.85.12.105 — UNCONFIRMED at v1.1 authoring.
+  Owner MUST confirm live (`tailscale ip -4` on Edgars-Air) and store in
+  out-of-git env AGNG_BRIDGE_TAILSCALE_IPV4. Shortcut must read that
+  confirmed value; do not bake the candidate into the Shortcut until
+  Owner writes CONFIRMED in the audit checklist.
+
+Env (never commit; never put in Pushover body):
+  AGNG_PUSHOVER_TOKEN  AGNG_PUSHOVER_USER
+  AGNG_BRIDGE_ROOT     (default = bridge abs path above)
+  AGNG_BRIDGE_DEFAULT_TTL_SEC=900
+  AGNG_BRIDGE_TAILSCALE_IPV4
+  AGNG_BRIDGE_SSH_USER=edgardelacruz
+  AGNG_BRIDGE_WORKTREE (must equal the exact worktree path above)
+
+3. CONSTITUTION (AXIOMS) — v1 PLUS HOST-BOUND DELTAS
+----------------------------------------------------
+1  INDEXED ≠ INSTALLED ≠ SMOKE_GREEN ≠ E4_AUTHORIZED ≠ EXTERNAL_EFFECT
+2  C0 notifies; Owner decides; A0/G0/A1 execute only after exact route +
+   remaining custody/lease/E-gates for that actor
+3  Mobile APPROVED is Owner predicate for requestId — not a surface effect
+   and not aenmesh OWNER_APPROVED
+4  One request → one response → one admission (idempotent; no replay mutate)
+5  Fail closed (timeout/malformed/secret-like/ambiguous/wrong worktree →
+   EXPIRED/QUARANTINED)
+6  No secrets in worktree / Pushover body / response files / PEACH / MCP
+7  Cursor silence never blocks this bridge. A1 silence never blocks triad.
+8  Archive completed requests; never rewrite to invent green
+9  NEW: empty ROUTE is legal ONLY for LOCAL_* and OWNER_TEXT_EDIT.
+   AEN_* / NETLIFY_* / SUPABASE_* with empty route → QUARANTINED
+10 NEW: one requestId carries exactly one effectClass. Phone APPROVED
+   cannot release E1–E7 together (per-exact-E-claim)
+11 NEW: this pipe MUST NOT double-gate C0 WORK_PACKAGE or CUSTODY_ALLOCATION
+   already covered by the G0 auto-loop. Mobile is for EXTERNAL, dangerous
+   local, Owner text, and A1 UI-pen predicates
+12 NEW: worktreeAbsPath in request.v1.json MUST equal this checkout or
+   Shortcut refuses to write
+13 NEW: A1 is routable and non-custodial. ROUTE:TRIAD = A0+C0+G0 only
+
+Forbidden from this bridge alone: mint custody/handshake/pair seal; flip
+E1–E7; sign/broadcast; Netlify --prod; Supabase prod mutate; exfil secrets;
+treat phone APPROVED as aenmesh approve; let A0/G0/A1 open the pipe as lead;
+route provider/effect classes to A1; follow stale v4 terminals.
+
+4. ARCHITECTURE (THIS HOST)
+---------------------------
+[A0 audit] [G0 provider+validator] [A1 UI pen]
+                    \         |         /
+                     \        |        /
+                      [ C0 LEAD notifier ]
+                              |
+                     needs Owner predicate
+                              v
+  .agng/state/c0/owner-mobile-bridge/requests/<requestId>/
+                              |
+                     HTTPS POST api.pushover.net/1/messages.json
+                              v
+                     APNs → Owner iPhone
+                              |
+                     tap URL → Shortcut AGNG_C0_OwnerAction
+                              |
+                     SSH user edgardelacruz @ AGNG_BRIDGE_TAILSCALE_IPV4
+                     write ONLY under this worktree bridge root
+                              |
+                     C0 polls/admits → route:
+                       ROUTE:C0 / empty (local classes only)
+                       ROUTE:A0  → .agng/inbox/a0/incoming/ + Agentastic A0 inbox
+                       ROUTE:G0  → .agng/inbox/g0/incoming/ + Agentastic G0 inbox
+                       ROUTE:A1  → Agentastic A1 inbox 612102C2… (UI class only)
+                       ROUTE:TRIAD → A0 and G0 inboxes; C0 retains lead;
+                                     does NOT include A1
+
+Per-request files:
+  request.v1.json | status.v1.txt | prepop.v1.txt (opt)
+  response.v1.txt | admit.v1.json | pushover.v1.json (non-secret meta)
+Active: requests/<id>/   Done: archive/<id>/
+Atomic write: response.v1.txt.tmp + status.v1.txt.tmp → rename. Reject if
+status ≠ PENDING or response.v1.txt already exists.
+
+Deep link:
+  shortcuts://run-shortcut?name=AGNG_C0_OwnerAction&input=text&text=<MODE>%7C%7C<requestId>
+  MODE ∈ BINARY | EDIT
+  Encode || as %7C%7C
+
+5. ROUTING GRAMMAR (response.v1.txt first line)
+-----------------------------------------------
+Format: STATUS||ROUTE||BODY
+Split on || into at most 3 fields; extra || stay inside BODY.
+
+STATUS: APPROVED | DENIED | MODIFIED | NEED_INFO
+
+ROUTE (field 2):
+  (empty)          legal iff effectClass ∈ {LOCAL_DANGEROUS, LOCAL_PUBLISH_PREP,
+                   OWNER_TEXT_EDIT, OTHER}. Else QUARANTINED
+  ROUTE:C0         stay on C0
+  ROUTE:A0         A0 independent audit/verify
+  ROUTE:G0         G0 verify + remaining E-gates + provider/publish ops
+  ROUTE:A1         A1 UI pen only; require effectClass=A1_UI_PEN_REQUEST
+                   (or OWNER_TEXT_EDIT with allowedRoutes containing ROUTE:A1)
+  ROUTE:TRIAD      A0+C0+G0 owner-request (not solo effect; A1 excluded)
+  ROUTE:A0,G0      fan-out (PARALLEL only if BODY contains token PARALLEL)
+  ROUTE:A0,A1      legal only for A1_UI_PEN_REQUEST (A0 audits A1 UI bytes)
+  ROUTE:G0,A1      QUARANTINED (A1 is not a deploy sink)
+  ROUTE:A0,G0,A1   QUARANTINED (A1 is not triad)
+  unknown / CUR0 / Cursor / G1 / G2 / G3 → QUARANTINED
+
+BODY: free text; digests, req_*, pub_*, effect tags OK.
+  Forbidden: tokens, PEM, Keychain, AEN_ROOT_ID, Pushover keys, SSH keys,
+  mnemonic, .env values. Secret-like → redact + QUARANTINED.
+  Never exec BODY as shell.
+
+allowedRoutes (on request.v1.json) is the only menu C0 may honor.
+Owner typing a route outside allowedRoutes → QUARANTINED (do not “fix”).
+
+iPhone BINARY menu (enabled items depend on allowedRoutes):
+  Approve (C0 only)              APPROVED|||          [local classes only]
+  Approve → route G0             APPROVED||ROUTE:G0||
+  Approve → route A0             APPROVED||ROUTE:A0||
+  Approve → route A1             APPROVED||ROUTE:A1|| [UI class only]
+  Approve → route TRIAD          APPROVED||ROUTE:TRIAD||
+  Deny                           DENIED|||
+
+C0 parse:
+  DENIED → stop; archive; no peer handoff
+  MODIFIED → apply BODY only to the local path named in request; route only
+             if field 2 set AND in allowedRoutes; else re-gate
+  APPROVED + empty/C0 → C0 local resume IFF class is local; else QUARANTINE
+  APPROVED + route → emit referential PEACH/file handoff (not a secret;
+             completionCanSatisfyTriadGate=false)
+  NEED_INFO → new requestId (do not mutate old)
+
+6. THREAT MODEL (THIS HOST)
+---------------------------
+Assets: Owner approval predicate; Tailscale reach to Edgars-Air;
+  Pushover account; triad continuity; A1 UI pen scope; this worktree.
+Mitigate:
+  phone lock; no secrets in push; per-requestId dirs; PENDING-only write;
+  Shortcut SSH confined to bridge root + exact worktreeAbsPath;
+  explicit allowedRoutes; TTL 900s default; never treat APPROVED as
+  broadcast; refuse stale v4 terminals; refuse sibling *-worktrees/*;
+  A1 cannot widen deny/allow settings via this pipe.
+Non-protections: not Ed25519 Owner seal; not hardware Cosmos keys;
+  fails if Tailscale down; fails if 100.85.12.105 is not this host.
+Known adjacent: A1 permission fence historically not-yet-effective
+  (ntl alias). This bridge must not ask A1 to run netlify/ntl.
+
+7. DESKTOP LISTENER CONTRACT (C0-OWNED)
+---------------------------------------
+open_request:
+  require leadRoot=C0 and worktreeAbsPath=exact checkout
+  require allowedRoutes non-empty
+  if effectClass is AEN_* / NETLIFY_* / SUPABASE_*:
+    require suggestedRoute ∈ {ROUTE:G0, ROUTE:A0, ROUTE:TRIAD, ROUTE:A0,G0}
+    require subjectSha256 (64 hex)
+    optional aenRequestId (req_[0-9a-f]{32}) — BIND, do not approve
+  if effectClass is A1_UI_PEN_REQUEST:
+    require suggestedRoute=ROUTE:A1
+    require a1TerminalId=612102C2-CF69-4FF1-9047-79B3168E6129
+    require a1Eligible=true
+    forbid aenRequestId unless it is a non-exec UI-only note
+  write request.v1.json + status PENDING + optional prepop
+  POST https://api.pushover.net/1/messages.json
+    title: AGNG C0 · <effectClass>
+    message: requestId + summary + TTL + suggestedRoute (no tokens)
+    url: deep link above
+    priority: 0 default; 1 for AEN_* / NETLIFY_PROD / SUPABASE;
+              never 2 without Owner opt-in
+  poll 0.5–1.0s until response parseable or expiresAtUtc → EXPIRED
+  admit.v1.json + archive; return
+    {status, route, body, requestId, admitSha256, aenRequestId?}
+
+request.v1.json required:
+  schemaVersion=1.1, documentClass=C0_OWNER_MOBILE_REQUEST,
+  requestId, openedAtUtc, expiresAtUtc, leadRoot=C0,
+  mode=BINARY|EDIT, effectClass, subjectSummary≤240,
+  worktreeAbsPath, hostHint=Edgars-Air,
+  agentasticInstanceId=98C04EC8-C271-4A5E-8179-FCA33F789026,
+  leadTerminalId=1BAB5740-A4A2-41E8-B91D-2C60BADD55CC,
+  epochId=epoch_local_20260813_9cb592af, fence=1,
+  allowedRoutes[]
+optional: subjectSha256 (required for AEN_* / NETLIFY_* / SUPABASE_*),
+  suggestedRoute, aenRequestId, tty, peerContext, priority,
+  a1Eligible, a1TerminalId
+
+peerContext recommended:
+  {A0:60C5A837-…, G0:D94C140A-…, A1:612102C2-…, ownerTui:210B7DE9}
+
+effectClass enum:
+  LOCAL_DANGEROUS | LOCAL_PUBLISH_PREP | OWNER_TEXT_EDIT | OTHER
+  | A1_UI_PEN_REQUEST
+  | AEN_EXTERNAL_REQUEST | AEN_SIGN_REQUEST | AEN_BROADCAST_REQUEST
+  | NETLIFY_PREVIEW_REQUEST | NETLIFY_PROD_REQUEST
+  | SUPABASE_MUTATION_REQUEST
+
+status.v1.txt:
+  PENDING|APPROVED|DENIED|MODIFIED|NEED_INFO|EXPIRED|QUARANTINED
+
+8. iOS SHORTCUT BLUEPRINT (AGNG_C0_OwnerAction)
+-----------------------------------------------
+SSH Host: $AGNG_BRIDGE_TAILSCALE_IPV4 (Owner-confirmed)
+User: edgardelacruz | prefer key auth | no password in Shortcut
+ROOT=$HOME/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/c0/owner-mobile-bridge/requests/$RequestId
+
+A Unpack: Split Input on || → TargetMode, RequestId; stop if RequestId
+  empty or does not match ^C0-[0-9]{8}T[0-9]{6}Z-[0-9a-f]{8}$
+B Guard (SSH read-only first):
+  test -f $ROOT/request.v1.json
+  test "$(head -1 $ROOT/status.v1.txt)" = PENDING
+  test ! -e $ROOT/response.v1.txt
+  python/jq: worktreeAbsPath == exact checkout (else alert; no write)
+C BINARY: optional head request.v1.json (effectClass, allowedRoutes);
+  Choose from Menu — show only routes in allowedRoutes;
+  SSH atomic printf of response + status
+D EDIT: cat prepop.v1.txt → Ask for Input (default=prepop) →
+  printf 'MODIFIED||%s\n' "$CleanedText"
+  (Owner may type MODIFIED||ROUTE:A1||… if that route is allowed)
+E unknown mode / failed guard: alert; no SSH write
+
+Never: arbitrary shell from BODY; call Netlify/ntl/Cosmos/Supabase/aenmesh;
+write triad GREEN; write outside $ROOT; follow a different worktree.
+
+9. AEN TRIAD + A1 INTEGRATION
+-----------------------------
+Phone APPROVED = human predicate for requestId ≈ intent for E4,
+NOT automatic E4 GREEN and NOT aenmesh OWNER_APPROVED.
+
+Sequence — authorize + publish AEN (G0 lane):
+  1 triad preflight (aen_status; this epoch/fence; pairs SEALED)
+  2 C0 prepare bytes+digest; do not claim Git provenance
+  3 C0 mobile gate effectClass=AEN_EXTERNAL_REQUEST
+       suggestedRoute=ROUTE:G0 allowedRoutes=[ROUTE:G0,ROUTE:A0,ROUTE:TRIAD]
+       subjectSha256 required; bind aenRequestId if one already exists
+  4 Owner Approve→G0
+  5 C0 admit + C0_TO_G0_OWNER_MOBILE_ROUTED_HANDOFF
+       → .agng/inbox/g0/incoming/  (json + sha256 + .ready last)
+  6 G0 verify exact bytes + remaining E-gates; refuse if red
+  7 Owner cryptographic E4 / aenmesh owner approve on TUI 210B7DE9
+     if the bound aenRequestId still requires OWNER_APPROVED
+  8 only then G0 publish/sign/broadcast under that exact surface law
+  9 G0 file-transports result back to C0 (standing always-broadcast)
+
+Handoff flags (all routed docs):
+  documentClass:
+    C0_TO_G0_OWNER_MOBILE_ROUTED_HANDOFF
+    C0_TO_A0_OWNER_MOBILE_ROUTED_HANDOFF
+    C0_TO_A1_OWNER_MOBILE_ROUTED_HANDOFF
+    C0_TO_TRIAD_OWNER_MOBILE_ROUTED_HANDOFF
+  completionCanSatisfyTriadGate=false
+  custodyEffectAllowed=false
+  deliveryRequiredForProgress=false
+  semanticOutcomeEstablished=false
+
+Sequence — A1 UI pen:
+  1 C0 (or G0 via C0) names exact UI paths + current WO/lease
+  2 C0 mobile gate effectClass=A1_UI_PEN_REQUEST suggestedRoute=ROUTE:A1
+  3 Owner Approve→A1
+  4 C0 admit + C0_TO_A1 handoff to Agentastic inbox 612102C2…
+  5 A1 writes only listed UI paths; returns receipt; does not self-admit
+  6 G0 admits UI bytes if integration required; A0 audits if ROUTE:A0,A1
+  Phone APPROVED does not grant A1 Netlify, ntl, settings writes, or deploy.
+
+Do not open this pipe for C0 WORK_PACKAGE / CUSTODY_ALLOCATION that the
+G0 auto-loop already covers. If a mobile request is opened on those
+classes by mistake → C0 QUARANTINE and tell Owner “use auto-loop / TUI”.
+
+10. C0 LEAD PROMPT (STANDING — THIS PANE)
+-----------------------------------------
+Bind to Agentastic C0 terminal 1BAB5740… / instance 38185 only.
+Open BINARY/EDIT when: dangerous local, external-prep, Owner text, or
+A1 UI-pen predicate is needed. Not for read-only. Not for auto-loop classes.
+After reply: follow §5. Hard bans: invent APPROVED; secrets in push;
+auto-unpark surfaces; A0/G0/A1 opening this pipe as lead; empty-route
+resume on AEN/provider class; routing A1 a provider effect.
+
+11. WAVES / MACHINE ORDER (HOST-BOUND)
+--------------------------------------
+W0 Spec audit of THIS v1.1 host-bound text → SPEC_AUDITED_READY_TO_INSTALL
+W1 Out-of-git secrets: Pushover + Tailscale confirm + SSH key
+   Owner records live IPv4 into AGNG_BRIDGE_TAILSCALE_IPV4
+W2 mkdir -p this worktree .agng/state/c0/owner-mobile-bridge/{requests,archive}
+W3 Build Shortcut AGNG_C0_OwnerAction; disposable C0-TEST on this host
+W3b Fail-closed drills (must QUARANTINE, not green):
+     empty route + AEN_EXTERNAL_REQUEST
+     ROUTE:A1 + AEN_EXTERNAL_REQUEST
+     ROUTE:G0 + A1_UI_PEN_REQUEST
+     worktreeAbsPath pointing at a *-worktrees/* sibling
+W4 Desktop helper later (C0-owned; no tokens in git)
+W5 Bind this C0_LEAD prompt to pane 1BAB5740…
+W6 Live smoke: BINARY LOCAL_DANGEROUS + dry ROUTE:G0 (no publish)
+   + dry ROUTE:A1 (no UI write) → LIVE_SMOKE_GREEN
+W7 AEN-class only after triad+exact remaining E-gates+TUI seal if required
+
+M0–M18: read fence → bind C0 lead 1BAB5740 → confirm v5 triad NOT v4
+LATEST.path → refuse E4 claim → confirm A1 is 612102C2 extra-triad →
+audit docs → Owner confirms Tailscale IPv4 → mkdir → Shortcut →
+open request → Pushover → poll → parse grammar + allowedRoutes →
+admit/archive → peer handoff if routed → G0 rebroadcast to C0 if G0 →
+external only if gates allow → never replay archived APPROVED →
+never treat smoke as unpark
+
+12. SCENARIOS
+-------------
+A. AEN VIA G0 (happy path)
+   C0 prepare subjectSha256 → BINARY AEN_EXTERNAL_REQUEST
+   allowedRoutes=[ROUTE:G0,ROUTE:A0,ROUTE:TRIAD] suggestedRoute=ROUTE:G0
+   → Pushover → Owner Approve→G0
+   → SSH APPROVED||ROUTE:G0||EFFECT:AEN_PUBLISH subjectSha256:<hex>
+   → C0 admit → C0_TO_G0 handoff → G0 checks E-gates → refuse if red
+   → Owner TUI seal if aenRequestId still PENDING → G0 executes only then
+   → G0 broadcasts receipt to C0 source
+   Deny / missing digest / Tailscale down / secrets / empty route →
+   hold/expire/quarantine/redact
+
+B. A1 UI PEN (happy path)
+   C0 BINARY A1_UI_PEN_REQUEST suggestedRoute=ROUTE:A1
+   allowedRoutes=[ROUTE:A1,ROUTE:A0,ROUTE:C0]
+   subjectSummary names exact UI paths under apps/web (or current A1 manifest)
+   → Owner Approve→A1 → C0_TO_A1 Agentastic inbox 612102C2
+   → A1 implements listed UI only → receipt; no deploy
+   If Owner picks Approve→G0 on this class → QUARANTINED (wrong sink)
+
+C. A0 AUDIT OF C0 BYTES
+   BINARY OTHER or AEN_EXTERNAL_REQUEST suggestedRoute=ROUTE:A0
+   → APPROVED||ROUTE:A0||Independent audit of subjectSha256:<hex>
+   A0 verifies; does not publish; does not open a new mobile gate
+
+13. EXAMPLES (THIS WORKTREE)
+----------------------------
+Request AEN (abbrev):
+  requestId C0-20260814T165312Z-a1b2c3d4  mode BINARY
+  effectClass AEN_EXTERNAL_REQUEST  suggestedRoute ROUTE:G0
+  allowedRoutes ["ROUTE:G0","ROUTE:A0","ROUTE:TRIAD"]
+  worktreeAbsPath /Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2
+  leadTerminalId 1BAB5740-A4A2-41E8-B91D-2C60BADD55CC
+  subjectSha256 <64 hex>  aenRequestId req_<32 hex> (if already opened)
+  priority 1
+
+Request A1 UI (abbrev):
+  requestId C0-20260814T170001Z-b2c3d4e5  mode BINARY
+  effectClass A1_UI_PEN_REQUEST  suggestedRoute ROUTE:A1
+  allowedRoutes ["ROUTE:A1","ROUTE:A0"]
+  a1Eligible true  a1TerminalId 612102C2-CF69-4FF1-9047-79B3168E6129
+  subjectSummary "apps/web handshake-operations dashboard copy only"
+
+Responses:
+  APPROVED|||                                            (local classes only)
+  APPROVED||ROUTE:G0||EFFECT:AEN_PUBLISH subjectSha256:<hex> under E-gates
+  APPROVED||ROUTE:A0||Independent audit of subjectSha256:<hex>
+  APPROVED||ROUTE:A1||Exact UI paths in subjectSummary; no deploy
+  APPROVED||ROUTE:TRIAD||Open triad owner-request; A1 excluded
+  DENIED|||Hold. Do not publish.
+  MODIFIED|||Use alternate path…; re-open BINARY for ROUTE:G0
+  NEED_INFO|||Which chain id and H1 digest?
+
+Illegal (must QUARANTINE):
+  APPROVED|||                     on AEN_EXTERNAL_REQUEST
+  APPROVED||ROUTE:A1||            on AEN_EXTERNAL_REQUEST
+  APPROVED||ROUTE:G0||            on A1_UI_PEN_REQUEST
+  APPROVED||ROUTE:CUR0||
+  APPROVED||ROUTE:A0,G0,A1||
+
+Pushover (secrets from env):
+  POST /1/messages.json
+  url=...&text=BINARY%7C%7CC0-20260814T165312Z-a1b2c3d4
+
+14. OWNER AUDIT CHECKLIST
+-------------------------
+[ ] v1.1 host-bound text + constitution + architecture + threat + routing OK
+[ ] Participants bound: C0 1BAB5740, A0 60C5A837, G0 D94C140A, A1 612102C2
+[ ] Role map used = v5-triad; LATEST.path→v4 ignored
+[ ] Shortcut buildable; listener has no committed secrets
+[ ] Integration does not bypass E1–E7 / TUI seals / aenmesh approve
+[ ] Tailscale IPv4 CONFIRMED live (write value: _______________)
+[ ] Shortcut name exact AGNG_C0_OwnerAction; bridge root this worktree
+[ ] Empty-route and A1-misroute fail-closed drills planned (W3b)
+[ ] Auto-loop classes (WORK_PACKAGE / CUSTODY_ALLOCATION) excluded
+[ ] SPEC ≠ live smoke; phone APPROVED ≠ Cosmos sign/broadcast ≠ E4
+Sign-off: YES/NO → if YES: C0_OWNER_MOBILE_BRIDGE_SPEC_AUDITED_READY_TO_INSTALL
+
+15. OWNER AUTHORIZATION DRAFT
+-----------------------------
+Status: DRAFT_NOT_YET_OWNER_SEALED
+When sealed would authorize Waves 1–6 only (state dirs, Pushover out-of-git,
+Shortcut, C0 lead gates, referential A0/G0/A1 handoffs, non-publish smoke).
+Still unauthorized even after seal:
+  auto sign/broadcast; prod Netlify/Supabase without exact E-gates;
+  phone APPROVED as E4 or as aenmesh OWNER_APPROVED;
+  Cursor or A1 as lead; tokens in git; unpark of PARKED surfaces;
+  combined E1–E7 release from one requestId.
+
+16. SOURCE TREE
+---------------
+Existing v1 package files remain the audit base.
+This file is the host-bound successor compress:
+  WORKFLOWS/agng-c0-owner-mobile-auth-bridge-v1/COMPRESSED_PLAINTEXT.host-bound.v1.1.txt
+v1 COMPRESSED_PLAINTEXT.txt is NOT rewritten.
+
+Intentionally absent: live Python with tokens; .shortcut binary; LaunchAgent;
+triad/E-gate GREEN claims; confirmed Tailscale IPv4; Pushover tokens.
+
+================================================================================
+END HOST-BOUND COMPRESSED PLAIN TEXT — agng-c0-owner-mobile-auth-bridge-v1.1
+================================================================================

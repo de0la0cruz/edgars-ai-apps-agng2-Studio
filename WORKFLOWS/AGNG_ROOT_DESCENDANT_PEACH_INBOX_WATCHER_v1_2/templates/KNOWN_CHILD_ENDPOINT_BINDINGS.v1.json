@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "PEACH_KNOWN_CHILD_ENDPOINT_BINDINGS",
+  "status": "OWNER_DESIGNATED_BINDINGS_REQUIRING_LOCAL_CURRENT_DELEGATION_BEFORE_ACTIVATION",
+  "bindings": [
+    {"childEndpointId": "A1", "accountableRootId": "A0"},
+    {"childEndpointId": "CUR1", "accountableRootId": "CUR0"},
+    {"childEndpointId": "G3", "accountableRootId": "G0"}
+  ],
+  "futureChildren": "ADMITTED_ONLY_BY_CREATE_ONCE_PARENT_REGISTRY_AND_DELEGATION_RECEIPT",
+  "designationAloneCreatesHandshakeCustodyOrWatcher": false,
+  "secretMaterialIncluded": false
+}

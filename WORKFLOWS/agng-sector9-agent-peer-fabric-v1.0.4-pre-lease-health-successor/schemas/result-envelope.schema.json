@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:sector9:result-envelope:1.0",
+  "title": "Sector 9 result envelope",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "protocol", "taskId", "producerRoot", "createdAtUtc", "terminal", "resultSha256", "artifacts", "aenReceiptRequired", "semanticOutcomeEstablished", "custodyTransferred", "signature"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR9_RESULT_ENVELOPE"},
+    "protocol": {"const": "AGNG-SECTOR9-PEER-FABRIC/1.0.0"},
+    "taskId": {"type": "string", "pattern": "^s9task_[0-9a-f]{32}$"},
+    "producerRoot": {"enum": ["C0", "A0", "G0"]},
+    "createdAtUtc": {"type": "string", "format": "date-time"},
+    "terminal": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]{2,127}$"},
+    "resultSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "artifacts": {"type": "array", "maxItems": 64, "items": {"type": "string", "pattern": "^[0-9a-f]{64}$"}},
+    "aenReceiptRequired": {"const": true},
+    "semanticOutcomeEstablished": {"const": false},
+    "custodyTransferred": {"const": false},
+    "signature": {"$ref": "task-envelope.schema.json#/$defs/signature"}
+  }
+}

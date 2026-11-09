@@ -1,0 +1,13 @@
+{
+  "schema": "agng.sector13b.isolated-profile.v1",
+  "documentClass": "S13B_08_ISOLATED_PROFILE",
+  "lens": "spark_candidate",
+  "profile_id": "s13b-08-spark_candidate-4c38a7f64a5d",
+  "isolatedReceipt": "4c38a7f64a5da80bfec48f2570217d695d4d142d073550d90b75021a01a1f246",
+  "contribution": 1,
+  "source_kind": "S13B_ISOLATED_MEASUREMENT",
+  "legacy_s12a_promoted": false,
+  "evidence_path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/GENERATIONS/RLDLOMLAN/s13rase-e848f0b228250754/20260910T161956Z-owner/01-rase-export/sector-13b-witness/s13-rase-seated-canary.json",
+  "note": "Producer measured 1 RASE_SPARK_PROPOSAL node(s). Not a format-change of 001233Z.",
+  "record_digest": "880d9f2f050fe51b2170d57718821070010821c7835e6573bd33cfc111f82722"
+}

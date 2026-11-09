@@ -1,0 +1,24 @@
+{
+  "payload": {
+    "schemaVersion": "2.0",
+    "documentClass": "C0_OWNER_MOBILE_RESTRICTED_SSH_PROBE_PAYLOAD",
+    "protocol": "AGNG-C0-OWNER-MOBILE-EXECUTIVE-BRIDGE/2.0.0",
+    "terminal": "RESTRICTED_SSH_GATEWAY_PROBE_GREEN_NOT_OPERATIONAL",
+    "probeNonce": "8888888888888888888888888888888888888888888888888888888888888888",
+    "probedAtUtc": "2026-08-14T12:15:00.000Z",
+    "stageReceiptSha256": "3333333333333333333333333333333333333333333333333333333333333333",
+    "packageManifestSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "hostConfigSha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "policySha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+    "gatewayUid": 502,
+    "installedSourceRoot": "/usr/local/libexec/agng-owner-mobile-executive-bridge-v2.0.0",
+    "ambientExternalEffectsAuthorized": false,
+    "requestScopedExecutiveCapabilityEnabled": false,
+    "e4Established": false,
+    "custodyTransferred": false,
+    "operationalGatewayEnabled": false
+  },
+  "signatureAlgorithm": "Ed25519",
+  "signerPublicKeySha256": "1b6fae1b428b7a470dbfa5062d28b87d078088006f2d1c51ad66acb7adc139c5",
+  "signatureBase64url": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+}

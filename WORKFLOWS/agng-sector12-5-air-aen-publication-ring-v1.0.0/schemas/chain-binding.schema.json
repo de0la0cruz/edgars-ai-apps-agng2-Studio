@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/sector12-5/chain-binding.schema.json",
+  "title": "Sector 12.5 live AEN chain binding",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "protocol", "status", "lineage", "chain", "topology", "authority", "publication", "transaction", "finality"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR12_5_CHAIN_BINDING"},
+    "protocol": {"const": "AGNG-SECTOR12.5-AIR-AEN-PUBLICATION-RING/1.0.0"},
+    "status": {"enum": ["BINDING_DRAFT_NOT_ACTIVE", "LIVE_CHAIN_BOUND", "SUSPENDED"]},
+    "lineage": {"type": "object"},
+    "chain": {"type": "object"},
+    "topology": {"type": "object"},
+    "authority": {"type": "object"},
+    "publication": {"type": "object"},
+    "transaction": {"type": "object"},
+    "finality": {"type": "object"}
+  }
+}

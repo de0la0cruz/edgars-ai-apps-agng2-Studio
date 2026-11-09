@@ -1,0 +1,25 @@
+{
+  "$comment": "SUCCESSOR_STUB_ONLY — not authoritative; do not mutate S13B v1; fill after parent lock + H1",
+  "title": "MembraneToolCall",
+  "status": "STUB_V2_5",
+  "blueprint": "v2.5",
+  "additionalProperties": false,
+  "properties": {},
+  "notes": {
+    "terminalsInclude": [
+      "EXACT_RESULT",
+      "INSUFFICIENT_EVIDENCE",
+      "BACKEND_UNBOUND",
+      "UNSUPPORTED_FORMAT",
+      "LOCATOR_CANDIDATE_ONLY",
+      "CITATION_MISMATCH",
+      "BOUNDARY_RISK",
+      "RESOURCE_HOLD",
+      "STALE_SNAPSHOT",
+      "CUSTODY_HOLD",
+      "UNKNOWN_EFFECT",
+      "CONFLICT"
+    ],
+    "BACKEND_UNBOUND": "Mandatory terminal when no vector backend is installed; never return a list-shaped hit or ok=True placeholder."
+  }
+}

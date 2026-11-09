@@ -1,0 +1,6 @@
+
+[[mcp_servers]]
+name = "studio-rhizome"
+transport = "stdio"
+command = ["/Users/edgardelacruz/Desktop/agng2/agng2 Studio/studio/rhizome/run-mcp"]
+args = ["--seat", "S-M0"]

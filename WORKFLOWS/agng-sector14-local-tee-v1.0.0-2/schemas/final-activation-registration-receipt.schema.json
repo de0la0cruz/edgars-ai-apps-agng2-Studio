@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.agng.local/sector14/1.0.0/final-activation-registration-receipt.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema", "authority", "scope", "state", "transaction_mode",
+    "clock_guard_functions", "authorization_and_clock_sampled_inside_transaction",
+    "final_activation_digest", "validation_receipt_digest",
+    "registration_authorization_status_receipt_digest", "binding_id", "host_binding_digest",
+    "registration_observed_boot_session_id", "registration_observed_monotonic_ns",
+    "registration_observed_utc", "registration_authorization_predecessor_event_sequence",
+    "registration_authorization_predecessor_event_digest", "activation_ledger_event_id",
+    "activation_ledger_event_sequence", "activation_ledger_event_hash",
+    "post_activation_ledger_event_head_sequence", "post_activation_ledger_event_head_digest",
+    "g0_transaction_id", "receipt_digest"
+  ],
+  "properties": {
+    "schema": {"const": "agng.sector14.final-activation-registration-receipt.v1"},
+    "authority": {"const": "MINI/G0"},
+    "scope": {"const": "FINAL_ACTIVATION_REGISTRATION_ATOMIC"},
+    "state": {"const": "FINAL_ACTIVATION_REGISTERED"},
+    "transaction_mode": {"const": "BEGIN_IMMEDIATE"},
+    "clock_guard_functions": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "prefixItems": [
+        {"const": "sector14_registration_clock_boot_session_id"},
+        {"const": "sector14_registration_clock_continuous_ns"},
+        {"const": "sector14_registration_clock_utc"}
+      ],
+      "items": false
+    },
+    "authorization_and_clock_sampled_inside_transaction": {"const": true},
+    "final_activation_digest": {"$ref": "#/$defs/digest"},
+    "validation_receipt_digest": {"$ref": "#/$defs/digest"},
+    "registration_authorization_status_receipt_digest": {"$ref": "#/$defs/digest"},
+    "binding_id": {"type": "string", "minLength": 1},
+    "host_binding_digest": {"$ref": "#/$defs/digest"},
+    "registration_observed_boot_session_id": {"type": "string", "minLength": 1},
+    "registration_observed_monotonic_ns": {"$ref": "#/$defs/decimal"},
+    "registration_observed_utc": {"$ref": "#/$defs/utc"},
+    "registration_authorization_predecessor_event_sequence": {"$ref": "#/$defs/positiveDecimal"},
+    "registration_authorization_predecessor_event_digest": {"$ref": "#/$defs/digest"},
+    "activation_ledger_event_id": {"type": "string", "minLength": 1},
+    "activation_ledger_event_sequence": {"$ref": "#/$defs/positiveDecimal"},
+    "activation_ledger_event_hash": {"$ref": "#/$defs/digest"},
+    "post_activation_ledger_event_head_sequence": {"$ref": "#/$defs/positiveDecimal"},
+    "post_activation_ledger_event_head_digest": {"$ref": "#/$defs/digest"},
+    "g0_transaction_id": {"type": "string", "minLength": 1},
+    "receipt_digest": {"$ref": "#/$defs/digest"}
+  },
+  "$defs": {
+    "digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "decimal": {"type": "string", "pattern": "^(0|[1-9][0-9]*)$"},
+    "positiveDecimal": {"type": "string", "pattern": "^[1-9][0-9]*$"},
+    "utc": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d{3})?Z$"}
+  }
+}

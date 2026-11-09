@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "COSMOS_IL_SURFACES",
+  "fourthBus": false,
+  "surfaces": [
+    {
+      "id": "agentastic-terminal-projection",
+      "supportedRead": ["dev --json instances", "dev --json --instance agents", "dev --json --instance capabilities"],
+      "supportedWrite": ["dev --instance send TERMINAL_ID", "inject-to-agentastic-roots.sh", "dev notify IF_PRESENT"],
+      "undocumented": ["pane-spool markdown", "legacy screen stuff", "CUR0 as root", "transcript as capsule"]
+    },
+    {
+      "id": "sector9-s15a-durable-spool",
+      "package": "WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.13-mini-host-binding-successor/",
+      "namedCollision": "directory says sector9; official seat is S15A; not S09 COSMOS",
+      "supportedWrite": ["agng-sector9 consume", "consume-result", "dispatch", "put-capsule", "get-capsule", "result"],
+      "undocumented": ["direct spool json", "direct redis"]
+    },
+    {
+      "id": "sector11-inbox-outbox",
+      "package": "WORKFLOWS/agng-sector11-dual-host-mirror-fabric-v1.0.0/",
+      "supportedWrite": ["agng-sector11 create", "receive", "pending", "consume", "complete"],
+      "undocumented": ["direct inbox/outbox files"]
+    }
+  ],
+  "observeOnly": [".agng/inbox/", ".context/*/drained/"],
+  "deliveryPlanes": {
+    "hostLocal": ["dev-notify", "allowlisted-dev-send", "agng-sector9"],
+    "miniAir": ["agng-sector11"],
+    "opensSsh": false,
+    "wrongPlaneError": "ERR_DELIVERY_PLANE",
+    "inventedBusError": "ERR_FOURTH_BUS"
+  }
+}

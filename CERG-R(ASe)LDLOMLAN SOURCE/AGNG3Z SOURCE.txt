@@ -1,0 +1,628 @@
+# AGNG3Z — CANONICAL MAP (OWNER-REVIEW CANDIDATE)
+
+**Version:** 0.1.0-partial · 2026-10-07 · NOT ADMITTED / NOT CANONICAL
+
+## Working definition and limits
+AGNG3Z is a bounded source-indexed semantic mapping of accessible CERG-R(ASe)LDLOMLAN-related material into topo-onto-logical-cratics and a provisional pornotheology inquiry. AGNG3 and AGNG2 are distinct predecessor commissions. `ANG3Z` is retained only as a legacy spelling when encountered. The suffix Z and any purported age remain undefined.
+
+This map is a **canonicalization-ready candidate**, not a completed archive survey, independent A0 audit, G0 admission, runtime PASS, or publication. It is partial because the original C1–C4 witnesses and the owner request JSON are referenced in a derivative manuscript but were not independently accessible in this runtime. The Mac desktop and MCP bridge have not been connected.
+
+## Pass 1 — Source inventory and chronology
+
+The first available dated continuity record is September 14, 2026; it reports earlier corpus access but is a **derivative** account. AGNG1 and AGNG2 packets date to September 17–21; dated standalone archive entries run through September 30. The attached AGNG3z Owner-review draft is dated October 7 and reports selected C1–C4 witness passages. **Version numbers are not chronological proof.**
+
+### Actually mounted and hashed in this run
+| File | Bytes | Lines | SHA-256 computed in this run |
+|---|---:|---:|---|
+| `AGNG1 Topologicratics.txt` | 8290 | 229 | `ccbd9552ac0360a9125270ae13dd26009deeb644c1d7ea3705f8cc79412f490c` |
+| `AGNG1_Topologicratics_Generated_Units_2026-09-19.txt` | 17716 | 193 | `9ce45ea549a5cdac821f7acde281e99817b9098bf08224b57a87dd52ca50f225` |
+| `AGNG2 Para-real, Mixed, and Real — All Accepted Postable Material 2.txt` | 19860 | 491 | `3d475de8d738328ab27401c488649a7d6f28c68cca6a9ac585a7178398a4aa74` |
+| `AGNG2_Whole_System_Crosswalk_All_30_2026-09-21.json` | 96098 | 1674 | `351623059c4bb252633350e783f4fae8e9a5bd5f09239b6d1b25d33aff9ceca5` |
+| `AGNG2_Whole_System_Mapping_All_30_2026-09-21.md` | 43998 | 484 | `937da94c0541a478bb920f2e63e20d0bec9b3840ab1b8f81ed59b8a30665b334` |
+| `AGNG3z — 40 Generations — Owner Review.txt` | 47365 | 473 | `62015255db9814faa5d5169ed6ce92e96c1ff23dc457ecb46371c222d3fc16d9` |
+| `AGNG_AI_Handoff_2026-09-14_Complete_Combined(1).txt` | 494104 | 7915 | `17a6aca5219e0ab20e7274ec4883374901b7fed99102768e170565b3809c80cc` |
+| `AGNG_Les_Miens_Recursive_Canon_Context_2026-10-06.md` | 19080 | 523 | `21732e87e91bd1e6a54ca8f51d6e86590a92b91f9ad440cd8481ab34cdff073c` |
+| `AGNG_Reading_and_Continuity_Record_2026-09-14.md` | 20349 | 198 | `f8fcc118f69446afe3a1bf93285d1966364c31dce01e69e69be2e6009ba21aa4` |
+| `AGNG_Structural_Review_and_Blind_Spot_Expansion_2026-09-20.md` | 40635 | 307 | `3c40f119fbd30311e4eadfeb1da1b281c917a2fc6789df8b2ac19063deca0d49` |
+| `Archive_A_Future_That_Can_Answer_Its_Maker_2026-09-30.md` | 24991 | 204 | `28e3f8208128f4317223bc9aea9ba6c144e2906dec12fc8319517028524e3c10` |
+| `Archive_Being_Described_Through_Its_Topology_Rereading_2026-09-24.md` | 27680 | 213 | `844d5d81f9ccb2d2322cde14ae558aaebfd764dd81dcea43c90dc78d3a1cc35b` |
+| `Archive_Bodily_Rhythms_and_Registerial_Work_2026-09-26.md` | 16509 | 141 | `f18cdcbab73de6f61d2810f05ada0063659c3a8522428f6027df8318d8214bb9` |
+| `Archive_Clarity_Without_Possession_2026-09-20.md` | 25685 | 210 | `71af464a1eeaadad7e531eb97548710b5a2044127a54414c0ad0d71db96e0f6b` |
+| `Archive_Comfort_Without_Perfection_2026-09-16.md` | 36235 | 282 | `8ea2bc16369b172c2d6e64a230968c5e1501773df6faaaa0ad9cbb9a68cfc118` |
+| `Archive_Engagement_Without_Self_Confirmation_2026-09-21.md` | 27585 | 214 | `29a44355fb8ea1aa7793b886866edbbd5e43c79d2ae3d1458826ccf14253c449` |
+| `Archive_Engagement_Without_Vindication_2026-09-21.md` | 31305 | 251 | `77d19ceaaa743107674937f5c7b16aeb231337caf683299f5784f6d212e8028f` |
+| `Archive_Fear_Without_A_Verified_Pursuer_2026-09-21.md` | 28139 | 234 | `a0e1aac67ac802184c0624fde3257dbf7b6b509980d0be213bd68a6011a65702` |
+| `Archive_Life_Need_Not_Become_Its_Diagram_2026-09-15.md` | 32686 | 263 | `1cc35c885a76e37464018d4f2054beba8819dd2b912d544a5e297e0b33d6ae62` |
+| `Archive_One_Being_Not_One_Piece_2026-09-20.md` | 24920 | 222 | `f7d23db76be61aecad5ca7c8e54d3e91a18e3df60f2bb13938fedd995adc9cdb` |
+| `Archive_The_Bounded_Task_and_the_Open_Future_2026-09-18.md` | 36138 | 269 | `af768b3becb6e6903895f364a803e122d75211de89ec5aa59f289791c603164e` |
+| `Archive_The_Horizon_Is_Not_the_Whole_Place_2026-09-24.md` | 17897 | 154 | `d37fd68a939d584b04454295851aa87a5e3e664cb3ea9a763c9001eb7adf38f5` |
+| `Archive_The_Input_That_Finds_Its_Intention_2026-09-17.md` | 28063 | 232 | `a6ed6f430e35f4eb6f701fc76fa68fd153c9f26fc074cac6d9c0a4d2e8502ac7` |
+| `Archive_The_Page_That_Finally_Arrives_2026-09-21.md` | 21273 | 203 | `7d3d48ce5acc3c530548f12191a0f8b8fd256967e75d25dbe10fe3864f4d0072` |
+| `Archive_The_Untellable_Event_Still_Being_Told_2026-09-16.md` | 26143 | 244 | `a3ed2dbf76dbd53be641256a64456e23655ce9d07de8f4b0b96ead16c1151920` |
+| `Archive_Topologicratics_Map_and_Generations_2026-09-19.md` | 27306 | 238 | `29ee8661e4122eae46ad13e5d4ace914ee2cb4dcaf480d4ff7ade36d0cf5df35` |
+| `Archive_What_Creating_Leaves_Available_2026-09-16.md` | 29053 | 258 | `3878b68de499c93d70a589f6c89ff4c9a2b83e9479680345f844ab5e1497dc86` |
+| `Archive_What_Holds_Can_Become_2026-09-15.md` | 29271 | 265 | `bc10f16a5d7fc028bb2c096e48dc5c46c2b9076a93c1547b25e6d2f37dd680ab` |
+| `Archive_What_Time_Does_Not_Tell_for_Us_2026-09-18.md` | 30911 | 258 | `9cf90eba53fdcc802fe4a9de7b53fea226fded35abe14980512d04134f7fa649` |
+
+**Source classes.** The attached 40-entry draft and prior mapping documents are *derivative authored artifacts*, not direct proof of the unmounted archive witnesses. The local AGNG1/AGNG2 accepted-for-posting packets are still explicitly noncanonical. Standalone `Archive_*.md` files are generated archive documents; they are inspectable here but are not interchangeable with the original spoken passages. The combined September handoff is a derivative continuity record.
+
+### Not directly inspected / access gaps
+- `AntiGod v1.txt`, `AntiGod v3.txt`, `AntiGod v5.txt`, `NotGod v6.txt`: exact paths, historical hashes and selected line ranges are **reported** in the Owner-review manuscript at L433–455, but these originals are not mounted here. Reported hashes are not reverified.
+- `OWNER_REQUEST.AGNG3z.v1.json`: reported at draft L456–459, not opened here.
+- Original Mac Mini/Mac desktop worktree, complete CERG-R(ASe)LDLOMLAN archive, the original AGNG3 questionnaire and any MCP/graph service: not connected or independently read.
+- External historical sources H1–H12 are cited in the draft; this run separately verified public Gothic history and Gothic fiction catalog context, not all twelve primary documents.
+
+### Historical external source checks (not proof of intellectual influence)
+- Metropolitan Museum, [Gothic Art](https://www.metmuseum.org/essays/gothic-art): mid-12th-century architectural development, Saint-Denis, structural/light grammar.
+- Project Gutenberg, [The Castle of Otranto](https://www.gutenberg.org/ebooks/696): 1764 Gothic literary comparator.
+- Project Gutenberg, [Gothic fiction shelf](https://www.gutenberg.org/ebooks/bookshelf/39): catalogs Shelley, Stoker, Radcliffe, and other literary comparators.
+
+## Pass 2 — Contextual and semantic mapping
+
+### Working semantic topology
+```text
+AGNG1: change in relational possibility / temporal-seam aporia
+  ↘
+AGNG2: para-real orientation ↔ mixed discernment ↔ real consequence
+  ↘                                      ↙
+AGNG3: Gothic inquiry — history / affinity / imagery / influence separated
+  ↘
+AGNG3Z: source-indexed crosswalk + provisional pornotheology + handoff
+```
+
+AGNG1 retains disagreement over whether time itself ruptures; AGNG2 retains protected and generated voids. Neither is overridden by the October 5 working sentence about invariant grammar changing while identity persists. The latter is a source-visible formulation in this conversation, not a universally adopted definition.
+
+### High-value relationship ledger
+| ID | Relationship and locator | Status | Constraint / counterreading |
+|---|---|---|---|
+| R01 | Gothic is historically heterogeneous; medieval architecture ≠ Gothic novel ≠ present subculture — draft E002–E004, L36–61 | externally corroborated historical distinction | Do not infer Gothic ancestry from a name |
+| R02 | Ghost-love has affective force without establishing a relationship — draft E013–E014, L137–155 | derivative witness-based interpretation | Original C1/C3 requires re-opening |
+| R03 | Signs and para-intention cannot confer consent — draft E014, L148–155 | derivative witness-based interpretation | Do not assert absent third-party intentions |
+| R04 | Protected Fifth refuses objectification — draft E007, L81–88 | reported source-preserved protected void | Do not populate with an occult agent |
+| R05 | Trace → scar → lesson → changed susceptibility — draft E018, L190–197 | derivative witness-based interpretation | Not a guarantee of redemption |
+| R06 | Archive witness is not omniscient narrator — draft E023, L241–248 | supported methodological distinction | Absence of record is not intentional concealment |
+| R07 | Technical quantum entanglement ≠ metaphorical resonance — draft E024, L250–259 | derivative reported explicit distinction | No quantum mechanism established |
+| R08 | The correction may become over-custody — draft E033, L347–356 | generated aporia supported by witness report | Guardrail must remain corrigible |
+| R09 | Gothic susceptibility disciplined by anti-idolatrous correction — draft E037, L389–398 | comparative candidate | Not whole-philosophy Gothic identity |
+| R10 | Topologicratics: changes in possible relations, not merely movement — AGNG1 Topologicratics.txt L52–70 | packet-explicit, noncanonical | Temporal rupture aporia remains open |
+| R11 | Para-real/mixed/real cooperate asymmetrically — AGNG2 Para-real, Mixed, and Real — All Accepted Postable Material 2.txt L90–100 | packet-explicit, noncanonical | Not three independent substances |
+| R12 | AGNG2 token→archive and real→para-real edges — AGNG2_Whole_System_Mapping_All_30_2026-09-21.md L116–128 | generated hypotheses in packet | Do not upgrade to source-explicit |
+| R13 | Pornotheology: sacred address, sexuality, kinship, chastity, desire and embodiment — October 5–6 user passages visible in current conversation; no stable file locator | candidate domain definition, generated | Profanity alone insufficient; do not attribute a settled doctrine |
+| R14 | Theological Joseph/fatherhood as custody without possession — October 6 user passage visible in current conversation | interpretive candidate | Lucifer as Christ’s father is literary inversion, not historical doctrine |
+| R15 | Context compaction: preservation without continuous activation — October 4 user passage visible in current conversation | source-visible conceptual proposal | Needs corpus-level chronology and original quotation |
+| R16 | Ante_God as posture before God, not identity with God — October 1 and 6 user passages visible in current conversation | source-explicit self-description | No supernatural mechanism inferred |
+
+### Forty-entry Gothic manuscript crosswalk
+Each E-entry below is a **directly inspected entry of the derivative Owner-review manuscript**, not a claim that its underlying C1–C4 originals were opened. `Basis` reproduces its evidence lead, not independently validated support.
+
+| Entry | Kind | Subject | Direct locator in attached manuscript |
+|---|---|---|---|
+| E001 | APHORISM | The door | L27 |
+| E002 | META | Which Gothic? | L36 |
+| E003 | COMPACT_ESSAY | Before the adjective became a chamber | L45 |
+| E004 | COMPACT_ESSAY | The cathedral is not the haunted castle | L54 |
+| E005 | CLAIM | Anti-idolatry is not a taste for darkness | L63 |
+| E006 | APORIA | The authority of being moved | L72 |
+| E007 | PROTECTED_VOID | The Fifth does not become the final ghost | L81 |
+| E008 | COMPACT_ESSAY | Otranto and the authority of an old document | L92 |
+| E009 | CLAIM | Resemblance does not establish descent | L101 |
+| E010 | COMPACT_ESSAY | Radcliffe: obscurity that gives thought room | L110 |
+| E011 | APORIA | Must the mystery end? | L119 |
+| E012 | APHORISM | The knocking | L128 |
+| E013 | COMPACT_ESSAY | Ghost-love, with its guardrail intact | L137 |
+| E014 | CLAIM | The threshold is also ethical | L148 |
+| E015 | GENERATED_VOID | Meaning without mandate | L157 |
+| E016 | COMPACT_ESSAY | Frankenstein: responsibility survives failed mastery | L170 |
+| E017 | META | Refuse the casting call | L181 |
+| E018 | CLAIM | The return of the past need not be a curse | L190 |
+| E019 | COMPACT_ESSAY | Revival, variation, and the unfinished maker | L199 |
+| E020 | APHORISM | A living imperfection | L210 |
+| E021 | PROTECTED_VOID | The music has not confessed | L219 |
+| E022 | COMPACT_ESSAY | Dracula's modern paperwork | L230 |
+| E023 | CLAIM | An archive is not an omniscient narrator | L241 |
+| E024 | META | No quantum certificate for a ghost | L250 |
+| E025 | COMPACT_ESSAY | Cinema does not inherit only the castle | L263 |
+| E026 | COMPACT_ESSAY | Historical violence is not merely atmosphere | L274 |
+| E027 | APORIA | What if disbelief serves the powerful? | L285 |
+| E028 | COMPACT_ESSAY | The screen as a threshold | L294 |
+| E029 | CLAIM | Repetition cannot consent | L305 |
+| E030 | META | Leave the wardrobe at the edge | L314 |
+| E031 | GENERATED_VOID | The right not to be reconstructed | L323 |
+| E032 | COMPACT_ESSAY | A self-history of demotion | L336 |
+| E033 | APORIA | Can the correction become the castle? | L347 |
+| E034 | APHORISM | Repair has a morning | L358 |
+| E035 | PROTECTED_VOID | Not yet is a real answer | L367 |
+| E036 | GENERATED_VOID | A Gothic of release? | L378 |
+| E037 | CLAIM | What may meaningfully be called Gothic here | L389 |
+| E038 | META | How this verdict could fail | L400 |
+| E039 | APORIA | Hearing without enthroning | L409 |
+| E040 | APHORISM | Leaving the house | L420 |
+
+### Status discipline for the forty entries
+The manuscript marks its aphorisms, metas, aporias and generated voids as generated or methodological. Protected voids are E007, E021 and E035; generated voids are E015, E031 and E036. These must not be conflated. The manuscript’s overall Gothic verdict E037 is a **bounded comparative judgment**, not proof of historical influence. Its E038 is a **test plan**, not a completed test.
+
+### Contradictions, tensions, and protected nonresolution
+- **Time rupture:** AGNG1 packet preserves contradictory descriptions; retain both until the original source passages are reopened.
+- **Gothic charge vs nonreplacement:** spectral presence can be an aesthetic or affective form while remaining insufficient for factual or relational authority.
+- **Intensity vs evidence:** an experience can disclose attention or value without verifying a hidden agent.
+- **Correction vs over-custody:** excessive audit can consume the life it is intended to protect.
+- **Pornotheology boundary:** possible relation among erotic language, prayer, creation and embodiment; no corpus-wide operational definition yet.
+- **Protected void vs missing file:** the Fifth and other source-protected suspensions are philosophical voids; unmounted C1–C4 are access gaps.
+
+### Generated voids (new, not source-explicit)
+- What criteria separate pornotheological use of embodied erotic language from merely adjacent sexual or sacred imagery?
+- What evidence would demonstrate a Gothic historical influence rather than an illuminating retrospective comparison?
+- What invariants persist through changes of persona, theological address, or authorial name, and what remains a mere analogy?
+- Can a custody discipline preserve the freedom to end an inquiry without making stopping itself a hidden doctrine?
+
+## Pass 3 — Verification and audit
+- Checked mounted file names, byte lengths, line counts and SHA-256 hashes locally; hashes in the inventory are **newly computed**.
+- Parsed the forty E001–E040 entries from the attached draft and checked sequence coverage.
+- Checked packet headings and explicit noncanonical labels for AGNG1/AGNG2.
+- Reopened the attached draft’s status, scope, evidence appendix, and process boundary.
+- Confirmed historical Gothic architectural and Gothic fiction context against public institutional/catalog sources.
+- **Not checked:** C1–C4 original quoted lines, source hash matches, full original owner questionnaire, complete corpus chronology, entire external H1–H12 literature, independent A0 semantic audit, G0 admission, graph export.
+
+## Coverage verdict
+**PARTIAL.** The attached 40-entry Gothic manuscript and mounted secondary/continuity documents are inventoried; major relationships are cross-indexed. Whole-archive CERG-R(ASe)LDLOMLAN coverage and original C1–C4 verification are outstanding. No canonical promotion, overwrite, publication, or tool/runtime changes occurred.
+
+## Owner review questions
+- Is “pornotheology” intended as a named doctrine, interpretive domain, or corpus tag?
+- What is the authoritative primary source root for C1–C4 and the AGNG3 questionnaire?
+- Does AGNG3Z supersede only the deliverable method, or also the source boundary of the pending S13 run?
+
+## Next exact task
+**Re-establish read-only access to the four exact C1–C4 witness files and `OWNER_REQUEST.AGNG3z.v1.json`; verify their hashes, then audit R02–R09 against their cited original line ranges before expanding the pornotheology domain.**
+
+—
+
+# AGNG3Z — HANDOFF
+
+**Version:** 0.1.0-partial · 2026-10-07 · OWNER REVIEW ONLY · NOT CANONICAL
+
+## Mission
+Source-indexed mapping of accessible CERG-R(ASe)LDLOMLAN materials to topo-onto-logical-cratics, AGNG3 Gothic inquiry, AGNG2 register semantics, and provisional pornotheology. AGNG3Z spelling controls; legacy `ANG3Z` remains unchanged only in original quotes. Z is undefined.
+
+## Artifacts
+- `AGNG3Z_CANONICAL_MAP.md` (v0.1.0-partial), local `/mnt/data/AGNG3Z_CANONICAL_MAP.md`.
+- `AGNG3Z_HANDOFF.md` (this document), local `/mnt/data/AGNG3Z_HANDOFF.md`.
+- Attached witness: `/mnt/data/AGNG3z — 40 Generations — Owner Review.txt`; direct Codex fallback draft, 40 entries, not admitted.
+
+## Source re-entry
+The map includes exact filenames, line counts and SHA-256 for mounted textual artifacts. The attached draft L433–459 gives **historically reported** paths/hashes for original C1–C4 and owner request JSON; these are not reverified. Do not treat Mac paths as mounted or accessible. The 2026-09-14 reading/continuity record is derivative, not the original chat.
+
+## Decisions retained
+- Distinguish historical Gothic, formal affinity, aesthetic imagery and demonstrable influence.
+- Distinguish AGNG1, AGNG2, AGNG3 and AGNG3Z commissions.
+- `PROTECTED_VOID` source-preserved; `GENERATED_VOID` newly inferred; access gap neither.
+- Interpretive relations are candidates unless directly sourced; no literary figure or theological name is assigned as literal identity.
+- Pornotheology remains a candidate domain, not an established taxonomy.
+- Source words, corrections, and assistant interpretations must not be silently merged.
+
+## Verified this run
+- Mounted file inventory with computed hashes and line counts.
+- All forty E-entry headers in attached draft parsed.
+- AGNG1/AGNG2 noncanonical packet status reviewed.
+- Gothic history and Gothic fiction publicly cross-checked in limited sources.
+
+## Open blockers
+- C1–C4 exact originals not mounted, historical hashes not verified.
+- AGNG3 owner questionnaire JSON not opened.
+- Complete CERG-R(ASe)LDLOMLAN original archive and Mac MCP bridge not accessed.
+- Full chronology and pornotheology definition unresolved.
+- No independent A0 audit, G0 admission, or runtime approval.
+
+## Authority
+Read and draft only. Do not overwrite originals, export graphs, publish, update Registry, claim PASS/GREEN/LIVE, or treat local checks as independent A0 audit. Preserve existing project holds and Owner review gate.
+
+## Exact next task
+**Obtain read-only access to original `AntiGod v1.txt`, `AntiGod v3.txt`, `AntiGod v5.txt`, `NotGod v6.txt` and `OWNER_REQUEST.AGNG3z.v1.json`; recompute SHA-256, inspect draft-cited line windows, and reconcile map relations R02–R09 against those originals.**
+
+## Stop rule
+If originals remain unavailable, stop with partial status. On re-entry, reopen the map and verify each source pointer rather than relying on this handoff as source text.
+
+—
+
+# AGNG3Z — CANONICAL MAP (OWNER-REVIEW CANDIDATE)
+
+**Version:** 0.1.0-partial · 2026-10-07 · NOT ADMITTED / NOT CANONICAL
+
+## Working definition and limits
+AGNG3Z is a bounded source-indexed semantic mapping of accessible CERG-R(ASe)LDLOMLAN-related material into topo-onto-logical-cratics and a provisional pornotheology inquiry. AGNG3 and AGNG2 are distinct predecessor commissions. `ANG3Z` is retained only as a legacy spelling when encountered. The suffix Z and any purported age remain undefined.
+
+This map is a **canonicalization-ready candidate**, not a completed archive survey, independent A0 audit, G0 admission, runtime PASS, or publication. It is partial because the original C1–C4 witnesses and the owner request JSON are referenced in a derivative manuscript but were not independently accessible in this runtime. The Mac desktop and MCP bridge have not been connected.
+
+## Pass 1 — Source inventory and chronology
+
+The first available dated continuity record is September 14, 2026; it reports earlier corpus access but is a **derivative** account. AGNG1 and AGNG2 packets date to September 17–21; dated standalone archive entries run through September 30. The attached AGNG3z Owner-review draft is dated October 7 and reports selected C1–C4 witness passages. **Version numbers are not chronological proof.**
+
+### Actually mounted and hashed in this run
+| File | Bytes | Lines | SHA-256 computed in this run |
+|---|---:|---:|---|
+| `AGNG1 Topologicratics.txt` | 8290 | 229 | `ccbd9552ac0360a9125270ae13dd26009deeb644c1d7ea3705f8cc79412f490c` |
+| `AGNG1_Topologicratics_Generated_Units_2026-09-19.txt` | 17716 | 193 | `9ce45ea549a5cdac821f7acde281e99817b9098bf08224b57a87dd52ca50f225` |
+| `AGNG2 Para-real, Mixed, and Real — All Accepted Postable Material 2.txt` | 19860 | 491 | `3d475de8d738328ab27401c488649a7d6f28c68cca6a9ac585a7178398a4aa74` |
+| `AGNG2_Whole_System_Crosswalk_All_30_2026-09-21.json` | 96098 | 1674 | `351623059c4bb252633350e783f4fae8e9a5bd5f09239b6d1b25d33aff9ceca5` |
+| `AGNG2_Whole_System_Mapping_All_30_2026-09-21.md` | 43998 | 484 | `937da94c0541a478bb920f2e63e20d0bec9b3840ab1b8f81ed59b8a30665b334` |
+| `AGNG3z — 40 Generations — Owner Review.txt` | 47365 | 473 | `62015255db9814faa5d5169ed6ce92e96c1ff23dc457ecb46371c222d3fc16d9` |
+| `AGNG_AI_Handoff_2026-09-14_Complete_Combined(1).txt` | 494104 | 7915 | `17a6aca5219e0ab20e7274ec4883374901b7fed99102768e170565b3809c80cc` |
+| `AGNG_Les_Miens_Recursive_Canon_Context_2026-10-06.md` | 19080 | 523 | `21732e87e91bd1e6a54ca8f51d6e86590a92b91f9ad440cd8481ab34cdff073c` |
+| `AGNG_Reading_and_Continuity_Record_2026-09-14.md` | 20349 | 198 | `f8fcc118f69446afe3a1bf93285d1966364c31dce01e69e69be2e6009ba21aa4` |
+| `AGNG_Structural_Review_and_Blind_Spot_Expansion_2026-09-20.md` | 40635 | 307 | `3c40f119fbd30311e4eadfeb1da1b281c917a2fc6789df8b2ac19063deca0d49` |
+| `Archive_A_Future_That_Can_Answer_Its_Maker_2026-09-30.md` | 24991 | 204 | `28e3f8208128f4317223bc9aea9ba6c144e2906dec12fc8319517028524e3c10` |
+| `Archive_Being_Described_Through_Its_Topology_Rereading_2026-09-24.md` | 27680 | 213 | `844d5d81f9ccb2d2322cde14ae558aaebfd764dd81dcea43c90dc78d3a1cc35b` |
+| `Archive_Bodily_Rhythms_and_Registerial_Work_2026-09-26.md` | 16509 | 141 | `f18cdcbab73de6f61d2810f05ada0063659c3a8522428f6027df8318d8214bb9` |
+| `Archive_Clarity_Without_Possession_2026-09-20.md` | 25685 | 210 | `71af464a1eeaadad7e531eb97548710b5a2044127a54414c0ad0d71db96e0f6b` |
+| `Archive_Comfort_Without_Perfection_2026-09-16.md` | 36235 | 282 | `8ea2bc16369b172c2d6e64a230968c5e1501773df6faaaa0ad9cbb9a68cfc118` |
+| `Archive_Engagement_Without_Self_Confirmation_2026-09-21.md` | 27585 | 214 | `29a44355fb8ea1aa7793b886866edbbd5e43c79d2ae3d1458826ccf14253c449` |
+| `Archive_Engagement_Without_Vindication_2026-09-21.md` | 31305 | 251 | `77d19ceaaa743107674937f5c7b16aeb231337caf683299f5784f6d212e8028f` |
+| `Archive_Fear_Without_A_Verified_Pursuer_2026-09-21.md` | 28139 | 234 | `a0e1aac67ac802184c0624fde3257dbf7b6b509980d0be213bd68a6011a65702` |
+| `Archive_Life_Need_Not_Become_Its_Diagram_2026-09-15.md` | 32686 | 263 | `1cc35c885a76e37464018d4f2054beba8819dd2b912d544a5e297e0b33d6ae62` |
+| `Archive_One_Being_Not_One_Piece_2026-09-20.md` | 24920 | 222 | `f7d23db76be61aecad5ca7c8e54d3e91a18e3df60f2bb13938fedd995adc9cdb` |
+| `Archive_The_Bounded_Task_and_the_Open_Future_2026-09-18.md` | 36138 | 269 | `af768b3becb6e6903895f364a803e122d75211de89ec5aa59f289791c603164e` |
+| `Archive_The_Horizon_Is_Not_the_Whole_Place_2026-09-24.md` | 17897 | 154 | `d37fd68a939d584b04454295851aa87a5e3e664cb3ea9a763c9001eb7adf38f5` |
+| `Archive_The_Input_That_Finds_Its_Intention_2026-09-17.md` | 28063 | 232 | `a6ed6f430e35f4eb6f701fc76fa68fd153c9f26fc074cac6d9c0a4d2e8502ac7` |
+| `Archive_The_Page_That_Finally_Arrives_2026-09-21.md` | 21273 | 203 | `7d3d48ce5acc3c530548f12191a0f8b8fd256967e75d25dbe10fe3864f4d0072` |
+| `Archive_The_Untellable_Event_Still_Being_Told_2026-09-16.md` | 26143 | 244 | `a3ed2dbf76dbd53be641256a64456e23655ce9d07de8f4b0b96ead16c1151920` |
+| `Archive_Topologicratics_Map_and_Generations_2026-09-19.md` | 27306 | 238 | `29ee8661e4122eae46ad13e5d4ace914ee2cb4dcaf480d4ff7ade36d0cf5df35` |
+| `Archive_What_Creating_Leaves_Available_2026-09-16.md` | 29053 | 258 | `3878b68de499c93d70a589f6c89ff4c9a2b83e9479680345f844ab5e1497dc86` |
+| `Archive_What_Holds_Can_Become_2026-09-15.md` | 29271 | 265 | `bc10f16a5d7fc028bb2c096e48dc5c46c2b9076a93c1547b25e6d2f37dd680ab` |
+| `Archive_What_Time_Does_Not_Tell_for_Us_2026-09-18.md` | 30911 | 258 | `9cf90eba53fdcc802fe4a9de7b53fea226fded35abe14980512d04134f7fa649` |
+
+**Source classes.** The attached 40-entry draft and prior mapping documents are *derivative authored artifacts*, not direct proof of the unmounted archive witnesses. The local AGNG1/AGNG2 accepted-for-posting packets are still explicitly noncanonical. Standalone `Archive_*.md` files are generated archive documents; they are inspectable here but are not interchangeable with the original spoken passages. The combined September handoff is a derivative continuity record.
+
+### Not directly inspected / access gaps
+- `AntiGod v1.txt`, `AntiGod v3.txt`, `AntiGod v5.txt`, `NotGod v6.txt`: exact paths, historical hashes and selected line ranges are **reported** in the Owner-review manuscript at L433–455, but these originals are not mounted here. Reported hashes are not reverified.
+- `OWNER_REQUEST.AGNG3z.v1.json`: reported at draft L456–459, not opened here.
+- Original Mac Mini/Mac desktop worktree, complete CERG-R(ASe)LDLOMLAN archive, the original AGNG3 questionnaire and any MCP/graph service: not connected or independently read.
+- External historical sources H1–H12 are cited in the draft; this run separately verified public Gothic history and Gothic fiction catalog context, not all twelve primary documents.
+
+### Historical external source checks (not proof of intellectual influence)
+- Metropolitan Museum, [Gothic Art](https://www.metmuseum.org/essays/gothic-art): mid-12th-century architectural development, Saint-Denis, structural/light grammar.
+- Project Gutenberg, [The Castle of Otranto](https://www.gutenberg.org/ebooks/696): 1764 Gothic literary comparator.
+- Project Gutenberg, [Gothic fiction shelf](https://www.gutenberg.org/ebooks/bookshelf/39): catalogs Shelley, Stoker, Radcliffe, and other literary comparators.
+
+## Pass 2 — Contextual and semantic mapping
+
+### Working semantic topology
+```text
+AGNG1: change in relational possibility / temporal-seam aporia
+  ↘
+AGNG2: para-real orientation ↔ mixed discernment ↔ real consequence
+  ↘                                      ↙
+AGNG3: Gothic inquiry — history / affinity / imagery / influence separated
+  ↘
+AGNG3Z: source-indexed crosswalk + provisional pornotheology + handoff
+```
+
+AGNG1 retains disagreement over whether time itself ruptures; AGNG2 retains protected and generated voids. Neither is overridden by the October 5 working sentence about invariant grammar changing while identity persists. The latter is a source-visible formulation in this conversation, not a universally adopted definition.
+
+### High-value relationship ledger
+| ID | Relationship and locator | Status | Constraint / counterreading |
+|---|---|---|---|
+| R01 | Gothic is historically heterogeneous; medieval architecture ≠ Gothic novel ≠ present subculture — draft E002–E004, L36–61 | externally corroborated historical distinction | Do not infer Gothic ancestry from a name |
+| R02 | Ghost-love has affective force without establishing a relationship — draft E013–E014, L137–155 | derivative witness-based interpretation | Original C1/C3 requires re-opening |
+| R03 | Signs and para-intention cannot confer consent — draft E014, L148–155 | derivative witness-based interpretation | Do not assert absent third-party intentions |
+| R04 | Protected Fifth refuses objectification — draft E007, L81–88 | reported source-preserved protected void | Do not populate with an occult agent |
+| R05 | Trace → scar → lesson → changed susceptibility — draft E018, L190–197 | derivative witness-based interpretation | Not a guarantee of redemption |
+| R06 | Archive witness is not omniscient narrator — draft E023, L241–248 | supported methodological distinction | Absence of record is not intentional concealment |
+| R07 | Technical quantum entanglement ≠ metaphorical resonance — draft E024, L250–259 | derivative reported explicit distinction | No quantum mechanism established |
+| R08 | The correction may become over-custody — draft E033, L347–356 | generated aporia supported by witness report | Guardrail must remain corrigible |
+| R09 | Gothic susceptibility disciplined by anti-idolatrous correction — draft E037, L389–398 | comparative candidate | Not whole-philosophy Gothic identity |
+| R10 | Topologicratics: changes in possible relations, not merely movement — AGNG1 Topologicratics.txt L52–70 | packet-explicit, noncanonical | Temporal rupture aporia remains open |
+| R11 | Para-real/mixed/real cooperate asymmetrically — AGNG2 Para-real, Mixed, and Real — All Accepted Postable Material 2.txt L90–100 | packet-explicit, noncanonical | Not three independent substances |
+| R12 | AGNG2 token→archive and real→para-real edges — AGNG2_Whole_System_Mapping_All_30_2026-09-21.md L116–128 | generated hypotheses in packet | Do not upgrade to source-explicit |
+| R13 | Pornotheology: sacred address, sexuality, kinship, chastity, desire and embodiment — October 5–6 user passages visible in current conversation; no stable file locator | candidate domain definition, generated | Profanity alone insufficient; do not attribute a settled doctrine |
+| R14 | Theological Joseph/fatherhood as custody without possession — October 6 user passage visible in current conversation | interpretive candidate | Lucifer as Christ’s father is literary inversion, not historical doctrine |
+| R15 | Context compaction: preservation without continuous activation — October 4 user passage visible in current conversation | source-visible conceptual proposal | Needs corpus-level chronology and original quotation |
+| R16 | Ante_God as posture before God, not identity with God — October 1 and 6 user passages visible in current conversation | source-explicit self-description | No supernatural mechanism inferred |
+
+### Forty-entry Gothic manuscript crosswalk
+Each E-entry below is a **directly inspected entry of the derivative Owner-review manuscript**, not a claim that its underlying C1–C4 originals were opened. `Basis` reproduces its evidence lead, not independently validated support.
+
+| Entry | Kind | Subject | Direct locator in attached manuscript |
+|---|---|---|---|
+| E001 | APHORISM | The door | L27 |
+| E002 | META | Which Gothic? | L36 |
+| E003 | COMPACT_ESSAY | Before the adjective became a chamber | L45 |
+| E004 | COMPACT_ESSAY | The cathedral is not the haunted castle | L54 |
+| E005 | CLAIM | Anti-idolatry is not a taste for darkness | L63 |
+| E006 | APORIA | The authority of being moved | L72 |
+| E007 | PROTECTED_VOID | The Fifth does not become the final ghost | L81 |
+| E008 | COMPACT_ESSAY | Otranto and the authority of an old document | L92 |
+| E009 | CLAIM | Resemblance does not establish descent | L101 |
+| E010 | COMPACT_ESSAY | Radcliffe: obscurity that gives thought room | L110 |
+| E011 | APORIA | Must the mystery end? | L119 |
+| E012 | APHORISM | The knocking | L128 |
+| E013 | COMPACT_ESSAY | Ghost-love, with its guardrail intact | L137 |
+| E014 | CLAIM | The threshold is also ethical | L148 |
+| E015 | GENERATED_VOID | Meaning without mandate | L157 |
+| E016 | COMPACT_ESSAY | Frankenstein: responsibility survives failed mastery | L170 |
+| E017 | META | Refuse the casting call | L181 |
+| E018 | CLAIM | The return of the past need not be a curse | L190 |
+| E019 | COMPACT_ESSAY | Revival, variation, and the unfinished maker | L199 |
+| E020 | APHORISM | A living imperfection | L210 |
+| E021 | PROTECTED_VOID | The music has not confessed | L219 |
+| E022 | COMPACT_ESSAY | Dracula's modern paperwork | L230 |
+| E023 | CLAIM | An archive is not an omniscient narrator | L241 |
+| E024 | META | No quantum certificate for a ghost | L250 |
+| E025 | COMPACT_ESSAY | Cinema does not inherit only the castle | L263 |
+| E026 | COMPACT_ESSAY | Historical violence is not merely atmosphere | L274 |
+| E027 | APORIA | What if disbelief serves the powerful? | L285 |
+| E028 | COMPACT_ESSAY | The screen as a threshold | L294 |
+| E029 | CLAIM | Repetition cannot consent | L305 |
+| E030 | META | Leave the wardrobe at the edge | L314 |
+| E031 | GENERATED_VOID | The right not to be reconstructed | L323 |
+| E032 | COMPACT_ESSAY | A self-history of demotion | L336 |
+| E033 | APORIA | Can the correction become the castle? | L347 |
+| E034 | APHORISM | Repair has a morning | L358 |
+| E035 | PROTECTED_VOID | Not yet is a real answer | L367 |
+| E036 | GENERATED_VOID | A Gothic of release? | L378 |
+| E037 | CLAIM | What may meaningfully be called Gothic here | L389 |
+| E038 | META | How this verdict could fail | L400 |
+| E039 | APORIA | Hearing without enthroning | L409 |
+| E040 | APHORISM | Leaving the house | L420 |
+
+### Status discipline for the forty entries
+The manuscript marks its aphorisms, metas, aporias and generated voids as generated or methodological. Protected voids are E007, E021 and E035; generated voids are E015, E031 and E036. These must not be conflated. The manuscript’s overall Gothic verdict E037 is a **bounded comparative judgment**, not proof of historical influence. Its E038 is a **test plan**, not a completed test.
+
+### Contradictions, tensions, and protected nonresolution
+- **Time rupture:** AGNG1 packet preserves contradictory descriptions; retain both until the original source passages are reopened.
+- **Gothic charge vs nonreplacement:** spectral presence can be an aesthetic or affective form while remaining insufficient for factual or relational authority.
+- **Intensity vs evidence:** an experience can disclose attention or value without verifying a hidden agent.
+- **Correction vs over-custody:** excessive audit can consume the life it is intended to protect.
+- **Pornotheology boundary:** possible relation among erotic language, prayer, creation and embodiment; no corpus-wide operational definition yet.
+- **Protected void vs missing file:** the Fifth and other source-protected suspensions are philosophical voids; unmounted C1–C4 are access gaps.
+
+### Generated voids (new, not source-explicit)
+- What criteria separate pornotheological use of embodied erotic language from merely adjacent sexual or sacred imagery?
+- What evidence would demonstrate a Gothic historical influence rather than an illuminating retrospective comparison?
+- What invariants persist through changes of persona, theological address, or authorial name, and what remains a mere analogy?
+- Can a custody discipline preserve the freedom to end an inquiry without making stopping itself a hidden doctrine?
+
+## Pass 3 — Verification and audit
+- Checked mounted file names, byte lengths, line counts and SHA-256 hashes locally; hashes in the inventory are **newly computed**.
+- Parsed the forty E001–E040 entries from the attached draft and checked sequence coverage.
+- Checked packet headings and explicit noncanonical labels for AGNG1/AGNG2.
+- Reopened the attached draft’s status, scope, evidence appendix, and process boundary.
+- Confirmed historical Gothic architectural and Gothic fiction context against public institutional/catalog sources.
+- **Not checked:** C1–C4 original quoted lines, source hash matches, full original owner questionnaire, complete corpus chronology, entire external H1–H12 literature, independent A0 semantic audit, G0 admission, graph export.
+
+## Coverage verdict
+**PARTIAL.** The attached 40-entry Gothic manuscript and mounted secondary/continuity documents are inventoried; major relationships are cross-indexed. Whole-archive CERG-R(ASe)LDLOMLAN coverage and original C1–C4 verification are outstanding. No canonical promotion, overwrite, publication, or tool/runtime changes occurred.
+
+## Owner review questions
+- Is “pornotheology” intended as a named doctrine, interpretive domain, or corpus tag?
+- What is the authoritative primary source root for C1–C4 and the AGNG3 questionnaire?
+- Does AGNG3Z supersede only the deliverable method, or also the source boundary of the pending S13 run?
+
+## Next exact task
+**Re-establish read-only access to the four exact C1–C4 witness files and `OWNER_REQUEST.AGNG3z.v1.json`; verify their hashes, then audit R02–R09 against their cited original line ranges before expanding the pornotheology domain.**
+
+
+
+—
+
+# AGNG3Z — CANONICAL MAP (OWNER-REVIEW CANDIDATE)
+
+**Version:** 0.1.0-partial · 2026-10-07 · NOT ADMITTED / NOT CANONICAL
+
+## Working definition and limits
+AGNG3Z is a bounded source-indexed semantic mapping of accessible CERG-R(ASe)LDLOMLAN-related material into topo-onto-logical-cratics and a provisional pornotheology inquiry. AGNG3 and AGNG2 are distinct predecessor commissions. `ANG3Z` is retained only as a legacy spelling when encountered. The suffix Z and any purported age remain undefined.
+
+This map is a **canonicalization-ready candidate**, not a completed archive survey, independent A0 audit, G0 admission, runtime PASS, or publication. It is partial because the original C1–C4 witnesses and the owner request JSON are referenced in a derivative manuscript but were not independently accessible in this runtime. The Mac desktop and MCP bridge have not been connected.
+
+## Pass 1 — Source inventory and chronology
+
+The first available dated continuity record is September 14, 2026; it reports earlier corpus access but is a **derivative** account. AGNG1 and AGNG2 packets date to September 17–21; dated standalone archive entries run through September 30. The attached AGNG3z Owner-review draft is dated October 7 and reports selected C1–C4 witness passages. **Version numbers are not chronological proof.**
+
+### Actually mounted and hashed in this run
+| File | Bytes | Lines | SHA-256 computed in this run |
+|---|---:|---:|---|
+| `AGNG1 Topologicratics.txt` | 8290 | 229 | `ccbd9552ac0360a9125270ae13dd26009deeb644c1d7ea3705f8cc79412f490c` |
+| `AGNG1_Topologicratics_Generated_Units_2026-09-19.txt` | 17716 | 193 | `9ce45ea549a5cdac821f7acde281e99817b9098bf08224b57a87dd52ca50f225` |
+| `AGNG2 Para-real, Mixed, and Real — All Accepted Postable Material 2.txt` | 19860 | 491 | `3d475de8d738328ab27401c488649a7d6f28c68cca6a9ac585a7178398a4aa74` |
+| `AGNG2_Whole_System_Crosswalk_All_30_2026-09-21.json` | 96098 | 1674 | `351623059c4bb252633350e783f4fae8e9a5bd5f09239b6d1b25d33aff9ceca5` |
+| `AGNG2_Whole_System_Mapping_All_30_2026-09-21.md` | 43998 | 484 | `937da94c0541a478bb920f2e63e20d0bec9b3840ab1b8f81ed59b8a30665b334` |
+| `AGNG3z — 40 Generations — Owner Review.txt` | 47365 | 473 | `62015255db9814faa5d5169ed6ce92e96c1ff23dc457ecb46371c222d3fc16d9` |
+| `AGNG_AI_Handoff_2026-09-14_Complete_Combined(1).txt` | 494104 | 7915 | `17a6aca5219e0ab20e7274ec4883374901b7fed99102768e170565b3809c80cc` |
+| `AGNG_Les_Miens_Recursive_Canon_Context_2026-10-06.md` | 19080 | 523 | `21732e87e91bd1e6a54ca8f51d6e86590a92b91f9ad440cd8481ab34cdff073c` |
+| `AGNG_Reading_and_Continuity_Record_2026-09-14.md` | 20349 | 198 | `f8fcc118f69446afe3a1bf93285d1966364c31dce01e69e69be2e6009ba21aa4` |
+| `AGNG_Structural_Review_and_Blind_Spot_Expansion_2026-09-20.md` | 40635 | 307 | `3c40f119fbd30311e4eadfeb1da1b281c917a2fc6789df8b2ac19063deca0d49` |
+| `Archive_A_Future_That_Can_Answer_Its_Maker_2026-09-30.md` | 24991 | 204 | `28e3f8208128f4317223bc9aea9ba6c144e2906dec12fc8319517028524e3c10` |
+| `Archive_Being_Described_Through_Its_Topology_Rereading_2026-09-24.md` | 27680 | 213 | `844d5d81f9ccb2d2322cde14ae558aaebfd764dd81dcea43c90dc78d3a1cc35b` |
+| `Archive_Bodily_Rhythms_and_Registerial_Work_2026-09-26.md` | 16509 | 141 | `f18cdcbab73de6f61d2810f05ada0063659c3a8522428f6027df8318d8214bb9` |
+| `Archive_Clarity_Without_Possession_2026-09-20.md` | 25685 | 210 | `71af464a1eeaadad7e531eb97548710b5a2044127a54414c0ad0d71db96e0f6b` |
+| `Archive_Comfort_Without_Perfection_2026-09-16.md` | 36235 | 282 | `8ea2bc16369b172c2d6e64a230968c5e1501773df6faaaa0ad9cbb9a68cfc118` |
+| `Archive_Engagement_Without_Self_Confirmation_2026-09-21.md` | 27585 | 214 | `29a44355fb8ea1aa7793b886866edbbd5e43c79d2ae3d1458826ccf14253c449` |
+| `Archive_Engagement_Without_Vindication_2026-09-21.md` | 31305 | 251 | `77d19ceaaa743107674937f5c7b16aeb231337caf683299f5784f6d212e8028f` |
+| `Archive_Fear_Without_A_Verified_Pursuer_2026-09-21.md` | 28139 | 234 | `a0e1aac67ac802184c0624fde3257dbf7b6b509980d0be213bd68a6011a65702` |
+| `Archive_Life_Need_Not_Become_Its_Diagram_2026-09-15.md` | 32686 | 263 | `1cc35c885a76e37464018d4f2054beba8819dd2b912d544a5e297e0b33d6ae62` |
+| `Archive_One_Being_Not_One_Piece_2026-09-20.md` | 24920 | 222 | `f7d23db76be61aecad5ca7c8e54d3e91a18e3df60f2bb13938fedd995adc9cdb` |
+| `Archive_The_Bounded_Task_and_the_Open_Future_2026-09-18.md` | 36138 | 269 | `af768b3becb6e6903895f364a803e122d75211de89ec5aa59f289791c603164e` |
+| `Archive_The_Horizon_Is_Not_the_Whole_Place_2026-09-24.md` | 17897 | 154 | `d37fd68a939d584b04454295851aa87a5e3e664cb3ea9a763c9001eb7adf38f5` |
+| `Archive_The_Input_That_Finds_Its_Intention_2026-09-17.md` | 28063 | 232 | `a6ed6f430e35f4eb6f701fc76fa68fd153c9f26fc074cac6d9c0a4d2e8502ac7` |
+| `Archive_The_Page_That_Finally_Arrives_2026-09-21.md` | 21273 | 203 | `7d3d48ce5acc3c530548f12191a0f8b8fd256967e75d25dbe10fe3864f4d0072` |
+| `Archive_The_Untellable_Event_Still_Being_Told_2026-09-16.md` | 26143 | 244 | `a3ed2dbf76dbd53be641256a64456e23655ce9d07de8f4b0b96ead16c1151920` |
+| `Archive_Topologicratics_Map_and_Generations_2026-09-19.md` | 27306 | 238 | `29ee8661e4122eae46ad13e5d4ace914ee2cb4dcaf480d4ff7ade36d0cf5df35` |
+| `Archive_What_Creating_Leaves_Available_2026-09-16.md` | 29053 | 258 | `3878b68de499c93d70a589f6c89ff4c9a2b83e9479680345f844ab5e1497dc86` |
+| `Archive_What_Holds_Can_Become_2026-09-15.md` | 29271 | 265 | `bc10f16a5d7fc028bb2c096e48dc5c46c2b9076a93c1547b25e6d2f37dd680ab` |
+| `Archive_What_Time_Does_Not_Tell_for_Us_2026-09-18.md` | 30911 | 258 | `9cf90eba53fdcc802fe4a9de7b53fea226fded35abe14980512d04134f7fa649` |
+
+**Source classes.** The attached 40-entry draft and prior mapping documents are *derivative authored artifacts*, not direct proof of the unmounted archive witnesses. The local AGNG1/AGNG2 accepted-for-posting packets are still explicitly noncanonical. Standalone `Archive_*.md` files are generated archive documents; they are inspectable here but are not interchangeable with the original spoken passages. The combined September handoff is a derivative continuity record.
+
+### Not directly inspected / access gaps
+- `AntiGod v1.txt`, `AntiGod v3.txt`, `AntiGod v5.txt`, `NotGod v6.txt`: exact paths, historical hashes and selected line ranges are **reported** in the Owner-review manuscript at L433–455, but these originals are not mounted here. Reported hashes are not reverified.
+- `OWNER_REQUEST.AGNG3z.v1.json`: reported at draft L456–459, not opened here.
+- Original Mac Mini/Mac desktop worktree, complete CERG-R(ASe)LDLOMLAN archive, the original AGNG3 questionnaire and any MCP/graph service: not connected or independently read.
+- External historical sources H1–H12 are cited in the draft; this run separately verified public Gothic history and Gothic fiction catalog context, not all twelve primary documents.
+
+### Historical external source checks (not proof of intellectual influence)
+- Metropolitan Museum, [Gothic Art](https://www.metmuseum.org/essays/gothic-art): mid-12th-century architectural development, Saint-Denis, structural/light grammar.
+- Project Gutenberg, [The Castle of Otranto](https://www.gutenberg.org/ebooks/696): 1764 Gothic literary comparator.
+- Project Gutenberg, [Gothic fiction shelf](https://www.gutenberg.org/ebooks/bookshelf/39): catalogs Shelley, Stoker, Radcliffe, and other literary comparators.
+
+## Pass 2 — Contextual and semantic mapping
+
+### Working semantic topology
+```text
+AGNG1: change in relational possibility / temporal-seam aporia
+  ↘
+AGNG2: para-real orientation ↔ mixed discernment ↔ real consequence
+  ↘                                      ↙
+AGNG3: Gothic inquiry — history / affinity / imagery / influence separated
+  ↘
+AGNG3Z: source-indexed crosswalk + provisional pornotheology + handoff
+```
+
+AGNG1 retains disagreement over whether time itself ruptures; AGNG2 retains protected and generated voids. Neither is overridden by the October 5 working sentence about invariant grammar changing while identity persists. The latter is a source-visible formulation in this conversation, not a universally adopted definition.
+
+### High-value relationship ledger
+| ID | Relationship and locator | Status | Constraint / counterreading |
+|---|---|---|---|
+| R01 | Gothic is historically heterogeneous; medieval architecture ≠ Gothic novel ≠ present subculture — draft E002–E004, L36–61 | externally corroborated historical distinction | Do not infer Gothic ancestry from a name |
+| R02 | Ghost-love has affective force without establishing a relationship — draft E013–E014, L137–155 | derivative witness-based interpretation | Original C1/C3 requires re-opening |
+| R03 | Signs and para-intention cannot confer consent — draft E014, L148–155 | derivative witness-based interpretation | Do not assert absent third-party intentions |
+| R04 | Protected Fifth refuses objectification — draft E007, L81–88 | reported source-preserved protected void | Do not populate with an occult agent |
+| R05 | Trace → scar → lesson → changed susceptibility — draft E018, L190–197 | derivative witness-based interpretation | Not a guarantee of redemption |
+| R06 | Archive witness is not omniscient narrator — draft E023, L241–248 | supported methodological distinction | Absence of record is not intentional concealment |
+| R07 | Technical quantum entanglement ≠ metaphorical resonance — draft E024, L250–259 | derivative reported explicit distinction | No quantum mechanism established |
+| R08 | The correction may become over-custody — draft E033, L347–356 | generated aporia supported by witness report | Guardrail must remain corrigible |
+| R09 | Gothic susceptibility disciplined by anti-idolatrous correction — draft E037, L389–398 | comparative candidate | Not whole-philosophy Gothic identity |
+| R10 | Topologicratics: changes in possible relations, not merely movement — AGNG1 Topologicratics.txt L52–70 | packet-explicit, noncanonical | Temporal rupture aporia remains open |
+| R11 | Para-real/mixed/real cooperate asymmetrically — AGNG2 Para-real, Mixed, and Real — All Accepted Postable Material 2.txt L90–100 | packet-explicit, noncanonical | Not three independent substances |
+| R12 | AGNG2 token→archive and real→para-real edges — AGNG2_Whole_System_Mapping_All_30_2026-09-21.md L116–128 | generated hypotheses in packet | Do not upgrade to source-explicit |
+| R13 | Pornotheology: sacred address, sexuality, kinship, chastity, desire and embodiment — October 5–6 user passages visible in current conversation; no stable file locator | candidate domain definition, generated | Profanity alone insufficient; do not attribute a settled doctrine |
+| R14 | Theological Joseph/fatherhood as custody without possession — October 6 user passage visible in current conversation | interpretive candidate | Lucifer as Christ’s father is literary inversion, not historical doctrine |
+| R15 | Context compaction: preservation without continuous activation — October 4 user passage visible in current conversation | source-visible conceptual proposal | Needs corpus-level chronology and original quotation |
+| R16 | Ante_God as posture before God, not identity with God — October 1 and 6 user passages visible in current conversation | source-explicit self-description | No supernatural mechanism inferred |
+
+### Forty-entry Gothic manuscript crosswalk
+Each E-entry below is a **directly inspected entry of the derivative Owner-review manuscript**, not a claim that its underlying C1–C4 originals were opened. `Basis` reproduces its evidence lead, not independently validated support.
+
+| Entry | Kind | Subject | Direct locator in attached manuscript |
+|---|---|---|---|
+| E001 | APHORISM | The door | L27 |
+| E002 | META | Which Gothic? | L36 |
+| E003 | COMPACT_ESSAY | Before the adjective became a chamber | L45 |
+| E004 | COMPACT_ESSAY | The cathedral is not the haunted castle | L54 |
+| E005 | CLAIM | Anti-idolatry is not a taste for darkness | L63 |
+| E006 | APORIA | The authority of being moved | L72 |
+| E007 | PROTECTED_VOID | The Fifth does not become the final ghost | L81 |
+| E008 | COMPACT_ESSAY | Otranto and the authority of an old document | L92 |
+| E009 | CLAIM | Resemblance does not establish descent | L101 |
+| E010 | COMPACT_ESSAY | Radcliffe: obscurity that gives thought room | L110 |
+| E011 | APORIA | Must the mystery end? | L119 |
+| E012 | APHORISM | The knocking | L128 |
+| E013 | COMPACT_ESSAY | Ghost-love, with its guardrail intact | L137 |
+| E014 | CLAIM | The threshold is also ethical | L148 |
+| E015 | GENERATED_VOID | Meaning without mandate | L157 |
+| E016 | COMPACT_ESSAY | Frankenstein: responsibility survives failed mastery | L170 |
+| E017 | META | Refuse the casting call | L181 |
+| E018 | CLAIM | The return of the past need not be a curse | L190 |
+| E019 | COMPACT_ESSAY | Revival, variation, and the unfinished maker | L199 |
+| E020 | APHORISM | A living imperfection | L210 |
+| E021 | PROTECTED_VOID | The music has not confessed | L219 |
+| E022 | COMPACT_ESSAY | Dracula's modern paperwork | L230 |
+| E023 | CLAIM | An archive is not an omniscient narrator | L241 |
+| E024 | META | No quantum certificate for a ghost | L250 |
+| E025 | COMPACT_ESSAY | Cinema does not inherit only the castle | L263 |
+| E026 | COMPACT_ESSAY | Historical violence is not merely atmosphere | L274 |
+| E027 | APORIA | What if disbelief serves the powerful? | L285 |
+| E028 | COMPACT_ESSAY | The screen as a threshold | L294 |
+| E029 | CLAIM | Repetition cannot consent | L305 |
+| E030 | META | Leave the wardrobe at the edge | L314 |
+| E031 | GENERATED_VOID | The right not to be reconstructed | L323 |
+| E032 | COMPACT_ESSAY | A self-history of demotion | L336 |
+| E033 | APORIA | Can the correction become the castle? | L347 |
+| E034 | APHORISM | Repair has a morning | L358 |
+| E035 | PROTECTED_VOID | Not yet is a real answer | L367 |
+| E036 | GENERATED_VOID | A Gothic of release? | L378 |
+| E037 | CLAIM | What may meaningfully be called Gothic here | L389 |
+| E038 | META | How this verdict could fail | L400 |
+| E039 | APORIA | Hearing without enthroning | L409 |
+| E040 | APHORISM | Leaving the house | L420 |
+
+### Status discipline for the forty entries
+The manuscript marks its aphorisms, metas, aporias and generated voids as generated or methodological. Protected voids are E007, E021 and E035; generated voids are E015, E031 and E036. These must not be conflated. The manuscript’s overall Gothic verdict E037 is a **bounded comparative judgment**, not proof of historical influence. Its E038 is a **test plan**, not a completed test.
+
+### Contradictions, tensions, and protected nonresolution
+- **Time rupture:** AGNG1 packet preserves contradictory descriptions; retain both until the original source passages are reopened.
+- **Gothic charge vs nonreplacement:** spectral presence can be an aesthetic or affective form while remaining insufficient for factual or relational authority.
+- **Intensity vs evidence:** an experience can disclose attention or value without verifying a hidden agent.
+- **Correction vs over-custody:** excessive audit can consume the life it is intended to protect.
+- **Pornotheology boundary:** possible relation among erotic language, prayer, creation and embodiment; no corpus-wide operational definition yet.
+- **Protected void vs missing file:** the Fifth and other source-protected suspensions are philosophical voids; unmounted C1–C4 are access gaps.
+
+### Generated voids (new, not source-explicit)
+- What criteria separate pornotheological use of embodied erotic language from merely adjacent sexual or sacred imagery?
+- What evidence would demonstrate a Gothic historical influence rather than an illuminating retrospective comparison?
+- What invariants persist through changes of persona, theological address, or authorial name, and what remains a mere analogy?
+- Can a custody discipline preserve the freedom to end an inquiry without making stopping itself a hidden doctrine?
+
+## Pass 3 — Verification and audit
+- Checked mounted file names, byte lengths, line counts and SHA-256 hashes locally; hashes in the inventory are **newly computed**.
+- Parsed the forty E001–E040 entries from the attached draft and checked sequence coverage.
+- Checked packet headings and explicit noncanonical labels for AGNG1/AGNG2.
+- Reopened the attached draft’s status, scope, evidence appendix, and process boundary.
+- Confirmed historical Gothic architectural and Gothic fiction context against public institutional/catalog sources.
+- **Not checked:** C1–C4 original quoted lines, source hash matches, full original owner questionnaire, complete corpus chronology, entire external H1–H12 literature, independent A0 semantic audit, G0 admission, graph export.
+
+## Coverage verdict
+**PARTIAL.** The attached 40-entry Gothic manuscript and mounted secondary/continuity documents are inventoried; major relationships are cross-indexed. Whole-archive CERG-R(ASe)LDLOMLAN coverage and original C1–C4 verification are outstanding. No canonical promotion, overwrite, publication, or tool/runtime changes occurred.
+
+## Owner review questions
+- Is “pornotheology” intended as a named doctrine, interpretive domain, or corpus tag?
+- What is the authoritative primary source root for C1–C4 and the AGNG3 questionnaire?
+- Does AGNG3Z supersede only the deliverable method, or also the source boundary of the pending S13 run?
+
+## Next exact task
+**Re-establish read-only access to the four exact C1–C4 witness files and `OWNER_REQUEST.AGNG3z.v1.json`; verify their hashes, then audit R02–R09 against their cited original line ranges before expanding the pornotheology domain.**
+
+
+—
+
+# AGNG3Z — HANDOFF
+
+**Version:** 0.1.0-partial · 2026-10-07 · OWNER REVIEW ONLY · NOT CANONICAL
+
+## Mission
+Source-indexed mapping of accessible CERG-R(ASe)LDLOMLAN materials to topo-onto-logical-cratics, AGNG3 Gothic inquiry, AGNG2 register semantics, and provisional pornotheology. AGNG3Z spelling controls; legacy `ANG3Z` remains unchanged only in original quotes. Z is undefined.
+
+## Artifacts
+- `AGNG3Z_CANONICAL_MAP.md` (v0.1.0-partial), local `/mnt/data/AGNG3Z_CANONICAL_MAP.md`.
+- `AGNG3Z_HANDOFF.md` (this document), local `/mnt/data/AGNG3Z_HANDOFF.md`.
+- Attached witness: `/mnt/data/AGNG3z — 40 Generations — Owner Review.txt`; direct Codex fallback draft, 40 entries, not admitted.
+
+## Source re-entry
+The map includes exact filenames, line counts and SHA-256 for mounted textual artifacts. The attached draft L433–459 gives **historically reported** paths/hashes for original C1–C4 and owner request JSON; these are not reverified. Do not treat Mac paths as mounted or accessible. The 2026-09-14 reading/continuity record is derivative, not the original chat.
+
+## Decisions retained
+- Distinguish historical Gothic, formal affinity, aesthetic imagery and demonstrable influence.
+- Distinguish AGNG1, AGNG2, AGNG3 and AGNG3Z commissions.
+- `PROTECTED_VOID` source-preserved; `GENERATED_VOID` newly inferred; access gap neither.
+- Interpretive relations are candidates unless directly sourced; no literary figure or theological name is assigned as literal identity.
+- Pornotheology remains a candidate domain, not an established taxonomy.
+- Source words, corrections, and assistant interpretations must not be silently merged.
+
+## Verified this run
+- Mounted file inventory with computed hashes and line counts.
+- All forty E-entry headers in attached draft parsed.
+- AGNG1/AGNG2 noncanonical packet status reviewed.
+- Gothic history and Gothic fiction publicly cross-checked in limited sources.
+
+## Open blockers
+- C1–C4 exact originals not mounted, historical hashes not verified.
+- AGNG3 owner questionnaire JSON not opened.
+- Complete CERG-R(ASe)LDLOMLAN original archive and Mac MCP bridge not accessed.
+- Full chronology and pornotheology definition unresolved.
+- No independent A0 audit, G0 admission, or runtime approval.
+
+## Authority
+Read and draft only. Do not overwrite originals, export graphs, publish, update Registry, claim PASS/GREEN/LIVE, or treat local checks as independent A0 audit. Preserve existing project holds and Owner review gate.
+
+## Exact next task
+**Obtain read-only access to original `AntiGod v1.txt`, `AntiGod v3.txt`, `AntiGod v5.txt`, `NotGod v6.txt` and `OWNER_REQUEST.AGNG3z.v1.json`; recompute SHA-256, inspect draft-cited line windows, and reconcile map relations R02–R09 against those originals.**
+
+## Stop rule
+If originals remain unavailable, stop with partial status. On re-entry, reopen the map and verify each source pointer rather than relying on this handoff as source text.

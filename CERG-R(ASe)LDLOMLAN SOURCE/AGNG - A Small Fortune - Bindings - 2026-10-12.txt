@@ -1,0 +1,47 @@
+AG:NG — A Small Fortune in an Unfinished World
+BOUND EXPORT RECORD — 2026-10-12
+run_id: agng-small-fortune-20261012-v1
+classification: DIRECT_OWNER_REVIEW_DRAFT / AI-GENERATED / UNAUDITED / NON_CANONICAL
+
+CONTENT IDENTITY
+aphorism_count: 8
+encoding: UTF-8
+sha256: 411674f350d4925db18a6e5784268301323d9cc6edd0a197308309ccb7a36640
+
+MATCHING COPIES
+GENERATIONS:
+/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/GENERATIONS/RLDLOMLAN/owner-review-export/agng-small-fortune-20261012-v1/APHORISMS.txt
+iCloud local Documents:
+/Users/edgardelacruz/Library/Mobile Documents/com~apple~CloudDocs/Documents/AGNG - A Small Fortune in an Unfinished World - 2026-10-12.txt
+
+BINDING
+These are two byte-identical exports of the eight aphorisms pasted by the Owner in this chat.
+The provenance footer is export metadata, not an additional aphorism.
+The GENERATIONS/RLDLOMLAN alias was resolved on disk to:
+ /Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/GENERATIONS_WAREHOUSE/02_PRESENT/RLDLOMLAN_S13/LIVE
+The directory name LIVE is preexisting; it does not confer LIVE status on this draft.
+This export is not a governed CERG runtime run, registry derivation, audit, or source admission.
+The explicit current Owner request authorizes the local iCloud export. This does not change the S13A runtime's single-destination/no-iCloud binding.
+
+ARCHIVE BOUNDARY
+Related archive:
+ /Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE/
+No copy, pointer, or symlink was written into that source archive.
+A one-file AI-generated/NON_CANONICAL source exception was asked of the Owner and remains unresolved at receipt creation.
+Existing source bytes, source manifests, indexes, and registry canon were not edited by this export.
+No archive-derived provenance is asserted.
+
+VERIFIED PRECEDENT
+application: /Users/edgardelacruz/Desktop/Capp0/MANIFEST.sha256
+application manifest: PASS
+precedent: docs/operations/canons/SHARED_SOURCE_ARCHIVE.CANON.v1.md
+precedent sha256: bdd59d65e813bf7f62144e25202c03dd9d164da993aa5746a39341025f793632
+Capp0 global status: CANON_MISSING_UNDETERMINED; not repaired or treated as runtime admission.
+Graphify: GRAPHIFY_UNAVAILABLE; graph 788838883 bytes exceeds loader cap 536870912 bytes.
+No cap increase, graph ingestion, or rebuild was performed.
+
+LOCAL VERIFICATION
+shasum -a 256 <GENERATIONS copy> <iCloud local copy>: PASS, identical digest above.
+cmp <GENERATIONS copy> <iCloud local copy>: PASS, exit 0.
+Local file verification does not establish remote iCloud synchronization.
+No C0 injection, provider spend, transaction, canonical promotion, or GREEN/LIVE claim.

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aen.local/schemas/aen-external-gate-bundle-v2.0.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "capturedAtUtc", "surface", "epochId", "epochFence", "ledgerHeadSeq", "ledgerHeadHash", "triadState", "ledgerValid", "gates"],
+  "properties": {
+    "schemaVersion": { "const": "2.0" },
+    "documentClass": { "const": "AEN_EXTERNAL_GATE_BUNDLE" },
+    "capturedAtUtc": { "type": "string", "format": "date-time" },
+    "surface": { "enum": ["AEN_COSMOS", "SUPABASE", "NETLIFY", "MODEL_PROVIDER"] },
+    "epochId": { "type": "string", "minLength": 1 },
+    "epochFence": { "type": "integer", "minimum": 1 },
+    "ledgerHeadSeq": { "type": "integer", "minimum": 1 },
+    "ledgerHeadHash": { "$ref": "#/$defs/sha256" },
+    "triadState": { "const": "GREEN" },
+    "ledgerValid": { "const": true },
+    "gates": {
+      "type": "array", "minItems": 7, "maxItems": 7,
+      "prefixItems": [
+        { "$ref": "#/$defs/greenE1" }, { "$ref": "#/$defs/greenE2" }, { "$ref": "#/$defs/greenE3" },
+        { "$ref": "#/$defs/pendingE4" }, { "$ref": "#/$defs/greenE5" }, { "$ref": "#/$defs/greenE6" }, { "$ref": "#/$defs/greenE7" }
+      ],
+      "items": false
+    }
+  },
+  "$defs": {
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "base": { "type": "object", "additionalProperties": false, "required": ["gate", "state", "evidenceSha256", "observedAtUtc"], "properties": { "gate": { "type": "string" }, "state": { "type": "string" }, "evidenceSha256": { "$ref": "#/$defs/sha256" }, "observedAtUtc": { "type": "string", "format": "date-time" } } },
+    "greenE1": { "allOf": [{ "$ref": "#/$defs/base" }, { "properties": { "gate": { "const": "E1_TRIAD_CURRENT" }, "state": { "const": "GREEN" } } }] },
+    "greenE2": { "allOf": [{ "$ref": "#/$defs/base" }, { "properties": { "gate": { "const": "E2_LINEAGE_INTACT" }, "state": { "const": "GREEN" } } }] },
+    "greenE3": { "allOf": [{ "$ref": "#/$defs/base" }, { "properties": { "gate": { "const": "E3_VALIDATORS_INDEPENDENT" }, "state": { "const": "GREEN" } } }] },
+    "pendingE4": { "allOf": [{ "$ref": "#/$defs/base" }, { "properties": { "gate": { "const": "E4_OWNER_AUTHORIZED" }, "state": { "const": "PENDING_OWNER_MOBILE" } } }] },
+    "greenE5": { "allOf": [{ "$ref": "#/$defs/base" }, { "properties": { "gate": { "const": "E5_SECRETS_PREFLIGHTED" }, "state": { "const": "GREEN" } } }] },
+    "greenE6": { "allOf": [{ "$ref": "#/$defs/base" }, { "properties": { "gate": { "const": "E6_TARGET_PREFLIGHTED" }, "state": { "const": "GREEN" } } }] },
+    "greenE7": { "allOf": [{ "$ref": "#/$defs/base" }, { "properties": { "gate": { "const": "E7_ROLLBACK_REHEARSED" }, "state": { "const": "GREEN" } } }] }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "cerg.perimeter-envelope.v1",
+  "integration": "QM_TASKS",
+  "operation": "READ_DELIVERY_VIEW",
+  "request_id": "fixture-qm-tasks",
+  "message_id": null,
+  "issued_at": "2026-09-17T00:00:00Z",
+  "issued_by": "fixture:operator",
+  "authority_class": "OBSERVATION",
+  "source_refs": [],
+  "owner_decision_ref": null,
+  "data_class": "PUBLIC_APPROVED",
+  "policy": {
+    "owner_admission_required": true,
+    "external_effect": false,
+    "source_mutation_allowed": false,
+    "registry_mutation_allowed": false,
+    "green_live_claim_allowed": false,
+    "g0_write_allowed": false
+  },
+  "payload": {
+    "fixture_ref": {
+      "path": "fixtures/qm-tasks.json",
+      "sha256": "cf9e6bafe35cda166173c5dd88b16948fc07832e14fff01ee3f76500c758591f",
+      "bytes": 251
+    }
+  },
+  "payload_sha256": "0397683ceffda9f123f1ef50bfe01ce97d5b95d8c2801090f21822cf5307ca51",
+  "expires_at": "2099-01-01T00:00:00Z",
+  "next_exact": "FIXTURE_ONLY",
+  "status": "DRY_RUN_VERIFIED"
+}

@@ -1,0 +1,1674 @@
+{
+  "artifact_type": "AGNG2 whole-system interpretive crosswalk",
+  "date": "2026-09-21",
+  "system": "• AntiGod_:_NotGod •",
+  "status": "GENERATED_NONCANONICAL_MAPPING_NOT_EXECUTION_AUTHORITY",
+  "source_status": "OWNER_ACCEPTED_FOR_POSTING · NONCANONICAL",
+  "source_records": {
+    "P": {
+      "filename": "AGNG2 Para-real, Mixed, and Real — All Accepted Postable Material 2.txt",
+      "bytes": 19860,
+      "sha256_current_file": "3d475de8d738328ab27401c488649a7d6f28c68cca6a9ac585a7178398a4aa74",
+      "role": "Primary thirty-entry AGNG2 packet"
+    },
+    "H": {
+      "filename": "AGNG_AI_Handoff_2026-09-14_Complete_Combined(1).txt",
+      "bytes": 494104,
+      "sha256_current_file": "17a6aca5219e0ab20e7274ec4883374901b7fed99102768e170565b3809c80cc",
+      "role": "System handoff; generated continuity, not independently reread full primary corpus"
+    },
+    "T": {
+      "filename": "AGNG1 Topologicratics.txt",
+      "bytes": 8290,
+      "sha256_current_file": "ccbd9552ac0360a9125270ae13dd26009deeb644c1d7ea3705f8cc79412f490c",
+      "role": "AGNG1 frozen boundary comparison"
+    },
+    "R": {
+      "filename": "AGNG_Structural_Review_and_Blind_Spot_Expansion_2026-09-20.md",
+      "bytes": 40635,
+      "sha256_current_file": "3c40f119fbd30311e4eadfeb1da1b281c917a2fc6789df8b2ac19063deca0d49",
+      "role": "Prior generated structural review, not independent evidence"
+    }
+  },
+  "source_run_id": "agng2-para-real-mixed-real-20260920T232520Z",
+  "source_audit_and_export_reports_independently_verified": false,
+  "primary_corpus_reread": false,
+  "counts": {
+    "APHORISM": 6,
+    "CLAIM": 5,
+    "APORIA": 5,
+    "META": 3,
+    "SHORT_ESSAY": 4,
+    "PROTECTED_VOID": 3,
+    "GENERATED_VOID": 4
+  },
+  "total_entries": 30,
+  "source_topology_edges": [
+    {
+      "source": "para",
+      "target": "mixed",
+      "relation": "SOLICITS_DISCERNMENT",
+      "status": "SOURCE_SUPPORTED",
+      "record_kind": "SOURCE_REPORTED_EDGE"
+    },
+    {
+      "source": "mixed",
+      "target": "real",
+      "relation": "GUARDS_CONVERSION_TO_CONSEQUENCE",
+      "status": "SOURCE_SUPPORTED",
+      "record_kind": "SOURCE_REPORTED_EDGE"
+    },
+    {
+      "source": "real",
+      "target": "token",
+      "relation": "BECOMES_TRACE",
+      "status": "SOURCE_SUPPORTED",
+      "record_kind": "SOURCE_REPORTED_EDGE"
+    },
+    {
+      "source": "token",
+      "target": "archive",
+      "relation": "RETURNS_AS_MEMORY",
+      "status": "GENERATED_HYPOTHESIS",
+      "record_kind": "SOURCE_REPORTED_EDGE"
+    },
+    {
+      "source": "archive",
+      "target": "mixed",
+      "relation": "CONDITIONS_FUTURE_DISCERNMENT",
+      "status": "SOURCE_SUPPORTED",
+      "record_kind": "SOURCE_REPORTED_EDGE"
+    },
+    {
+      "source": "real",
+      "target": "para",
+      "relation": "REVISES_FUTURE_ORIENTATION",
+      "status": "GENERATED_HYPOTHESIS",
+      "record_kind": "SOURCE_REPORTED_EDGE"
+    },
+    {
+      "source": "inhabitability",
+      "target": "real",
+      "relation": "COMPLICATES_PUBLIC_EVIDENCE",
+      "status": "SOURCE_SUPPORTED_TENSION",
+      "record_kind": "SOURCE_REPORTED_EDGE"
+    },
+    {
+      "source": "vulnerability",
+      "target": "mixed",
+      "relation": "RESTRAINS_INTERPRETIVE_VOLUME",
+      "status": "SOURCE_SUPPORTED",
+      "record_kind": "SOURCE_REPORTED_EDGE"
+    },
+    {
+      "source": "groundingVoid",
+      "target": "para",
+      "relation": "KEEPS_ORIENTATION_SUBJUNCTIVE",
+      "status": "SOURCE_SUPPORTED_NONRESOLUTION",
+      "record_kind": "SOURCE_REPORTED_EDGE"
+    }
+  ],
+  "source_principal_routes": {
+    "conversion": [
+      "AGNG2-01",
+      "AGNG2-05",
+      "AGNG2-06",
+      "AGNG2-18",
+      "AGNG2-19"
+    ],
+    "feedback": [
+      "AGNG2-10",
+      "AGNG2-11",
+      "AGNG2-12",
+      "AGNG2-13",
+      "AGNG2-22",
+      "AGNG2-30"
+    ],
+    "realness": [
+      "AGNG2-07",
+      "AGNG2-08",
+      "AGNG2-20",
+      "AGNG2-21"
+    ],
+    "blur-and-jurisdiction": [
+      "AGNG2-02",
+      "AGNG2-16",
+      "AGNG2-17",
+      "AGNG2-25",
+      "AGNG2-26"
+    ],
+    "ethical-restraint": [
+      "AGNG2-23",
+      "AGNG2-24",
+      "AGNG2-29"
+    ],
+    "unknown-unknown-production": [
+      "AGNG2-03",
+      "AGNG2-27",
+      "AGNG2-28"
+    ]
+  },
+  "generated_crosscutting_roles": {
+    "AGNG2-04": "Relational method",
+    "AGNG2-09": "Grounding nonclosure",
+    "AGNG2-14": "Charge/warrant distinction",
+    "AGNG2-15": "Evidence dependency"
+  },
+  "source_route_coverage": {
+    "distinct_members": 26,
+    "unlisted_members": [
+      "AGNG2-04",
+      "AGNG2-09",
+      "AGNG2-14",
+      "AGNG2-15"
+    ],
+    "generated_roles_do_not_amend_source_route_list": true
+  },
+  "entries": [
+    {
+      "id": "AGNG2-01",
+      "source_form": "APHORISM",
+      "source_status": "CORPUS_GROUNDED_SYNTHESIS",
+      "source_title": "JURISDICTIONS",
+      "source_body": "The para-real asks what may orient us; the mixed asks what can be borne and compared; the real answers by leaving a consequence that can answer back.",
+      "source_supports": [
+        "registry-1",
+        "registry-3",
+        "src-v1-132-178",
+        "src-v5-111-120"
+      ],
+      "source_disposition": null,
+      "source_entry_verbatim": "AGNG2-01 · APHORISM · CORPUS_GROUNDED_SYNTHESIS\n\nJURISDICTIONS\n\nThe para-real asks what may orient us; the mixed asks what can be borne and compared; the real answers by leaving a consequence that can answer back.\n\nSupports: registry-1, registry-3, src-v1-132-178, src-v5-111-120",
+      "source_lines": [
+        69,
+        75
+      ],
+      "system_anchors": [
+        "H §9.1–9.2: non-replacement and authority",
+        "H §10.1 and §10.4: registers and transitions",
+        "H §13.6: useful return"
+      ],
+      "mapping_status": "GENERATED_NONCANONICAL_CROSSWALK",
+      "analysis_markdown": "The aphorism assigns different work to orientation, comparison, and consequence. Its closest systemic relation is the distinction between **what can solicit attention, what can warrant a course, and what actually occurs**. “Answers back” makes the real a source of correction, not merely the endpoint that confirms a plan. The handoff’s real-to-mixed question—what happened, and how should it be carried?—provides that return. [P L69–L75] [H L1027–L1043]\n\nThe mapping connects **02’s differentiated offices**, **14’s motive/proof distinction**, and **19’s answerability**. Its constructive contribution is a circuit that can receive resistance. A consequence must still be interpreted: “answering back” does not make the event pronounce one infallible lesson or make the original intention true.",
+      "mapping_disposition": "SOURCE STATUS PRESERVED; PRESENT CROSSWALK REMAINS GENERATED",
+      "cross_connections": [
+        {
+          "target": "AGNG2-02",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-06",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-14",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-18",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-19",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        }
+      ]
+    },
+    {
+      "id": "AGNG2-02",
+      "source_form": "CLAIM",
+      "source_status": "CORPUS_GROUNDED_CLAIM",
+      "source_title": "REGISTERS ARE WORK, NOT SUBSTANCES",
+      "source_body": "The three registers are best read as asymmetric labors within one relation rather than as three ontological containers. Their identities lie in what each is permitted and forbidden to do.",
+      "source_supports": [
+        "registry-1",
+        "registry-2",
+        "src-v1-132-194"
+      ],
+      "source_disposition": null,
+      "source_entry_verbatim": "AGNG2-02 · CLAIM · CORPUS_GROUNDED_CLAIM\n\nREGISTERS ARE WORK, NOT SUBSTANCES\n\nThe three registers are best read as asymmetric labors within one relation rather than as three ontological containers. Their identities lie in what each is permitted and forbidden to do.\n\nSupports: registry-1, registry-2, src-v1-132-194",
+      "source_lines": [
+        79,
+        85
+      ],
+      "system_anchors": [
+        "H §10.1: concurrent offices",
+        "H §11.2: relational monad",
+        "R: constitution without totalization"
+      ],
+      "mapping_status": "GENERATED_NONCANONICAL_CROSSWALK",
+      "analysis_markdown": "This claim supplies the ontological restraint of the collection: registers are not containers into which separate portions of the person must be deposited. It maps directly to the handoff’s account of co-inhabitable offices and the monad as a singular living context. A poem can be an actual inscription, an act of discernment, and a bearer of possibilities without becoming three artifacts. [P L79–L85] [H L975–L990]\n\nThe ens/res development helps specify the relation: **a plurality of operations is not automatically a plurality of whole beings**. Conversely, one register-name does not prove one internally simple faculty. That is why this claim supports the questions in **05 and 27** without answering them. Its mapping is functional differentiation within a relation, not a claim that bodily conditions or actual persons are merely functions.",
+      "mapping_disposition": "SOURCE STATUS PRESERVED; PRESENT CROSSWALK REMAINS GENERATED",
+      "cross_connections": [
+        {
+          "target": "AGNG2-01",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-05",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-16",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-27",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-30",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        }
+      ]
+    },
+    {
+      "id": "AGNG2-03",
+      "source_form": "APORIA",
+      "source_status": "GENERATED_FROM_CORPUS_PRESSURE",
+      "source_title": "THE FIRST THRESHOLD",
+      "source_body": "If para-real charge becomes evidence-sensitive, has it matured into discernment, or can orientation learn from evidence while remaining para-real? If it cannot learn, it is blind; if learning changes its register, the para-real cannot develop without ceasing to be itself.",
+      "source_supports": [
+        "spark-2",
+        "registry-6",
+        "exchange-1"
+      ],
+      "source_disposition": "Resolution: NONE; no voice is subordinated.",
+      "source_entry_verbatim": "AGNG2-03 · APORIA · GENERATED_FROM_CORPUS_PRESSURE\n\nTHE FIRST THRESHOLD\n\nIf para-real charge becomes evidence-sensitive, has it matured into discernment, or can orientation learn from evidence while remaining para-real? If it cannot learn, it is blind; if learning changes its register, the para-real cannot develop without ceasing to be itself.\n\nSupports: spark-2, registry-6, exchange-1\n\nResolution: NONE; no voice is subordinated.",
+      "source_lines": [
+        89,
+        97
+      ],
+      "system_anchors": [
+        "H §10.4: return to orientation",
+        "H §14.3: susceptibility versus state",
+        "H §6.2: salient aporia"
+      ],
+      "mapping_status": "GENERATED_NONCANONICAL_CROSSWALK",
+      "analysis_markdown": "The aporia asks whether evidence-sensitive orientation remains orientation or becomes discernment. Both pressures stay active: an orientation unable to learn risks blindness; one whose every development changes its category cannot have a history as orientation. [P L89–L97]\n\nIts strongest system connection is **susceptibility**: the handoff distinguishes a present state from changes in future sensitivity, salience, cost, or reachability. That distinction gives the question greater resolution, but does not decide which changes belong to which register. [H L1316–L1321]\n\nRead with **11**, the return from consequence becomes problematic rather than automatic. Read with **27**, it asks which operation carries the learning. A useful comparison would distinguish being changed by an encounter from explicitly assessing its evidence. That is an investigative distinction, **not a resolution** of the source’s aporia.",
+      "mapping_disposition": "UNRESOLVED; NO VOICE SUBORDINATED",
+      "cross_connections": [
+        {
+          "target": "AGNG2-05",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-11",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-20",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-27",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        }
+      ]
+    },
+    {
+      "id": "AGNG2-04",
+      "source_form": "META",
+      "source_status": "METHODOLOGICAL_SYNTHESIS",
+      "source_title": "AGAINST THE NOUN-MAP",
+      "source_body": "A meaning-map that merely places three named regions beside one another reproduces the taxonomy it should investigate. The useful map marks solicitations, conversions, prohibitions, feedback, and failures of passage. Connection here is not thematic proximity but altered jurisdiction.",
+      "source_supports": [
+        "spark-8",
+        "sse-6",
+        "exchange-8"
+      ],
+      "source_disposition": null,
+      "source_entry_verbatim": "AGNG2-04 · META · METHODOLOGICAL_SYNTHESIS\n\nAGAINST THE NOUN-MAP\n\nA meaning-map that merely places three named regions beside one another reproduces the taxonomy it should investigate. The useful map marks solicitations, conversions, prohibitions, feedback, and failures of passage. Connection here is not thematic proximity but altered jurisdiction.\n\nSupports: spark-8, sse-6, exchange-8",
+      "source_lines": [
+        101,
+        107
+      ],
+      "system_anchors": [
+        "H §4, Pass D: typed relational grammar",
+        "H §16.1: evidence offices",
+        "R: typed relational grammar"
+      ],
+      "mapping_status": "GENERATED_NONCANONICAL_CROSSWALK",
+      "analysis_markdown": "This meta governs the **map-making**, not a new fact about the corpus. Three labeled regions do not explain their relations. The present mapping must say whether an edge solicits, authorizes, records, challenges, or transforms—and not use “connected” to stand for all of them. [P L101–L107]\n\nThe handoff already distinguishes causal, temporal, evidentiary, normative, and authorizing relations; the recent structural review develops that distinction into typed belonging. [H L611–L624] [R L32–L50]\n\nIts practical test here is whether a connection changes what a reader may infer or do. **25** supplies a positive model of separating and guiding; **15** prevents the resulting density of connections from impersonating evidentiary strength. The meta does not establish that every source relation is exclusively jurisdictional.",
+      "mapping_disposition": "LENS OR EVIDENCE DEPENDENCY; NOT A NEW CORPUS FINDING",
+      "cross_connections": [
+        {
+          "target": "AGNG2-02",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-15",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-16",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-25",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-28",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        }
+      ]
+    },
+    {
+      "id": "AGNG2-05",
+      "source_form": "SHORT_ESSAY",
+      "source_status": "CORPUS_GROUNDED_WITH_GENERATED_QUESTION",
+      "source_title": "THE MIXED IS NOT THE MIDDLE",
+      "source_body": "To call the mixed a midpoint would make it a diluted real or a cooled para-real. The corpus gives it harder work: conscience, interpretation, ranking, translation, archive-reading, and semantic compilation. It must make unlike demands operationally comparable without pretending that they were identical before comparison. Its unknown unknown is therefore internal. We do not yet know whether these functions form one faculty, a coalition, or a conflict disguised by one register-name. That uncertainty matters because every passage from possibility to consequence is only as trustworthy as the disputes hidden inside the passage-maker.",
+      "source_supports": [
+        "registry-5",
+        "sse-5",
+        "spark-3",
+        "src-v5-887-919",
+        "src-v10-1762-1796"
+      ],
+      "source_disposition": null,
+      "source_entry_verbatim": "AGNG2-05 · SHORT_ESSAY · CORPUS_GROUNDED_WITH_GENERATED_QUESTION\n\nTHE MIXED IS NOT THE MIDDLE\n\nTo call the mixed a midpoint would make it a diluted real or a cooled para-real. The corpus gives it harder work: conscience, interpretation, ranking, translation, archive-reading, and semantic compilation. It must make unlike demands operationally comparable without pretending that they were identical before comparison. Its unknown unknown is therefore internal. We do not yet know whether these functions form one faculty, a coalition, or a conflict disguised by one register-name. That uncertainty matters because every passage from possibility to consequence is only as trustworthy as the disputes hidden inside the passage-maker.\n\nSupports: registry-5, sse-5, spark-3, src-v5-887-919, src-v10-1762-1796",
+      "source_lines": [
+        111,
+        117
+      ],
+      "system_anchors": [
+        "H §10.1: involved discernment",
+        "H §22.2: affected agency",
+        "H §17.10: CERG offices",
+        "R: constitution versus differentiation"
+      ],
+      "mapping_status": "GENERATED_NONCANONICAL_CROSSWALK",
+      "analysis_markdown": "The essay gives the mixed an internal problem, not a middle position on an intensity scale. Interpretation, conscience, ranking, translation, and compilation can have different demands even when they participate in one decision. The unanswered issue is **how these operations work together and what happens when they disagree**. [P L111–L117]\n\nThis maps to involved discernment and, by a qualified bridge, to affected agency: the interpreter participates in the situation being judged. It does **not** identify the mixed register with grammatical middle voice. The technical comparison is CERG’s differentiation of Witness, Sense, Argument, Context, and Evaluation—not a claim that those modules reproduce a human faculty. [H L1745–L1760] [H L2146–L2158]\n\n**27** makes the constitutional vacancy explicit; **20** tests the authority of its criteria. Naming the mixed has organized the inquiry, not settled its internal constitution.",
+      "mapping_disposition": "SOURCE STATUS PRESERVED; PRESENT CROSSWALK REMAINS GENERATED",
+      "cross_connections": [
+        {
+          "target": "AGNG2-02",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-03",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-20",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-26",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-27",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        }
+      ]
+    },
+    {
+      "id": "AGNG2-06",
+      "source_form": "APHORISM",
+      "source_status": "HYPOTHESIS_NOT_SOURCE_EXPLICIT",
+      "source_title": "COST",
+      "source_body": "The mixed is where a possibility begins to pay before it is allowed to become a fact.",
+      "source_supports": [
+        "sse-1",
+        "exchange-7"
+      ],
+      "source_disposition": null,
+      "source_entry_verbatim": "AGNG2-06 · APHORISM · HYPOTHESIS_NOT_SOURCE_EXPLICIT\n\nCOST\n\nThe mixed is where a possibility begins to pay before it is allowed to become a fact.\n\nSupports: sse-1, exchange-7",
+      "source_lines": [
+        121,
+        127
+      ],
+      "system_anchors": [
+        "H §20.1–20.2: capacity, warrant, enactment",
+        "H §15.5: conditional freedom",
+        "H §13.6: bounded return"
+      ],
+      "mapping_status": "GENERATED_NONCANONICAL_CROSSWALK",
+      "analysis_markdown": "“Begins to pay” can map to the demands of comparison, time, capacity, and responsibility that enter when a possibility is considered for consequential use. The status remains **hypothesis, not source-explicit fact**. Cost is not a payment that purchases truth, and difficulty does not certify an interpretation. [P L121–L127]\n\n“Allowed to become a fact” needs a visible scope boundary in the wider system: actual conditions can exist before anyone approves or describes them. The useful proposed connection concerns admitting a claim or undertaking an act, not a faculty licensing reality to exist. The handoff separates evidentiary establishment, permission, capacity, and performance. [H L1967–L1994]\n\nWith **18**, cost becomes proportionate preparation. With **17**, it asks which checking is necessary—without turning endless checking into virtue.",
+      "mapping_disposition": "SOURCE STATUS PRESERVED; PRESENT CROSSWALK REMAINS GENERATED",
+      "cross_connections": [
+        {
+          "target": "AGNG2-01",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-14",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-17",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-18",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        }
+      ]
+    },
+    {
+      "id": "AGNG2-07",
+      "source_form": "CLAIM",
+      "source_status": "HYPOTHESIS_NOT_UNIVERSALIZED",
+      "source_title": "REALNESS HAS A CONFLICT WITHIN IT",
+      "source_body": "The corpus supports at least two criteria of realness: publicly checkable consequence and durable inhabitability. They may coincide, but neither cited strand guarantees that they must.",
+      "source_supports": [
+        "sse-2",
+        "exchange-3",
+        "exchange-4",
+        "src-v2-102-117",
+        "ex-meaning-6040-6074"
+      ],
+      "source_disposition": null,
+      "source_entry_verbatim": "AGNG2-07 · CLAIM · HYPOTHESIS_NOT_UNIVERSALIZED\n\nREALNESS HAS A CONFLICT WITHIN IT\n\nThe corpus supports at least two criteria of realness: publicly checkable consequence and durable inhabitability. They may coincide, but neither cited strand guarantees that they must.\n\nSupports: sse-2, exchange-3, exchange-4, src-v2-102-117, ex-meaning-6040-6074",
+      "source_lines": [
+        131,
+        137
+      ],
+      "system_anchors": [
+        "H §10.2: real indeterminacy",
+        "H §13.3–13.4: inhabitation and presence",
+        "H §14.4: consequence does not verify interpretation"
+      ],
+      "mapping_status": "GENERATED_NONCANONICAL_CROSSWALK",
+      "analysis_markdown": "This claim preserves a conflict between **publicly checkable consequence** and **durable inhabitability**. It does not supply a rule for choosing between them or declare that they always agree. Its hypothesis status must remain attached to any wider use. [P L131–L137]\n\nIn the whole system, it meets two existing limits: the real includes what remains unknown, and the fact that an interpretation produces consequences does not retrospectively verify the interpretation. [H L985–L992] [H L1323–L1330]\n\nThe mapping must therefore keep actual occurrence, evidence of occurrence, and an interpretation’s inhabitable organization distinguishable. That differentiation helps locate the disagreement; it does not dissolve it. **08** stages the difficult case, **20** asks about changing criteria, and **21** protects the unclosed sufficiency question.",
+      "mapping_disposition": "SOURCE STATUS PRESERVED; PRESENT CROSSWALK REMAINS GENERATED",
+      "cross_connections": [
+        {
+          "target": "AGNG2-08",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-19",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-20",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-21",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        }
+      ]
+    },
+    {
+      "id": "AGNG2-08",
+      "source_form": "APORIA",
+      "source_status": "GENERATED_FROM_CORPUS_PRESSURE",
+      "source_title": "INHABITABLE APPEARANCE",
+      "source_body": "An appearance can organize a life without becoming publicly witnessed. Is its stability a real consequence, a mixed achievement, or a para-real orientation that has learned to inhabit the body? Any single answer steals work from another register.",
+      "source_supports": [
+        "spark-5",
+        "exchange-4",
+        "sse-2"
+      ],
+      "source_disposition": "Resolution: NONE; no voice is subordinated.",
+      "source_entry_verbatim": "AGNG2-08 · APORIA · GENERATED_FROM_CORPUS_PRESSURE\n\nINHABITABLE APPEARANCE\n\nAn appearance can organize a life without becoming publicly witnessed. Is its stability a real consequence, a mixed achievement, or a para-real orientation that has learned to inhabit the body? Any single answer steals work from another register.\n\nSupports: spark-5, exchange-4, sse-2\n\nResolution: NONE; no voice is subordinated.",
+      "source_lines": [
+        141,
+        149
+      ],
+      "system_anchors": [
+        "H §10.1–10.2: co-inhabitation and real indeterminacy",
+        "H §13.5: latency",
+        "H §11.4: mode and mood"
+      ],
+      "mapping_status": "GENERATED_NONCANONICAL_CROSSWALK",
+      "analysis_markdown": "The aporia concerns an appearance that organizes life without public witnessing. Assigning its stability exclusively to consequence, discernment, or orientation would suppress part of the question. The packet explicitly leaves all three possibilities in play. [P L141–L149]\n\nThe system’s differentiated latency helps distinguish an unwitnessed occurrence from an occurrence whose effects have not been understood or articulated. Co-inhabitation allows several offices to participate; it does not establish which one explains this stability. [H L1249–L1260]\n\nThe useful expansion is to ask what “organizes” means here: enduring attention, an altered practice, felt continuity, or another relation. Those are candidate questions, not findings about a particular person. **07** supplies the conflict of criteria; **21** prevents an imposed answer. **The aporia remains unresolved.**",
+      "mapping_disposition": "UNRESOLVED; NO VOICE SUBORDINATED",
+      "cross_connections": [
+        {
+          "target": "AGNG2-03",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-07",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-20",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-21",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        }
+      ]
+    },
+    {
+      "id": "AGNG2-09",
+      "source_form": "PROTECTED_VOID",
+      "source_status": "SOURCE_PRESERVED_NONRESOLUTION",
+      "source_title": "THE SOURCE OF GROUNDING",
+      "source_body": "The corpus preserves the source of grounding as unresolved. This absence is not a vacancy awaiting a proper noun. It keeps orientation subjunctive and blocks the para-real from hardening into an unauthorized identity claim.",
+      "source_supports": [
+        "astsp:n-void",
+        "spark-9"
+      ],
+      "source_disposition": "Why protected: Filling it would invent identity, diagnosis, or closure the source withholds.",
+      "source_entry_verbatim": "AGNG2-09 · PROTECTED_VOID · SOURCE_PRESERVED_NONRESOLUTION\n\nTHE SOURCE OF GROUNDING\n\nThe corpus preserves the source of grounding as unresolved. This absence is not a vacancy awaiting a proper noun. It keeps orientation subjunctive and blocks the para-real from hardening into an unauthorized identity claim.\n\nSupports: astsp:n-void, spark-9\n\nWhy protected: Filling it would invent identity, diagnosis, or closure the source withholds.",
+      "source_lines": [
+        153,
+        161
+      ],
+      "system_anchors": [
+        "H §9.1–9.4: non-replacement and reflexive demotion",
+        "H §6.1: protected void",
+        "T VOID-P1: unnamed rule-agency"
+      ],
+      "mapping_status": "GENERATED_NONCANONICAL_CROSSWALK",
+      "analysis_markdown": "This protected void limits a specific temptation: supplying an ultimate name where the source preserves grounding as unresolved. In AG:NG, a needed explanatory role must not be filled by an invented being, hidden intention, diagnosis, or sovereign principle. [P L153–L161]\n\nIt has a bounded correspondence with AGNG1’s unnamed rule-agency: both protect against manufacturing an agent from an explanatory opening. They concern different absences and remain different voids. [T L127–L131]\n\nThe graph’s grounding-void node represents this **constraint on attribution**; it is not a newly discovered entity causing orientation. Its system role is to preserve subjunctive bearing and qualify **14’s charge**. Mapping it gives its protection an address. **It does not fill the protected place.**",
+      "mapping_disposition": "PROTECTED; UNFILLED",
+      "cross_connections": [
+        {
+          "target": "AGNG2-03",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-14",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-23",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-29",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        }
+      ]
+    },
+    {
+      "id": "AGNG2-10",
+      "source_form": "GENERATED_VOID",
+      "source_status": "GENERATED_NOT_SOURCE_EXPLICIT",
+      "source_title": "ARCHIVE THRESHOLD",
+      "source_body": "What operation decides that repeated verified consequences have become an archive rather than an accumulation? The corpus gives readback and archive, but not the threshold at which memory acquires structural authority.",
+      "source_supports": [
+        "spark-1",
+        "astsp:n-readback",
+        "astsp:n-archive"
+      ],
+      "source_disposition": "Why declined: Generated opening, not a source-explicit finding.",
+      "source_entry_verbatim": "AGNG2-10 · GENERATED_VOID · GENERATED_NOT_SOURCE_EXPLICIT\n\nARCHIVE THRESHOLD\n\nWhat operation decides that repeated verified consequences have become an archive rather than an accumulation? The corpus gives readback and archive, but not the threshold at which memory acquires structural authority.\n\nSupports: spark-1, astsp:n-readback, astsp:n-archive\n\nWhy declined: Generated opening, not a source-explicit finding.",
+      "source_lines": [
+        165,
+        173
+      ],
+      "system_anchors": [
+        "H §13.8: two futures of the archive",
+        "H §14.4: trace and lesson",
+        "H §17.6: admission versus effect",
+        "R: adoption versus operative use"
+      ],
+      "mapping_status": "GENERATED_NONCANONICAL_CROSSWALK",
+      "analysis_markdown": "The generated question distinguishes retaining traces from giving accumulated memory structural authority. It maps to archival admission, future use, and the handoff’s refusal to treat persistence, interpretation, and authority as one continuity. [P L165–L173] [H L1282–L1289]\n\nA bounded proposed inquiry would compare **retention, retrievability, contextual interpretation, and authorized use**. Repetition alone decides none of their relations. The recent structural review adds a further pressure: material can acquire practical influence even while its formal status remains noncanonical. [R L102–L112]\n\nThis identifies where a threshold account would have to work. It supplies no count at which memory becomes an archive and no automatic promotion into authority. **The generated void remains declined as evidence.**",
+      "mapping_disposition": "DECLINED AS EVIDENCE; PROPOSED INQUIRY DOES NOT CLOSE THE SOURCE OPENING",
+      "cross_connections": [
+        {
+          "target": "AGNG2-11",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-12",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-13",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-15",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-22",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        }
+      ]
+    },
+    {
+      "id": "AGNG2-11",
+      "source_form": "APHORISM",
+      "source_status": "GENERATED_HYPOTHESIS",
+      "source_title": "FEEDBACK",
+      "source_body": "The real does not end the para-real; it edits what the para-real may responsibly ask next.",
+      "source_supports": [
+        "astsp:n-consequence->n-orientation",
+        "sse-3"
+      ],
+      "source_disposition": null,
+      "source_entry_verbatim": "AGNG2-11 · APHORISM · GENERATED_HYPOTHESIS\n\nFEEDBACK\n\nThe real does not end the para-real; it edits what the para-real may responsibly ask next.\n\nSupports: astsp:n-consequence->n-orientation, sse-3",
+      "source_lines": [
+        177,
+        183
+      ],
+      "system_anchors": [
+        "H §10.4: real-to-para-real and real-to-mixed",
+        "H §14.3–14.4: susceptibility and history",
+        "T SPARK-09–10: historical operator"
+      ],
+      "mapping_status": "GENERATED_NONCANONICAL_CROSSWALK",
+      "analysis_markdown": "The aphorism makes consequence a possible revision of future orientation rather than the termination of possibility. It maps to §7.3’s return through trace, lesson, and rumination, and to the distinct §7.4 question of how an event should now be carried. [P L177–L183] [H L1027–L1043]\n\nThat correspondence does not upgrade this packet’s **GENERATED_HYPOTHESIS** into a source-explicit statement. The older transition family and the new formulation have different source boundaries and degrees of compression.\n\n“Responsibly ask next” concerns the warrant carried forward, not a ban on imagining. A failed expectation can change what is reasonable to assume without making possibility itself forbidden. **03** asks how that learning remains orientation; **13 and 22** ask whether the returning trace preserves what could teach it.",
+      "mapping_disposition": "SOURCE STATUS PRESERVED; PRESENT CROSSWALK REMAINS GENERATED",
+      "cross_connections": [
+        {
+          "target": "AGNG2-03",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-10",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-12",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-13",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-20",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-22",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        }
+      ]
+    },
+    {
+      "id": "AGNG2-12",
+      "source_form": "SHORT_ESSAY",
+      "source_status": "HYPOTHESIS_WITH_EXPLICIT_LIMIT",
+      "source_title": "TOKEN AS RETURN CHANNEL",
+      "source_body": "The monad is not exhausted by orientation, discernment, and consequence because it also tokenizes. A consequence that cannot return as a trace cannot educate the next orientation. Yet a token is not a fourth register: it is a transport that can serve any register and falsify any of them. It may preserve a consequence, compress it past recognition, or substitute the record for the living relation. The unknown unknown is not merely whether feedback exists, but what survives translation into the token that carries it.",
+      "source_supports": [
+        "sse-3",
+        "spark-11",
+        "astsp:n-token",
+        "exchange-6"
+      ],
+      "source_disposition": null,
+      "source_entry_verbatim": "AGNG2-12 · SHORT_ESSAY · HYPOTHESIS_WITH_EXPLICIT_LIMIT\n\nTOKEN AS RETURN CHANNEL\n\nThe monad is not exhausted by orientation, discernment, and consequence because it also tokenizes. A consequence that cannot return as a trace cannot educate the next orientation. Yet a token is not a fourth register: it is a transport that can serve any register and falsify any of them. It may preserve a consequence, compress it past recognition, or substitute the record for the living relation. The unknown unknown is not merely whether feedback exists, but what survives translation into the token that carries it.\n\nSupports: sse-3, spark-11, astsp:n-token, exchange-6",
+      "source_lines": [
+        187,
+        193
+      ],
+      "system_anchors": [
+        "H §11.5: token",
+        "H §13.8: attribution, meaning, function, authority",
+        "H Day of Answerability §XII: differentiated transmission",
+        "H §17.6: receipt versus effect"
+      ],
+      "mapping_status": "GENERATED_NONCANONICAL_CROSSWALK",
+      "analysis_markdown": "The essay adds a transport problem to the three offices. A token can carry something across occasions while changing what survives. That makes it relevant to speech-to-text, archives, receipts, and later reading, without making those media identical. The packet explicitly refuses a fourth register. [P L187–L193]\n\nThe handoff distinguishes continuity of wording, attribution, meaning, function, and authority: preserving one does not establish the others. [H L4535–L4564]\n\nThe essay’s necessity language also leaves a scope question: how broadly do “token” and “trace” include bodily or nondocumentary continuity? This mapping does not silently settle that by requiring every consequence to become a written record. Its main contribution is **return with transformation**, which **13** problematizes and **22** asks how to govern. A record’s existence is not proof of faithful learning.",
+      "mapping_disposition": "SOURCE STATUS PRESERVED; PRESENT CROSSWALK REMAINS GENERATED",
+      "cross_connections": [
+        {
+          "target": "AGNG2-10",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-11",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-13",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-22",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-29",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-30",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        }
+      ]
+    },
+    {
+      "id": "AGNG2-13",
+      "source_form": "APORIA",
+      "source_status": "GENERATED_FROM_CORPUS_PRESSURE",
+      "source_title": "THE TOKEN AND THE LIVING",
+      "source_body": "Without tokens, consequence cannot return; through tokens, the returned consequence may cease to be the event. How can a circuit learn without letting its memory replace what taught it?",
+      "source_supports": [
+        "spark-11",
+        "exchange-6"
+      ],
+      "source_disposition": "Resolution: NONE; no voice is subordinated.",
+      "source_entry_verbatim": "AGNG2-13 · APORIA · GENERATED_FROM_CORPUS_PRESSURE\n\nTHE TOKEN AND THE LIVING\n\nWithout tokens, consequence cannot return; through tokens, the returned consequence may cease to be the event. How can a circuit learn without letting its memory replace what taught it?\n\nSupports: spark-11, exchange-6\n\nResolution: NONE; no voice is subordinated.",
+      "source_lines": [
+        197,
+        205
+      ],
+      "system_anchors": [
+        "H §9.1: token must not replace living source",
+        "H §11.5: incomplete trace",
+        "H Day of Answerability §III: sufficient understanding without totality"
+      ],
+      "mapping_status": "GENERATED_NONCANONICAL_CROSSWALK",
+      "analysis_markdown": "The two poles must remain jointly present: the circuit needs a carried consequence, while the carrying may substitute a record for the event. Eliminating memory loses the proposed route of learning; treating memory as transparent loses the event’s difference from its representation. [P L197–L205]\n\nNotGod supplies a discipline of non-replacement, not a complete engineering solution to this tension. The handoff’s distinction between sufficient understanding and complete access shows that partial transmission can work, but does not determine what must survive every particular return. [H L4443–L4467]\n\nRead with **29**, collecting more context is not automatically the answer: some additional material should remain uninterpreted or undisclosed. **The aporia remains unresolved**, including the scope of the necessity assigned to tokens. Provenance is a safeguard to examine, not a declaration that the problem has disappeared.",
+      "mapping_disposition": "UNRESOLVED; NO VOICE SUBORDINATED",
+      "cross_connections": [
+        {
+          "target": "AGNG2-10",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-12",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-22",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-29",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-30",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        }
+      ]
+    },
+    {
+      "id": "AGNG2-14",
+      "source_form": "CLAIM",
+      "source_status": "CORPUS_GROUNDED_SYNTHESIS",
+      "source_title": "CHARGE IS JURISDICTIONALLY STRONG AND EVIDENTIALLY WEAK",
+      "source_body": "Para-real charge may power orientation while remaining prohibited from establishing facts about another person or the world. Its weakness as proof is not its weakness as motive.",
+      "source_supports": [
+        "registry-6",
+        "exchange-1",
+        "sse-4",
+        "src-notgod6-49-69"
+      ],
+      "source_disposition": null,
+      "source_entry_verbatim": "AGNG2-14 · CLAIM · CORPUS_GROUNDED_SYNTHESIS\n\nCHARGE IS JURISDICTIONALLY STRONG AND EVIDENTIALLY WEAK\n\nPara-real charge may power orientation while remaining prohibited from establishing facts about another person or the world. Its weakness as proof is not its weakness as motive.\n\nSupports: registry-6, exchange-1, sse-4, src-notgod6-49-69",
+      "source_lines": [
+        209,
+        215
+      ],
+      "system_anchors": [
+        "H §9.2: charge does not establish authority",
+        "H Inhabited Present §IX: intensity, valence, association, authority",
+        "H §12.3: non-appropriative attention"
+      ],
+      "mapping_status": "GENERATED_NONCANONICAL_CROSSWALK",
+      "analysis_markdown": "This claim separates motive-force from evidentiary force. “Jurisdictionally strong” concerns the office of orientation; it does not give charge jurisdiction over other people or external facts. A vivid possibility can motivate an inquiry without already answering it. [P L209–L215]\n\nThe handoff distinguishes intensity, valence, associative recruitment, and authority. That allows the mapping to preserve delight, sacred seriousness, and expression without making them proof. It also prevents the inverse reduction in which being weak as evidence makes an experience meaningless. [H L3700–L3726]\n\nThis claim is a cross-cutting constraint on the entire collection: **06’s cost** must not buy warrant; **20’s changing criteria** must not merely favor the stronger charge; **24’s restraint** must not be misread as a demand to erase feeling.",
+      "mapping_disposition": "SOURCE STATUS PRESERVED; PRESENT CROSSWALK REMAINS GENERATED",
+      "cross_connections": [
+        {
+          "target": "AGNG2-01",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-03",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-06",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-09",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-20",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-24",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        }
+      ]
+    },
+    {
+      "id": "AGNG2-15",
+      "source_form": "META",
+      "source_status": "OWNER_BRACKET_AND_METHOD",
+      "source_title": "SEMANTIC AUTHORITY IS NOT A VOTE",
+      "source_body": "Repeated formulations do not automatically outweigh a single sentence whose support is stronger and whose distinction reorganizes the map. Rhizomic inquiry counts relations, not applause; it must also disclose when many labels occupy one evidentiary region.",
+      "source_supports": [
+        "spark-8"
+      ],
+      "source_disposition": null,
+      "source_entry_verbatim": "AGNG2-15 · META · OWNER_BRACKET_AND_METHOD\n\nSEMANTIC AUTHORITY IS NOT A VOTE\n\nRepeated formulations do not automatically outweigh a single sentence whose support is stronger and whose distinction reorganizes the map. Rhizomic inquiry counts relations, not applause; it must also disclose when many labels occupy one evidentiary region.\n\nSupports: spark-8",
+      "source_lines": [
+        219,
+        225
+      ],
+      "system_anchors": [
+        "H §3.1: source layers",
+        "H §5.4: reuse versus self-corroboration",
+        "H §16.2–16.3: instrument dependence"
+      ],
+      "mapping_status": "GENERATED_NONCANONICAL_CROSSWALK",
+      "analysis_markdown": "This meta concerns how the lens weighs support. Thirty entries are thirty differently organized contributions, not automatically thirty independent findings. Repeated language may preserve one distinction, or repeat one error, without adding a new witness. [P L219–L225]\n\nIt maps directly to RASe’s source-dependency discipline and the handoff’s separation of reuse from self-corroboration. Here it applies to the mapping itself: citing the handoff beside AGNG2 demonstrates a correspondence between documents, not necessarily independent corroboration of their common ancestor. [H L701–L706]\n\nThe positive operation is to assess **what a sentence establishes and what other statements depend upon it**. “Counts relations” should not become a new rule that denser graphs are truer. This remains a methodological meta, not a discovery that repetition can never matter.",
+      "mapping_disposition": "LENS OR EVIDENCE DEPENDENCY; NOT A NEW CORPUS FINDING",
+      "cross_connections": [
+        {
+          "target": "AGNG2-04",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-10",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-20",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-22",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-28",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        }
+      ]
+    },
+    {
+      "id": "AGNG2-16",
+      "source_form": "APHORISM",
+      "source_status": "GENERATED_HYPOTHESIS",
+      "source_title": "BLUR",
+      "source_body": "A boundary becomes productive when crossing it reveals a conversion; it becomes false when crossing it erases who was responsible for the change.",
+      "source_supports": [
+        "sse-6",
+        "registry-2"
+      ],
+      "source_disposition": null,
+      "source_entry_verbatim": "AGNG2-16 · APHORISM · GENERATED_HYPOTHESIS\n\nBLUR\n\nA boundary becomes productive when crossing it reveals a conversion; it becomes false when crossing it erases who was responsible for the change.\n\nSupports: sse-6, registry-2",
+      "source_lines": [
+        229,
+        235
+      ],
+      "system_anchors": [
+        "H §4 Pass D: typed boundary crossings",
+        "H §9.1: replacement versus authority",
+        "H §22.2: affected agency",
+        "H §17.6: separate effect identities"
+      ],
+      "mapping_status": "GENERATED_NONCANONICAL_CROSSWALK",
+      "analysis_markdown": "The aphorism treats blur as potentially productive when it makes a conversion visible. It maps to the difference between **interacting offices and erased accountability**. A sentence can both express and act; identifying that overlap should clarify the respective claims and effects rather than make them indistinguishable. [P L229–L235]\n\nIn the wider system, source, interpretation, permission, and effect require different records. Affected agency also allows someone to act while being changed; it does not require an untouched controller. [H L1702–L1715] [H L2149–L2158]\n\n“Who was responsible” must not become a demand to invent an intentional author for every change. Where responsibility is unestablished, that uncertainty remains. **17** asks for the missing boundary criterion; **25** describes differentiation that still permits connection.",
+      "mapping_disposition": "SOURCE STATUS PRESERVED; PRESENT CROSSWALK REMAINS GENERATED",
+      "cross_connections": [
+        {
+          "target": "AGNG2-02",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-04",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-17",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-25",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-26",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        }
+      ]
+    },
+    {
+      "id": "AGNG2-17",
+      "source_form": "GENERATED_VOID",
+      "source_status": "GENERATED_NOT_SOURCE_EXPLICIT",
+      "source_title": "THE COLLAPSE THRESHOLD",
+      "source_body": "When does productive blur become jurisdictional collapse? The corpus supplies a non-collapse law and local examples of mixed overlap, but no general threshold for distinguishing passage from usurpation.",
+      "source_supports": [
+        "spark-10",
+        "exchange-2",
+        "sse-6"
+      ],
+      "source_disposition": "Why declined: Generated opening, not a source-explicit finding.",
+      "source_entry_verbatim": "AGNG2-17 · GENERATED_VOID · GENERATED_NOT_SOURCE_EXPLICIT\n\nTHE COLLAPSE THRESHOLD\n\nWhen does productive blur become jurisdictional collapse? The corpus supplies a non-collapse law and local examples of mixed overlap, but no general threshold for distinguishing passage from usurpation.\n\nSupports: spark-10, exchange-2, sse-6\n\nWhy declined: Generated opening, not a source-explicit finding.",
+      "source_lines": [
+        239,
+        247
+      ],
+      "system_anchors": [
+        "H §10.5: register failure",
+        "H §20.2: selective friction",
+        "H §25.2: qualified bridge"
+      ],
+      "mapping_status": "GENERATED_NONCANONICAL_CROSSWALK",
+      "analysis_markdown": "The generated opening identifies the gap between a non-collapse principle and a general criterion for recognizing collapse. Local examples do not automatically supply a universal threshold. [P L239–L247]\n\nA proposed case record could ask: what status entered the passage, what status was claimed afterward, what evidence or authorization supports that change, and what consequence followed? This adapts the handoff’s qualified-bridge form and its separation of capacity, permission, and performance. [H L1982–L1994] [H L2686–L2700]\n\nFor instance, treating a conjecture as an established intention would expose a specific unsupported transfer. It would not establish the general boundary for every productive overlap. The proposal therefore makes the missing criterion inspectable without claiming to supply it. **The generated void remains declined as evidence; no diagnostic score or universal threshold is introduced.**",
+      "mapping_disposition": "DECLINED AS EVIDENCE; PROPOSED INQUIRY DOES NOT CLOSE THE SOURCE OPENING",
+      "cross_connections": [
+        {
+          "target": "AGNG2-06",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-14",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-16",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-20",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-25",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        }
+      ]
+    },
+    {
+      "id": "AGNG2-18",
+      "source_form": "SHORT_ESSAY",
+      "source_status": "CORPUS_GROUNDED_SYNTHESIS",
+      "source_title": "PREPARATION, THE MINIATURE CIRCUIT",
+      "source_body": "Preparation is a small but complete cooperation among the registers. A possible future solicits action; the mixed ranks that solicitation against present capacity; a real artifact is made; its consequence then changes what futures can next be imagined responsibly. The danger is visible in the same structure. If the forecast consumes the present that must prepare for it, para-real possibility has colonized real life through the mixed. Preparation is therefore neither prudence nor fantasy by itself. It is a diagnostic scene in which the registers reveal whether they can cooperate without annexation.",
+      "source_supports": [
+        "spark-12",
+        "exchange-7",
+        "sse-1",
+        "src-v10-1476-1505"
+      ],
+      "source_disposition": null,
+      "source_entry_verbatim": "AGNG2-18 · SHORT_ESSAY · CORPUS_GROUNDED_SYNTHESIS\n\nPREPARATION, THE MINIATURE CIRCUIT\n\nPreparation is a small but complete cooperation among the registers. A possible future solicits action; the mixed ranks that solicitation against present capacity; a real artifact is made; its consequence then changes what futures can next be imagined responsibly. The danger is visible in the same structure. If the forecast consumes the present that must prepare for it, para-real possibility has colonized real life through the mixed. Preparation is therefore neither prudence nor fantasy by itself. It is a diagnostic scene in which the registers reveal whether they can cooperate without annexation.\n\nSupports: spark-12, exchange-7, sse-1, src-v10-1476-1505",
+      "source_lines": [
+        251,
+        257
+      ],
+      "system_anchors": [
+        "H §13.1–13.2: occurrence, reference, incumbency",
+        "H §22.6–22.7: route of care and future gift",
+        "H §13.6: useful return and closure"
+      ],
+      "mapping_status": "GENERATED_NONCANONICAL_CROSSWALK",
+      "analysis_markdown": "Preparation is the collection’s most concrete integration scene: possibility solicits, discernment assesses, something is made, and its consequences alter the next situation. The essay also locates failure inside that cooperation: the hoped-for future can consume the present capacity needed to prepare for it. [P L251–L257]\n\nThe temporal mapping is exact: **concern occurs now, its referent may be future, and a particular preparation may be incumbent now**. These coordinates do not collapse. [H L1217–L1231]\n\nThe care mapping extends the circuit toward a recipient: a made artifact still needs availability, usefulness, and an encounter whose outcome is not guaranteed. [H L2194–L2209]\n\n“Diagnostic scene” is an analytical test of the relations, not a clinical instrument. The miniature is a useful model, not a claim that all care or preparation must produce an artifact.",
+      "mapping_disposition": "SOURCE STATUS PRESERVED; PRESENT CROSSWALK REMAINS GENERATED",
+      "cross_connections": [
+        {
+          "target": "AGNG2-01",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-06",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-11",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-19",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-24",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-30",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        }
+      ]
+    },
+    {
+      "id": "AGNG2-19",
+      "source_form": "CLAIM",
+      "source_status": "CORPUS_GROUNDED_CLAIM",
+      "source_title": "THE REAL IS MEANING UNDER ANSWERABILITY",
+      "source_body": "Within the cited corpus, the real is not meaning's opposite. It is meaning exposed to action, consequence, history, evidence, and readback.",
+      "source_supports": [
+        "spark-6",
+        "registry-4",
+        "src-v2-102-117",
+        "src-v10-1294-1298"
+      ],
+      "source_disposition": null,
+      "source_entry_verbatim": "AGNG2-19 · CLAIM · CORPUS_GROUNDED_CLAIM\n\nTHE REAL IS MEANING UNDER ANSWERABILITY\n\nWithin the cited corpus, the real is not meaning's opposite. It is meaning exposed to action, consequence, history, evidence, and readback.\n\nSupports: spark-6, registry-4, src-v2-102-117, src-v10-1294-1298",
+      "source_lines": [
+        261,
+        267
+      ],
+      "system_anchors": [
+        "H §10.1–10.2: actual conditions and indeterminacy",
+        "H §13: day of answerability",
+        "H §14.4: consequence versus retrospective verification"
+      ],
+      "mapping_status": "GENERATED_NONCANONICAL_CROSSWALK",
+      "analysis_markdown": "The claim refuses to make reality the mere opposite of significance. Meaning becomes answerable through what is done, what occurs, and what later evidence or history permits us to say. Its explicit scope is the cited corpus. [P L261–L267]\n\nMapped into the handoff, answerability includes actual bodies, capacities, relations, and constraints—not only what has already acquired a public record. An unrecorded condition is not unreal merely because the archive lacks it. [H L975–L990]\n\nThe useful result is a distinction between **meaning exposed to correction** and **meaning certified by having effects**. A mistaken interpretation can produce an actual consequence; the consequence does not thereby validate its premise. This connects **14’s evidentiary restraint** to **18’s practical circuit** while leaving **07–21’s realness tension** intact.",
+      "mapping_disposition": "SOURCE STATUS PRESERVED; PRESENT CROSSWALK REMAINS GENERATED",
+      "cross_connections": [
+        {
+          "target": "AGNG2-01",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-07",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-18",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-20",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-25",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        }
+      ]
+    },
+    {
+      "id": "AGNG2-20",
+      "source_form": "APORIA",
+      "source_status": "ADVERSARIAL_TENSION_PRESERVED",
+      "source_title": "MOVING CRITERIA",
+      "source_body": "If the criteria by which something is judged real can move with lived presence, what prevents para-real charge from moving the tribunal in its own favor? If the criteria cannot move, how can the present correct an inherited word that no longer fits experience?",
+      "source_supports": [
+        "spark-4",
+        "exchange-3",
+        "ex-lived-1-3"
+      ],
+      "source_disposition": "Resolution: NONE; no voice is subordinated.",
+      "source_entry_verbatim": "AGNG2-20 · APORIA · ADVERSARIAL_TENSION_PRESERVED\n\nMOVING CRITERIA\n\nIf the criteria by which something is judged real can move with lived presence, what prevents para-real charge from moving the tribunal in its own favor? If the criteria cannot move, how can the present correct an inherited word that no longer fits experience?\n\nSupports: spark-4, exchange-3, ex-lived-1-3\n\nResolution: NONE; no voice is subordinated.",
+      "source_lines": [
+        271,
+        279
+      ],
+      "system_anchors": [
+        "H §9.4: reflexive demotion",
+        "H §12.5: correction changes uptake",
+        "H §14.5: naming and admission can change separately",
+        "R: recorded versus effective correction"
+      ],
+      "mapping_status": "GENERATED_NONCANONICAL_CROSSWALK",
+      "analysis_markdown": "The aporia places revision between two failures. Fixed criteria can prevent an actual present from correcting an inherited description; movable criteria can be adjusted to protect a favored interpretation. Neither pole can be removed without changing the question. [P L271–L279]\n\nIt maps to AG:NG’s reflexivity: the safeguards and their interpreter cannot exempt themselves from correction. The handoff also separates a changed instrument or classification from a changed source. [H L955–L965] [H L1335–L1345]\n\nA revision history could expose what changed, why, and which judgments depend on it. That would make criterion movement reviewable; it would not prove that the new criterion is right. **Resolution remains NONE.** The constitutional question in **27** becomes sharper: who or what reviews the passage-maker’s own revisions?",
+      "mapping_disposition": "UNRESOLVED; NO VOICE SUBORDINATED",
+      "cross_connections": [
+        {
+          "target": "AGNG2-03",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-07",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-08",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-15",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-21",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-27",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        }
+      ]
+    },
+    {
+      "id": "AGNG2-21",
+      "source_form": "PROTECTED_VOID",
+      "source_status": "SOURCE_PRESERVED_NONRESOLUTION",
+      "source_title": "APPEARANCE WITHOUT PUBLIC WITNESS",
+      "source_body": "The cited passage leaves open whether stable inhabitation without public witness is enough for realness. The candidate does not close that opening by diagnosis, metaphysics, or evidential fiat.",
+      "source_supports": [
+        "exchange-4",
+        "sse-2",
+        "ex-meaning-6040-6074"
+      ],
+      "source_disposition": "Why protected: Filling it would invent identity, diagnosis, or closure the source withholds.",
+      "source_entry_verbatim": "AGNG2-21 · PROTECTED_VOID · SOURCE_PRESERVED_NONRESOLUTION\n\nAPPEARANCE WITHOUT PUBLIC WITNESS\n\nThe cited passage leaves open whether stable inhabitation without public witness is enough for realness. The candidate does not close that opening by diagnosis, metaphysics, or evidential fiat.\n\nSupports: exchange-4, sse-2, ex-meaning-6040-6074\n\nWhy protected: Filling it would invent identity, diagnosis, or closure the source withholds.",
+      "source_lines": [
+        283,
+        291
+      ],
+      "system_anchors": [
+        "H §6.1: protected nonresolution",
+        "H §10.2: unknown actuality",
+        "H §8.1–8.2: receive without diagnosis or reinforcement"
+      ],
+      "mapping_status": "GENERATED_NONCANONICAL_CROSSWALK",
+      "analysis_markdown": "This protected void is not simply another formulation of **08**. The aporia presents competing explanatory pressures; this entry prohibits the map from settling the sufficiency of stable inhabitation by diagnosis, metaphysical assertion, or evidential decree. [P L283–L291]\n\nIts system relation is double: the absence of public witnessing cannot automatically erase a living occurrence, while lived stability cannot automatically establish every interpretation attached to it. Those protections do not answer the source’s stronger realness question. [H L985–L992]\n\n**The opening remains unfilled.** The mapping neither certifies a private appearance as an external fact nor demands that a person disclose additional private material merely so the philosophical account can look complete.",
+      "mapping_disposition": "PROTECTED; UNFILLED",
+      "cross_connections": [
+        {
+          "target": "AGNG2-07",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-08",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-20",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-29",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        }
+      ]
+    },
+    {
+      "id": "AGNG2-22",
+      "source_form": "GENERATED_VOID",
+      "source_status": "GENERATED_NOT_SOURCE_EXPLICIT",
+      "source_title": "A FOURTH MOVEMENT WITHOUT A FOURTH REGISTER",
+      "source_body": "If tokenization carries real consequences back toward orientation, what governs the fidelity of that return? The corpus provides the movement but not a general account of its loss, distortion, or amplification.",
+      "source_supports": [
+        "sse-3",
+        "astsp:n-token"
+      ],
+      "source_disposition": "Why declined: Generated opening, not a source-explicit finding.",
+      "source_entry_verbatim": "AGNG2-22 · GENERATED_VOID · GENERATED_NOT_SOURCE_EXPLICIT\n\nA FOURTH MOVEMENT WITHOUT A FOURTH REGISTER\n\nIf tokenization carries real consequences back toward orientation, what governs the fidelity of that return? The corpus provides the movement but not a general account of its loss, distortion, or amplification.\n\nSupports: sse-3, astsp:n-token\n\nWhy declined: Generated opening, not a source-explicit finding.",
+      "source_lines": [
+        295,
+        303
+      ],
+      "system_anchors": [
+        "H §11.5: incomplete token",
+        "H §13.8: multiple continuities",
+        "H §12.4–12.5: communicative act and correction",
+        "R: recorded correction versus effective correction"
+      ],
+      "mapping_status": "GENERATED_NONCANONICAL_CROSSWALK",
+      "analysis_markdown": "The fourth *movement* is a return operation, not a fourth kind of bearer or register. The generated question asks how loss, distortion, and amplification are governed when a consequence comes back through a token. [P L295–L303]\n\nA bounded fidelity probe could compare the source with its returned version for preserved negation, modality, attribution, temporal reference, evidentiary status, and explicit correction. This draws on the handoff’s communicative-force annotation. [H L2753–L2765]\n\nSuch a check must also distinguish omission from distortion: missing audio cannot be reconstructed, and protected private context need not be copied. Preserving every byte would not itself establish preserved meaning or authority. The probe is a generated practical aid, **not the general theory whose absence the entry names**. The source opening remains declined as evidence.",
+      "mapping_disposition": "DECLINED AS EVIDENCE; PROPOSED INQUIRY DOES NOT CLOSE THE SOURCE OPENING",
+      "cross_connections": [
+        {
+          "target": "AGNG2-10",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-11",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-12",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-13",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-15",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-29",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-30",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        }
+      ]
+    },
+    {
+      "id": "AGNG2-23",
+      "source_form": "META",
+      "source_status": "HYPOTHESIS_NOT_UNIVERSALIZED",
+      "source_title": "ETHICAL ANISOTROPY",
+      "source_body": "A rhizome need not be directionless. Meanings may spread laterally while vulnerable living context bends interpretation toward restraint. The map remains many-centered, but not ethically weightless.",
+      "source_supports": [
+        "sse-7",
+        "exchange-6",
+        "ex-humid-69-77",
+        "ex-humid-131-145"
+      ],
+      "source_disposition": null,
+      "source_entry_verbatim": "AGNG2-23 · META · HYPOTHESIS_NOT_UNIVERSALIZED\n\nETHICAL ANISOTROPY\n\nA rhizome need not be directionless. Meanings may spread laterally while vulnerable living context bends interpretation toward restraint. The map remains many-centered, but not ethically weightless.\n\nSupports: sse-7, exchange-6, ex-humid-69-77, ex-humid-131-145",
+      "source_lines": [
+        307,
+        313
+      ],
+      "system_anchors": [
+        "H §9.3: Good as orientation",
+        "H §8: protection without reduction",
+        "H §12: non-appropriative attention",
+        "H §14.6: significance versus scale"
+      ],
+      "mapping_status": "GENERATED_NONCANONICAL_CROSSWALK",
+      "analysis_markdown": "As a meta, “ethical anisotropy” describes the **direction of the interpretive lens**. A many-centered map need not give every available reading equal ethical license. Vulnerability can require greater restraint in what the interpretation claims, even when the formal connections are extensive. [P L307–L313]\n\nThis connects the Good as normative orientation with non-appropriative attention and the separation of physical scale from ethical significance. It does not establish a physical field or an ethical score derived from graph centrality. [H L946–L951] [H L1349–L1356]\n\nWith **24 and 29**, it governs how the map proceeds and what it leaves alone. It must apply reflexively: claiming to protect someone does not authorize overriding their safe, expressly requested intellectual task.",
+      "mapping_disposition": "LENS OR EVIDENCE DEPENDENCY; NOT A NEW CORPUS FINDING",
+      "cross_connections": [
+        {
+          "target": "AGNG2-04",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-09",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-15",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-24",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-26",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-29",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        }
+      ]
+    },
+    {
+      "id": "AGNG2-24",
+      "source_form": "APHORISM",
+      "source_status": "CORPUS_GROUNDED_APHORISM",
+      "source_title": "VOICE",
+      "source_body": "Where meaning can wound the living, rigor may require a lower voice rather than a louder conclusion.",
+      "source_supports": [
+        "exchange-6",
+        "sse-7"
+      ],
+      "source_disposition": null,
+      "source_entry_verbatim": "AGNG2-24 · APHORISM · CORPUS_GROUNDED_APHORISM\n\nVOICE\n\nWhere meaning can wound the living, rigor may require a lower voice rather than a louder conclusion.\n\nSupports: exchange-6, sse-7",
+      "source_lines": [
+        317,
+        323
+      ],
+      "system_anchors": [
+        "H §8: protective voice",
+        "H §12.4: force versus factual warrant",
+        "H §4 Pass G: correction without erasure"
+      ],
+      "mapping_status": "GENERATED_NONCANONICAL_CROSSWALK",
+      "analysis_markdown": "The operative qualification is **“may.”** The aphorism does not prescribe permanent quiet, suppress testimony, or rank expressive intensity as intrinsically inferior. It asks whether a conclusion’s force is proportionate to its warrant and effects. [P L317–L323]\n\nMapped to the handoff, a “lower voice” can mean limiting accusation, reducing an unsupported claim’s reach, or refusing an invented interior—not simply reducing word count. The requested artifact may still need extensive treatment. [H L477–L491]\n\nIts relationship to **14** is reciprocal: weak proof does not nullify felt force, and felt force does not strengthen proof. **23** supplies the lens-level orientation; **29** supplies a particular limit on interpretive capture. The map should embody that care without making restraint another sovereignty over the speaker.",
+      "mapping_disposition": "SOURCE STATUS PRESERVED; PRESENT CROSSWALK REMAINS GENERATED",
+      "cross_connections": [
+        {
+          "target": "AGNG2-14",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-18",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-23",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-29",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        }
+      ]
+    },
+    {
+      "id": "AGNG2-25",
+      "source_form": "CLAIM",
+      "source_status": "SEMANTIC_RESONANCE_NOT_ETYMOLGICAL_CLAIM",
+      "source_title": "SIGNS PERFORM MIXED WORK",
+      "source_body": "The sign's double capacity to cut a field into distinctions and to guide a continuation models the mixed register's dual responsibility: separate without isolating, connect without merging.",
+      "source_supports": [
+        "sse-8",
+        "exchange-5",
+        "ex-peirce-471-479"
+      ],
+      "source_disposition": null,
+      "source_entry_verbatim": "AGNG2-25 · CLAIM · SEMANTIC_RESONANCE_NOT_ETYMOLGICAL_CLAIM\n\nSIGNS PERFORM MIXED WORK\n\nThe sign's double capacity to cut a field into distinctions and to guide a continuation models the mixed register's dual responsibility: separate without isolating, connect without merging.\n\nSupports: sse-8, exchange-5, ex-peirce-471-479",
+      "source_lines": [
+        327,
+        333
+      ],
+      "system_anchors": [
+        "H §4 Pass D: relation typing",
+        "H §20.2: local modal lexicon",
+        "H §11: descriptions versus bearers",
+        "R: typed relations"
+      ],
+      "mapping_status": "GENERATED_NONCANONICAL_CROSSWALK",
+      "analysis_markdown": "The sign does two kinds of work in this proposed correspondence: it distinguishes something and helps direct a continuation. That maps to the mixed register’s task of making differences usable without making the differentiated things either isolated or identical. The source explicitly marks this as **semantic resonance, not etymological proof**. [P L327–L333]\n\nA local example is distinguishing *capacity* from *permission*: the distinction separates two questions and changes which next step is appropriate. The handoff’s authored modal lexicon explores such operations without claiming a universal dictionary. [H L1979–L1994]\n\nThe ens/res comparison is useful here too: a descriptive division need not create separate beings. **04** makes the same demand upon the map; **26** preserves the question of what any shared sign-system leaves outside itself.",
+      "mapping_disposition": "SOURCE STATUS PRESERVED; PRESENT CROSSWALK REMAINS GENERATED",
+      "cross_connections": [
+        {
+          "target": "AGNG2-04",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-05",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-16",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-17",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-26",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-30",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        }
+      ]
+    },
+    {
+      "id": "AGNG2-26",
+      "source_form": "APORIA",
+      "source_status": "ADVERSARIAL_TENSION_PRESERVED",
+      "source_title": "COMMENSURABILITY",
+      "source_body": "Relation precedes counting, yet disciplined relation requires some shared grammar, measure, access, trace, or inference. How can radical otherness enter relation without being reduced to the terms that make relation intelligible?",
+      "source_supports": [
+        "exchange-8",
+        "ex-v4-19-22",
+        "ex-v4-51-55"
+      ],
+      "source_disposition": "Resolution: NONE; no voice is subordinated.",
+      "source_entry_verbatim": "AGNG2-26 · APORIA · ADVERSARIAL_TENSION_PRESERVED\n\nCOMMENSURABILITY\n\nRelation precedes counting, yet disciplined relation requires some shared grammar, measure, access, trace, or inference. How can radical otherness enter relation without being reduced to the terms that make relation intelligible?\n\nSupports: exchange-8, ex-v4-19-22, ex-v4-51-55\n\nResolution: NONE; no voice is subordinated.",
+      "source_lines": [
+        337,
+        345
+      ],
+      "system_anchors": [
+        "H §15.1–15.3: interface, wider situation, contextual unicity",
+        "H Day of Answerability §III: sufficient uptake",
+        "H §11.2: irreducible bearer"
+      ],
+      "mapping_status": "GENERATED_NONCANONICAL_CROSSWALK",
+      "analysis_markdown": "The aporia keeps the need for a common relation beside the danger that its terms reduce the other. Without some shared grammar or accessible difference, disciplined comparison cannot proceed; with it, the other risks becoming only what the grammar can express. [P L337–L345]\n\nThe interface model supplies the closest systemic setting: two differently situated participants, their mediating relation, and a wider situation that neither account exhausts. A common interface does not produce one combined interior. [H L1363–L1388]\n\nBounded understanding without total transparency is a usable practice, not a final solution to radical otherness. Nor does shared measurement establish equal stakes. **25** examines the signs enabling a passage; **29** protects what passage need not capture. **The adversarial tension remains unresolved.**",
+      "mapping_disposition": "UNRESOLVED; NO VOICE SUBORDINATED",
+      "cross_connections": [
+        {
+          "target": "AGNG2-05",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-16",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-23",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-25",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-29",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        }
+      ]
+    },
+    {
+      "id": "AGNG2-27",
+      "source_form": "GENERATED_VOID",
+      "source_status": "GENERATED_NOT_SOURCE_EXPLICIT",
+      "source_title": "THE MIXED'S CONSTITUTION",
+      "source_body": "Are conscience, archive, interpretation, ranking, translation, and guard compilation one operation, an ordered stack, or a parliament whose conflicts are themselves mixed reality? The corpus groups them but does not settle their internal constitution.",
+      "source_supports": [
+        "spark-3",
+        "sse-5",
+        "registry-5"
+      ],
+      "source_disposition": "Why declined: Generated opening, not a source-explicit finding.",
+      "source_entry_verbatim": "AGNG2-27 · GENERATED_VOID · GENERATED_NOT_SOURCE_EXPLICIT\n\nTHE MIXED'S CONSTITUTION\n\nAre conscience, archive, interpretation, ranking, translation, and guard compilation one operation, an ordered stack, or a parliament whose conflicts are themselves mixed reality? The corpus groups them but does not settle their internal constitution.\n\nSupports: spark-3, sse-5, registry-5\n\nWhy declined: Generated opening, not a source-explicit finding.",
+      "source_lines": [
+        349,
+        357
+      ],
+      "system_anchors": [
+        "H §10.1: involved mixed office",
+        "H §17.10: CERG differentiated offices",
+        "H §25: qualified models",
+        "R: constitution-and-use record"
+      ],
+      "mapping_status": "GENERATED_NONCANONICAL_CROSSWALK",
+      "analysis_markdown": "The generated opening asks what the mixed is constituted by: one operation, an ordered stack, or a plurality whose disagreements themselves require discernment. This is a different question from merely enumerating the operations assigned to it. [P L349–L357]\n\nThe ens/res structural review supplies an exact methodological bridge: different forms of belonging must not be flattened because they contribute to one whole. CERG’s separate offices provide a technical comparison, not proof that the mixed is software or an already implemented parliament. [R L32–L50] [H L1745–L1760]\n\nA proposed test would put the same bounded case through the three candidate organizations and ask where disagreement and revision become visible. No arrangement is selected here. **The generated void remains declined as evidence**, while **05** supplies its motivating problem and **20** its self-governance challenge.",
+      "mapping_disposition": "DECLINED AS EVIDENCE; PROPOSED INQUIRY DOES NOT CLOSE THE SOURCE OPENING",
+      "cross_connections": [
+        {
+          "target": "AGNG2-02",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-03",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-05",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-20",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-22",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-28",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        }
+      ]
+    },
+    {
+      "id": "AGNG2-28",
+      "source_form": "SHORT_ESSAY",
+      "source_status": "GENERATIVE_SYNTHESIS",
+      "source_title": "UNKNOWN UNKNOWNS AS FAILED QUESTIONS",
+      "source_body": "An unknown unknown is not merely an empty cell in a table. It is a relation that has not become askable because the meanings needed to form the question have not yet met. Here the archive meets tokenization and produces the unasked problem of feedback fidelity. Inhabitability meets public evidence and produces the unasked problem of divergent realness. Productive blur meets jurisdiction and produces the unasked problem of a collapse threshold. The work of generation is therefore not to decorate ignorance with novelty. It is to construct the encounter in which an absence first acquires a determinate pressure without being falsely filled.",
+      "source_supports": [
+        "spark-1",
+        "spark-5",
+        "spark-10",
+        "spark-11"
+      ],
+      "source_disposition": null,
+      "source_entry_verbatim": "AGNG2-28 · SHORT_ESSAY · GENERATIVE_SYNTHESIS\n\nUNKNOWN UNKNOWNS AS FAILED QUESTIONS\n\nAn unknown unknown is not merely an empty cell in a table. It is a relation that has not become askable because the meanings needed to form the question have not yet met. Here the archive meets tokenization and produces the unasked problem of feedback fidelity. Inhabitability meets public evidence and produces the unasked problem of divergent realness. Productive blur meets jurisdiction and produces the unasked problem of a collapse threshold. The work of generation is therefore not to decorate ignorance with novelty. It is to construct the encounter in which an absence first acquires a determinate pressure without being falsely filled.\n\nSupports: spark-1, spark-5, spark-10, spark-11",
+      "source_lines": [
+        361,
+        367
+      ],
+      "system_anchors": [
+        "H §5.1–5.5: generativity and novelty test",
+        "H §6: typed absence",
+        "H §24: optional frontiers",
+        "R: assumption-variation probes"
+      ],
+      "mapping_status": "GENERATED_NONCANONICAL_CROSSWALK",
+      "analysis_markdown": "This essay makes the production of a question itself a substantive result. Archive and tokenization encounter one another; inhabitability meets public evidence; blur meets jurisdiction. The new question is not a decorative synonym for “we do not know.” It identifies a particular relation whose demands were not previously articulated in this map. [P L361–L367]\n\nThe handoff’s novelty test asks what has changed in the reader’s future capacity. Here the change can be **askability**: the relevant objects, pressure, and missing relation become distinguishable. [H L708–L722]\n\nOnce articulated, that question is no longer unknown in the same sense. Naming it does not answer it. This maps **03, 10, 17, 22, and 27** into a generative practice without promoting their openings into findings or commissioning every possible investigation.",
+      "mapping_disposition": "SOURCE STATUS PRESERVED; PRESENT CROSSWALK REMAINS GENERATED",
+      "cross_connections": [
+        {
+          "target": "AGNG2-03",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-04",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-10",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-17",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-22",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-27",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        }
+      ]
+    },
+    {
+      "id": "AGNG2-29",
+      "source_form": "PROTECTED_VOID",
+      "source_status": "SOURCE_PRESERVED_NONRESOLUTION",
+      "source_title": "THE UNINTERPRETED",
+      "source_body": "The corpus's ethical restraint preserves a remainder that must not be forced into meaning merely because the system can connect it. This remainder is protected especially where interpretation approaches a vulnerable life.",
+      "source_supports": [
+        "exchange-6",
+        "sse-7"
+      ],
+      "source_disposition": "Why protected: Filling it would invent identity, diagnosis, or closure the source withholds.",
+      "source_entry_verbatim": "AGNG2-29 · PROTECTED_VOID · SOURCE_PRESERVED_NONRESOLUTION\n\nTHE UNINTERPRETED\n\nThe corpus's ethical restraint preserves a remainder that must not be forced into meaning merely because the system can connect it. This remainder is protected especially where interpretation approaches a vulnerable life.\n\nSupports: exchange-6, sse-7\n\nWhy protected: Filling it would invent identity, diagnosis, or closure the source withholds.",
+      "source_lines": [
+        371,
+        379
+      ],
+      "system_anchors": [
+        "H §6.5: right not to provide more source",
+        "H §8.4–8.5: absent others and living bearer",
+        "H §16: Humid Core re-entry",
+        "H §13.5: remainder versus latency"
+      ],
+      "mapping_status": "GENERATED_NONCANONICAL_CROSSWALK",
+      "analysis_markdown": "The protected remainder constrains the inference from **“the system can connect this”** to **“this must be interpreted.”** It maps to non-appropriative attention, the right not to supply more source, and the Humid Core’s refusal to make everything encountered obligatory teaching material. [P L371–L379] [H L816–L821] [H L3375–L3377]\n\nUnlike **09**, it does not specifically concern the origin of grounding. Unlike **21**, it does not specifically concern the sufficiency of unwitnessed inhabitation. It protects interpretive remainder as such, especially near a vulnerable life.\n\n**The void remains unfilled.** That is not the assertion that no understanding is possible. It distinguishes completing the present mapping from annexing whatever the mapping cannot contain.",
+      "mapping_disposition": "PROTECTED; UNFILLED",
+      "cross_connections": [
+        {
+          "target": "AGNG2-09",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-12",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-13",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-21",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-23",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-24",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-26",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        }
+      ]
+    },
+    {
+      "id": "AGNG2-30",
+      "source_form": "APHORISM",
+      "source_status": "CORPUS_GROUNDED_WITH_DECLARED_EXTENSION",
+      "source_title": "THREE-REGISTER MONAD",
+      "source_body": "The monad is nodal because it is related, modal because it can be otherwise, moody because possibility is felt, and tokenizing because consequence must return without pretending to return whole.",
+      "source_supports": [
+        "src-v1-36-84",
+        "sse-3",
+        "spark-11"
+      ],
+      "source_disposition": null,
+      "source_entry_verbatim": "AGNG2-30 · APHORISM · CORPUS_GROUNDED_WITH_DECLARED_EXTENSION\n\nTHREE-REGISTER MONAD\n\nThe monad is nodal because it is related, modal because it can be otherwise, moody because possibility is felt, and tokenizing because consequence must return without pretending to return whole.\n\nSupports: src-v1-36-84, sse-3, spark-11",
+      "source_lines": [
+        383,
+        389
+      ],
+      "system_anchors": [
+        "H §11.1–11.5: monadical formula and differentiated offices",
+        "H §13.8: incomplete return",
+        "R: composition without totalization"
+      ],
+      "mapping_status": "GENERATED_NONCANONICAL_CROSSWALK",
+      "analysis_markdown": "The final aphorism gathers relation, variation, felt possibility, and tokenization into one bearer. Its function is a compression with a declared extension—not an inventory of four additional entities or a replacement definition of every term in the handoff. [P L383–L389]\n\nThe wider formula retains what this particular compression does not say: the bearer is **situationed**, the description is qualified by **perhaps**, mode includes actual ways of acting and receiving, and mood is not restricted to felt future possibility. Those differences stay visible rather than being inserted silently into the quotation. [H L1083–L1121]\n\nMapped through the ens/res contribution, the result is singularity with differentiated operations. The person does not become the sum of the labels. The return can enrich later life without containing that life whole. This gathers the circuit while **09, 21, and 29** prevent its total closure.",
+      "mapping_disposition": "SOURCE STATUS PRESERVED; PRESENT CROSSWALK REMAINS GENERATED",
+      "cross_connections": [
+        {
+          "target": "AGNG2-02",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-11",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-12",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-13",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-18",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-22",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-26",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        },
+        {
+          "target": "AGNG2-29",
+          "status": "GENERATED_CROSSWALK_NOT_SOURCE_EXPLICIT_EDGE"
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "exact_ids_01_through_30": true,
+    "exact_form_counts": true,
+    "all_source_statuses_retained": true,
+    "all_original_body_texts_retained": true,
+    "all_aporias_unresolved": true,
+    "all_protected_voids_unfilled": true,
+    "all_generated_voids_declined_as_evidence": true,
+    "source_files_unchanged": true
+  },
+  "boundary_notes": [
+    "No external scholarship used as new evidence.",
+    "No original audit, candidate JSON, or source manuscript digest independently validated.",
+    "Original packet status-layer differences are retained, not silently reconciled.",
+    "No canonical adoption, posting, registry write, or software deployment performed.",
+    "Source support labels do not transfer their status to generated crosswalk relations."
+  ]
+}

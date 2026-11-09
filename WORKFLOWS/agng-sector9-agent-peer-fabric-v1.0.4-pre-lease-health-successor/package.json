@@ -1,0 +1,19 @@
+{
+  "name": "agng-sector9-agent-peer-fabric",
+  "version": "1.0.4",
+  "description": "Host-bound low-bandwidth A2A peer fabric for the AEN C0/A0/G0 Agentastic triad",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "bin": {
+    "agng-sector9": "./src/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "verify": "node scripts/verify-package.mjs",
+    "check": "npm test && npm run verify",
+    "manifest:write": "node scripts/generate-manifest.mjs"
+  }
+}

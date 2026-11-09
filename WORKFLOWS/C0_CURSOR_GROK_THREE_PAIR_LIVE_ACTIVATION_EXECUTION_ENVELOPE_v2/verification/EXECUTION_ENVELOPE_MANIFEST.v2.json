@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0.0",
+  "document_class": "DIRECT_OWNER_AUTHORIZED_LIVE_ACTIVATION_EXECUTION_ENVELOPE_MANIFEST",
+  "manifest_id": "C0_CURSOR_GROK_THREE_PAIR_LIVE_ACTIVATION_EXECUTION_ENVELOPE_V2",
+  "generated_at_utc": "2026-08-11T11:00:37Z",
+  "status": "DIRECT_OWNER_AUTHORIZED_EXECUTION_ENVELOPE__LIVE_EFFECT_REQUIRED_ON_RUN",
+  "analysis_only": false,
+  "schema_source_only": false,
+  "execution_authorized": true,
+  "live_effect_required": true,
+  "live_effect_already_claimed": false,
+  "owner_authorization_path": "OWNER_DIRECT_THREE_PAIR_LIVE_ACTIVATION_AUTHORIZATION.v2.md",
+  "machine_order_path": "execution/THREE_PAIR_LIVE_ACTIVATION_MACHINE_ORDER.v2.json",
+  "verification_command": "node bin/verify-execution-envelope.mjs --write-receipt",
+  "activation_bootstrap_command": "node bin/activate.mjs --target /absolute/path/to/live/repository",
+  "embedded_dependency_archive_count": 2,
+  "external_archive_or_sidecar_required_count": 0,
+  "historical_live_authority_import_count": 0,
+  "historical_live_handshake_or_custody_import_count": 0,
+  "fresh_pair_execution_count_required": 3,
+  "payload_entry_count": 13,
+  "payload_total_bytes": 464986,
+  "payload_aggregate_input_format": "<sha256><two_spaces><decimal_bytes><two_spaces><package_relative_path><newline>; LC_ALL=C bytewise sorted",
+  "payload_aggregate_sha256": "b1ff961941b7f06ce11b9b292c1c90b9304b03974cd7eda778b040235876dee2",
+  "self_reference_policy": {
+    "manifest_excluded_from_payload": true,
+    "manifest_sidecar_excluded_from_payload": true,
+    "verification_gate_receipt_excluded_from_payload": true,
+    "build_verification_result_excluded_from_payload": true,
+    "external_delivery_archive_and_sidecar_excluded_from_payload": true
+  },
+  "entries": [
+    {
+      "path": "OWNER_DIRECT_THREE_PAIR_LIVE_ACTIVATION_AUTHORIZATION.v2.md",
+      "bytes": 5043,
+      "sha256": "97368e48c809bd7643ba687bbd3a7eea6b00b2ff290c1b013bf688ce55f42875"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4771,
+      "sha256": "9a3e7f07d9fb9e64802b0990a5ddb1518d8d55b8d74e7ec09f7ca8a968c56ee2"
+    },
+    {
+      "path": "V1_FAILURE_AND_SUPERSESSION_NOTICE.md",
+      "bytes": 1252,
+      "sha256": "44dd459f2e3cec401d7e7c3accd7cbe583632b1e5fb2855cf80f84a2e5248d86"
+    },
+    {
+      "path": "bin/activate.mjs",
+      "bytes": 6346,
+      "sha256": "b485a3eb7407f779d533036cd8dcbcbc8f4cf4b8e5ef6d38b584e7b6326c0f41"
+    },
+    {
+      "path": "bin/run-live-dag.mjs",
+      "bytes": 9592,
+      "sha256": "5475f44b9d1c5d2df932da3afbff669e822526c57072a1a394c453ce8a0fff9e"
+    },
+    {
+      "path": "bin/verify-execution-envelope.mjs",
+      "bytes": 9328,
+      "sha256": "dadb18b74262374edaf8d333c0c9129ddfd57c779dc5cef4e8822d77533b7727"
+    },
+    {
+      "path": "contracts/LIVE_ACTIVATION_ADAPTER.v2.schema.json",
+      "bytes": 2778,
+      "sha256": "b46f092c3331c01db1bcd19ae70f9e22db14b8e2abb438e30c1ba60d8790a3ae"
+    },
+    {
+      "path": "dependencies/C0_CURSOR_GROK_THREE_PAIR_CUSTODY_SUCCESSOR_ADDENDUM_v1.tar.gz",
+      "bytes": 266468,
+      "sha256": "cb7142111b8299b9957e213e8ff2d6a0fe449ccc1c74b707e1f7a9a95715aef1"
+    },
+    {
+      "path": "dependencies/C0_CURSOR_GROK_THREE_PAIR_CUSTODY_SUCCESSOR_ADDENDUM_v1.tar.gz.sha256",
+      "bytes": 129,
+      "sha256": "ceae8e2901aa8a6b5144d99088be57e5303666717c8bd4fe7990bcd5b03deeae"
+    },
+    {
+      "path": "dependencies/C0_CURSOR_TWO_HANDSHAKE_CANONICAL_PATH_v1.tar.gz",
+      "bytes": 144829,
+      "sha256": "6b9701bf43d1714a1a69b01a2c0c905d02f5debb3d089173b0b6cd87ea7b3d0c"
+    },
+    {
+      "path": "dependencies/C0_CURSOR_TWO_HANDSHAKE_CANONICAL_PATH_v1.tar.gz.sha256",
+      "bytes": 115,
+      "sha256": "200a39adbdf0938a922734edf15b035544e8248da0a473dd5eddecf3c3186a10"
+    },
+    {
+      "path": "execution/PASTE_THIS_TO_MAIN_OPERATIVE_ROOT.v2.md",
+      "bytes": 2449,
+      "sha256": "8b2b53cee97edcebc65d3bb4df69b37e98f1f6e6fac33e722faf588bc2130aa2"
+    },
+    {
+      "path": "execution/THREE_PAIR_LIVE_ACTIVATION_MACHINE_ORDER.v2.json",
+      "bytes": 11886,
+      "sha256": "7fdd80d6275b091e5e3d48772f598c447c4d845bedca489ad4f552b9d1d91bac"
+    }
+  ]
+}

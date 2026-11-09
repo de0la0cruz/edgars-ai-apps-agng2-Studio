@@ -1,0 +1,109 @@
+{
+  "workflow": {
+    "title": "Sector 10 v1.0.6 A0 endpoint rebind and post-audit WRITE_FORWARD",
+    "intent": "Consume exactly one A0 semantic verdict from the frozen v1.0.5 endpoint tuple, then repair only the factual A0 authenticated-endpoint and live Agentastic pane/resource binding from old 60C5A837-E8D5-4414-B7EA-E85721EF841D to current B0FD05BA-A5BF-4AEC-9A23-4FA13A513DB1 through immediate disjoint C0, A0, and G0 WRITE_FORWARD tasks and one mechanical join; no duplicate package audit, W1-W7, install, TCC, LaunchAgent operation, provider invocation, or external effect"
+  },
+  "work_orders": [
+    {
+      "key": "sector10-v106-a0-endpoint-rebind-write-forward",
+      "title": "Repair factual A0 endpoint and Agentastic binding after one audit",
+      "allocation_mode": "OWNER_ONLY",
+      "receipt_quorum": 2,
+      "waves": [
+        {
+          "ordinal": 1,
+          "title": "Three-root disjoint factual binding repair",
+          "lanes": [
+            {"key": "c0-endpoint-delta", "title": "C0 exact endpoint-delta writer"},
+            {"key": "a0-current-self-fact", "title": "A0 current endpoint and terminal self-fact writer"},
+            {"key": "g0-agentastic-host-fact", "title": "G0 Agentastic host binding fact writer"}
+          ],
+          "tasks": [
+            {
+              "key": "sector10-v106-c0-exact-a0-endpoint-delta",
+              "lane": "c0-endpoint-delta",
+              "title": "Write the exact old-to-current A0 AEN endpoint delta",
+              "description": "After fresh AEN readback proves task_4f52ade2f89346b3ae11cac47eb98df8 published the one v1.0.5 A0 semantic verdict, consume that verdict without repeating the package audit. Write only the exact AEN endpoint delta from 60C5A837-E8D5-4414-B7EA-E85721EF841D to B0FD05BA-A5BF-4AEC-9A23-4FA13A513DB1, preserve the current epoch and provenance, and leave livePaneId and terminalResource unresolved for factual A0/G0 readback. Do not modify active Sector 10 config, enter W1-W7, install, change TCC or LaunchAgents, invoke a provider, or emit an external effect. Receipt quorum is transport only.",
+              "preferred_root": "C0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": [],
+              "scopes": [
+                {"resource": "service:aen-triad-mcp-current-status", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.5-single-designated-audit-write-forward-successor/machine/single-designated-audit-contract.v1.0.5.json", "mode": "READ"},
+                {"resource": "artifact:sector10-v105-a0-single-designated-audit-verdict", "mode": "READ"},
+                {"resource": "artifact:sector10-v106-c0-a0-endpoint-delta", "mode": "WRITE"}
+              ]
+            },
+            {
+              "key": "sector10-v106-a0-current-endpoint-self-fact",
+              "lane": "a0-current-self-fact",
+              "title": "Release audit custody and record A0 current endpoint and terminal self-fact",
+              "description": "After publishing the sole v1.0.5 semantic verdict, release audit custody and immediately rotate to this distinct factual WRITE_FORWARD task. Reread authenticated AEN status for A0 endpoint B0FD05BA-A5BF-4AEC-9A23-4FA13A513DB1 and use the supported Agentastic dev interface to record the current A0 pane/terminal resource actually observed. Do not re-audit v1.0.5 package semantics, infer a terminal from the endpoint URI, modify active Sector 10 config, enter W1-W7, install, change TCC or LaunchAgents, invoke a provider, or emit an external effect. Receipt quorum is transport only.",
+              "preferred_root": "A0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": [],
+              "scopes": [
+                {"resource": "service:aen-triad-mcp-current-status", "mode": "READ"},
+                {"resource": "service:agentastic-live-instance", "mode": "READ"},
+                {"resource": "process:agentastic-dev-a0-current-binding-read-only", "mode": "EXECUTE"},
+                {"resource": "artifact:sector10-v105-a0-single-designated-audit-verdict", "mode": "READ"},
+                {"resource": "artifact:sector10-v106-a0-current-endpoint-self-fact", "mode": "WRITE"}
+              ]
+            },
+            {
+              "key": "sector10-v106-g0-agentastic-a0-host-fact",
+              "lane": "g0-agentastic-host-fact",
+              "title": "Record the current Agentastic A0 pane and terminal-resource fact",
+              "description": "After the one A0 verdict closes, perform a distinct read-only host/Agentastic fact readback. Resolve the one current live Agentastic instance, A0 pane identifier, terminal resource, worktree binding, and absence or presence of conflicting stale A0 panes. Bind the current AEN endpoint but do not repeat the v1.0.5 semantic audit or infer terminal identity from the URI. Do not modify active Sector 10 config, enter W1-W7, install, change TCC or LaunchAgents, invoke a provider, or emit an external effect. A denied or ambiguous readback produces a typed blocker. Receipt quorum is transport only.",
+              "preferred_root": "G0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": [],
+              "scopes": [
+                {"resource": "service:aen-triad-mcp-current-status", "mode": "READ"},
+                {"resource": "service:agentastic-live-instance", "mode": "READ"},
+                {"resource": "process:agentastic-dev-g0-a0-binding-read-only", "mode": "EXECUTE"},
+                {"resource": "artifact:sector10-v105-a0-single-designated-audit-verdict", "mode": "READ"},
+                {"resource": "artifact:sector10-v106-g0-agentastic-a0-host-fact", "mode": "WRITE"}
+              ]
+            }
+          ]
+        },
+        {
+          "ordinal": 2,
+          "title": "Mechanical exact endpoint and terminal binding join",
+          "lanes": [
+            {"key": "c0-rebind-join", "title": "C0 exact binding candidate join writer"}
+          ],
+          "tasks": [
+            {
+              "key": "sector10-v106-c0-mechanical-a0-rebind-join",
+              "lane": "c0-rebind-join",
+              "title": "Mechanically join the exact A0 endpoint and Agentastic resource facts",
+              "description": "Copy only the exact prior verdict reference, C0 endpoint delta, A0 self-fact, G0 host fact, current epoch/fence, byte lengths, digests, and typed terminals into one inactive host-binding repair candidate. Require A0 and G0 pane/resource facts to match exactly; otherwise preserve a typed mismatch. Do not semantically re-audit the v1.0.5 package, modify active config, enter W1-W7, install, change TCC or LaunchAgents, invoke a provider, or emit an external effect.",
+              "preferred_root": "C0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": [
+                "sector10-v106-c0-exact-a0-endpoint-delta",
+                "sector10-v106-a0-current-endpoint-self-fact",
+                "sector10-v106-g0-agentastic-a0-host-fact"
+              ],
+              "scopes": [
+                {"resource": "service:aen-triad-mcp-current-status", "mode": "READ"},
+                {"resource": "artifact:sector10-v105-a0-single-designated-audit-verdict", "mode": "READ"},
+                {"resource": "artifact:sector10-v106-c0-a0-endpoint-delta", "mode": "READ"},
+                {"resource": "artifact:sector10-v106-a0-current-endpoint-self-fact", "mode": "READ"},
+                {"resource": "artifact:sector10-v106-g0-agentastic-a0-host-fact", "mode": "READ"},
+                {"resource": "artifact:sector10-v106-a0-endpoint-rebind-candidate", "mode": "WRITE"}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+

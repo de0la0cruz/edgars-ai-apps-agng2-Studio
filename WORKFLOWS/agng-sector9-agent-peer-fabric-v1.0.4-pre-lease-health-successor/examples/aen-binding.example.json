@@ -1,0 +1,19 @@
+{
+  "workflowId": "workflow_sector9_example",
+  "workOrderId": "sector9-independent-audit",
+  "aenTaskId": "task_sector9_example",
+  "epochId": "epoch_local_20260813_9cb592af",
+  "epochFence": 1,
+  "ledgerHeadSequence": 1,
+  "aenStatusSha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "authorityState": "AEN_TASK_READY_OR_RUNNING_WITH_ACCEPTED_CUSTODY",
+  "custody": [{
+    "tokenId": "ct_sector9_example_read",
+    "tokenSha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+    "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2",
+    "mode": "READ",
+    "fence": 1,
+    "revision": 0,
+    "expiresAtUtc": "2026-08-15T13:00:00.000Z"
+  }]
+}

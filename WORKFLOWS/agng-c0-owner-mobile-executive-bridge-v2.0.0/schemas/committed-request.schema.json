@@ -1,0 +1,169 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aen.local/schemas/c0-owner-mobile-committed-request-v2.0.json",
+  "title": "Committed C0 Owner-mobile request",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion", "documentClass", "protocol", "requestId", "requestNonce", "openedAtUtc", "expiresAtUtc", "leadRoot",
+    "mode", "effectClass", "subjectSummary", "subjectSha256", "targetScope", "targetScopeSha256", "exactTarget", "aenRequestId",
+    "gateBundle", "gateBundleSha256", "executionPlan", "executionPlanSha256", "ownerMobileDelegationId",
+    "worktreeAbsPath", "hostHint", "agentasticInstanceId", "leadTerminalId", "epochId", "fence", "allowedRoutes",
+    "suggestedRoute", "policyRoutes", "priority", "pushSafe", "a1", "operationContext", "authoritySemantics"
+  ],
+  "properties": {
+    "schemaVersion": { "const": "2.0" },
+    "documentClass": { "const": "C0_OWNER_MOBILE_REQUEST" },
+    "protocol": { "const": "AGNG-C0-OWNER-MOBILE-EXECUTIVE-BRIDGE/2.0.0" },
+    "requestId": { "$ref": "#/$defs/requestId" },
+    "requestNonce": { "type": "string", "pattern": "^[0-9a-f]{32}$" },
+    "openedAtUtc": { "type": "string", "format": "date-time" },
+    "expiresAtUtc": { "type": "string", "format": "date-time" },
+    "leadRoot": { "const": "C0" },
+    "mode": { "enum": ["BINARY", "EDIT"] },
+    "effectClass": { "$ref": "#/$defs/effectClass" },
+    "subjectSummary": { "type": "string", "minLength": 1, "maxLength": 240 },
+    "subjectSha256": { "$ref": "#/$defs/nullableSha256" },
+    "targetScope": { "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/targetScope" }] },
+    "targetScopeSha256": { "$ref": "#/$defs/nullableSha256" },
+    "exactTarget": { "oneOf": [{ "type": "null" }, { "type": "string", "minLength": 1, "maxLength": 256 }] },
+    "aenRequestId": { "oneOf": [{ "type": "null" }, { "type": "string", "pattern": "^req_[0-9a-f]{32}$" }] },
+    "gateBundle": { "oneOf": [{ "type": "null" }, { "$ref": "gate-bundle.schema.json" }] },
+    "gateBundleSha256": { "$ref": "#/$defs/nullableSha256" },
+    "executionPlan": { "oneOf": [{ "type": "null" }, { "$ref": "execution-plan.schema.json" }] },
+    "executionPlanSha256": { "$ref": "#/$defs/nullableSha256" },
+    "ownerMobileDelegationId": { "oneOf": [{ "type": "null" }, { "type": "string", "pattern": "^omd_[0-9a-f]{32}$" }] },
+    "worktreeAbsPath": { "const": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2" },
+    "hostHint": { "const": "Edgars-Air" },
+    "agentasticInstanceId": { "const": "98C04EC8-C271-4A5E-8179-FCA33F789026" },
+    "leadTerminalId": { "const": "1BAB5740-A4A2-41E8-B91D-2C60BADD55CC" },
+    "epochId": { "const": "epoch_local_20260813_9cb592af" },
+    "fence": { "type": "integer", "minimum": 1 },
+    "allowedRoutes": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/route" } },
+    "suggestedRoute": { "$ref": "#/$defs/route" },
+    "policyRoutes": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/route" } },
+    "priority": { "enum": [0, 1] },
+    "pushSafe": { "type": "boolean" },
+    "prepop": { "type": "string", "maxLength": 4096 },
+    "a1": { "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/a1" }] },
+    "operationContext": { "$ref": "#/$defs/operationContextProjection" },
+    "authoritySemantics": { "$ref": "#/$defs/authoritySemantics" }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "effectClass": { "$ref": "#/$defs/externalEffectClass" } }, "required": ["effectClass"] },
+      "then": {
+        "properties": {
+          "mode": { "const": "BINARY" },
+          "allowedRoutes": { "const": ["ROUTE:G0"] },
+          "suggestedRoute": { "const": "ROUTE:G0" },
+          "subjectSha256": { "$ref": "#/$defs/sha256" },
+          "targetScope": { "$ref": "#/$defs/targetScope" },
+          "targetScopeSha256": { "$ref": "#/$defs/sha256" },
+          "exactTarget": { "type": "string", "minLength": 1, "maxLength": 256 },
+          "aenRequestId": { "type": "string", "pattern": "^req_[0-9a-f]{32}$" },
+          "gateBundle": { "$ref": "gate-bundle.schema.json" },
+          "gateBundleSha256": { "$ref": "#/$defs/sha256" },
+          "executionPlan": { "$ref": "execution-plan.schema.json" },
+          "executionPlanSha256": { "$ref": "#/$defs/sha256" },
+          "ownerMobileDelegationId": { "type": "string", "pattern": "^omd_[0-9a-f]{32}$" },
+          "a1": { "type": "null" },
+          "authoritySemantics": {
+            "properties": {
+              "mobileDecisionIsExecutingPredicate": { "const": true },
+              "establishesExactE4OnApprove": { "const": true },
+              "authorizesOneShotExternalEffectOnApprove": { "const": true }
+            }
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "gateBundle": { "type": "null" },
+          "gateBundleSha256": { "type": "null" },
+          "executionPlan": { "type": "null" },
+          "executionPlanSha256": { "type": "null" },
+          "ownerMobileDelegationId": { "type": "null" },
+          "authoritySemantics": {
+            "properties": {
+              "mobileDecisionIsExecutingPredicate": { "const": false },
+              "establishesExactE4OnApprove": { "const": false },
+              "authorizesOneShotExternalEffectOnApprove": { "const": false }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "effectClass": { "const": "A1_UI_PEN_REQUEST" } }, "required": ["effectClass"] },
+      "then": { "properties": { "a1": { "$ref": "#/$defs/a1" } } }
+    }
+  ],
+  "$defs": {
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "nullableSha256": { "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/sha256" }] },
+    "requestId": { "type": "string", "pattern": "^C0-[0-9]{8}T[0-9]{6}Z-[0-9a-f]{32}$" },
+    "route": { "enum": ["", "ROUTE:C0", "ROUTE:A0", "ROUTE:G0", "ROUTE:A1", "ROUTE:TRIAD", "ROUTE:A0,G0", "ROUTE:A0,A1"] },
+    "effectClass": { "enum": ["LOCAL_DANGEROUS", "LOCAL_PUBLISH_PREP", "OWNER_TEXT_EDIT", "OTHER", "A1_UI_PEN_REQUEST", "AEN_EXTERNAL_REQUEST", "AEN_SIGN_REQUEST", "AEN_BROADCAST_REQUEST", "NETLIFY_PREVIEW_REQUEST", "NETLIFY_PROD_REQUEST", "SUPABASE_MUTATION_REQUEST", "MODEL_GENERATE_CANDIDATE_REQUEST"] },
+    "externalEffectClass": { "enum": ["AEN_EXTERNAL_REQUEST", "AEN_SIGN_REQUEST", "AEN_BROADCAST_REQUEST", "NETLIFY_PREVIEW_REQUEST", "NETLIFY_PROD_REQUEST", "SUPABASE_MUTATION_REQUEST", "MODEL_GENERATE_CANDIDATE_REQUEST"] },
+    "authorizedOperation": { "enum": ["OPEN_MOBILE_REQUEST", "ADMIT_MOBILE_RESPONSE", "WRITE_BRIDGE_STATE", "PUSH_NOTIFICATION", "WRITE_INBOX:A0", "WRITE_INBOX:G0", "WRITE_INBOX:A1"] },
+    "targetScope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["surface", "operation", "environment", "exactTarget", "artifactSha256", "idempotencyKey", "resourceRevision", "custodyResource"],
+      "properties": {
+        "surface": { "enum": ["AEN_COSMOS", "NETLIFY", "SUPABASE", "MODEL_PROVIDER"] },
+        "operation": { "enum": ["EXTERNAL_ACTION", "SIGN", "BROADCAST", "PREVIEW", "PROD_DEPLOY", "CONTROL_EFFECT", "GENERATE_CANDIDATE"] },
+        "environment": { "enum": ["LOCAL", "PREVIEW", "STAGING", "PRODUCTION"] },
+        "exactTarget": { "type": "string", "minLength": 1, "maxLength": 256 },
+        "artifactSha256": { "$ref": "#/$defs/sha256" },
+        "idempotencyKey": { "type": "string", "pattern": "^idem_[0-9a-f]{32}$" },
+        "resourceRevision": { "type": "string", "pattern": "^[A-Za-z0-9._:-]{1,128}$" },
+        "custodyResource": { "type": "string", "pattern": "^surface:[A-Z_]+:[A-Za-z0-9._:/-]+$" }
+      }
+    },
+    "operationContextProjection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["sha256", "aenStatusSha256", "authorityEvidenceState", "observedAtUtc", "taskId", "acceptedTokenIds", "authorizedOperations"],
+      "properties": {
+        "sha256": { "$ref": "#/$defs/sha256" },
+        "aenStatusSha256": { "$ref": "#/$defs/sha256" },
+        "authorityEvidenceState": { "const": "CLAIMED_NOT_ESTABLISHED_REQUIRES_AEN_MCP_READBACK" },
+        "observedAtUtc": { "type": "string", "format": "date-time" },
+        "taskId": { "type": "string", "minLength": 3 },
+        "acceptedTokenIds": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string", "pattern": "^ct_[0-9a-f]{32}$" } },
+        "authorizedOperations": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/authorizedOperation" } }
+      }
+    },
+    "authoritySemantics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mobileDecisionIsExecutingPredicate", "establishesExactE4OnApprove", "transfersCustody", "authorizesOneShotExternalEffectOnApprove", "c0OriginEstablished", "operationContextAuthorityEstablished"],
+      "properties": {
+        "mobileDecisionIsExecutingPredicate": { "type": "boolean" },
+        "establishesExactE4OnApprove": { "type": "boolean" },
+        "transfersCustody": { "const": false },
+        "authorizesOneShotExternalEffectOnApprove": { "type": "boolean" },
+        "c0OriginEstablished": { "const": false },
+        "operationContextAuthorityEstablished": { "const": false }
+      }
+    },
+    "a1": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["eligible", "terminalId", "accountableRoot", "dispatcher", "workOrderId", "leaseId", "fence", "allowedPaths", "allowedPathsSha256"],
+      "properties": {
+        "eligible": { "const": true },
+        "terminalId": { "const": "612102C2-CF69-4FF1-9047-79B3168E6129" },
+        "accountableRoot": { "const": "A0" },
+        "dispatcher": { "const": "G0" },
+        "workOrderId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "leaseId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "fence": { "type": "integer", "minimum": 1 },
+        "allowedPaths": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string", "pattern": "^apps/web/[A-Za-z0-9._/-]+$" } },
+        "allowedPathsSha256": { "$ref": "#/$defs/sha256" }
+      }
+    }
+  }
+}

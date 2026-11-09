@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.agng.local/sector14/1.0.0/precheck-request.schema.json",
+  "title": "Sector 14 non-circular PRECHECK request",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "protocol", "purpose", "host_role", "host_binding_digest", "runtime_binding_digest", "root_id", "slot_id", "challenge_nonce", "sequence", "previous_attestation_digest", "boot_session_id", "deadline_monotonic_ns", "aen_epoch_id", "aen_fence", "aen_event_head_sequence", "aen_event_head_digest", "chain_id", "finalized_height", "finalized_block_hash", "evidence_manifest_digest", "policy_digest", "proposed_state"],
+  "properties": {
+    "schema": {"const": "agng.sector14.precheck-request.v1"},
+    "protocol": {"const": "AGNG-SECTOR14-HARDWARE-BOUND-ATTESTATION/1.0"},
+    "purpose": {"const": "AEN_HOURLY_ROOT_ATTESTATION"},
+    "host_role": {"const": "MINI_CANONICAL"},
+    "host_binding_digest": {"$ref": "#/$defs/digest"},
+    "runtime_binding_digest": {"$ref": "#/$defs/digest"},
+    "root_id": {"enum": ["A0", "C0", "G0"]},
+    "slot_id": {"type": "string", "pattern": "^hourly:[A-Za-z0-9._:-]{1,120}$"},
+    "challenge_nonce": {"$ref": "#/$defs/digest"},
+    "sequence": {"$ref": "#/$defs/decimal"},
+    "previous_attestation_digest": {"oneOf": [{"const": "GENESIS"}, {"$ref": "#/$defs/digest"}]},
+    "boot_session_id": {"type": "string", "minLength": 8, "maxLength": 160},
+    "deadline_monotonic_ns": {"$ref": "#/$defs/decimal"},
+    "aen_epoch_id": {"type": "string", "minLength": 1, "maxLength": 160},
+    "aen_fence": {"$ref": "#/$defs/decimal"},
+    "aen_event_head_sequence": {"$ref": "#/$defs/decimal"},
+    "aen_event_head_digest": {"$ref": "#/$defs/digest"},
+    "chain_id": {"type": "string", "minLength": 1, "maxLength": 160},
+    "finalized_height": {"$ref": "#/$defs/decimal"},
+    "finalized_block_hash": {"$ref": "#/$defs/digest"},
+    "evidence_manifest_digest": {"$ref": "#/$defs/digest"},
+    "policy_digest": {"$ref": "#/$defs/digest"},
+    "proposed_state": {"enum": ["PRECHECK_GREEN", "PRECHECK_DEGRADED", "PRECHECK_RED"]}
+  },
+  "$defs": {
+    "digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "decimal": {"type": "string", "pattern": "^(0|[1-9][0-9]*)$"}
+  }
+}

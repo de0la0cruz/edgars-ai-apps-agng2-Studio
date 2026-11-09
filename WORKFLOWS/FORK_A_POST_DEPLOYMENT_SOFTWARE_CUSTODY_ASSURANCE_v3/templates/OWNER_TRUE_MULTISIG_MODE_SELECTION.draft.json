@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "3.0.0",
+  "documentClass": "OWNER_FORK_A_TRUE_ON_CHAIN_SOFTWARE_MULTISIG_MODE_SELECTION",
+  "status": "DRAFT_NOT_SELECTED_NO_EFFECT",
+  "owner": "Edgar de la Cruz",
+  "decision": "REPLACE_ONLY_AFTER_OWNER_DECIDES_WITH_SELECT_TRUE_ON_CHAIN_SOFTWARE_MULTISIG_MIGRATION",
+  "bindsCurrentFastPathReceiptSha256": "REPLACE_WITH_64_LOWERCASE_HEX",
+  "bindsCompatibilityReceiptSha256": "REPLACE_WITH_64_LOWERCASE_HEX",
+  "acknowledgesNewFiveAddresses": true,
+  "requiresRepeat": ["STEP1", "STEP3", "STEP4"],
+  "acknowledgesPostLiveStateMigrationRequired": true,
+  "install": false,
+  "sign": false,
+  "broadcast": false,
+  "cutover": false,
+  "effectCount": 0,
+  "acceptanceId": "REPLACE_WITH_IMMUTABLE_IDEMPOTENCY_KEY",
+  "acceptedAtUtc": "REPLACE_WITH_RFC3339_UTC"
+}

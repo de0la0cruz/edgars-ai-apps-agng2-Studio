@@ -1,0 +1,8 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "FORK_A_PUBLIC_READ_ONLY_PILOT_EVIDENCE_INDEX_DRAFT",
+  "source": {"commitOid": null, "treeOid": null, "clean": null},
+  "paths": {"step1Binding": null, "step2Original": null, "step2StatusReconciliation": null, "step3Result": null, "step4Acceptance": null, "hostCapabilityEvidence": null, "netlifyEvidence": null, "readOnlyPilotEvidence": null, "publicBundleSecretScan": null, "independentAudit": null},
+  "publicUrl": null,
+  "secretCounts": {"source": null, "build": null, "publicBundle": null, "logs": null, "evidence": null}
+}

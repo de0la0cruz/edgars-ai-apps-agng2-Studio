@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:cur0:three-pair-dual-endpoint-completion:v4",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "status", "runId", "auditId", "accountableRoot", "programEpochId", "programEpochState", "generation", "fenceTokenSha256", "revisionHighWater", "finalAtomicTransactionId", "authoritativeProgramLeafSha256", "canonicalRootPairs", "liveHandshakeCount", "liveCustodyTransferCount", "formalDagTransitionCommitCount", "pairRows", "counterpartyPartyMaterializationCommittedCount", "endpointReadbackCount", "endpointPairStateEqualityCount", "canonicalVerifierVerifiedCurrentMatchCount", "unreconciledAuthoritativeLeafCount", "unknownOrQuarantinedRequiredStateCount", "phantomVerifierAttestationReferenceCount", "peachSemanticEffectCount", "childCreatedRootHandshakeCount", "childCreatedCustodyAllocationCount", "modulationRootCounterDelta", "rawSecretCount", "evidenceManifestSha256", "latestTipSha256", "completedAtUtc"],
+  "properties": {
+    "schemaVersion": {"const": "4.0.0"},
+    "documentClass": {"const": "CUR0_THREE_PAIR_DUAL_ENDPOINT_COMPLETION"},
+    "status": {"const": "CUR0_THREE_ROOT_DUAL_ENDPOINT_HANDSHAKES_AND_CUSTODY_GREEN"},
+    "runId": {"type": "string", "minLength": 1},
+    "auditId": {"type": "string", "minLength": 1},
+    "accountableRoot": {"const": "CUR0"},
+    "programEpochId": {"type": "string", "minLength": 1},
+    "programEpochState": {"const": "CURRENT_LIVE"},
+    "generation": {"type": "integer", "minimum": 1},
+    "fenceTokenSha256": {"$ref": "#/$defs/sha"},
+    "revisionHighWater": {"type": ["integer", "string"]},
+    "finalAtomicTransactionId": {"type": "string", "minLength": 1},
+    "authoritativeProgramLeafSha256": {"$ref": "#/$defs/sha"},
+    "canonicalRootPairs": {"const": ["CUR0_A0", "CUR0_C0", "CUR0_G0"]},
+    "liveHandshakeCount": {"const": 3},
+    "liveCustodyTransferCount": {"const": 3},
+    "formalDagTransitionCommitCount": {"const": 1},
+    "pairRows": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "prefixItems": [
+        {"allOf": [{"$ref": "#/$defs/pair"}, {"type": "object", "properties": {"canonicalRootPair": {"const": "CUR0_A0"}, "counterpartyRoot": {"const": "A0"}, "canonicalVerifierRoot": {"const": "C0"}}}]},
+        {"allOf": [{"$ref": "#/$defs/pair"}, {"type": "object", "properties": {"canonicalRootPair": {"const": "CUR0_C0"}, "counterpartyRoot": {"const": "C0"}, "canonicalVerifierRoot": {"const": "A0"}}}]},
+        {"allOf": [{"$ref": "#/$defs/pair"}, {"type": "object", "properties": {"canonicalRootPair": {"const": "CUR0_G0"}, "counterpartyRoot": {"const": "G0"}, "canonicalVerifierRoot": {"const": "A0"}}}]}
+      ],
+      "items": false
+    },
+    "counterpartyPartyMaterializationCommittedCount": {"const": 3},
+    "endpointReadbackCount": {"const": 6},
+    "endpointPairStateEqualityCount": {"const": 3},
+    "canonicalVerifierVerifiedCurrentMatchCount": {"const": 3},
+    "unreconciledAuthoritativeLeafCount": {"const": 0},
+    "unknownOrQuarantinedRequiredStateCount": {"const": 0},
+    "phantomVerifierAttestationReferenceCount": {"const": 0},
+    "peachSemanticEffectCount": {"const": 0},
+    "childCreatedRootHandshakeCount": {"const": 0},
+    "childCreatedCustodyAllocationCount": {"const": 0},
+    "modulationRootCounterDelta": {"const": 0},
+    "rawSecretCount": {"const": 0},
+    "evidenceManifestSha256": {"$ref": "#/$defs/sha"},
+    "latestTipSha256": {"$ref": "#/$defs/sha"},
+    "completedAtUtc": {"type": "string", "format": "date-time"}
+  },
+  "$defs": {
+    "sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "pair": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["canonicalRootPair", "counterpartyRoot", "canonicalVerifierRoot", "handshakeSubjectSha256", "custodyAllocationSubjectSha256", "pairStateSha256", "cur0EndpointReadbackFileSha256", "counterpartyEndpointReadbackFileSha256", "materializationIntentFileSha256", "materializationResultFileSha256", "canonicalVerifierAttestationFileSha256", "endpointEquality", "currentAtCompletion", "verdict", "verifierRequestCount"],
+      "properties": {
+        "canonicalRootPair": {"enum": ["CUR0_A0", "CUR0_C0", "CUR0_G0"]},
+        "counterpartyRoot": {"enum": ["A0", "C0", "G0"]},
+        "canonicalVerifierRoot": {"enum": ["A0", "C0"]},
+        "handshakeSubjectSha256": {"$ref": "#/$defs/sha"},
+        "custodyAllocationSubjectSha256": {"$ref": "#/$defs/sha"},
+        "pairStateSha256": {"$ref": "#/$defs/sha"},
+        "cur0EndpointReadbackFileSha256": {"$ref": "#/$defs/sha"},
+        "counterpartyEndpointReadbackFileSha256": {"$ref": "#/$defs/sha"},
+        "materializationIntentFileSha256": {"$ref": "#/$defs/sha"},
+        "materializationResultFileSha256": {"$ref": "#/$defs/sha"},
+        "canonicalVerifierAttestationFileSha256": {"$ref": "#/$defs/sha"},
+        "endpointEquality": {"const": true},
+        "currentAtCompletion": {"const": true},
+        "verdict": {"const": "VERIFIED_CURRENT_MATCH"},
+        "verifierRequestCount": {"type": "integer", "minimum": 1, "maximum": 2}
+      }
+    }
+  }
+}

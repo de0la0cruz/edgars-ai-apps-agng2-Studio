@@ -1,0 +1,15 @@
+{
+  "name": "agng-sector13a-rldlomlan-generation-routing",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reconstructed S13A generation-routing seat. Zip ABSENT; dest lock + bind-host only. Not LIVE.",
+  "protocol": "AGNG-SECTOR13A-RLDLOMLAN-GENERATION-ROUTING/1.0.0",
+  "scripts": {
+    "bind-host": "node bind-host.mjs",
+    "verify": "node verify-package.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

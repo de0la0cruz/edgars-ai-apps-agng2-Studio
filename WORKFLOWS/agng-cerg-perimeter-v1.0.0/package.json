@@ -1,0 +1,18 @@
+{
+  "name": "@agng/cerg-perimeter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "UNLICENSED",
+  "description": "P2-P4 offline-only perimeter contracts and fixture adapters; no live clients",
+  "engines": {
+    "node": ">=24 <25",
+    "pnpm": ">=11 <12"
+  },
+  "packageManager": "pnpm@11.20.0",
+  "scripts": {
+    "test": "node --test --test-concurrency=1 tests/*.test.mjs",
+    "check": "node scripts/check.mjs --offline"
+  },
+  "dependencies": {}
+}

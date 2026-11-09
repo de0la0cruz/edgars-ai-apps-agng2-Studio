@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:fork-a:step3:executable-freeze-result:v1",
+  "title": "Fork A Step 3 Executable Freeze Result",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "status", "fixedIdentity", "greenPredicates", "candidateIdentity", "digestSet", "lineage", "source", "toolchain", "semanticConfirmation", "privateMaterialFieldCount"],
+  "properties": {
+    "schemaVersion": {"const": "1.0.0"},
+    "documentClass": {"const": "FORK_A_STEP3_EXECUTABLE_FREEZE_RESULT"},
+    "status": {"const": "STEP3_EXECUTABLE_FREEZE_GREEN"},
+    "fixedIdentity": {"type": "object", "minProperties": 7},
+    "greenPredicates": {"type": "object", "minProperties": 7},
+    "candidateIdentity": {"type": "object", "required": ["initialHeight", "validatorPublicIdentity", "consensusParameters"]},
+    "digestSet": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["executableCandidateDigest", "fullCometGenesisSha256", "rawBoundAppStateSha256", "parserCanonicalAppStateSha256", "toolchainModuleLockSha256", "artifactBinaryManifestSha256", "hermeticTestEvidenceSha256", "independentAuditSha256", "sourceProvenanceSha256", "runtimeBindingEvidenceSha256", "d1aDisjointEvidenceSha256", "transactionPolicySha256", "loopbackRuntimeProofSha256"],
+      "properties": {
+        "executableCandidateDigest": {"$ref": "#/$defs/sha256"},
+        "fullCometGenesisSha256": {"$ref": "#/$defs/sha256"},
+        "rawBoundAppStateSha256": {"$ref": "#/$defs/sha256"},
+        "parserCanonicalAppStateSha256": {"$ref": "#/$defs/sha256"},
+        "toolchainModuleLockSha256": {"$ref": "#/$defs/sha256"},
+        "artifactBinaryManifestSha256": {"$ref": "#/$defs/sha256"},
+        "hermeticTestEvidenceSha256": {"$ref": "#/$defs/sha256"},
+        "independentAuditSha256": {"$ref": "#/$defs/sha256"},
+        "sourceProvenanceSha256": {"$ref": "#/$defs/sha256"},
+        "runtimeBindingEvidenceSha256": {"$ref": "#/$defs/sha256"},
+        "d1aDisjointEvidenceSha256": {"$ref": "#/$defs/sha256"},
+        "transactionPolicySha256": {"$ref": "#/$defs/sha256"},
+        "loopbackRuntimeProofSha256": {"$ref": "#/$defs/sha256"}
+      }
+    },
+    "lineage": {"type": "object", "required": ["step1BindingDigest", "step2ResultDigest", "runtimeProfileImplementationReceiptDigest", "reFreezeReceiptDigest"]},
+    "source": {"type": "object", "required": ["commitOid", "treeOid", "dirty", "scopedPatchSha256OrNone"]},
+    "toolchain": {"type": "object", "required": ["goVersion", "hostDistributionKey", "goDistributionSha256", "reproducibleBuildsEqual"]},
+    "semanticConfirmation": {"type": "object", "minProperties": 8},
+    "privateMaterialFieldCount": {"const": 0}
+  },
+  "$defs": {"sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

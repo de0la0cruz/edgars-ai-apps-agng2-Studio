@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "1.2.0",
+  "documentClass": "AGNG_PEACH_WATCHER_MACHINE_ORDER",
+  "packageId": "AGNG_ROOT_DESCENDANT_PEACH_INBOX_WATCHER_V1_2",
+  "executorIdentity": "CONCRETE_ROOT_OR_CURRENT_REGISTERED_CHILD_ENDPOINT",
+  "knownChildBindings": [
+    {"endpointId": "A1", "accountableRootId": "A0"},
+    {"endpointId": "CUR1", "accountableRootId": "CUR0"},
+    {"endpointId": "G3", "accountableRootId": "G0"}
+  ],
+  "identityLaw": {
+    "rootEndpoint": "endpointId_equals_accountableRootId",
+    "childEndpoint": "endpointId_differs_from_accountableRootId_and_has_current_delegation",
+    "childCanMintHandshakeOrCustody": false,
+    "childCanExpandParentAuthority": false,
+    "futureChildAdmission": "CREATE_ONCE_TOPOLOGICALLY_ORDERED_REGISTRY_PLUS_DELEGATION_RECEIPT"
+  },
+  "waves": [
+    "DISCOVER_ENDPOINT_AND_CURRENT_ROOT_PROOF",
+    "REGISTER_CHILD_DELEGATION_IF_APPLICABLE",
+    "BASELINE_FLAT_INBOX_WITH_ZERO_REPLAY",
+    "CREATE_ENDPOINT_LOCAL_INCOMING_AND_STATE_TOPOLOGY",
+    "CONFIGURE_EXACT_PEER_ENDPOINT_ROUTES",
+    "ENABLE_READY_LAST_PUBLICATION_AND_NEW_ONLY_FLAT_BRIDGE",
+    "INSTALL_ONE_SUPERVISED_WATCHER_FOR_THIS_ENDPOINT",
+    "TEST_ROOT_CHILD_ROUTE_MATRIX",
+    "TEST_ENDPOINT_EXECUTOR_SCHEDULER_RESULTS_AND_LEDGER",
+    "RUN_ADVERSARIAL_AND_RESTART_TESTS",
+    "INDEPENDENT_AUDIT_AND_SEAL_ENDPOINT_RECEIPT"
+  ],
+  "requiredRouteFields": ["endpointId", "endpointClass", "accountableRootId", "endpointEpoch", "incomingAbsolutePath", "childDelegationReceiptPathOrNull", "childDelegationReceiptSha256OrNull"],
+  "requiredChildEvidence": ["parent_root_current_proof", "registry_current", "delegation_receipt_current", "same_parent_fence", "effect_scope_intersection", "expiry_current"],
+  "testMatrix": ["ROOT_TO_ROOT", "ROOT_TO_CHILD", "CHILD_TO_ROOT", "CHILD_TO_CHILD", "SAME_ROOT_TO_CHILD", "CUR0_TO_CUR1", "NEW_FLAT_CHILD_MESSAGE_TO_INCOMING"],
+  "mandatoryRejects": ["UNREGISTERED_CHILD", "FORGED_OR_EXPIRED_DELEGATION", "WRONG_ACCOUNTABLE_ROOT", "WRONG_ENDPOINT_EPOCH", "STALE_PARENT_FENCE", "CHILD_SCOPE_EXPANSION", "ROOT_CHILD_CLASS_CONFUSION", "ROUTE_NOT_INCOMING", "HISTORICAL_FLAT_REPLAY", "SIDECAR_MISMATCH", "IDEMPOTENCY_CONFLICT", "MESSAGE_SUPPLIED_COMMAND", "SECRET_LIKE_MATERIAL", "SECOND_WATCHER_SAME_ENDPOINT"],
+  "activeTerminal": "PEACH_WATCHER_V1_2_ACTIVE_CURRENT_DESCENDANT_ROUTING_GREEN",
+  "dormantTerminal": "DORMANT_AWAITING_CURRENT_HANDSHAKE_CUSTODY_OR_CHILD_DELEGATION",
+  "defaultSemanticEffectCount": 0,
+  "defaultExternalEffectCount": 0,
+  "secretMaterialCount": 0
+}

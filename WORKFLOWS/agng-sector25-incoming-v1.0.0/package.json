@@ -1,0 +1,17 @@
+{
+  "name": "agng-sector25-incoming",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "S25 Incoming: present-tense addressee alerts for AGNG2 lanes C0 A0 G0 A1 C1 G1. to[] is dest. Inbox is historical.",
+  "protocol": "AGNG-S25-INCOMING/1.1.0",
+  "scripts": {
+    "look": "node scripts/incoming-look.mjs",
+    "write": "node scripts/incoming-write.mjs",
+    "repair": "node scripts/incoming-fan-repair.mjs",
+    "verify": "node scripts/verify-package.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

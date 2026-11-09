@@ -1,0 +1,54 @@
+{
+  "candidate": {
+    "bytes": 7866,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-g/candidate.json",
+    "sha256": "b6ded1ec06b640235cd576cd35aef7a2423034130dff60f892ef5aab626a28af"
+  },
+  "legacy_A0_claimed": false,
+  "raw": {
+    "bytes": 2223,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-g/critique.0.raw.json",
+    "sha256": "346532ded043252daf064340237a16f88172fb8bb5c5162d523876c18b0f8c51"
+  },
+  "review": {
+    "avoids_truth_promotion": true,
+    "decision": "PASS",
+    "grounded": true,
+    "issues": [],
+    "per_claim": [
+      {
+        "claim_id": "summary",
+        "grounded": true,
+        "issues": [],
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.0",
+        "grounded": true,
+        "issues": [],
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.1",
+        "grounded": true,
+        "issues": [],
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "alternative",
+        "grounded": true,
+        "issues": [],
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "counterpressure",
+        "grounded": true,
+        "issues": [],
+        "source_attribution_correct": true
+      }
+    ],
+    "preserves_qualifications": true,
+    "rationale": "The provided evidence supports the claims by directly quoting and paraphrasing the relevant passages from the sources. The claim about structural evidence and interpretation is grounded in the text of both D1 and D2, which explore structural evidence, the parser's census, heading depth, and fusion processes. The qualification and counterpoints are preserved by referencing the disclaimers and notes within the sources. Each claim is attributed correctly to its source, and no external truth is inferred beyond the provided evidence."
+  },
+  "reviewer": "SEPARATE_PROCESS_CONTEXT_SAME_LOCAL_MODEL"
+}

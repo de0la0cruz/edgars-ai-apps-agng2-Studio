@@ -1,0 +1,14 @@
+{
+  "name": "@agng/regex-ontology",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./calibration": "./src/calibration.ts"
+  },
+  "dependencies": {
+    "@agng/shared": "workspace:*",
+    "zod": "4.4.3"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector14.2/canonization-request.v1.json",
+  "title": "Locate or canonize missing request",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["request_id", "fact_class", "question", "locate_first", "owner_options_if_absent", "recommended_option", "capability_while_open", "related_aporia_ids"],
+  "properties": {
+    "request_id": {"type": "string", "pattern": "^CMR-[A-Z0-9-]+$"},
+    "fact_class": {"type": "string", "minLength": 3},
+    "question": {"type": "string", "minLength": 10},
+    "locate_first": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 3}},
+    "owner_options_if_absent": {"type": "array", "minItems": 2, "items": {"type": "string", "minLength": 3}},
+    "recommended_option": {"type": "string", "minLength": 3},
+    "recommended_constraints": {"type": "array", "items": {"type": "string", "minLength": 3}},
+    "capability_while_open": {"type": "string", "minLength": 3},
+    "related_aporia_ids": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "pattern": "^APORIA-(0[1-9]|1[0-9]|2[0-4])$"}}
+  }
+}

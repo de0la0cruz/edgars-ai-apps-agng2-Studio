@@ -1,0 +1,11 @@
+# Additive Codex snippet. Do not put AEN_ROOT_ID here.
+# Shared ~/.codex/config.toml is read by C0, C1, and C2.
+# gbotar0-bridge has no secret. Do not add headers or a bearer.
+
+[mcp_servers.gbotar0-bridge]
+command = "/Users/edgardelacruz/Desktop/GbotAR0/lib/wf/.venv/bin/python"
+args = ["-m", "bridge.stdio"]
+
+[mcp_servers.gbotar0-bridge.env]
+GBOTAR0_HOME = "/Users/edgardelacruz/Desktop/GbotAR0"
+PYTHONPATH = "/Users/edgardelacruz/Desktop/GbotAR0/lib"

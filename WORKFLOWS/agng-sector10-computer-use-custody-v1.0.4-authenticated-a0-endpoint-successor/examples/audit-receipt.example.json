@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR10_AUDIT_RECEIPT",
+  "protocol": "AGNG-SECTOR10-COMPUTER-USE-CUSTODY/1.0.0",
+  "receiptId": "audit_00000000000000000000000000000001",
+  "rootId": "A0",
+  "endpointId": "agentastic://example.invalid/non-authoritative/A0",
+  "aenEpochId": "example-not-current",
+  "aenFence": 1,
+  "packageSha256": "0000000000000000000000000000000000000000000000000000000000000010",
+  "runtimeSha256": "0000000000000000000000000000000000000000000000000000000000000011",
+  "configSha256": "0000000000000000000000000000000000000000000000000000000000000012",
+  "journalHeadSha256": "0000000000000000000000000000000000000000000000000000000000000013",
+  "resourceEnforcement": [
+    {
+      "resourceId": "GUI_SESSION:edgardelacruz",
+      "level": "OBSERVED_ONLY",
+      "bypassCount": 1,
+      "evidenceSha256": "0000000000000000000000000000000000000000000000000000000000000014"
+    }
+  ],
+  "tests": {
+    "total": 0,
+    "passed": 0,
+    "failed": 0,
+    "evidenceSha256": "0000000000000000000000000000000000000000000000000000000000000015"
+  },
+  "unresolved": ["Example only; no live audit was performed."],
+  "externalEffectsAuthorizedBySector10": false,
+  "ownerE4EstablishedBySector10": false,
+  "custodyTransferredByTransport": false,
+  "terminal": "SECTOR10_SPEC_VERIFIED_CANDIDATE_NOT_ACTIVE",
+  "observedAtUtc": "2026-08-15T00:00:04Z",
+  "secretValuesPresent": false
+}

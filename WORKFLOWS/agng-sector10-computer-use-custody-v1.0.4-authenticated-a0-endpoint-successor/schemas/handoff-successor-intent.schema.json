@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/handoff-successor-intent.v1.json",
+  "title": "Successor-signed WRITE_FORWARD intent",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["predecessorLeaseId", "successorClaim"],
+  "properties": {
+    "predecessorLeaseId": {"type": "string", "pattern": "^lease_[0-9a-f]{32}$"},
+    "successorClaim": {"$ref": "custody-claim.schema.json"}
+  }
+}

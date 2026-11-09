@@ -1,0 +1,150 @@
+{
+  "workflow": {
+    "title": "Audit and stage the root-sealed C0 Owner mobile predicate relay",
+    "intent": "Verify the immutable candidate while C0 authority remains CLAIMED_NOT_ESTABLISHED_REQUIRES_AEN_MCP_READBACK, let the Owner perform the dedicated-account/root/ordinary-OpenSSH-over-Tailscale ceremony outside agent authority, then stage and smoke-test only Waves 1-6 without E4, custody transfer, provider generation, trust rotation, or external-surface unpark"
+  },
+  "work_orders": [
+    {
+      "key": "independent-audit",
+      "title": "Independent package audits",
+      "allocation_mode": "AUTO_SAFE",
+      "receipt_quorum": 2,
+      "waves": [{
+        "ordinal": 1,
+        "title": "Parallel source, security, and transport audit",
+        "lanes": [
+          { "key": "source", "title": "Source compatibility" },
+          { "key": "security", "title": "Adversarial security" },
+          { "key": "transport", "title": "Pushover, Shortcuts, Tailscale, and OpenSSH" }
+        ],
+        "tasks": [
+          {
+            "key": "mobile-audit-c0-source", "lane": "source", "title": "C0 source and AEN compatibility audit",
+            "description": "Verify exact package bytes, active AEN scheduler compatibility, host bindings, root/non-root topology, and absence of AEN database or external-effect code. Resolve installed AEN source from authenticated MCP configuration; do not assume a worktree path. Keep C0 authority CLAIMED_NOT_ESTABLISHED until fresh authenticated MCP readback is preserved and independently checked.",
+            "preferred_root": "C0", "risk": "LOCAL_LOW", "receipt_quorum": 2, "depends_on": [],
+            "scopes": [
+              { "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-c0-owner-mobile-auth-bridge-v1.1.0", "mode": "READ" },
+              { "resource": "service:aen-triad-mcp-installed-source", "mode": "READ" }
+            ]
+          },
+          {
+            "key": "mobile-audit-a0-security", "lane": "security", "title": "A0 independent security audit",
+            "description": "Run exact-byte verification and hostile route, replay, secret, path, concurrency, signature, test-only, archive, and authority review. Treat same-user C0 origin and every status surface as nonauthoritative projections until independently re-read through AEN MCP or the root-pinned signed-decision path. Verify OTHER is zero-effect and provider generation is parked.",
+            "preferred_root": "A0", "risk": "LOCAL_LOW", "receipt_quorum": 2, "depends_on": [],
+            "scopes": [{ "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-c0-owner-mobile-auth-bridge-v1.1.0", "mode": "READ" }]
+          },
+          {
+            "key": "mobile-audit-g0-transport", "lane": "transport", "title": "G0 transport and host-preflight audit",
+            "description": "Verify root-configured ordinary macOS OpenSSH over Tailscale, Pushover state semantics and C0-process environment exposure, dedicated _agngmobile constraints, and no provider/deploy/sign/broadcast executor or automatic trust rotation. This task is read-only and does not enable Remote Login.",
+            "preferred_root": "G0", "risk": "LOCAL_LOW", "receipt_quorum": 2, "depends_on": [],
+            "scopes": [
+              { "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-c0-owner-mobile-auth-bridge-v1.1.0", "mode": "READ" },
+              { "resource": "process:owner-mobile-host-doctor", "mode": "EXECUTE" }
+            ]
+          }
+        ]
+      }]
+    },
+    {
+      "key": "owner-root-boundary",
+      "title": "Owner-only root trust-boundary ceremony and independent readback",
+      "allocation_mode": "OWNER_ONLY",
+      "receipt_quorum": 2,
+      "waves": [
+        {
+          "ordinal": 1, "title": "Owner host and plan evidence", "lanes": [{ "key": "owner-preflight", "title": "Owner-only prerequisites" }],
+          "tasks": [{
+            "key": "mobile-verify-owner-root-plan", "lane": "owner-preflight", "title": "Verify Owner-authored root-stage plan and host evidence",
+            "description": "After the Owner—not an agent—confirms Mac/iPhone Tailscale identities, tailnet tcp:22 policy, Mac host key, bridge key, root-owned Node identity, dedicated _agngmobile account, sshd Match User policy, no passwordless sudo, and exact root-stage plan, verify only redacted/digest-bound evidence. Do not run sudo or create accounts.",
+            "preferred_root": "A0", "risk": "LOCAL_HIGH", "receipt_quorum": 2,
+            "depends_on": ["mobile-audit-c0-source", "mobile-audit-a0-security", "mobile-audit-g0-transport"],
+            "scopes": [
+              { "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/c0/owner-mobile-bridge/owner", "mode": "READ" },
+              { "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-c0-owner-mobile-auth-bridge-v1.1.0", "mode": "READ" },
+              { "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agentastic/role-map.v5-triad.json", "mode": "READ" },
+              { "resource": "process:owner-mobile-host-doctor", "mode": "EXECUTE" }
+            ]
+          }]
+        },
+        {
+          "ordinal": 2, "title": "Root-staged source, runtime, account, and split-spool proof", "lanes": [{ "key": "root-stage-readback", "title": "Readback only" }],
+          "tasks": [{
+            "key": "mobile-verify-root-stage-receipt", "lane": "root-stage-readback", "title": "Verify root-stage receipt without gaining root authority",
+            "description": "Only after the Owner has copied and system-hash-verified Stage 0, run it as administrator, and installed the root-owned source/runtime plus split spools: verify the public root-stage receipt, package/Node/wrapper digests, distinct UID/GID facts, spool positive/negative probes, and state ROOT_GATEWAY_STAGED_NOT_TRUSTED. No agent may execute the root bootstrap.",
+            "preferred_root": "C0", "risk": "LOCAL_HIGH", "receipt_quorum": 2, "depends_on": ["mobile-verify-owner-root-plan"],
+            "scopes": [
+              { "resource": "fs:/usr/local/libexec/agng-owner-mobile-auth-bridge-v1.1.0", "mode": "READ" },
+              { "resource": "fs:/var/db/agng-owner-mobile-bridge/root-stage-receipt.v1.json", "mode": "READ" },
+              { "resource": "process:owner-mobile-root-stage-readback", "mode": "EXECUTE" }
+            ]
+          }]
+        },
+        {
+          "ordinal": 3, "title": "Restricted SSH probe and final trust seal readback", "lanes": [{ "key": "trust-readback", "title": "Independent seal verification" }],
+          "tasks": [{
+            "key": "mobile-verify-final-root-trust", "lane": "trust-readback", "title": "Verify restricted probe and final root trust",
+            "description": "After the Owner installs the exact forced key/sshd policy, runs the nonce-bound probe from the iPhone, and invokes the installed root-only final sealer with checklist, grant evidence, probe evidence, effective-sshd evidence, and exact nonce: verify root trust, signed probe, authorized_keys, effective sshd evidence, account/spool posture, externalEffectsAuthorized=false, and absence of automatic trust rotation using root-sealed code.",
+            "preferred_root": "A0", "risk": "LOCAL_HIGH", "receipt_quorum": 2, "depends_on": ["mobile-verify-root-stage-receipt"],
+            "scopes": [
+              { "resource": "fs:/etc/agng-owner-mobile-bridge/host-trust.v1.json", "mode": "READ" },
+              { "resource": "fs:/var/db/agng-owner-mobile-bridge/root-stage-receipt.v1.json", "mode": "READ" },
+              { "resource": "process:owner-mobile-root-trust-readback", "mode": "EXECUTE" }
+            ]
+          }]
+        }
+      ]
+    },
+    {
+      "key": "local-stage-and-smoke",
+      "title": "Root-sealed local staging, hostile drills, and bounded notification smoke",
+      "allocation_mode": "OWNER_ONLY",
+      "receipt_quorum": 2,
+      "waves": [
+        {
+          "ordinal": 1, "title": "Local helper staging", "lanes": [{ "key": "local-install", "title": "C0 worktree state" }],
+          "tasks": [{
+            "key": "mobile-stage-local-helper", "lane": "local-install", "title": "Stage local bridge state from root-sealed CLI",
+            "description": "Run only the root-owned installed runtime and CLI with the exact Owner checklist. Create the worktree runtime/install receipt; do not modify MCP, AEN DB, providers, Supabase, Netlify, Cosmos, or production.",
+            "preferred_root": "C0", "risk": "LOCAL_HIGH", "receipt_quorum": 2, "depends_on": ["mobile-verify-final-root-trust"],
+            "scopes": [
+              { "resource": "fs:/usr/local/libexec/agng-owner-mobile-auth-bridge-v1.1.0", "mode": "READ" },
+              { "resource": "fs:/etc/agng-owner-mobile-bridge/host-trust.v1.json", "mode": "READ" },
+              { "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/c0/owner-mobile-bridge", "mode": "WRITE" },
+              { "resource": "process:agng-owner-mobile-root-sealed-local-install", "mode": "EXECUTE" }
+            ]
+          }]
+        },
+        {
+          "ordinal": 2, "title": "Offline hostile drills", "lanes": [{ "key": "drill", "title": "No-network drills" }],
+          "tasks": [{
+            "key": "mobile-run-fail-closed-drills", "lane": "drill", "title": "Run package tests and required hostile drills",
+            "description": "Run the manifested suite including external-empty, AEN-to-A1, A1-to-G0, traversal, signature, replay, 32-way contention, test-only nonadmission, and selected-route custody. No Pushover or peer write.",
+            "preferred_root": "C0", "risk": "LOCAL_LOW", "receipt_quorum": 2, "depends_on": ["mobile-stage-local-helper"],
+            "scopes": [
+              { "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-c0-owner-mobile-auth-bridge-v1.1.0", "mode": "READ" },
+              { "resource": "process:agng-owner-mobile-test-runner", "mode": "EXECUTE" },
+              { "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/c0/owner-mobile-bridge/test-scratch", "mode": "WRITE" }
+            ]
+          }]
+        },
+        {
+          "ordinal": 3, "title": "Owner-built Shortcut and non-production notification smoke", "lanes": [{ "key": "smoke", "title": "Pushover and forced-command smoke" }],
+          "tasks": [{
+            "key": "mobile-live-notification-smoke", "lane": "smoke", "title": "Run bounded local and referential smoke",
+            "description": "Only after the Owner builds the exact Shortcut: send one LOCAL_DANGEROUS request, one OTHER zero-effect audit request, one dry G0 route, and one dry A1 route. Pushover is an external notification transport effect and its credentials are visible to the bounded C0 notifier process environment; no provider generation, control, production, chain, or trust-rotation effect occurs. Recipients run verify-handoff and fresh authenticated AEN readback.",
+            "preferred_root": "C0", "risk": "EXTERNAL", "receipt_quorum": 2, "depends_on": ["mobile-run-fail-closed-drills"],
+            "scopes": [
+              { "resource": "service:pushover", "mode": "EXECUTE" },
+              { "resource": "fs:/var/db/agng-owner-mobile-bridge/requests", "mode": "WRITE" },
+              { "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/c0/owner-mobile-bridge", "mode": "WRITE" },
+              { "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/inbox/g0/incoming", "mode": "WRITE" },
+              { "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agentastic/inbox/D94C140A-FE85-4DB5-BDE0-BDD41115AC12.md", "mode": "WRITE" },
+              { "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/c0/owner-mobile-bridge/outbox/a1", "mode": "WRITE" },
+              { "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agentastic/inbox/612102C2-CF69-4FF1-9047-79B3168E6129.md", "mode": "WRITE" }
+            ]
+          }]
+        }
+      ]
+    }
+  ]
+}

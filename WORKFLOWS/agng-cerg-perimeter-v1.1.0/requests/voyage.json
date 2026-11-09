@@ -1,0 +1,32 @@
+{
+  "schema": "cerg.perimeter-envelope.v1",
+  "integration": "VOYAGE",
+  "operation": "COMPARE_BASELINE",
+  "request_id": "fixture-voyage",
+  "message_id": null,
+  "issued_at": "2026-09-17T00:00:00Z",
+  "issued_by": "fixture:operator",
+  "authority_class": "SHADOW",
+  "source_refs": [],
+  "owner_decision_ref": null,
+  "data_class": "PUBLIC_APPROVED",
+  "policy": {
+    "owner_admission_required": true,
+    "external_effect": false,
+    "source_mutation_allowed": false,
+    "registry_mutation_allowed": false,
+    "green_live_claim_allowed": false,
+    "g0_write_allowed": false
+  },
+  "payload": {
+    "fixture_ref": {
+      "path": "fixtures/voyage.json",
+      "sha256": "401e125a321799a78bbd882a8bcd62d0c965cfcb3d26f2350b28851156e5e3d3",
+      "bytes": 752
+    }
+  },
+  "payload_sha256": "730738cf059b19a08642f2f9509cf84e1546f5fc288916e84fc345ad679fb5f2",
+  "expires_at": "2099-01-01T00:00:00Z",
+  "next_exact": "FIXTURE_ONLY",
+  "status": "DRY_RUN_VERIFIED"
+}

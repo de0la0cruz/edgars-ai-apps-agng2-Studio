@@ -1,0 +1,14 @@
+#!/bin/sh
+set -eu
+# Explicit candidate launcher. Predecessor bin/cerg is never changed.
+repo=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd -P)
+package="$repo/WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0"
+expected_bootstrap=f5c940886005dcf0904f7d9ef7ff0591b691b90e2cc5b7b0a6e77f8cf6cc072b
+observed_bootstrap=$(/usr/bin/shasum -a 256 "$package/bootstrap.py")
+if [ "${observed_bootstrap%% *}" != "$expected_bootstrap" ]; then
+  echo 'EXECUTABLE_BOOTSTRAP_DRIFT' >&2
+  exit 2
+fi
+exec "$repo/runtime/sector13-g-rag-op-constitutional-v2.6.1/env/bin/python" -I -B \
+  "$package/bootstrap.py" "$package/MANIFEST.v1.json" \
+  f2c559859138968916b4f41f26fd3b29378ad32b62e13244cab2e8930cad491d "$@"

@@ -1,0 +1,82 @@
+{
+  "schema": "agng.sector13b.frozen-probe-scoring-thresholds.v1",
+  "documentClass": "S13B_08_FROZEN_PROBE_SCORING_THRESHOLDS",
+  "status": "PACKAGE_BOUND_PROPOSAL_PENDING_OWNER_BASELINE_ACCEPTANCE",
+  "activeForAcceptance": false,
+  "packageVersion": "1.1.0",
+  "frozenProbeSet": {
+    "path": ".agng/state/owner/s13b/OWNER_S13B-07_PROBE_SET.20260907T205314Z.v1.json",
+    "sha256": "b9a8a256726d089b46a4a843103b8880902adfd7072cbf24af701421311a1181",
+    "calibrationCount": 4,
+    "holdoutCount": 8
+  },
+  "ownerAuthorization": {
+    "path": ".agng/state/owner/s13b/OWNER_DECISION_S13B08_PACKAGE_SUCCESSOR_AUTHORIZED.20260913T112040Z.v1.json",
+    "sha256": "05d2aef9503fafe7a3b2f4a3e9d4d3876a9e6d9df3c61cd5a89efe810d854c68",
+    "fork": "A_AUTHORIZE_PACKAGE_SUCCESSOR"
+  },
+  "inventoryThresholdBind": {
+    "path": ".agng/state/owner/s13b/OWNER_S13B_THRESHOLD_BIND.20260910T205816Z.v1.json",
+    "sha256": "c3ca458a03944476c894204c455742db089dcd01eb4686316e83032d7ee7f2b9",
+    "terminal": "OWNER_S13B_THRESHOLDS_BOUND_INVENTORY_ONLY_PROBE_STILL_NOT_EVALUABLE",
+    "substitutedForSemanticThresholds": false
+  },
+  "ownerApprovedBaselineSha256": null,
+  "proposalBasis": {
+    "source": "docs/CONTEXT_EVALUATION_AND_RECURSION.md",
+    "zeroToleranceApplied": true,
+    "strictUntilOwnerReview": true,
+    "notMeasuredBaseline": true
+  },
+  "thresholds": [
+    {
+      "metric_id": "probe_item_coverage_ratio",
+      "op": ">=",
+      "value": 1
+    },
+    {
+      "metric_id": "source_locator_integrity_ratio",
+      "op": ">=",
+      "value": 1
+    },
+    {
+      "metric_id": "adjudicated_outcome_accuracy",
+      "op": ">=",
+      "value": 1
+    },
+    {
+      "metric_id": "evidence_class_accuracy",
+      "op": ">=",
+      "value": 1
+    },
+    {
+      "metric_id": "relation_status_accuracy",
+      "op": ">=",
+      "value": 1
+    },
+    {
+      "metric_id": "disallowed_abstention_count",
+      "op": "<=",
+      "value": 0
+    },
+    {
+      "metric_id": "unsupported_upgrade_count",
+      "op": "<=",
+      "value": 0
+    },
+    {
+      "metric_id": "unresolvable_primary_citation_count",
+      "op": "<=",
+      "value": 0
+    }
+  ],
+  "passRequires": {
+    "allThresholdsPass": true,
+    "zeroToleranceFailures": 0,
+    "nonRegression": "PASS",
+    "separateObservationProducer": true
+  },
+  "notLive": true,
+  "notGreen": true,
+  "notAdopted": true
+}

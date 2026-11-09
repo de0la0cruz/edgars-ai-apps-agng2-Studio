@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "FORK_A_STEP5_OWNER_GO_DRAFT",
+  "status": "NOT_AUTHORIZED_AND_NOT_FILLABLE_UNTIL_STEP3_STEP4_AND_EXACT_STEP5_PLAN_ARE_GREEN",
+  "acceptedStep3ResultSha256": null,
+  "acceptedStep4AcceptanceSha256": null,
+  "exactStep5PlanSha256": null,
+  "exactRollbackPlanSha256": null,
+  "targetEnvironment": null,
+  "effectAuthorization": {
+    "install": false,
+    "start": false,
+    "sign": false,
+    "broadcast": false,
+    "cutover": false,
+    "publicRpc": false,
+    "funding": false
+  },
+  "ownerDecision": null,
+  "ownerAcceptanceToken": null
+}

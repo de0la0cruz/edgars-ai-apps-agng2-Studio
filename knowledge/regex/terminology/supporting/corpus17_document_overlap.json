@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0.0",
+  "method": "sets of normalized seven-token shingles; overlap identifies repeated language, not conceptual identity",
+  "pairs_meeting_reporting_threshold": [
+    {
+      "left": "C12",
+      "right": "C13",
+      "shared_unique_7_token_shingles": 25302,
+      "jaccard": 1.0,
+      "smaller_document_containment": 1.0,
+      "exact_normalized_duplicate": true
+    },
+    {
+      "left": "C10",
+      "right": "C11",
+      "shared_unique_7_token_shingles": 5634,
+      "jaccard": 0.07653,
+      "smaller_document_containment": 0.183059,
+      "exact_normalized_duplicate": false
+    },
+    {
+      "left": "C01",
+      "right": "C12",
+      "shared_unique_7_token_shingles": 4325,
+      "jaccard": 0.057245,
+      "smaller_document_containment": 0.170935,
+      "exact_normalized_duplicate": false
+    },
+    {
+      "left": "C01",
+      "right": "C13",
+      "shared_unique_7_token_shingles": 4325,
+      "jaccard": 0.057245,
+      "smaller_document_containment": 0.170935,
+      "exact_normalized_duplicate": false
+    },
+    {
+      "left": "C15",
+      "right": "C17",
+      "shared_unique_7_token_shingles": 2134,
+      "jaccard": 0.051809,
+      "smaller_document_containment": 0.103839,
+      "exact_normalized_duplicate": false
+    },
+    {
+      "left": "C11",
+      "right": "C14",
+      "shared_unique_7_token_shingles": 2925,
+      "jaccard": 0.026035,
+      "smaller_document_containment": 0.06034,
+      "exact_normalized_duplicate": false
+    },
+    {
+      "left": "C10",
+      "right": "C17",
+      "shared_unique_7_token_shingles": 1161,
+      "jaccard": 0.023143,
+      "smaller_document_containment": 0.056494,
+      "exact_normalized_duplicate": false
+    },
+    {
+      "left": "C05",
+      "right": "C06",
+      "shared_unique_7_token_shingles": 1846,
+      "jaccard": 0.014819,
+      "smaller_document_containment": 0.03384,
+      "exact_normalized_duplicate": false
+    },
+    {
+      "left": "C12",
+      "right": "C15",
+      "shared_unique_7_token_shingles": 694,
+      "jaccard": 0.014647,
+      "smaller_document_containment": 0.030475,
+      "exact_normalized_duplicate": false
+    },
+    {
+      "left": "C13",
+      "right": "C15",
+      "shared_unique_7_token_shingles": 694,
+      "jaccard": 0.014647,
+      "smaller_document_containment": 0.030475,
+      "exact_normalized_duplicate": false
+    }
+  ],
+  "exact_duplicate_pairs": [
+    {
+      "left": "C12",
+      "right": "C13",
+      "shared_unique_7_token_shingles": 25302,
+      "jaccard": 1.0,
+      "smaller_document_containment": 1.0,
+      "exact_normalized_duplicate": true
+    }
+  ]
+}

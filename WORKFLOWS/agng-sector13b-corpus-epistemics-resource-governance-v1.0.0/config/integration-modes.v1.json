@@ -1,0 +1,38 @@
+{
+  "schema": "agng.sector13b.integration-modes.v1",
+  "parent_state_must_be_resolved": true,
+  "unknown_parent_terminal": "BLOCKED_S13B_PARENT_STATE_AMBIGUOUS",
+  "modes": [
+    {
+      "id": "PRELIVE_STEERING_BIND",
+      "predicate": "VERIFIED_SECTOR13_ACTIVATION_CANDIDATE_AND_NO_LIVE_RECEIPT",
+      "history_mutation": false,
+      "live_claim": false,
+      "success_terminal": "SECTOR13B_PRELIVE_STEERING_BOUND_NOT_YET_LIVE"
+    },
+    {
+      "id": "POSTLIVE_WRITE_FORWARD_SUCCESSOR",
+      "predicate": "VALID_LIVE_SECTOR13_RECEIPT",
+      "history_mutation": false,
+      "live_claim": true,
+      "success_terminal": "LIVE_SECTOR13B_CORPUS_EPISTEMICS_RESOURCE_GOVERNANCE"
+    }
+  ],
+  "routing_root": "<CANONICAL_PROJECT_ROOT>/GENERATIONS/RLDLOMLAN/<wave-set-id>/<run-id>/",
+  "routes": {
+    "control": "00-control/sector-13b/",
+    "witness": "01-rase-export/sector-13b-witness/",
+    "schema_guard": "02-schema-guard/sector-13b-epistemics/",
+    "delta_events": "03-delta-ledger/sector-13b-events/",
+    "evaluation": "08-apache-spark-catalysis/sector-13b-evaluation/",
+    "g0_admission": "09-g0-admission/sector-13b/",
+    "context": "10-neo4j-retrieval/sector-13b-context/",
+    "resource": "11-langgraph-orchestration/sector-13b-resource/",
+    "audit": "13-audit-registration/sector-13b/",
+    "close": "99-run-close/sector-13b/"
+  },
+  "new_generation_root": false,
+  "dual_write": false,
+  "in_place_live_patch": false,
+  "closed_history_rewrite": false
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:fork-a:continuous-software-custody-assurance-policy:v3",
+  "title": "Continuous software custody assurance policy",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "status", "chainId", "programId", "checks", "driftLaw", "retention", "hardwareDependencyCount", "secretExportCount"],
+  "properties": {
+    "schemaVersion": {"const": "3.0.0"},
+    "documentClass": {"const": "FORK_A_CONTINUOUS_SOFTWARE_CUSTODY_ASSURANCE_POLICY"},
+    "status": {"const": "CONTINUOUS_SOFTWARE_CUSTODY_ASSURANCE_ACTIVE"},
+    "chainId": {"const": "agng-aen-value-1"},
+    "programId": {"const": "FORK_A_POST_DEPLOYMENT_SOFTWARE_CUSTODY_ASSURANCE_V3"},
+    "checks": {
+      "type": "object", "additionalProperties": false,
+      "required": ["startup", "daily", "scheduledChallengeMaximumIntervalHours", "scheduledIsolatedRestoreMaximumIntervalDays", "preSign", "postSign", "postBroadcast"],
+      "properties": {
+        "startup": {"type": "array", "minItems": 6, "uniqueItems": true, "items": {"enum": ["FIVE_ADDRESSES", "KEYRING_ENCRYPTION", "KEYRING_PERMISSIONS", "SERVICE_IDENTITY", "POLICY_DIGEST", "BINARY_DIGEST", "PUBLIC_SIGNER_SURFACE_CLOSED", "SINGLE_WRITER"]}},
+        "daily": {"type": "array", "minItems": 5, "uniqueItems": true, "items": {"enum": ["PUBLIC_METADATA", "ACCOUNT_NUMBERS_AND_SEQUENCES", "KEYRING_PERMISSIONS", "POLICY_AND_BINARY_DIGESTS", "IDEMPOTENCY_JOURNAL", "PUBLIC_SIGNER_SURFACE_CLOSED", "UNRESOLVED_DRIFT_COUNT"]}},
+        "scheduledChallengeMaximumIntervalHours": {"type": "integer", "minimum": 1, "maximum": 168},
+        "scheduledIsolatedRestoreMaximumIntervalDays": {"type": "integer", "minimum": 1, "maximum": 90},
+        "preSign": {"const": "REQUIRE_CURRENT_LINEAGE_POLICY_SEQUENCE_APPROVALS_AND_ZERO_REQUIRED_DRIFT"},
+        "postSign": {"const": "RECORD_EXACT_SIGNDOC_SIGNATURE_AND_NO_SECRET_MATERIAL"},
+        "postBroadcast": {"const": "REQUIRE_AUTHORITATIVE_TX_SEQUENCE_BALANCE_AND_PROJECTION_READBACK"}
+      }
+    },
+    "driftLaw": {
+      "type": "object", "additionalProperties": false,
+      "required": ["requiredDriftFreezesNewSigning", "unknownFreezesAffectedSigner", "lastGreenReceiptImmutable", "driftEventCreateOnce", "recoveryRequiresIndependentAuditAndSuccessorReceipt", "silentEditForbidden"],
+      "properties": {"requiredDriftFreezesNewSigning": {"const": true}, "unknownFreezesAffectedSigner": {"const": true}, "lastGreenReceiptImmutable": {"const": true}, "driftEventCreateOnce": {"const": true}, "recoveryRequiresIndependentAuditAndSuccessorReceipt": {"const": true}, "silentEditForbidden": {"const": true}}
+    },
+    "retention": {"type": "object", "additionalProperties": false, "required": ["hashChainedJournal", "challengePrivateMaterialCount", "receiptRetentionMode"], "properties": {"hashChainedJournal": {"const": true}, "challengePrivateMaterialCount": {"const": 0}, "receiptRetentionMode": {"const": "IMMUTABLE_PUBLIC_ONLY_METADATA"}}},
+    "hardwareDependencyCount": {"const": 0}, "secretExportCount": {"const": 0}
+  }
+}

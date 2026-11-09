@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector13b/argument-candidate.v1.json",
+  "title": "ArgumentCandidate",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "argument_id", "witness_id", "units", "relation_type", "relation_status", "deterministic_cues", "counterevidence", "provenance_digests", "admission_semantics", "record_digest"],
+  "properties": {
+    "schema": {"const": "agng.sector13b.argument-candidate.v1"},
+    "argument_id": {"type": "string", "minLength": 1},
+    "witness_id": {"type": "string", "minLength": 1},
+    "units": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/unit"}},
+    "relation_type": {"enum": ["SUPPORTS", "ATTACKS", "QUALIFIES", "REPLIES_TO", "DEFINES", "DISTINGUISHES", "SEQUENCES", "UNKNOWN"]},
+    "relation_status": {"enum": ["SOURCE_EXPLICIT_ARGUMENT_RELATION", "EDITORIAL_ARGUMENT_ANNOTATION", "ARGUMENT_RELATION_CANDIDATE", "RELATION_UNKNOWN"]},
+    "deterministic_cues": {"type": "array", "items": {"type": "string"}},
+    "model_profile_digest": {"anyOf": [{"$ref": "#/$defs/sha256"}, {"type": "null"}]},
+    "counterevidence": {"type": "array", "items": {"$ref": "#/$defs/locator"}},
+    "provenance_digests": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/sha256"}, "uniqueItems": true},
+    "admission_semantics": {"const": "ADMITTED_STATE_NOT_PHILOSOPHICAL_TRUTH"},
+    "record_digest": {"$ref": "#/$defs/sha256"}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "locator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["relative_path", "source_revision", "start_offset", "end_offset", "offset_unit", "text_digest"],
+      "properties": {
+        "relative_path": {"type": "string", "minLength": 1},
+        "source_revision": {"type": "string", "minLength": 1},
+        "start_offset": {"type": "integer", "minimum": 0},
+        "end_offset": {"type": "integer", "minimum": 1},
+        "offset_unit": {"enum": ["UTF8_BYTE", "UNICODE_CODE_POINT"]},
+        "text_digest": {"$ref": "#/$defs/sha256"}
+      }
+    },
+    "unit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["unit_id", "unit_type", "locator"],
+      "properties": {
+        "unit_id": {"type": "string", "minLength": 1},
+        "unit_type": {"enum": ["CLAIM", "PREMISE_CANDIDATE", "CONCLUSION_CANDIDATE", "OBJECTION", "REPLY", "DEFINITION", "DISTINCTION", "QUESTION", "OTHER"]},
+        "locator": {"$ref": "#/$defs/locator"}
+      }
+    }
+  }
+}

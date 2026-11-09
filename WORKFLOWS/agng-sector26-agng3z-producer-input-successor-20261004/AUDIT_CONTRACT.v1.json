@@ -1,0 +1,27 @@
+{
+  "schema": "agng3z.changed-producer-input-audit.v1",
+  "run_id": "agng3z-gothic-20261001T170600Z",
+  "designatedAuditor": "A0",
+  "candidate": "NEW_PRODUCER_INPUT_SUCCESSOR_ONLY",
+  "requiredBindings": ["runtimeManifestSha256", "input_bundle_sha256", "disclosureManifestSha256"],
+  "checks": [
+    "All changed and reused code dependencies rehash; predecessor source and Registry inventories unchanged",
+    "Registry uses comprehensive v2 load and canon check; Exchange controlled-layer projection preserves ambiguous correspondences",
+    "ASTsp UTF16 parser ranges converted to exact UTF8 spans; native context not converted to entailment",
+    "SSE evaluated model and revision-matched vectors required; fixture embeddings never actual results",
+    "Precursors need fresh exact G0 and resource admission; final generation five-result gate not circularized into precursor gate",
+    "No provider or heavy engine called in implementation tests; no fabricated live result or acceptance",
+    "Create-once interruption and duplicate semantics; no automatic replay after START without completion",
+    "Frozen inventory aggregate reproduced by published byte recipe; exact selection and disclosure item hashes verify",
+    "Whole-archive semantic sufficiency independently adjudicated, not implied by metadata inventory or lexical hits",
+    "Historical retrieval timestamps honest; partial/abstract/failed access bounded, failed H012 excluded from eligible disclosure",
+    "Void terminology follows existing Owner intake; no new projected-void definition",
+    "Spark 3.5.7 and M06/M07 predecessor wiring untouched, not executed or replaced",
+    "Remaining actual engine, resource, semantic selection, account, budget and final-payload gates explicit"
+  ],
+  "semanticSufficiencyMayRemainMiss": true,
+  "auditPassIsNotGenerationAdmission": true,
+  "green": false,
+  "live": false,
+  "path1Hold": true
+}

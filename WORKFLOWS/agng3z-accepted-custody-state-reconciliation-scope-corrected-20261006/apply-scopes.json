@@ -1,0 +1,283 @@
+{
+  "source": "Approved scope-corrected package 83343448dd079f5e919c792694915974e1532274cc31c1c6664c672c7e0a2c78; Owner seq7663",
+  "workflowId": "wf_2e325d37fc104e2f84f38935589b9519",
+  "applyTaskId": "task_05731c2e82a5427986301e27249afdcf",
+  "scopes": [
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/aen-triad-mcp-workflow/src",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/aen-triad-mcp-workflow/migrations",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng3z-signed-custody-recovery-adapter-20261006",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/state/g0/s26/agng3z-fresh-m06-after-adapter-20261006",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/state/g0/s26/agng3z-custody-recovery-adapter-apply-20261006",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/docs/ARCHITECTURE.md",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/docs/SECURITY.md",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/receipts/G0_RUNTIME_SELECTION_AUDIT_BIND.20260929T184022Z.v1.json",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng3z-accepted-custody-state-reconciliation-scope-corrected-20261006",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/state/c0/s26/agng3z-accepted-custody-state-reconciliation-scope-corrected-20261006",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/state/a0/s26/agng3z-accepted-custody-state-reconciliation-scope-corrected-20261006",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/state/g0/s26/agng3z-accepted-custody-state-reconciliation-scope-corrected-20261006",
+      "mode": "WRITE"
+    },
+    {
+      "resource": "process:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng3z-accepted-custody-state-reconciliation-scope-corrected-20261006/authenticated-live-adapter",
+      "mode": "EXECUTE"
+    },
+    {
+      "resource": "aen-task:task_f969eb25fa314db8b5adb95bf944313b",
+      "mode": "CONTROL"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/.aen-mesh/state/aen-continuity.sqlite3",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/.aen-mesh/owner/owner-public.pem",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/.local/bin/node",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/.local/share/uv/python/cpython-3.12.14-macos-aarch64-none",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/.ollama/models",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/GbotAR0/lib/bridge",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/GbotAR0/lib/wf/.venv",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/runtime/agng3z-local-readiness-20261004",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/runtime/agng3z-openpgp-verification-20261004",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/state/a0/s26/agng3z-bridge-identity-successor-20261005",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/state/a0/s26/agng3z-engine-identity-prestart-repair-20261005",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/state/a0/s26/agng3z-expanded-closure-audit-20261004",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/state/a0/s26/agng3z-local-readiness-20261004",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/state/a0/s26/agng3z-local-readiness-repair-20261004",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/state/c0/s26/agng3z-bridge-identity-successor-20261005",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/state/c0/s26/agng3z-engine-identity-prestart-repair-20261005",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/state/c0/s26/agng3z-execution-successor-20261003",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/state/c0/s26/agng3z-local-readiness-20261004",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/state/c0/s26/agng3z-local-readiness-repair-20261004",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/state/c0/s26/agng3z-producer-input-successor-20261004",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/state/c0/s26/agng3z-serve-only-startup-20261005",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/state/g0/s26/agng3z-cpu-precursors-20261004",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/state/g0/s26/agng3z-engine-identity-prestart-repair-20261005",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/state/g0/s26/agng3z-local-readiness-20261004/engine",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/state/g0/s26/agng3z-local-readiness-repair-20261004",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/state/g0/s26/agng3z-openpgp-verification-20261004",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/state/g0/s26/agng3z-serve-only-startup-20261005",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/GENERATIONS_WAREHOUSE/02_PRESENT/RLDLOMLAN_S13/LIVE/agng3z-gothic/agng3z-gothic-20261001T170600Z/bridge-identity-successor-20261005",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/GENERATIONS_WAREHOUSE/02_PRESENT/RLDLOMLAN_S13/LIVE/agng3z-gothic/agng3z-gothic-20261001T170600Z/engine-identity-prestart-repair-20261005",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/GENERATIONS_WAREHOUSE/02_PRESENT/RLDLOMLAN_S13/LIVE/agng3z-gothic/agng3z-gothic-20261001T170600Z/precursors-20261004",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector12-regex-astsp-sse-v1.0.0",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector26-agng3z-bridge-identity-successor-20261005",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector26-agng3z-engine-identity-prestart-repair-20261005",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector26-agng3z-execution-successor-20261003",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector26-agng3z-local-readiness-repair-20261004",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector26-agng3z-local-readiness-successor-20261004",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector26-agng3z-producer-input-successor-20261004",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/docs/operations/continuity/authority/AGNG_SINGLE_DESIGNATED_AUDIT_WRITE_FORWARD_RULING.v1.txt",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/knowledge/corpus",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/knowledge/regex",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/node_modules/.pnpm",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/package.json",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/packages/regex-ontology",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/pnpm-lock.yaml",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/tsconfig.base.json",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Library/Mobile Documents/com~apple~CloudDocs/REGEX GENERATIONS.md",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/opt/homebrew/Cellar/ollama/0.33.0",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/opt/homebrew/Cellar/openjdk@17/17.0.20.1",
+      "mode": "READ"
+    },
+    {
+      "resource": "host:agng3z-readonly-m06-process-and-resource-observation",
+      "mode": "READ"
+    },
+    {
+      "resource": "host:agng3z-readonly-process-identity-and-resource-telemetry",
+      "mode": "READ"
+    },
+    {
+      "resource": "host:agng3z-readonly-process-release-observation",
+      "mode": "READ"
+    },
+    {
+      "resource": "process:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector26-agng3z-bridge-identity-successor-20261005/probe-cli.mjs",
+      "mode": "EXECUTE"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng3z-accepted-custody-state-reconciliation-20261006",
+      "mode": "READ"
+    },
+    {
+      "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/state/c0/s26/agng3z-accepted-custody-state-reconciliation-20261006",
+      "mode": "READ"
+    }
+  ]
+}

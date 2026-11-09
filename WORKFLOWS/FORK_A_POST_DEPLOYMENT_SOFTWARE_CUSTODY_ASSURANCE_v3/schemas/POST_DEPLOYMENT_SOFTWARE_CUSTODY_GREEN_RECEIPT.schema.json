@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:fork-a:post-deployment-software-custody-green-receipt:v3",
+  "title": "Post-deployment address-preserving software custody green receipt",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "status", "custodyMode", "manifestSha256", "evidenceSha256", "continuousAssurancePolicySha256", "chainId", "liveAppHash", "liveHeightAtFinalization", "addressMatchCount", "validSoftwareChallengeSignatureCount", "keyringEncryptedAtRestCount", "recoveryAddressMatchCount", "onChainMultisig", "chainSignatureThreshold", "policyApprovalThreshold", "implementationExecutionId", "independentAuditExecutionId", "secretExportCount", "hardwareDependencyCount", "unresolvedDriftCount", "continuousAssuranceActive", "optionalTrueMultisigSelected", "effect"],
+  "properties": {
+    "schemaVersion": {"const": "3.0.0"}, "documentClass": {"const": "FORK_A_POST_DEPLOYMENT_SOFTWARE_CUSTODY_GREEN_RECEIPT"}, "status": {"const": "FORK_A_POST_DEPLOYMENT_SOFTWARE_CUSTODY_GREEN_FAST_PATH"}, "custodyMode": {"const": "ADDRESS_PRESERVING_ENCRYPTED_KEYRINGS_WITH_POLICY_QUORUM"},
+    "manifestSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "evidenceSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "continuousAssurancePolicySha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "chainId": {"const": "agng-aen-value-1"}, "liveAppHash": {"type": "string", "pattern": "^[0-9A-Fa-f]{64}$"}, "liveHeightAtFinalization": {"type": "string", "pattern": "^[1-9][0-9]*$"},
+    "addressMatchCount": {"const": 5}, "validSoftwareChallengeSignatureCount": {"const": 5}, "keyringEncryptedAtRestCount": {"const": 5}, "recoveryAddressMatchCount": {"const": 5}, "onChainMultisig": {"const": false}, "chainSignatureThreshold": {"const": 1}, "policyApprovalThreshold": {"type": "integer", "minimum": 2}, "implementationExecutionId": {"type": "string"}, "independentAuditExecutionId": {"type": "string"}, "secretExportCount": {"const": 0}, "hardwareDependencyCount": {"const": 0}, "unresolvedDriftCount": {"const": 0}, "continuousAssuranceActive": {"const": true}, "optionalTrueMultisigSelected": {"const": false}, "effect": {"const": "PUBLIC_EVIDENCE_FINALIZATION_ONLY_NO_TRANSACTION_NO_BALANCE_CHANGE"}
+  }
+}

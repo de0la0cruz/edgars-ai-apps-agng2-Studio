@@ -1,0 +1,372 @@
+{
+  "schema": "cerg.perimeter.owner-decisions.draft.v1",
+  "status": "UNBOUND",
+  "green": false,
+  "live": false,
+  "global": {
+    "implementation_root": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-cerg-perimeter-v1.0.0",
+      "owner_reference": null
+    },
+    "version": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": "1.0.0",
+      "owner_reference": null
+    },
+    "packaging": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": "ONE_PACKAGE_FIVE_INDEPENDENT_REGISTRATIONS",
+      "owner_reference": null
+    },
+    "retention": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": "NO_AUTOMATIC_DELETE; no content accumulation before exact policy",
+      "owner_reference": null
+    },
+    "local_budget": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": {
+        "concurrency": 1,
+        "max_request_bytes": 1048576,
+        "max_fixture_items": 100,
+        "total_seconds": 30
+      },
+      "owner_reference": null
+    },
+    "external_budget": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": {
+        "enabled": false,
+        "requests": 0,
+        "cost_usd": 0
+      },
+      "owner_reference": null
+    },
+    "designated_auditor": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": "ONE_ELIGIBLE_INDEPENDENT_A0_OR_OWNER_DESIGNEE",
+      "owner_reference": null
+    },
+    "host_network_policy": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": "MINI_ONLY_OFFLINE_NO_LISTENER_NO_EGRESS",
+      "owner_reference": null
+    },
+    "unattended": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": false,
+      "owner_reference": null
+    },
+    "rollback_disable": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": "APPEND_DENY_RECORD; preserve predecessors; no core mutation",
+      "owner_reference": null
+    },
+    "capp0_preflight_remediation": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": "SCOPED_REVIEW_BEFORE_REPAIR; never blindly rehash divergent tower",
+      "owner_reference": null
+    },
+    "core_runtime_recovery": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": "FRESH_BOOT_BOUND_RECOVERY_AND_G0_REGISTRATION; preserve old activation",
+      "owner_reference": null
+    }
+  },
+  "apify": {
+    "actors_builds_url_scope_account": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": null,
+      "owner_reference": null
+    },
+    "production_interface": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": "PINNED_REST; MCP_DISCOVERY_SEPARATE",
+      "owner_reference": null
+    },
+    "robots_terms_license": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": null,
+      "owner_reference": null
+    },
+    "raw_retention_canonicalization": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": null,
+      "owner_reference": null
+    },
+    "pages_items_bytes_time_cost": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": null,
+      "owner_reference": null
+    },
+    "admission_office_candidate_mapping": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": null,
+      "owner_reference": null
+    }
+  },
+  "obsidian": {
+    "vault_path": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": null,
+      "owner_reference": null
+    },
+    "sync_mode": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": "LOCAL_ONLY",
+      "owner_reference": null
+    },
+    "projection_namespace": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": "CERG-Projections",
+      "owner_reference": null
+    },
+    "draft_namespace": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": "CERG-Owner-Drafts",
+      "owner_reference": null
+    },
+    "attachments": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": "DENY",
+      "owner_reference": null
+    },
+    "regeneration": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": "CREATE_ONCE_SUCCESSOR",
+      "owner_reference": null
+    },
+    "conflict_behavior": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": "DRIFT_HOLD_PRESERVE_EDITED_NOTE",
+      "owner_reference": null
+    },
+    "allowed_evidence_classes": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": null,
+      "owner_reference": null
+    },
+    "private_sync": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": false,
+      "owner_reference": null
+    }
+  },
+  "yc_qm": {
+    "commit_package_pin_deployment": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": null,
+      "owner_reference": null
+    },
+    "account": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": null,
+      "owner_reference": null
+    },
+    "harnesses": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": [],
+      "owner_reference": null
+    },
+    "slack_web_scopes": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": [],
+      "owner_reference": null
+    },
+    "cerg_tools": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": [
+        "cerg_status",
+        "cerg_get_receipt"
+      ],
+      "owner_reference": null
+    },
+    "sandbox_network_filesystem": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": null,
+      "owner_reference": null
+    },
+    "memory_retention": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": null,
+      "owner_reference": null
+    },
+    "identity_mapping": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": null,
+      "owner_reference": null
+    },
+    "triggers": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": "MANUAL_ONLY",
+      "owner_reference": null
+    },
+    "proposal_or_status": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": "STATUS_ONLY",
+      "owner_reference": null
+    }
+  },
+  "qm_tasks": {
+    "project_account": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": null,
+      "owner_reference": null
+    },
+    "mcp_endpoint_scopes": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": null,
+      "owner_reference": null
+    },
+    "repository_mapping": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": null,
+      "owner_reference": null
+    },
+    "task_run_join": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": null,
+      "owner_reference": null
+    },
+    "visible_fields": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": [
+        "artifact_id",
+        "sha256",
+        "scoped_terminal",
+        "timestamp"
+      ],
+      "owner_reference": null
+    },
+    "retention_team_access": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": null,
+      "owner_reference": null
+    },
+    "writes": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": "PROHIBITED",
+      "owner_reference": null
+    }
+  },
+  "voyage": {
+    "evaluation_authorized": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": false,
+      "owner_reference": null
+    },
+    "model": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": null,
+      "owner_reference": null
+    },
+    "endpoint": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": "https://api.voyageai.com/v1/embeddings",
+      "owner_reference": null
+    },
+    "output_dimension": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": null,
+      "owner_reference": null
+    },
+    "output_dtype": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": "float",
+      "owner_reference": null
+    },
+    "chunking": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": "CERG_PINNED; truncation=false",
+      "owner_reference": null
+    },
+    "allowed_data_frozen_set": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": "PUBLIC_APPROVED_ONLY; exact frozen set still required",
+      "owner_reference": null
+    },
+    "query_set_relevance_judgments": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": null,
+      "owner_reference": null
+    },
+    "cost_token_latency": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": null,
+      "owner_reference": null
+    },
+    "owner_accepted_data_use_terms": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": null,
+      "owner_reference": null
+    },
+    "selection_threshold": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": null,
+      "owner_reference": null
+    },
+    "future_core_successor_permission": {
+      "state": "HOLD",
+      "bound_value": null,
+      "proposed_value": false,
+      "owner_reference": null
+    }
+  }
+}
+

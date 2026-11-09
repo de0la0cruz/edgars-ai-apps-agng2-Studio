@@ -1,0 +1,225 @@
+{
+  "schema_version": "agng-shared-source-archive-v1",
+  "canon_id": "cerg-rase-ldlomlan-growing-source-archive",
+  "canon_version": "1.0.0",
+  "status": "BINDING",
+  "authorized_on": "2026-09-13",
+  "authorization": {
+    "basis": "owner_direct_instruction",
+    "scope": "Recognize the Owner-renamed growing archive as the common operational source for CERG-R(ASe)LDLOMLAN; WRITE_FORWARD; do not delete."
+  },
+  "system_name": "CERG-R(ASe)LDLOMLAN",
+  "archive_id": "cerg-rase-ldlomlan-source",
+  "root_relative_path": "CERG-R(ASe)LDLOMLAN SOURCE",
+  "historical_root_aliases": [
+    "REGEX SOURCE"
+  ],
+  "owner_shorthand": [
+    "CERG-RASELDLOMLAN"
+  ],
+  "growth_policy": {
+    "kind": "open_ended",
+    "fixed_item_count": null,
+    "maximum_item_count": null,
+    "automatic_deletion": false,
+    "counts_are": "dated_observations_or_snapshot_membership_never_archive_limits"
+  },
+  "inventory_policy": {
+    "recursive": true,
+    "include_all_document_formats": true,
+    "operating_system_metadata_names": [
+      ".DS_Store"
+    ],
+    "metadata_action": "retain_on_disk_report_separately_do_not_treat_as_source",
+    "symlink_policy": "fail_closed_do_not_follow",
+    "unreadable_policy": "fail_closed_do_not_silently_skip",
+    "unsupported_format_policy": "retain_catalogue_and_report_pending_adapter_never_drop"
+  },
+  "source_policy": {
+    "read_only": true,
+    "corpus_is_untrusted_evidence": true,
+    "registry_membership_required_for_archive_inclusion": false,
+    "regex_match_required_for_downstream_use": false,
+    "all_documents_eligible_for_scoped_selection": true,
+    "all_documents_required_in_every_run": false,
+    "generated_outputs_inside_archive": false
+  },
+  "navigation_routes": {
+    "obsidian": {
+      "role": "local_read_only_metadata_and_lineage_map",
+      "map_root_pattern": "<OWNER_SELECTED_OBSIDIAN_VAULT>/CERG-R(ASe)LDLOMLAN SOURCE MAP/snapshots/<source_inventory_sha256>",
+      "source_bodies_copied": false,
+      "source_writeback": false,
+      "authority": "navigation_projection_not_source_not_evidence_promotion_not_generation"
+    },
+    "graphify": {
+      "role": "repository_relationship_lens",
+      "commands": [
+        "graphify query",
+        "graphify path",
+        "graphify explain"
+      ],
+      "raw_graph_ingestion": false,
+      "authority": "navigation_context_not_source_citation_not_execution_authority"
+    },
+    "application": {
+      "id": "CERG_RASE_LDLOMLAN_APP",
+      "name": "CERG-R(ASe)LDLOMLAN app",
+      "input_rule": "join exact Obsidian-map source cards and Graphify relationships back to one frozen source snapshot before reading source bodies",
+      "output_rule": "emit revision-backed derivatives only through the bound GENERATIONS route"
+    },
+    "generations": {
+      "route_contract": "WORKFLOWS/agng-sector13a-rldlomlan-generation-routing-v1.0.0/BIND.HOST.json",
+      "lawful_root_pattern": "GENERATIONS/RLDLOMLAN/<wave-set-id>/<run-id>/",
+      "superseded_root": "RLDLOMLAN GENERATIONS/",
+      "source_writeback": false,
+      "admission_rule": "Obsidian selection and Graphify context are inputs to a run contract, never an output authorization or a LIVE/GREEN claim"
+    }
+  },
+  "run_contract": {
+    "required_bindings": [
+      "archive_id",
+      "source_archive_canon_sha256",
+      "source_snapshot_manifest_sha256",
+      "selected_source_revisions",
+      "run_id",
+      "component_version",
+      "resource_budget",
+      "output_root"
+    ],
+    "snapshot_entries": [
+      "archive_relative_path",
+      "source_sha256",
+      "bytes",
+      "media_type",
+      "admission_status"
+    ],
+    "evidence_locator": [
+      "source_sha256",
+      "archive_relative_path",
+      "line_or_format_native_span"
+    ],
+    "addition_policy": "new_inventory_then_explicit_component_delta_reindex_or_rebuild_admission",
+    "revision_policy": "new_revision_new_digest_preserve_old_receipts_never_substitute_current_bytes_for_old_digest",
+    "coverage_policy": "each_component_reports_selected_indexed_pending_unsupported_and_failed_against_exact_snapshot",
+    "resource_policy": "bounded_batches_may_defer_work_but_never_reduce_archive_membership"
+  },
+  "consumers": [
+    {
+      "id": "RASE_ORCHESTRATION",
+      "source_role": "Bind one shared source snapshot and the five distinct result paths per run."
+    },
+    {
+      "id": "REGULAR_EXPRESSION_REGISTRY",
+      "source_role": "Source-backed vocabulary and lexical calibration; preserve versioned registry identity; no requirement that every source has a hit."
+    },
+    {
+      "id": "REGULAR_EXCHANGE",
+      "source_role": "Lexical exchange occurrences and their exact source spans; occurrence is not truth."
+    },
+    {
+      "id": "AST_STRUCTURAL_PARSING",
+      "source_role": "Source-local structural parsing independent of registry membership."
+    },
+    {
+      "id": "SEMANTIC_SEARCH_EMBEDDINGS",
+      "source_role": "Revision-bound source embeddings; similarity is not evidence-class promotion."
+    },
+    {
+      "id": "SPARK_CANDIDATE_LAYER",
+      "source_role": "Bounded candidate processing over the same selected source snapshot; no new source authority."
+    },
+    {
+      "id": "LINKML",
+      "source_role": "Validate source-linked records and lineage against schemas; schemas are not derived authority from prose."
+    },
+    {
+      "id": "DELTA",
+      "source_role": "Version source-derived records and provenance; preserve source-to-derivative ancestry."
+    },
+    {
+      "id": "LLAMAINDEX",
+      "source_role": "Retrieve and assemble citations from exact admitted source revisions."
+    },
+    {
+      "id": "OLLAMA",
+      "source_role": "Bounded local inference or embeddings over admitted source context; model output remains derivative."
+    },
+    {
+      "id": "MLX",
+      "source_role": "Bounded source-linked processing under the admitted model/runtime and resource budget."
+    },
+    {
+      "id": "LANCEDB",
+      "source_role": "Store and query revision-bound source-derived vectors and metadata."
+    },
+    {
+      "id": "APACHE_SPARK",
+      "source_role": "Execute admitted bounded processing for source-derived datasets and candidates."
+    },
+    {
+      "id": "NEO4J",
+      "source_role": "Store source-positioned witness, concept and relation records; do not turn inferred links into source facts."
+    },
+    {
+      "id": "M01_CORPUS_WITNESS",
+      "source_role": "Inventory the whole growing archive and bind work, edition, language and witness custody."
+    },
+    {
+      "id": "M02_CONCEPT_SENSE",
+      "source_role": "Record source-local senses, lexical forms and non-equivalent mappings."
+    },
+    {
+      "id": "M03_ARGUMENT_DISCOURSE",
+      "source_role": "Record positioned arguments and typed relation candidates without inventing explicit logic."
+    },
+    {
+      "id": "M04_CONTEXT_PLANNER",
+      "source_role": "Select sufficient source context and preserve boundary diagnostics and non-evidentiary summaries."
+    },
+    {
+      "id": "M05_EPISTEMIC_EVALUATION",
+      "source_role": "Evaluate source fidelity, citations, counterevidence and abstention with frozen disjoint probes."
+    },
+    {
+      "id": "M06_HOST_RESOURCE_GOVERNOR",
+      "source_role": "Govern processing of this archive as workload; host capacity, thermal and memory facts require host measurements, not corpus assertions."
+    },
+    {
+      "id": "M07_DERIVATIVE_LIFECYCLE",
+      "source_role": "Track derivative ancestry, budgets and recursion boundaries; never delete or reduce the source archive under derivative retention policy."
+    }
+  ],
+  "historical_compatibility": {
+    "preserved_registry": "knowledge/regex/library/AGNG_COMPREHENSIVE_EDGAR_REGEX_REGISTRY.v2.json",
+    "preserved_registry_sha256": "e333601177d87bb2755c4c61dd6f4582430abd6730b6bb4cbc3763cc9cde7027",
+    "preserved_derivation_canon": "knowledge/regex/canon/EDGAR_REGISTRY_DERIVATION_CANON.v1.json",
+    "preserved_derivation_canon_sha256": "b215537ba6f915d83884236487b85d28a6ccf4a5e0b73f8e6b99f40e09fd5c5b",
+    "interpretation": "291 is the frozen registry foundation cardinality, not the size or exclusive purpose of the current archive. Other historical counts are likewise snapshot-specific.",
+    "supersedes_only": [
+      "operative REGEX SOURCE root spelling",
+      "EDC-04 wording restricting source content to 291 files",
+      "any inference that the archive is solely for REGEX"
+    ],
+    "preserves": [
+      "EDC-01",
+      "EDC-02",
+      "EDC-03",
+      "EDC-04 exact-source citation obligation",
+      "historical snapshot bytes and hashes",
+      "existing registry and calibration pins"
+    ],
+    "alias_resolution": "Translate a historical root only with archive identity and source-digest verification; never rebind an old receipt to a changed current revision."
+  },
+  "non_authorizations": [
+    "no_source_deletion",
+    "no_source_rewrite",
+    "no_automatic_index_or_graph_rebuild",
+    "no_implicit_full_archive_upload_or_provider_spend",
+    "no_custody_or_writer_lease_grant",
+    "no_Path1_or_validator_control",
+    "no_signing_or_broadcast",
+    "no_deployment",
+    "no_GREEN_or_LIVE_claim"
+  ]
+}

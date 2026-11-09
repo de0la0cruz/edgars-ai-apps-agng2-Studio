@@ -1,0 +1,19 @@
+{
+  "schema": "cerg.perimeter.sbom.v1",
+  "name": "@agng/cerg-perimeter",
+  "version": "1.0.0",
+  "license": "UNLICENSED",
+  "thirdPartyPackages": [],
+  "runtime": {
+    "name": "Node.js",
+    "requiredMajor": 24,
+    "usesBuiltinsOnly": true
+  },
+  "packageManager": {
+    "name": "pnpm",
+    "requiredMajor": 11
+  },
+  "vendoredProviderCode": false,
+  "providerSDKs": [],
+  "networkInstallPerformed": false
+}

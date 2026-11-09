@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "agng-aen-workspace-lock-v1",
+  "kind": "agng.aen.workspace-lock.v1",
+  "parentA1": {
+    "commit": "26787cc9719564393a564510c2a5482f0944669c",
+    "pnpmLockSha256": "c28129f1c2ae5b21350ac0fdcc954e6983e336ffe6005739d1288c88fc745faf",
+    "pnpmLockBytes": 493877,
+    "authority": "IMMUTABLE_A1_RELEASE_INPUT"
+  },
+  "currentA2": {
+    "path": "pnpm-lock.yaml",
+    "sha256": "906c2e9cfd0fb05205c56365093d5b03ce3f51f76e7adb2664387970f6b90953",
+    "bytes": 492346,
+    "packageManager": "pnpm@11.13.0",
+    "nodeVersion": "24.18.0",
+    "authority": "A2_SOURCE_CHECKPOINT_INPUT"
+  },
+  "identitiesDistinct": true,
+  "activationAuthority": "NONE"
+}

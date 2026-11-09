@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/sector12-5/chain-finality-receipt.schema.json",
+  "title": "Light-client and application-state-proved AEN finality receipt",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "protocol", "finalityId", "attemptId", "releaseSha256", "txHash", "chainId", "observedAtUtc", "commit", "stateReadback", "lightClient", "nextHeader", "closure", "authorityAssertions"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR12_5_CHAIN_FINALITY_RECEIPT"},
+    "protocol": {"const": "AGNG-SECTOR12.5-AIR-AEN-PUBLICATION-RING/1.0.0"},
+    "finalityId": {"type": "string", "pattern": "^s125final_[0-9a-f]{32}$"},
+    "attemptId": {"type": "string", "pattern": "^s125attempt_[0-9a-f]{32}$"},
+    "releaseSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "txHash": {"type": "string", "pattern": "^[0-9A-F]{64}$"},
+    "chainId": {"type": "string", "minLength": 1},
+    "observedAtUtc": {"type": "string", "format": "date-time"},
+    "commit": {"type": "object"},
+    "stateReadback": {"type": "object"},
+    "lightClient": {"type": "object"},
+    "nextHeader": {"type": "object"},
+    "closure": {"type": "object"},
+    "authorityAssertions": {"const": {"blockCommitted": true, "applicationStateProved": true, "airApprovalGranted": false, "standingWriteAuthorityCreated": false}}
+  }
+}

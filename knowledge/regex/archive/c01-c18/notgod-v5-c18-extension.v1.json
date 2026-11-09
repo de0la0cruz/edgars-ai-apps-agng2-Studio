@@ -1,0 +1,44 @@
+{
+  "schema_version": "agng-source-boundary-extension-v1",
+  "extension_id": "agng-notgod-v5-c18-source-boundary-extension-v1",
+  "version": "1.0.0",
+  "title": "Owner-authorized NotGod Volume 5 audited source-boundary extension",
+  "authorization": {
+    "basis": "owner_direct_instruction",
+    "authorized_on": "2026-07-16",
+    "instruction": "Preserve C01-C17 and include NotGod v5.docx as a related audited source; no existing identity is replaced."
+  },
+  "base_contract": {
+    "contract_id": "audited-corpus17-v1",
+    "source_count": 17,
+    "critical_correction_id": "agng-corpus17-critical-terminology-v1",
+    "critical_correction_version": "1.0.0",
+    "critical_correction_sha256": "329a03ef0570656963ed15dadb2af3eaa49eea1b2c1127d1ccbd1dd7d0cef519",
+    "preserve_immutable": true
+  },
+  "extended_contract": {
+    "contract_id": "audited-corpus18-v1",
+    "source_count": 18,
+    "composition": "append_C18_without_renumbering_or_replacing_C01_C17"
+  },
+  "analysis_contract": {
+    "parser": "agng-document-processing",
+    "extraction": "mammoth_extract_raw_text_nfc_nonempty_logical_blocks",
+    "block_count": 1014,
+    "extracted_characters": 459081,
+    "analysis_characters": 460094,
+    "warnings": 0
+  },
+  "sources": [
+    {
+      "corpus_id": "C18",
+      "phase": "seed",
+      "filename": "NotGod v5.docx",
+      "source_format": "docx",
+      "word_count": 80211,
+      "unicode_logical_line_count": 1014,
+      "source_sha256": "9c012801d5717227c639c310f822bb494a946be68a05d779813a3dfa414c0618",
+      "analysis_sha256": "7aee688de3f15fe4dbb9a29df41c31576c19a952f4199a411f61652ff12db4a9"
+    }
+  ]
+}

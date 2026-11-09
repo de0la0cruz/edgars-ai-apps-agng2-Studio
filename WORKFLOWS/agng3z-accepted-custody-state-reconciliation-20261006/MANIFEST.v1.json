@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "1.0.0",
+  "createdAtUtc": "2026-10-06T16:16:04Z",
+  "taskId": "task_30da19b970524157a9687468e3d194cd",
+  "workflowId": "wf_91d5aa397a78415f9961708388f5e927",
+  "ownerRequestId": "req_b4e390c2a7494f3bb1093a6fc0aafa64",
+  "signedWorkPackageDigest": "a12182ac0891658faf91e373408612a4392695af96e139a93655c7c09bb6488a",
+  "decision": "OFFLINE_IMPLEMENTATION_CANDIDATE_WITH_KNOWN_APPLICATION_SCOPE_MISS",
+  "liveApplied": false,
+  "applicationReady": false,
+  "passClaimed": false,
+  "admitted": false,
+  "integrated": false,
+  "green": false,
+  "live": false,
+  "productGreen": false,
+  "productLive": false,
+  "generationComplete": false,
+  "path1Hold": true,
+  "missList": [
+    "SIGNED_G0_APPLY_READ_SCOPE_CONFLICTS_WITH_ORIGINAL_M06_WRITE_CUSTODY"
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 4779,
+      "sha256": "8c8252aff0e6a92fc795ef643a28d7330b7c77945e59a9997e9154e68ce8d244"
+    },
+    {
+      "path": "adapter.test.mjs",
+      "bytes": 3141,
+      "sha256": "df6378b4325dfb891729da2a45c6cc237a2b82667776f0b88b78331ccc24fc29"
+    },
+    {
+      "path": "apply-scopes.json",
+      "bytes": 11769,
+      "sha256": "119dde7b67f8a0af38a205277871d9b675627bdc322c1cf7c50e4d1085f4c9cb"
+    },
+    {
+      "path": "authenticated-live-adapter",
+      "bytes": 69,
+      "sha256": "011f284e8232ef6d89707b06b537e3e46468addd770aed504aa433b2a5f53783"
+    },
+    {
+      "path": "baseline.json",
+      "bytes": 69514,
+      "sha256": "6517e4c3a3aa3ca0c960853866c61412f2c1cacc0e7060b01586dc241f5abb59"
+    },
+    {
+      "path": "common.mjs",
+      "bytes": 657,
+      "sha256": "4fe4c4b6beb3e795619252d434aaf524c073d3e632fbd5b16583b1d07152f8b9"
+    },
+    {
+      "path": "evidence/offline-tests.run1.txt",
+      "bytes": 7349,
+      "sha256": "7abab59c02280a14d62ac7e5d1c144a9197a5054570da6fb92a1168423b6195c"
+    },
+    {
+      "path": "evidence/offline-tests.run2.txt",
+      "bytes": 7344,
+      "sha256": "7ad72783f4c773f123c92dee165b39cc4e241ff0d7417c0bd161b85f9f00f590"
+    },
+    {
+      "path": "evidence/offline-tests.run3.txt",
+      "bytes": 7350,
+      "sha256": "3bdc99a6b24a537c84a7853e69edf14f3fb9e1fe048b6b05df263bf851471100"
+    },
+    {
+      "path": "fixture.mjs",
+      "bytes": 10105,
+      "sha256": "72e2c19cb35b7ce72b180fa0b55593b8067ecc98ead9ec02c99fc45f5faff88b"
+    },
+    {
+      "path": "live-entry.mjs",
+      "bytes": 3202,
+      "sha256": "e71034f021c5ea1c9a4482da243b5830842a18d60bc0da16d7b8a7f16d5163a1"
+    },
+    {
+      "path": "live-gates.mjs",
+      "bytes": 11782,
+      "sha256": "c3ae85ac69facc94c5d01591e71aa2185c2ea70e6a0cc4351b4b61a8a0be3309"
+    },
+    {
+      "path": "offline-fixture-test-runner",
+      "bytes": 45,
+      "sha256": "f23a08b9b80d77970806be49b171a7202befac3cf83a968d91681c4fe2ed715e"
+    },
+    {
+      "path": "offline-fixture-test-runner.mjs",
+      "bytes": 3379,
+      "sha256": "e054d0d88981de182f8ec56b99b80f055c665801cc983500577a7bba2f3afe14"
+    },
+    {
+      "path": "package.json",
+      "bytes": 136,
+      "sha256": "033dea65190d8f6307807774f2aec63c56e7492ebb3414004ecc7c90441b0cf4"
+    },
+    {
+      "path": "policy.mjs",
+      "bytes": 1545,
+      "sha256": "6e82114420f8ffe97d2da5c81e1d78217f4222ec76637bb9620987eb80f9d3df"
+    },
+    {
+      "path": "predecessors.json",
+      "bytes": 5368,
+      "sha256": "bb657b8d391ae05e2934ba4b66694d32398a083e596d258a7496b9780a25b5d6"
+    },
+    {
+      "path": "process-identity.mjs",
+      "bytes": 3541,
+      "sha256": "4e45c287280d66a32bf6ee7d9d7b6be0925215ddd10e39f3e58bea89029effe3"
+    },
+    {
+      "path": "reconcile.mjs",
+      "bytes": 19304,
+      "sha256": "2cfc830ba5a553334f936f41bd917465754da6ee6066f021fc34f957bf43e31d"
+    },
+    {
+      "path": "reconcile.test.mjs",
+      "bytes": 16016,
+      "sha256": "0ac886129fe8d13360142c4f2e07650bde9336a9760ddc427cd4463da548b1ac"
+    },
+    {
+      "path": "suite.mjs",
+      "bytes": 60,
+      "sha256": "0c1f9cd0a4f14372b0c4b906674128d799e19131a701c25f61645d4272b1ed5f"
+    }
+  ],
+  "tests": {
+    "runs": 3,
+    "testsPerRun": 94,
+    "failed": 0,
+    "skipped": 0,
+    "offlineOnly": true,
+    "predecessorPinsUnchanged": 36
+  },
+  "runtimeStop": "STOP_THIS_AUDIT_BOUND_RUNTIME_SELECTION_NOT_DEFINED"
+}

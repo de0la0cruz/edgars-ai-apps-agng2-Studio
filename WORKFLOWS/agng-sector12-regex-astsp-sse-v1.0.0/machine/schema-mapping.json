@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR12_EXISTING_APPLICATION_SCHEMA_MAPPING",
+  "status": "DISCOVERY_REQUIRED_DO_NOT_APPLY_BLINDLY",
+  "referenceEntities": [
+    { "name": "regular_exchange_projection_versions", "identity": ["projection_sha256"], "mapsTo": "existing ontology version/component boundary" },
+    { "name": "regular_exchange_entries", "identity": ["projection_sha256", "exchange_id"], "mapsTo": "existing concepts/surfaces with foreign stable source locators" },
+    { "name": "astsp_document_revisions", "identity": ["source_revision_id", "parser_profile_id"], "mapsTo": "existing normalized document revisions" },
+    { "name": "astsp_nodes", "identity": ["node_id"], "mapsTo": "new additive structural table or generic metadata" },
+    { "name": "semantic_chunks", "identity": ["chunk_id"], "mapsTo": "existing chunk/retrieval records" },
+    { "name": "semantic_embeddings", "identity": ["chunk_id", "embedding_profile_id"], "mapsTo": "existing vector reference or local BLOB/index" },
+    { "name": "hybrid_query_receipts", "identity": ["query_id"], "mapsTo": "existing retrieval run provenance" },
+    { "name": "spark_candidates", "identity": ["candidate_id"], "mapsTo": "existing synthesis candidate/approval boundary" }
+  ],
+  "rules": [
+    "reuse existing tenant and revision keys",
+    "use additive migrations only",
+    "preserve historical regex/semantic runs",
+    "do not re-upload or recreate provider vector stores solely for Sector 12",
+    "do not create a second application database if existing normalized tables preserve the invariants"
+  ]
+}

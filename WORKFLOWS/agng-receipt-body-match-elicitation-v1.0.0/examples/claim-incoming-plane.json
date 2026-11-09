@@ -1,0 +1,11 @@
+{
+  "tags": ["BODY_MATCH_REQUIRED", "LOOK_ONLY"],
+  "pins": {
+    "bodyClass": "INCOMING_MAIL",
+    "workflowPackageId": "agng-sector25-incoming",
+    "workflowManifestSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "bodyPath": "WORKFLOWS/agng-receipt-body-match-elicitation-v1.0.0/examples/fixture-body.json",
+    "successorClaim": { "kind": "STEP_ID", "id": "none" },
+    "writeClass": "NO_WF_WRITE"
+  }
+}

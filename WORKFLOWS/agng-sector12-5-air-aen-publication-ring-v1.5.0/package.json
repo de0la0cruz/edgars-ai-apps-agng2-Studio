@@ -1,0 +1,21 @@
+{
+  "name": "agng-sector12-5-air-aen-publication-ring",
+  "version": "1.5.0",
+  "description": "Persistent light-client store and fail-closed cold-gap preflight successor",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "bin": {
+    "agng-sector12-5": "./src/cli.mjs"
+  },
+  "scripts": {
+    "test:node": "node --test tests/*.test.mjs",
+    "test:go": "GOCACHE=${TMPDIR:-/tmp}/agng-sector12-5-v1.5-go-cache go test ./...",
+    "test": "npm run test:node && npm run test:go",
+    "verify": "node scripts/verify-package.mjs",
+    "check": "npm test && npm run verify",
+    "manifest:write": "node scripts/generate-manifest.mjs"
+  }
+}

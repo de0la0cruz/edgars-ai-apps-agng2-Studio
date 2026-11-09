@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "agng-aen-network-v0",
+  "domain": "AEN",
+  "profile": "local-one",
+  "environmentLabel": "DEVNET / NO EXTERNAL VALUE INTENDED",
+  "claim": "AGNG_SINGLE_OPERATOR_NON_BFT_DEVNET",
+  "displayLabel": "Single-operator development network — not decentralized",
+  "operatorFailureDomains": 1,
+  "validatorCount": 1,
+  "physicalHostCount": 1,
+  "bftClaim": false,
+  "decentralizedClaim": false,
+  "chainIds": {
+    "cosmosDevnet": "agng-aen-devnet-1",
+    "evmDevnet": 462001,
+    "cosmosCaip2": "cosmos:agng-aen-devnet-1",
+    "evmCaip2": "eip155:462001"
+  },
+  "addressIdentity": {
+    "accountBech32Prefix": "agng",
+    "validatorOperatorBech32Prefix": "agngvaloper",
+    "validatorConsensusBech32Prefix": "agngvalcons",
+    "bip44CoinType": 60,
+    "accountAlgorithm": "eth_secp256k1",
+    "cosmosEvmMapping": "SAME_20_BYTE_ACCOUNT_ID_DIFFERENT_ENCODINGS",
+    "mappingVersion": "AGNG_AEN_DEVNET_ADDRESS_MAPPING_V1",
+    "accountDerivationPath": "m/44'/60'/0'/0/0",
+    "validatorConsensusKeyPolicy": "RUNTIME_GENERATED_COMET_ED25519_OUTSIDE_REPOSITORY",
+    "collisionCheckState": "PENDING_A2_REAL_KEYS",
+    "collisionCheckEvidenceSha256": null
+  },
+  "endpoints": [
+    { "kind": "comet_rpc", "host": "127.0.0.1", "port": 27657, "public": false, "unsafe": false },
+    { "kind": "p2p", "host": "127.0.0.1", "port": 27656, "public": false, "unsafe": false },
+    { "kind": "rest", "host": "127.0.0.1", "port": 1417, "public": false, "unsafe": false },
+    { "kind": "grpc", "host": "127.0.0.1", "port": 9190, "public": false, "unsafe": false },
+    { "kind": "evm_http", "host": "127.0.0.1", "port": 8645, "public": false, "unsafe": false },
+    { "kind": "evm_ws", "host": "127.0.0.1", "port": 8646, "public": false, "unsafe": false },
+    { "kind": "metrics", "host": "127.0.0.1", "port": 27660, "public": false, "unsafe": false }
+  ],
+  "separation": {
+    "sharesChainIdWithUol": false,
+    "sharesChainIdWithOcl": false,
+    "sharesKeysWithUol": false,
+    "sharesKeysWithOcl": false,
+    "sharesStateWithUol": false,
+    "sharesStateWithOcl": false,
+    "uolBridge": false,
+    "oclBridge": false,
+    "phase6bBridge": false,
+    "sacredInputReachable": false,
+    "drilReachable": false,
+    "externalValueIntended": false,
+    "ibcEnabled": false,
+    "externalBridgeEnabled": false,
+    "publicRpcEnabled": false
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "template_only": true,
+  "source_id": null,
+  "title": null,
+  "author_or_responsible_body": null,
+  "source_type": null,
+  "date_or_version": null,
+  "location": null,
+  "access_date": null,
+  "provenance_class": null,
+  "classification": null,
+  "scope_of_relevance": null,
+  "exact_passages_used": [],
+  "citation_or_locator": null,
+  "verification_status": "NOT_REVIEWED",
+  "admission_status": "PROPOSED",
+  "notes_on_ambiguity_conflict_or_incompleteness": [],
+  "frozen_source_sha256": null,
+  "frozen_source_bytes": null,
+  "edition": null,
+  "translation": null,
+  "rights_and_access_limits": null,
+  "admitted_by": null,
+  "admission_evidence": null,
+  "admitted_scope": null,
+  "disallowed_uses": [],
+  "supersedes": null,
+  "allowed_admission_states": [
+    "PROPOSED",
+    "REVIEWED",
+    "ADMITTED",
+    "REJECTED",
+    "UNRESOLVED"
+  ],
+  "validation_rules": [
+    "PROPOSED and REVIEWED sources do not support final research claims.",
+    "ADMITTED requires recorded authorized admission evidence and a bounded scope.",
+    "External-reference admission is distinct from runtime and graph admission.",
+    "Generated text never becomes primary evidence by reclassification.",
+    "Exact quotation does not prove a source-explicit argumentative relation."
+  ]
+}

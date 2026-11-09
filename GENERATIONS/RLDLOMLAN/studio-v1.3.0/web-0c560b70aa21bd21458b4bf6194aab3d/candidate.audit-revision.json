@@ -1,0 +1,176 @@
+{
+  "allowed_span_ids": [
+    "S70c6adcca04d0a5c6af83baf",
+    "S15be56579ebf5d22e432d429",
+    "Sbfaa58c96a8221dfeb0892ad",
+    "S7d1b28db6af7edb16d613544",
+    "S24eea0c25201c03f64787e79",
+    "S2bd096943d2feb68d5131f54",
+    "S9c5ca15c42f744e62fe30426",
+    "S1a21639bb18889ef6b3f09bf"
+  ],
+  "candidate": {
+    "alternative": {
+      "evidence": [
+        {
+          "quote": "t_schemas_read_only_pilot_evidence_index_schema_json_ref_netlifyevidence\",\"label\":\"netlifyEvidence\",\"file_type\":\"concept\",\"source_file\":\".agng/fork-a-step5-deployment-v1-payload-exact/schemas/READ_ONLY_PILOT_EVIDENCE_INDEX.schema.json\",\"sou",
+          "quote_id": "D1Q028",
+          "span_id": "S24eea0c25201c03f64787e79"
+        },
+        {
+          "quote": "rce_location\":\"L11\",\"_origin\":\"ast\"},{\"id\":\"agng_fork_a_step5_deployment_v1_payload_exact_schemas_read_only_pilot_evidence_index_schema_json_ref_readonlypilotevidence\",\"label\":\"readOnlyPilotEvidence\",\"file_type\":\"concept\",\"source_file\":\".ag",
+          "quote_id": "D1Q029",
+          "span_id": "S24eea0c25201c03f64787e79"
+        },
+        {
+          "quote": "_ref_publicbundlesecretscan\",\"label\":\"publicBundleSecretScan\",\"file_type\":\"concept\",\"source_file\":\".agng/fork-a-step5-deployment-v1-payload-exact/schemas/READ_ONLY_PILOT_EVIDENCE_INDEX.schema.json\",\"source_location\":\"L11\",\"_origin\":\"ast\"},{",
+          "quote_id": "D1Q031",
+          "span_id": "S24eea0c25201c03f64787e79"
+        },
+        {
+          "quote": "\"id\":\"agng_fork_a_step5_deployment_v1_payload_exact_schemas_read_only_pilot_evidence_index_schema_json_ref_independentaudit\",\"label\":\"independentAudit\",\"file_type\":\"concept\",\"source_file\":\".agng/fork-",
+          "quote_id": "D1Q032",
+          "span_id": "S24eea0c25201c03f64787e79"
+        }
+      ],
+      "kind": "INFERENCE",
+      "span_ids": [
+        "S24eea0c25201c03f64787e79"
+      ],
+      "text": "Labels such as publicBundleSecretScan, independentAudit and netlifyEvidence could be read as signs that a deployment pilot required these kinds of evidence. In the excerpt, however, they appear only as labels of nodes whose ids end in json_ref_<name>, with file_type \"concept\" and a source_file pointing to the READ_ONLY_PILOT_EVIDENCE_INDEX schema. They do not show that any scan, audit or Netlify deployment was actually carried out or passed."
+    },
+    "claims": [
+      {
+        "evidence": [
+          {
+            "quote": "CERG-R(ASe)LDLOMLAN — AGNG2 OWNER QUESTIONNAIRE\n\n1. Run name\n\nAGNG2\n\n⸻\n\n2. Primary question\n\nWhat are the unknown unknowns of the relationships among the para-real, the mixed, and the real, including all of their interconnections?",
+            "quote_id": "D1Q001",
+            "span_id": "S70c6adcca04d0a5c6af83baf"
+          },
+          {
+            "quote": "More precisely: as the corpus presently stands, what remains unknown not merely as an acknowledged gap, but as an as-yet-unformulated problem, relation, contradiction, bridge, overlap, displacement, or possibility among the para-real, the",
+            "quote_id": "D1Q002",
+            "span_id": "S70c6adcca04d0a5c6af83baf"
+          },
+          {
+            "quote": "mixed, and the real?",
+            "quote_id": "D1Q003",
+            "span_id": "S70c6adcca04d0a5c6af83baf"
+          },
+          {
+            "quote": "The final deliverable is Generations, produced as a structured series of:\n\n* aphorisms\n* aporias\n* metas\n* claims\n* protected voids\n* generated voids\n* short essays\n\nThis is not to be written as a monograph.",
+            "quote_id": "D1Q007",
+            "span_id": "S70c6adcca04d0a5c6af83baf"
+          }
+        ],
+        "kind": "PARAPHRASE",
+        "span_ids": [
+          "S70c6adcca04d0a5c6af83baf"
+        ],
+        "text": "Record 81433 (/payload/content/0/text) is an AGNG2 owner questionnaire. Its primary question asks about the unknown unknowns in the relationships among the para-real, the mixed and the real. It names the final deliverable as Generations, a structured series of aphorisms, aporias, metas, claims, voids and short essays, and says it is not to be written as a monograph."
+      },
+      {
+        "evidence": [
+          {
+            "quote": "exact/schemas/READ_ONLY_PILOT_EVIDENCE_INDEX.schema.json\",\"source_location\":\"L10\",\"_origin\":\"ast\"},{\"id\":\"agng_fork_a_step5_deployment_v1_payload_exact_schemas_read_only_pilot_evidence_index_schema_properties_commitoid\",\"label\":\"commitOid\",",
+            "quote_id": "D1Q009",
+            "span_id": "S15be56579ebf5d22e432d429"
+          },
+          {
+            "quote": "t_schemas_read_only_pilot_evidence_index_schema_json_ref_netlifyevidence\",\"label\":\"netlifyEvidence\",\"file_type\":\"concept\",\"source_file\":\".agng/fork-a-step5-deployment-v1-payload-exact/schemas/READ_ONLY_PILOT_EVIDENCE_INDEX.schema.json\",\"sou",
+            "quote_id": "D1Q028",
+            "span_id": "S24eea0c25201c03f64787e79"
+          },
+          {
+            "quote": "_ref_publicbundlesecretscan\",\"label\":\"publicBundleSecretScan\",\"file_type\":\"concept\",\"source_file\":\".agng/fork-a-step5-deployment-v1-payload-exact/schemas/READ_ONLY_PILOT_EVIDENCE_INDEX.schema.json\",\"source_location\":\"L11\",\"_origin\":\"ast\"},{",
+            "quote_id": "D1Q031",
+            "span_id": "S24eea0c25201c03f64787e79"
+          },
+          {
+            "quote": "\"id\":\"agng_fork_a_step5_deployment_v1_payload_exact_schemas_read_only_pilot_evidence_index_schema_json_ref_independentaudit\",\"label\":\"independentAudit\",\"file_type\":\"concept\",\"source_file\":\".agng/fork-",
+            "quote_id": "D1Q032",
+            "span_id": "S24eea0c25201c03f64787e79"
+          }
+        ],
+        "kind": "PARAPHRASE",
+        "span_ids": [
+          "S15be56579ebf5d22e432d429",
+          "S24eea0c25201c03f64787e79"
+        ],
+        "text": "Record 96887 (/payload/item/stdout) lists nodes with _origin \"ast\" taken from .agng/fork-a-step5-deployment-v1-payload-exact/schemas/READ_ONLY_PILOT_EVIDENCE_INDEX.schema.json. The node labels include commitOid, netlifyEvidence, publicBundleSecretScan and independentAudit."
+      }
+    ],
+    "counterpressure": {
+      "evidence": [
+        {
+          "quote": "The final deliverable is Generations, produced as a structured series of:\n\n* aphorisms\n* aporias\n* metas\n* claims\n* protected voids\n* generated voids\n* short essays\n\nThis is not to be written as a monograph.",
+          "quote_id": "D1Q007",
+          "span_id": "S70c6adcca04d0a5c6af83baf"
+        },
+        {
+          "quote": "Nevertheless, the completed body should collectively attain the conceptual density, evidentiary sufficiency, internal architecture, and breadth of a monograph. It should contain enough arti",
+          "quote_id": "D1Q008",
+          "span_id": "S70c6adcca04d0a5c6af83baf"
+        }
+      ],
+      "kind": "INFERENCE",
+      "span_ids": [
+        "S70c6adcca04d0a5c6af83baf"
+      ],
+      "text": "The questionnaire qualifies its own instruction. It rejects the monograph form but says the completed body should still reach a monograph's conceptual density, evidentiary sufficiency, internal architecture and breadth. The passage also breaks off mid-word (\"enough arti\"), so any further requirements are missing from the selection."
+    },
+    "limitations": [
+      "The queried staking and website terms (apprestakingliquid, apivalidatorsearn, vaultenterprise, transactrpc, watchwallet, codeless, turnkey, overheads, intermediaries and the others) do not appear in any selected passage, so nothing can be said here about website text, navigation labels or session commentary on them.",
+      "The selected passages contain no session commentary that interprets the questionnaire or the schema node listing. Who issued the command that produced the record 96887 stdout, and why, is not shown.",
+      "Both passages are truncated: the questionnaire stops mid-sentence, and the AST listing begins and ends mid-node. Later deliverable requirements and the remaining schema properties are unknown.",
+      "The excerpts do not show whether the READ_ONLY_PILOT_EVIDENCE_INDEX schema connects to the AGNG2 questionnaire's para-real/mixed/real inquiry.",
+      "The scan for counter-context was lexical over the extracted text only, not exhaustive. Other records in the roughly 10.7-million-line file may contain the queried terms."
+    ],
+    "summary": {
+      "evidence": [
+        {
+          "quote": "CERG-R(ASe)LDLOMLAN — AGNG2 OWNER QUESTIONNAIRE\n\n1. Run name\n\nAGNG2\n\n⸻\n\n2. Primary question\n\nWhat are the unknown unknowns of the relationships among the para-real, the mixed, and the real, including all of their interconnections?",
+          "quote_id": "D1Q001",
+          "span_id": "S70c6adcca04d0a5c6af83baf"
+        },
+        {
+          "quote": "The final deliverable is Generations, produced as a structured series of:\n\n* aphorisms\n* aporias\n* metas\n* claims\n* protected voids\n* generated voids\n* short essays\n\nThis is not to be written as a monograph.",
+          "quote_id": "D1Q007",
+          "span_id": "S70c6adcca04d0a5c6af83baf"
+        },
+        {
+          "quote": "exact/schemas/READ_ONLY_PILOT_EVIDENCE_INDEX.schema.json\",\"source_location\":\"L10\",\"_origin\":\"ast\"},{\"id\":\"agng_fork_a_step5_deployment_v1_payload_exact_schemas_read_only_pilot_evidence_index_schema_properties_commitoid\",\"label\":\"commitOid\",",
+          "quote_id": "D1Q009",
+          "span_id": "S15be56579ebf5d22e432d429"
+        },
+        {
+          "quote": "rce_location\":\"L11\",\"_origin\":\"ast\"},{\"id\":\"agng_fork_a_step5_deployment_v1_payload_exact_schemas_read_only_pilot_evidence_index_schema_json_ref_readonlypilotevidence\",\"label\":\"readOnlyPilotEvidence\",\"file_type\":\"concept\",\"source_file\":\".ag",
+          "quote_id": "D1Q029",
+          "span_id": "S24eea0c25201c03f64787e79"
+        }
+      ],
+      "kind": "INFERENCE",
+      "span_ids": [
+        "S70c6adcca04d0a5c6af83baf",
+        "S15be56579ebf5d22e432d429",
+        "S24eea0c25201c03f64787e79"
+      ],
+      "text": "None of the staking or website terms in the question (for example apprestakingliquid, vaultbuilder or intermediaries) appear in the selected passages. Both passages come from one session file (D1). Record 81433 holds an AGNG2 owner questionnaire. Record 96887 holds command stdout that lists AST-derived nodes from a schema file. The question's premise about website navigation text is therefore not borne out by these excerpts."
+    }
+  },
+  "canonical_derivation": false,
+  "provider": "anthropic_claude_cli",
+  "raw_generation": {
+    "bytes": 11392,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.0/web-0c560b70aa21bd21458b4bf6194aab3d/audit_revision.0.raw.json",
+    "sha256": "463b6db90483d229b73f55bffc259c9db78ddabc55a0f2a9edf7687651b15f2d"
+  },
+  "run_id": "web-0c560b70aa21bd21458b4bf6194aab3d",
+  "schema": "cerg-studio-candidate-v1",
+  "selection": {
+    "bytes": 28421,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.0/web-0c560b70aa21bd21458b4bf6194aab3d/selection.json",
+    "sha256": "db5d4113b122907be677a75b308daf245c43ff7bfb3a222219a3cef94a5c86a6"
+  },
+  "status": "PROPOSED_NOT_CANONICAL_NOT_APPROVED"
+}

@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aen.local/schemas/c0-owner-mobile-open-spec-v1.1.json",
+  "title": "C0 Owner mobile open request specification",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "mode", "effectClass", "subjectSummary", "allowedRoutes", "suggestedRoute"],
+  "properties": {
+    "schemaVersion": { "const": "1.1" },
+    "documentClass": { "const": "C0_OWNER_MOBILE_OPEN_SPEC" },
+    "mode": { "enum": ["BINARY", "EDIT"] },
+    "effectClass": {
+      "enum": ["LOCAL_DANGEROUS", "LOCAL_PUBLISH_PREP", "OWNER_TEXT_EDIT", "OTHER", "A1_UI_PEN_REQUEST", "AEN_EXTERNAL_REQUEST", "AEN_SIGN_REQUEST", "AEN_BROADCAST_REQUEST", "NETLIFY_PREVIEW_REQUEST", "NETLIFY_PROD_REQUEST", "SUPABASE_MUTATION_REQUEST"]
+    },
+    "subjectSummary": { "type": "string", "minLength": 1, "maxLength": 240 },
+    "allowedRoutes": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/route" } },
+    "suggestedRoute": { "$ref": "#/$defs/route" },
+    "subjectSha256": { "$ref": "#/$defs/sha256" },
+    "targetScopeSha256": { "$ref": "#/$defs/sha256" },
+    "targetScope": { "$ref": "#/$defs/targetScope" },
+    "exactTarget": { "type": "string", "minLength": 1, "maxLength": 256 },
+    "aenRequestId": { "type": "string", "pattern": "^req_[0-9a-f]{32}$" },
+    "priority": { "enum": [0, 1] },
+    "pushSafe": { "type": "boolean" },
+    "prepop": { "type": "string", "maxLength": 4096 },
+    "a1": { "$ref": "#/$defs/a1" }
+  },
+  "$defs": {
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "route": { "enum": ["", "ROUTE:C0", "ROUTE:A0", "ROUTE:G0", "ROUTE:A1", "ROUTE:TRIAD", "ROUTE:A0,G0", "ROUTE:A0,A1"] },
+    "targetScope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["surface", "operation", "environment", "exactTarget", "artifactSha256", "idempotencyKey", "resourceRevision"],
+      "properties": {
+        "surface": { "enum": ["AEN_COSMOS", "NETLIFY", "SUPABASE"] },
+        "operation": { "enum": ["EXTERNAL_ACTION", "SIGN", "BROADCAST", "PREVIEW", "PROD_DEPLOY", "CONTROL_EFFECT"] },
+        "environment": { "enum": ["LOCAL", "PREVIEW", "STAGING", "PRODUCTION"] },
+        "exactTarget": { "type": "string", "minLength": 1, "maxLength": 256 },
+        "artifactSha256": { "$ref": "#/$defs/sha256" },
+        "idempotencyKey": { "type": "string", "pattern": "^idem_[0-9a-f]{32}$" },
+        "resourceRevision": { "type": "string", "pattern": "^[A-Za-z0-9._:-]{1,128}$" }
+      }
+    },
+    "a1": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["eligible", "terminalId", "accountableRoot", "dispatcher", "workOrderId", "leaseId", "fence", "allowedPaths", "allowedPathsSha256"],
+      "properties": {
+        "eligible": { "const": true },
+        "terminalId": { "const": "612102C2-CF69-4FF1-9047-79B3168E6129" },
+        "accountableRoot": { "const": "A0" },
+        "dispatcher": { "const": "G0" },
+        "workOrderId": { "type": "string", "minLength": 1 },
+        "leaseId": { "type": "string", "minLength": 1 },
+        "fence": { "type": "integer", "minimum": 1 },
+        "allowedPaths": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string", "pattern": "^apps/web/" } },
+        "allowedPathsSha256": { "$ref": "#/$defs/sha256" }
+      }
+    }
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "schema": "agng.s26.executable-closure.v1",
+  "package": "cerg_s26",
+  "version": "1.0.0.dev1",
+  "contractSha256": "86bd8f82dbec23a33cafde463cc90e8f886362e731b2c75509eec438b630ce57",
+  "import_roots": [
+    "WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0/src",
+    "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/src"
+  ],
+  "files": [
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/schemas/operator-case.v1.schema.json",
+      "sha256": "db85f97b18867695afed3d0be6f805afe77721294636c1cc11e746130f5cc7f2",
+      "bytes": 549
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/schemas/operator-checkpoint.v1.schema.json",
+      "sha256": "5c73ffda17674bf209009e65fd4056db0dfc7a00e6dfaa278a37e3b8e78c9596",
+      "bytes": 2266
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/schemas/operator-evidence.v1.schema.json",
+      "sha256": "41196687edd6ad37fa3faa4c19071dcb92c27ae3c7a48e213e5fc691074588b8",
+      "bytes": 1563
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/schemas/playable-run-plan.v1.schema.json",
+      "sha256": "015fd5307b0b47bddfe0fe6002fef03f5882e158363f5b7d0c1483cc8a89e54c",
+      "bytes": 9927
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/schemas/source-backed-projection-request.v1.schema.json",
+      "sha256": "bd76dc5d2f60e47f367fd65604c7895528435dad6dcef06474a5145f7f3af87e",
+      "bytes": 4691
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/schemas/store-write-plan.v1.schema.json",
+      "sha256": "6dbb31296dc5a45c327e9d7c981efb3735fe208159b562f7aa17419f269ef0ad",
+      "bytes": 1297
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/src/agng_grag_op/__init__.py",
+      "sha256": "bb5fb5c906aae302a5404e1a819d93ecef346970274de0f8ba267fb589a4710f",
+      "bytes": 232
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/src/agng_grag_op/abstraction.py",
+      "sha256": "be288857b1d15d00f78af814a2189e628a7e55c61ab2cd53554d5ced8cf0c361",
+      "bytes": 3266
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/src/agng_grag_op/admission.py",
+      "sha256": "8cbb8f19df549600133d8cd6619de1ce08e65dcaa6e81447cde7e7638ce7334f",
+      "bytes": 8474
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/src/agng_grag_op/b4.py",
+      "sha256": "c7057ec0fe651f61def43f619df456a30f03f32c5c41061774f5930e49ea359d",
+      "bytes": 15169
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/src/agng_grag_op/b4_execution.py",
+      "sha256": "b7b8a47d7ebd35e022b4dfbf913d600ec34daf3f4c8e2cdb045ef927f3a21e5a",
+      "bytes": 16161
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/src/agng_grag_op/b4_prompts.py",
+      "sha256": "285bdc47dc9f7f13c3f31efdb04f7910174a874a2e59f03d0a43fdaa42be01d3",
+      "bytes": 4827
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/src/agng_grag_op/catalysis.py",
+      "sha256": "84a8d3e98e9fe16114fe935dabfcb73e946b02b9f68e0bbe596ddd688d60f794",
+      "bytes": 2409
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/src/agng_grag_op/cli.py",
+      "sha256": "a6abe37c2de1b247c7df65c2a21e73197762dabac7adf97806a92690d3d877dc",
+      "bytes": 17279
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/src/agng_grag_op/contracts.py",
+      "sha256": "095cef502d00f2d6b6a8dae19370a846d59e88a5cd933851656137f4a8d0f87c",
+      "bytes": 4783
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/src/agng_grag_op/doctor.py",
+      "sha256": "57c0865462c1fb7b290264ff4ffc0013e3022f14d1c15862bbd262ed6985c4d5",
+      "bytes": 2115
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/src/agng_grag_op/export.py",
+      "sha256": "ebcee7e96eae19bca7cd1cc6287fffd9ba7bd81472804b4aefcb5c2fc4aeef58",
+      "bytes": 5376
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/src/agng_grag_op/gateway.py",
+      "sha256": "4df963f22fa46422c1e9102d9ba1a8de96c72e11b9f48c15ff33408f3d2c8160",
+      "bytes": 11699
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/src/agng_grag_op/graph_store.py",
+      "sha256": "bd5e247e61f785c79f5bf0375bbb2566458b149534a97de7404677181c078aff",
+      "bytes": 10530
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/src/agng_grag_op/inference.py",
+      "sha256": "8f300a8c66d29e5408695be5faa978ae65d3c139552617daadb7997999ab27cc",
+      "bytes": 18083
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/src/agng_grag_op/ledger.py",
+      "sha256": "2148bad66fb91046ee17be0f9965763e74eb2440a6287040b3bb50a5f764a618",
+      "bytes": 3794
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/src/agng_grag_op/models.py",
+      "sha256": "6524098583a1939b9f8fbb7f1964a8b2b64e739865fc6ef4c87178c112950639",
+      "bytes": 8577
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/src/agng_grag_op/operator_surface.py",
+      "sha256": "838125276fc76dd24b477fc60d9183282016c8e1f4d75acc26ebd2fcb3524071",
+      "bytes": 24129
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/src/agng_grag_op/orchestrator.py",
+      "sha256": "ffa03bf72df8ccedb02060368945081b6a8ecd957b80a992fda0fc50439832ae",
+      "bytes": 7017
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/src/agng_grag_op/product.py",
+      "sha256": "04aa50586858334694b871126d1e487da7ba0962f2fc80b5e24a6216d3cd1010",
+      "bytes": 11977
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/src/agng_grag_op/product_cli.py",
+      "sha256": "c9e9b0f98dbeb1e917fed676754a1f4bfec686f9ed080d117cc0d1f710f250e0",
+      "bytes": 4520
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/src/agng_grag_op/receipts.py",
+      "sha256": "98ff17557120a4f73cf4535e0516c51c40f0a7b7fa76d9392673a5f3e4245ca5",
+      "bytes": 2335
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/src/agng_grag_op/runtime.py",
+      "sha256": "2d3f0cf5ac4482ef7bcb70aa262f3ed40596d1b37f385e0f713bb1f8d5a45e4d",
+      "bytes": 1478
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/src/agng_grag_op/settings.py",
+      "sha256": "1e81c0ef6909945baabc789d7fe19a94a20bfbadabb4b6e9686df925c2cf3949",
+      "bytes": 1589
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/src/agng_grag_op/source_projection.py",
+      "sha256": "a1ec99f06414824bfc91518a655e759bd41d428680af8111041e452dcf0ce761",
+      "bytes": 19640
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/src/agng_grag_op/state.py",
+      "sha256": "8ccad5bd93d6e288f209787e2ebccb70c8e1ca65d23dcd8c45317c34e48b83f9",
+      "bytes": 5103
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/src/agng_grag_op/vector_cache.py",
+      "sha256": "be43b5c316b3ff6e306df23149b91ea74b9d7dfb397ac727341c0cb46d7385ad",
+      "bytes": 2614
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/src/agng_grag_op/write_boundary.py",
+      "sha256": "cfa65b7d8c367712c62186f90a1eeb6aa46576b6743fe61c980aab3d42f974a2",
+      "bytes": 16095
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0/OWNER_MANUAL.md",
+      "sha256": "623d8ce52d877e5c7099b9e284580326f092bf4c9d259319cef65958e97d14fa",
+      "bytes": 5041
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0/bootstrap.py",
+      "sha256": "f5c940886005dcf0904f7d9ef7ff0591b691b90e2cc5b7b0a6e77f8cf6cc072b",
+      "bytes": 1621
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0/src/cerg_s26/__init__.py",
+      "sha256": "9efc9c915b1568b61a9d59cb7b9e07473f42ff5f386ff04e3d3176b487f8d153",
+      "bytes": 96
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0/src/cerg_s26/backend.py",
+      "sha256": "c53cff8c8f4f5dd4bf5cb0a6dffcb83a40459bf52e72eb1f2ecf5268d94ee750",
+      "bytes": 1230
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0/src/cerg_s26/cli.py",
+      "sha256": "d52b0d9fa66f53af26d6ad971af47b33121ac87b57353cd2f8523a309f4b221a",
+      "bytes": 3064
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0/src/cerg_s26/continuation.py",
+      "sha256": "53ad0d1407cb8f9e065db4b401b29fef0308aaeb08949e8d1d878ff773c99031",
+      "bytes": 13847
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0/src/cerg_s26/evidence.py",
+      "sha256": "eb221225d59a86c62de4e338ce35596351e93c818c7d19d8eafa5f0e20021155",
+      "bytes": 4635
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0/src/cerg_s26/membrane/__init__.py",
+      "sha256": "6f9747adefd7de810055aeb7f9c1ee9d85ef493536aec5223b3ffc1c5484e656",
+      "bytes": 500
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0/src/cerg_s26/membrane/bounded_generation.py",
+      "sha256": "cda017bd6183bc10a103b6e35d93ee4c9a8457cd09f5312fee3e40b89a426d1d",
+      "bytes": 21052
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0/src/cerg_s26/membrane/catalog.py",
+      "sha256": "e6d99a3cda0a548e03ea5077184b252535392d59c5ef9f0939ad68ebe9699a7b",
+      "bytes": 1833
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0/src/cerg_s26/membrane/citation.py",
+      "sha256": "46f653242b5ba62f5cccfd31f2f4157be650ff81efb9bcec18df4752454be37b",
+      "bytes": 4599
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0/src/cerg_s26/membrane/context_planner.py",
+      "sha256": "e13b766d32f31c95981d9f460e9abf53b74235a8c80c3ff1eed264c1c7da7d29",
+      "bytes": 2296
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0/src/cerg_s26/membrane/contracts.py",
+      "sha256": "d1a35ee94509deacd188fddfaf5433f5683e2f32923020535963d8ffad79c011",
+      "bytes": 3709
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0/src/cerg_s26/membrane/external_reference.py",
+      "sha256": "e7c957b3fa4b482fe854b2234fe5916afdf79138a45cd30a855c99bd4270d52b",
+      "bytes": 4043
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0/src/cerg_s26/membrane/h2_contracts.py",
+      "sha256": "ae6374c9be0dc0848f5f4366ebc6552cb6eeae4c2d287aa5091c5a13c87aad46",
+      "bytes": 5833
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0/src/cerg_s26/membrane/philosophical_records.py",
+      "sha256": "c229af9c7dbb69b9c858d36f8c41ea3d263a6de3081a6598158d03b23e06a8c7",
+      "bytes": 13256
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0/src/cerg_s26/membrane/proxy.py",
+      "sha256": "b11b7af24da51da141da9a57a8d338586486f35d9bba53422bd2c17f71c6f833",
+      "bytes": 3696
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0/src/cerg_s26/membrane/rase_paths.py",
+      "sha256": "903d5f3851ec3e6dd983bed9691e4bb54d12380c17894b547f58e5782197f2b6",
+      "bytes": 9732
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0/src/cerg_s26/membrane/repeatability_pressure.py",
+      "sha256": "4d51a80450cb6001402c0bb622f8e8d5da6ba4934edc475f094e871d828d99c3",
+      "bytes": 16967
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0/src/cerg_s26/membrane/resource_admission.py",
+      "sha256": "1f7263e64cd3521402b3c56aa4f6a9f39490a4e924124ffdd6c63437a07cfd94",
+      "bytes": 7897
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0/src/cerg_s26/membrane/scratch.py",
+      "sha256": "df1c499715613f475cd9b8c00e82a781b2bd308bfb9fc4bfb4d00e7d6bf61ff4",
+      "bytes": 5529
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0/src/cerg_s26/membrane/segmentation.py",
+      "sha256": "b15227aae3d4c9e37ca71f00c25bb8a19ebd4833abd289c0de9af304b10e23f6",
+      "bytes": 6578
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0/src/cerg_s26/membrane/spark_lifecycle.py",
+      "sha256": "9aa9a92951f18030f827a880e2aabafdcfc72cf826c6402f7e8be9959dd554fe",
+      "bytes": 5211
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0/src/cerg_s26/membrane/staging.py",
+      "sha256": "72f77c13d3da09f911aa20bd8f3c3d1d9160dd0d44f24f8abc69d3f13eadea82",
+      "bytes": 3880
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0/src/cerg_s26/membrane/window_reader.py",
+      "sha256": "e90776138a85c70cfc949bcebc9548bb8f4928a58a898a2b63ce522be41633db",
+      "bytes": 4587
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0/tests/fixtures_h5.py",
+      "sha256": "08b13b69dabeb97af0f8e815544e6ec0053597374f6d3dd25e2f7ada980ab8b2",
+      "bytes": 7242
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0/tests/run_suite.py",
+      "sha256": "70ad084f76424e2c4937900047f96b17d4f9f1cd453a4bbfebbdf01df5edd398",
+      "bytes": 631
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0/tests/test_boundary.py",
+      "sha256": "ffec669f71d53c4d57568009b6f3016586931dfe7225cb2df96b7702f959c87e",
+      "bytes": 3645
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0/tests/test_continuation.py",
+      "sha256": "c5eb95f186195cdcfe98f2fd8789a5f557d1068d6cd2216aa315969fcde50813",
+      "bytes": 13057
+    }
+  ],
+  "realBackendSelected": false,
+  "green": false,
+  "live": false,
+  "path1Hold": true
+}

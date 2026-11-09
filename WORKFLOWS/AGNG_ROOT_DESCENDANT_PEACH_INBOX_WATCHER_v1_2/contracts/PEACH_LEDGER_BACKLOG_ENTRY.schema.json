@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:peach:ledger-backlog-entry:v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "endpointId", "sequence", "previousEntrySha256OrNull", "eventClass", "messageSha256", "subjectManifestSha256OrNull", "receiptSha256", "semanticEffectCount", "externalEffectCount", "anchorState", "chainAnchorIdempotencyKey", "secretMaterialIncluded", "recordedAtUtc"],
+  "properties": {
+    "schemaVersion": {"const": "1.0.0"}, "documentClass": {"const": "PEACH_LEDGER_BACKLOG_ENTRY"}, "endpointId": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]{1,31}$"}, "sequence": {"type": "integer", "minimum": 1}, "previousEntrySha256OrNull": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"}, "eventClass": {"type": "string", "pattern": "^[A-Z0-9_]+$"}, "messageSha256": {"$ref": "#/$defs/sha"}, "subjectManifestSha256OrNull": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"}, "receiptSha256": {"$ref": "#/$defs/sha"}, "semanticEffectCount": {"type": "integer", "minimum": 0}, "externalEffectCount": {"type": "integer", "minimum": 0}, "anchorState": {"enum": ["PENDING_CHAIN_ANCHOR", "ANCHOR_SUBMITTED_UNKNOWN_QUARANTINED", "ANCHORED_COMMITTED"]}, "chainAnchorIdempotencyKey": {"$ref": "#/$defs/sha"}, "secretMaterialIncluded": {"const": false}, "recordedAtUtc": {"type": "string", "format": "date-time"}
+  },
+  "$defs": {"sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

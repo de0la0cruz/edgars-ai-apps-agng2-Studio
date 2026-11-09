@@ -1,0 +1,24 @@
+{
+  "audit": {
+    "bytes": 9305,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/review-recovery-v1.0.0/recovery-309dc5e9f0a8c9d75cbfe71f645661e0/audit.json",
+    "sha256": "70a027f6dff73154786b094bbfde5a88308ef4a77802137ce20108f3fae04388"
+  },
+  "candidate": {
+    "bytes": 10658,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/review-recovery-v1.0.0/recovery-309dc5e9f0a8c9d75cbfe71f645661e0/candidate.final.json",
+    "sha256": "c5812553db5db5609a8a0c6669651351c67438a20f7e580defb27343e4678d34"
+  },
+  "canonical_admission": false,
+  "effective_uid": 501,
+  "publication_approved": false,
+  "recovery_id": "recovery-309dc5e9f0a8c9d75cbfe71f645661e0",
+  "registered_at": "2026-10-30T22:44:24.690608+00:00",
+  "schema": "cerg-recovery-local-registration-v1",
+  "scope": "LOCAL_NONCANONICAL_RECOVERY_ONLY",
+  "validation": {
+    "bytes": 1521,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/review-recovery-v1.0.0/recovery-309dc5e9f0a8c9d75cbfe71f645661e0/validation.json",
+    "sha256": "338b432b7d54ba566200597b7bfc6ecfbba80605215acd14cb3b1be23cdd91d0"
+  }
+}

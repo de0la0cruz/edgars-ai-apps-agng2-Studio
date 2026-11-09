@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "2.0",
+  "documentClass": "C0_OWNER_MOBILE_PUSH_RECEIPT",
+  "state": "PUSH_QUEUED",
+  "recordedAtUtc": "2026-08-14T13:00:01.000Z",
+  "httpStatus": 200,
+  "pushoverRequestId": "push-example-0001",
+  "quota": {
+    "limit": "10000",
+    "remaining": "9999",
+    "reset": "1786752000"
+  },
+  "provesDeviceDelivery": false,
+  "provesHumanReceipt": false,
+  "provesOwnerApproval": false,
+  "receiptSha256": "3030303030303030303030303030303030303030303030303030303030303030"
+}

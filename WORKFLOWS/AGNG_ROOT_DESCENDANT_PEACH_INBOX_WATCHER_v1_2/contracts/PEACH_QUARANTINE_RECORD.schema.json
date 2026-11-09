@@ -1,0 +1,5 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "urn:agng:peach:quarantine-record:v1", "type": "object", "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "endpointId", "messageSha256", "sourceFilename", "reason", "semanticEffectCount", "secretMaterialIncluded", "quarantinedAtUtc"],
+  "properties": {"schemaVersion": {"const": "1.0.0"}, "documentClass": {"const": "PEACH_QUARANTINE_RECORD"}, "endpointId": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]{1,31}$"}, "messageSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "sourceFilename": {"type": "string"}, "reason": {"type": "string"}, "semanticEffectCount": {"const": 0}, "secretMaterialIncluded": {"const": false}, "quarantinedAtUtc": {"type": "string", "format": "date-time"}}
+}

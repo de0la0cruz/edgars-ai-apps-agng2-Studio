@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aen.local/schemas/c0-owner-mobile-root-stage-plan-v2.0.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "decision", "authorizationScope", "expectedManifestSha256", "worktreeAbsPath", "gatewayAccountName", "c0AccountName", "expectedNodeSha256", "expectedNodeVersion", "expectedArchitecture", "tailscaleIpv4", "iphoneTailscaleIpv4", "expectedTailnetName", "tailscaleSshInterceptionDisabled", "sshHostKeySha256", "bridgePublicKeySha256", "ambientExternalEffectsAuthorized", "requestScopedMobileExecutionAuthorized", "ownerUnderstandsPhoneApproveExecutes", "perEffectDesktopApprovalRequiredAfterRatification", "effectRegistrySha256", "aenSourceRoot", "aenSourceManifestSha256", "aenDatabasePath", "aenOwnerKeyDir", "aenExecutiveMigrationSha256", "authorizedAtUtc"],
+  "properties": {
+    "schemaVersion": { "const": "2.0" },
+    "documentClass": { "const": "C0_OWNER_MOBILE_ROOT_STAGE_PLAN" },
+    "decision": { "const": "YES" },
+    "authorizationScope": { "const": "WAVES_1_9_EXECUTIVE_BRIDGE_ONLY" },
+    "expectedManifestSha256": { "$ref": "#/$defs/sha256" },
+    "worktreeAbsPath": { "const": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2" },
+    "gatewayAccountName": { "const": "_agngmobile" },
+    "c0AccountName": { "const": "edgardelacruz" },
+    "expectedNodeSha256": { "$ref": "#/$defs/sha256" },
+    "expectedNodeVersion": { "type": "string", "pattern": "^v(?:2[2-9]|[3-9][0-9])\\.[0-9]+\\.[0-9]+$" },
+    "expectedArchitecture": { "enum": ["arm64", "x64"] },
+    "tailscaleIpv4": { "$ref": "#/$defs/ipv4" },
+    "iphoneTailscaleIpv4": { "$ref": "#/$defs/ipv4" },
+    "expectedTailnetName": { "type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9.-]{0,252}$" },
+    "tailscaleSshInterceptionDisabled": { "const": true },
+    "sshHostKeySha256": { "type": "string", "pattern": "^SHA256:[A-Za-z0-9+/=]+$" },
+    "bridgePublicKeySha256": { "$ref": "#/$defs/sha256" },
+    "ambientExternalEffectsAuthorized": { "const": false },
+    "requestScopedMobileExecutionAuthorized": { "const": true },
+    "ownerUnderstandsPhoneApproveExecutes": { "const": true },
+    "perEffectDesktopApprovalRequiredAfterRatification": { "const": false },
+    "effectRegistrySha256": { "$ref": "#/$defs/sha256" },
+    "aenSourceRoot": { "type": "string", "pattern": "^/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/" },
+    "aenSourceManifestSha256": { "$ref": "#/$defs/sha256" },
+    "aenDatabasePath": { "const": "/Users/edgardelacruz/.aen-mesh/state/aen-continuity.sqlite3" },
+    "aenOwnerKeyDir": { "const": "/Users/edgardelacruz/.aen-mesh/owner" },
+    "aenExecutiveMigrationSha256": { "$ref": "#/$defs/sha256" },
+    "authorizedAtUtc": { "type": "string", "format": "date-time" }
+  },
+  "$defs": {
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "ipv4": { "type": "string", "pattern": "^(?:100\\.(?:6[4-9]|[7-9][0-9]|1[01][0-9]|12[0-7])\\.(?:0|[1-9][0-9]{0,2})\\.(?:0|[1-9][0-9]{0,2}))$" }
+  }
+}

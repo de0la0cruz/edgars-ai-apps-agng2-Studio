@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.agng.local/sector14/1.0.0/slot-admission-clock-receipt.schema.json",
+  "type": "object", "additionalProperties": false, "required": ["schema", "payload", "signer", "signature"],
+  "properties": {
+    "schema": {"const": "agng.sector14.slot-admission-clock-receipt.v1"},
+    "payload": {
+      "type": "object", "additionalProperties": false,
+      "required": ["protocol", "state", "slot_id", "sequence", "boot_session_id", "slot_plan_digest", "local_triad_digest", "root_attestation_digests", "deadline_monotonic_ns", "interval_ns", "allowed_lateness_ns", "observed_monotonic_ns", "observed_utc", "aen_event_head_sequence", "aen_event_head_digest", "authorization_status_receipt_digest", "missed_intervals", "next_deadline_monotonic_ns", "host_binding_digest", "runtime_binding_digest", "policy_digest", "result"],
+      "properties": {
+        "protocol": {"const": "AGNG-SECTOR14-SLOT-ADMISSION-CLOCK/1.0"}, "state": {"const": "SLOT_ADMISSION_CLOCK_DECIDED"},
+        "slot_id": {"$ref": "#/$defs/nonempty"}, "sequence": {"$ref": "#/$defs/positiveDecimal"}, "boot_session_id": {"$ref": "#/$defs/nonempty"},
+        "slot_plan_digest": {"$ref": "#/$defs/digest"}, "local_triad_digest": {"$ref": "#/$defs/digest"},
+        "root_attestation_digests": {"type": "object", "additionalProperties": false, "required": ["A0", "C0", "G0"], "properties": {"A0": {"$ref": "#/$defs/digest"}, "C0": {"$ref": "#/$defs/digest"}, "G0": {"$ref": "#/$defs/digest"}}},
+        "deadline_monotonic_ns": {"$ref": "#/$defs/decimal"}, "interval_ns": {"$ref": "#/$defs/positiveDecimal"}, "allowed_lateness_ns": {"$ref": "#/$defs/decimal"}, "observed_monotonic_ns": {"$ref": "#/$defs/decimal"}, "observed_utc": {"$ref": "#/$defs/utc"}, "aen_event_head_sequence": {"$ref": "#/$defs/decimal"}, "aen_event_head_digest": {"$ref": "#/$defs/digest"},
+        "authorization_status_receipt_digest": {"$ref": "#/$defs/digest"}, "missed_intervals": {"$ref": "#/$defs/decimal"}, "next_deadline_monotonic_ns": {"$ref": "#/$defs/decimal"},
+        "host_binding_digest": {"$ref": "#/$defs/digest"}, "runtime_binding_digest": {"$ref": "#/$defs/digest"}, "policy_digest": {"$ref": "#/$defs/digest"}, "result": {"enum": ["ON_TIME", "LATE"]}
+      }
+    },
+    "signer": {"$ref": "#/$defs/signer"}, "signature": {"$ref": "#/$defs/signature"}
+  },
+  "$defs": {
+    "digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "decimal": {"type": "string", "pattern": "^(0|[1-9][0-9]*)$"}, "positiveDecimal": {"type": "string", "pattern": "^[1-9][0-9]*$"}, "nonempty": {"type": "string", "minLength": 1}, "utc": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d{3})?Z$"},
+    "signer": {"type": "object", "additionalProperties": false, "required": ["algorithm", "public_key_pem_base64", "public_key_fingerprint_sha256"], "properties": {"algorithm": {"const": "ED25519"}, "public_key_pem_base64": {"type": "string", "minLength": 1}, "public_key_fingerprint_sha256": {"$ref": "#/$defs/digest"}}},
+    "signature": {"type": "object", "additionalProperties": false, "required": ["state", "canonicalization", "signed_payload_digest", "value_base64"], "properties": {"state": {"const": "SIGNED"}, "canonicalization": {"const": "AGNG_SORTED_JSON_UTF8_LF_V1"}, "signed_payload_digest": {"$ref": "#/$defs/digest"}, "value_base64": {"type": "string", "minLength": 1}}}
+  }
+}

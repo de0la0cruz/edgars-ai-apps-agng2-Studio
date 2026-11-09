@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR10_ACTIVE_RUNTIME_AUTHORIZATION",
+  "protocol": "AGNG-SECTOR10-COMPUTER-USE-CUSTODY/1.0.0",
+  "ownerDecisionId": "example_expired_not_authority",
+  "candidateConfigSha256": "0000000000000000000000000000000000000000000000000000000000000001",
+  "packageManifestSha256": "0000000000000000000000000000000000000000000000000000000000000002",
+  "aenApprovalReceiptSha256": "0000000000000000000000000000000000000000000000000000000000000003",
+  "ownerKeyId": "example-owner-procedural-key-not-registered",
+  "ownerPublicKeySpkiSha256": "0000000000000000000000000000000000000000000000000000000000000009",
+  "issuedAtUtc": "2000-01-01T00:00:00Z",
+  "expiresAtUtc": "2000-01-01T00:01:00Z",
+  "authorizedResourceIds": [
+    "GUI_SESSION:edgardelacruz",
+    "TERMINAL:1BAB5740-A4A2-41E8-B91D-2C60BADD55CC"
+  ],
+  "authorizedDynamicResources": [
+    {
+      "resourceId": "FILESET:f9e62133f05fec2ee4f3f0a2043459c67b2de3ffd5d6f2e3c3d26f3901e3a13d",
+      "templateId": "FILESET:*",
+      "capacity": 1,
+      "allowedModes": ["SNAPSHOT_READ", "SHARED_READ", "EXCLUSIVE_WRITE"],
+      "metadata": {
+        "paths": ["tmp/sector10-fixtures/disposable.txt"],
+        "renameBoundary": null,
+        "caseSensitive": false,
+        "worktreeRealpathSha256": "e5dd53b83524d87674d5d0a9c03f9c4f75ac058216419ad4af820a8242558177"
+      },
+      "registrationEvidenceSha256": "000000000000000000000000000000000000000000000000000000000000000a",
+      "registrationRootId": "C0",
+      "registrationEndpointId": "agentastic://98C04EC8-C271-4A5E-8179-FCA33F789026/1BAB5740-A4A2-41E8-B91D-2C60BADD55CC/C0",
+      "workOrderId": "sector10-computer-use-custody",
+      "taskId": "sector10-c0-fileset-integration",
+      "protocolEpoch": "epoch_local_20260813_9cb592af",
+      "aenBindingSha256": "000000000000000000000000000000000000000000000000000000000000000b"
+    }
+  ],
+  "rootKeys": [
+    {
+      "rootId": "A0",
+      "endpointId": "agentastic://example.invalid/non-authoritative/A0",
+      "keyId": "example-a0-key-not-registered",
+      "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=\n-----END PUBLIC KEY-----",
+      "selfSignatureBase64Url": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "attestationEvidenceSha256": "0000000000000000000000000000000000000000000000000000000000000004"
+    },
+    {
+      "rootId": "C0",
+      "endpointId": "agentastic://example.invalid/non-authoritative/C0",
+      "keyId": "example-c0-key-not-registered",
+      "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=\n-----END PUBLIC KEY-----",
+      "selfSignatureBase64Url": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "attestationEvidenceSha256": "0000000000000000000000000000000000000000000000000000000000000005"
+    },
+    {
+      "rootId": "G0",
+      "endpointId": "agentastic://example.invalid/non-authoritative/G0",
+      "keyId": "example-g0-key-not-registered",
+      "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=\n-----END PUBLIC KEY-----",
+      "selfSignatureBase64Url": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "attestationEvidenceSha256": "0000000000000000000000000000000000000000000000000000000000000006"
+    }
+  ],
+  "enforcementByResource": [
+    {
+      "resourceId": "GUI_SESSION:edgardelacruz",
+      "level": "COOPERATIVE_FENCED",
+      "bypassCount": 3,
+      "evidenceSha256": "0000000000000000000000000000000000000000000000000000000000000007"
+    },
+    {
+      "resourceId": "TERMINAL:1BAB5740-A4A2-41E8-B91D-2C60BADD55CC",
+      "level": "MEDIATED",
+      "bypassCount": 0,
+      "evidenceSha256": "0000000000000000000000000000000000000000000000000000000000000008"
+    },
+    {
+      "resourceId": "FILESET:f9e62133f05fec2ee4f3f0a2043459c67b2de3ffd5d6f2e3c3d26f3901e3a13d",
+      "level": "COOPERATIVE_FENCED",
+      "bypassCount": 1,
+      "evidenceSha256": "000000000000000000000000000000000000000000000000000000000000000c"
+    }
+  ],
+  "ownerSignatureBase64Url": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+}

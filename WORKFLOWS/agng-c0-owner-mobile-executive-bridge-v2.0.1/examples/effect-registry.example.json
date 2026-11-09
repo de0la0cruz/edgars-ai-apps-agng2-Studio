@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "2.0",
+  "documentClass": "OWNER_MOBILE_EFFECT_REGISTRY",
+  "protocol": "AGNG-C0-OWNER-MOBILE-EXECUTIVE-BRIDGE/2.0.1",
+  "state": "ACTIVE_OWNER_SEALED",
+  "registryId": "registry_77777777777777777777777777777777",
+  "entries": [
+    {
+      "adapterId": "AEN_SMOKE_TEST",
+      "effectClass": "AEN_EXTERNAL_REQUEST",
+      "executorRoot": "G0",
+      "command": {
+        "executablePath": "/usr/local/libexec/aen-effects/mobile-smoke-effect",
+        "executableSha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "argvPrefix": ["--request"],
+        "outputContract": "EFFECT_COMMAND_V1"
+      },
+      "readback": {
+        "executablePath": "/usr/local/libexec/aen-effects/mobile-smoke-readback",
+        "executableSha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "argvPrefix": ["--request"],
+        "outputContract": "EFFECT_READBACK_V1"
+      },
+      "allowedEnvironmentKeys": [],
+      "allowedCwdRoots": ["/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2"],
+      "maximumTimeoutSeconds": 30,
+      "enabled": true
+    }
+  ],
+  "sealedAtUtc": "2026-08-14T12:30:00.000Z"
+}

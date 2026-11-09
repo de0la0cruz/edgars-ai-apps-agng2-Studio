@@ -1,0 +1,29 @@
+{
+  "schema": "agng.sector10.10.critical-path-input.v1",
+  "profile_id": "TEMPLATE_REQUIRES_LIVE_MEASUREMENTS",
+  "admitted_working_set_bytes": 1,
+  "reserved_resources": [],
+  "nodes": [
+    {"seat_id":"S01","status":"BLOCKED","dependencies":[],"measured_duration_ms":0,"measured_peak_bytes":0,"exclusive_resources":[],"writer_surfaces":[],"effect_class":"NONE","receipt_sha256":"0000000000000000000000000000000000000000000000000000000000000000"},
+    {"seat_id":"S02","status":"BLOCKED","dependencies":[],"measured_duration_ms":0,"measured_peak_bytes":0,"exclusive_resources":[],"writer_surfaces":[],"effect_class":"NONE","receipt_sha256":"0000000000000000000000000000000000000000000000000000000000000000"},
+    {"seat_id":"S03","status":"BLOCKED","dependencies":[],"measured_duration_ms":0,"measured_peak_bytes":0,"exclusive_resources":[],"writer_surfaces":[],"effect_class":"NONE","receipt_sha256":"0000000000000000000000000000000000000000000000000000000000000000"},
+    {"seat_id":"S04","status":"BLOCKED","dependencies":[],"measured_duration_ms":0,"measured_peak_bytes":0,"exclusive_resources":[],"writer_surfaces":[],"effect_class":"NONE","receipt_sha256":"0000000000000000000000000000000000000000000000000000000000000000"},
+    {"seat_id":"S05","status":"BLOCKED","dependencies":[],"measured_duration_ms":0,"measured_peak_bytes":0,"exclusive_resources":[],"writer_surfaces":[],"effect_class":"NONE","receipt_sha256":"0000000000000000000000000000000000000000000000000000000000000000"},
+    {"seat_id":"S06","status":"BLOCKED","dependencies":[],"measured_duration_ms":0,"measured_peak_bytes":0,"exclusive_resources":[],"writer_surfaces":[],"effect_class":"NONE","receipt_sha256":"0000000000000000000000000000000000000000000000000000000000000000"},
+    {"seat_id":"S07","status":"BLOCKED","dependencies":[],"measured_duration_ms":0,"measured_peak_bytes":0,"exclusive_resources":[],"writer_surfaces":[],"effect_class":"NONE","receipt_sha256":"0000000000000000000000000000000000000000000000000000000000000000"},
+    {"seat_id":"S08","status":"BLOCKED","dependencies":[],"measured_duration_ms":0,"measured_peak_bytes":0,"exclusive_resources":[],"writer_surfaces":[],"effect_class":"NONE","receipt_sha256":"0000000000000000000000000000000000000000000000000000000000000000"},
+    {"seat_id":"S09","status":"BLOCKED","dependencies":[],"measured_duration_ms":0,"measured_peak_bytes":0,"exclusive_resources":[],"writer_surfaces":[],"effect_class":"NONE","receipt_sha256":"0000000000000000000000000000000000000000000000000000000000000000"},
+    {"seat_id":"S10","status":"BLOCKED","dependencies":[],"measured_duration_ms":0,"measured_peak_bytes":0,"exclusive_resources":[],"writer_surfaces":[],"effect_class":"NONE","receipt_sha256":"0000000000000000000000000000000000000000000000000000000000000000"},
+    {"seat_id":"S11","status":"BLOCKED","dependencies":[],"measured_duration_ms":0,"measured_peak_bytes":0,"exclusive_resources":[],"writer_surfaces":[],"effect_class":"NONE","receipt_sha256":"0000000000000000000000000000000000000000000000000000000000000000"},
+    {"seat_id":"S12","status":"BLOCKED","dependencies":[],"measured_duration_ms":0,"measured_peak_bytes":0,"exclusive_resources":[],"writer_surfaces":[],"effect_class":"NONE","receipt_sha256":"0000000000000000000000000000000000000000000000000000000000000000"},
+    {"seat_id":"S12A","status":"BLOCKED","dependencies":[],"measured_duration_ms":0,"measured_peak_bytes":0,"exclusive_resources":[],"writer_surfaces":[],"effect_class":"NONE","receipt_sha256":"0000000000000000000000000000000000000000000000000000000000000000"},
+    {"seat_id":"S12.5A","status":"BLOCKED","dependencies":[],"measured_duration_ms":0,"measured_peak_bytes":0,"exclusive_resources":[],"writer_surfaces":[],"effect_class":"NONE","receipt_sha256":"0000000000000000000000000000000000000000000000000000000000000000"},
+    {"seat_id":"S13","status":"BLOCKED","dependencies":[],"measured_duration_ms":0,"measured_peak_bytes":0,"exclusive_resources":[],"writer_surfaces":[],"effect_class":"NONE","receipt_sha256":"0000000000000000000000000000000000000000000000000000000000000000"},
+    {"seat_id":"S14","status":"BLOCKED","dependencies":[],"measured_duration_ms":0,"measured_peak_bytes":0,"exclusive_resources":[],"writer_surfaces":[],"effect_class":"NONE","receipt_sha256":"0000000000000000000000000000000000000000000000000000000000000000"},
+    {"seat_id":"S14.2","status":"BLOCKED","dependencies":[],"measured_duration_ms":0,"measured_peak_bytes":0,"exclusive_resources":[],"writer_surfaces":[],"effect_class":"NONE","receipt_sha256":"0000000000000000000000000000000000000000000000000000000000000000"},
+    {"seat_id":"S15A","status":"BLOCKED","dependencies":[],"measured_duration_ms":0,"measured_peak_bytes":0,"exclusive_resources":[],"writer_surfaces":[],"effect_class":"NONE","receipt_sha256":"0000000000000000000000000000000000000000000000000000000000000000"},
+    {"seat_id":"S15B","status":"BLOCKED","dependencies":[],"measured_duration_ms":0,"measured_peak_bytes":0,"exclusive_resources":[],"writer_surfaces":[],"effect_class":"NONE","receipt_sha256":"0000000000000000000000000000000000000000000000000000000000000000"},
+    {"seat_id":"S13B","status":"BLOCKED","dependencies":[],"measured_duration_ms":0,"measured_peak_bytes":0,"exclusive_resources":[],"writer_surfaces":[],"effect_class":"NONE","receipt_sha256":"0000000000000000000000000000000000000000000000000000000000000000"},
+    {"seat_id":"S16","status":"BLOCKED","dependencies":[],"measured_duration_ms":0,"measured_peak_bytes":0,"exclusive_resources":[],"writer_surfaces":[],"effect_class":"NONE","receipt_sha256":"0000000000000000000000000000000000000000000000000000000000000000"}
+  ]
+}

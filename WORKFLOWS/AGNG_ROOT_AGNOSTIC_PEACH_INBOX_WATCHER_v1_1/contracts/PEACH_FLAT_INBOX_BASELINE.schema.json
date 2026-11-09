@@ -1,0 +1,6 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "urn:agng:peach:flat-inbox-baseline:v1", "type": "object", "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "rootId", "mode", "flatInboxAbsolutePath", "incomingAbsolutePath", "entries", "existingFilesAreNotAutomaticallyPublishedOrExecuted", "establishedAtUtc", "secretMaterialIncluded"],
+  "properties": {"schemaVersion": {"const": "1.0.0"}, "documentClass": {"const": "PEACH_FLAT_INBOX_BASELINE"}, "rootId": {"enum": ["A0", "C0", "CUR0", "G0"]}, "mode": {"const": "EXISTING_FILES_RECORDED_NO_REPLAY"}, "flatInboxAbsolutePath": {"type": "string", "pattern": "^/"}, "incomingAbsolutePath": {"type": "string", "pattern": "^/.*/incoming$"}, "entries": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["sourceFilename", "sourceSha256", "byteCount", "mtimeMs"], "properties": {"sourceFilename": {"type": "string", "pattern": "^[^/]+\\.json$"}, "sourceSha256": {"$ref": "#/$defs/sha"}, "byteCount": {"type": "integer", "minimum": 0}, "mtimeMs": {"type": "integer", "minimum": 0}}}}, "existingFilesAreNotAutomaticallyPublishedOrExecuted": {"const": true}, "establishedAtUtc": {"type": "string", "format": "date-time"}, "secretMaterialIncluded": {"const": false}},
+  "$defs": {"sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

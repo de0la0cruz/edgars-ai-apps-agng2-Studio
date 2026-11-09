@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "agng.cerg-rase-harness-membrane.ExternalReferenceResolution.v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["status", "reference_id", "scheme", "content_sha256", "evidence_class", "reason"],
+  "properties": {
+    "status": {"enum": ["EXTERNAL_REFERENCE", "EXTERNAL_REFERENCE_UNBOUND"]},
+    "reference_id": {"type": "string", "minLength": 1},
+    "scheme": {"enum": ["INPHO", "SEP", "SKOS", "OWL"]},
+    "content_sha256": {"anyOf": [{"type": "string", "pattern": "^[0-9a-f]{64}$"}, {"type": "null"}]},
+    "evidence_class": {"enum": ["EXTERNAL_REFERENCE", "EXTERNAL_REFERENCE_UNBOUND"]},
+    "reason": {"type": "string", "minLength": 1}
+  }
+}

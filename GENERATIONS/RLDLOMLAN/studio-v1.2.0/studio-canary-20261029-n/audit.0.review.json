@@ -1,0 +1,62 @@
+{
+  "candidate": {
+    "bytes": 10998,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-n/candidate.final.json",
+    "sha256": "77bdc5a2f7c379034a085c545c2614bb0c4b301da7edd03f634b082f023a19ec"
+  },
+  "raw": {
+    "bytes": 12071,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-n/audit.0.raw.json",
+    "sha256": "fd79d26da1ffa3c857820695ef21dee17a0055a4410bf038753958936f4b1e8d"
+  },
+  "review": {
+    "avoids_truth_promotion": true,
+    "decision": "REVISE",
+    "grounded": false,
+    "issues": [
+      "alternative: the clause 'dropping it would destroy the dossier's use' drops the source's qualifier 'quietly'. D2Q004 says only that a dossier that 'quietly drops it has improved its appearance and destroyed its use'. Without 'quietly', the claim covers any dropping, including disclosed dropping, which the quote does not address.",
+      "alternative: the claim should restore the 'quietly' condition. For example: 'a dossier that quietly drops its weakest surviving evidence has, per D2, improved its appearance and destroyed its use'."
+    ],
+    "per_claim": [
+      {
+        "claim_id": "summary",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q002 says 'A census tells you what the parser can see', and the claim repeats this. D1Q004 says a range with no typed statement shows 'which syntax it required and not what the passage asserted', and the claim keeps that contrast. D2Q002 'Fusion orders retrieval' and D2Q010 'a rank is a statement about the pool, and never yet about the world' are quoted or closely paraphrased. The opening framing, that both warn against reading instrument output as more than it is, rests on support from both sources: 'read as counts, believed as structure' and 'four instruments, not four witnesses' / 'never yet about the world'. Attributions are correct.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.0",
+        "grounded": true,
+        "issues": [],
+        "rationale": "All three quotes are from D1. D1Q002 says the census is the parser's theory's 'only public form', and the claim keeps this. D1Q004 keeps the contrast between syntax required and what the passage asserted, and its line 'An instrument reports its own conditions first' supports the framing 'on the side of the instrument'. D1Q010 says 'Every tree the parser builds is a tree it was built to find', and that root, heading, list and fence are 'four decisions taken before the file was opened, and none of them were made by the writer'. Calling these 'node types' that were 'decisions the writer did not make' faithfully paraphrases that line. Subject and direction are preserved.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.1",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D2Q007 and D2Q008 give the conditional 'would multiply confidence if the surfaces were independent', followed by 'They read the same bytes. What multiplies is not confidence but the number of places the same reading is written down'. The claim keeps the modality and the 'not confidence but' substitution, and the 'So' follows the source's own order of statements. D2Q002 supports 'four instruments, not four witnesses'. D2Q005 supports the claim that the score 'is computed identically' whether an item is the subject or only the vocabulary, and the claim keeps the source's 'may be... or may simply be' as an open alternative. Attribution is correct.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "alternative",
+        "grounded": false,
+        "issues": [
+          "The claim says 'dropping it would destroy the dossier's use', but D2Q004 says only that a dossier that 'quietly drops it has improved its appearance and destroyed its use'. Dropping 'quietly' turns a conditional about undisclosed dropping into a claim about any dropping."
+        ],
+        "rationale": "The D1 clause is supported. D1Q007 says 'Where a lane states what it does not claim, that sentence is the finding; the numbers above it are the material', and the claim keeps the 'Where' condition. The D2 clauses on keeping the remainder so the result 'cannot be mistaken for clean' and on retaining the weakest surviving evidence as stating the margin are supported by D2Q003 and D2Q004. Reading the remainder as a 'retained qualification' with a different job from D1's disclaimer is a plausible, marked inference. The clause 'dropping it would destroy the dossier's use' goes beyond the quote. The source attaches the destruction of use specifically to quiet dropping, so the claim widens the scope the quote supports.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "counterpressure",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q009 says 'the exactness is deliberate', and the claim keeps the source's own caveat 'Precision about position buys nothing about content'. D2Q006 supports 'A seed is an input to work not yet done'. D2Q007 supports 'the inventory is real' and the objection to 'Publishing the seed list as an outcome'. It also supplies the conditional 'would multiply confidence if the surfaces were independent', which the claim correctly reports as a condition. 'Neither text calls instrument output useless' is a bounded summary supported by these quoted statements of value (deliberate exactness, a real inventory). The claim does not promote the outputs beyond what the sources say.",
+        "source_attribution_correct": true
+      }
+    ],
+    "preserves_qualifications": false,
+    "rationale": "I checked all five claims against their admissible quotes, and all source attributions match their paths: D1 is Cycle4 ASTsp Structure and D2 is Cycle6 Spark Fusion. Four claims faithfully report what the sources state explicitly: summary, claims.0, claims.1 and counterpressure. They keep the 'not X but Y' relationships and the conditional modality, such as 'would multiply confidence if the surfaces were independent'. They also keep the scope words 'never yet' and 'only public form'.\n\nThe 'alternative' INFERENCE is a plausible, clearly marked reading, but one clause widens the source's scope. D2 says only *quietly* dropping the weakest surviving evidence destroys the dossier's use. The candidate drops 'quietly', so its statement covers more than D2's. One unsupported clause requires REVISE.\n\nThe limitations section is substantive and matches the sources. It covers the PROPOSED_NOT_CANONICAL status, the hedges 'usually' and 'frequently', the unexplained 'by path and by proof', and the open 'never yet'. None of the claims treats the aphorisms' assertions as established external truth."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "agng-sector13b-corpus-epistemics-resource-governance",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Meta-control addendum for philosophical epistemics, evaluation, resource governance and derivative lifecycle over Sector 13 A.",
+  "scripts": {
+    "test": "node --test tests/contracts.test.mjs tests/negative.test.mjs tests/isolated-profile.test.mjs tests/isolated-rase-producer.test.mjs",
+    "manifest": "node scripts/generate-manifest.mjs",
+    "verify": "node scripts/verify-package.mjs",
+    "meta-control": "node scripts/meta-control-run.mjs",
+    "meta-control:shadow": "node scripts/meta-control-run.mjs --shadow",
+    "isolated-profile": "node scripts/isolated-profile-run.mjs",
+    "isolated-rase-producer": "node scripts/isolated-rase-producer.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

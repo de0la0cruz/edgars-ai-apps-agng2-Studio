@@ -1,0 +1,11 @@
+{
+  "schemaVersion": "2.0",
+  "documentClass": "C0_OWNER_MOBILE_OPEN_SPEC",
+  "mode": "BINARY",
+  "effectClass": "LOCAL_DANGEROUS",
+  "subjectSummary": "Dry local bridge smoke only; no application or provider mutation",
+  "allowedRoutes": ["", "ROUTE:A0"],
+  "suggestedRoute": "",
+  "priority": 0,
+  "pushSafe": true
+}

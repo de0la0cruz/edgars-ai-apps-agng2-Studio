@@ -1,0 +1,166 @@
+{
+  "schema": "cerg.perimeter.references.v1",
+  "root": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2",
+  "host": "Edgars-Mac-mini",
+  "measured_on_utc": "2026-09-17",
+  "references": [
+    {
+      "path": "docs/operations/blueprints/CERG_RASE_LDLOMLAN_PERIMETER_INTEGRATIONS_BLUEPRINT_PROPOSAL.v1.md",
+      "sha256": "3905f934f5c6295a6b78615cfb00676887dd4e7c1094f47e18c6df9b2823d44d",
+      "bytes": 36680,
+      "role": "Proposal read completely",
+      "evidence": "VERIFIED_NOW"
+    },
+    {
+      "path": ".agng/state/G0/s13b/LIVE_SECTOR13_G_RAG_OP_CONSTITUTIONAL_CORE.20260917T121232Z.v1.json",
+      "sha256": "1ea662d9b2a28ceaf1911c5c454a3886da011f10037c0bfc8939901582c6789c",
+      "bytes": 12949,
+      "role": "Exact historical v2.7.0 activation; boot stale now",
+      "evidence": "VERIFIED_NOW"
+    },
+    {
+      "path": ".agng/state/c0/s13/cerg-v270-activation-20260917T114002Z/C0_V270_EXACT_ACTIVATION_VERIFICATION.20260917T121304Z.v1.json",
+      "sha256": "eaf9363a253144747046c6dfedc2d86deacaa84c1e025d4d1850709dc8ad9dda",
+      "bytes": 3753,
+      "role": "Historical control-surface verification",
+      "evidence": "VERIFIED_NOW"
+    },
+    {
+      "path": ".agng/state/G0/s13b/LIVE_SECTOR13_G_RAG_OP_CONSTITUTIONAL_CORE.20260917T120342Z.v1.json",
+      "sha256": "9c832f0654385b5062e2429d3a58b22503ff22a1521cd4fd5aff4290740ca865",
+      "bytes": 11327,
+      "role": "Preserved predecessor",
+      "evidence": "VERIFIED_NOW"
+    },
+    {
+      "path": ".agng/state/G0/s13b/LIVE_SECTOR13_G_RAG_OP_CONSTITUTIONAL_CORE.20260917T104613Z.v1.json",
+      "sha256": "f6852128b0bfd5d0572d7f4b31cbae714bf8dbfee4d9f9ef0f6fa08451bb8e74",
+      "bytes": 31852,
+      "role": "Preserved v2.6.1 predecessor",
+      "evidence": "VERIFIED_NOW"
+    },
+    {
+      "path": "docs/operations/blueprints/CERG_RASE_LDLOMLAN_REUSABLE_FULL_RUN_PRODUCT_BLUEPRINT.v1.md",
+      "sha256": "6222a2292e2b59179c8a2f8e15b247587245e3d4cb04cac9be6334ef1748f3e5",
+      "bytes": 9570,
+      "role": "Existing product contract; older installation status is historical",
+      "evidence": "VERIFIED_NOW"
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/MANIFEST.sha256",
+      "sha256": "d8ca2cf58d085faf3713273c1339402aae82a6cfaaed038623d8c8102649adf7",
+      "bytes": 9963,
+      "role": "Frozen source package inventory",
+      "evidence": "VERIFIED_NOW"
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/docs/ARCHITECTURE.md",
+      "sha256": "1b2f435356d3057c7776d97a40aa99039827498e6a5dd62d0bfea1883e68b7a9",
+      "bytes": 3596,
+      "role": "Core topology",
+      "evidence": "VERIFIED_NOW"
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/docs/AUTHORITY_AND_TRUTH.md",
+      "sha256": "e21c7a60c6f56d7a313ad29c8ee82b07a3dd4c1735045a749abae6c2b439adc3",
+      "bytes": 2184,
+      "role": "Singleton writer and evidence class law",
+      "evidence": "VERIFIED_NOW"
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/docs/SECURITY_PRIVACY.md",
+      "sha256": "d0cca052a89e4eeccd47f3542aacc66a0b720059d008dce62debf2914b4e6228",
+      "bytes": 1759,
+      "role": "Network and privacy boundaries",
+      "evidence": "VERIFIED_NOW"
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/src/agng_grag_op/inference.py",
+      "sha256": "8f300a8c66d29e5408695be5faa978ae65d3c139552617daadb7997999ab27cc",
+      "bytes": 18083,
+      "role": "Pinned loopback inference",
+      "evidence": "VERIFIED_NOW"
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/src/agng_grag_op/vector_cache.py",
+      "sha256": "be43b5c316b3ff6e306df23149b91ea74b9d7dfb397ac727341c0cb46d7385ad",
+      "bytes": 2614,
+      "role": "Model-specific rebuildable cache",
+      "evidence": "VERIFIED_NOW"
+    },
+    {
+      "path": "bin/cerg",
+      "sha256": "c63743b12f74d02a248634985efddddf4e0b2d4a692b48fb2667043f16ecfd80",
+      "bytes": 843,
+      "role": "Actual repository-local entrypoint",
+      "evidence": "VERIFIED_NOW"
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/src/agng_grag_op/product_cli.py",
+      "sha256": "c9e9b0f98dbeb1e917fed676754a1f4bfec686f9ed080d117cc0d1f710f250e0",
+      "bytes": 4520,
+      "role": "Read-only doctor signature and command boundary",
+      "evidence": "VERIFIED_NOW"
+    }
+  ],
+  "external_references": [
+    {
+      "url": "https://docs.apify.com/api/v2",
+      "retrieved_on_utc": "2026-09-17",
+      "role": "REST Actor and dataset contract; exact Actor/build unbound",
+      "evidence": "PUBLIC_REFERENCE_READ",
+      "provider_pin": false
+    },
+    {
+      "url": "https://docs.apify.com/integrations/mcp",
+      "retrieved_on_utc": "2026-09-17",
+      "role": "MCP discovery boundary",
+      "evidence": "PUBLIC_REFERENCE_READ",
+      "provider_pin": false
+    },
+    {
+      "url": "https://obsidian.md/help/cli",
+      "retrieved_on_utc": "2026-09-17",
+      "role": "Desktop CLI reference; no vault selected",
+      "evidence": "PUBLIC_REFERENCE_READ",
+      "provider_pin": false
+    },
+    {
+      "url": "https://obsidian.md/help/sync/headless",
+      "retrieved_on_utc": "2026-09-17",
+      "role": "Headless beta and desktop/headless sync conflict",
+      "evidence": "PUBLIC_REFERENCE_READ",
+      "provider_pin": false
+    },
+    {
+      "url": "https://github.com/yc-software/qm",
+      "retrieved_on_utc": "2026-09-17",
+      "role": "YC QM identity and supply-chain source; commit unbound",
+      "evidence": "PUBLIC_REFERENCE_READ",
+      "provider_pin": false
+    },
+    {
+      "url": "https://qmtasks.com/",
+      "retrieved_on_utc": "2026-09-17",
+      "role": "Distinct QM Tasks identity; MCP endpoint/scopes unresolved",
+      "evidence": "PUBLIC_REFERENCE_READ",
+      "provider_pin": false
+    },
+    {
+      "url": "https://docs.voyageai.com/docs/embeddings",
+      "retrieved_on_utc": "2026-09-17",
+      "role": "Standard embeddings model/dimension/input contract",
+      "evidence": "PUBLIC_REFERENCE_READ",
+      "provider_pin": false
+    },
+    {
+      "url": "https://docs.voyageai.com/reference/contextualized-embeddings-api",
+      "retrieved_on_utc": "2026-09-17",
+      "role": "Contextual model reference ambiguity; do not assume context-4",
+      "evidence": "PUBLIC_REFERENCE_READ",
+      "provider_pin": false
+    }
+  ],
+  "graph_search": "GRAPHIFY_TRAVERSAL_MISS; named-file fallback; no rebuild"
+}
+

@@ -1,0 +1,25 @@
+{
+  "schema_version": "agng-edgar-registry-derivation-canon-manifest-v1",
+  "canon_id": "edgar-registry-derivation-canon",
+  "canon_version": "1.0.0",
+  "status": "BINDING",
+  "authorized_on": "2026-08-19",
+  "provenance_note": "Binding canon for every derivation from an Edgar Registry Query. Persisted beside the registry it governs so the rule travels with the artifact rather than living in a chat transcript.",
+  "canon": {
+    "filename": "EDGAR_REGISTRY_DERIVATION_CANON.v1.json",
+    "sha256": "b215537ba6f915d83884236487b85d28a6ccf4a5e0b73f8e6b99f40e09fd5c5b",
+    "bytes": 4977,
+    "rule_count": 4
+  },
+  "amendments": [
+    {
+      "amendment_id": "edgar-registry-provider-rotation-amendment",
+      "amendment_version": "1.0.0",
+      "filename": "EDGAR_REGISTRY_PROVIDER_ROTATION_AMENDMENT.v1.json",
+      "sha256": "b832fc2523a9b7103ec0c51d09560c21ca7e2e7aa6a6441bd0a1c51e5891ffbc",
+      "bytes": 2166,
+      "supersedes": "EDC-02 provider membership and rotation order only",
+      "effective_from_run_index": 8
+    }
+  ]
+}

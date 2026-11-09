@@ -1,0 +1,93 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR12_5_CHAIN_BINDING",
+  "protocol": "AGNG-SECTOR12.5-AIR-AEN-PUBLICATION-RING/1.0.0",
+  "status": "BINDING_DRAFT_NOT_ACTIVE",
+  "lineage": {
+    "sector9Protocol": "AGNG-SECTOR9-PEER-FABRIC/1.0.0",
+    "sector10Protocol": "AGNG-SECTOR10-COMPUTER-USE-CUSTODY/1.0.0",
+    "sector11Protocol": "AGNG-SECTOR11-DUAL-HOST-MIRROR/1.0.0",
+    "sector11TopologySha256": "REPLACE_WITH_LIVE_SECTOR11_TOPOLOGY_SHA256",
+    "sector12Protocol": "REGEX-ASTsp-SSE/1.0.0",
+    "writeForward": true
+  },
+  "chain": {
+    "chainId": "REPLACE_WITH_LIVE_AEN_CHAIN_ID",
+    "genesisSha256": "REPLACE_WITH_LIVE_GENESIS_SHA256",
+    "aend": {
+      "absolutePath": "/REPLACE/WITH/PINNED/aend",
+      "sha256": "REPLACE_WITH_AEND_SHA256",
+      "version": "DISCOVER_FROM_PINNED_BINARY"
+    },
+    "cosmosSdkVersion": "DISCOVER_FROM_SOURCE_VERIFIED_BINARY",
+    "cometBftVersion": "DISCOVER_FROM_SOURCE_VERIFIED_BINARY",
+    "rpcEndpoints": [
+      {"id": "node-1", "url": "https://REPLACE_NODE_1", "validatorOperator": "REPLACE", "failureDomain": "REPLACE", "public": true, "broadcastAllowed": true},
+      {"id": "node-2", "url": "https://REPLACE_NODE_2", "validatorOperator": "REPLACE", "failureDomain": "REPLACE", "public": true, "broadcastAllowed": true},
+      {"id": "node-3", "url": "https://REPLACE_NODE_3", "validatorOperator": "REPLACE", "failureDomain": "REPLACE", "public": true, "broadcastAllowed": true},
+      {"id": "node-4", "url": "https://REPLACE_NODE_4", "validatorOperator": "REPLACE", "failureDomain": "REPLACE", "public": true, "broadcastAllowed": true}
+    ],
+    "lightClient": {
+      "enabled": true,
+      "trustedHeight": 0,
+      "trustedHash": "REPLACE_WITH_TRUSTED_HEADER_HASH",
+      "trustPeriodSeconds": 0,
+      "primaryId": "node-1",
+      "witnessIds": ["node-2", "node-3"]
+    }
+  },
+  "topology": {
+    "miniRoots": ["MINI/A0", "MINI/C0", "MINI/G0"],
+    "miniLanes": ["MINI/A0", "MINI/C0", "MINI/G0", "MINI/REPLACE_CHILD_1", "MINI/REPLACE_CHILD_2", "MINI/REPLACE_CHILD_3", "MINI/REPLACE_CHILD_4", "MINI/REPLACE_CHILD_5", "MINI/REPLACE_CHILD_6"],
+    "airLanes": ["AIR/A0", "AIR/C0", "AIR/G0", "AIR/REPLACE_CHILD_1", "AIR/REPLACE_CHILD_2", "AIR/REPLACE_CHILD_3", "AIR/REPLACE_CHILD_4", "AIR/REPLACE_CHILD_5", "AIR/REPLACE_CHILD_6"],
+    "children": ["REPLACE_CHILD_1", "REPLACE_CHILD_2", "REPLACE_CHILD_3", "REPLACE_CHILD_4", "REPLACE_CHILD_5", "REPLACE_CHILD_6"]
+  },
+  "authority": {
+    "miniRootsOnlyApprovers": true,
+    "airMayAuthor": true,
+    "airMayApprove": false,
+    "airMaySign": false,
+    "airMayHoldAenSignerKey": false,
+    "airMayBroadcastApprovedTxRaw": true,
+    "airMayWriteMiniWorktree": false,
+    "airMayWriteMiniAenDatabase": false,
+    "relayMayMintAuthority": false,
+    "rootApprovalMaterializesOneShotBroadcastPermit": true
+  },
+  "publication": {
+    "standingPolicyId": "REPLACE_WITH_OWNER_RATIFIED_POLICY_ID",
+    "standingPolicySha256": "REPLACE_WITH_OWNER_RATIFIED_POLICY_SHA256",
+    "allowedMsgTypeUrls": ["/REPLACE.aen.v1.MsgPublish"],
+    "forbiddenMsgTypePrefixes": ["/cosmos.authz.", "/cosmos.bank.", "/cosmos.consensus.", "/cosmos.distribution.", "/cosmos.evidence.", "/cosmos.feegrant.", "/cosmos.gov.", "/cosmos.group.", "/cosmos.mint.", "/cosmos.slashing.", "/cosmos.staking.", "/cosmos.upgrade.", "/cosmwasm.wasm.v1.MsgMigrateContract", "/cosmwasm.wasm.v1.MsgUpdateAdmin", "/ibc."],
+    "publicDataClasses": ["CONTENT_COMMITMENT", "EXPLICITLY_PUBLIC_AEN_EVENT"],
+    "maximumPayloadBytes": 0,
+    "maximumGas": 0,
+    "maximumFee": {"denom": "REPLACE", "amount": "0"},
+    "signerPartitions": [
+      {"id": "a-domain", "approverRoot": "MINI/A0", "signerAddress": "replaceaensigneraddress", "keyLocation": "MINI_ONLY", "allowedOrigins": ["AIR/A0", "AIR/REPLACE_A_CHILD_1", "AIR/REPLACE_A_CHILD_2"], "maximumInFlight": 1},
+      {"id": "c-domain", "approverRoot": "MINI/C0", "signerAddress": "replaceaensigneraddress", "keyLocation": "MINI_ONLY", "allowedOrigins": ["AIR/C0", "AIR/REPLACE_C_CHILD_1", "AIR/REPLACE_C_CHILD_2"], "maximumInFlight": 1},
+      {"id": "g-domain", "approverRoot": "MINI/G0", "signerAddress": "replaceaensigneraddress", "keyLocation": "MINI_ONLY", "allowedOrigins": ["AIR/G0", "AIR/REPLACE_G_CHILD_1", "AIR/REPLACE_G_CHILD_2"], "maximumInFlight": 1}
+    ]
+  },
+  "transaction": {
+    "orderMode": "ORDERED_SEQUENCE_LEASES",
+    "unorderedTransactionsProvedEnabled": false,
+    "unorderedEnablementEvidenceSha256": null,
+    "sequenceLeasesRequired": true,
+    "simulateBeforeApproval": true,
+    "broadcastMode": "SYNC_CHECKTX_ONLY",
+    "maximumInitialBroadcastAttempts": 1,
+    "unknownOutcomeAutoRetryAllowed": false
+  },
+  "finality": {
+    "txHashAloneSufficient": false,
+    "checkTxAloneSufficient": false,
+    "blockInclusionRequired": true,
+    "txResultCodeZeroRequired": true,
+    "applicationStateReadbackRequired": true,
+    "lightClientVerificationRequired": true,
+    "nextHeaderAppHashBindingRequired": true,
+    "minimumWitnesses": 2,
+    "writeForwardClosureRequired": true
+  }
+}

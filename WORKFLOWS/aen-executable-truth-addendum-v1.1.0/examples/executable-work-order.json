@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.1.0",
+  "work_order_id": "arm:A:wo:parable-candidate-001",
+  "arm_id": "A",
+  "identity": {
+    "owner": "OWNER",
+    "accountable_root": "C0",
+    "endpoint_id": "agentastic://desktop/terminal-c0/C0",
+    "parent_endpoint_id": null,
+    "independent_verifier_root": "A0"
+  },
+  "resource": {
+    "resource_key": "arm:A:artifact:parable-candidate-001",
+    "resource_epoch": 1,
+    "expected_revision": 0,
+    "content_digest": null
+  },
+  "authority": {
+    "standing_eligibility_id": "eligibility:C0:generate-candidate:A",
+    "delegation_digest": "99f6449399dda8fa96f611f22e24668b29bca760fb2ef4401231e997f837235d",
+    "lease_seconds": 900,
+    "capacity_class": "EXTERNAL_EFFECT",
+    "owner_authorization_id": "auth_runtime_generation_policy_candidate",
+    "runtime_policy_id": "runtime-policy:A:parable-generation:v1",
+    "pen_id": null,
+    "fence": null
+  },
+  "operation": {
+    "class": "GENERATE_CANDIDATE",
+    "effect_class": "MODEL_GENERATION_CANDIDATE_ONLY",
+    "exact_scope": ["READ_DECLARED_INPUT", "INVOKE_SELECTED_MODEL_ONCE", "RETURN_CANDIDATE_BYTES", "RETURN_PROVIDER_PROVENANCE"],
+    "forbidden_boundaries": ["ARCHITECTURE_CUSTODY", "SUPABASE_CONTROL", "NETLIFY_PRODUCTION", "COSMOS_WRITE", "SELF_VERIFICATION"],
+    "expected_poststate_digest": "a6e71d97deb3b0f6753c372d2d87064cb1836c42d687c3fccd820e0b2264b464",
+    "idempotency_key": "arm-A-parable-candidate-001"
+  },
+  "prerequisites": [
+    {
+      "predicate_id": "declared-input-exact",
+      "kind": "FILE",
+      "expected_digest": "65f2ec1686fc6e0d5beea52b43a257d5657d473ec66d9b111891776e91f7ad4d",
+      "freshness_seconds": 0,
+      "state": "UNVERIFIED"
+    },
+    {
+      "predicate_id": "server-provider-adapter-present",
+      "kind": "ENVIRONMENT",
+      "expected_digest": "3a80ea7d081ea031c672f5aef74617b2bc521982d010362a55970d3c5f272298",
+      "freshness_seconds": 300,
+      "state": "UNVERIFIED"
+    }
+  ],
+  "evidence": {
+    "terminal_profile": "PARABLE_CANDIDATE_SEALED",
+    "required_predicates": ["declared-input-exact", "provider-invocation-receipt", "candidate-digest", "provider-provenance", "independent-schema-verification"],
+    "requires_joined_tree": false,
+    "requires_external_readback": false
+  },
+  "failure_semantics": {
+    "known_noncommit_terminal": "GENERATION_KNOWN_NONCOMMIT",
+    "unknown_terminal": "UNKNOWN_QUARANTINED",
+    "unknown_requires_quarantine": true,
+    "recovery_issuer": "OWNER_OR_RATIFIED_RECOVERY_POLICY"
+  },
+  "terminal": {
+    "success": "PARABLE_CANDIDATE_SEALED",
+    "typed_non_success": ["GENERATION_KNOWN_NONCOMMIT", "GENERATION_BLOCKED", "UNKNOWN_QUARANTINED"],
+    "release_or_quarantine_receipt": true,
+    "durable_result_offer": true
+  },
+  "successor": {
+    "supersession_rule": "A later candidate references and explicitly supersedes this digest; it never overwrites it.",
+    "live_map_update": true,
+    "next_authority_rule": "Persistence, publication, and Cosmos output require separate work orders and custody."
+  }
+}

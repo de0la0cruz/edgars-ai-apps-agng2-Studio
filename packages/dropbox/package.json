@@ -1,0 +1,13 @@
+{
+  "name": "@agng/dropbox",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "dropbox": "10.34.0",
+    "zod": "4.4.3"
+  }
+}

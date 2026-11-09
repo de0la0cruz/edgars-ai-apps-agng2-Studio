@@ -1,0 +1,106 @@
+{
+  "schemaVersion": "agng-aen-execution-allowlist-v0",
+  "status": "TARGET_NOT_WIRED",
+  "defaultDeny": true,
+  "targetModules": [
+    {
+      "name": "auth",
+      "purpose": "Accounts and transaction authentication.",
+      "sourcePackage": "github.com/cosmos/cosmos-sdk/x/auth"
+    },
+    {
+      "name": "bank",
+      "purpose": "Native AGNG balances and transfers.",
+      "sourcePackage": "github.com/cosmos/cosmos-sdk/x/bank"
+    },
+    {
+      "name": "consensus",
+      "purpose": "Bounded consensus parameter governance.",
+      "sourcePackage": "github.com/cosmos/cosmos-sdk/x/consensus"
+    },
+    {
+      "name": "distribution",
+      "purpose": "Validator and delegator reward accounting.",
+      "sourcePackage": "github.com/cosmos/cosmos-sdk/x/distribution"
+    },
+    {
+      "name": "evidence",
+      "purpose": "Consensus evidence handling.",
+      "sourcePackage": "github.com/cosmos/cosmos-sdk/x/evidence"
+    },
+    {
+      "name": "evm",
+      "purpose": "EVM execution and JSON-RPC compatibility.",
+      "sourcePackage": "github.com/cosmos/evm/x/vm"
+    },
+    {
+      "name": "feemarket",
+      "purpose": "Native base-fee accounting pending the A2 burn gate.",
+      "sourcePackage": "github.com/cosmos/evm/x/feemarket"
+    },
+    {
+      "name": "genutil",
+      "purpose": "Genesis validator transaction construction.",
+      "sourcePackage": "github.com/cosmos/cosmos-sdk/x/genutil"
+    },
+    {
+      "name": "gov",
+      "purpose": "Native-AGNG-only protocol governance.",
+      "sourcePackage": "github.com/cosmos/cosmos-sdk/x/gov"
+    },
+    {
+      "name": "mint",
+      "purpose": "Bounded issuance accounting; disabled until parameters are verified.",
+      "sourcePackage": "github.com/cosmos/cosmos-sdk/x/mint"
+    },
+    {
+      "name": "slashing",
+      "purpose": "Validator liveness, jailing, and slashing.",
+      "sourcePackage": "github.com/cosmos/cosmos-sdk/x/slashing"
+    },
+    {
+      "name": "staking",
+      "purpose": "Native AGNG validator and delegation state.",
+      "sourcePackage": "github.com/cosmos/cosmos-sdk/x/staking"
+    },
+    {
+      "name": "upgrade",
+      "purpose": "Governed, preinstalled, checksum-bound upgrades.",
+      "sourcePackage": "github.com/cosmos/cosmos-sdk/x/upgrade"
+    },
+    {
+      "name": "vesting",
+      "purpose": "Devnet allocation release testing; no precompile.",
+      "sourcePackage": "github.com/cosmos/cosmos-sdk/x/auth/vesting"
+    }
+  ],
+  "activatedModules": [],
+  "deniedModules": ["authz", "feegrant", "ibc", "ibc-callbacks", "ibc-transfer", "group"],
+  "activatedPrecompiles": [],
+  "deniedPrecompiles": [
+    "bank",
+    "bech32",
+    "callbacks",
+    "distribution",
+    "erc20",
+    "gov",
+    "ics02",
+    "ics20",
+    "p256",
+    "slashing",
+    "staking",
+    "werc20"
+  ],
+  "activatedMessages": [],
+  "moduleAccounts": [],
+  "governance": {
+    "defaultDeny": true,
+    "allowedProposalTypeUrls": []
+  },
+  "dynamicTokenPairs": {
+    "enabled": false,
+    "allowedPairs": []
+  },
+  "bridgeRoutes": [],
+  "activationBlockedUntilNodeWiringVerified": true
+}

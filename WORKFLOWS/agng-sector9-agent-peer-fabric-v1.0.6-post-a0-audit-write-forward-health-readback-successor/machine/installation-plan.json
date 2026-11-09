@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR9_POST_AUDIT_WRITE_FORWARD_PLAN",
+  "protocol": "AGNG-SECTOR9-PEER-FABRIC/1.0.0",
+  "status": "WORK_PACKAGE_CANDIDATE_NOT_SUBMITTED",
+  "precondition": "A0_SINGLE_DESIGNATED_V105_AUDIT_TERMINAL_AND_EXACT_VERDICT_FROZEN",
+  "waves": [
+    {
+      "ordinal": 1,
+      "name": "DISJOINT_POST_AUDIT_WRITE_FORWARD",
+      "parallel": [
+        "C0_EXPECTED_BYTE_READBACK_CONTRACT",
+        "A0_HEALTH_ACCEPTANCE_TAXONOMY",
+        "G0_CURRENT_RUNTIME_FACTS"
+      ]
+    },
+    {
+      "ordinal": 2,
+      "name": "MECHANICAL_HEALTH_INPUT_JOIN",
+      "serial": ["C0_EXACT_REFERENCE_AND_DIGEST_JOIN"]
+    }
+  ],
+  "semanticAuditTasks": 0,
+  "peerReceiptsAreTransportOnly": true,
+  "installAuthorized": false,
+  "restartAuthorized": false,
+  "runtimeLeaseAuthorized": false,
+  "preferredTransportPromotionAuthorized": false,
+  "providerWakeAuthorized": false,
+  "externalEffectsAuthorized": false
+}
+

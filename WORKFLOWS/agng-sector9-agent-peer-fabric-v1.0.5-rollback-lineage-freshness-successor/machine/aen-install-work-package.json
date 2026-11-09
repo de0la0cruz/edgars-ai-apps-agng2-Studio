@@ -1,0 +1,68 @@
+{
+  "workflow": {
+    "title": "Sector 9 v1.0.5 rollback-lineage freshness repair successor",
+    "intent": "Create and independently audit one immutable v1.0.5 source successor whose only executable behavior change from manifest-sealed v1.0.4 is fresh exact rollback-lineage file verification during pre-lease health, with hermetic missing-file, digest-mismatch, and exact-regular-file regression coverage; this workflow grants no install, restart, runtime lease, provider wake, preferred-transport promotion, or external effect"
+  },
+  "work_orders": [
+    {
+      "key": "sector9-v105-rollback-lineage-freshness-repair",
+      "title": "Implement, source-freeze, and independently audit the bounded v1.0.5 repair",
+      "allocation_mode": "OWNER_ONLY",
+      "receipt_quorum": 2,
+      "waves": [
+        {
+          "ordinal": 1,
+          "title": "C0 bounded implementation and immutable source freeze",
+          "lanes": [
+            {"key": "c0-implementation-source-freeze", "title": "C0 repair implementer and source freezer"}
+          ],
+          "tasks": [
+            {
+              "key": "sector9-v105-c0-implementation-source-freeze",
+              "lane": "c0-implementation-source-freeze",
+              "title": "Implement and freeze the exact v1.0.5 rollback-lineage freshness repair",
+              "description": "Verify immutable v1.0.4 manifest 6076d751a81eb0248385af1346adf5bc0a90b01c4b58c850d259fe140191d727, preserve every predecessor byte, and bind lineage to source v1.0.4 plus installed runtime v1.0.2. Change executable behavior only in src/pre-lease-health.mjs so fresh pre-lease health opens the configured predecessor-v1.0.2 successor-lineage file without following symlinks, requires a regular single-link inode, rereads exact bytes, and matches their SHA-256 to the install receipt. Add only the missing-file, digest-mismatch, and exact-regular-file regressions in tests/pre-lease-health.test.mjs; all other changes must be mechanical v1.0.5 identity, provenance, embedded work-package, verifier, documentation, or manifest updates. Run npm test and npm run verify without installing dependencies and freeze exact changed-file digests. Do not submit, install, restart, open leases, invoke a provider, promote preferred transport, or perform an external effect.",
+              "preferred_root": "C0",
+              "risk": "LOCAL_HIGH",
+              "receipt_quorum": 2,
+              "depends_on": [],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.4-pre-lease-health-successor", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.5-rollback-lineage-freshness-successor", "mode": "WRITE"},
+                {"resource": "artifact:sector9-v104-source-freeze", "mode": "READ"},
+                {"resource": "process:sector9-v105-package-tests", "mode": "EXECUTE"},
+                {"resource": "artifact:sector9-v105-c0-source-freeze", "mode": "WRITE"}
+              ]
+            }
+          ]
+        },
+        {
+          "ordinal": 2,
+          "title": "A0 independent exact-byte and fail-closed audit",
+          "lanes": [
+            {"key": "a0-independent-source-audit", "title": "A0 independent repair auditor"}
+          ],
+          "tasks": [
+            {
+              "key": "sector9-v105-a0-independent-source-audit",
+              "lane": "a0-independent-source-audit",
+              "title": "Independently audit the immutable v1.0.5 repair successor",
+              "description": "After C0 source-freeze closes, independently verify v1.0.4 and v1.0.5 manifests, the exact changed-file allowlist, fresh regular single-link lineage reread and digest binding, and all three regressions. Run npm test and npm run verify without dependency installation and confirm the two-wave graph contains no install, restart, runtime-lease, provider-wake, preferred-transport-promotion, or external-effect task. Publish an A0 audit receipt or typed non-success without mutating source or live runtime.",
+              "preferred_root": "A0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": ["sector9-v105-c0-implementation-source-freeze"],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.4-pre-lease-health-successor", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.5-rollback-lineage-freshness-successor", "mode": "READ"},
+                {"resource": "artifact:sector9-v105-c0-source-freeze", "mode": "READ"},
+                {"resource": "process:sector9-v105-a0-package-tests", "mode": "EXECUTE"},
+                {"resource": "artifact:sector9-v105-a0-source-audit", "mode": "WRITE"}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

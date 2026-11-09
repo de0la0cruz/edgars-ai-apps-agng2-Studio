@@ -1,0 +1,497 @@
+{
+  "template": true,
+  "document_class": "NONAUTHORITATIVE_OWNER_THREE_PAIR_PROGRAM_EPOCH_SUCCESSOR_INTENT_TEMPLATE",
+  "warning": "These template bytes grant nothing and perform no transition. Only a separately authenticated direct-Owner completed record may authorize the bounded successor program described here.",
+  "schema_version": "2.0.0",
+  "record_id": "FILL_UUID",
+  "direct_owner_authenticated_event_id": "FILL_EXACT",
+  "owner_signature_or_authenticated_event_sha256": "FILL_FULL_SHA256",
+  "owner_comprehensive_three_pair_ratification_receipt_sha256": "FILL_FULL_SHA256",
+  "owner_comprehensive_three_pair_ratification_authenticated_envelope_sha256": "FILL_FULL_SHA256",
+  "owner_comprehensive_historical_protocol_decision_map_sha256": "FILL_FULL_SHA256_OF_EXACT_CLAUDE_CURSOR_AND_CURSOR_CODEX_DECISION_MAP",
+  "direct_owner_authority_registry_key_revision_high_water_and_previous_event_sha256": "FILL_FULL_SHA256",
+  "trusted_time_source_and_clock_epoch_sha256": "FILL_FULL_SHA256",
+  "trusted_now_before_owner_event_expiry": true,
+  "direct_owner_bootstrap_schema_trust_anchor_guard": {
+    "anchor_class": "DIRECT_OWNER_BOOTSTRAP_SCHEMA_TRUST_ANCHOR",
+    "anchor_is_preexisting_authenticated_control_plane_configuration_not_a_record_class": true,
+    "anchor_id": "FILL_EXACT_PREEXISTING_CONTROL_PLANE_CONFIGURATION_ID",
+    "anchor_configuration_sha256": "FILL_FULL_SHA256",
+    "anchor_trust_root_and_direct_owner_binding_sha256": "FILL_FULL_SHA256",
+    "expected_anchor_state": "BOOTSTRAP_SCHEMA_TRUST_CURRENT_UNREVOKED",
+    "expected_anchor_generation_revision_high_water_previous_event_and_revocation_set_sha256": "FILL_FULL_SHA256",
+    "preadmitted_schema_class_count": 5,
+    "preadmitted_schema_classes": [
+      "AUTHENTICATED_RECORD_ENVELOPE",
+      "THREE_PAIR_NONAUTHOR_VERIFY_RECEIPT",
+      "OWNER_COMPREHENSIVE_THREE_PAIR_RATIFICATION_RECEIPT",
+      "OWNER_THREE_PAIR_PROGRAM_EPOCH_SUCCESSOR_INTENT",
+      "THREE_PAIR_SCHEMA_SPECIALIZATION_ADMISSION_RECEIPT"
+    ],
+    "preadmitted_final_schema_digest_map_sha256": "FILL_FULL_SHA256_OF_EXACT_FIVE_CLASS_TO_FINAL_SCHEMA_DIGEST_MAP",
+    "authenticated_record_envelope_final_schema_sha256": "FILL_FULL_SHA256",
+    "three_pair_nonauthor_verify_final_schema_sha256": "FILL_FULL_SHA256",
+    "owner_comprehensive_ratification_final_schema_sha256": "FILL_FULL_SHA256",
+    "owner_successor_intent_final_schema_sha256": "FILL_FULL_SHA256_MATCH_SCHEMA_USED_TO_VALIDATE_THIS_RECORD",
+    "schema_specialization_admission_final_schema_sha256": "FILL_FULL_SHA256",
+    "permitted_record_classes_before_final_68_class_admission_equal_exact_five_class_set": true,
+    "other_record_class_schema_or_live_effect_preadmitted_count": 0,
+    "anchor_grants_program_runtime_pair_seal_close_custody_lease_gate_terminal_or_external_effect_authority": false,
+    "anchor_may_be_consumed_only_by_envelopes_for_the_scoped_bootstrap_subjects_zero_to_two_read_only_historical_import_verify_receipts_then_ratification_intent_and_schema_admission_and_absorbed_only_by_exact_final_schema_admission": true,
+    "trusted_now_before_anchor_and_direct_owner_authority_expiry": true,
+    "authoritative_anchor_configuration_readback_sha256": "FILL_FULL_SHA256"
+  },
+  "owner_comprehensive_ratification_semantic_consumption_guard": {
+    "expected_ratification_subject_sha256": "FILL_FULL_SHA256_MATCH_TOP_LEVEL",
+    "expected_ratification_authenticated_envelope_sha256": "FILL_FULL_SHA256_MATCH_TOP_LEVEL",
+    "expected_ratification_registry_cas_result": "COMMITTED",
+    "expected_ratification_registry_poststate": "OWNER_RATIFIED_CURRENT",
+    "expected_ratification_verdict": "OWNER_RATIFIED_CURRENT",
+    "expected_ratified_scope_authorship_milestone_and_historical_decision_semantic_tuple_sha256": "FILL_FULL_SHA256",
+    "expected_ratification_registry_revision_high_water_previous_event_and_authoritative_readback_sha256": "FILL_FULL_SHA256",
+    "expected_direct_owner_authority_state": "ACTIVE_UNREVOKED",
+    "expected_direct_owner_authority_generation_revision_high_water_revocation_set_and_previous_event_sha256": "FILL_FULL_SHA256",
+    "ratification_program_epoch_pair_set_authorship_non_delegable_milestone_policy_and_historical_decision_map_match_this_intent_exactly": true,
+    "ratification_subject_and_envelope_are_finalized_before_this_successor_intent_subject": true,
+    "trusted_now_before_ratification_owner_authority_bootstrap_anchor_and_successor_intent_expiries": true,
+    "authoritative_one_way_ratification_dependency_readback_sha256": "FILL_FULL_SHA256"
+  },
+  "sealed_two_pair_base_anchor": {
+    "base_import_manifest_sha256": "40e4facb0da1822be084ca9bdbe52ebf895f0fd4e95e01613728b0f2858b6d32",
+    "package_name": "C0_CURSOR_TWO_HANDSHAKE_CANONICAL_PATH_v1",
+    "archive_sha256": "6b9701bf43d1714a1a69b01a2c0c905d02f5debb3d089173b0b6cd87ea7b3d0c",
+    "package_manifest_sha256": "7a7d8197f9f6cbb477286ad2d7bf2a0d3c6e3184e4c4d81e4a893406e957bb20",
+    "manifest_payload_aggregate_sha256": "d979c5e62fd302efc230c3a4c1b92a954781dc0f8f67ddf2af98df9f73eeb630",
+    "structural_source_inventory_sha256": "5211028af1cbff833d6b69c84580d22276353f83dbf6acd9934e3b07d9575f14",
+    "main_document_sha256": "d0f44713bef0b9f373ceb90a1891e4bb70db89104e4576ed1a88746446f51d15",
+    "two_pair_terminal_template_sha256": "f9ea0e8aacd4fb300e36b4b8832ab31ef582ee5de5cbb2901c28a4dc849184fa",
+    "strict_handshake_sequence": [
+      "CLAUDE_CURSOR",
+      "CURSOR_CODEX"
+    ],
+    "later_pair_or_party_permitted": false,
+    "analysis_only": true,
+    "live_authority_or_execution_granted": false
+  },
+  "new_program_id": "FILL_EXACT_MATCH_SUCCESSOR_BOUNDARY",
+  "new_program_epoch": "FILL_EXACT_MATCH_SUCCESSOR_BOUNDARY",
+  "old_program_permanent_fence_plan_sha256": "FILL_FULL_SHA256_MATCH_SUCCESSOR_BOUNDARY",
+  "pair_order": [
+    "CLAUDE_CURSOR",
+    "CURSOR_CODEX",
+    "CURSOR_GROK"
+  ],
+  "cursor_capacity": "FILL_FULL_SHA256_OF_EXACT_FIXED_TWO_SESSION_TWO_SLOT_ONE_PAIR_WRITER_PLAN",
+  "grok_capacity": "FILL_FULL_SHA256_OF_EXACT_ONE_GENERATION_TWO_SLOT_ONE_PAIR_WRITER_PROGRAM_SCOPED_PLAN",
+  "compiled_schema_set_sha256": "FILL_FULL_SHA256_MATCH_LATER_SCHEMA_ADMISSION_PLAN",
+  "top_level_aliases_match_nested_successor_pair_capacity_and_schema_plan_fields_exactly": true,
+  "successor_boundary": {
+    "old_two_pair_bytes_are_immutable_historical_evidence_only": true,
+    "old_two_pair_terminal_is_not_a_predecessor_gate_or_live_authority_for_this_program": true,
+    "same_program_append_or_cardinality_reinterpretation_allowed": false,
+    "new_program_id": "FILL_EXACT_DISTINCT_FROM_EVERY_OLD_PROGRAM_ID",
+    "new_program_epoch": "FILL_EXACT_STRICT_SUCCESSOR_EPOCH",
+    "new_root_epoch": "FILL_EXACT_NEVER_REUSED",
+    "new_custody_dispatch_gate_epoch": "FILL_EXACT_NEVER_REUSED",
+    "new_authority_generation_nonce_sha256": "FILL_FULL_SHA256_NEVER_REUSED",
+    "new_registry_keyspace_root_sha256": "FILL_FULL_SHA256_NEVER_REUSED",
+    "new_values_are_pairwise_distinct_from_old_values_and_not_derived_by_relabeling_old_live_rows": true,
+    "permitted_old_program_disposition_routes": [
+      "AUTHENTICATED_V1_NEVER_ACTIVATED_NONMEMBERSHIP",
+      "PERMANENT_V1_FENCE_THEN_AUTHORITATIVE_ZERO_RECONCILIATION"
+    ],
+    "transition_receipt_class": "TWO_TO_THREE_PAIR_PROGRAM_EPOCH_TRANSITION_RECEIPT",
+    "two_to_three_pair_transition_plan_sha256_excluding_future_transition_receipt_and_envelope": "FILL_FULL_SHA256",
+    "unknown_transition_outcome": "QUARANTINE_OLD_AND_PROPOSED_NEW_TRANSITION_KEYS_NO_LIVE_GATE_OR_RETRY"
+  },
+  "exact_pair_set_and_order": {
+    "pair_count": 3,
+    "ordered_pairs": [
+      "CLAUDE_CURSOR",
+      "CURSOR_CODEX",
+      "CURSOR_GROK"
+    ],
+    "pair_set_sha256": "FILL_FULL_SHA256_OF_CANONICAL_ORDERED_PAIR_SET",
+    "later_or_fourth_pair_permitted": false,
+    "global_gate_remains_frozen_until_exact_three_pair_terminal": true,
+    "intermediate_two_pair_live_terminal_or_gate_open_permitted": false,
+    "pair_one_and_pair_two_require_new_epoch_custody_rebound_operational_receipts": true,
+    "pair_three_requires_full_eligibility_seal_close_charter_context_drill_standing_readiness_and_operational_ladder": true
+  },
+  "schema_specialization_plan": {
+    "schema_specialization_map_path": "schemas/THREE_PAIR_SCHEMA_SPECIALIZATION_MAP.v1.json",
+    "expected_schema_specialization_map_document_class": "THREE_PAIR_SCHEMA_SPECIALIZATION_MAP",
+    "schema_map_subject_sha256_excluding_future_admission_receipt_and_envelope": "FILL_FULL_SHA256",
+    "required_admission_record_class": "THREE_PAIR_SCHEMA_SPECIALIZATION_ADMISSION_RECEIPT",
+    "base_cardinality_bound_templates_may_be_reused_without_specialization": false,
+    "all_state_vocabulary_pair_discriminants_dynamic_vector_membership_terminal_and_gate_consumers_are_specialized_for_exact_pair_set": true,
+    "compiled_specialization_output_class_count": 41,
+    "unique_successor_only_live_class_count": 13,
+    "identity_admitted_support_schema_class_count": 14,
+    "identity_admitted_support_schema_class_set_sha256": "1c2877eb783ec04488958c93d6e4f0df3c19f2f3c9e09306b45e825c663b0c41",
+    "exact_admitted_compiled_class_count": 68,
+    "compiled_specialization_output_class_set_sha256": "FILL_FULL_SHA256_OF_EXACT_41_CLASS_SET",
+    "identity_admitted_support_schema_classes": [
+      "AUTHENTICATED_RECORD_ENVELOPE",
+      "CURSOR_LEASE_STATE_RECEIPT",
+      "CURSOR_RECEIVER_GENERATED_PROFILE_LIVENESS_PROBE_RECEIPT",
+      "CURSOR_ROOT_CHALLENGED_RUNTIME_BINDING_RECEIPT",
+      "CURSOR_ROOT_INDEPENDENT_CORROBORATION_RECEIPT",
+      "CURSOR_ROOT_PROVISIONAL_SESSION_BINDING_RECEIPT",
+      "CURSOR_ROOT_RUNTIME_PROBE_LEDGER",
+      "CURSOR_SESSION_LEASE_RECEIPT",
+      "NONAUTHOR_CONTROL_PLANE_VERIFY_RECEIPT",
+      "NONAUTHOR_DEGRADED_CUSTODY_VERIFY_RECEIPT",
+      "PROVISIONAL_PROBE_CAPABILITY_CLOSE_RECEIPT",
+      "PROVISIONAL_PROBE_CAPABILITY_CONSUMPTION_RECEIPT",
+      "PROVISIONAL_PROBE_CAPABILITY_GRANT",
+      "TRANSPORT_DELIVERY_RECEIPT"
+    ],
+    "unique_successor_only_live_class_set_sha256": "FILL_FULL_SHA256_OF_EXACT_13_CLASS_SET",
+    "exact_admitted_compiled_class_set_sha256": "227a007c7e0ef5b3a1beb18babbddeb11cada7098959239cc6bc277835ea9043",
+    "exact_admitted_compiled_class_set_is_the_disjoint_union_of_41_specialization_outputs_14_identity_admitted_support_schemas_and_13_unique_successor_only_live_classes": true,
+    "duplicate_logical_class_derivation_count": 0,
+    "local_successor_template_to_compiled_schema_equality_manifest_sha256": "FILL_FULL_SHA256",
+    "five_local_specialization_templates_are_nonauthoritative_full_shape_successor_projections": true,
+    "local_projection_comparison_normalization_excludes_only_document_class_and_template_fields": true,
+    "local_projection_requires_unchanged_base_fields_not_present_in_the_full_shape_successor_projection": false,
+    "normalized_local_projection_and_final_compiled_schema_field_sets_conditionals_and_values_must_match_exactly": true,
+    "direct_owner_bootstrap_schema_trust_anchor_preadmitted_class_count": 5,
+    "direct_owner_bootstrap_schema_trust_anchor_is_absorbed_by_final_68_class_admission_and_is_not_a_69th_class": true,
+    "authorized_schema_admission_issuer_authenticated_binding_tuple_sha256": "FILL_FULL_SHA256",
+    "schema_admission_external_effect_budget": 0,
+    "expires_at_utc": "FILL_RFC3339"
+  },
+  "role_and_capacity_plan": {
+    "required_successor_record_class": "THREE_PAIR_ROLE_AND_CAPACITY_SUCCESSOR_RECEIPT",
+    "cursor_root_id": "CU0_CURSOR_HANDSHAKE_ROOT",
+    "cursor_max_concurrent_agent_sessions": 2,
+    "cursor_max_subagent_depth": 1,
+    "cursor_max_capacity_reserving_workflow_slots": 2,
+    "cursor_max_active_canonical_pair_writers": 1,
+    "grok_root_id": "G0_GROK_MAIN_OPERATIVE_ROOT",
+    "grok_program_scoped_max_active_runtime_generations": 1,
+    "grok_program_scoped_max_capacity_reserving_workflow_slots": 2,
+    "grok_program_scoped_max_active_canonical_pair_writers": 1,
+    "grok_prior_title_handshake_or_unrelated_pen_is_not_current_runtime_identity_or_this_program_authority": true,
+    "unrelated_grok_capacity_pen_or_authority_rows_modified_or_zeroed": false,
+    "claude_and_codex_program_scoped_max_capacity_reserving_workflow_slots": 2,
+    "claude_and_codex_program_scoped_max_active_canonical_pair_writers": 1,
+    "all_ceiling_rows_are_current_registry_rows_compared_in_each_slot_or_writer_cas": true,
+    "ceiling_expansion_by_filled_receipt_value_allowed": false
+  },
+  "runtime_and_verifier_plan": {
+    "required_runtime_activation_record_class": "THREE_PAIR_PROGRAM_RUNTIME_ACTIVATION_RECEIPT",
+    "all_four_party_roots_require_fresh_current_native_runtime_generation_or_session_bindings_in_new_epoch": true,
+    "old_session_generation_lease_fence_nonce_or_runtime_binding_import_count": 0,
+    "cursor_grok_verifier_role": "FILL_ONE_OF_CLAUDE_MAIN_OPERATIVE_ROOT_CODEX_MAIN_OPERATIVE_ROOT",
+    "cursor_grok_verifier_must_not_be_cursor_grok_pair_party_evidence_author_authority_issuer_transition_broker_or_active_relevant_writer": true,
+    "cursor_grok_verifier_unavailable_disposition": "FAIL_CLOSED_NO_PAIR_SEAL_OR_CUSTODY_SHARE_ADMISSION",
+    "verifier_route_map_sha256": "FILL_FULL_SHA256",
+    "runtime_dependency_index_sha256": "FILL_FULL_SHA256",
+    "grok_activation_dependency_order": [
+      "BASE_PACKAGE_DEPENDENCY_VERIFICATION_RECEIPT",
+      "GROK_EXECUTION_RUNTIME_PREFLIGHT_RECEIPT",
+      "GROK_PROVIDER_ROUTE_READINESS_RECEIPT",
+      "RESTORED_CAPACITY_ATTESTATION_RECEIPT",
+      "GROK_READONLY_CALIBRATION_EVIDENCE_MANIFEST",
+      "GROK_GREEN_BOOK_ADMISSION_RECEIPT",
+      "GROK_OPERATIONAL_AUTHORITY_ADMISSION_RECEIPT",
+      "THREE_PAIR_PROGRAM_RUNTIME_ACTIVATION_RECEIPT"
+    ],
+    "program_runtime_activation_must_consume_each_prior_subject_authenticated_envelope_favorable_cas_poststate_identity_and_expiry": true,
+    "program_operational_admission_latch_genesis_state": "FROZEN_PENDING_RUNTIME",
+    "runtime_activation_operational_latch_transition": "FROZEN_PENDING_RUNTIME_TO_OPERATIONAL_ALLOWED",
+    "runtime_activation_preserves_custody_gate_and_dispatch_latch_at_frozen_handshake": true
+  },
+  "custody_and_resource_plan": {
+    "live_custody_mode": "ACTIVE_STANDBY_ONLY",
+    "same_normalized_resource_max_active_mutation_controllers": 1,
+    "global_resource_normalizer_registry_and_closure_ownership_index_plan_sha256": "FILL_FULL_SHA256",
+    "one_global_index_serializes_every_principal_and_every_lease_class": true,
+    "cursor_grok_share_is_nontransitive_and_exact_workflow_function_row_and_normalized_closure_scoped": true,
+    "cursor_grok_share_grants_grok_custody_over_claude_cursor_or_cursor_codex_resources": false,
+    "standing_eligibility_is_active_resource_custody": false,
+    "secret_replication_allowed": false,
+    "opaque_broker_required_for_any_secret_or_external_effect": true,
+    "provider_deploy_git_push_blockchain_and_canonical_product_integration_effect_budget": 0
+  },
+  "readiness_and_terminal_plan": {
+    "readiness_registry_schema_sha256": "FILL_FULL_SHA256_FOR_DYNAMIC_COMPLETE_KEY_SET_THREE_ACTIVE_PAIR_HEADS_RETIRED_TOMBSTONES_COMPLETE_GENERATION_VECTOR_PROGRAM_BARRIER_AND_GLOBAL_MIN_EXPIRY",
+    "active_pair_to_current_attempt_entry_key_map_count": 3,
+    "active_pair_to_current_attempt_entry_key_map_sha256": "FILL_FULL_SHA256_FOR_EXACT_CLAUDE_CURSOR_CURSOR_CODEX_AND_CURSOR_GROK_CURRENT_ATTEMPT_KEYS",
+    "three_pair_attempt_head_map_is_preallocated_but_active_required_readiness_subset_is_initially_empty_and_grows_atomically_zero_to_one_to_two_to_three_with_the_serial_pair_operational_handshakes": true,
+    "complete_readiness_key_set_is_exact_union_of_active_pair_head_entry_keys_and_all_retired_tombstone_entry_keys": true,
+    "fixed_total_readiness_entry_count_or_pair_id_used_as_entry_key_count": 0,
+    "cursor_material_drift_invalidates_all_three_entries_in_one_barrier_advancing_transaction": true,
+    "other_dependency_drift_invalidates_every_entry_selected_by_authenticated_dependency_index": true,
+    "live_acquire_renew_dispatch_and_sink_compare_complete_current_vector_active_subset_barrier_and_global_min_expiry": true,
+    "required_terminal_record_class": "THREE_PAIR_BOUNDED_CUSTODY_TERMINAL_RECEIPT",
+    "terminal_pair_cardinality": 3,
+    "runtime_activation_program_operational_admission_latch_transition": "FROZEN_PENDING_RUNTIME_TO_OPERATIONAL_ALLOWED",
+    "terminal_preserves_program_operational_admission_latch": "OPERATIONAL_ALLOWED",
+    "terminal_custody_gate_transition": "FROZEN_HANDSHAKE_TO_LIVE_CUSTODY_OPEN",
+    "terminal_custody_dispatch_latch_transition": "FROZEN_HANDSHAKE_TO_OPERATIONAL_ALLOWED",
+    "unknown_terminal_outcome": "QUARANTINE_TERMINAL_GATE_AND_ALL_CONSUMED_KEYS_WITHOUT_OPENING_LIVE_CUSTODY"
+  },
+  "rollback_and_fail_stop_plan": {
+    "known_noncommit_before_old_fence_or_new_genesis_changes_no_state": true,
+    "old_program_may_reopen_after_permanent_fence": false,
+    "bounded_pair_or_custody_retry_requires_exact_zero_and_may_occur_only_before_a_later_pair_opens": true,
+    "pair_three_as_final_pair_may_retry_only_under_exact_attempt_head_budget_and_zero_unknown_inventory": true,
+    "later_pair_open_or_green_postterminal_expiry_and_unresolved_unknown_require_direct_owner_distinct_successor_epoch": true,
+    "automatic_cascade_rollback_or_gate_downgrade_allowed": false
+  },
+  "historical_evidence_import_policy": {
+    "immutable_byte_verified_old_pair_protocol_closed_receipts_may_be_referenced_as_historical_inputs": true,
+    "owner_comprehensive_historical_protocol_decision_map_sha256": "FILL_FULL_SHA256_MATCH_TOP_LEVEL",
+    "decision_map_exact_pair_count": 2,
+    "decision_map_exact_pair_set": [
+      "CLAUDE_CURSOR",
+      "CURSOR_CODEX"
+    ],
+    "pair_decisions": {
+      "CLAUDE_CURSOR": {
+        "decision": "FILL_ONE_OF_IMPORT_EXACT_HISTORICAL_PROTOCOL_CLOSED_RERUN_REQUIRED",
+        "exact_historical_protocol_closed_graph_sha256_or_none": "FILL_FULL_SHA256_OR_NONE",
+        "three_pair_nonauthor_verify_subject_sha256_or_none": "FILL_FULL_SHA256_OR_NONE",
+        "three_pair_nonauthor_verify_authenticated_envelope_sha256_or_none": "FILL_FULL_SHA256_OR_NONE",
+        "import_requires_verify_verdict": "VERIFY_PASS_OR_NOT_APPLICABLE",
+        "import_verifier_is_not_claude_cursor_pair_party_owner_transition_broker_evidence_author_or_conflicting_writer": true,
+        "rerun_required_has_import_graph_or_import_verify_digest_count": 0,
+        "conditional_fields_resolved_green": true
+      },
+      "CURSOR_CODEX": {
+        "decision": "FILL_ONE_OF_IMPORT_EXACT_HISTORICAL_PROTOCOL_CLOSED_RERUN_REQUIRED",
+        "exact_historical_protocol_closed_graph_sha256_or_none": "FILL_FULL_SHA256_OR_NONE",
+        "three_pair_nonauthor_verify_subject_sha256_or_none": "FILL_FULL_SHA256_OR_NONE",
+        "three_pair_nonauthor_verify_authenticated_envelope_sha256_or_none": "FILL_FULL_SHA256_OR_NONE",
+        "import_requires_verify_verdict": "VERIFY_PASS_OR_NOT_APPLICABLE",
+        "import_verifier_is_not_cursor_codex_pair_party_owner_transition_broker_evidence_author_or_conflicting_writer": true,
+        "c0_codex_may_verify_this_import": false,
+        "rerun_required_has_import_graph_or_import_verify_digest_count": 0,
+        "conditional_fields_resolved_green": true
+      }
+    },
+    "import_decision_requires_exact_closed_graph_owner_historical_decision_and_recused_three_pair_nonauthor_verify_pass": true,
+    "rerun_required_decision_requires_the_complete_new_epoch_protocol_ladder_and_fresh_pair_milestone_orders": true,
+    "no_separate_or_unlisted_historical_import_receipt_class_is_required_or_permitted": true,
+    "decision_map_is_bound_by_this_direct_owner_intent_and_the_prior_comprehensive_ratification_semantic_tuple": true,
+    "new_epoch_pair_one_and_pair_two_custody_charter_context_standing_readiness_and_operational_receipts_must_be_new": true,
+    "old_live_authority_session_generation_lease_slot_closure_readiness_nonce_fence_or_secret_import_count": 0
+  },
+  "direct_owner_milestone_order_and_authorship_law": {
+    "direct_owner_is_the_author_and_authority_principal_for_this_successor_program": true,
+    "c0_role": "COAUTHOR_AND_COMPILER_WITH_NO_UNILATERAL_OWNER_PAIR_SEAL_OR_OPERATIONAL_CLOSE_AUTHORITY",
+    "c0_may_self_verify_cursor_codex_pair": false,
+    "bootstrap_or_program_policy_predelegates_pair_seal_issuance_authority": false,
+    "bootstrap_or_program_policy_predelegates_pair_operational_close_authority": false,
+    "required_fresh_direct_owner_milestone_order_classes_whose_schemas_are_authorized_but_whose_concrete_issuance_is_not_predelegated": [
+      "OWNER_PAIR_SEAL_START_ORDER",
+      "OWNER_PAIR_OPERATIONAL_CLOSE_ORDER"
+    ],
+    "required_prior_direct_owner_comprehensive_ratification_record_class": "OWNER_COMPREHENSIVE_THREE_PAIR_RATIFICATION_RECEIPT",
+    "comprehensive_ratification_is_a_prior_dependency_and_never_substitutes_for_either_later_per_pair_order": true,
+    "seal_start_order_is_fresh_per_pair_and_attempt_after_exact_eligible_receipt_and_complete_digest_map_exist": true,
+    "seal_start_order_binds_program_pair_pair_epoch_protocol_attempt_eligible_receipt_digest_map_owner_event_and_expiry": true,
+    "seal_start_order_is_consumed_before_one_shot_pair_seal_authority_admission": true,
+    "operational_close_order_is_fresh_per_pair_and_attempt_after_exact_sealed_side_return_and_nonauthor_verify_graph_exists": true,
+    "operational_close_order_binds_program_pair_pair_epoch_protocol_attempt_seal_side_returns_verify_graph_owner_event_and_expiry": true,
+    "operational_close_order_is_consumed_before_pair_operational_close": true,
+    "unknown_or_not_yet_existing_evidence_may_be_prebound_by_either_order": false,
+    "unknown_order_or_consuming_cas_outcome_quarantines_the_exact_order_key_and_attempt_without_alternate_retry": true
+  },
+  "authorized_record_classes": [
+    "OWNER_COMPREHENSIVE_THREE_PAIR_RATIFICATION_RECEIPT",
+    "OWNER_PAIR_SEAL_START_ORDER",
+    "OWNER_PAIR_OPERATIONAL_CLOSE_ORDER",
+    "BASE_PACKAGE_DEPENDENCY_VERIFICATION_RECEIPT",
+    "GROK_EXECUTION_RUNTIME_PREFLIGHT_RECEIPT",
+    "GROK_PROVIDER_ROUTE_READINESS_RECEIPT",
+    "RESTORED_CAPACITY_ATTESTATION_RECEIPT",
+    "GROK_READONLY_CALIBRATION_EVIDENCE_MANIFEST",
+    "GROK_GREEN_BOOK_ADMISSION_RECEIPT",
+    "GROK_OPERATIONAL_AUTHORITY_ADMISSION_RECEIPT",
+    "THREE_PAIR_SCHEMA_SPECIALIZATION_ADMISSION_RECEIPT",
+    "TWO_TO_THREE_PAIR_PROGRAM_EPOCH_TRANSITION_RECEIPT",
+    "CURSOR_GROK_CUSTODY_SHARE_ADMISSION_RECEIPT"
+  ],
+  "authorized_record_class_count": 13,
+  "authorized_record_class_set_sha256": "FILL_FULL_SHA256_OF_EXACT_SORTED_13_CLASS_SET",
+  "authorized_record_classes_are_the_exact_unique_successor_only_set_and_do_not_include_the_separately_bounded_specialized_or_identity_support_sets": true,
+  "unique_13_class_operation_and_issuer_delegation_map": {
+    "OWNER_COMPREHENSIVE_THREE_PAIR_RATIFICATION_RECEIPT": "DIRECT_OWNER_ONLY__RATIFY_EXACT_PACKAGE_PROGRAM_PAIR_SET_HISTORICAL_DECISIONS_AND_NONDELEGABLE_MILESTONE_POLICY",
+    "OWNER_PAIR_SEAL_START_ORDER": "DIRECT_OWNER_ONLY__ISSUE_ONE_FRESH_EXACT_PAIR_ATTEMPT_SEAL_START_ORDER_AFTER_ELIGIBILITY_GRAPH_EXISTS",
+    "OWNER_PAIR_OPERATIONAL_CLOSE_ORDER": "DIRECT_OWNER_ONLY__ISSUE_ONE_FRESH_EXACT_PAIR_ATTEMPT_OPERATIONAL_CLOSE_ORDER_AFTER_SEAL_SIDE_RETURN_AND_VERIFY_GRAPH_EXISTS",
+    "BASE_PACKAGE_DEPENDENCY_VERIFICATION_RECEIPT": "DIRECT_OWNER_EPOCH_SUCCESSOR_AUTHORITY_WITH_RECUSED_READONLY_VERIFIER__VERIFY_EXACT_SEALED_BASE_DEPENDENCY_FOR_THE_PROPOSED_SUCCESSOR_IDENTITY_BEFORE_TRANSITION_ONLY",
+    "GROK_EXECUTION_RUNTIME_PREFLIGHT_RECEIPT": "PREACTIVATION_ONBOARDING_AUTHORITY_FOR_INITIAL_PREKEY_RENEWAL_PRE_RUNTIME_WITH_AUTHORITY_PRESENT_FIRST_HEAD_ADVANCE_RESTORE_FROM_BLOCKED_PREACTIVATION_OR_PRE_RUNTIME_OBSERVE_ADVERSE_AND_FREEZE__OPERATIONAL_AUTHORITY_FOR_POSTACTIVATION_LIVE_FIRST_HEAD_ADVANCE_OR_PRETERMINAL_OR_POSTTERMINAL_OPERATIONAL_ALLOWED_OBSERVE_ADVERSE_AND_FREEZE__RECOVERY_REATTESTATION_AUTHORITY_FOR_ORDERED_FROZEN_RECOVERY_OR_POSTACTIVATION_OBSERVE_ADVERSE_AND_FREEZE_ALREADY_FROZEN_PENDING_SUCCESSOR_PRESERVE_WITH_EXACT_PRIOR_COMMITTED_CONTROL_PLANE_OR_DEPENDENCY_FREEZE_LINEAGE__ONLY_EXACT_ROUTE_NEUTRAL_PREFLIGHT_OPERATIONS",
+    "GROK_PROVIDER_ROUTE_READINESS_RECEIPT": "PREACTIVATION_ONBOARDING_AUTHORITY_FOR_INITIAL_PREKEY_RENEWAL_RESTORE_FROM_BLOCKED_PREACTIVATION_OR_PRE_RUNTIME_OBSERVE_ADVERSE_AND_FREEZE__OPERATIONAL_AUTHORITY_FOR_LIVE_FIRST_HEAD_ADVANCE_OR_PRETERMINAL_OR_POSTTERMINAL_OPERATIONAL_ALLOWED_OBSERVE_ADVERSE_AND_FREEZE__RECOVERY_REATTESTATION_AUTHORITY_FOR_ORDERED_FROZEN_RECOVERY_OR_POSTACTIVATION_OBSERVE_ADVERSE_AND_FREEZE_ALREADY_FROZEN_PENDING_SUCCESSOR_PRESERVE_WITH_EXACT_PRIOR_COMMITTED_CONTROL_PLANE_OR_DEPENDENCY_FREEZE_LINEAGE__ONLY_EXACT_SAME_ROUTE_READINESS_OPERATIONS",
+    "RESTORED_CAPACITY_ATTESTATION_RECEIPT": "PREACTIVATION_ONBOARDING_AUTHORITY_FOR_INITIAL_PREKEY_RENEWAL_INCLUDING_RENEW_RESTORED_CURRENT_OR_PRE_RUNTIME_OBSERVE_ADVERSE_AND_FREEZE_FROM_RESTORED_CURRENT__OPERATIONAL_AUTHORITY_FOR_LIVE_FIRST_HEAD_ADVANCE_OR_PRETERMINAL_OR_POSTTERMINAL_OPERATIONAL_ALLOWED_OBSERVE_ADVERSE_AND_FREEZE_FROM_RESTORED_CURRENT__RECOVERY_REATTESTATION_AUTHORITY_FOR_ORDERED_FROZEN_RECOVERY_OR_POSTACTIVATION_OBSERVE_ADVERSE_AND_FREEZE_ALREADY_FROZEN_PENDING_SUCCESSOR_PRESERVE_WITH_EXACT_PRIOR_COMMITTED_CONTROL_PLANE_OR_DEPENDENCY_FREEZE_LINEAGE__ONLY_EXACT_INITIAL_CAPACITY_ADMISSION_RENEW_RESTORED_CURRENT_RESTORE_AFTER_BLOCKED_RESTORE_AFTER_INSUFFICIENT_REATTEST_AFTER_STALE_OR_OBSERVE_ADVERSE_FROM_RESTORED_CURRENT_SUBOPERATIONS",
+    "GROK_READONLY_CALIBRATION_EVIDENCE_MANIFEST": "PREACTIVATION_ONBOARDING_AUTHORITY_FOR_INITIAL_PREKEY_RENEWAL_OR_PRE_RUNTIME_OBSERVE_ADVERSE_AND_FREEZE__OPERATIONAL_AUTHORITY_FOR_LIVE_FIRST_HEAD_ADVANCE_OR_PRETERMINAL_OR_POSTTERMINAL_OPERATIONAL_ALLOWED_OBSERVE_ADVERSE_AND_FREEZE__RECOVERY_REATTESTATION_AUTHORITY_FOR_ORDERED_FROZEN_RECOVERY_OR_POSTACTIVATION_OBSERVE_ADVERSE_AND_FREEZE_ALREADY_FROZEN_PENDING_SUCCESSOR_PRESERVE_WITH_EXACT_PRIOR_COMMITTED_CONTROL_PLANE_OR_DEPENDENCY_FREEZE_LINEAGE__ONLY_EXACT_READONLY_CALIBRATION_RECUSED_AUDIT_AND_OBSERVED_ADVERSE_SENTINEL_OPERATIONS_WITH_RECEIPT_ISSUANCE_EFFECTS_ZERO",
+    "GROK_GREEN_BOOK_ADMISSION_RECEIPT": "PREACTIVATION_ONBOARDING_AUTHORITY_FOR_INITIAL_PREKEY_RENEWAL_OR_PRE_RUNTIME_OBSERVE_ADVERSE_AND_FREEZE__OPERATIONAL_AUTHORITY_FOR_LIVE_FIRST_HEAD_ADVANCE_OR_PRETERMINAL_OR_POSTTERMINAL_OPERATIONAL_ALLOWED_OBSERVE_ADVERSE_AND_FREEZE__RECOVERY_REATTESTATION_AUTHORITY_FOR_ORDERED_FROZEN_RECOVERY_OR_POSTACTIVATION_OBSERVE_ADVERSE_AND_FREEZE_ALREADY_FROZEN_PENDING_SUCCESSOR_PRESERVE_WITH_EXACT_PRIOR_COMMITTED_CONTROL_PLANE_OR_DEPENDENCY_FREEZE_LINEAGE__ONLY_EXACT_GREEN_BOOK_ADMISSION_IDENTITY_PRESERVING_RENEWAL_OR_NONFAVORABLE_SENTINEL_FREEZE_OPERATIONS",
+    "GROK_OPERATIONAL_AUTHORITY_ADMISSION_RECEIPT": "DIRECT_OWNER_AUTHORS_THE_RECEIPT_OR_EXACT_OWNER_INTENT_DELEGATES_ITS_ISSUER_UNDER_PREACTIVATION_ONBOARDING_AUTHORITY_FOR_INITIAL_OR_PRE_RUNTIME_CURRENT_TUPLE_RENEWAL_INDEPENDENT_OPERATIONAL_AUTHORITY_FOR_POSTACTIVATION_LIVE_CURRENT_TUPLE_RENEWAL_RECOVERY_REATTESTATION_AUTHORITY_FOR_FROZEN_ORDERED_DEPENDENCY_RECOVERY_OR_EXACT_DIRECT_OWNER_EPOCH_SUCCESSOR_AUTHORITY_OR_SAFETY_RECONCILIATION_AUTHORITY_FOR_OBSERVE_REVOCATION_AND_FREEZE__REVOCATION_USES_AN_INLINE_OPERATION_SCOPED_PRECOMMIT_SIGNATURE_NOT_A_NEW_RECORD_CLASS__NO_UNTYPED_PRIOR_KEY_EVENT_AND_TARGET_GROK_AUTHORITY_NEVER_SELF_ISSUES__COMMITTED_REVOCATION_IS_TERMINAL_FOR_THIS_PROGRAM",
+    "THREE_PAIR_SCHEMA_SPECIALIZATION_ADMISSION_RECEIPT": "DIRECT_OWNER_OR_EXACT_OWNER_DELEGATED_SCHEMA_ADMISSION_AUTHORITY__ADMIT_EXACT_68_CLASS_SET_AND_ABSORB_FIVE_CLASS_BOOTSTRAP_ONLY",
+    "TWO_TO_THREE_PAIR_PROGRAM_EPOCH_TRANSITION_RECEIPT": "DIRECT_OWNER_EPOCH_SUCCESSOR_AUTHORITY__EXACTLY_ONE_OF_PROVE_V1_NEVER_ACTIVATED_AND_INITIALIZE_V2_OR_PERMANENTLY_FENCE_V1_WITH_NO_V2_INITIALIZATION_OR_RECONCILE_EXACT_PRIOR_PERMANENT_FENCE_TO_AUTHORITATIVE_ZERO_AND_INITIALIZE_V2__SELECTED_OPERATION_GUARD_PRESTATE_OLD_DISPOSITION_V2_LATCH_POSTSTATE_RESULT_AND_READBACK_MUST_MATCH_WITH_ALL_OTHER_BRANCHES_NOT_APPLICABLE",
+    "CURSOR_GROK_CUSTODY_SHARE_ADMISSION_RECEIPT": "OPERATIONAL_AUTHORITY_WITH_EXACT_OWNER_ADMITTED_CURSOR_GROK_CUSTODY_SHARE_INITIAL_OR_FENCED_IDENTICAL_RENEWAL_OPERATION_SUBTYPE__DIRECT_OWNER_OR_EXACT_OWNER_ADMITTED_NONPARTY_SHARE_BROKER_ONLY__CURSOR_AND_GROK_PAIR_PARTY_SELF_ISSUER_COUNT_ZERO__EXACT_POSTTERMINAL_SCOPE_CURRENT_DEPENDENCIES_BOUNDED_FUTURE_EXPIRY_AND_ZERO_OVERLAPPING_INVENTORY_ONLY"
+  },
+  "unique_13_class_operation_and_issuer_delegation_map_sha256": "FILL_FULL_SHA256_MATCH_SCHEMA_ADMISSION_AND_PROGRAM_POLICY",
+  "class_schema_authorization_does_not_preissue_or_predelegate_any_concrete_milestone_order": true,
+  "compiled_41_class_set_is_separately_authorized_by_exact_schema_admission_digest_class_set_and_owner_operation_issuer_map_equality": true,
+  "compiled_41_class_operation_and_issuer_delegation_map": {
+    "THREE_PAIR_CONTROL_PLANE_READINESS_RECEIPT": "DIRECT_OWNER_OR_EXACT_ADMITTED_CONTROL_PLANE_ATTESTATION_SUCCESSOR_AUTHORITY__ONLY_SCHEMA_ENUMERATED_INSTALL_APPEND_RENEW_FREEZE_AND_ALREADY_FROZEN_OPERATIONS",
+    "THREE_PAIR_CROSS_VENDOR_PACKET": "EXACT_AUTHENTICATED_PARTY_OR_OWNER_ADMITTED_TRANSPORT_SENDER__CREATE_EXACT_PAIR_SCOPED_PACKET_ONLY",
+    "THREE_PAIR_CURRENT_AUTHORITY_ROLE_GUARD": "AUTHORITATIVE_CONTROL_PLANE_ROLE_AND_REVOCATION_REGISTRY__MATERIALIZE_EXACT_OPERATION_SCOPED_CURRENT_GUARD_ONLY",
+    "THREE_PAIR_PROGRAM_RUNTIME_ACTIVATION_RECEIPT": "PROGRAM_RUNTIME_ACTIVATION_AUTHORITY_FOR_ONE_INITIAL_FOUR_PRINCIPAL_COMPOSITE_OR_RECOVERY_REATTESTATION_AUTHORITY_FOR_POST_CONTROL_PLANE_DEPENDENCY_RECOVERY_LATCH_REOPEN_WITH_NO_SECOND_INITIAL_ACTIVATION",
+    "THREE_PAIR_CURSOR_WORKFLOW_SLOT_LEASE_RECEIPT": "CURRENT_CURSOR_SESSION_HOLDER_OR_ADMITTED_SLOT_BROKER_OR_SAFETY_RECONCILER_AS_OPERATION_DISCRIMINATED__ONLY_SCHEMA_ENUMERATED_SLOT_LIFECYCLE",
+    "THREE_PAIR_CUSTODY_ATTEMPT_ABORT_OR_SUCCESSOR_RECEIPT": "SAFETY_RECONCILIATION_AUTHORITY_WITH_EXACT_CUSTODY_ATTEMPT_ABORT_ONLY_RETIREMENT_ROLLBACK_ZERO_EXPANSION_SUBTYPE__OR_OPERATIONAL_AUTHORITY_WITH_EXACT_BOUNDED_CUSTODY_SUCCESSOR_HEAD_INITIALIZATION_SUBTYPE_FOR_ABORT_AND_OPEN_SUCCESSOR_OR_OPEN_SUCCESSOR_AFTER_ABORT_ONLY__DIRECT_OWNER_OR_EXACT_OWNER_ADMITTED_NONPARTY_CUSTODY_RECOVERY_BROKER_ONLY__SELECTED_OPERATION_GUARD_PHASE_LATCH_GATE_HEAD_VECTOR_READINESS_CHARTER_GLOBAL_SEQUENCE_RESULT_AND_READBACK_ARE_ATOMIC",
+    "THREE_PAIR_CUSTODY_RUNTIME_READINESS_INVALIDATION_AND_FREEZE_RECEIPT": "SAFETY_RECONCILIATION_AUTHORITY_ONLY__INVALIDATE_EXACT_DEPENDENCY_INDEX_ROWS_AND_FREEZE_ONLY__NO_RECOVERY_AUTHORITY_ALIAS",
+    "THREE_PAIR_CUSTODY_RUNTIME_READINESS_REATTESTATION_RECEIPT": "OPERATIONAL_AUTHORITY_WITH_EXACT_READINESS_INITIAL_ATTESTATION_CURRENT_IDENTITY_PRESERVING_RENEWAL_OR_FROZEN_GATE_REATTESTATION_WITH_ALREADY_OPERATIONAL_LATCH_NO_LATCH_REOPEN_SUBTYPE_WHILE_OPERATIONAL_ALLOWED__OR_RECOVERY_REATTESTATION_AUTHORITY_WITH_EXACT_READINESS_FROZEN_OR_DEGRADED_TO_FULL_REATTESTATION_SUBTYPE_WHILE_FROZEN_PENDING_SUCCESSOR__DIRECT_OWNER_OR_EXACT_OWNER_ADMITTED_NONPARTY_READINESS_BROKER_ONLY__PAIR_PARTY_AND_C0_SELF_ISSUER_COUNT_ZERO",
+    "THREE_PAIR_CUSTODY_SYMMETRY_ELIGIBILITY_ADMISSION_RECEIPT": "OPERATIONAL_AUTHORITY_WITH_EXACT_CUSTODY_SYMMETRY_STANDING_ELIGIBILITY_ADMISSION_SUBTYPE__DIRECT_OWNER_OR_EXACT_OWNER_ADMITTED_NONPARTY_CUSTODY_ELIGIBILITY_BROKER_ONLY__PAIR_PARTY_AND_C0_SELF_ISSUER_COUNT_ZERO__ADMIT_EXACT_CURRENT_PAIR_ATTEMPT_WORKFLOW_FUNCTION_AND_CLOSURE_SCOPE_ONLY",
+    "THREE_PAIR_DEGRADED_CUSTODY_RUNTIME_READINESS_RECEIPT": "OPERATIONAL_AUTHORITY_WITH_EXACT_DEGRADED_CURRENT_IDENTITY_PRESERVING_RENEWAL_OR_FROZEN_GATE_DEGRADED_REATTESTATION_WITH_ALREADY_OPERATIONAL_LATCH_NO_LATCH_REOPEN_SUBTYPE_WHILE_OPERATIONAL_ALLOWED__OR_RECOVERY_REATTESTATION_AUTHORITY_WITH_EXACT_FROZEN_DEGRADED_REATTESTATION_SUBTYPE_WHILE_FROZEN_PENDING_SUCCESSOR__RECUSED_DEGRADED_VERIFY_REQUIRED__DIRECT_OWNER_OR_EXACT_OWNER_ADMITTED_NONPARTY_DEGRADED_READINESS_BROKER_ONLY__LOST_PRINCIPAL_SUBSTITUTE_ORIGINAL_PAIR_PARTIES_AND_C0_SELF_ISSUER_COUNT_ZERO",
+    "THREE_PAIR_DISJOINT_RESOURCE_SCOPE_PROOF": "RECUSED_NONAUTHOR_SCOPE_VERIFIER__ATTEST_EXACT_NORMALIZED_DISJOINTNESS_READONLY_ONLY",
+    "THREE_PAIR_FUNCTIONAL_PARITY_AND_FAILOVER_DRILL_RECEIPT": "OWNER_ADMITTED_SYNTHETIC_DRILL_BROKER_WITH_RECUSED_VERIFICATION__EXECUTE_EXACT_ZERO_EXTERNAL_EFFECT_BIDIRECTIONAL_DRILL_ONLY",
+    "THREE_PAIR_INTER_PAIR_BARRIER_RECEIPT": "OPERATIONAL_AUTHORITY_WITH_EXACT_SERIAL_INTER_PAIR_BARRIER_ZERO_SNAPSHOT_SUBTYPE__DIRECT_OWNER_OR_EXACT_OWNER_ADMITTED_NONPARTY_SEQUENCE_BROKER_ONLY__PAIR_PARTY_AND_C0_SELF_ISSUER_COUNT_ZERO__ADVANCE_ONLY_THE_EXACT_NEXT_PAIR_AFTER_PHASE_PREDECESSOR_AND_ZERO_SNAPSHOT",
+    "THREE_PAIR_NONAUTHOR_CUSTODY_VERIFY_RECEIPT": "EXACT_RECUSED_NONAUTHOR_CUSTODY_VERIFIER__VERIFY_EXACT_CUSTODY_GRAPH_READONLY_ONLY",
+    "THREE_PAIR_NONAUTHOR_VERIFY_RECEIPT": "EXACT_RECUSED_NONAUTHOR_VERIFIER__BOOTSTRAP_HISTORICAL_IMPORT_GRAPH_VERIFY_OR_LIVE_PRESEAL_GRAPH_VERIFY_AS_MODE_DISCRIMINATED",
+    "THREE_PAIR_NONPARTY_PAIR_ELIGIBILITY_RECEIPT": "EXACT_RECUSED_NONPARTY_ELIGIBILITY_VERIFIER__ATTEST_EXACT_PAIR_ELIGIBILITY_GRAPH_READONLY_ONLY",
+    "OWNER_THREE_PAIR_PROGRAM_EPOCH_SUCCESSOR_INTENT": "DIRECT_OWNER_ONLY__AUTHOR_EXACT_SUCCESSOR_INTENT_WITHOUT_LIVE_EFFECT",
+    "THREE_PAIR_OWNER_PAIR_CONTRIBUTION_ADMISSION": "DIRECT_OWNER_EPOCH_SUCCESSOR_AUTHORITY_OR_OPERATIONAL_AUTHORITY_WITH_EXACT_OWNER_BOUND_FRESH_ONE_USE_PAIR_CONTRIBUTION_ADMISSION_SUBTYPE__FRESH_V2_PAIR_ATTEMPT_OWNER_CONTRIBUTION_ADMISSION_CREATE_ONCE_ADMITTED_CURRENT_UNUSED_ROW_AND_ALLOW_ONLY_THE_EXACT_PAIR_ELIGIBILITY_CAS_TO_CONSUME_IT_WITH_ZERO_SEAL_CLOSE_CUSTODY_PEN_RESOURCE_SECRET_OR_EXTERNAL_EFFECT_AUTHORITY",
+    "THREE_PAIR_PAIR_ATTEMPT_ABORT_RECEIPT": "SAFETY_RECONCILIATION_AUTHORITY_WITH_EXACT_OPERATION_SPLIT__ABORT_ONLY_TERMINAL_FAIL_STOP_TO_PAIR_ATTEMPT_ABORT_RETIREMENT_TERMINAL_FAIL_STOP__ABORT_AND_PREALLOCATE_SUCCESSOR_REFERENCE_TO_PAIR_ATTEMPT_ABORT_RETIREMENT_AND_PREALLOCATED_SUCCESSOR_REFERENCE__DIRECT_OWNER_OR_EXACT_OWNER_ADMITTED_NONPARTY_PAIR_RECOVERY_BROKER_ONLY__PREALLOCATION_INSTALLS_ONLY_ONE_RETRY_REFERENCE_READINESS_KEY_ACTIVE_MAP_VECTOR_AND_RESERVED_NEVER_USED_HEAD_KEY_NONMEMBERSHIP_WITH_ZERO_NEW_LIVE_AUTHORITY_CAPACITY_DISPATCH_WRITE_OR_EFFECT",
+    "THREE_PAIR_PAIR_ELIGIBILITY_EVIDENCE_MANIFEST": "EXACT_PAIR_EVIDENCE_MANIFEST_ISSUER_WITH_RECUSED_VERIFY_ROUTE__FINALIZE_EXACT_XX01_TO_XX08_AND_SIDE_BUNDLE_DIGEST_MAP_ONLY",
+    "THREE_PAIR_PAIR_ELIGIBILITY_STATE_ADMISSION_RECEIPT": "OPERATIONAL_AUTHORITY_WITH_EXACT_PAIR_ELIGIBILITY_ADMISSION_AND_OWNER_CONTRIBUTION_CONSUMPTION_SUBTYPE__DIRECT_OWNER_OR_EXACT_OWNER_ADMITTED_NONPARTY_ELIGIBILITY_STATE_BROKER_ONLY__PAIR_PARTY_AND_C0_SELF_ISSUER_COUNT_ZERO__COMMIT_EXACT_OPEN_TO_ELIGIBLE_PAIR_AND_GLOBAL_SEQUENCE_CAS_AND_CONSUME_THE_EXACT_CURRENT_OWNER_CONTRIBUTION_ROW_ONLY",
+    "THREE_PAIR_PAIR_OPEN_RECEIPT": "OPERATIONAL_AUTHORITY_WITH_EXACT_SERIAL_PAIR_OPEN_AND_SLOT_RESERVATION_SUBTYPE__DIRECT_OWNER_OR_EXACT_OWNER_ADMITTED_NONPARTY_PAIR_OPEN_BROKER_ONLY__PAIR_PARTY_AND_C0_SELF_ISSUER_COUNT_ZERO__OPEN_ONLY_THE_EXACT_NEXT_PAIR_FROM_TRANSITION_OR_PREALLOCATED_SUCCESSOR_ROW_AND_ATOMICALLY_ACQUIRE_ONLY_THE_SCHEMA_ENUMERATED_PAIR_EVIDENCE_SLOTS_AND_CLOSURES",
+    "THREE_PAIR_PAIR_OPERATIONAL_CLOSE_RECEIPT": "OPERATIONAL_AUTHORITY_WITH_EXACT_FRESH_DIRECT_OWNER_OPERATIONAL_CLOSE_ORDER_CONSUMER_SUBTYPE__DIRECT_OWNER_OR_EXACT_OWNER_ADMITTED_NONPARTY_OPERATIONAL_CLOSE_BROKER_ONLY__COMMIT_SEALED_TO_CLOSED_AND_CONSUME_THE_ONE_USE_OWNER_CLOSE_ORDER_ONLY",
+    "THREE_PAIR_PAIR_OPERATIONAL_HANDSHAKE_RECEIPT": "OPERATIONAL_AUTHORITY_WITH_EXACT_SERIAL_PAIR_OPERATIONAL_HANDSHAKE_AND_READINESS_SUBSET_PROMOTION_SUBTYPE__DIRECT_OWNER_OR_EXACT_OWNER_ADMITTED_NONPARTY_HANDSHAKE_BROKER_ONLY__CLAUDE_CURSOR_CODEX_GROK_PAIR_PARTY_AND_C0_SELF_ISSUER_COUNT_ZERO__COMMIT_EXACT_SERIAL_PAIR_OPERATIONAL_GREEN_AND_ZERO_TO_ONE_TO_TWO_TO_THREE_READINESS_SUBSET_PROMOTION_ONLY",
+    "THREE_PAIR_PAIR_REJECTION_OR_QUARANTINE_RECEIPT": "SAFETY_RECONCILIATION_AUTHORITY_WITH_EXACT_PAIR_REJECTION_OR_QUARANTINE_EVIDENCE_SUBTYPE__DIRECT_OWNER_OR_EXACT_OWNER_ADMITTED_NONPARTY_PAIR_SAFETY_RECONCILER_ONLY__BIND_EXACT_FAILED_RESULT_CURRENT_GUARD_RESERVATION_AND_AUTHORITATIVE_READBACK_WITH_NO_RETRY_AUTHORITY",
+    "THREE_PAIR_PAIR_SEAL_AUTHORITY_ADMISSION": "OPERATIONAL_AUTHORITY_WITH_EXACT_FRESH_DIRECT_OWNER_SEAL_START_ORDER_CONSUMER_SUBTYPE__DIRECT_OWNER_OR_EXACT_OWNER_ADMITTED_NONPARTY_SEAL_AUTHORITY_BROKER_ONLY__ADMIT_ONE_SHOT_EXACT_PAIR_ATTEMPT_SEAL_AUTHORITY_AND_CONSUME_THE_OWNER_ORDER_ONLY",
+    "THREE_PAIR_PAIR_SEAL_RECEIPT": "OPERATIONAL_AUTHORITY_WITH_EXACT_ONE_SHOT_PAIR_SEAL_CAPABILITY_CONSUMER_SUBTYPE__DIRECT_OWNER_OR_EXACT_OWNER_ADMITTED_NONPARTY_PAIR_SEAL_BROKER_ONLY__COMMIT_ELIGIBLE_TO_SEALED_AND_CONSUME_THE_ONE_SHOT_SEAL_AUTHORITY_ONLY",
+    "THREE_PAIR_PAIR_SIDE_RETURN": "EXACT_AUTHENTICATED_PAIR_SIDE_PRINCIPAL__RETURN_OWN_FINALIZED_SIDE_DIGEST_MAP_ONLY",
+    "THREE_PAIR_PARTY_OR_VERIFIER_RUNTIME_BINDING": "PROGRAM_RUNTIME_ACTIVATION_AUTHORITY_FOR_INITIAL_PRINCIPAL_BINDING__OPERATIONAL_AUTHORITY_FOR_CURRENT_PRINCIPAL_BINDING__RECOVERY_REATTESTATION_AUTHORITY_FOR_FROZEN_RECOVERY_PRINCIPAL_BINDING__NONAUTHOR_EVIDENCE_VERIFIER_AUTHORITY_FOR_RECUSED_VERIFIER_BINDING__EXACT_BINDING_PURPOSE_PHASE_RUNTIME_LEASE_AND_CURRENT_GUARD_DISCRIMINATION_ONLY",
+    "THREE_PAIR_PRINCIPAL_RUNTIME_GENERATION_LEASE_RECEIPT": "PROGRAM_RUNTIME_ACTIVATION_AUTHORITY_FOR_INITIAL_V2_RUNTIME_ACTIVATION_START__OPERATIONAL_AUTHORITY_FOR_HEARTBEAT_IDENTICAL_MATERIAL_OR_SUCCESSOR_AFTER_RECONCILIATION__RECOVERY_REATTESTATION_AUTHORITY_FOR_FROZEN_RECOVERY_RUNTIME_START_OR_REBIND__SAFETY_RECONCILIATION_AUTHORITY_FOR_STOP_OR_QUARANTINE__ONLY_SCHEMA_RUNTIME_GENERATION_LIFECYCLE",
+    "THREE_PAIR_PRINCIPAL_WORKFLOW_SLOT_LEASE_RECEIPT": "CURRENT_PRINCIPAL_RUNTIME_HOLDER_OR_ADMITTED_SLOT_BROKER_OR_SAFETY_RECONCILER_AS_OPERATION_DISCRIMINATED__ONLY_SCHEMA_SLOT_LIFECYCLE",
+    "THREE_PAIR_PROGRAM_CUSTODY_CONTROL_POLICY": "DIRECT_OWNER_OR_EXACT_OWNER_POLICY_ADMISSION_AUTHORITY__ADMIT_EXACT_INERT_POLICY_AND_TRANSITION_ACTIVATE_POINTER_ONLY",
+    "THREE_PAIR_RECEIVER_SEMANTIC_DISPOSITION": "EXACT_AUTHENTICATED_PACKET_RECEIVER__ACCEPT_REJECT_QUARANTINE_OR_EXPIRE_EXACT_PACKET_SEMANTICS_ONLY",
+    "THREE_PAIR_RESOURCE_CUSTODY_LEASE_RECEIPT": "EXACT_CURRENT_HOLDER_OR_ADMITTED_CUSTODY_BROKER_OR_SAFETY_RECONCILER_AS_OPERATION_DISCRIMINATED__ONLY_SCHEMA_RESOURCE_LEASE_LIFECYCLE_WITH_CURRENT_TERMINAL_READINESS_SHARE_AND_HEAD_GUARDS",
+    "THREE_PAIR_ROLE_AND_CAPACITY_SUCCESSOR_RECEIPT": "DIRECT_OWNER_EPOCH_SUCCESSOR_AUTHORITY__ADMIT_EXACT_INERT_ROLE_CAPACITY_PLAN_AND_TRANSITION_INITIALIZE_ROWS_ONLY",
+    "THREE_PAIR_SIDE_CONTRIBUTION_BUNDLE": "EXACT_AUTHENTICATED_PAIR_SIDE_PRINCIPAL__FINALIZE_OWN_CONTRIBUTION_BUNDLE_ONLY",
+    "THREE_PAIR_BOUNDED_CUSTODY_TERMINAL_RECEIPT": "OPERATIONAL_AUTHORITY_WITH_EXACT_THREE_PAIR_BOUNDED_CUSTODY_TERMINAL_JOIN_AND_GATE_OPEN_SUBTYPE__DIRECT_OWNER_OR_EXACT_OWNER_ADMITTED_NONPARTY_TERMINAL_BROKER_ONLY__CLAUDE_CURSOR_CODEX_GROK_PAIR_PARTY_AND_C0_SELF_ISSUER_COUNT_ZERO__COMMIT_EXACT_THREE_PAIR_TERMINAL_AND_OPEN_ONLY_THE_NEW_CUSTODY_GATE_AND_DISPATCH_LATCH_AFTER_ZERO_INVENTORY_AND_COMPLETE_CURRENT_DEPENDENCY_READBACK",
+    "THREE_PAIR_WORKFLOW_CONTINUITY_CAPSULE": "EXACT_PAIR_PARTIES_AND_OWNER_ADMITTED_CONTEXT_BRIDGE_AUTHORITY__FINALIZE_SANITIZED_WORKFLOW_CONTEXT_CAPSULE_ONLY",
+    "THREE_PAIR_WORKFLOW_CUSTODY_CHARTER": "OPERATIONAL_AUTHORITY_WITH_EXACT_WORKFLOW_CUSTODY_CHARTER_ADMISSION_SUCCESSOR_OR_IDENTITY_PRESERVING_RENEWAL_SUBTYPE__DIRECT_OWNER_OR_EXACT_OWNER_ADMITTED_NONPARTY_CHARTER_BROKER_ONLY__PAIR_PARTY_AND_C0_SELF_ISSUER_COUNT_ZERO__ADMIT_INITIAL_SUCCESSOR_OR_IDENTITY_PRESERVING_CHARTER_RENEWAL_ONLY_WITH_EXACT_OPERATION_PRESTATE_AND_RESULT_MAPPING",
+    "THREE_PAIR_WORKFLOW_FAILOVER_FINAL_RECEIPT": "OPERATIONAL_AUTHORITY_WITH_EXACT_LIVE_SYNTHETIC_PRETERMINAL_OR_SYNTHETIC_POSTTERMINAL_ALREADY_OPERATIONAL_FAILOVER_FINAL_SUBTYPE_WHILE_OPERATIONAL_ALLOWED__OR_RECOVERY_REATTESTATION_AUTHORITY_WITH_EXACT_SYNTHETIC_FROZEN_RECOVERY_FINAL_SUBTYPE_WHILE_FROZEN_PENDING_SUCCESSOR__EXACT_OWNER_ADMITTED_NONPARTY_FINALIZER_ONLY__OLD_OR_NEW_HOLDER_PAIR_PARTY_AND_C0_SELF_FINALIZATION_COUNT_ZERO__FINALIZE_ONLY_PRIOR_COMMITTED_PREPARE_REVOKED_TRANSFER_PENDING_TO_ACTIVE_CHAIN",
+    "THREE_PAIR_WORKFLOW_FAILOVER_PREPARE_RECEIPT": "SAFETY_RECONCILIATION_AUTHORITY_WITH_EXACT_FAILOVER_PREPARE_REVOKED_TO_READY_SUBTYPE__EXACT_OWNER_ADMITTED_NONPARTY_PREPARE_RECONCILER_ONLY__OLD_OR_PROPOSED_HOLDER_PAIR_PARTY_AND_C0_SELF_ISSUER_COUNT_ZERO__PREPARE_ONLY_CURRENT_REVOKED_OLD_HOLDER_TO_READY_TRANSFER_RESERVATION_WITH_ZERO_UNKNOWN"
+  },
+  "compiled_41_class_operation_and_issuer_delegation_map_sha256": "FILL_FULL_SHA256",
+  "identity_admitted_support_record_issuance_authorization": {
+    "support_class_count": 14,
+    "support_class_set_sha256": "1c2877eb783ec04488958c93d6e4f0df3c19f2f3c9e09306b45e825c663b0c41",
+    "class_to_bounded_inherited_role_and_operation_map": {
+      "AUTHENTICATED_RECORD_ENVELOPE": {
+        "issuer_rule": "EXACT_CURRENT_AUTHENTICATION_KEY_AUTHORIZED_FOR_THE_FINALIZED_SUBJECT_CLASS_AND_PROGRAM_EPOCH",
+        "allowed_operations": [
+          "CREATE_DETACHED_ENVELOPE_FOR_EXACT_ALREADY_FINALIZED_SUBJECT"
+        ],
+        "envelope_confers_no_authority_beyond_the_authenticated_subject": true
+      },
+      "CURSOR_LEASE_STATE_RECEIPT": {
+        "issuer_rule": "PROGRAM_RUNTIME_ACTIVATION_AUTHORITY_OR_CURRENT_CURSOR_SESSION_ROSTER_RECONCILER_OR_SAFETY_RECONCILIATION_AUTHORITY_AS_OPERATION_DISCRIMINATED",
+        "allowed_operations": [
+          "INITIALIZE_FROM_EXACT_PROGRAM_EPOCH_SESSION_ROSTER",
+          "REFRESH_FROM_EXACT_CURRENT_CURSOR_SESSION_ROWS",
+          "SAFETY_RECONCILE_WITHOUT_LIVE_EFFECT"
+        ]
+      },
+      "CURSOR_RECEIVER_GENERATED_PROFILE_LIVENESS_PROBE_RECEIPT": {
+        "issuer_rule": "EXACT_RECUSED_RECEIVER_SIDE_READONLY_PROFILE_PROBE_AUTHORITY",
+        "allowed_operations": [
+          "ATTEST_EXACT_READONLY_CURSOR_PROFILE_LIVENESS_PROBE"
+        ]
+      },
+      "CURSOR_ROOT_CHALLENGED_RUNTIME_BINDING_RECEIPT": {
+        "issuer_rule": "PROGRAM_RUNTIME_ACTIVATION_AUTHORITY_OR_CURRENT_CURSOR_ROOT_AUTHORITY_AS_OPERATION_DISCRIMINATED",
+        "allowed_operations": [
+          "BIND_EXACT_CHALLENGE_RESPONSE_TO_PROVISIONAL_CURSOR_RUNTIME",
+          "FENCED_IDENTICAL_RUNTIME_REBIND_AFTER_CANONICAL_INVALIDATION"
+        ]
+      },
+      "CURSOR_ROOT_INDEPENDENT_CORROBORATION_RECEIPT": {
+        "issuer_rule": "EXACT_RECUSED_NONAUTHOR_EVIDENCE_VERIFIER_AUTHORITY",
+        "allowed_operations": [
+          "CORROBORATE_EXACT_CURSOR_ROOT_RUNTIME_EVIDENCE_READONLY"
+        ]
+      },
+      "CURSOR_ROOT_PROVISIONAL_SESSION_BINDING_RECEIPT": {
+        "issuer_rule": "ROOT_BOOTSTRAP_ACTIVATION_AUTHORITY_OR_PROGRAM_RUNTIME_ACTIVATION_AUTHORITY_AS_OPERATION_DISCRIMINATED",
+        "allowed_operations": [
+          "BIND_EXACT_PROVISIONAL_CURSOR_SESSION_FOR_BOUNDED_PROBE",
+          "CLOSE_OR_HAND_OFF_TO_EXACT_RUNTIME_ACTIVATION"
+        ]
+      },
+      "CURSOR_ROOT_RUNTIME_PROBE_LEDGER": {
+        "issuer_rule": "ROOT_BOOTSTRAP_ACTIVATION_AUTHORITY_WITH_EXACT_PROVISIONAL_CAPABILITY_LINEAGE",
+        "allowed_operations": [
+          "APPEND_EXACT_BOUNDED_READONLY_RUNTIME_PROBE_EVENT",
+          "FINALIZE_EXACT_PROBE_LEDGER"
+        ]
+      },
+    "CURSOR_SESSION_LEASE_RECEIPT": {
+      "issuer_rule": "PROGRAM_RUNTIME_ACTIVATION_AUTHORITY_FOR_INITIAL_START__OPERATIONAL_AUTHORITY_FOR_CURRENT_LIFECYCLE_OR_SUCCESSOR_AFTER_RECONCILIATION__RECOVERY_REATTESTATION_AUTHORITY_FOR_FROZEN_RUNTIME_START_OR_REBIND__SAFETY_RECONCILIATION_AUTHORITY_FOR_STOP_QUARANTINE_OR_TERMINAL_UNWIND",
+        "allowed_operations": [
+          "INITIAL_V2_RUNTIME_ACTIVATION_START",
+          "FENCED_RENEW",
+          "STOP",
+          "QUARANTINE",
+          "SUCCESSOR_AFTER_RECONCILIATION",
+          "RECOVERY_REATTESTATION_RUNTIME_REBIND",
+          "SAFETY_RECONCILE"
+      ],
+      "initial_v2_runtime_activation_start_may_only_materialize_a_detached_receipt_projection_of_the_exact_embedded_cursor_session_activation_CAS_with_the_same_transaction_result_postimage_and_authoritative_readback_and_may_not_execute_a_second_or_competing_session_start_CAS": true
+      },
+      "NONAUTHOR_CONTROL_PLANE_VERIFY_RECEIPT": {
+        "issuer_rule": "EXACT_RECUSED_NONAUTHOR_EVIDENCE_VERIFIER_AUTHORITY_DISTINCT_FROM_CONTROL_PLANE_ISSUER_AND_STORE_OPERATOR",
+        "allowed_operations": [
+          "VERIFY_EXACT_CONTROL_PLANE_READINESS_GRAPH_READONLY"
+        ]
+      },
+      "NONAUTHOR_DEGRADED_CUSTODY_VERIFY_RECEIPT": {
+        "issuer_rule": "EXACT_RECUSED_NONAUTHOR_EVIDENCE_VERIFIER_AUTHORITY_DISTINCT_FROM_LOST_PRINCIPAL_SUBSTITUTE_BROKER_AND_EVIDENCE_AUTHORS",
+        "allowed_operations": [
+          "VERIFY_EXACT_DEGRADED_CUSTODY_EVIDENCE_GRAPH_READONLY"
+        ]
+      },
+      "PROVISIONAL_PROBE_CAPABILITY_GRANT": {
+        "issuer_rule": "ROOT_BOOTSTRAP_ACTIVATION_AUTHORITY_WITH_ZERO_LIVE_CUSTODY_AND_EXTERNAL_EFFECT_SCOPE",
+        "allowed_operations": [
+          "ISSUE_EXACT_BOUNDED_PROVISIONAL_READONLY_PROBE_CAPABILITY"
+        ]
+      },
+      "PROVISIONAL_PROBE_CAPABILITY_CONSUMPTION_RECEIPT": {
+        "issuer_rule": "EXACT_CAPABILITY_HOLDER_UNDER_CURRENT_GRANT_AND_CANONICAL_NONCE",
+        "allowed_operations": [
+          "CONSUME_EXACT_PROVISIONAL_READONLY_PROBE_CAPABILITY_ONCE"
+        ]
+      },
+      "PROVISIONAL_PROBE_CAPABILITY_CLOSE_RECEIPT": {
+        "issuer_rule": "EXACT_GRANT_ISSUER_OR_SAFETY_RECONCILIATION_AUTHORITY_AS_OPERATION_DISCRIMINATED",
+        "allowed_operations": [
+          "CLOSE_EXACT_PROVISIONAL_PROBE_CAPABILITY_AFTER_CONSUMPTION_OR_SAFE_ABORT"
+        ]
+      },
+      "TRANSPORT_DELIVERY_RECEIPT": {
+        "issuer_rule": "EXACT_OWNER_POLICY_BOUND_TRANSPORT_PROVIDER_KEY_AND_RECEIVER_ROUTE",
+        "allowed_operations": [
+          "ATTEST_EXACT_CROSS_VENDOR_PACKET_DELIVERY_WITHOUT_SEMANTIC_ACCEPTANCE"
+        ]
+      }
+    },
+    "class_to_bounded_inherited_role_and_operation_map_sha256": "FILL_FULL_SHA256_MATCH_SCHEMA_ADMISSION_AND_PROGRAM_POLICY",
+    "schema_admission_alone_is_not_support_record_issuance_authority": true,
+    "every_support_record_must_consume_the_exact_current_program_epoch_schema_digest_issuer_scope_authority_guard_and_expiry_for_its_selected_operation": true,
+    "support_records_may_only_fill_the_inherited_bounded_roles_named_above_and_may_not_issue_owner_pair_milestone_orders_or_create_pair_charter_standing_readiness_terminal_share_resource_failover_or_external_effect_authority": true,
+    "support_schema_materialization_imports_no_live_base_record_state_nonce_session_fence_authority_or_effect": true,
+    "unknown_or_unresolved_support_record_outcome_retains_every_inherited_reservation_and_blocks_alternate_identity_or_generation_retry": true
+  },
+  "owner_event_external_effect_count": 0,
+  "owner_event_live_authority_or_execution_effect_count": 0,
+  "created_at_utc": "FILL_RFC3339",
+  "expires_at_utc": "FILL_RFC3339"
+}

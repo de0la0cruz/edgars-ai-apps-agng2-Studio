@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:sector9:root-verification-receipt:1.0",
+  "title": "Sector 9 root cutover verification receipt",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "rootId", "createdAtUtc", "packageManifestSha256", "installReceiptSha256", "benchmarkReceiptSha256", "sixEdgeSmokeGreen", "sixEdgeResultReturnGreen", "providerPermitAccountingGreen", "hostMemoryBudgetGreen", "recoveryGreen", "mismatchCount", "aenReceiptRef", "terminal"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR9_ROOT_VERIFICATION_RECEIPT"},
+    "rootId": {"enum": ["C0", "A0", "G0"]},
+    "createdAtUtc": {"type": "string", "format": "date-time"},
+    "packageManifestSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "installReceiptSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "benchmarkReceiptSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "sixEdgeSmokeGreen": {"const": true},
+    "sixEdgeResultReturnGreen": {"const": true},
+    "providerPermitAccountingGreen": {"const": true},
+    "hostMemoryBudgetGreen": {"const": true},
+    "recoveryGreen": {"const": true},
+    "mismatchCount": {"const": 0},
+    "aenReceiptRef": {"type": "string", "minLength": 1, "maxLength": 256},
+    "terminal": {"const": "SECTOR9_ROOT_VERIFICATION_CLOSED"}
+  }
+}

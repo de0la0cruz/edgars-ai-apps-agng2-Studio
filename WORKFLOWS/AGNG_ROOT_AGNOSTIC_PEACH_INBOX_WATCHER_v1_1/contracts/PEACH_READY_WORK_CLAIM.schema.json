@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:peach:ready-work-claim:v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "status", "rootId", "messageId", "messageSha256", "readyItemSha256", "semanticIdempotencyKey", "executionId", "claimLeaseExpiresAtUtc", "manifestSha256", "entrypointSha256", "authoritySha256", "handshakeFenceSha256", "messageSuppliedCommandUsed", "secretMaterialIncluded", "claimedAtUtc"],
+  "properties": {
+    "schemaVersion": {"const": "1.0.0"},
+    "documentClass": {"const": "PEACH_READY_WORK_CLAIM"},
+    "status": {"const": "CLAIMED_NOT_YET_EXECUTED"},
+    "rootId": {"enum": ["A0", "C0", "CUR0", "G0"]},
+    "messageId": {"type": "string"},
+    "messageSha256": {"$ref": "#/$defs/sha"},
+    "readyItemSha256": {"$ref": "#/$defs/sha"},
+    "semanticIdempotencyKey": {"$ref": "#/$defs/sha"},
+    "executionId": {"type": "string", "minLength": 8},
+    "claimLeaseExpiresAtUtc": {"type": "string", "format": "date-time"},
+    "manifestSha256": {"$ref": "#/$defs/sha"},
+    "entrypointSha256": {"$ref": "#/$defs/sha"},
+    "authoritySha256": {"$ref": "#/$defs/sha"},
+    "handshakeFenceSha256": {"$ref": "#/$defs/sha"},
+    "messageSuppliedCommandUsed": {"const": false},
+    "secretMaterialIncluded": {"const": false},
+    "claimedAtUtc": {"type": "string", "format": "date-time"}
+  },
+  "$defs": {"sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

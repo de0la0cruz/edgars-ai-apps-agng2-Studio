@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.1.0",
+  "policy_id": "runtime-policy:A:parable-generation:v1",
+  "arm_id": "A",
+  "effect_class": "MODEL_GENERATION_CANDIDATE_ONLY",
+  "target_resource_prefix": "arm:A:model-provider:invocation:",
+  "provider_allowlist": ["CODEX", "CLAUDE", "GROK"],
+  "input_schema_digest": "65f2ec1686fc6e0d5beea52b43a257d5657d473ec66d9b111891776e91f7ad4d",
+  "output_schema_digest": "a6e71d97deb3b0f6753c372d2d87064cb1836c42d687c3fccd820e0b2264b464",
+  "cost_limit_minor_units": 0,
+  "max_input_bytes": 65536,
+  "max_output_bytes": 65536,
+  "max_parallel_invocations": 3,
+  "idempotency_required": true,
+  "owner_authorization_id": null,
+  "status": "CANDIDATE"
+}

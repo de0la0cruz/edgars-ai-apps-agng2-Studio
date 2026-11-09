@@ -1,0 +1,45 @@
+{
+  "schema_version": "agng-suite-registry-v1-archive-manifest-v1",
+  "archive_id": "suite-registry-v1-regex-source-28",
+  "archive_version": "1.0.0",
+  "status": "archived_history_not_live_foundation",
+  "archived_on": "2026-08-19",
+  "catalog": {
+    "filename": "SUITE_REGISTRY_V1_ARCHIVED_CONTRACT.v1.json",
+    "sha256": "a2cc53d6eeabdb74178f299d061bae8e661417923ab22c5d508e315eeb3dafb7",
+    "bytes": 12571,
+    "former_registry_id": "agng-regex-library-suite-registry",
+    "former_registry_version": "1.0.0",
+    "former_foundation_file_count": 28
+  },
+  "snapshots": [
+    {
+      "filename": "AGNG_REGEX_LIBRARY_SUITE_REGISTRY.v1.json",
+      "origin_path": "knowledge/regex/library/AGNG_REGEX_LIBRARY_SUITE_REGISTRY.v1.json",
+      "role": "archived_live_registry",
+      "sha256": "8d241e4d55979c637bf336f2d90659825b29ec731a9d209250b973e5f02eced7",
+      "bytes": 21887
+    },
+    {
+      "filename": "library-manifest.v1.json",
+      "origin_path": "knowledge/regex/library/manifest.json",
+      "role": "archived_library_manifest",
+      "sha256": "6a39dfcceff199ba0011b356a69f934d97e67a6b35ad314f599ed5d362c7f8e1",
+      "bytes": 834
+    },
+    {
+      "filename": "regex-source-28-calibration.v1.json",
+      "origin_path": "knowledge/regex/source-folder/regex-source-28-calibration.v1.json",
+      "role": "archived_live_foundation_overlay",
+      "sha256": "8f82577a8e95c9cb46e88dadb5717d0c59c1d86026991d2d0302b1a7e2106408",
+      "bytes": 36906
+    },
+    {
+      "filename": "source-folder-manifest.v1.json",
+      "origin_path": "knowledge/regex/source-folder/manifest.json",
+      "role": "archived_source_folder_manifest",
+      "sha256": "6c44203548ebe28e6ee39b3e1b677ed1c9f364f054fdd4152060235b1aadbd61",
+      "bytes": 777
+    }
+  ]
+}

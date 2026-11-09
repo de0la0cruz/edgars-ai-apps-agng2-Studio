@@ -1,0 +1,93 @@
+{
+  "schema": "agng.sector13b.installation-plan.v1",
+  "protocol": "AGNG-SECTOR13B-CORPUS-EPISTEMICS-RESOURCE-GOVERNANCE/1.0.0",
+  "effect_class": "META_CONTROL_ADOPTION",
+  "requires_owner_authorization": true,
+  "steps": [
+    {
+      "id": "S13B-01",
+      "office": "INSTALLER_BOUND_BY_OWNER_PROMPT",
+      "action": "STAGE_AND_VERIFY_PACKAGE",
+      "mutates_live_state": false,
+      "required_receipt": "PACKAGE_VERIFICATION"
+    },
+    {
+      "id": "S13B-02",
+      "office": "MINI/A0",
+      "action": "RESOLVE_PARENT_PROTOCOLS_INVARIANTS_ROLE_MAP_AND_PARENT_STATE",
+      "mutates_live_state": false,
+      "required_receipt": "PARENT_BINDING"
+    },
+    {
+      "id": "S13B-03",
+      "office": "MINI/C0",
+      "action": "SELECT_PRELIVE_OR_POSTLIVE_MODE_AND_COMPILE_PLAN",
+      "mutates_live_state": false,
+      "required_receipt": "MODE_AND_PLAN"
+    },
+    {
+      "id": "S13B-04",
+      "office": "MINI/C0",
+      "action": "BIND_CORPUS_PROFILE_AND_WITNESS_MANIFEST_WITHOUT_SOURCE_MUTATION",
+      "mutates_live_state": false,
+      "required_receipt": "CORPUS_WITNESS_PROFILE"
+    },
+    {
+      "id": "S13B-05",
+      "office": "MINI/C0",
+      "action": "GENERATE_STRICT_MODELS_AND_STAGED_GRAPH_DELTA_PROJECTIONS",
+      "mutates_live_state": false,
+      "required_receipt": "SCHEMA_AND_STAGING"
+    },
+    {
+      "id": "S13B-06",
+      "office": "MINI/C0",
+      "action": "MEASURE_HOST_BASELINE_AND_RUN_PHASE_CANARIES",
+      "mutates_live_state": false,
+      "required_receipt": "HOST_PROFILE"
+    },
+    {
+      "id": "S13B-07",
+      "office": "OWNER_OR_DELEGATED_HUMAN_REVIEW",
+      "action": "FREEZE_CALIBRATION_AND_HOLDOUT_PROBE_SETS",
+      "mutates_live_state": false,
+      "required_receipt": "PROBE_SET"
+    },
+    {
+      "id": "S13B-08",
+      "office": "MINI/C0",
+      "action": "RUN_SHADOW_META_CONTROL_CANARY_AND_EVALUATION",
+      "mutates_live_state": false,
+      "required_receipt": "SHADOW_EVALUATION"
+    },
+    {
+      "id": "S13B-09",
+      "office": "MINI/A0",
+      "action": "INDEPENDENT_AUDIT_NEGATIVE_TESTS_AND_NONREGRESSION_REVIEW",
+      "mutates_live_state": false,
+      "required_receipt": "A0_AUDIT"
+    },
+    {
+      "id": "S13B-10",
+      "office": "MINI_G0_CURRENT_SECTOR13_WRITER",
+      "action": "REGISTER_EXACT_PROSPECTIVE_OR_SUCCESSOR_BINDING",
+      "mutates_live_state": true,
+      "required_receipt": "G0_REGISTRATION"
+    },
+    {
+      "id": "S13B-11",
+      "office": "MINI/A0",
+      "action": "READ_BACK_BINDING_AND_VERIFY_SOURCE_IMMUTABILITY",
+      "mutates_live_state": false,
+      "required_receipt": "ACTIVATION_BINDING"
+    }
+  ],
+  "prelive_terminal": "SECTOR13B_PRELIVE_STEERING_BOUND_NOT_YET_LIVE",
+  "postlive_terminal": "LIVE_SECTOR13B_CORPUS_EPISTEMICS_RESOURCE_GOVERNANCE",
+  "failure_terminal_prefix": "BLOCKED_S13B_",
+  "automatic_dependency_install": false,
+  "automatic_model_pull": false,
+  "automatic_external_ontology_import": false,
+  "automatic_source_or_canon_write": false,
+  "new_generation_root": false
+}

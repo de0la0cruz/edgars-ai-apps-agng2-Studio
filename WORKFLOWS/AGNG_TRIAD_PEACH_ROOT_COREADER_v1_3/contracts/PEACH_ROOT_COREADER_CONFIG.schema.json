@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:peach:root-coreader-config:v1.3",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "status", "endpointId", "accountableRootId", "controlRoot", "watcherReadyPath", "rootAwarenessStateRoot", "rootHeartbeatPath", "pingerHeartbeatPath", "rootAdapterReceiptPath", "adapterMode", "heartbeatMaximumAgeSeconds", "pollIntervalMilliseconds", "maxPresentationBatchItems", "awarenessSlaSeconds", "mandatorySafeEdges", "ledgerBacklogPath", "secretMaterialIncluded"],
+  "properties": {
+    "schemaVersion": {"const": "1.3.0"}, "documentClass": {"const": "PEACH_ROOT_COREADER_CONFIG"}, "status": {"enum": ["DRAFT_DORMANT", "ACTIVE_CURRENT", "TEST_ONLY"]},
+    "endpointId": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]{1,31}$"}, "accountableRootId": {"enum": ["A0", "C0", "G0"]},
+    "controlRoot": {"$ref": "#/$defs/absolute"}, "watcherReadyPath": {"$ref": "#/$defs/absolute"}, "rootAwarenessStateRoot": {"$ref": "#/$defs/absolute"}, "rootHeartbeatPath": {"$ref": "#/$defs/absolute"}, "pingerHeartbeatPath": {"$ref": "#/$defs/absolute"}, "rootAdapterReceiptPath": {"$ref": "#/$defs/absolute"}, "ledgerBacklogPath": {"$ref": "#/$defs/absolute"},
+    "adapterMode": {"enum": ["MANDATORY_LIFECYCLE_HOOK", "NATIVE_MESSAGE_BOUNDARY_EVENT", "FILE_DOORBELL_TEST_ONLY"]}, "heartbeatMaximumAgeSeconds": {"type": "integer", "minimum": 5}, "pollIntervalMilliseconds": {"type": "integer", "minimum": 250}, "maxPresentationBatchItems": {"type": "integer", "minimum": 1},
+    "awarenessSlaSeconds": {"type": "object", "additionalProperties": false, "required": ["P0", "P1", "P2", "P3"], "properties": {"P0": {"type": "integer", "minimum": 1}, "P1": {"type": "integer", "minimum": 1}, "P2": {"type": "integer", "minimum": 1}, "P3": {"type": "integer", "minimum": 1}}},
+    "mandatorySafeEdges": {"const": ["AFTER_TOOL_RESULT", "BEFORE_MUTATION", "BEFORE_COMMIT", "AFTER_TEST", "ATOMIC_STEP_COMMITTED", "BEFORE_EXTERNAL_EFFECT", "IDLE_HEARTBEAT"]}, "secretMaterialIncluded": {"const": false}
+  },
+  "$defs": {"absolute": {"type": "string", "pattern": "^/"}}
+}

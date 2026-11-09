@@ -1,0 +1,4 @@
+# Context review scope
+An independent native worker reviewed v1 read-only, verified 23 files / 4,548,773 bytes and both manifest/checksum-list digests, inspected VERIFY_HANDOFF.py and ran it with python3 -B. The result was PACKAGE_INTEGRITY_PASS for 21 payload files. This was a context/integrity review, not S26 admission or semantic generation audit.
+The reviewer confirmed latest owner instructions, SC0-only execution, the one-million target, dirty-worktree preservation and separation of transfer/app/admission/iCloud evidence. It found no false delivery, playable-engine, generation or admission claim.
+The reviewer identified one missing exact quote for 613 A13+S13 aphorisms. v2 adds that quote supplied by the parent from the current user conversation, and corrects the overly specific all-million-before-Claude timing. Review of v1 is not represented as a review of changed v2 bytes. The package's read-only verifier and external hash comparisons must be run for v2.

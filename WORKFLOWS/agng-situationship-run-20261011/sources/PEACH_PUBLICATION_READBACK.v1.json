@@ -1,0 +1,57 @@
+{
+  "schema": "agng.situationship.peach-publication-readback/1.0",
+  "publication_id": "pub_6700bf56a3f747c4879f471af40b9cf6",
+  "origin_root": "C0",
+  "task_id": "task_cd275de8aced428f8348a282a862cc07",
+  "kind": "TASK_RESULT",
+  "publication_created_at": "2026-10-11T14:57:32.731Z",
+  "payload_digest": "331cd8dcf0c235a64bbc3e582c391e66706785a0042900793fb42b845bbfe312",
+  "payload_bytes": "{\"artifacts\":[{\"bytes\":3534,\"path\":\"/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/sources/SOURCE_PACKET_MANIFEST.v1.json\",\"sha256\":\"0005e10f2431967a28a6149aa89bd034d906a5056668633db8d753084727e447\"},{\"bytes\":4667,\"path\":\"/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/sources/C0_SOURCE_PREPARATION.20261011T145800Z.v1.json\",\"sha256\":\"dc6092645e6c17bf4a457eeabb86bad5f17bba87f872ded3b18957b3620ffca2\"},{\"bytes\":3703,\"path\":\"/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/sources/R-AUDIT.v1.json\",\"sha256\":\"871c58d326d85ae207b76d8867ce1e98d072be6d02894e23598fb63c6384d971\"},{\"bytes\":3397,\"path\":\"/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/sources/G-AUDIT.v1.json\",\"sha256\":\"c4b42664a6a64e0e5eed4d5a1285ed38a9eeda1fa524cbe7de5f26035b5b14ae\"},{\"bytes\":51872,\"path\":\"/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/sources/SOURCE_ADMISSIONS.v1.json\",\"sha256\":\"d9deb6d5ee19c08ca670442f02b5543c9b05b3d8a571265bb73b292a4acaca32\"}],\"blockers\":[\"A0+G0 configured transport quorum still required\",\"G0 boundary task task_1d04f66bb321445bbc548c816393b1f4 observed READY, not completed\",\"Actual independent Research acceptance required before Generation\"],\"decision\":\"SOURCE_PACKET_FROZEN_WITH_SCOPED_ADMISSIONS\",\"holds\":{\"engineStart\":false,\"generationStarted\":false,\"laneInjection\":false,\"path1Hold\":true,\"productGreen\":false,\"productLive\":false,\"researchStarted\":false,\"runtimeAdmitted\":false,\"s26Stop\":\"STOP_THIS_AUDIT_BOUND_RUNTIME_SELECTION_NOT_DEFINED\"},\"legal_root\":\"C0\",\"nextExact\":\"A0_G0_VERIFY_EXACT_SOURCE_CAPSULE_AND_G0_COMPLETE_EXISTING_BOUNDARY_TASK_THEN_C0_RESEARCH_WHEN_READY\",\"owner_approval_seq\":7738,\"privacy\":\"No personal seed or source bodies in this capsule.\",\"schema\":\"agng.situationship.source-task-capsule/1.0\",\"sourceAdmissionBoundary\":\"Run-local only for approved direct Owner-review draft; not S26, Registry or canonical admission.\",\"task_id\":\"task_cd275de8aced428f8348a282a862cc07\",\"validation\":{\"admittedRecords\":16,\"exactLocalWindows\":10,\"externalRecords\":11,\"failures\":0,\"frozenWitnesses\":4,\"independentAuditPerformed\":false,\"mechanicalChecks\":233,\"metadataCountIsNotReadCount\":true,\"metadataInventoried\":328,\"selectedSourceBytesUnchanged\":true,\"unadmittedRecords\":8},\"workflow_id\":\"wf_0869644d71af484596873a786c6a594c\"}",
+  "local_sha256_readback_match": true,
+  "self_verification_not_recipient_receipt": true,
+  "semanticOutcomeEstablished": false,
+  "custodyTransferred": false,
+  "publication_seq": 7746,
+  "ledger_head": {
+    "valid": true,
+    "event_count": 7746,
+    "head_hash": "2d6aec6bae611932f15de61ee652534663a4e29c91bd2a766bebc0eb06e3a86d",
+    "head_seq": 7746
+  },
+  "task_state": "AWAITING_RECEIPTS",
+  "g0_boundary_task": "task_1d04f66bb321445bbc548c816393b1f4",
+  "g0_boundary_state": "READY",
+  "observed_roots": [
+    {
+      "root_id": "A0",
+      "status": "ATTESTED",
+      "current_at_audit_time": false,
+      "endpoint_subject": "agentastic://44AFE989-590C-49C5-91FC-2662076DA6FD/70970C8D-0CF6-4379-A6EC-33035550C6DA/A0",
+      "last_attested_at": "2026-10-06T16:19:32.185Z",
+      "epoch_id": "epoch_local_20260813_9cb592af"
+    },
+    {
+      "root_id": "C0",
+      "status": "ATTESTED",
+      "current_at_audit_time": true,
+      "endpoint_subject": "agentastic://44AFE989-590C-49C5-91FC-2662076DA6FD/5EEDAC42-9329-4519-9F89-38E3A21134BD/C0",
+      "last_attested_at": "2026-10-11T14:33:43.591Z",
+      "epoch_id": "epoch_local_20260813_9cb592af"
+    },
+    {
+      "root_id": "G0",
+      "status": "ATTESTED",
+      "current_at_audit_time": false,
+      "endpoint_subject": "agentastic://44AFE989-590C-49C5-91FC-2662076DA6FD/A96D4BC8-225A-4F85-A530-AE975636B355/G0",
+      "last_attested_at": "2026-10-07T11:50:59.603Z",
+      "epoch_id": "epoch_local_20260813_9cb592af"
+    }
+  ],
+  "nextExact": "A0_G0_RECEIVE_VERIFY_EXACT_PUBLICATION_AND_G0_EXECUTE_EXISTING_BOUNDARY_TASK_UNDER_OWN_CURRENT_CUSTODY",
+  "run_complete": false,
+  "researchStarted": false,
+  "generationStarted": false,
+  "productGreen": false,
+  "productLive": false,
+  "path1Hold": true
+}

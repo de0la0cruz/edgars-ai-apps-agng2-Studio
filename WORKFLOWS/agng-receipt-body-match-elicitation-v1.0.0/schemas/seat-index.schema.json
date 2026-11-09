@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:schema:receipt-body-match-seat-index:1.0.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "version", "createOnce", "rows"],
+  "properties": {
+    "schema": { "const": "AGNG-RECEIPT-BODY-MATCH-SEAT-INDEX/1.0.0" },
+    "version": { "type": "string" },
+    "createOnce": { "const": true },
+    "silentEditForbidden": { "const": true },
+    "overwritePathsForbidden": { "const": true },
+    "secondLiveRootForbidden": { "const": true },
+    "rows": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "writeClass",
+          "bodyClass",
+          "pathTemplate",
+          "createOncePolicy",
+          "ownerGate"
+        ],
+        "properties": {
+          "writeClass": { "type": "string" },
+          "bodyClass": { "type": "string" },
+          "pathTemplate": { "type": ["string", "null"] },
+          "createOncePolicy": { "type": "string" },
+          "ownerGate": { "type": "boolean" },
+          "notes": { "type": "string" }
+        }
+      }
+    }
+  }
+}

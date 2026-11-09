@@ -1,0 +1,251 @@
+{
+  "audit_independence": "SEPARATE_PROCESS_CONTEXT_ANTHROPIC_CLOUD_REVIEW_NOT_HUMAN",
+  "candidate": {
+    "bytes": 10231,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/web-5151cf8ead034bae141e74a2d438d99e/candidate.final.json",
+    "sha256": "0ab00f6f5bc9eeb6c91449b25f24c088d053ecb8d45261c5b621ec73d778f74a"
+  },
+  "canonical_admission": false,
+  "completed_at": "2026-10-30T10:58:52.072902+00:00",
+  "generation_profile": {
+    "api_provider": "firstParty",
+    "auth_method": "claude.ai",
+    "budget_usd_list": 2,
+    "builtin_plugins": [
+      "cc-plugin-agents-md",
+      "cc-plugin-plugin-authoring"
+    ],
+    "cli": {
+      "bytes": 275988512,
+      "path": "/Users/edgardelacruz/Library/Application Support/agng2 Studio/runtime/npm/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe",
+      "sha256": "6b5ec691195e551b02c41df9f7d723f4ea61eaa03c2df90acefe3736f1aeb620",
+      "version": "2.1.312"
+    },
+    "disable_slash_commands": true,
+    "dynamic_schema_rule": "Exact GeneratedCandidate template plus host quote-ID enum at $defs.GeneratedClaim.properties.evidence_ids.items.enum.",
+    "effort": "high",
+    "environment_controls": {
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "8192",
+      "CLAUDE_CODE_MAX_RETRIES": "0",
+      "DISABLE_AUTOUPDATER": "1"
+    },
+    "environment_keys": [
+      "PATH",
+      "HOME",
+      "USER",
+      "LOGNAME",
+      "SHELL",
+      "TMPDIR",
+      "LANG"
+    ],
+    "generation_schema_template_sha256": "416ece7a89c27f81b4170fb1310c63861add97f8b06231642d8249b3ad037bc7",
+    "input_limit_bytes": 131072,
+    "managed_policy_guard": {
+      "contents_read": false,
+      "paths": [
+        "/Library/Application Support/ClaudeCode/managed-settings.json",
+        "/Library/Application Support/ClaudeCode/managed-settings.d",
+        "/Library/Application Support/ClaudeCode/managed-mcp.json",
+        "/Library/Managed Preferences/edgardelacruz/com.anthropic.claudecode.plist",
+        "/Library/Managed Preferences/com.anthropic.claudecode.plist",
+        "/Users/edgardelacruz/.claude/remote-settings.json"
+      ],
+      "policy_overrides": false,
+      "present": false,
+      "rule": "all-known-pinned-macos-policy-paths-absent-v1"
+    },
+    "max_format_repairs": 1,
+    "max_model_messages": 2,
+    "max_output_tokens": 8192,
+    "max_total_output_tokens": 16384,
+    "max_turns": 2,
+    "mcp_servers": [],
+    "model_id": "claude-opus-5-5",
+    "no_chrome": true,
+    "no_session_persistence": true,
+    "output_format": "stream-json",
+    "output_limit_bytes": 1048576,
+    "permission_mode": "dontAsk",
+    "permission_prompts": "none",
+    "provider": "anthropic_claude_cli",
+    "remote_identity_scope": "Hosted service model identifier, not a pinned weight snapshot.",
+    "reported_cli_turns": [
+      2,
+      3
+    ],
+    "retries": 0,
+    "role": "generation_and_revision",
+    "safe_mode": true,
+    "schema": "cerg-studio-claude-generation-profile-v1",
+    "schema_repair_rule": "One evidenced formatter schema correction; preserve schema-valid text, kind, evidence IDs, claim positions and limitations.",
+    "setting_sources": [],
+    "shared_transport": {
+      "bytes": 26150,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/WORKFLOWS/agng-sector26-cerg-studio-runtime-v1.2.0/src/cerg_studio/claude_review.py",
+      "sha256": "5d4fec4a7849e041e32d1f976fe3d553017512f2c54bec3c6a8725f0d1651f7a"
+    },
+    "subscription_type": "max",
+    "system_prompt_sha256": "12695c162fe5418eaa3327669a8e7db299cf79dfe41e30078c835b60d826440b",
+    "timeout_seconds": 540,
+    "tools": [
+      "StructuredOutput"
+    ],
+    "verbose": true
+  },
+  "integrated_local_execution": true,
+  "local_playable": true,
+  "local_registration": {
+    "bytes": 1120,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/web-5151cf8ead034bae141e74a2d438d99e/registration.json",
+    "sha256": "ae5d7d69518d206697c3d6e80fad7a4c2aa83bf928942c3e32c12b52ab2fae99"
+  },
+  "mock": false,
+  "mode": "HYBRID_NONCANONICAL",
+  "network_scope": "LOCAL_EVIDENCE_ANTHROPIC_CLOUD_GENERATION_AND_REVIEW",
+  "output_class": "PROPOSED_NOT_CANONICAL_NOT_APPROVED",
+  "product": "CERG-R(ASe)LDLOMLAN",
+  "production_green": false,
+  "production_live": false,
+  "provider": "anthropic_claude_cli",
+  "publication_approved": false,
+  "result": {
+    "bytes": 6617,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/web-5151cf8ead034bae141e74a2d438d99e/result.md",
+    "sha256": "7f131e0a19ea375d85b92c8dda6916e8f8377c54a2844ad120fff2bb7e8ac8b7"
+  },
+  "review_profile": {
+    "api_provider": "firstParty",
+    "auth_method": "claude.ai",
+    "budget_usd_list": 2,
+    "builtin_plugins": [
+      "cc-plugin-agents-md",
+      "cc-plugin-plugin-authoring"
+    ],
+    "cli": {
+      "bytes": 275988512,
+      "path": "/Users/edgardelacruz/Library/Application Support/agng2 Studio/runtime/npm/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe",
+      "sha256": "6b5ec691195e551b02c41df9f7d723f4ea61eaa03c2df90acefe3736f1aeb620",
+      "version": "2.1.312"
+    },
+    "disable_slash_commands": true,
+    "effort": "high",
+    "environment_controls": {
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "8192",
+      "CLAUDE_CODE_MAX_RETRIES": "0",
+      "DISABLE_AUTOUPDATER": "1"
+    },
+    "environment_keys": [
+      "PATH",
+      "HOME",
+      "USER",
+      "LOGNAME",
+      "SHELL",
+      "TMPDIR",
+      "LANG"
+    ],
+    "input_limit_bytes": 131072,
+    "managed_policy_guard": {
+      "contents_read": false,
+      "paths": [
+        "/Library/Application Support/ClaudeCode/managed-settings.json",
+        "/Library/Application Support/ClaudeCode/managed-settings.d",
+        "/Library/Application Support/ClaudeCode/managed-mcp.json",
+        "/Library/Managed Preferences/edgardelacruz/com.anthropic.claudecode.plist",
+        "/Library/Managed Preferences/com.anthropic.claudecode.plist",
+        "/Users/edgardelacruz/.claude/remote-settings.json"
+      ],
+      "policy_overrides": false,
+      "present": false,
+      "rule": "all-known-pinned-macos-policy-paths-absent-v1"
+    },
+    "max_format_repairs": 1,
+    "max_model_messages": 2,
+    "max_output_tokens": 8192,
+    "max_total_output_tokens": 16384,
+    "max_turns": 2,
+    "mcp_servers": [],
+    "model_id": "claude-opus-5-5",
+    "no_chrome": true,
+    "no_session_persistence": true,
+    "output_format": "stream-json",
+    "output_limit_bytes": 1048576,
+    "permission_mode": "dontAsk",
+    "permission_prompts": "none",
+    "provider": "anthropic_claude_cli",
+    "remote_identity_scope": "Hosted service model identifier, not a pinned weight snapshot.",
+    "reported_cli_turns": [
+      2,
+      3
+    ],
+    "retries": 0,
+    "review_schema_sha256": "13f981f22801b004447e646d328b3445c276096630455ac44b93e5788b19c8ed",
+    "safe_mode": true,
+    "schema": "cerg-studio-claude-review-profile-v2",
+    "setting_sources": [],
+    "subscription_type": "max",
+    "system_prompt_sha256": "34b57459ba1a3224902f118ced5ab07c204280acc054688184081555776dcc89",
+    "timeout_seconds": 540,
+    "tools": [
+      "StructuredOutput"
+    ],
+    "verbose": true
+  },
+  "review_provider": "anthropic_claude_cli",
+  "run_id": "web-5151cf8ead034bae141e74a2d438d99e",
+  "runtime_version": "1.2.0",
+  "semantic_audit": {
+    "bytes": 6869,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/web-5151cf8ead034bae141e74a2d438d99e/audit.json",
+    "sha256": "268ec4864f30f6b1c964960b6cb284b89db311b7af44438fc17a7732f1a6d87a"
+  },
+  "stage_receipts": [
+    {
+      "bytes": 1433,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/web-5151cf8ead034bae141e74a2d438d99e/freeze.done.json",
+      "sha256": "9ec7fdeaebb300b60b9a903b10418a5528f62a1976693ec1f0672de84bde13a2"
+    },
+    {
+      "bytes": 12319,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/web-5151cf8ead034bae141e74a2d438d99e/lenses.done.json",
+      "sha256": "6d47706cc1eff439d51ccb0a5e753529def15f545f3201a47cea639e6f035288"
+    },
+    {
+      "bytes": 8320,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/web-5151cf8ead034bae141e74a2d438d99e/generate.done.json",
+      "sha256": "9d7c2ab9009dfdd1a29cc02131d8a537f0be32a1b6951c02193328134ef81e1b"
+    },
+    {
+      "bytes": 4489,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/web-5151cf8ead034bae141e74a2d438d99e/critique.done.json",
+      "sha256": "23bfccbd5f1dc4e96e616026335ce7b7b85fe1e46760b0139ced72420275cbd9"
+    },
+    {
+      "bytes": 5049,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/web-5151cf8ead034bae141e74a2d438d99e/revise.done.json",
+      "sha256": "efebb24bd4574d9cc6cf7b5e51a18c2a0f063eae8464ca10b080f91832be2cf8"
+    },
+    {
+      "bytes": 2462,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/web-5151cf8ead034bae141e74a2d438d99e/validate.done.json",
+      "sha256": "338a7b71a86bb00c12c501cb87967cd50a4d37250a8215867f59d0decb753a1b"
+    },
+    {
+      "bytes": 5611,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/web-5151cf8ead034bae141e74a2d438d99e/audit.done.json",
+      "sha256": "0fec94cb27226157eda66cf5ec6126fbfb4d420084ca3d43341ab7ee4ddbeec1"
+    },
+    {
+      "bytes": 3014,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/web-5151cf8ead034bae141e74a2d438d99e/register.done.json",
+      "sha256": "5781af68d67eb74b5996c1b51da174c147557cc9ae4caa3b356864d67e3eb073"
+    }
+  ],
+  "terminal": "CERG_LOCAL_COMPLETE",
+  "validation": {
+    "bytes": 801,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/web-5151cf8ead034bae141e74a2d438d99e/validation.json",
+    "sha256": "6a5ef682164424b3b5342ef955d321eaffd76c9d1b629ca683781632f0e51403"
+  }
+}

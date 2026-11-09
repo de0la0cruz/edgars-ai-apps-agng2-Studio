@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector26/scratch-handle.v1.json",
+  "title": "ScratchHandle",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema", "handle_sha256", "content_sha256", "run_id", "bytes",
+    "expires_at", "preview_utf8", "preview_evidentiary"
+  ],
+  "properties": {
+    "schema": {"const": "agng.sector26.scratch-handle.v1"},
+    "handle_sha256": {"$ref": "#/$defs/sha256"},
+    "content_sha256": {"$ref": "#/$defs/sha256"},
+    "run_id": {"$ref": "#/$defs/id"},
+    "bytes": {"type": "integer", "minimum": 0},
+    "expires_at": {"type": "string", "format": "date-time"},
+    "preview_utf8": {"type": "string"},
+    "preview_evidentiary": {"const": false}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,127}$"}
+  }
+}

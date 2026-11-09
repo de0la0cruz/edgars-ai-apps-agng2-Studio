@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.agng.local/sector14/1.0.0/stale-slot-directive-gap-closure-admission-receipt.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema", "assurance_profile", "protocol", "state",
+    "closure_receipt_digest", "slot_directive_digest", "aggregate_gap_receipt_digest",
+    "successor_slot_directive_digest", "successor_slot_directive_admission_receipt_digest",
+    "predecessor_aen_event_head_sequence", "predecessor_aen_event_head_digest",
+    "admission_event_id", "admission_event_sequence", "admission_event_hash",
+    "post_admission_aen_event_head_sequence", "post_admission_aen_event_head_digest",
+    "g0_writer_binding_digest", "transaction_mode", "pending_directive_cas",
+    "no_public_commitment"
+  ],
+  "properties": {
+    "schema": {"const": "agng.sector14.stale-slot-directive-gap-closure-admission-receipt.v1"},
+    "assurance_profile": {"const": "HOST_ASSISTED_HARDWARE_BACKED_ATTESTATION_NOT_CONFIDENTIAL_TEE"},
+    "protocol": {"const": "AGNG-SECTOR14-STALE-SLOT-DIRECTIVE-GAP-CLOSURE-ADMISSION/1.0"},
+    "state": {"const": "STALE_SLOT_DIRECTIVE_GAP_CLOSURE_DURABLY_ADMITTED"},
+    "closure_receipt_digest": {"$ref": "#/$defs/digest"},
+    "slot_directive_digest": {"$ref": "#/$defs/digest"},
+    "aggregate_gap_receipt_digest": {"$ref": "#/$defs/digest"},
+    "successor_slot_directive_digest": {"$ref": "#/$defs/digest"},
+    "successor_slot_directive_admission_receipt_digest": {"$ref": "#/$defs/digest"},
+    "predecessor_aen_event_head_sequence": {"$ref": "#/$defs/decimal"},
+    "predecessor_aen_event_head_digest": {"$ref": "#/$defs/digest"},
+    "admission_event_id": {"$ref": "#/$defs/nonempty"},
+    "admission_event_sequence": {"$ref": "#/$defs/positiveDecimal"},
+    "admission_event_hash": {"$ref": "#/$defs/digest"},
+    "post_admission_aen_event_head_sequence": {"$ref": "#/$defs/positiveDecimal"},
+    "post_admission_aen_event_head_digest": {"$ref": "#/$defs/digest"},
+    "g0_writer_binding_digest": {"$ref": "#/$defs/digest"},
+    "transaction_mode": {"const": "BEGIN_IMMEDIATE"},
+    "pending_directive_cas": {"const": "EXACT_CONSUME_AND_SUCCESSOR_INSERT"},
+    "no_public_commitment": {"const": true}
+  },
+  "$defs": {
+    "digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "decimal": {"type": "string", "pattern": "^(0|[1-9][0-9]*)$"},
+    "positiveDecimal": {"type": "string", "pattern": "^[1-9][0-9]*$"},
+    "nonempty": {"type": "string", "minLength": 1}
+  }
+}

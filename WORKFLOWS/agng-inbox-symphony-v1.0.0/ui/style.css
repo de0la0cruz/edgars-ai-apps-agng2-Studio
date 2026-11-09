@@ -1,0 +1,26 @@
+:root { color-scheme: dark; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; background: #0b0f12; color: #e5efe9; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; background: radial-gradient(circle at 15% 0%, #163127 0, #0b0f12 42%); }
+header { display: flex; justify-content: space-between; gap: 2rem; align-items: end; padding: 2rem 3vw 1rem; border-bottom: 1px solid #29443a; }
+h1 { margin: .2rem 0 0; font: 600 clamp(1.7rem, 4vw, 3.4rem)/1.05 ui-serif, Georgia, serif; }
+.eyebrow { margin: 0; color: #88d7ae; letter-spacing: .12em; text-transform: uppercase; font-size: .76rem; }
+.controls { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+select, button { background: #111a17; color: #e5efe9; border: 1px solid #34584a; border-radius: .45rem; padding: .62rem .8rem; }
+button { cursor: pointer; }
+button.active { background: #1e5a41; border-color: #6fd19d; }
+.badge { border: 1px solid #34584a; border-radius: 2rem; padding: .4rem .7rem; color: #bfe9d1; }
+nav { display: flex; gap: .5rem; padding: 1rem 3vw; overflow-x: auto; }
+main { padding: 0 3vw 4rem; }
+.summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: .75rem; margin-bottom: 1rem; }
+.metric, .card { background: rgba(15, 24, 20, .9); border: 1px solid #29443a; border-radius: .7rem; padding: 1rem; }
+.metric strong { display: block; font-size: 1.6rem; color: #8de5b6; }
+.grid { display: grid; gap: .75rem; }
+.card h2 { margin: 0 0 .45rem; font-size: 1rem; }
+.meta { display: flex; flex-wrap: wrap; gap: .45rem; color: #99b5a8; font-size: .78rem; }
+.body { white-space: pre-wrap; line-height: 1.55; color: #d9e6df; }
+.tag { border: 1px solid #355e4d; border-radius: 1rem; padding: .2rem .5rem; }
+.mine { border-left: 4px solid #77daa6; }
+.blocked { border-left: 4px solid #e8ad5b; }
+.unknown { border-left: 4px solid #e26e74; }
+footer { position: fixed; bottom: 0; left: 0; right: 0; background: #080c0a; border-top: 1px solid #29443a; padding: .6rem 3vw; color: #82998e; font-size: .72rem; }
+@media (max-width: 700px) { header { align-items: start; flex-direction: column; } }

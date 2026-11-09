@@ -1,0 +1,11 @@
+# Installed dependencies - 24M, restorable from package-lock.json
+node_modules/
+
+# macOS junk
+.DS_Store
+
+# Owner signing keys live in ~/.aen-mesh/owner/ and must never enter the repo.
+# Belt and braces in case AEN_OWNER_KEY_DIR is ever pointed in here.
+owner/
+*.pem
+*.key

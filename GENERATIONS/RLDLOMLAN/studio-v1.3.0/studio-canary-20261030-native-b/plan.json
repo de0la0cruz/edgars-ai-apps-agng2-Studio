@@ -1,0 +1,509 @@
+{
+  "code": {
+    "reused/WORKFLOWS/agng-sector12-regex-astsp-sse-v1.0.0/src/candidate.mjs": "8cc7dab8eded076c8b4b05ae9b711a778bfbc68bebdc1dde78b8bbde807fb355",
+    "reused/WORKFLOWS/agng-sector12-regex-astsp-sse-v1.0.0/src/canonical.mjs": "cda8e4417aec4f77a6019d94102ba7b1c0152fbf12dd732d848999263a9fd5f1",
+    "reused/WORKFLOWS/agng-sector12-regex-astsp-sse-v1.0.0/src/chunker.mjs": "fac42724c4b88cdd515624df79386895c0411070909d3940b597762503734342",
+    "reused/WORKFLOWS/agng-sector12-regex-astsp-sse-v1.0.0/src/cli.mjs": "27fdf32ca31ce96ac76e3990a3edc740b950176d802f981ab85d3301f691ab7a",
+    "reused/WORKFLOWS/agng-sector12-regex-astsp-sse-v1.0.0/src/composite.mjs": "b0f6e9860536a047d4b56c272dd64e4c94a60d51649c4cb9ea369345e70ba855",
+    "reused/WORKFLOWS/agng-sector12-regex-astsp-sse-v1.0.0/src/doctor.mjs": "2f9130bd46c62e335255bd3e30bd72f7d581ddc9280501efe17168728da5a967",
+    "reused/WORKFLOWS/agng-sector12-regex-astsp-sse-v1.0.0/src/embedding.mjs": "1aeed5631627bce3efa6d4ff40585dfb88294fa1627e305885f9a093ca1ec4f5",
+    "reused/WORKFLOWS/agng-sector12-regex-astsp-sse-v1.0.0/src/engine-registry-v1.mjs": "aca5665bf24f68a99eeac905d61226d548e8c78ebabdbe47c4f7a9e453539806",
+    "reused/WORKFLOWS/agng-sector12-regex-astsp-sse-v1.0.0/src/hybrid.mjs": "e6181261d0d9c0badb92bbd5a6ed5897444c391d51c170251265cb00f5863643",
+    "reused/WORKFLOWS/agng-sector12-regex-astsp-sse-v1.0.0/src/indexer.mjs": "c2b621dd5facbf09cb8eb1bbe4a925e8784664ce875812665ba07d73c05751bf",
+    "reused/WORKFLOWS/agng-sector12-regex-astsp-sse-v1.0.0/src/lock.mjs": "178171ff71e25dbf08044ae27357981b7e02f8175916d7f66473919b8eb1b9cc",
+    "reused/WORKFLOWS/agng-sector12-regex-astsp-sse-v1.0.0/src/markdown-ast.mjs": "bc9376e3dfa679de39db3bb2d76e4411a1e071e4ba603f77920b657131daca31",
+    "reused/WORKFLOWS/agng-sector12-regex-astsp-sse-v1.0.0/src/matcher.mjs": "59cfc267b5fdb19ad9ea617d8b2e1a2136794421351444ef1abe8363fd3d20c3",
+    "reused/WORKFLOWS/agng-sector12-regex-astsp-sse-v1.0.0/src/query.mjs": "c5a5ab87611268921a1db165694238a242b2d503d882245141f09a355be9452a",
+    "reused/WORKFLOWS/agng-sector12-regex-astsp-sse-v1.0.0/src/registry.mjs": "8459a9eed933bc0ab7ca0540eda900086bc678f84cbc0b286c2efc305343afab",
+    "reused/WORKFLOWS/agng-sector12-regex-astsp-sse-v1.0.0/src/security.mjs": "da50f787479ad039d2d407560eff62d7da9ca3dae0b7c37ff64353ff57dff113",
+    "reused/WORKFLOWS/agng-sector12-regex-astsp-sse-v1.0.0/src/store.mjs": "dccff70e38579d163ec389c4e6525de50b1a9763ce13004903c8e0c7cd365687",
+    "reused/WORKFLOWS/agng-sector26-agng3z-producer-input-successor-20261004/accepted-envelope.mjs": "14209dbc81dc3b69fcef7967fe7fd67dc99ead4d46f58e929cb020a9aed4692e",
+    "reused/WORKFLOWS/agng-sector26-agng3z-producer-input-successor-20261004/common.mjs": "2f630f1a2e7611a9764fbab586070506b5f332f8ecf8c251e2adc729b2816e2c",
+    "reused/WORKFLOWS/agng-sector26-agng3z-producer-input-successor-20261004/freeze.mjs": "e0cdb1eaa9b18fd9c914ab4e9d19967cbcdb19af8883553070823991bda9b2d7",
+    "reused/WORKFLOWS/agng-sector26-agng3z-producer-input-successor-20261004/prepare.mjs": "dd80992b2d430e9c3326cf54d03e6055aa32bec43366a5ab50349e97d5661d59",
+    "reused/WORKFLOWS/agng-sector26-agng3z-producer-input-successor-20261004/producer-cli.mjs": "1f367243a49ef8a02f68dd4c6924cbc04fdf9772daf5f7e33cf5c5982466010a",
+    "reused/WORKFLOWS/agng-sector26-agng3z-producer-input-successor-20261004/producers.mjs": "258a0e45e48a0816d6f49d56202cc10e6171fcb31364ec8985592632e1e71c89",
+    "reused/WORKFLOWS/agng-sector26-agng3z-producer-input-successor-20261004/run-checks.mjs": "483a32ebecf995ec589cfa9cd76c802281ef1e3032c597fef22359de42b41246",
+    "reused/WORKFLOWS/agng-sector26-agng3z-producer-input-successor-20261004/tests.mjs": "ba7540453e0805f7481aba95173f7a18f00696aec3a01b77add05f396194104d",
+    "reused/WORKFLOWS/agng-source-support-v1.0.0/API_CONTRACT.json": "93ff7be725cf18f88b4b972a4aa627666999be1fed63226c1d36e059aa448265",
+    "reused/WORKFLOWS/agng-source-support-v1.0.0/src/cerg_sources/__init__.py": "7caef1d4fd3a470e4ed968a27cc9ac3f6cdccb8de105eb709917436192471ecb",
+    "reused/WORKFLOWS/agng-source-support-v1.0.0/src/cerg_sources/__main__.py": "c00d33c6946d8308f9e4b4147a3bf8781066e91e44514631b923b5bc5e30f9bb",
+    "reused/WORKFLOWS/agng-source-support-v1.0.0/src/cerg_sources/catalog.py": "20d27d4a3cc73421c3bb9ec0e32c8c0049a1403d0c138a8b343908b4bd5ffbb6",
+    "reused/WORKFLOWS/agng-source-support-v1.0.0/src/cerg_sources/common.py": "d44af25357df8bd8158dba95d391b20181d603581e7434f0d4991dc9f291c157",
+    "reused/WORKFLOWS/agng-source-support-v1.0.0/src/cerg_sources/core.py": "d24209ec57b3d8825b9c59d9ab89c6dd794444661e90bfb444121207f78118ba",
+    "reused/WORKFLOWS/agng-source-support-v1.0.0/src/cerg_sources/worker.py": "71bbd827fc609fc40d7140f6f3f6bb1d1a81ed8b5e51374327c4ff7ab00b5ada",
+    "reused/WORKFLOWS/agng-source-support-v1.0.0/tests/test_source_support.py": "d2da9af52628210500de15e641e949be12015eb5d0336617ea46b3819b153183",
+    "reused/packages/regex-ontology/src/calibration.ts": "b06c67e983f06ec5c27b01901f76df1fc4feacde821d501be44b38bdd20fd724",
+    "reused/packages/regex-ontology/src/index.ts": "5d71bede6c2bc40ea887e5f0622d2e7fb13b3839335b673b50d926e9b21ea420",
+    "reused/packages/regex-ontology/src/library.ts": "1434dc2110050c1e9883b2db4df5e9524a420e64e61d48fb4194a27e5c9f5cf8",
+    "reused/packages/regex-ontology/src/loader.ts": "8246873c7b393c573786962847d1bf4b1fcbb20b84f18b485b8a55100c1aa11f",
+    "reused/packages/regex-ontology/src/obsidian-source-map-cli.ts": "3566da5316e2323ab46626029cc30bc5e3e7e9f71ae72e725ff1e3451c76f01e",
+    "reused/packages/regex-ontology/src/obsidian-source-map.ts": "c6a95ed06eb62ba0e82399cad4e55fa515af9780c9d2eed45aabf4db20f79760",
+    "reused/packages/regex-ontology/src/ontology.ts": "3341a6789103d9afaa6ed789849e17f4f23291312426d70fb664386bbf1decb7",
+    "reused/packages/regex-ontology/src/provider-rotation.ts": "63c5b533ac1d9d1e72e41cd30f1fb0347105685648adec406d1d0141698be8c8",
+    "reused/packages/regex-ontology/src/schema.ts": "0ae024a5b795b6309f8932db44e9a15b922e8098eeec3ab127f535d791d4008b",
+    "reused/packages/regex-ontology/src/source-archive-cli.ts": "cdf079f41155b4728cfae206fd3f27914ddb1c726af24777a8d02a24dc1a39b1",
+    "reused/packages/regex-ontology/src/source-archive.ts": "ecfc1a14221462fbfbef8b66cba4e1523e449ecd7331fbbe0bbbbba42d87b2af",
+    "reused/packages/regex-ontology/src/source-folder.ts": "734c11a1cd4af2ac09bcd391aa72f590b406ac8915b7a26a90c9ffb1bc6e0812",
+    "reused/packages/regex-ontology/src/terminology.ts": "bafbe89821f257625193cc0bed7452ab7b3d9a9c0fcd3b91c099c62d341e1ee5",
+    "reused/packages/regex-ontology/src/verify-cli.ts": "61ec99506ddb4853b4c226fec5ae2900e8d74b02290506544c3cc5403daf2db6",
+    "schema/run-selection.yaml": "5fd6932fc3be028e439e59fe5573b1d679d9d3ff20caabf47f13cfb257e6b226",
+    "src/cerg_studio/__init__.py": "89db10da4b77c9c3dca2c00cfb676d5dc341634999e0ded49a3ea9ba8d06d609",
+    "src/cerg_studio/candidate.py": "8563f8e8051c3808d6acfe063d0f6925918fa60ee8ef8487b27dd00049f735d8",
+    "src/cerg_studio/claude_generation.py": "121cdb03ecf27dda5db098a9af1e10094705dcc0a3fcd7f3cb77af6aceb8bfe2",
+    "src/cerg_studio/claude_review.py": "5d4fec4a7849e041e32d1f976fe3d553017512f2c54bec3c6a8725f0d1651f7a",
+    "src/cerg_studio/cli.py": "33b957dc0f4c8917188aad151d635e47d857ba39443ee66c5954eae62b92c5a0",
+    "src/cerg_studio/common.py": "0a864dd394522479fb6536038e2424adb7c89d6be5a08d337a856b2fd4d0837e",
+    "src/cerg_studio/engines.py": "6fe074666ecff75a893e3a58b114d310638832985fcfacfde2765cceda472c2b",
+    "src/cerg_studio/generation.py": "8db2e67d572222f6ba8de82978f0ddadefd9c223aff1b1b6938dd202a153851d",
+    "src/cerg_studio/runtime.py": "dbd7c12e58757428b8acba9631eaa89e67174be070a08d17eee5e49e6d1fc49a",
+    "src/cerg_studio/selection.py": "0c6f5d125ad0e593da031f854609cc14f39fe759e4ad20ae0f93d942f851b0dd",
+    "src/cerg_studio/worker.py": "4dac7704576c1680466283f90b667f84d927c7a640efdd7c370e4e9ae9d263bc"
+  },
+  "config": {
+    "embedding_model": "embeddinggemma:latest",
+    "embedding_sha256": "85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1",
+    "engine_evidence_scope": "SELECTED_EXTRACTED_TEXT_ONLY",
+    "generation_backend": "anthropic_claude_cli",
+    "installed_local_model_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/runtime/studio-models/qwen3-32b-mlx-4bit",
+    "java_home": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/runtime/studio-tools/temurin-17.0.21+9/jdk-17.0.21+9/Contents/Home",
+    "mode": "HYBRID_NONCANONICAL",
+    "neo4j_env_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/runtime/studio-services/neo4j.env",
+    "neo4j_uri": "bolt://127.0.0.1:7687",
+    "ollama_endpoint": "http://127.0.0.1:11434",
+    "provider": "anthropic_claude_cli",
+    "repo_root": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio",
+    "review_backend": "anthropic_claude_cli",
+    "root": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio",
+    "source_support_version": "1.0.0",
+    "spark_jars": [
+      "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/runtime/studio-jars/delta-spark_2.12-3.3.3.jar",
+      "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/runtime/studio-jars/delta-storage-3.3.3.jar",
+      "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/runtime/studio-jars/neo4j-connector-apache-spark_2.12-5.4.3_for_spark_3.jar"
+    ],
+    "stage_timeout_seconds": 600
+  },
+  "created_at": "2026-10-30T17:56:22.627858+00:00",
+  "dependencies": {
+    "executables": {
+      "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/runtime/sector13-g-rag-op-constitutional-v2.6.1/env/bin/python": "7a427de7a538c033f821bae69d18dba1fcf01e1947f8fdfece0d9654f680a787",
+      "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/runtime/studio-tools/temurin-17.0.21+9/jdk-17.0.21+9/Contents/Home/bin/java": "a4001ac9157c5dd98c05ae8eb04625e54f57e3ccb2f71ef448d14b4a6a709c2f",
+      "/Users/edgardelacruz/Library/Application Support/agng2 Studio/runtime/node-v24.18.0-darwin-arm64/bin/node": "ee6fb0e015284d83a91e8ec5213f43a157f8a392b58555301682892ba928c04a"
+    },
+    "extraction_profile": {
+      "bounds": {
+        "max_block_characters": 1400,
+        "max_expanded_bytes": 8589934592,
+        "max_file_bytes": 2147483648,
+        "max_output_bytes": 2147483648,
+        "max_zip_depth": 4,
+        "max_zip_entries": 20000,
+        "max_zip_ratio": 200,
+        "worker_group_rss_bytes": 3221225472,
+        "worker_stage_bytes": 8589934592,
+        "worker_wall_seconds": 960
+      },
+      "code": {
+        "__init__.py": "7caef1d4fd3a470e4ed968a27cc9ac3f6cdccb8de105eb709917436192471ecb",
+        "__main__.py": "c00d33c6946d8308f9e4b4147a3bf8781066e91e44514631b923b5bc5e30f9bb",
+        "catalog.py": "20d27d4a3cc73421c3bb9ec0e32c8c0049a1403d0c138a8b343908b4bd5ffbb6",
+        "common.py": "d44af25357df8bd8158dba95d391b20181d603581e7434f0d4991dc9f291c157",
+        "core.py": "d24209ec57b3d8825b9c59d9ab89c6dd794444661e90bfb444121207f78118ba",
+        "worker.py": "71bbd827fc609fc40d7140f6f3f6bb1d1a81ed8b5e51374327c4ff7ab00b5ada"
+      },
+      "id": "cerg-local-source-extraction",
+      "native_semantics": "format locators; derived text and OCR/ASR uncertainty explicit",
+      "network": "DENIED",
+      "ocr_languages": [
+        "eng"
+      ],
+      "originals": "READ_ONLY",
+      "sha256": "c7abf6dff5f50fa89b4c4590a294fc5589da8d92b3e56ec99593693d2219ec5f",
+      "speech": "LOCAL_OFFLINE_BASE",
+      "toolchain": {
+        "bytes": 5608,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/runtime/studio-source-support/toolchain.json",
+        "sha256": "1ed0ae9b6f4f40911138f97d5f47c201a9e6c431be8f9c816a54d42fb6eda238"
+      },
+      "version": "1.0.0"
+    },
+    "generation_backend": {
+      "api_provider": "firstParty",
+      "auth_method": "claude.ai",
+      "budget_usd_list": 2,
+      "builtin_plugins": [
+        "cc-plugin-agents-md",
+        "cc-plugin-plugin-authoring"
+      ],
+      "cli": {
+        "bytes": 275988512,
+        "path": "/Users/edgardelacruz/Library/Application Support/agng2 Studio/runtime/npm/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe",
+        "sha256": "6b5ec691195e551b02c41df9f7d723f4ea61eaa03c2df90acefe3736f1aeb620",
+        "version": "2.1.312"
+      },
+      "disable_slash_commands": true,
+      "dynamic_schema_rule": "Exact GeneratedCandidate template plus host quote-ID enum at $defs.GeneratedClaim.properties.evidence_ids.items.enum.",
+      "effort": "high",
+      "environment_controls": {
+        "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+        "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "8192",
+        "CLAUDE_CODE_MAX_RETRIES": "0",
+        "DISABLE_AUTOUPDATER": "1"
+      },
+      "environment_keys": [
+        "PATH",
+        "HOME",
+        "USER",
+        "LOGNAME",
+        "SHELL",
+        "TMPDIR",
+        "LANG"
+      ],
+      "generation_schema_template_sha256": "416ece7a89c27f81b4170fb1310c63861add97f8b06231642d8249b3ad037bc7",
+      "input_limit_bytes": 131072,
+      "managed_policy_guard": {
+        "contents_read": false,
+        "paths": [
+          "/Library/Application Support/ClaudeCode/managed-settings.json",
+          "/Library/Application Support/ClaudeCode/managed-settings.d",
+          "/Library/Application Support/ClaudeCode/managed-mcp.json",
+          "/Library/Managed Preferences/edgardelacruz/com.anthropic.claudecode.plist",
+          "/Library/Managed Preferences/com.anthropic.claudecode.plist",
+          "/Users/edgardelacruz/.claude/remote-settings.json"
+        ],
+        "policy_overrides": false,
+        "present": false,
+        "rule": "all-known-pinned-macos-policy-paths-absent-v1"
+      },
+      "max_format_repairs": 1,
+      "max_model_messages": 2,
+      "max_output_tokens": 8192,
+      "max_total_output_tokens": 16384,
+      "max_turns": 2,
+      "mcp_servers": [],
+      "model_id": "claude-opus-5-5",
+      "no_chrome": true,
+      "no_session_persistence": true,
+      "output_format": "stream-json",
+      "output_limit_bytes": 1048576,
+      "permission_mode": "dontAsk",
+      "permission_prompts": "none",
+      "provider": "anthropic_claude_cli",
+      "remote_identity_scope": "Hosted service model identifier, not a pinned weight snapshot.",
+      "reported_cli_turns": [
+        2,
+        3
+      ],
+      "retries": 0,
+      "role": "generation_and_revision",
+      "safe_mode": true,
+      "schema": "cerg-studio-claude-generation-profile-v1",
+      "schema_repair_rule": "One evidenced formatter schema correction; preserve schema-valid text, kind, evidence IDs, claim positions and limitations.",
+      "setting_sources": [],
+      "shared_transport": {
+        "bytes": 26150,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/WORKFLOWS/agng-sector26-cerg-studio-runtime-v1.3.0/src/cerg_studio/claude_review.py",
+        "sha256": "5d4fec4a7849e041e32d1f976fe3d553017512f2c54bec3c6a8725f0d1651f7a"
+      },
+      "subscription_type": "max",
+      "system_prompt_sha256": "12695c162fe5418eaa3327669a8e7db299cf79dfe41e30078c835b60d826440b",
+      "timeout_seconds": 540,
+      "tools": [
+        "StructuredOutput"
+      ],
+      "verbose": true
+    },
+    "lock_sha256": "ecc2f5b265e84a29927e067c614155ce5ebb05402a29271f4bc064726afb661a",
+    "packages": {
+      "delta-spark": "3.3.3",
+      "jsonschema": "4.26.0",
+      "lancedb": "0.37.1",
+      "langgraph": "1.2.18",
+      "langgraph-checkpoint-sqlite": "3.1.2",
+      "linkml": "1.12.1",
+      "llama-index-core": "0.14.25",
+      "llama-index-graph-stores-neo4j": "0.5.2",
+      "mlx": "0.32.4",
+      "mlx-lm": "0.32.2",
+      "neo4j": "5.28.8",
+      "numpy": "2.5.4",
+      "pyarrow": "23.0.1",
+      "pydantic": "2.14.1",
+      "pyspark": "3.5.7",
+      "tokenizers": "0.23.3",
+      "transformers": "5.21.1"
+    },
+    "review_backend": {
+      "api_provider": "firstParty",
+      "auth_method": "claude.ai",
+      "budget_usd_list": 2,
+      "builtin_plugins": [
+        "cc-plugin-agents-md",
+        "cc-plugin-plugin-authoring"
+      ],
+      "cli": {
+        "bytes": 275988512,
+        "path": "/Users/edgardelacruz/Library/Application Support/agng2 Studio/runtime/npm/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe",
+        "sha256": "6b5ec691195e551b02c41df9f7d723f4ea61eaa03c2df90acefe3736f1aeb620",
+        "version": "2.1.312"
+      },
+      "disable_slash_commands": true,
+      "effort": "high",
+      "environment_controls": {
+        "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+        "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "8192",
+        "CLAUDE_CODE_MAX_RETRIES": "0",
+        "DISABLE_AUTOUPDATER": "1"
+      },
+      "environment_keys": [
+        "PATH",
+        "HOME",
+        "USER",
+        "LOGNAME",
+        "SHELL",
+        "TMPDIR",
+        "LANG"
+      ],
+      "input_limit_bytes": 131072,
+      "managed_policy_guard": {
+        "contents_read": false,
+        "paths": [
+          "/Library/Application Support/ClaudeCode/managed-settings.json",
+          "/Library/Application Support/ClaudeCode/managed-settings.d",
+          "/Library/Application Support/ClaudeCode/managed-mcp.json",
+          "/Library/Managed Preferences/edgardelacruz/com.anthropic.claudecode.plist",
+          "/Library/Managed Preferences/com.anthropic.claudecode.plist",
+          "/Users/edgardelacruz/.claude/remote-settings.json"
+        ],
+        "policy_overrides": false,
+        "present": false,
+        "rule": "all-known-pinned-macos-policy-paths-absent-v1"
+      },
+      "max_format_repairs": 1,
+      "max_model_messages": 2,
+      "max_output_tokens": 8192,
+      "max_total_output_tokens": 16384,
+      "max_turns": 2,
+      "mcp_servers": [],
+      "model_id": "claude-opus-5-5",
+      "no_chrome": true,
+      "no_session_persistence": true,
+      "output_format": "stream-json",
+      "output_limit_bytes": 1048576,
+      "permission_mode": "dontAsk",
+      "permission_prompts": "none",
+      "provider": "anthropic_claude_cli",
+      "remote_identity_scope": "Hosted service model identifier, not a pinned weight snapshot.",
+      "reported_cli_turns": [
+        2,
+        3
+      ],
+      "retries": 0,
+      "review_schema_sha256": "13f981f22801b004447e646d328b3445c276096630455ac44b93e5788b19c8ed",
+      "safe_mode": true,
+      "schema": "cerg-studio-claude-review-profile-v2",
+      "setting_sources": [],
+      "subscription_type": "max",
+      "system_prompt_sha256": "34b57459ba1a3224902f118ced5ab07c204280acc054688184081555776dcc89",
+      "timeout_seconds": 540,
+      "tools": [
+        "StructuredOutput"
+      ],
+      "verbose": true
+    }
+  },
+  "engine_evidence_scope": "SELECTED_EXTRACTED_TEXT_ONLY",
+  "generation_profile": {
+    "api_provider": "firstParty",
+    "auth_method": "claude.ai",
+    "budget_usd_list": 2,
+    "builtin_plugins": [
+      "cc-plugin-agents-md",
+      "cc-plugin-plugin-authoring"
+    ],
+    "cli": {
+      "bytes": 275988512,
+      "path": "/Users/edgardelacruz/Library/Application Support/agng2 Studio/runtime/npm/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe",
+      "sha256": "6b5ec691195e551b02c41df9f7d723f4ea61eaa03c2df90acefe3736f1aeb620",
+      "version": "2.1.312"
+    },
+    "disable_slash_commands": true,
+    "dynamic_schema_rule": "Exact GeneratedCandidate template plus host quote-ID enum at $defs.GeneratedClaim.properties.evidence_ids.items.enum.",
+    "effort": "high",
+    "environment_controls": {
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "8192",
+      "CLAUDE_CODE_MAX_RETRIES": "0",
+      "DISABLE_AUTOUPDATER": "1"
+    },
+    "environment_keys": [
+      "PATH",
+      "HOME",
+      "USER",
+      "LOGNAME",
+      "SHELL",
+      "TMPDIR",
+      "LANG"
+    ],
+    "generation_schema_template_sha256": "416ece7a89c27f81b4170fb1310c63861add97f8b06231642d8249b3ad037bc7",
+    "input_limit_bytes": 131072,
+    "managed_policy_guard": {
+      "contents_read": false,
+      "paths": [
+        "/Library/Application Support/ClaudeCode/managed-settings.json",
+        "/Library/Application Support/ClaudeCode/managed-settings.d",
+        "/Library/Application Support/ClaudeCode/managed-mcp.json",
+        "/Library/Managed Preferences/edgardelacruz/com.anthropic.claudecode.plist",
+        "/Library/Managed Preferences/com.anthropic.claudecode.plist",
+        "/Users/edgardelacruz/.claude/remote-settings.json"
+      ],
+      "policy_overrides": false,
+      "present": false,
+      "rule": "all-known-pinned-macos-policy-paths-absent-v1"
+    },
+    "max_format_repairs": 1,
+    "max_model_messages": 2,
+    "max_output_tokens": 8192,
+    "max_total_output_tokens": 16384,
+    "max_turns": 2,
+    "mcp_servers": [],
+    "model_id": "claude-opus-5-5",
+    "no_chrome": true,
+    "no_session_persistence": true,
+    "output_format": "stream-json",
+    "output_limit_bytes": 1048576,
+    "permission_mode": "dontAsk",
+    "permission_prompts": "none",
+    "provider": "anthropic_claude_cli",
+    "remote_identity_scope": "Hosted service model identifier, not a pinned weight snapshot.",
+    "reported_cli_turns": [
+      2,
+      3
+    ],
+    "retries": 0,
+    "role": "generation_and_revision",
+    "safe_mode": true,
+    "schema": "cerg-studio-claude-generation-profile-v1",
+    "schema_repair_rule": "One evidenced formatter schema correction; preserve schema-valid text, kind, evidence IDs, claim positions and limitations.",
+    "setting_sources": [],
+    "shared_transport": {
+      "bytes": 26150,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/WORKFLOWS/agng-sector26-cerg-studio-runtime-v1.3.0/src/cerg_studio/claude_review.py",
+      "sha256": "5d4fec4a7849e041e32d1f976fe3d553017512f2c54bec3c6a8725f0d1651f7a"
+    },
+    "subscription_type": "max",
+    "system_prompt_sha256": "12695c162fe5418eaa3327669a8e7db299cf79dfe41e30078c835b60d826440b",
+    "timeout_seconds": 540,
+    "tools": [
+      "StructuredOutput"
+    ],
+    "verbose": true
+  },
+  "host": {
+    "boot_sha256": "70075fa79b807c68ad9f29aaa45dca3546e9bad187c4f7dabf0b2b1e8965cc35",
+    "disk_free_bytes": 1760406401024,
+    "free_inactive_speculative_bytes": 60096954368,
+    "measured_at": "2026-10-30T17:56:22.144286+00:00",
+    "physical_memory_bytes": 103079215104,
+    "required_available_memory_bytes": 34359738368,
+    "resource_basis": "Conservative local evidence-engine reserve; generation and review use the authorized Claude cloud account",
+    "source": "sysctl+vm_stat+disk_usage"
+  },
+  "max_tokens": 8192,
+  "network_scope": "LOCAL_EVIDENCE_ANTHROPIC_CLOUD_GENERATION_AND_REVIEW",
+  "output_class": "PROPOSED_NOT_CANONICAL_NOT_APPROVED",
+  "question": "Compare how the selected sources describe return, common life, and topology. Distinguish their exact wording from interpretation, treat OCR as uncertain machine extraction, and cite each source used. Do not infer visual relationships from the image or claim full-document coverage.",
+  "review_auth": {
+    "apiProvider": "firstParty",
+    "authMethod": "claude.ai",
+    "loggedIn": true,
+    "subscriptionType": "max"
+  },
+  "review_profile": {
+    "api_provider": "firstParty",
+    "auth_method": "claude.ai",
+    "budget_usd_list": 2,
+    "builtin_plugins": [
+      "cc-plugin-agents-md",
+      "cc-plugin-plugin-authoring"
+    ],
+    "cli": {
+      "bytes": 275988512,
+      "path": "/Users/edgardelacruz/Library/Application Support/agng2 Studio/runtime/npm/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe",
+      "sha256": "6b5ec691195e551b02c41df9f7d723f4ea61eaa03c2df90acefe3736f1aeb620",
+      "version": "2.1.312"
+    },
+    "disable_slash_commands": true,
+    "effort": "high",
+    "environment_controls": {
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "8192",
+      "CLAUDE_CODE_MAX_RETRIES": "0",
+      "DISABLE_AUTOUPDATER": "1"
+    },
+    "environment_keys": [
+      "PATH",
+      "HOME",
+      "USER",
+      "LOGNAME",
+      "SHELL",
+      "TMPDIR",
+      "LANG"
+    ],
+    "input_limit_bytes": 131072,
+    "managed_policy_guard": {
+      "contents_read": false,
+      "paths": [
+        "/Library/Application Support/ClaudeCode/managed-settings.json",
+        "/Library/Application Support/ClaudeCode/managed-settings.d",
+        "/Library/Application Support/ClaudeCode/managed-mcp.json",
+        "/Library/Managed Preferences/edgardelacruz/com.anthropic.claudecode.plist",
+        "/Library/Managed Preferences/com.anthropic.claudecode.plist",
+        "/Users/edgardelacruz/.claude/remote-settings.json"
+      ],
+      "policy_overrides": false,
+      "present": false,
+      "rule": "all-known-pinned-macos-policy-paths-absent-v1"
+    },
+    "max_format_repairs": 1,
+    "max_model_messages": 2,
+    "max_output_tokens": 8192,
+    "max_total_output_tokens": 16384,
+    "max_turns": 2,
+    "mcp_servers": [],
+    "model_id": "claude-opus-5-5",
+    "no_chrome": true,
+    "no_session_persistence": true,
+    "output_format": "stream-json",
+    "output_limit_bytes": 1048576,
+    "permission_mode": "dontAsk",
+    "permission_prompts": "none",
+    "provider": "anthropic_claude_cli",
+    "remote_identity_scope": "Hosted service model identifier, not a pinned weight snapshot.",
+    "reported_cli_turns": [
+      2,
+      3
+    ],
+    "retries": 0,
+    "review_schema_sha256": "13f981f22801b004447e646d328b3445c276096630455ac44b93e5788b19c8ed",
+    "safe_mode": true,
+    "schema": "cerg-studio-claude-review-profile-v2",
+    "setting_sources": [],
+    "subscription_type": "max",
+    "system_prompt_sha256": "34b57459ba1a3224902f118ced5ab07c204280acc054688184081555776dcc89",
+    "timeout_seconds": 540,
+    "tools": [
+      "StructuredOutput"
+    ],
+    "verbose": true
+  },
+  "run_id": "studio-canary-20261030-native-b",
+  "schema": "cerg-studio-plan-v1",
+  "sources": [
+    "0a4461fe5600215d9016678ad5fdac66e590f851ad979d95f8c9f00083f17a2d",
+    "dd48ecf6728042b35768d0c379c262123555e28a5145ff5e3f84bf392fecbcb4",
+    "c882cc6c0e5e4971e731888d74941c47b56a84f7aed1a5e687fd466e55a4017b",
+    "006acef25bbb968c652704a391bbfbf2f075ae07fb9b3e51dd6b967decdef12c"
+  ],
+  "user_authorization_scope": "Studio source analysis and isolated local stores; selected-evidence generation and review through the authorized Claude account"
+}

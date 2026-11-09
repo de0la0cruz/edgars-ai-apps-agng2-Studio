@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.1.0",
+  "capsule_id": "capsule_arm_a_active_001",
+  "layer": "L2",
+  "arm_id": "A",
+  "epoch_id": "epoch_successor_candidate",
+  "valid_at_head_seq": 100,
+  "resource_revisions": {
+    "arm:A:artifact:parable-candidate-001": 1
+  },
+  "payload": {
+    "active_effects": [],
+    "active_tasks": ["arm:A:task:generate-001"],
+    "protocol": "AEN-EXECUTABLE-TRUTH/1.1.0"
+  },
+  "payload_digest": "2c8557e08497ec0c3d1efc3374db1b03816118611ceaff85564ae971657edc6c",
+  "references": [
+    {
+      "uri": "cas://sha256/93ffe46f42fb49ec9888e01bc8f6b003a96f9833186ee9a46b11f4d30063aad3",
+      "digest": "93ffe46f42fb49ec9888e01bc8f6b003a96f9833186ee9a46b11f4d30063aad3",
+      "required": false
+    }
+  ],
+  "created_at": "2026-08-13T12:00:00.000Z",
+  "expires_at": "2099-01-01T00:00:00.000Z",
+  "producer_root": "C0"
+}

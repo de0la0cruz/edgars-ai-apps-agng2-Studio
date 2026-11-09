@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/owner-authorization.v1.json",
+  "title": "Sector 10 non-executable Owner authorization illustration",
+  "description": "Package-local illustration only. W0-W6 authority is the identical authenticated Owner prompt conjoined with live approval and task custody for the exact AEN work package. W7 uses the distinct active-runtime authorization ceremony.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "protocol", "status", "authorizationId", "intent", "worktreeAbsPath", "authorizedWaves", "freshDecisionRequiredForWave7", "localEffectsConditionallyAuthorized", "prohibited", "runtimeModeFromPackage", "packageAllowActivation", "externalEffectsAuthorized", "ownerE4Established", "executable", "ownerSignature"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR10_OWNER_AUTHORIZATION"},
+    "protocol": {"const": "AGNG-SECTOR10-COMPUTER-USE-CUSTODY/1.0.0"},
+    "status": {"const": "DRAFT_NOT_OWNER_SEALED"},
+    "authorizationId": {"type": "string", "minLength": 1, "maxLength": 256},
+    "intent": {"type": "string", "minLength": 1, "maxLength": 512},
+    "worktreeAbsPath": {"type": "string", "pattern": "^/", "maxLength": 4096},
+    "authorizedWaves": {"type": "array", "uniqueItems": true, "items": {"type": "integer", "minimum": 0, "maximum": 7}},
+    "freshDecisionRequiredForWave7": {"const": true},
+    "localEffectsConditionallyAuthorized": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+    "prohibited": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string"}},
+    "runtimeModeFromPackage": {"const": "CANDIDATE"},
+    "packageAllowActivation": {"const": false},
+    "externalEffectsAuthorized": {"const": false},
+    "ownerE4Established": {"const": false},
+    "executable": {"const": false},
+    "ownerSignature": {"type": "null"}
+  }
+}

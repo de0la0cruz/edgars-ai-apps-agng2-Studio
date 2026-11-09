@@ -1,0 +1,11 @@
+{
+  "schema": "AGNG_GBOTAR0_AIDE_LAND_OBEY_V1",
+  "green": false,
+  "obey": "land.next_verb",
+  "tightResend": false,
+  "typedThen": "wait-ER",
+  "RECEIVED_NE_DONE": true,
+  "NAME_AN_ID": true,
+  "repairEssays": false,
+  "branchTable": "receipt_gap.next-only"
+}

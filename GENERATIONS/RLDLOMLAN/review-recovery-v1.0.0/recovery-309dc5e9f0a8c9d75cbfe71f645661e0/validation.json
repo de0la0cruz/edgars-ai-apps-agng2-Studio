@@ -1,0 +1,33 @@
+{
+  "candidate": {
+    "bytes": 10658,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/review-recovery-v1.0.0/recovery-309dc5e9f0a8c9d75cbfe71f645661e0/candidate.final.json",
+    "sha256": "c5812553db5db5609a8a0c6669651351c67438a20f7e580defb27343e4678d34"
+  },
+  "checks": [
+    "exact_source_revisions",
+    "closed_candidate_schema",
+    "raw_generation_identity",
+    "source_quote_membership",
+    "summary_text_and_payload_changed",
+    "all_other_fields_exact",
+    "inherited_actual_lenses_and_generation_refs"
+  ],
+  "inherited_generation_receipt": {
+    "bytes": 8328,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-0b78ffd806cf8c7cdc16b8a5b292951a/generate.done.json",
+    "sha256": "e313c3131bdf2ed0008b0dd307dbedfcdde60d98ae6718b9366a112fcbd00b81"
+  },
+  "inherited_lenses_receipt": {
+    "bytes": 12331,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-0b78ffd806cf8c7cdc16b8a5b292951a/lenses.done.json",
+    "sha256": "117ee359cfff8b35f429138b27ffb65a0ec3eb3ca7e615b5d721fad7aef805ce"
+  },
+  "parent_payload_sha256": "1c6de992bf6dcbd0706cab23e1a27895b766e3b0c834a02521b7498a3bf127ff",
+  "protected_fields_exact": true,
+  "recovery_id": "recovery-309dc5e9f0a8c9d75cbfe71f645661e0",
+  "result": "PASS",
+  "revised_payload_sha256": "e9913b5b34504262f15487dd615a839648d1c5f285749c979940620da909bfbe",
+  "semantic_truth_verified": false,
+  "summary_text_changed": true
+}

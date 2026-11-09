@@ -1,0 +1,59 @@
+{
+  "schema": "agng.sector13c.cerg-controls/1.0",
+  "protocol": "AGNG-S13C-CERG-CONTROLS-MUTEX-HOST/1.0.0",
+  "green": false,
+  "inventFeed": false,
+  "modules": [
+    {
+      "id": "M01_CORPUS_WITNESS",
+      "question": "Which witness, edition, translation, language and historical office does an exact span belong to?"
+    },
+    {
+      "id": "M02_CONCEPT_SENSE",
+      "question": "When does the same surface name designate a different source-local sense?"
+    },
+    {
+      "id": "M03_ARGUMENT_DISCOURSE",
+      "question": "Which argumentative relations are explicit, which are editorial, and which are model-generated candidates?"
+    },
+    {
+      "id": "M04_CONTEXT_PLANNER",
+      "question": "What context granularity is necessary, and what boundary was omitted?"
+    },
+    {
+      "id": "M05_EPISTEMIC_EVALUATION",
+      "question": "How is retrieval and generation quality measured without self-ratification (abstention, counterevidence, frozen probes)?"
+    },
+    {
+      "id": "M06_HOST_RESOURCE_GOVERNOR",
+      "question": "Which workload may run now on this host?"
+    },
+    {
+      "id": "M07_DERIVATIVE_LIFECYCLE",
+      "question": "How are derivatives fenced so they do not re-enter as evidence?"
+    }
+  ],
+  "separations": [
+    "surface != registry entry != occurrence != sense != external concept",
+    "translation != identity",
+    "lexical cue != argument proof",
+    "AST nesting != entailment",
+    "semantic similarity != identity/influence/truth",
+    "graph admission != philosophical truth",
+    "SOURCE_EXPLICIT_ARGUMENT_RELATION != ARGUMENT_RELATION_CANDIDATE"
+  ],
+  "bindPath": {
+    "producerKey": "evidence_class",
+    "status": "CANDIDATE_NOT_ADOPTED",
+    "decision": "SOURCE_COMMISSION_GAP_PRODUCER_KEY_HOLDS",
+    "required": "closed Sector 13 RASe wave / graph snapshot that already carries evidence_class nodes",
+    "then": ["S13B-08 shadow canary", "S13B-09 A0 audit", "S13B-10 G0 registration"],
+    "holdout": "S13B-07 human holdout",
+    "mustNot": [
+      "invent a snapshot",
+      "retune the producer onto REGEX SOURCE",
+      "promote S12A generations",
+      "treat examples as a live feed"
+    ]
+  }
+}

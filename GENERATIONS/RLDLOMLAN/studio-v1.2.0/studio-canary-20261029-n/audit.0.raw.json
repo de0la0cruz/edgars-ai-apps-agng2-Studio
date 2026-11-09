@@ -1,0 +1,156 @@
+{
+  "cleanup_verified": true,
+  "duration_api_ms": 40180,
+  "elapsed_seconds": 40.332,
+  "error_codes": [],
+  "finish_reason": "stop",
+  "format_repair_performed": false,
+  "formatter_schema_errors": 0,
+  "invocation": {
+    "bytes": 6216,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-n/audit.0.claude-transport.invocation.json",
+    "sha256": "33229bfc432ad81c8aabfe6d32391990c3b7bb4a6770d001e372c756ba367717"
+  },
+  "leader_reaped": true,
+  "model_id": "claude-opus-5-5",
+  "model_messages": 1,
+  "provider": "anthropic_claude_cli",
+  "reported_cli_turns": 2,
+  "review_profile": {
+    "api_provider": "firstParty",
+    "auth_method": "claude.ai",
+    "budget_usd_list": 2,
+    "builtin_plugins": [
+      "cc-plugin-agents-md",
+      "cc-plugin-plugin-authoring"
+    ],
+    "cli": {
+      "bytes": 275988512,
+      "path": "/Users/edgardelacruz/Library/Application Support/agng2 Studio/runtime/npm/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe",
+      "sha256": "6b5ec691195e551b02c41df9f7d723f4ea61eaa03c2df90acefe3736f1aeb620",
+      "version": "2.1.312"
+    },
+    "disable_slash_commands": true,
+    "effort": "high",
+    "environment_controls": {
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "8192",
+      "CLAUDE_CODE_MAX_RETRIES": "0",
+      "DISABLE_AUTOUPDATER": "1"
+    },
+    "environment_keys": [
+      "PATH",
+      "HOME",
+      "USER",
+      "LOGNAME",
+      "SHELL",
+      "TMPDIR",
+      "LANG"
+    ],
+    "input_limit_bytes": 131072,
+    "managed_policy_guard": {
+      "contents_read": false,
+      "paths": [
+        "/Library/Application Support/ClaudeCode/managed-settings.json",
+        "/Library/Application Support/ClaudeCode/managed-settings.d",
+        "/Library/Application Support/ClaudeCode/managed-mcp.json",
+        "/Library/Managed Preferences/edgardelacruz/com.anthropic.claudecode.plist",
+        "/Library/Managed Preferences/com.anthropic.claudecode.plist",
+        "/Users/edgardelacruz/.claude/remote-settings.json"
+      ],
+      "policy_overrides": false,
+      "present": false,
+      "rule": "all-known-pinned-macos-policy-paths-absent-v1"
+    },
+    "max_format_repairs": 1,
+    "max_model_messages": 2,
+    "max_output_tokens": 8192,
+    "max_total_output_tokens": 16384,
+    "max_turns": 2,
+    "mcp_servers": [],
+    "model_id": "claude-opus-5-5",
+    "no_chrome": true,
+    "no_session_persistence": true,
+    "output_format": "stream-json",
+    "output_limit_bytes": 1048576,
+    "permission_mode": "dontAsk",
+    "permission_prompts": "none",
+    "provider": "anthropic_claude_cli",
+    "remote_identity_scope": "Hosted service model identifier, not a pinned weight snapshot.",
+    "reported_cli_turns": [
+      2,
+      3
+    ],
+    "retries": 0,
+    "review_schema_sha256": "13f981f22801b004447e646d328b3445c276096630455ac44b93e5788b19c8ed",
+    "safe_mode": true,
+    "schema": "cerg-studio-claude-review-profile-v2",
+    "setting_sources": [],
+    "subscription_type": "max",
+    "system_prompt_sha256": "34b57459ba1a3224902f118ced5ab07c204280acc054688184081555776dcc89",
+    "timeout_seconds": 540,
+    "tools": [
+      "StructuredOutput"
+    ],
+    "verbose": true
+  },
+  "same_process_group": true,
+  "stderr_eof": true,
+  "stdout_eof": true,
+  "text": "{\n  \"avoids_truth_promotion\": true,\n  \"decision\": \"REVISE\",\n  \"grounded\": false,\n  \"issues\": [\n    \"alternative: the clause 'dropping it would destroy the dossier's use' drops the source's qualifier 'quietly'. D2Q004 says only that a dossier that 'quietly drops it has improved its appearance and destroyed its use'. Without 'quietly', the claim covers any dropping, including disclosed dropping, which the quote does not address.\",\n    \"alternative: the claim should restore the 'quietly' condition. For example: 'a dossier that quietly drops its weakest surviving evidence has, per D2, improved its appearance and destroyed its use'.\"\n  ],\n  \"per_claim\": [\n    {\n      \"claim_id\": \"summary\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"rationale\": \"D1Q002 says 'A census tells you what the parser can see', and the claim repeats this. D1Q004 says a range with no typed statement shows 'which syntax it required and not what the passage asserted', and the claim keeps that contrast. D2Q002 'Fusion orders retrieval' and D2Q010 'a rank is a statement about the pool, and never yet about the world' are quoted or closely paraphrased. The opening framing, that both warn against reading instrument output as more than it is, rests on support from both sources: 'read as counts, believed as structure' and 'four instruments, not four witnesses' / 'never yet about the world'. Attributions are correct.\",\n      \"source_attribution_correct\": true\n    },\n    {\n      \"claim_id\": \"claims.0\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"rationale\": \"All three quotes are from D1. D1Q002 says the census is the parser's theory's 'only public form', and the claim keeps this. D1Q004 keeps the contrast between syntax required and what the passage asserted, and its line 'An instrument reports its own conditions first' supports the framing 'on the side of the instrument'. D1Q010 says 'Every tree the parser builds is a tree it was built to find', and that root, heading, list and fence are 'four decisions taken before the file was opened, and none of them were made by the writer'. Calling these 'node types' that were 'decisions the writer did not make' faithfully paraphrases that line. Subject and direction are preserved.\",\n      \"source_attribution_correct\": true\n    },\n    {\n      \"claim_id\": \"claims.1\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"rationale\": \"D2Q007 and D2Q008 give the conditional 'would multiply confidence if the surfaces were independent', followed by 'They read the same bytes. What multiplies is not confidence but the number of places the same reading is written down'. The claim keeps the modality and the 'not confidence but' substitution, and the 'So' follows the source's own order of statements. D2Q002 supports 'four instruments, not four witnesses'. D2Q005 supports the claim that the score 'is computed identically' whether an item is the subject or only the vocabulary, and the claim keeps the source's 'may be... or may simply be' as an open alternative. Attribution is correct.\",\n      \"source_attribution_correct\": true\n    },\n    {\n      \"claim_id\": \"alternative\",\n      \"grounded\": false,\n      \"issues\": [\n        \"The claim says 'dropping it would destroy the dossier's use', but D2Q004 says only that a dossier that 'quietly drops it has improved its appearance and destroyed its use'. Dropping 'quietly' turns a conditional about undisclosed dropping into a claim about any dropping.\"\n      ],\n      \"rationale\": \"The D1 clause is supported. D1Q007 says 'Where a lane states what it does not claim, that sentence is the finding; the numbers above it are the material', and the claim keeps the 'Where' condition. The D2 clauses on keeping the remainder so the result 'cannot be mistaken for clean' and on retaining the weakest surviving evidence as stating the margin are supported by D2Q003 and D2Q004. Reading the remainder as a 'retained qualification' with a different job from D1's disclaimer is a plausible, marked inference. The clause 'dropping it would destroy the dossier's use' goes beyond the quote. The source attaches the destruction of use specifically to quiet dropping, so the claim widens the scope the quote supports.\",\n      \"source_attribution_correct\": true\n    },\n    {\n      \"claim_id\": \"counterpressure\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"rationale\": \"D1Q009 says 'the exactness is deliberate', and the claim keeps the source's own caveat 'Precision about position buys nothing about content'. D2Q006 supports 'A seed is an input to work not yet done'. D2Q007 supports 'the inventory is real' and the objection to 'Publishing the seed list as an outcome'. It also supplies the conditional 'would multiply confidence if the surfaces were independent', which the claim correctly reports as a condition. 'Neither text calls instrument output useless' is a bounded summary supported by these quoted statements of value (deliberate exactness, a real inventory). The claim does not promote the outputs beyond what the sources say.\",\n      \"source_attribution_correct\": true\n    }\n  ],\n  \"preserves_qualifications\": false,\n  \"rationale\": \"I checked all five claims against their admissible quotes, and all source attributions match their paths: D1 is Cycle4 ASTsp Structure and D2 is Cycle6 Spark Fusion. Four claims faithfully report what the sources state explicitly: summary, claims.0, claims.1 and counterpressure. They keep the 'not X but Y' relationships and the conditional modality, such as 'would multiply confidence if the surfaces were independent'. They also keep the scope words 'never yet' and 'only public form'.\\n\\nThe 'alternative' INFERENCE is a plausible, clearly marked reading, but one clause widens the source's scope. D2 says only *quietly* dropping the weakest surviving evidence destroys the dossier's use. The candidate drops 'quietly', so its statement covers more than D2's. One unsupported clause requires REVISE.\\n\\nThe limitations section is substantive and matches the sources. It covers the PROPOSED_NOT_CANONICAL status, the hedges 'usually' and 'frequently', the unexplained 'by path and by proof', and the open 'never yet'. None of the claims treats the aphorisms' assertions as established external truth.\"\n}\n",
+  "token_usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 11962,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 11962,
+    "cache_read_input_tokens": 1174,
+    "fallback_credit": null,
+    "inference_geo": "global",
+    "input_tokens": 2,
+    "iterations": [],
+    "output_tokens": 4448,
+    "output_tokens_details": {
+      "thinking_tokens": 2243
+    },
+    "server_tool_use": {
+      "web_fetch_requests": 0,
+      "web_search_requests": 0
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  },
+  "total_cost_usd_list": 0.18489879999999997,
+  "transport_artifacts": [
+    {
+      "bytes": 37538,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-n/audit.0.claude-transport.request.json",
+      "sha256": "a0df0d58f6b314863dc61aca3544c7495218f44fd3087af25e7735584c82b8cd"
+    },
+    {
+      "bytes": 6216,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-n/audit.0.claude-transport.invocation.json",
+      "sha256": "33229bfc432ad81c8aabfe6d32391990c3b7bb4a6770d001e372c756ba367717"
+    },
+    {
+      "bytes": 409,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-n/audit.0.claude-transport.transport.json",
+      "sha256": "7104689b58ed1dbf05d2ad4858c9c12e8b5d8f7cbcfb4a9cfeb96dac23920f6e"
+    },
+    {
+      "bytes": 37270,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-n/audit.0.claude-transport.stdout.jsonl",
+      "sha256": "48552fe4810d0629b7f93092ec500af3dbb6064bc24e30427f9e03feffdbe4e9"
+    },
+    {
+      "bytes": 0,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-n/audit.0.claude-transport.stderr.raw",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 72,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-n/audit.0.claude-transport.started.json",
+      "sha256": "37b84fb9658cf6d22456cd8e35e32bae86a1e6b8d6fc00c8f16fc9c9f17961b2"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "agng-sector10-computer-use-custody",
+  "version": "1.0.3",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "sector10ctl": "./src/cli.mjs"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "test": "node --test --test-reporter=spec tests/*.test.mjs && node scripts/schema-validator.mjs && python3 actuator/scripts/verify_contract.py",
+    "check": "for f in src/*.mjs scripts/*.mjs tests/*.mjs; do node --check \"$f\" || exit 1; done",
+    "fixture:focus-dry-run": "node scripts/build-focus-dry-run-fixture.mjs",
+    "manifest:write": "node scripts/write-manifest.mjs",
+    "schemas": "node scripts/schema-validator.mjs",
+    "verify": "node scripts/verify-package.mjs"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "agng.sector14.2.authority-and-delegation.v1",
+  "root_identities": ["MINI/A0", "MINI/C0", "MINI/G0", "AIR/A0", "AIR/C0", "AIR/G0"],
+  "approval_offices": ["MINI/A0", "MINI/C0", "MINI/G0"],
+  "single_current_mutation_edge_per_resource": true,
+  "universal_writer": false,
+  "resource_writer_bindings": [
+    {"resource_class": "AEN_DURABLE_STATE", "current_writer_office": "MINI/G0"},
+    {"resource_class": "SECTOR13_DURABLE_REGISTRATION", "current_writer_office": "MINI/G0"},
+    {"resource_class": "SECTOR14_AEN_STATE", "current_writer_office": "MINI/G0_ADAPTER"},
+    {"resource_class": "CONTAINED_APPROVED_OUTPUT", "current_writer_office": "LIVE_RESOURCE_LOCAL_BINDING_REQUIRED"},
+    {"resource_class": "EXACT_WORKTREE_SCOPE", "current_writer_office": "LIVE_ROOT_AUTHORIZED_SCOPE_BINDING_REQUIRED"}
+  ],
+  "air_capabilities": {
+    "stable_named_identity": true,
+    "exact_counterpart_return": true,
+    "compute": true,
+    "approve": false,
+    "aen_root": false,
+    "durable_writer": false,
+    "canonical_filesystem": false,
+    "sector14_hardware_root": false
+  },
+  "independence_classes": {
+    "organizational": "ROLE_AND_RECUSAL_INDEPENDENCE",
+    "process": "MUST_BE_MEASURED_PER_RUNTIME",
+    "host": "NOT_INDEPENDENT_ON_SINGLE_MINI",
+    "hardware": "NOT_INDEPENDENT_ON_SINGLE_MINI"
+  },
+  "delegation_classes": [
+    {"class": "A_LOCAL_HARMLESS", "owner_per_action": false, "finite_permit": false, "examples": ["read", "validate", "deterministic_rebuild", "test"]},
+    {"class": "B_LOCAL_CANDIDATE", "owner_per_action": false, "finite_permit": true, "examples": ["generation", "capsule", "local_metric"]},
+    {"class": "C_EFFECT_READY", "owner_per_action": false, "finite_permit": true, "root_approval": true, "examples": ["public_safe_proposal", "canonical_candidate_batch"]},
+    {"class": "D_CONSTITUTIONAL", "owner_per_action": true, "finite_permit": true, "root_approval": true, "examples": ["source_successor", "schema_change", "authority_change", "key_change", "takeover", "mgx_canonization"]}
+  ],
+  "ambient_standing_authority_forbidden": true
+}

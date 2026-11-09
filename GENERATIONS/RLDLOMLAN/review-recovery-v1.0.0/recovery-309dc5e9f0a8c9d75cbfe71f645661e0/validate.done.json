@@ -1,0 +1,38 @@
+{
+  "artifacts": [
+    {
+      "bytes": 410,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/review-recovery-v1.0.0/recovery-309dc5e9f0a8c9d75cbfe71f645661e0/validate.started.json",
+      "sha256": "e7c7cdb9d53dee95d1f199a599ecd41766d5c89f00989e1a30ef912cad5a628f"
+    },
+    {
+      "bytes": 1521,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/review-recovery-v1.0.0/recovery-309dc5e9f0a8c9d75cbfe71f645661e0/validation.json",
+      "sha256": "338b432b7d54ba566200597b7bfc6ecfbba80605215acd14cb3b1be23cdd91d0"
+    }
+  ],
+  "at": "2026-10-30T22:40:25.941424+00:00",
+  "elapsed_seconds": 91.784,
+  "plan": {
+    "bytes": 26914,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/review-recovery-v1.0.0/recovery-309dc5e9f0a8c9d75cbfe71f645661e0/plan.json",
+    "sha256": "ec229a7a3d9a7a83ad5fae2612eeba7615baeb559cf6b31a9b1f46d5f9226456"
+  },
+  "predecessors": [
+    {
+      "bytes": 2309,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/review-recovery-v1.0.0/recovery-309dc5e9f0a8c9d75cbfe71f645661e0/prepare.done.json",
+      "sha256": "85ee970bb46f56130ff1b11ff98a49cafd7c0116a69634a7e31b69807a0b5c6f"
+    },
+    {
+      "bytes": 4953,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/review-recovery-v1.0.0/recovery-309dc5e9f0a8c9d75cbfe71f645661e0/revise.done.json",
+      "sha256": "3883d38adf70c756250775713d8f308f064b13f06f301a873f4e4455192b8bd4"
+    }
+  ],
+  "recovery_id": "recovery-309dc5e9f0a8c9d75cbfe71f645661e0",
+  "result": {
+    "validation": "PASS"
+  },
+  "stage": "validate"
+}

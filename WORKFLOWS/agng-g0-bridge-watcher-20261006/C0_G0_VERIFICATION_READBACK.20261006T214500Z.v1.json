@@ -1,0 +1,21 @@
+{
+  "schema": "agng.g0-ping-watcher.verification-readback.v1",
+  "issuedBy": "C0",
+  "subjectPath": ".agng/state/g0/s26/g0-bridge-watcher-20261006/G0_BRIDGE_WATCHER_INDEPENDENT_VERIFICATION.20261006T214412Z.v1.json",
+  "subjectSha256": "6dea7f36659cdccbf8b1d9faf8093a030c661facc26c60c583e52b07d4110d60",
+  "sidecarMatch": true,
+  "decisionPreserved": "G0_V1_PIN_MATCH_LIVE_PROCESS_IS_V2_NOT_ADMISSION",
+  "independentTests": {"v1Passed": 21, "v1Failed": 0, "v2Passed": 23, "v2Failed": 0},
+  "scopeQualification": "G0 v1 requested review completed; v2 hashes and test result were additional observations in that receipt. Explicit v2 changed-contract card IR.G0.20261006T214300Z.WATCHER_V2_CHANGED_CONTRACT was separately staged and queued once via native G0 terminal.",
+  "g0CurrentAtAuditTime": false,
+  "runtimeAdmissionConferred": false,
+  "knownStatusQuirk": "stoppedAtUtc records predecessor stop and persists alongside later OBSERVING heartbeat; consult latest timestamp and verified process, not the stoppedAtUtc field alone",
+  "notificationQualification": "First handoff is visible in G0 UI and yielded this exact receipt; router itself reported FOCUS_FAILED_NO_SEND. Do not upgrade router proof or blindly resend.",
+  "nextExact": "G0_RETURN_V2_CHANGED_CONTRACT_FINDINGS_WHILE_WATCHER_OBSERVES_NO_AGNG3Z_EXECUTION_AUTHORITY",
+  "generationComplete": false,
+  "green": false,
+  "live": false,
+  "admitted": false,
+  "integrated": false,
+  "path1Hold": true
+}

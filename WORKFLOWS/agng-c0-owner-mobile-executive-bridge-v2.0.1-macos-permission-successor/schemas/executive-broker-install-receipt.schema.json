@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aen.local/schemas/owner-mobile-executive-broker-install-receipt-v2.0.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "terminal", "label", "target", "plistSha256", "installedSourceRoot", "nodeExecutableSha256", "rootTrustSha256", "delegationId", "effectRegistrySha256", "ambientExternalEffectsAuthorized", "requestScopedMobileExecutionEnabled", "perEffectDesktopApprovalRequired", "installedAtUtc"],
+  "properties": {
+    "schemaVersion": { "const": "2.0" },
+    "documentClass": { "const": "OWNER_MOBILE_EXECUTIVE_BROKER_INSTALL_RECEIPT" },
+    "terminal": { "enum": ["EXECUTIVE_BROKER_PLIST_STAGED_NOT_LOADED", "EXECUTIVE_BROKER_AUTOMATIC_DISPATCH_ACTIVE"] },
+    "label": { "const": "local.aen.owner-mobile-executive-broker" },
+    "target": { "const": "/Users/edgardelacruz/Library/LaunchAgents/local.aen.owner-mobile-executive-broker.plist" },
+    "plistSha256": { "$ref": "#/$defs/sha256" },
+    "installedSourceRoot": { "const": "/usr/local/libexec/agng-owner-mobile-executive-bridge-v2.0.1" },
+    "nodeExecutableSha256": { "$ref": "#/$defs/sha256" },
+    "rootTrustSha256": { "$ref": "#/$defs/sha256" },
+    "delegationId": { "type": "string", "pattern": "^omd_[0-9a-f]{32}$" },
+    "effectRegistrySha256": { "$ref": "#/$defs/sha256" },
+    "ambientExternalEffectsAuthorized": { "const": false },
+    "requestScopedMobileExecutionEnabled": { "const": true },
+    "perEffectDesktopApprovalRequired": { "const": false },
+    "installedAtUtc": { "type": "string", "format": "date-time" }
+  },
+  "$defs": { "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" } }
+}

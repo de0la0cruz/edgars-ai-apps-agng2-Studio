@@ -1,0 +1,64 @@
+{
+  "observed_utc": "2026-11-07T20:56:48.262833+00:00",
+  "artifacts": [
+    {
+      "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/AGENTS.md",
+      "bytes": 13645,
+      "sha256": "bb10fdd19fcd8ff0b208c3eb08eecee512c371d4fc551453ee5d0eea71b27c10"
+    },
+    {
+      "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/knowledge/regex/canon/provider-alternation.jsonl",
+      "bytes": 9354,
+      "sha256": "dbf9bab37b91125bd9378ad11c668d7d319ec5f01bf27b6ee59b5f3f2e76eea0"
+    },
+    {
+      "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/knowledge/regex/canon/provider-alternation.jsonl.sha256",
+      "bytes": 93,
+      "sha256": "2dcfe0611bd7d5e2cd208ddf88de6d7cba096b80c46506e5df3053947fce315e"
+    },
+    {
+      "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/knowledge/regex/canon/EDGAR_REGISTRY_PROVIDER_ROTATION_AMENDMENT.v2.json",
+      "bytes": 4086,
+      "sha256": "41a3f56202e235cde7091b8bbcbb94d99fab86652db70c3b20e08a2fde5aa116"
+    },
+    {
+      "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/knowledge/regex/canon/EDGAR_REGISTRY_PROVIDER_ROTATION_AMENDMENT.v3.json",
+      "bytes": 2479,
+      "sha256": "fba4bf6998f0ceddf3327882d7b069f21b69c1fda239027dd87caff44de3704c"
+    },
+    {
+      "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.1.0/MANIFEST.v1.json",
+      "bytes": 17076,
+      "sha256": "03da26cd28f0bc176db157f47d88cde371499b96a4c89732ae773c6ffec79d7f"
+    },
+    {
+      "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/knowledge/regex/library/AGNG_COMPREHENSIVE_EDGAR_REGEX_REGISTRY.v2.json",
+      "bytes": 166438,
+      "sha256": "e333601177d87bb2755c4c61dd6f4582430abd6730b6bb4cbc3763cc9cde7027"
+    },
+    {
+      "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/knowledge/corpus/source-archive.v1.json",
+      "bytes": 9146,
+      "sha256": "b60cd2e34a185dfa2de10c4d1c254c8ca58f8b5a6f0697ec22349e06c7287bc9"
+    },
+    {
+      "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/navigation/CURRENT.json",
+      "bytes": 286,
+      "sha256": "8f8187c3ebbf3e59282c0c57c21b2c27cf5c0076f9af4240f1fb2d56f46ca506"
+    }
+  ],
+  "packages": [
+    "AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107",
+    "AGNG Spark BATCH CONTROLLER PERFORMANCE CANDIDATE v2 20261107",
+    "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+    "AGNG Spark GENERATOR OFFLINE CANDIDATE 20261107",
+    "AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107",
+    "AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107",
+    "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+    "AGNG Spark Mistral Admission DESIGN DRAFT 20261107",
+    "AGNG Spark PREPARATION ONLY 20261107T165841Z",
+    "AGNG Spark RCA NINE PATHS 20261107",
+    "AGNG Spark RTF STRICT ADAPTER 20261107",
+    "AGNG Spark THREE RCA CYCLES 20261107"
+  ]
+}

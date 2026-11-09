@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:sector9:install-receipt:1.0",
+  "title": "Sector 9 install receipt",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "protocol", "installedAtUtc", "installedByRoot", "packageManifestSha256", "sealedPackagePath", "runtimeRoot", "redisSocket", "peerPorts", "agentasticTerminalDigests", "cardDigests", "peerRegistrySha256", "launchAgentDigests", "successorLineageSha256", "runtimeBinaries", "installationStrategy", "state", "externalSurfaceEffectsAuthorized"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR9_INSTALL_RECEIPT"},
+    "protocol": {"const": "AGNG-SECTOR9-PEER-FABRIC/1.0.0"},
+    "installedAtUtc": {"type": "string", "format": "date-time"},
+    "installedByRoot": {"const": "G0"},
+    "packageManifestSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "sealedPackagePath": {"type": "string"},
+    "runtimeRoot": {"type": "string"},
+    "redisSocket": {"type": "string"},
+    "peerPorts": {"type": "object", "required": ["C0", "A0", "G0"], "additionalProperties": false, "properties": {"C0": {"const": 8790}, "A0": {"const": 8791}, "G0": {"const": 8792}}},
+    "agentasticTerminalDigests": {"$ref": "#/$defs/rootDigests"},
+    "cardDigests": {"$ref": "#/$defs/rootDigests"},
+    "peerRegistrySha256": {"$ref": "#/$defs/digest"},
+    "launchAgentDigests": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["local.agng.sector9.redis", "local.agng.sector9.c0", "local.agng.sector9.a0", "local.agng.sector9.g0"],
+      "properties": {
+        "local.agng.sector9.redis": {"$ref": "#/$defs/digest"},
+        "local.agng.sector9.c0": {"$ref": "#/$defs/digest"},
+        "local.agng.sector9.a0": {"$ref": "#/$defs/digest"},
+        "local.agng.sector9.g0": {"$ref": "#/$defs/digest"}
+      }
+    },
+    "successorLineageSha256": {"$ref": "#/$defs/digest"},
+    "runtimeBinaries": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["node", "redisServer"],
+      "properties": {
+        "node": {"$ref": "#/$defs/binary"},
+        "redisServer": {"$ref": "#/$defs/binary"}
+      }
+    },
+    "installationStrategy": {"const": "STAGED_ATOMIC_RUNTIME_PUBLISH_WITH_GUARDED_PREDECESSOR_REPLACEMENT"},
+    "state": {"const": "SECTOR9_RUNTIME_INSTALLED_NOT_CUTOVER"},
+    "externalSurfaceEffectsAuthorized": {"const": false}
+  },
+  "$defs": {
+    "digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "rootDigests": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["C0", "A0", "G0"],
+      "properties": {
+        "C0": {"$ref": "#/$defs/digest"},
+        "A0": {"$ref": "#/$defs/digest"},
+        "G0": {"$ref": "#/$defs/digest"}
+      }
+    },
+    "binary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["candidatePath", "path", "sha256"],
+      "properties": {
+        "candidatePath": {"type": "string", "pattern": "^/"},
+        "path": {"type": "string", "pattern": "^/"},
+        "sha256": {"$ref": "#/$defs/digest"}
+      }
+    }
+  }
+}

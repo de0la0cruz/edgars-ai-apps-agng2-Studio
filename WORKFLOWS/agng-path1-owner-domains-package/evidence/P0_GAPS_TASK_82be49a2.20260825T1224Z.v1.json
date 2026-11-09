@@ -1,0 +1,133 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "P0_GAPS_TASK_RESULT",
+  "task_id": "task_82be49a2d4e04bd78e3bcdb9d37928c9",
+  "client_task_key": "p0-gaps",
+  "preferred_root": "G0",
+  "workedBy": "G1",
+  "pen": "G1_UNDER_G0",
+  "issuedAtUtc": "2026-08-25T12:24:40Z",
+  "path1": "PREPARE_ONLY",
+  "aen_path1d_running": false,
+  "didNotLogin": true,
+  "didNotSynthesizeNumbers": true,
+  "narrative": "WORKFLOWS/agng-path1-owner-domains-package/evidence/P0_GAPS_TYPED.20260825T1221Z.md",
+  "narrativeSha256": "a7e9399b445f9140af0b2ee9e7f2e716511f966c2b7d73aca6a39cc1008db4c8",
+  "carryForward": {
+    "D1_independence": "NOT SATISFIED",
+    "D2_D3_shared_google": "de0la0cruz@gmail.com",
+    "n4_f1": "UNMET"
+  },
+  "cost": {
+    "D1_local": {
+      "value": "",
+      "status": "EMPTY",
+      "typedGap": "TG-C-D1",
+      "why": "no Mini-file dollar; no provider billing page; not filled as $0"
+    },
+    "D2_vultr": {
+      "value": "",
+      "status": "EMPTY",
+      "typedGap": "TG-C-D2",
+      "why": "displayed recurring USD needs Vultr billing console on live Google OAuth account"
+    },
+    "D3_linode": {
+      "value": "",
+      "status": "EMPTY",
+      "typedGap": "TG-C-D3",
+      "why": "displayed recurring USD needs Linode billing; 4GB/2CPU is size not a price"
+    },
+    "D4_hetzner": {
+      "value": "",
+      "status": "EMPTY",
+      "typedGap": "TG-C-D4",
+      "why": "no project/server; CX23-class is proposed class not a displayed price"
+    }
+  },
+  "availability": {
+    "D1_local": {
+      "value": "",
+      "status": "EMPTY",
+      "localObservation": "aen-path1d not running",
+      "typedGap": "TG-A-D1",
+      "why": "process fact is not a Path-1 availability field; no Mini-file SLA"
+    },
+    "D2_vultr": {
+      "value": "",
+      "status": "EMPTY",
+      "typedGap": "TG-A-D2",
+      "why": "instance power state needs Vultr console for 66.42.90.166; hardened-host text is not a live probe"
+    },
+    "D3_linode": {
+      "value": "",
+      "status": "EMPTY",
+      "typedGap": "TG-A-D3",
+      "why": "instance power state needs Linode console for 102742618"
+    },
+    "D4_hetzner": {
+      "value": "",
+      "status": "EMPTY",
+      "typedGap": "TG-A-D4",
+      "why": "host none; freeze addressing 178.156.252.173 is not live"
+    }
+  },
+  "typedGaps": [
+    {
+      "id": "TG-C-D1",
+      "domain": "D1 Local",
+      "value": "exact recurring cost",
+      "needs": "Owner-local unpriced; no provider console"
+    },
+    {
+      "id": "TG-C-D2",
+      "domain": "D2 Vultr",
+      "value": "displayed recurring USD",
+      "needs": "Owner/Relay Vultr billing console"
+    },
+    {
+      "id": "TG-C-D3",
+      "domain": "D3 Linode",
+      "value": "displayed recurring USD",
+      "needs": "Owner/Relay Linode billing console"
+    },
+    {
+      "id": "TG-C-D4",
+      "domain": "D4 Hetzner",
+      "value": "displayed plan, price, IPv4 charge",
+      "needs": "Owner/Relay Hetzner console after project/server exists"
+    },
+    {
+      "id": "TG-A-D1",
+      "domain": "D1 Local",
+      "value": "Path-1 domain availability",
+      "needs": "Owner if a field other than process-not-running is required"
+    },
+    {
+      "id": "TG-A-D2",
+      "domain": "D2 Vultr",
+      "value": "instance power/availability",
+      "needs": "Owner/Relay Vultr console"
+    },
+    {
+      "id": "TG-A-D3",
+      "domain": "D3 Linode",
+      "value": "instance power/availability",
+      "needs": "Owner/Relay Linode console"
+    },
+    {
+      "id": "TG-A-D4",
+      "domain": "D4 Hetzner",
+      "value": "host availability",
+      "needs": "Owner purchase then console; none exists"
+    },
+    {
+      "id": "TG-OP-D1",
+      "domain": "D1 Local",
+      "value": "named qualifying accountable operator",
+      "needs": "Owner roster attestation"
+    }
+  ],
+  "g1DidNotClaim": true,
+  "g0MustClaimAndPublish": true,
+  "status": "WRITTEN_PENDING_G0_CLAIM_AND_PARENT_APPROVE"
+}

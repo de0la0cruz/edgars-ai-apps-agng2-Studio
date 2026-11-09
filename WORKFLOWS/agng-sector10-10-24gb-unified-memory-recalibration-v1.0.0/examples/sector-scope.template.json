@@ -1,0 +1,27 @@
+{
+  "schema": "agng.sector10.10.sector-scope.v1",
+  "status": "TEMPLATE_MISSING_LOCATORS_NOT_EXECUTABLE",
+  "sectors": [
+    {"seat_id":"S01","paths":[]},
+    {"seat_id":"S02","paths":[]},
+    {"seat_id":"S03","paths":[]},
+    {"seat_id":"S04","paths":[]},
+    {"seat_id":"S05","paths":[]},
+    {"seat_id":"S06","paths":[]},
+    {"seat_id":"S07","paths":[]},
+    {"seat_id":"S08","paths":[]},
+    {"seat_id":"S09","paths":[]},
+    {"seat_id":"S10","paths":[]},
+    {"seat_id":"S11","paths":[]},
+    {"seat_id":"S12","paths":[]},
+    {"seat_id":"S12A","paths":[]},
+    {"seat_id":"S12.5A","paths":[]},
+    {"seat_id":"S13","paths":[]},
+    {"seat_id":"S14","paths":[]},
+    {"seat_id":"S14.2","paths":[]},
+    {"seat_id":"S15A","paths":[]},
+    {"seat_id":"S15B","paths":[]},
+    {"seat_id":"S13B","paths":[]},
+    {"seat_id":"S16","paths":[]}
+  ]
+}

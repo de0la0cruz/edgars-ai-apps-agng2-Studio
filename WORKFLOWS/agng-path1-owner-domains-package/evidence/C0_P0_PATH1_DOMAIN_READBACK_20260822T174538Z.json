@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "C0_P0_PATH1_DOMAIN_EVIDENCE_READBACK",
+  "status": "P0_CANDIDATE_INCOMPLETE",
+  "preparedBy": "C0",
+  "preparedAtUtc": "2026-08-22T17:45:38Z",
+  "sourcePause": {
+    "document": "docs/operations/CRITICAL_MAP_GOAL_MODE.md",
+    "assessedBy": "A0",
+    "assessedAt": "2026-08-21",
+    "ledgerHead": 4216,
+    "map": "WORKFLOWS/aen-critical-map-rationalization-v1.0.0/machine/critical-map.json",
+    "node": "P0_PATH1_DOMAIN_EVIDENCE"
+  },
+  "currentMiniReadback": {
+    "ledger": "/Users/edgardelacruz/.aen-mesh/state/aen-continuity.sqlite3",
+    "epochId": "epoch_local_20260813_9cb592af",
+    "ledgerHead": 4274,
+    "workspaceId": "8355550C-58A3-48C4-8A7B-78AD0D350644",
+    "root": "C0",
+    "terminalId": "AEE67133-F446-4FEC-9FC6-FF4292DD6C26",
+    "endpointSubject": "agentastic://8355550C-58A3-48C4-8A7B-78AD0D350644/AEE67133-F446-4FEC-9FC6-FF4292DD6C26/C0",
+    "triadState": "GREEN",
+    "path1Started": false,
+    "externalEffects": 0
+  },
+  "domainReadback": [
+    {
+      "domainId": "DOMAIN_1_LOCAL",
+      "accountableOperatorOrHost": {
+        "value": "Edgar de la Cruz / Owner-controlled local Mini host",
+        "status": "OBSERVED_OWNER_CONTEXT_ONLY"
+      },
+      "independentAdminFailureDomain": {
+        "value": "Local Mini Agentastic/AEN host boundary; C0, A0, and G0 share the host control plane",
+        "status": "NOT_INDEPENDENT_FOR_PATH1"
+      },
+      "uniqueConsensusSignStateWriter": {
+        "value": "No private signing material was opened or inspected by C0",
+        "status": "UNVERIFIED"
+      },
+      "ownerVerifiableConfirmationContact": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "controlPlaneCostAvailability": {
+        "value": null,
+        "status": "MISSING"
+      }
+    },
+    {
+      "domainId": "DOMAIN_2_VULTR_ATLANTA",
+      "source": "WORKFLOWS/agng-path1-owner-domains-package/evidence/domain2_spec.md",
+      "status": "OWNER_SELECTED_HOST_READYING_NOT_VALIDATOR_ADMITTED",
+      "missing": [
+        "exact account/control-plane readback",
+        "dedicated administrator credential isolation proof",
+        "unique consensus sign-state writer",
+        "Owner-verifiable confirmation contact",
+        "cost and availability readback"
+      ]
+    },
+    {
+      "domainId": "DOMAIN_3_LINODE_CHICAGO",
+      "source": "WORKFLOWS/agng-path1-owner-domains-package/evidence/domain3_spec.md",
+      "status": "OWNER_SELECTED_HOST_READYING_NOT_VALIDATOR_ADMITTED",
+      "missing": [
+        "exact account/control-plane readback",
+        "dedicated administrator credential isolation proof",
+        "unique consensus sign-state writer",
+        "Owner-verifiable confirmation contact",
+        "cost and availability readback"
+      ]
+    },
+    {
+      "domainId": "DOMAIN_4_HETZNER",
+      "source": "WORKFLOWS/agng-path1-owner-domains-package/evidence/domain4_spec.md",
+      "status": "OWNER_SELECTED_AWAITING_EXACT_HOST_PURCHASE_AND_HARDENING",
+      "missing": [
+        "host/account existence and control-plane readback",
+        "dedicated administrator credential isolation proof",
+        "unique consensus sign-state writer",
+        "Owner-verifiable confirmation contact",
+        "cost and availability readback"
+      ]
+    }
+  ],
+  "decision": {
+    "p0Terminal": "FOUR_VALIDATOR_ROSTER_CANDIDATE_COMPLETE",
+    "terminalReached": false,
+    "p1RosterSealAllowed": false,
+    "p4ChainAdmissionAllowed": false,
+    "p5ChainStartAllowed": false,
+    "reason": "The package contains specifications and historical structural claims, but not exact independent domain/control-plane/admin-key/contact evidence for all four domains or the Owner hard-pen roster confirmation. No external organization, credential, key, contact, cost, or availability fact was invented."
+  },
+  "nextAction": "Owner-controlled domain evidence completion and roster decision; keep chain start and broadcast parked."
+}

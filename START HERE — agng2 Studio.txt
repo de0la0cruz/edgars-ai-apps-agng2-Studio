@@ -1,0 +1,76 @@
+agng2 Studio — Owner installation and coordination handoff
+Prepared 28 October 2026. Mode: package preparation and installation instructions.
+Target: an Apple Silicon Mac Studio; actual Studio identity, OS, storage and memory have not been measured. Source machine reports arm64. This copy is a filtered working-tree snapshot, not a full Git history clone or a transfer of running authority.
+
+FIRST ACTION ON STUDIO
+Download the ZIP and its SHA-256 sidecar fully from iCloud. Verify the checksum, extract it outside iCloud into a local development directory, then run:
+  python3 studio/verify-package.py
+from the extracted "agng2 Studio" folder. Stop on a mismatch. The app's active database, dependency folders and runtime locks should not live in an iCloud-synchronized directory.
+
+WHAT YOU RECEIVE
+Application/package source, lockfiles, migrations, mock fixtures, tests, workflow contracts and code, documentation, thin harness source, navigation source, a compact historical navigation projection, selected GbotAR0 bridge reference code and sector definitions, the completed 1,000-essay edition, and per-file hashes. See PACKAGE_INVENTORY.json and EXCLUSIONS.json for exact coverage. Dirty worktree source is carried as observed; it is not represented as a clean release commit.
+
+WHAT MUST BE RESTORED OR RECREATED
+Credentials, SSH private keys, provider logins, native applications, node_modules, Python environments, model weights, full Git history, full private SOURCE corpus, large graphs, normalized persistent storage, live databases/queues, sign-state and custody ledgers are not in this essentials copy. The private corpus is about 2.1 GB on the source host. Its metadata inventory is included so an intentional separate transfer can be reconciled. Do not use this archive as the only backup of the corpus, database or normalized storage. The old README's source-only and runtime gate claims remain historical; copying them never activates the Studio.
+
+INSTALL THE BASE TOOLS
+1. Install Apple's Command Line Tools with xcode-select --install, then follow the displayed macOS prompts.
+2. Install Homebrew from https://brew.sh/ . On Apple Silicon its normal prefix is /opt/homebrew. Follow the installer's shellenv instructions.
+3. With Homebrew available: brew install git gh node@24 uv
+   Put the installed node@24 bin directory on PATH. Verify node --version against .node-version and package.json. This snapshot's engine requires >=24.18.0 and <25; do not select Node 25/26 silently.
+4. Install the package manager pinned in package.json: npm install -g pnpm@11.20.0
+   Verify pnpm --version. package.json is newer than the README's 11.13.0 example.
+5. Install Docker Desktop's Apple Silicon build from https://docs.docker.com/desktop/setup/install/mac-install/ . Launch it and accept its own terms. Confirm docker info and docker compose version. No Docker daemon or container is copied in this package.
+6. GitHub authentication is optional for the packaged mock app: gh auth login, then gh auth status. Authenticate independently on Studio. Do not copy Mini's token cache. The snapshot records its source commit but omits Git objects; recover a true clone separately from the Owner's verified repository if development history or AEN Git-object checks are required.
+
+PLAY THE LOCAL MOCK APP
+After the tools above are installed, from the extracted directory run:
+  ./studio/play-mock.sh
+The script refuses a non-mock existing .env, installs the frozen pnpm dependencies, creates fresh local-only mock configuration if none exists, and uses a dedicated agng2-studio Docker Compose project. Its database and Redis ports are 15432 and 16379 on 127.0.0.1. The web app listens on 127.0.0.1:3000. It runs explicit local migrations, terminology installation and mock seeding, then launches the worker and web app. It does not use live Dropbox/provider credentials or activate cloud/chain surfaces.
+Open http://localhost:3000 and choose the demo workspace. Use the included mock Dropbox files to exercise connect → sync → find → chat → synthesize → preview → approve → write. This is a deterministic mock flow, not real-corpus generation. Stop the foreground command with Control-C; stop its containers later with docker compose -p agng2-studio -f docker-compose.yml -f studio/compose.studio.yml down. Never add --volumes unless you intend to delete this mock database.
+Studio execution is not claimed by this handoff. Confirm the actual browser journey on Studio before describing it as playable there.
+
+INSTALL YOUR AGENT TOOLS
+Codex: current official instructions at https://learn.chatgpt.com/docs/codex/cli . The official standalone command is curl -fsSL https://chatgpt.com/codex/install.sh | sh . Run codex --version and sign in on Studio. Source host observed codex-cli 0.166.0-alpha.5; that observation is not a requirement to install an alpha channel.
+Claude Code: https://code.claude.com/docs/en/setup and https://support.claude.com/en/articles/14552382-your-first-day-in-claude-code . The documented Homebrew option is brew install --cask claude-code. Run claude --version, then claude and its login flow. Source host's standalone path names 2.1.312. Do not copy its credentials.
+Grok TUI / Grok Build: https://docs.x.ai/build/overview . Official install command: curl -fsSL https://x.ai/cli/install.sh | bash . Run grok --help and sign in through its own flow. Source host's binary path names 1.0.70-macos-aarch64. Grok Bot.app and the grok terminal CLI are separate surfaces; neither is the GbotAR0 project folder.
+Agentastic.dev: https://www.agentastic.dev/ . The measured app is Agentastic.dev.app, bundle dev.agentastic.Agentastic, version 0.9.3 build 3953. The official desktop install command is brew install agentasticai/tap/dev. The separately offered Agentastic coding agent is brew install agentasticai/tap/agentastic. Install the desktop variant to reproduce the observed workspace surface. Grant requested macOS permissions deliberately. Create Studio-specific workspaces/panes; never reuse Mini endpoint subjects as if they identify this machine.
+Graphify: installed source package was graphifyy 0.9.48, executable graphify. Official source: https://github.com/Graphify-Labs/graphify . For this observed tool version: uv tool install --python 3.12 graphifyy==0.9.48 . Verify graphify --help. Repository search should first use bin/agng-find graph/path/explain; the compact shipped graph is historical metadata navigation, not current semantic admission. No promoted graph rebuild is included or authorized by the copy. The current navigation pointer/database is intentionally not activated on Studio. refresh.mjs is Mini-specific: it assumes an existing promoted graph, Git metadata and an absolute Obsidian vault path. Do not run it unchanged on the essentials copy. Reconcile those paths and restore the selected corpus/graph before creating a new Studio-specific navigation snapshot. Until then, query the authoritative Mini read-only over SSH or inspect the shipped historical compact projection as reference. Its missing current catalog must remain an explicit limitation.
+
+SECTORS S01–S26, THIN MEMBRANES AND G-RAG
+Read studio/SECTOR_COVERAGE.txt. It lists every requested sector, actual source paths and unresolved mappings. Numbered workflow packages and Face sector labels are different namespaces: for example, an agng-sector9 peer-fabric package does not establish that Face's S09 COSMOS is the same implementation. Preserve both labels. S18–S24 are unresolved in the bounded catalogs checked; no implementation or completion is invented.
+The S26 harness package and its H1–H7 sources are included. The reference membrane.py must not be executed or imported merely because it is present. Read the exact package README, OWNER_MANUAL and manifest first.
+G-RAG source requires Python >=3.11,<3.13; use a new Python 3.12 environment on Studio. It includes source contracts for Neo4j, LanceDB, MLX, Spark 3.5.7 and Delta; those services/models are not copied or started. Java 17 can be installed when an admitted Spark setup needs it. Follow each pyproject/lock and verify native ARM dependencies; do not replace an exact required engine with a different one.
+bin/cerg-s26 points to an exact bootstrap and runtime/sector13-g-rag-op-constitutional-v2.6.1/env/bin/python. Its predecessor returns S26_RUNTIME_NOT_SELECTED. The v1.1.0 successor is a separate explicit launcher with admission-dependent doctor/run/resume. Do not patch away its hashes or select it as live to make migration appear successful. New interpreter/model/process/source paths, fresh M06/resource evidence, same-run five-lens evidence and current G0/A0 contracts must be resolved on the new host. Host-matched real generation is a later validation step, not a property of this ZIP.
+
+MCP BRIDGES
+The source project's measured servers were agng-navigation, aen-a1 and gbotar0-bridge. Old .mcp.json is excluded because it embeds Mini absolute paths and ledger location. studio/mcp-navigation.sh is a portable stdio launcher for the read-only navigation server. studio/MCP_CONFIG.example.json is an uninstalled template: replace its absolute path after extraction, review, and register only that server in the desired agent client initially.
+WORKFLOWS/aen-triad-mcp-workflow contains the AEN MCP source and separate npm lock. It uses a custody/workflow/PEACH ledger. Do not copy a live SQLite file or silently initialize a second authoritative ledger. Choose the authoritative coordinator, then use its supported remote access protocol or a deliberate stopped/snapshotted migration. A copied historical receipt is not a current token.
+External GbotAR0/lib/bridge source is included as reference with its local imports. It uses FastMCP and imports other GbotAR0 libraries. Its existing defaults point to Mini. Do not expose its unauthenticated stdio adapter as a public HTTP service. Install dependencies from the included observed dependency inventory in a fresh virtualenv only after review; the source snapshot is not a complete active GbotAR0 state clone. GUI paste, TTY injection and runtime authority remain distinct from file transport.
+
+MINI ↔ STUDIO COORDINATION DESIGN
+Use Tailscale as the private network and native macOS OpenSSH for these GUI-app Macs. Tailscale's official docs distinguish that from the Tailscale SSH server, which requires the open-source tailscaled variant on macOS. Source host has the GUI Tailscale app; do not assume tailscale set --ssh works there.
+Install the standalone Tailscale app from https://tailscale.com/download/mac on each machine, sign both into the intended Owner tailnet, and record each actual MagicDNS name and 100.x address. On each Mac enable System Settings → General → Sharing → Remote Login for only the intended user. Keep Full Disk Access disabled unless a particular required path needs it. Restrict tailnet grants to the two intended peers and required ports; no public router port forwarding or Funnel is needed.
+Create a separate SSH key on each host, with a passphrase, for that host's outgoing connection. Transfer public keys only, verify host fingerprints through a trusted second channel, and add the intended key to the other host's authorized_keys. Configure studio/ssh_config.example with real users, hosts and key paths. Do not enable agent forwarding or disable host-key checking. Each direction is a separate authorization; a successful Mini→Studio login does not prove Studio→Mini.
+Keep application HTTP ports on loopback. When needed, use explicit SSH local forwarding to reach a peer's loopback endpoint, e.g. ssh -N -L127.0.0.1:13000:127.0.0.1:3000 agng-mini. Never point this at a service whose identity/authority has not been checked.
+For MCP stdio, a reviewed SSH command can launch a specific read-only server on the remote host; the remote command must use that host's installed runtime and absolute project path. SSH carries transport, not an AEN delegation. Later bilateral MCP should exchange bounded envelopes with message_id, sender/receiver machine and office, run_id, parent evidence digest, payload digest, expiry, sequence/cursor and idempotency key. Acknowledgement, byte verification, execution and semantic acceptance must have separate receipts.
+One authoritative custody/queue service should allocate work. Both hosts may submit and observe through authenticated interfaces, but must not concurrently mount/write the same live SQLite database or duplicate a worker against copied queue state. Git/source revisions can be synchronized by exact hashes; mutable run state needs a single writer or an explicitly designed protocol. iCloud is delivery storage, not a realtime coordination bus.
+
+ACCEPTANCE ON THE TWO REAL HOSTS
+First verify archive hashes and tool versions on Studio. Then exercise the mock UI. Next verify both Tailscale identities, both SSH directions, host-key pinning, loopback bindings and a read-only MCP initialize/tools-list exchange. Test one bounded message each way with duplicate delivery: exactly one accepted effect, visible acknowledgements, preserved IDs. Disconnect one host and verify a typed offline result; reconnect without replaying an unknown effect. Finally reconcile current office/custody/resource bindings before any real S13/S26 run. Do not infer readiness from these instructions or copied old receipts.
+
+PRIMARY INSTALL/NETWORK REFERENCES (opened 2026-10-28)
+https://brew.sh/
+https://cli.github.com/
+https://docs.docker.com/desktop/setup/install/mac-install/
+https://learn.chatgpt.com/docs/codex/cli
+https://support.claude.com/en/articles/14552382-your-first-day-in-claude-code
+https://docs.x.ai/build/overview
+https://www.agentastic.dev/
+https://github.com/Graphify-Labs/graphify
+https://docs.astral.sh/uv/getting-started/installation/
+https://tailscale.com/docs/features/tailscale-ssh
+https://tailscale.com/docs/concepts/macos-variants
+https://support.apple.com/guide/mac-help/allow-a-remote-computer-to-access-your-mac-mchlp1066/mac
+
+Return contract for Studio: verified archive digest; actual host/OS/chip; command versions; mock journey result; bilateral SSH/MCP tests and exact blockers. No PASS/GREEN/LIVE/canonical/runtime admission follows from package construction.

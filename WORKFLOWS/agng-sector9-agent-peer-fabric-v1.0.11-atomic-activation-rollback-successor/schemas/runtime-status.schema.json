@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:sector9:runtime-status:1.0",
+  "title": "Sector 9 runtime status",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "observedAtUtc", "packageManifestSha256", "redis", "peers", "agentastic", "preferredBuildTransport", "aenAuthorityEstablishedByThisStatus", "externalSurfaceEffectsAuthorized"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR9_RUNTIME_STATUS"},
+    "observedAtUtc": {"type": "string", "format": "date-time"},
+    "packageManifestSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "redis": {"type": "object"},
+    "peers": {"type": "object"},
+    "agentastic": {"type": "object"},
+    "preferredBuildTransport": {"enum": ["PEACH_MCP", "SECTOR9"]},
+    "aenAuthorityEstablishedByThisStatus": {"const": false},
+    "externalSurfaceEffectsAuthorized": {"const": false}
+  }
+}

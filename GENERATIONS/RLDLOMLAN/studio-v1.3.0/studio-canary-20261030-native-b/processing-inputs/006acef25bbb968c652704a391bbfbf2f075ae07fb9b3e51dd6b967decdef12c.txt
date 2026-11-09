@@ -1,0 +1,16 @@
+# AGNG Tree(3) topology — description and status
+
+
+`AGNG_TREE3_TOPOLOGY.svg` and `.png` are a new, three-panel semantic diagram. They do not overwrite the supplied `AGNG_TOPOLOGY(3).svg`.
+
+
+**Alt text:** Three panels distinguish correction, transfer, and limits. Panel A shows possibility and discernment revising one another, discernment and act/consequence revising one another, act/consequence leaving a trace, trace returning into possibility and judgment, and other-person response entering that return. Situated body, environment, capacity, and timing form a context strip. Return can distort, and release remains possible. Panel B shows scoped source support becoming an interpretive relation and then a record; a terminating bar prevents automatic inference from inscription to admission or action. Panel C separates protected nonresolution, newly generated questions, and unavailable evidence. A footer asks what relational possibilities change and which identity criterion survives.
+
+
+**Status:** Generated semantic reconstruction. No mathematical topology, proven independence of axes, Graphify export, institutional admission, or newly executed source-recovery claim. Panel A's six paths retain the inherited SVG's eight directed relations. Panel B's explanatory arrows are new interpretations supported by A3-022–025, 027, and 030. Panel C has no equivalence arrows.
+
+
+**Coordinates:** The new diagram names current A3 entry IDs/current A3 LF coordinates and inherited SVG XML line numbers. The original SVG's printed composite locators still refer to its named AGNG(1).txt source and have not been silently migrated.
+
+
+**Rendering and inspection:** Rendered with `/usr/bin/inkscape` using `--export-type=png --export-filename=...`; inspected as a PNG. Source and A3 were read completely. Historical source checks reported within A3 were not repeated by this task.

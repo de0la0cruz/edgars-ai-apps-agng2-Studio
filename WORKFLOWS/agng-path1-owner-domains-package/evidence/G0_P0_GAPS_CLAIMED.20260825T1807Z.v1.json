@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "G0_P0_GAPS_CLAIMED",
+  "issuedBy": "G0",
+  "issuedAtUtc": "2026-08-25T18:07:20Z",
+  "taskId": "task_82be49a2d4e04bd78e3bcdb9d37928c9",
+  "taskKey": "p0-gaps",
+  "g0AttestSeq": 5260,
+  "claimSeq": 5261,
+  "acceptSeq": 5262,
+  "startSeq": 5263,
+  "g0Endpoint": "agentastic://8355550C-58A3-48C4-8A7B-78AD0D350644/40B5979C-1626-4720-ACC8-4AC80810F60C/G0",
+  "didNotLogIn": true,
+  "didNotInventNumbers": true,
+  "didNotReDerive": true,
+  "path1": "PREPARE_ONLY",
+  "p2Unblock": {
+    "publicationId": "pub_800f7b2d45ee443ea988589cbeaad4fc",
+    "c0VerifiedSeq": 5258,
+    "task_0e34353d": "SUCCEEDED",
+    "path1ReadToken": "ct_cea2c50f CONSUMED 2026-08-25T18:04:26.267Z"
+  },
+  "boundBytes": {
+    "g0TypedGaps": {
+      "path": ".context/g0/G0_P0_TYPED_CONSOLE_GAPS.20260825T1226Z.v1.json",
+      "sha256": "347dc1136b708ad9c5ff26821bb1b03da8df8a639fb006e864c89d0ebaf1716b"
+    },
+    "g1UnblockedWorked": {
+      "path": ".context/g1/G1_P0_GAPS_UNBLOCKED_WORKED.20260825T1241Z.v1.json",
+      "sha256": "94b6627804acf99c5100ffba81ee9d935b1dfc24adf6702968180528bf4e3e91"
+    },
+    "narrative": {
+      "path": "WORKFLOWS/agng-path1-owner-domains-package/evidence/P0_GAPS_TYPED.20260825T1221Z.md",
+      "sha256": "a7e9399b445f9140af0b2ee9e7f2e716511f966c2b7d73aca6a39cc1008db4c8"
+    }
+  },
+  "result": {
+    "cost": {
+      "D1_local": {"status": "EMPTY", "exactDollar": null, "typedGap": "TG-C-D1"},
+      "D2_vultr": {"status": "EMPTY", "exactDollar": null, "typedGap": "TG-C-D2"},
+      "D3_linode": {"status": "EMPTY", "exactDollar": null, "typedGap": "TG-C-D3", "sizeNotPrice": "4 GB/2 CPU"},
+      "D4_hetzner": {"status": "EMPTY", "exactDollar": null, "typedGap": "TG-C-D4", "classNotPrice": "CX23-class"}
+    },
+    "availability": {
+      "D1_local": {"status": "EMPTY", "typedGap": "TG-A-D1", "processFact": "aen-path1d NOT_RUNNING"},
+      "D2_vultr": {"status": "EMPTY", "typedGap": "TG-A-D2"},
+      "D3_linode": {"status": "EMPTY", "typedGap": "TG-A-D3"},
+      "D4_hetzner": {"status": "EMPTY", "typedGap": "TG-A-D4", "host": "none"}
+    },
+    "D1_accountableOperator": {"status": "Not Owner-confirmed", "typedGap": "TG-OP-D1"},
+    "carryForwardUnchanged": {
+      "D1_independence": "NOT SATISFIED",
+      "D2_D3_identity": "de0la0cruz@gmail.com",
+      "quorum": "n=4/f=1 unmet",
+      "D4_host": "none"
+    }
+  },
+  "c0M0StatusAck": {
+    "task_0251e127": "READY CUSTODY_CONFLICT on .agng READ — Owner/recovery; G0 did not evict",
+    "c1PendingParentApproval": "C0 parent of C1; G0 does not approve C1"
+  },
+  "semanticOutcomeEstablished": false,
+  "custodyTransferred": false
+}

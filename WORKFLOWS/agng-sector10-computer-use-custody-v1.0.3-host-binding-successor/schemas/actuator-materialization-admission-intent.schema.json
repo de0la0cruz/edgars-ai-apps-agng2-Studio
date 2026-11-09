@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/actuator-materialization-admission-intent.v1.json",
+  "title": "Sector 10 claimed AEN context for actuator admission preparation",
+  "description": "Unsigned same-UID input; its AEN claims require independent live readback and the authenticated Owner prompt.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "aenStatusSha256", "acceptedCustodySha256", "aenFence", "issuedAtUtc", "expiresAtUtc", "externalEffectsAuthorized"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR10_ACTUATOR_MATERIALIZATION_ADMISSION_INTENT"},
+    "aenStatusSha256": {"$ref": "#/$defs/sha256"},
+    "acceptedCustodySha256": {"$ref": "#/$defs/sha256"},
+    "aenFence": {"type": "integer", "minimum": 1},
+    "issuedAtUtc": {"type": "string", "format": "date-time"},
+    "expiresAtUtc": {"type": "string", "format": "date-time"},
+    "externalEffectsAuthorized": {"const": false}
+  },
+  "$defs": {"sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

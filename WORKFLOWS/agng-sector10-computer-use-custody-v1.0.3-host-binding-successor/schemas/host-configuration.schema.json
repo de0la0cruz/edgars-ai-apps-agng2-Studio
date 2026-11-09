@@ -1,0 +1,192 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/host-configuration.v1.json",
+  "title": "Sector 10 host configuration",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["protocol", "packageStatus", "runtimeMode", "allowActivation", "epochId", "worktreeAbsPath", "socketPath", "journalDirectory", "roots", "resourceCatalog", "policy"],
+  "properties": {
+    "protocol": {"const": "AGNG-SECTOR10-COMPUTER-USE-CUSTODY/1.0.0"},
+    "packageStatus": {"const": "CANDIDATE_NOT_ACTIVE"},
+    "runtimeMode": {"enum": ["CANDIDATE", "ACTIVE"]},
+    "allowActivation": {"type": "boolean"},
+    "epochId": {"type": "string", "minLength": 1, "maxLength": 256},
+    "worktreeAbsPath": {"type": "string", "pattern": "^/", "maxLength": 4096},
+    "socketPath": {"type": "string", "pattern": "^/", "maxLength": 103},
+    "journalDirectory": {"type": "string", "pattern": "^/", "maxLength": 4096},
+    "roots": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {"$ref": "#/$defs/root"}
+    },
+    "resourceCatalog": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/resource"}
+    },
+    "policy": {"$ref": "#/$defs/runtimePolicy"},
+    "ownerActivationPublicKeyPem": {"type": "string", "pattern": "BEGIN PUBLIC KEY", "maxLength": 16384},
+    "activation": {"$ref": "#/$defs/activation"}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"runtimeMode": {"const": "CANDIDATE"}}, "required": ["runtimeMode"]},
+      "then": {"properties": {"allowActivation": {"const": false}}, "not": {"required": ["activation"]}}
+    },
+    {
+      "if": {"properties": {"runtimeMode": {"const": "ACTIVE"}}, "required": ["runtimeMode"]},
+      "then": {"properties": {"allowActivation": {"const": true}}, "required": ["activation", "ownerActivationPublicKeyPem"]}
+    }
+  ],
+  "$defs": {
+    "root": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["rootId", "endpointId", "roles"],
+      "properties": {
+        "rootId": {"enum": ["A0", "C0", "G0"]},
+        "endpointId": {"type": "string", "minLength": 1, "maxLength": 1024},
+        "roles": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1, "maxLength": 128}},
+        "publicKeyPem": {"type": "string", "pattern": "BEGIN PUBLIC KEY", "maxLength": 16384}
+      }
+    },
+    "resource": {
+      "oneOf": [
+        {"$ref": "#/$defs/staticResource"},
+        {"$ref": "#/$defs/dynamicTemplateResource"},
+        {"$ref": "#/$defs/authorizedFilesetResource"}
+      ]
+    },
+    "staticResource": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["resourceId", "kind", "capacity", "allowedModes"],
+      "properties": {
+        "resourceId": {"type": "string", "minLength": 1, "maxLength": 256, "not": {"pattern": ":\\*$"}},
+        "kind": {"type": "string", "minLength": 1, "maxLength": 64, "not": {"enum": ["DYNAMIC_TEMPLATE", "FILESET"]}},
+        "capacity": {"type": "integer", "minimum": 1, "maximum": 10000},
+        "allowedModes": {"$ref": "#/$defs/allowedModes"}
+      }
+    },
+    "dynamicTemplateResource": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["resourceId", "kind", "capacity", "allowedModes"],
+      "properties": {
+        "resourceId": {"enum": ["FILESET:*", "PROCESS_GROUP:*", "EXTERNAL_EFFECT:*"]},
+        "kind": {"const": "DYNAMIC_TEMPLATE"},
+        "capacity": {"type": "integer", "minimum": 1, "maximum": 10000},
+        "allowedModes": {"$ref": "#/$defs/allowedModes"}
+      }
+    },
+    "authorizedFilesetResource": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["resourceId", "kind", "capacity", "allowedModes", "templateId", "metadata", "registrationDigest", "registrationAuthority"],
+      "properties": {
+        "resourceId": {"type": "string", "pattern": "^FILESET:[0-9a-f]{64}$"},
+        "kind": {"const": "FILESET"},
+        "capacity": {"const": 1},
+        "allowedModes": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {"enum": ["SNAPSHOT_READ", "SHARED_READ", "EXCLUSIVE_WRITE"]}
+        },
+        "templateId": {"const": "FILESET:*"},
+        "metadata": {"$ref": "#/$defs/filesetMetadata"},
+        "registrationDigest": {"$ref": "#/$defs/sha256"},
+        "registrationAuthority": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["rootId", "endpointId", "workOrderId", "taskId", "protocolEpoch", "aenBindingSha256"],
+          "properties": {
+            "rootId": {"enum": ["A0", "C0", "G0"]},
+            "endpointId": {"type": "string", "pattern": "^[A-Za-z][A-Za-z0-9:/.?&=_+-]{1,1023}$"},
+            "workOrderId": {"type": "string", "minLength": 1, "maxLength": 192},
+            "taskId": {"type": "string", "minLength": 1, "maxLength": 192},
+            "protocolEpoch": {"type": "string", "minLength": 1, "maxLength": 256},
+            "aenBindingSha256": {"$ref": "#/$defs/sha256"}
+          }
+        }
+      }
+    },
+    "allowedModes": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {"enum": ["SNAPSHOT_READ", "SHARED_READ", "EXCLUSIVE_WRITE", "EXCLUSIVE", "COUNTED"]}
+    },
+    "filesetMetadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["paths", "renameBoundary", "caseSensitive", "worktreeRealpathSha256"],
+      "properties": {
+        "paths": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {"type": "string", "minLength": 1, "maxLength": 4096, "not": {"pattern": "(^/|(^|/)\\.\\.(/|$))"}}
+        },
+        "renameBoundary": {"type": ["string", "null"], "maxLength": 4096},
+        "caseSensitive": {"type": "boolean"},
+        "worktreeRealpathSha256": {"$ref": "#/$defs/sha256"}
+      }
+    },
+    "runtimePolicy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["defaultLeaseTtlMs", "maxLeaseTtlMs", "maxHardTtlMs", "heartbeatGraceMs", "queueAgingMs", "maxResourcesPerClaim", "maxQueuedRequests", "requireSignedCommands"],
+      "properties": {
+        "defaultLeaseTtlMs": {"type": "integer", "minimum": 1},
+        "maxLeaseTtlMs": {"type": "integer", "minimum": 1},
+        "maxHardTtlMs": {"type": "integer", "minimum": 1},
+        "heartbeatGraceMs": {"type": "integer", "minimum": 1},
+        "queueAgingMs": {"type": "integer", "minimum": 1},
+        "maxResourcesPerClaim": {"type": "integer", "minimum": 1},
+        "maxQueuedRequests": {"type": "integer", "minimum": 1},
+        "requireSignedCommands": {"type": "boolean"}
+      }
+    },
+    "activation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["recordSha256", "verificationReceiptSha256", "activatedAtUtc", "authorizationStrength", "ownerKeyId", "ownerPublicKeySpkiSha256", "enforcementByResource", "weakestEnforcementLevel", "aenApprovalReceiptSha256"],
+      "properties": {
+        "recordSha256": {"$ref": "#/$defs/sha256"},
+        "verificationReceiptSha256": {"$ref": "#/$defs/sha256"},
+        "aenApprovalReceiptSha256": {"$ref": "#/$defs/sha256"},
+        "activatedAtUtc": {"type": "string", "format": "date-time", "description": "Deterministically equals the Owner active-runtime authorization issuedAtUtc."},
+        "authorizationStrength": {"const": "PROCEDURAL_OWNER_KEY_SIGNATURE_OPAQUE_AEN_RECEIPT_DIGEST"},
+        "ownerKeyId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:@+-]{2,127}$"
+        },
+        "ownerPublicKeySpkiSha256": {"$ref": "#/$defs/sha256"},
+        "enforcementByResource": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {"$ref": "#/$defs/resourceEnforcement"}
+        },
+        "weakestEnforcementLevel": {"enum": ["COOPERATIVE_FENCED", "MEDIATED"]}
+      }
+    },
+    "resourceEnforcement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["resourceId", "level", "bypassCount", "evidenceSha256"],
+      "properties": {
+        "resourceId": {"type": "string", "minLength": 1, "maxLength": 256, "not": {"pattern": ":\\*$"}},
+        "level": {"enum": ["COOPERATIVE_FENCED", "MEDIATED"]},
+        "bypassCount": {"type": "integer", "minimum": 0},
+        "evidenceSha256": {"$ref": "#/$defs/sha256"}
+      },
+      "allOf": [
+        {"if": {"properties": {"level": {"const": "MEDIATED"}}, "required": ["level"]}, "then": {"properties": {"bypassCount": {"const": 0}}}}
+      ]
+    },
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  }
+}

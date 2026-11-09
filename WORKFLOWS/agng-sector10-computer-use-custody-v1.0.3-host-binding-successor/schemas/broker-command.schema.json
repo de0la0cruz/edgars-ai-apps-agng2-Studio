@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/broker-command.v1.json",
+  "title": "Sector 10 broker command envelope",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["protocolVersion", "operation", "commandId", "rootId", "endpointId", "issuedAtUtc", "expiresAtUtc", "payload", "payloadSha256", "signatureBase64Url"],
+  "properties": {
+    "protocolVersion": {"const": "AGNG-SECTOR10-CUSTODY/1"},
+    "operation": {"enum": ["REGISTER_RESOURCE_INSTANCE", "CLAIM", "ACCEPT", "HEARTBEAT", "BEGIN_DRAIN", "CLOSE", "MARK_UNKNOWN", "RECONCILE", "SUBMIT_READBACK", "AUTHORIZE_ACTUATION", "PREPARE_HANDOFF_SUCCESSOR", "ATOMIC_HANDOFF", "TICK", "STATUS"]},
+    "commandId": {"type": "string", "pattern": "^cmd_[0-9a-f]{32}$"},
+    "rootId": {"enum": ["A0", "C0", "G0"]},
+    "endpointId": {"type": "string", "minLength": 2, "maxLength": 1024},
+    "issuedAtUtc": {"type": "string", "format": "date-time"},
+    "expiresAtUtc": {"type": "string", "format": "date-time"},
+    "payload": {"type": "object"},
+    "payloadSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "signatureBase64Url": {
+      "oneOf": [
+        {"const": "UNSIGNED_CANDIDATE"},
+        {"type": "string", "pattern": "^[A-Za-z0-9_-]{86}$"}
+      ]
+    }
+  },
+  "allOf": [
+    {"if": {"properties": {"operation": {"const": "CLAIM"}}, "required": ["operation"]}, "then": {"properties": {"payload": {"$ref": "custody-claim.schema.json"}}}},
+    {"if": {"properties": {"operation": {"const": "REGISTER_RESOURCE_INSTANCE"}}, "required": ["operation"]}, "then": {"properties": {"payload": {"$ref": "resource-registration.schema.json"}}}},
+    {"if": {"properties": {"operation": {"const": "CLOSE"}}, "required": ["operation"]}, "then": {"properties": {"payload": {"$ref": "close-command.schema.json"}}}},
+    {"if": {"properties": {"operation": {"const": "RECONCILE"}}, "required": ["operation"]}, "then": {"properties": {"payload": {"$ref": "reconcile-command.schema.json"}}}},
+    {"if": {"properties": {"operation": {"const": "SUBMIT_READBACK"}}, "required": ["operation"]}, "then": {"properties": {"payload": {"$ref": "independent-readback-command.schema.json"}}}},
+    {"if": {"properties": {"operation": {"const": "AUTHORIZE_ACTUATION"}}, "required": ["operation"]}, "then": {"properties": {"payload": {"$ref": "actuation-authorization.schema.json"}}}},
+    {"if": {"properties": {"operation": {"const": "PREPARE_HANDOFF_SUCCESSOR"}}, "required": ["operation"]}, "then": {"properties": {"payload": {"$ref": "handoff-successor-intent.schema.json"}}}},
+    {"if": {"properties": {"operation": {"const": "ATOMIC_HANDOFF"}}, "required": ["operation"]}, "then": {"properties": {"payload": {"$ref": "atomic-handoff.schema.json"}}}}
+  ]
+}

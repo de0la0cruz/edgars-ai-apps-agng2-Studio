@@ -1,0 +1,72 @@
+{
+  "schema": "agng.situationship.research-author-self-check/1.0",
+  "created_at": "2026-10-11T17:57:49.791Z",
+  "decision": "AUTHOR_CHECKED_FOR_DIRECT_GENERATION_NOT_INDEPENDENTLY_AUDITED",
+  "checked_files": [
+    {
+      "path": "RESEARCH.txt",
+      "bytes": 28287,
+      "sha256": "dcbb39fcc8a036de99cb9fbae5b3bb9af80e94954c3e41d86ea12fd8edbdae37"
+    },
+    {
+      "path": "CLAIM_LEDGER.v1.json",
+      "bytes": 35932,
+      "sha256": "160e5cfaa219c8a2ea45b773902214062141ebb7e540f67158c485d74247f912"
+    }
+  ],
+  "mechanical_results": {
+    "claim_count": 32,
+    "required_distinctions_present": 13,
+    "unknown_research_refs": [],
+    "source_checker_checks": 233,
+    "source_checker_failures": 0,
+    "source_bytes_unchanged": true,
+    "archive_metadata_changes": []
+  },
+  "semantic_checks_by_author": [
+    {
+      "check": "Owner narrative versus claims about another person",
+      "result": "Distinguished; no identification, intention attribution or diagnosis."
+    },
+    {
+      "check": "Primary versus secondary versus derivative",
+      "result": "Eleven external records classified; C04 derivative remains nonprimary; eight records unadmitted."
+    },
+    {
+      "check": "Empirical versus metaphysical",
+      "result": "R15-R17 confined to selected experimental scope; no therapy or cosmic conclusions."
+    },
+    {
+      "check": "God senses and operations",
+      "result": "Ten senses and eight operations distinguished; no name-removal-to-disproof inference."
+    },
+    {
+      "check": "Void integrity",
+      "result": "Source uncertainty separated from generated questions; research deficits not protected voids."
+    },
+    {
+      "check": "Historical conflict",
+      "result": "Apophasis, death-of-God, transgression and weakening not harmonized; historical influence not claimed."
+    },
+    {
+      "check": "Evidence boundaries",
+      "result": "Candidate semantic edges not source-explicit argument relations; direct draft not S26 result."
+    }
+  ],
+  "limitations": [
+    "Author review only; independent research audit DEFERRED.",
+    "E04 fresh access failed; prior admitted abstract only.",
+    "Primary Eckhart, Lacan, Derrida, Vattimo and Bataille not admitted.",
+    "Historical and corpus coverage bounded; no full archive or whole web claim.",
+    "VERIFY_SOURCES.v1.mjs researchStarted/generationStarted false fields belong to frozen source-stage checker; they are not current workflow status."
+  ],
+  "research_accepted_for": "DIRECT_UNAUDITED_SUCCESSOR_GENERATION_BY_AUTHOR_ONLY",
+  "independent_audit_performed": false,
+  "passClaimed": false,
+  "green": false,
+  "live": false,
+  "productGreen": false,
+  "productLive": false,
+  "generation_written_at_this_check": false
+}
+

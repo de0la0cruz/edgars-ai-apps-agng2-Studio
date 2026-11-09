@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.agng.local/sector14/1.0.0/aggregate-public-commitment.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema", "assurance_profile", "slot_id", "sequence", "boot_session_digest",
+    "signer_key_fingerprint", "host_binding_digest", "aen_epoch_id", "aen_fence",
+    "aen_event_head_sequence", "aen_event_head_digest", "policy_digest",
+    "evidence_manifest_digest", "predecessor_chain_anchor", "chain_state",
+    "root_commitment_digests", "aggregate_state", "aggregate_commitment_digest"
+  ],
+  "properties": {
+    "schema": {"const": "agng.sector14.aggregate-public-commitment.v1"},
+    "assurance_profile": {"const": "HOST_ASSISTED_HARDWARE_BACKED_ATTESTATION_NOT_CONFIDENTIAL_TEE"},
+    "slot_id": {"type": "string", "minLength": 1},
+    "sequence": {"$ref": "#/$defs/decimal"},
+    "boot_session_digest": {"$ref": "#/$defs/digest"},
+    "signer_key_fingerprint": {"$ref": "#/$defs/digest"},
+    "host_binding_digest": {"$ref": "#/$defs/digest"},
+    "aen_epoch_id": {"type": "string", "minLength": 1},
+    "aen_fence": {"$ref": "#/$defs/decimal"},
+    "aen_event_head_sequence": {"$ref": "#/$defs/decimal"},
+    "aen_event_head_digest": {"$ref": "#/$defs/digest"},
+    "policy_digest": {"$ref": "#/$defs/digest"},
+    "evidence_manifest_digest": {"$ref": "#/$defs/digest"},
+    "predecessor_chain_anchor": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["state", "chain_id", "height", "block_hash"],
+      "properties": {
+        "state": {"const": "PREDECESSOR_CHAIN_FINAL_GREEN"},
+        "chain_id": {"type": "string", "minLength": 1},
+        "height": {"$ref": "#/$defs/decimal"},
+        "block_hash": {"$ref": "#/$defs/digest"}
+      }
+    },
+    "chain_state": {"const": "CHAIN_PENDING"},
+    "root_commitment_digests": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["root_id", "commitment_digest", "local_state"],
+        "properties": {
+          "root_id": {"enum": ["A0", "C0", "G0"]},
+          "commitment_digest": {"$ref": "#/$defs/digest"},
+          "local_state": {"const": "LOCAL_HW_GREEN"}
+        }
+      }
+    },
+    "aggregate_state": {"const": "AEN_HOURLY_ATTESTATION_LOCAL_GREEN_CHAIN_PENDING"},
+    "aggregate_commitment_digest": {"$ref": "#/$defs/digest"}
+  },
+  "$defs": {
+    "digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "decimal": {"type": "string", "pattern": "^(0|[1-9][0-9]*)$"}
+  }
+}

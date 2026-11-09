@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/sector12-5/activation-record.schema.json",
+  "title": "Sector 12.5 live activation record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "protocol", "state", "chainBindingSha256", "sector11TopologySha256", "canaryFinalityReceiptSha256", "eligibleAirEndpoints", "miniApprovers", "activatedAtUtc", "authorityChangedOnlyAsEnumerated"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR12_5_ACTIVATION_RECORD"},
+    "protocol": {"const": "AGNG-SECTOR12.5-AIR-AEN-PUBLICATION-RING/1.0.0"},
+    "state": {"const": "LIVE_AIR_PUBLICATION_RING"},
+    "chainBindingSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "sector11TopologySha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "canaryFinalityReceiptSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "eligibleAirEndpoints": {"type": "array", "minItems": 9, "maxItems": 9, "uniqueItems": true, "items": {"type": "string", "pattern": "^AIR/[ACG][0-9]+$"}},
+    "miniApprovers": {"const": ["MINI/A0", "MINI/C0", "MINI/G0"]},
+    "activatedAtUtc": {"type": "string", "format": "date-time"},
+    "authorityChangedOnlyAsEnumerated": {"const": true}
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "allowed_revision_ids": [
+    "summary"
+  ],
+  "at": "2026-10-30T22:35:30.760341+00:00",
+  "candidate": {
+    "bytes": 10623,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/review-recovery-v1.0.0/recovery-309dc5e9f0a8c9d75cbfe71f645661e0/candidate.inherited.json",
+    "sha256": "0b0fe4a71a1d246f18296fb657bafc3c1ca1d5dc9198626b4523cef7123b29fe"
+  },
+  "feedback": {
+    "bytes": 8094,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/review-recovery-v1.0.0/recovery-309dc5e9f0a8c9d75cbfe71f645661e0/operator-feedback.json",
+    "sha256": "383e9911b7f911b1a3b405307ee2949257e32a9bc042f42765700ae349908f68"
+  },
+  "maximum_total_substantive_revisions": 1,
+  "parent_revision_unused": true
+}

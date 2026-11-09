@@ -1,0 +1,101 @@
+{
+  "candidate": {
+    "bytes": 13581,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/candidate.final.json",
+    "sha256": "c3dfa8c71d4cd30add61633d7914e08c81c71e3373d6947309c2c73230bb95de"
+  },
+  "raw": {
+    "bytes": 13393,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/audit.0.raw.json",
+    "sha256": "f8dca1b4c4fa5bc96083761d5e8ec00a35380587d323cc5833481138fa7136c0"
+  },
+  "review": {
+    "avoids_truth_promotion": true,
+    "decision": "PASS",
+    "grounded": true,
+    "issues": [],
+    "per_claim": [
+      {
+        "claim_id": "summary",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D3Q012 (S04 AHD magus, D3) states 'from Greek magos, from Old Persian maguš; see magh-', which supports the trace. D1Q007+D1Q008 (S10 Iranica, D1) state 'no satisfactory Indo-European etymology of the word magu– has been suggested', reported faithfully. D2Q003 (S13 Phaedrus, D2) gives two kinds of madness, 'produced by human infirmity' versus a 'divine release of the soul', and the claim keeps that contrast. D4Q004 (S09 Oxford Learner's, D4) says 'apparently from sphingein', and the claim keeps 'apparently'. The framing that the packets hold different kinds of evidence is a bounded inference that does not claim each packet holds only one kind.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.0",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D3Q012 (S04) supports 'from Latin magī... from Greek magos, from Old Persian maguš; see magh-' in the stated direction. D3Q018 (S06 appendix) gives 'magh- To be able, have power. Derivatives include... magic' and 'Possibly suffixed form *magh-u-'. D3Q019 continues 'magic, magus, from Old Persian maguš, member of a priestly caste'. Linking the suffixed form to maguš follows the entry's structure. 'Possibly' is kept, and the attribution to S06 (AHD indoeurop page) is correct.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.1",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D3Q014 (S05 AHD mania) lists the psychiatry-sense symptoms and 'typically occurring in people with bipolar disorder', paraphrased accurately with the qualifier. D3Q015 gives 'from Greek maniā; see men-1'. D3Q019 (S06) glosses 'men-1 To think'. Each clause has its own quote, and nothing is attributed to the wrong subject.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "alternative",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D3Q018/D3Q019 (S06) give 'Possibly suffixed form *magh-u-' followed by magus from Old Persian maguš. D1Q007/D1Q008 (S10) say no 'satisfactory' IE etymology has been suggested. Reading 'possibly' against 'no satisfactory' as different confidence levels rather than a contradiction is a plausible, marked inference. D1Q008-D1Q009 support the Frye 'aboriginal addition to Median society' view, and D1Q010-D1Q011 support Benveniste's 'member of a particular social class in the proto-Iranian language'. Both views are correctly attributed as reported by S10.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "counterpressure",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D2Q003 (S13 Phaedrus) supports Socrates contrasting 'human infirmity' with 'divine release of the soul'. D2Q004 supports the division of divine madness into four kinds 'having four gods presiding over them'. D2Q010 (S14 NIMH) says people with bipolar disorder 'have manic episodes or unusually elevated moods'. D3Q014 (AHD) gives the psychiatry sense with 'typically occurring in people with bipolar disorder'. The concluding inference, that shared vocabulary does not show the two are the same, is bounded and follows the task's rule against equating them.",
+        "source_attribution_correct": true
+      }
+    ],
+    "per_limitation": [
+      {
+        "issues": [],
+        "limitation_id": "limitations.0",
+        "rationale": "The selected S02 passage ends '[Middle English, from Old French espirit, from Latin spīritus, breath, from spīrāre, to breathe.]' and names no PIE root. S06 gives 'pneu- To breathe... from Greek pneuma, breath, wind, spirit'. No selected passage in any packet links spīritus to pneu-. The scope is correctly limited to the selected passages.",
+        "scope_correct": true,
+        "supported": true
+      },
+      {
+        "issues": [],
+        "limitation_id": "limitations.1",
+        "rationale": "S09 says 'via Latin from Greek Sphinx, apparently from sphingein ‘draw tight’'. The museum passages (S15-S17) and every other selected passage give no PIE root for sphinx. The absence is limited to selected passages.",
+        "scope_correct": true,
+        "supported": true
+      },
+      {
+        "issues": [],
+        "limitation_id": "limitations.2",
+        "rationale": "S07 says 'guardian spirit, from Latin; see genə-' and S08 says 'from ingenium, inborn talent; see genə-'. S06 genə- lists 'genius' among its derivatives. The selected S07 excerpt gives no Latin intermediate form. Each element checks, and the scope is the selected S07 excerpt.",
+        "scope_correct": true,
+        "supported": true
+      },
+      {
+        "issues": [],
+        "limitation_id": "limitations.3",
+        "rationale": "The selected S11 ψυχή passage (sense III with citations) and S12 δαίμων passage (senses with citations, including the English gloss 'evil spirit') contain no etymology and do not trace either word to English spirit or a PIE root. The limitation is scoped to 'LSJ excerpts'.",
+        "scope_correct": true,
+        "supported": true
+      },
+      {
+        "issues": [],
+        "limitation_id": "limitations.4",
+        "rationale": "S15 (Hatshepsut sphinx), S16 (Greek sphinx, tomb guardians, Theban riddle) and S17 (Greek art, Oedipus, dedications and decorative uses) describe imagery, myth and uses. 'Originated in Egypt' refers to the creature, not the word. None discusses the word's origin. The limitation is scoped to the excerpts.",
+        "scope_correct": true,
+        "supported": true
+      },
+      {
+        "issues": [],
+        "limitation_id": "limitations.5",
+        "rationale": "Each packet's header says 'Excerpts, not full pages. […] = omission', and '[…]' appears in D1 (S12), D2 (S13), D3 (S01, S02, S05, S06, S07) and D4 (S09, S16). The coverage record shows complete_text_extraction true with no omissions, so calling the gaps owner selection rather than extraction failure is right, and declining to draw conclusions about omitted text is properly bounded.",
+        "scope_correct": true,
+        "supported": true
+      }
+    ],
+    "preserves_qualifications": true,
+    "rationale": "Each claim checked clause by clause against its own admissible quotations. Named sources match their packet headers and URLs: S04/S05/S06 AHD (01-pie-lexicography.txt), S10 Iranica (iranicaonline, 02-magi-greek-lsj.txt), S13 Phaedrus (classics.mit.edu) and S14 NIMH (03-plato-and-clinical-contexts.txt), S09 Oxford Learner's (04-sphinx...txt). The qualifiers 'possibly', 'apparently' and 'satisfactory' are kept. The inference claims are marked and bounded. The counterpressure claim explicitly declines to equate inspiration with clinical mania, and no claim adds a supernatural cause or a universal common root. All six limitations agree with every selected passage and with the coverage record (complete text extraction, no omissions listed). Absence claims are limited to the selected excerpts. Limitation 5 correctly treats the '[…]' omissions as owner selection rather than extraction failure. It reads accurately if 'between the selected windows' means the gaps between the owner's page excerpts; it would conflict with the coverage record only if taken to mean the system's selection windows, which cover every file byte."
+  }
+}

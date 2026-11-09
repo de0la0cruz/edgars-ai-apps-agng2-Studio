@@ -1,0 +1,132 @@
+{
+  "kind": "agng.convivio.acknowledgement-state.v1",
+  "meetingId": "convivio-20260727-ack-sop-bottleneck-2",
+  "recordedAt": "2026-07-27T00:55:36Z",
+  "lastUpdatedAt": "2026-07-27T01:06:49Z",
+  "recordingMode": "FINAL_MINUTES_IMMUTABLE_ACKS_ADDITIVE",
+  "minutes": {
+    "path": "docs/operations/convivio/minutes/20260727T003002Z-FULL_CONVIVIO-convivio-20260727-ack-sop-bottleneck-2.md",
+    "sha256": "d6f1aa191d84026f1ccf038f0925a1dc01014ce04dda1c2b39484051428f021f",
+    "bytesRewritten": false
+  },
+  "participants": {
+    "SYSTEM_EXECUTIVE_COORDINATOR": {
+      "packetSha256": "141e6180e1084717c91c72f454e3f8a46f6ae169be799b13e34ee452f3948aac",
+      "delivery": "DELIVERED",
+      "acknowledgement": "RECEIVED_AND_INCORPORATED",
+      "evidence": {
+        "path": "/private/tmp/agng-convivio-20260727-ack-sop-bottleneck-2/inbox/SYSTEM_EXECUTIVE_COORDINATOR_MINUTES_ACK.v1.json",
+        "sha256": "b220a66df1b50ba0556c1b912586ff0d64a0b63157eea964d2955f234e24603c",
+        "minutesSha256Matched": true,
+        "packetSha256Matched": true
+      }
+    },
+    "MAIN_CODEX_ARCHITECT_LIAISON": {
+      "packetSha256": "36711f2ff1d988b2fff87a63a6ec8e45379be6f6ae63749863754711a49253ec",
+      "delivery": "DELIVERED",
+      "acknowledgement": "RECEIVED_AND_INCORPORATED",
+      "evidence": {
+        "path": "/private/tmp/agng-convivio-20260727-ack-sop-bottleneck-2/inbox/MAIN_CODEX_ARCHITECT_LIAISON.MINUTES_ACK.v1.json",
+        "sha256": "a051372c1ccde94da47370d0d2820fa10c6a22234adcd86a0aa811454d825a8c",
+        "minutesSha256Matched": true,
+        "packetSha256Matched": true
+      }
+    },
+    "MAIN_CLAUDE_ARCHITECT_LIAISON": {
+      "packetSha256": "b22eb09b4eabbd992cc7d514c42bccc1f58ccfef3ea4002310a65d020c414572",
+      "delivery": "DELIVERED",
+      "acknowledgement": "RECEIVED_AND_INCORPORATED",
+      "evidence": {
+        "path": "/private/tmp/agng-convivio-20260727-ack-sop-bottleneck-2/inbox/CLAUDE_CONVIVIO2_MINUTES_ACK.v1.json",
+        "sha256": "683bd5875a09a99254c2613615cd0b1d88703d3ca8c12070d27b0c96e1364ec8",
+        "minutesSha256Matched": true,
+        "packetSha256Matched": true,
+        "meetingIdMatched": true,
+        "recipientMatched": true
+      }
+    },
+    "MAIN_GROK_ARCHITECT_LIAISON": {
+      "packetSha256": "f735a9449391b4dbe43c7b5c09a2c78b868517729333b5f55c2ad770a3954e9b",
+      "delivery": "DELIVERED",
+      "acknowledgement": "RECEIVED_AND_INCORPORATED",
+      "evidence": {
+        "path": "/private/tmp/agng-convivio-20260727-ack-sop-bottleneck-2/inbox/MAIN_GROK_ARCHITECT_LIAISON.MINUTES_ACK.v1.json",
+        "sha256": "d87354dd55b3767fdb972d706b063ed8bbf4acd24c584c3430f82a9dbf85b8e3",
+        "minutesSha256Matched": true,
+        "packetSha256Matched": true,
+        "meetingIdMatched": true,
+        "recipientMatched": true,
+        "reportedPacketTargetMatched": false,
+        "notaryFinding": "The dissemination packet's canonical recipient field and the acknowledgement recipient field both equal MAIN_GROK_ARCHITECT_LIAISON. The extra target lookup is noncanonical because the packet schema has no target field.",
+        "chairAdjudication": "ACCEPTED_WITH_NONCANONICAL_FALSE_TARGET_DIAGNOSTIC_PRESERVED"
+      }
+    }
+  },
+  "supplementalPreDisseminationEvidence": [
+    {
+      "path": "/private/tmp/agng-convivio-20260727-ack-sop-bottleneck-2/inbox/MAIN_CLAUDE_ARCHITECT_LIAISON_ALLOCATION_ACK.v1.json",
+      "sha256": "bc0eaa8b2e8eb7625b0893f9d5b2cfcc0ae69012c57ddafabc64eb086b3bf434",
+      "classification": "ALLOCATION_ACK_ONLY_NOT_FINAL_MINUTES_ACK"
+    },
+    {
+      "path": "/private/tmp/agng-convivio-20260727-ack-sop-bottleneck-2/inbox/MAIN_GROK_ARCHITECT_LIAISON.IDENTITY_AND_ALLOCATION_SUPPLEMENT.v1.json",
+      "sha256": "3aa0a327a22c8882779db679dd58b53750013b338b629cc2fd9587db8c53ab35",
+      "classification": "IDENTITY_AND_ALLOCATION_SUPPLEMENT_NOT_FINAL_MINUTES_ACK"
+    }
+  ],
+  "executiveAdjudication": {
+    "status": "ACCEPTED",
+    "subject": "MAIN_GROK_ARCHITECT_LIAISON final-minutes acknowledgement",
+    "canonicalRecipientField": "recipient",
+    "packetRecipient": "MAIN_GROK_ARCHITECT_LIAISON",
+    "acknowledgementRecipient": "MAIN_GROK_ARCHITECT_LIAISON",
+    "recipientMatched": true,
+    "noncanonicalTargetFieldPresent": false,
+    "falseTargetDiagnosticPreserved": true,
+    "acceptanceEffectOfTargetDiagnostic": "NONE"
+  },
+  "chairEmission": {
+    "recordedAt": "2026-07-27T01:06:49Z",
+    "event": "🟢 #2 — CONVIVIO #2 COMPLETE",
+    "surface": "controlling Codex UI",
+    "emitter": "SYSTEM_EXECUTIVE_COORDINATOR",
+    "emittedAfterIndependentVerification": true,
+    "evidence": {
+      "minutesSha256": "d6f1aa191d84026f1ccf038f0925a1dc01014ce04dda1c2b39484051428f021f",
+      "deliveryAndAcknowledgement": "4/4",
+      "ledgerContentCommit": "f4f0ab386b44b25ac29d59356537cc67415b858e",
+      "finalLedgerCommitBeforeEmissionRecord": "c218e21cdf4d767469c063fe678af89b8fdf39ef",
+      "notaryEligibilityReceiptSha256": "95444b81c9449a9f3f4c374ed28da609d7ccc54e7c49a1a9c22494bc46e125d3"
+    },
+    "scope": "AGNG_CONVIVIO_OPERATIONAL numbered minute 2 only",
+    "doesNotClaim": [
+      "🚢",
+      "🔒",
+      "🤝",
+      "provider action",
+      "activation change"
+    ]
+  },
+  "aggregate": {
+    "delivered": 4,
+    "acknowledged": 4,
+    "required": 4,
+    "complete": true
+  },
+  "eligibility": {
+    "greenConvivio2": true,
+    "capsulesComplete": true,
+    "minutesFinal": true,
+    "disseminationComplete": true,
+    "acknowledgementsComplete": true,
+    "ledgerCommitPending": false,
+    "ledgerContentCommit": "f4f0ab386b44b25ac29d59356537cc67415b858e",
+    "emitted": true
+  },
+  "claims": {
+    "greenConvivio2": true,
+    "ship": false,
+    "lock": false,
+    "handshake": false
+  }
+}

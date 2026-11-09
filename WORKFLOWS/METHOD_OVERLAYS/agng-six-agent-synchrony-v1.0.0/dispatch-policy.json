@@ -1,0 +1,147 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "SIX_AGENT_SYNCHRONY_DISPATCH_POLICY",
+  "protocol": "AGNG-SIX-AGENT-SYNCHRONY/1.0.0",
+  "inherits": {
+    "sector9Policy": "WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.12-live-v110-predecessor-binding-successor/config/policy.v1.0.json",
+    "sector9PolicySha256": "76cce3a31fdc4b419fb5fa89671c540b26d5a1ddb7795acd33de004c1df75ab1",
+    "sector11Policy": "WORKFLOWS/agng-sector11-dual-host-mirror-fabric-v1.0.0/config/policy.v1.0.json",
+    "sector11PolicySha256": "f3fb7c8a0b5d0d859a4f1625aced477d61e876e01c97972122d5506abbb578c5",
+    "sector10Package": "WORKFLOWS/agng-sector10-computer-use-custody-v1.0.6-a0-endpoint-rebind-write-forward-successor",
+    "sector12Policy": "WORKFLOWS/agng-sector12-regex-astsp-sse-v1.0.0/config/policy.v1.0.json",
+    "sector12PolicySha256": "a343f02dd4a4e7f3f90e9e88e9ab69860469eec2ca3d3ecdc45973010862638c"
+  },
+  "criticalPath": {
+    "rootsFirst": true,
+    "wakeChildren": false,
+    "nextExecutableRequires": [
+      "dependencySatisfied",
+      "custodyScopeCurrent",
+      "exactCounterpartKnown",
+      "baseCommitPinned",
+      "effectClassDeclared"
+    ],
+    "lifecycle": [
+      "PROPOSED",
+      "READY",
+      "CLAIMED",
+      "RUNNING",
+      "RESULT_PROPOSED",
+      "COUNTERPART_VERIFIED",
+      "MINI_APPLIED",
+      "A0_AUDITED",
+      "ROOT_APPROVED"
+    ],
+    "holdingOrTerminal": [
+      "BLOCKED",
+      "EXPIRED",
+      "UNKNOWN",
+      "QUARANTINED",
+      "CANCELLED"
+    ]
+  },
+  "authority": {
+    "canonicalHost": "MINI",
+    "mirrorHost": "AIR",
+    "authorityOutranksLoad": true,
+    "canonicalIntegrationHost": "MINI",
+    "externalEffectsHost": "MINI",
+    "airAenRoot": false,
+    "airCanonicalWrite": false,
+    "airPublish": false,
+    "airApprove": false,
+    "airDeploy": false,
+    "airExternalEffect": false,
+    "g0AggregatesHealth": true,
+    "g0AbsorbsPairCustody": false,
+    "silentReroute": false,
+    "transportEqualsApproval": false,
+    "thisOverlayMintsCustody": false,
+    "thisOverlayIssuesRuntimeLease": false,
+    "thisOverlayIssuesInvocationPermit": false,
+    "devSendRequiresSector9LeaseAndOneShotPermit": true
+  },
+  "routing": {
+    "counterpartOnly": true,
+    "allowedPairs": [
+      ["MINI/A0", "AIR/A0"],
+      ["MINI/C0", "AIR/C0"],
+      ["MINI/G0", "AIR/G0"]
+    ],
+    "forbiddenExamples": [
+      "MINI/A0>AIR/C0",
+      "MINI/C0>AIR/G0",
+      "AIR/G0>MINI/A0"
+    ],
+    "preferLeastLoadedEligibleHost": true,
+    "airSourceReturn": [
+      "signedDigestBoundProposal",
+      "refs/air/<logical-id>/<task-id>",
+      "sha256BoundGitBundle"
+    ],
+    "airDirectPushToProtectedRef": false
+  },
+  "concurrency": {
+    "maxOutstandingAutomaticWorkPerRoot": 1,
+    "maxOutstandingSource": "sector9.automaticDelivery.maxOutstandingPerRoot",
+    "parallelize": [
+      "reads",
+      "independentResearch",
+      "separateTestBuildShards",
+      "provenDisjointFileOrRefScopes"
+    ],
+    "serialize": [
+      "overlappingFileScopes",
+      "sameGitRefOrIndex",
+      "databaseHead",
+      "terminalInput",
+      "guiFocus",
+      "clipboard",
+      "signer",
+      "approval",
+      "deployment",
+      "externalEffectRequest"
+    ]
+  },
+  "wip": {
+    "maxOutstandingPerRoot": 1,
+    "maxAutomaticDeliveriesPerRootPerHour": 30,
+    "mayLaunchNewProviderSession": false
+  },
+  "heartbeat": {
+    "modelKeepalivePromptsAllowed": false,
+    "emitStateOnTransition": true,
+    "transportHeartbeatAllowed": true,
+    "transportHeartbeatMinimumIntervalSeconds": 300,
+    "transportHeartbeatPolicySource": "sector11.liveness.retryBackoffSeconds",
+    "transportHeartbeatFields": ["ids", "state", "progressCounter", "timestamp"],
+    "retryBackoffSeconds": [1, 2, 5, 10, 30, 60, 300],
+    "linkLossPreservesDurableOutbox": true,
+    "autoEvictHolder": false,
+    "doubleDispatch": false
+  },
+  "capsuleLimits": {
+    "sector9MaximumEnvelopeBytes": 65536,
+    "sector9MaximumCapsuleBytes": 16777216,
+    "sector11MaximumCompressedEnvelopeBytes": 1048576,
+    "sector11MaximumUncompressedPayloadBytes": 4194304,
+    "defaultTtlSeconds": 3600,
+    "maximumTtlSeconds": 86400
+  },
+  "roleGuidanceNonAuthoritative": {
+    "C0": "source implementation, integration, focused tests, counterpart application",
+    "A0": "independent audit, invariant checking, adversarial review, acceptance evidence",
+    "G0": "operations, dependency/wave status, environment verification, liveness aggregation",
+    "providerBrandEstablishesRole": false
+  },
+  "negativeRejects": [
+    "wrongCounterpart",
+    "staleEpochOrFence",
+    "duplicateIdempotencyKey",
+    "mismatchedBaseCommit",
+    "oversizedCapsule",
+    "unverifiedBundle",
+    "airCanonicalWriteRequest",
+    "transportEquatedToApproval"
+  ]
+}

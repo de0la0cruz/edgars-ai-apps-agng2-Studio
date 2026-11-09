@@ -1,0 +1,71 @@
+{
+  "candidate": {
+    "bytes": 10704,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-n/candidate.json",
+    "sha256": "58bd7714aa665b991986c061ae8e865279954ca51697399acb5c149c021c8af1"
+  },
+  "legacy_A0_claimed": false,
+  "raw": {
+    "bytes": 12371,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-n/critique.0.raw.json",
+    "sha256": "b0b42a30c6c0c1369277b845d6c037c9e62c49cd349c5dc969abd39ade07c3a0"
+  },
+  "review": {
+    "avoids_truth_promotion": true,
+    "decision": "REVISE",
+    "grounded": false,
+    "issues": [
+      "summary: D2Q010 says a rank is a statement about the pool 'and never yet about the world'. The claim drops 'yet' and says 'not about the world', which turns a temporal hedge into a flat denial.",
+      "summary: 'not what the document is' goes beyond the admissible quotes. D1Q004 contrasts the syntax the parser required with 'what the passage asserted'. The broader 'parser≠document' note (D1Q001) is not admissible support for this claim.",
+      "alternative: D2Q003/D2Q004 say the remainder is kept so the result cannot be mistaken for clean, and that dropping it destroys the dossier's use. So the remainder serves the result's use. The claim reverses this, saying remainders are 'what the outputs are for'. That fits D1Q007, where the disclaimer is the finding and the numbers are its material, but it is not supported for D2.",
+      "counterpressure (minor): 'only objects to publishing it as an outcome' adds an exclusivity that D2Q007 does not state. The claim remains grounded overall."
+    ],
+    "per_claim": [
+      {
+        "claim_id": "summary",
+        "grounded": false,
+        "issues": [
+          "Drops 'yet' from D2Q010's 'never yet about the world', removing a temporal qualification.",
+          "'not what the document is' is broader than D1Q004's 'not what the passage asserted'. The parser≠document note is not admissible for this claim."
+        ],
+        "rationale": "D1Q002 supports 'the parser's output shows what the parser can see' (a census tells you what the parser can see; read as counts, believed as structure). The contrast 'not what the document is' is broader than the admissible contrast in D1Q004, which concerns what the passage asserted. D2Q002 supports 'fusion orders retrieval' and 'four instruments, not four witnesses', which is fair grounds for 'rather than corroborating'. D2Q010 says a rank is about the pool 'and never yet about the world'. The claim's 'not about the world' leaves out the 'yet' hedge, so it fails to preserve a source qualification. The attributions to D1 and D2 are correct.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.0",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q002 says the census is the parser's theory's 'only public form', which matches 'the parser's theory in public form'. D1Q004 says an untyped range shows 'which syntax it required and not what the passage asserted', and the claim keeps that relationship and its direction. D1Q010 says every tree is 'a tree it was built to find' and that root/heading/list/fence are 'four decisions... none of them were made by the writer', which matches 'node types are decisions not made by the writer'. Calling this 'on the side of the instrument' is a fair summary. All three quotes come from D1, so the attribution is correct.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.1",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D2Q007 and D2Q008 together say agreement 'would multiply confidence if the surfaces were independent. They read the same bytes. What multiplies is not confidence but...'. The claim's 'does not multiply confidence, because the surfaces read the same bytes' keeps both the cause and its direction. D2Q002 supports 'four instruments, not four witnesses' word for word. D2Q005 supports 'the score is computed identically' whether the item is the corpus's subject or only its vocabulary. The attribution to D2 is correct.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "alternative",
+        "grounded": false,
+        "issues": [
+          "For D2, 'the disclaimers and remainders are what the outputs are for' reverses the quoted relationship. D2 says the remainder is kept for the result's sake: so it cannot be mistaken for clean, and so its use is preserved."
+        ],
+        "rationale": "This is marked as an INFERENCE and is a legitimate alternative reading. D1Q007 says that where a lane states what it does not claim, 'that sentence is the finding; the numbers above it are the material', so for D1 it is plausible that disclaimers are what the outputs serve. D2Q004 says retaining the weakest evidence 'has stated its own margin', and that dropping it 'destroyed its use'. D2Q003 says 'the remainder is kept so the result cannot be mistaken for clean'. In D2, then, the remainder protects the result's interpretability and use. D2 does not say the result exists for the remainder. Applying 'what the outputs are for' to both sources stretches D1's relationship onto D2 and reverses D2's direction. The rest of the claim, 'not reasons to discard them', is supported.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "counterpressure",
+        "grounded": true,
+        "issues": [
+          "Minor: 'only objects' adds an exclusivity about the seed inventory that D2Q007 does not state."
+        ],
+        "rationale": "D1Q009 says 'the exactness is deliberate' and 'precision about position buys nothing about content', and the claim reports both. D2Q007 says 'the inventory is real' and objects to 'publishing the seed list as an outcome'. D2Q006 frames a seed as 'an input to work not yet done'. The claim's report of D2's conditional, 'would multiply confidence if the surfaces were independent', is exact. 'Neither treats output as useless' is a fair negative summary of these quotes. The word 'only' adds a little more than the quote says but does not contradict it. The attributions are correct.",
+        "source_attribution_correct": true
+      }
+    ],
+    "preserves_qualifications": false,
+    "rationale": "Claims.0 and claims.1 are faithful, correctly attributed paraphrases of D1 and D2. Counterpressure is grounded, keeps D2's 'if the surfaces were independent' condition, and keeps D1's qualification that 'precision about position buys nothing about content'. Two claims need revision. The summary drops D2's 'never yet' hedge and widens D1's 'what the passage asserted' to 'what the document is'. The alternative reading fits D1, but for D2 it reverses the purpose relationship between remainder and result. All source titles and labels match their source_relative_path values (D1 = Cycle4 ASTsp Structure; D2 = Cycle6 Spark Fusion). No claim treats the aphorisms' assertions as externally verified. The candidate limitations correctly flag the PROPOSED_NOT_CANONICAL status and the missing empirical support."
+  },
+  "reviewer": "SEPARATE_PROCESS_CONTEXT_ANTHROPIC_CLOUD_REVIEW"
+}

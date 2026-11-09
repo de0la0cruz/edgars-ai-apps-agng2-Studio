@@ -1,0 +1,267 @@
+id: https://agng.local/schema/sector13/rase-graph/v2
+name: rase_graph
+title: AGNG Sector 13 RASe Graph Schema
+description: Constitutional Anchor-Structure-Resonance-Remainder evidence schema
+version: 2.0.0
+license: UNLICENSED
+prefixes:
+  linkml: https://w3id.org/linkml/
+  agng: https://agng.local/schema/
+default_prefix: agng
+default_range: string
+
+enums:
+  EvidenceClass:
+    permissible_values:
+      REGISTRY_LEXICAL:
+      EXCHANGE_OCCURRENCE:
+      SOURCE_EXPLICIT:
+      ASTSP_STRUCTURAL:
+      SSE_RESONANCE_HYPOTHESIS:
+      RASE_SPARK_PROPOSAL:
+      APACHE_SPARK_DERIVATION:
+      SYNTHETIC_INFERENCE:
+      RELATION_UNKNOWN:
+  NodeKind:
+    permissible_values:
+      REGISTRY_ENTRY:
+      EXCHANGE_ENTRY:
+      SOURCE_REVISION:
+      CHUNK:
+      AST_NODE:
+      SSE_OBSERVATION:
+      RASE_SPARK_CAPSULE:
+      WAVE_ARTIFACT:
+      CLAIM:
+      CATALYTIC_CANDIDATE:
+  EdgeKind:
+    permissible_values:
+      REGISTRY_PROJECTS_TO_EXCHANGE:
+      OCCURS_IN:
+      CHUNK_OF:
+      AST_PARENT_OF:
+      STRUCTURES:
+      EXPLICIT_RELATION:
+      SEMANTIC_NEIGHBOR:
+      CITES:
+      DERIVED_FROM:
+      SYNTHESIZES:
+      COUNTERPOINT_TO:
+      REMAINDER_OF:
+      PRODUCED_IN:
+      RELATION_UNKNOWN:
+  LocatorKind:
+    permissible_values:
+      REGISTRY:
+      SOURCE:
+      ARTIFACT:
+  AdmissionStatus:
+    permissible_values:
+      STAGED:
+      VALIDATED:
+      ADMITTED_GRAPH_STATE:
+      REJECTED:
+  CandidateStatus:
+    permissible_values:
+      PROPOSED_NOT_CANONICAL_NOT_APPROVED:
+      REJECTED:
+      OWNER_SELECTED_FOR_SEPARATE_REVIEW:
+
+slots:
+  id:
+    identifier: true
+    required: true
+    pattern: "^[A-Za-z0-9][A-Za-z0-9._:-]{7,255}$"
+  kind:
+    required: true
+  evidence_class:
+    range: EvidenceClass
+    required: true
+  locator_kind:
+    range: LocatorKind
+    required: true
+  locator:
+    range: EvidenceLocator
+    required: true
+    inlined: true
+  content_digest:
+    required: true
+    pattern: "^[a-f0-9]{64}$"
+  source_digest:
+    pattern: "^[a-f0-9]{64}$"
+  schema_digest:
+    required: true
+    pattern: "^[a-f0-9]{64}$"
+  snapshot_id:
+    required: true
+  wave_set_id:
+    required: true
+  run_id:
+    required: true
+  model_id:
+  model_digest:
+    pattern: "^[a-f0-9]{64}$"
+  embedding_dimension:
+    range: integer
+    minimum_value: 1
+  score:
+    range: float
+    minimum_value: -1
+    maximum_value: 1
+  source_node_id:
+    required: true
+  target_node_id:
+    required: true
+  edge_kind:
+    range: EdgeKind
+    required: true
+  explicit_in_source:
+    range: boolean
+    required: true
+  admission_status:
+    range: AdmissionStatus
+    required: true
+  registry_digest:
+    pattern: "^[a-f0-9]{64}$"
+  json_pointer:
+  relative_path:
+  revision_id:
+  start_byte:
+    range: integer
+    minimum_value: 0
+  end_byte:
+    range: integer
+    minimum_value: 0
+  start_line:
+    range: integer
+    minimum_value: 1
+  end_line:
+    range: integer
+    minimum_value: 1
+  artifact_id:
+  artifact_root:
+  nodes:
+    range: EvidenceNode
+    multivalued: true
+    inlined_as_list: true
+  edges:
+    range: EvidenceEdge
+    multivalued: true
+    inlined_as_list: true
+  citations:
+    range: EvidenceLocator
+    multivalued: true
+    inlined_as_list: true
+  anchor_node_ids:
+    range: string
+    multivalued: true
+  structure_node_ids:
+    range: string
+    multivalued: true
+  resonance_node_ids:
+    range: string
+    multivalued: true
+  remainder_node_ids:
+    range: string
+    multivalued: true
+  candidate_status:
+    range: CandidateStatus
+    required: true
+  title:
+    required: true
+  body_digest:
+    required: true
+    pattern: "^[a-f0-9]{64}$"
+
+classes:
+  EvidenceLocator:
+    abstract: true
+    slots:
+      - locator_kind
+      - content_digest
+  RegistryLocator:
+    is_a: EvidenceLocator
+    slot_usage:
+      locator_kind:
+        equals_string: REGISTRY
+    slots:
+      - registry_digest
+      - json_pointer
+  SourceLocator:
+    is_a: EvidenceLocator
+    slot_usage:
+      locator_kind:
+        equals_string: SOURCE
+    slots:
+      - revision_id
+      - relative_path
+      - start_byte
+      - end_byte
+      - start_line
+      - end_line
+  ArtifactLocator:
+    is_a: EvidenceLocator
+    slot_usage:
+      locator_kind:
+        equals_string: ARTIFACT
+    slots:
+      - artifact_id
+      - artifact_root
+      - relative_path
+  EvidenceNode:
+    tree_root: true
+    slots:
+      - id
+      - kind
+      - evidence_class
+      - locator
+      - content_digest
+      - schema_digest
+      - snapshot_id
+      - wave_set_id
+      - admission_status
+      - model_id
+      - model_digest
+      - embedding_dimension
+  EvidenceEdge:
+    tree_root: true
+    slots:
+      - id
+      - source_node_id
+      - target_node_id
+      - edge_kind
+      - evidence_class
+      - explicit_in_source
+      - content_digest
+      - schema_digest
+      - snapshot_id
+      - wave_set_id
+      - admission_status
+      - model_id
+      - model_digest
+      - score
+  GraphSnapshot:
+    tree_root: true
+    slots:
+      - id
+      - schema_digest
+      - snapshot_id
+      - wave_set_id
+      - source_digest
+      - nodes
+      - edges
+  CatalyticCandidate:
+    tree_root: true
+    slots:
+      - id
+      - run_id
+      - wave_set_id
+      - snapshot_id
+      - title
+      - body_digest
+      - candidate_status
+      - anchor_node_ids
+      - structure_node_ids
+      - resonance_node_ids
+      - remainder_node_ids
+      - citations

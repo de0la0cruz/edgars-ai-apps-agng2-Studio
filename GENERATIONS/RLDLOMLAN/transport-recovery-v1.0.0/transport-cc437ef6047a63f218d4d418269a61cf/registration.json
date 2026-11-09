@@ -1,0 +1,24 @@
+{
+  "audit": {
+    "bytes": 9292,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/transport-recovery-v1.0.0/transport-cc437ef6047a63f218d4d418269a61cf/audit.json",
+    "sha256": "8101200a67f1121f3d612d85e03a96f4bc110864d05c8f6da7204fdc0fdfdbdf"
+  },
+  "candidate": {
+    "bytes": 14011,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/transport-recovery-v1.0.0/transport-cc437ef6047a63f218d4d418269a61cf/candidate.final.json",
+    "sha256": "25a7846c0b118a1e85d4a2e2a8f4a6803c1aa51d34c7842bd61303d84f820957"
+  },
+  "canonical_admission": false,
+  "effective_uid": 501,
+  "publication_approved": false,
+  "recovery_id": "transport-cc437ef6047a63f218d4d418269a61cf",
+  "registered_at": "2026-10-31T16:50:50.105922+00:00",
+  "schema": "cerg-transport-local-registration-v1",
+  "scope": "LOCAL_NONCANONICAL_TRANSPORT_RECOVERY_ONLY",
+  "validation": {
+    "bytes": 1104,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/transport-recovery-v1.0.0/transport-cc437ef6047a63f218d4d418269a61cf/validation.json",
+    "sha256": "7775e889dd4b1c230cf8c7534302957c5ae6988062252aa7c114f1c1305eef89"
+  }
+}

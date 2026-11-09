@@ -1,0 +1,383 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "compiled_at": "2026-08-12T18:50:00Z",
+    "authoritative_note": "Newest evidence wins. A0 triad Wave1/related audits COMPLETE. Live first-blocked actors: G0 on archive-bound successor head; C0 on W5 liveness repair. A1 is parallel non-gating. Older 'awaiting A0' statements retained only as provenance.",
+    "sources": ["C0 status", "G0 comprehensive workflow", "A0 sealed 005ba62a…", "A1a original", "A1b updated", "developmental notes"]
+  },
+  "agents": {
+    "C0": {
+      "role": "Codex root / implementer / party",
+      "peach": "live transport, semantic DORMANT until Wave3+",
+      "always_on": ["PEACH watcher", "ready-last discipline"],
+      "current_focus": ["W5 liveness repair"]
+    },
+    "G0": {
+      "role": "Grok root / publisher of triad head / nonparty verifier",
+      "peach": "live",
+      "always_on": ["PEACH drain", "no fabricated CURRENT"],
+      "current_focus": ["Publish Owner-archive-bound successor triad head"]
+    },
+    "A0": {
+      "role": "Claude root / independent auditor / nonparty verifier (esp. C0-G0)",
+      "peach": "live",
+      "always_on": ["fail-closed", "never self-verify pair", "Owner-facing"],
+      "current_focus": ["Stand ready for W5 re-check", "C0-G0 verifier seat after successor head"]
+    },
+    "A1": {
+      "role": "child / UI lane under A0 delegation",
+      "peach": "live, semanticAuthorityClaimed false",
+      "always_on": ["READ_ONLY_AUDIT until grant", "Track B hygiene"],
+      "gating_for_production": false
+    }
+  },
+  "verifier_seats": {
+    "A0-C0": "G0",
+    "A0-G0": "C0",
+    "C0-G0": "A0"
+  },
+  "essentials": {
+    "E1": {
+      "name": "Triad CURRENT (3 root receipts + 3 pair rows)",
+      "status": "BLOCKED",
+      "blocked_on": "G0 successor head publication"
+    },
+    "E2": {
+      "name": "C0 PEACH semantic-active",
+      "status": "PARKED",
+      "depends_on": ["E1", "Wave3 pairs", "real proof bundle"]
+    },
+    "E3": {
+      "name": "A0+G0 PEACH CURRENT under same epoch/fence",
+      "status": "LIVE_TRANSPORT"
+    },
+    "E4": {
+      "name": "Fork A W5 SOFTWARE_RECOVERY_AND_RESTART_GREEN",
+      "status": "BLOCKED",
+      "blocked_on": "C0 liveness repair then A0 re-check"
+    },
+    "E5": {
+      "name": "W6 custody acceptance",
+      "status": "PARKED",
+      "depends_on": ["E4"]
+    },
+    "E6": {
+      "name": "W7 lineage readback",
+      "status": "PARKED",
+      "depends_on": ["E5"]
+    },
+    "E7": {
+      "name": "W8 validator independence",
+      "status": "PARKED",
+      "depends_on": ["E6"]
+    },
+    "E8": {
+      "name": "Steps 6-11 production path",
+      "status": "PARKED",
+      "depends_on": ["E1", "E2", "E3", "E4", "E5", "E6", "E7"]
+    }
+  },
+  "current_blockers": [
+    {
+      "id": "BLOCK-TRIAD-SUCCESSOR",
+      "spine": "triad",
+      "node": "T-SUCCESSOR",
+      "first_blocked_actor": "G0",
+      "required_action": "Publish SUCCESSOR triad head bound to Owner archive manifest 026d6c6e… (NOT repo ab34a39b… alone) + fresh epoch/fence/revision. Preserve provisional without rewrite. A0 will refuse repo-only bind.",
+      "depends_on_done": ["T-W1 A0 audit CONFIRMED", "T-W2"],
+      "join_cardinality": 1,
+      "verifier_seat": "A0 (Owner-archive bind check)",
+      "partial_prework_allowed": false,
+      "next_after": "Wave3 pairs"
+    },
+    {
+      "id": "BLOCK-W5-REPAIR",
+      "spine": "fork_a",
+      "node": "FA-W5",
+      "first_blocked_actor": "C0",
+      "required_action": "Repair successor broker so ordinary restart → stable RUNNING; eliminate stale socket/lock false-positives; reissue W5 candidate with non-empty ready-last; then A0 re-check requiring bound listener + live PID across two separated observations.",
+      "depends_on_done": ["A0 prior NOT_GREEN verdicts"],
+      "join_cardinality": 2,
+      "verifier_seat": "A0",
+      "partial_prework_allowed": false,
+      "next_after": "A0 re-check → W5 GREEN → W6"
+    }
+  ],
+  "spines": {
+    "triad": {
+      "nodes": [
+        {
+          "id": "T-W0",
+          "title": "Wave 0 baseline / Owner archive bind",
+          "status": "DONE",
+          "owner": "all",
+          "join_cardinality": 1,
+          "evidence": "Owner archive 026d6c6e…"
+        },
+        {
+          "id": "T-W1",
+          "title": "Wave 1 Cursor inventory + C0 formal seal + A0 audit",
+          "status": "DONE",
+          "owner": "C0 seal / A0 audit",
+          "join_cardinality": 2,
+          "verifier_seat": "A0",
+          "evidence": ["C0_TRIAD_WAVE1_FORMAL_SEAL", "A0 digests 1fb02fda…", "13c8660b…"],
+          "provenance_note": "C0 older text still said 'awaiting A0'; superseded by A0 CONFIRMED"
+        },
+        {
+          "id": "T-W2",
+          "title": "Wave 2 co-bind proposal",
+          "status": "DONE_PUBLISHED",
+          "owner": "C0",
+          "join_cardinality": 1,
+          "next": "G0 successor"
+        },
+        {
+          "id": "T-SUCCESSOR",
+          "title": "G0 publishes SUCCESSOR triad head bound to Owner archive 026d6c6e… (not repo alone) + fresh epoch/fence",
+          "status": "READY_BLOCKED",
+          "owner": "G0",
+          "join_cardinality": 1,
+          "verifier_seat": "A0 (refuse repo-only)",
+          "first_blocked_actor": "G0",
+          "partial_prework_allowed": false,
+          "next_actor": "G0"
+        },
+        {
+          "id": "T-W3",
+          "title": "Wave 3 dual-end pair rows (A0-C0, A0-G0, C0-G0)",
+          "status": "PARKED",
+          "owner": "parties + nonparty verifiers",
+          "join_cardinality": 3,
+          "depends_on": ["T-SUCCESSOR"],
+          "verifier_seats": {
+            "A0-C0": "G0",
+            "A0-G0": "C0",
+            "C0-G0": "A0"
+          },
+          "partial_prework_allowed": false
+        },
+        {
+          "id": "T-SEMANTIC",
+          "title": "C0 PEACH semantic ACTIVE + proof bundle",
+          "status": "PARKED",
+          "depends_on": ["T-W3"],
+          "join_cardinality": 1
+        },
+        {
+          "id": "T-W4-9",
+          "title": "Waves 4-9 topology / ownership migration / hard-pen / adversarial / convergence",
+          "status": "PARKED",
+          "depends_on": ["T-SEMANTIC"]
+        }
+      ]
+    },
+    "fork_a": {
+      "nodes": [
+        {
+          "id": "FA-W0-4",
+          "title": "W0-W4 inventory / hardening / quorum",
+          "status": "DONE",
+          "owner": "C0 + prior checks"
+        },
+        {
+          "id": "FA-W5",
+          "title": "W5 recovery/restart candidate + liveness",
+          "status": "NOT_GREEN_REPAIR_REQUIRED",
+          "owner": "C0 implement / A0 check",
+          "join_cardinality": 2,
+          "verifier_seat": "A0",
+          "first_blocked_actor": "C0",
+          "required_action": "C0 repair broker to stable RUNNING after ordinary restart, remove stale socket/lock false-positives, reissue candidate with non-empty ready; then A0 re-check (bound listener + live PID ×2 observations)",
+          "evidence_candidate": "5c8e63e… / worktree /private/tmp/agng-fork-a-w5-…",
+          "partial_prework_allowed": false,
+          "note": "W5 green alone does NOT open production"
+        },
+        {
+          "id": "FA-W6",
+          "title": "W6 custody finalization",
+          "status": "PARKED",
+          "depends_on": ["FA-W5 GREEN"],
+          "join_cardinality": 3,
+          "note": "C0 + A0 + Owner"
+        },
+        {
+          "id": "FA-W7",
+          "title": "W7 lineage readback",
+          "status": "PARKED",
+          "depends_on": ["FA-W6"]
+        },
+        {
+          "id": "FA-W8",
+          "title": "W8 validator independence",
+          "status": "PARKED",
+          "depends_on": ["FA-W7"],
+          "note": "software-only does not waive independence"
+        }
+      ]
+    },
+    "production": {
+      "nodes": [
+        {
+          "id": "P-STEP6",
+          "title": "Step 6 production chain service",
+          "status": "PARKED",
+          "depends_on": ["E1-E7"]
+        },
+        {
+          "id": "P-STEP7",
+          "title": "Step 7 Supabase",
+          "status": "PARKED",
+          "depends_on": ["P-STEP6"]
+        },
+        {
+          "id": "P-STEP8",
+          "title": "Step 8 outbound local bridge",
+          "status": "PARKED",
+          "depends_on": ["P-STEP7"]
+        },
+        {
+          "id": "P-STEP9",
+          "title": "Step 9 Netlify preview",
+          "status": "PARKED",
+          "depends_on": ["P-STEP8"],
+          "note": "PREVIEW ≠ PRODUCT"
+        },
+        {
+          "id": "P-STEP10",
+          "title": "Step 10 production/canary",
+          "status": "PARKED",
+          "depends_on": ["P-STEP9"]
+        },
+        {
+          "id": "P-STEP11",
+          "title": "Step 11 stabilization + Owner acceptance",
+          "status": "PARKED",
+          "depends_on": ["P-STEP10"]
+        }
+      ]
+    },
+    "a1_lane": {
+      "gating_for_production": false,
+      "nodes": [
+        {
+          "id": "A1-T1",
+          "title": "Transport conformance + quarantine triage",
+          "status": "READY",
+          "owner": "A1",
+          "join_cardinality": 1,
+          "note": "executable now, no grant"
+        },
+        {
+          "id": "A1-T2",
+          "title": "Delegation currency watch",
+          "status": "READY",
+          "owner": "A1"
+        },
+        {
+          "id": "A1-03",
+          "title": "Build green (pnpm build)",
+          "status": "READY_AFTER_GRANT",
+          "owner": "A1",
+          "note": "permissions granted per user"
+        },
+        {
+          "id": "A1-04",
+          "title": "Palette close-out (--gold deletion)",
+          "status": "READY_AFTER_GRANT",
+          "owner": "A1"
+        },
+        {
+          "id": "A1-05",
+          "title": "45-Lane Dashboard completion",
+          "status": "READY_AFTER_GRANT",
+          "owner": "A1"
+        },
+        {
+          "id": "A1-06",
+          "title": "Suite green",
+          "status": "READY_AFTER_GRANT",
+          "owner": "A1"
+        },
+        {
+          "id": "A1-07",
+          "title": "REG-A1-02 mechanism characterization",
+          "status": "PARTIAL",
+          "owner": "A1"
+        },
+        {
+          "id": "A1-08",
+          "title": "Candidate isolation to a1-ui-builder",
+          "status": "READY_AFTER_GRANT",
+          "owner": "A1"
+        },
+        {
+          "id": "A1-09",
+          "title": "Durable offer to A0",
+          "status": "PARKED",
+          "depends_on": ["A1-03..08"]
+        },
+        {
+          "id": "A1-10",
+          "title": "Preview support",
+          "status": "PARKED",
+          "depends_on": ["E1-E7"],
+          "note": "A1 never deploys"
+        }
+      ]
+    }
+  },
+  "concurrency": {
+    "parallel_now": [
+      "G0 prepare/publish successor head (A0 Wave1 done)",
+      "C0 W5 liveness repair + reissue",
+      "A0 stands ready for W5 re-check and for C0-G0 seat",
+      "A1 Track B hygiene + Track A UI (permissions granted)",
+      "Hermetic tests / hash recomputes / local evidence (effects=0)",
+      "All PEACH transport drains"
+    ],
+    "anti_concurrency": [
+      "Wave3 pairs before T-SUCCESSOR published",
+      "C0 PEACH semantic ACTIVE before Wave3 pairs + real proof bundle",
+      "W6-W8 before W5 GREEN",
+      "Any Step 6-11 before E1-E7 complete",
+      "Elevating provisional head or treating W5-alone as production unlock"
+    ]
+  },
+  "anti_gates": [
+    "Cursor / CUR0 availability (hard-pen only; non-authority)",
+    "Provisional triad head treated as CURRENT",
+    "Repo package manifest ab34a39b… without Owner archive 026d6c6e… bind",
+    "Historical /private/tmp/agng-* worktrees as active gates",
+    "Empty .ready treated as delivered",
+    "Socket file exists ⇒ broker healthy",
+    "W5 green alone ⇒ open production",
+    "A1 UI as deployment gate"
+  ],
+  "join_points_summary": [
+    {
+      "node": "T-SUCCESSOR",
+      "cardinality": 1,
+      "prework": false,
+      "verifier": "A0 archive bind check"
+    },
+    {
+      "node": "T-W3 pairs",
+      "cardinality": 3,
+      "prework": false,
+      "verifiers": "fixed seats (G0 on A0-C0, C0 on A0-G0, A0 on C0-G0)"
+    },
+    {
+      "node": "FA-W5",
+      "cardinality": 2,
+      "prework": false,
+      "note": "C0 + A0 sequential"
+    },
+    {
+      "node": "FA-W6",
+      "cardinality": 3,
+      "prework": false,
+      "note": "C0 + A0 + Owner"
+    }
+  ]
+}

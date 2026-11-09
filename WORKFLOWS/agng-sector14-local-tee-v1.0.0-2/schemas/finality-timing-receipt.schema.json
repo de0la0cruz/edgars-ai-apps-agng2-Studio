@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.agng.local/sector14/1.0.0/finality-timing-receipt.schema.json",
+  "type": "object", "additionalProperties": false, "required": ["schema", "payload", "signer", "signature"],
+  "properties": {
+    "schema": {"const": "agng.sector14.finality-timing-receipt.v1"},
+    "payload": {
+      "type": "object", "additionalProperties": false,
+      "required": ["protocol", "state", "slot_id", "sequence", "aggregate_commitment_digest", "finalized_aggregate_digest", "slot_admission_clock_receipt_digest", "publication_authorization_status_receipt_digest", "publication_release_digest", "publication_observed_boot_session_id", "publication_observed_monotonic_ns", "publication_observed_at_utc", "publication_aen_event_head_sequence", "publication_aen_event_head_digest", "publication_admission_digest", "local_admission_boot_session_id", "local_admission_observed_monotonic_ns", "allowed_finality_latency_ns", "finality_receipt_digest", "finality_validation_admission_digest", "finality_observed_boot_session_id", "finality_observed_monotonic_ns", "finality_observed_at_utc", "deadline_monotonic_ns", "host_binding_digest", "runtime_binding_digest", "policy_digest", "result"],
+      "properties": {
+        "protocol": {"const": "AGNG-SECTOR14-FINALITY-TIMING/1.0"}, "state": {"const": "FINALITY_TIMING_DECIDED"},
+        "slot_id": {"$ref": "#/$defs/nonempty"}, "sequence": {"$ref": "#/$defs/positiveDecimal"}, "aggregate_commitment_digest": {"$ref": "#/$defs/digest"}, "finalized_aggregate_digest": {"$ref": "#/$defs/digest"},
+        "slot_admission_clock_receipt_digest": {"$ref": "#/$defs/digest"}, "publication_authorization_status_receipt_digest": {"$ref": "#/$defs/digest"}, "publication_release_digest": {"$ref": "#/$defs/digest"}, "publication_observed_boot_session_id": {"$ref": "#/$defs/nonempty"}, "publication_observed_monotonic_ns": {"$ref": "#/$defs/decimal"}, "publication_observed_at_utc": {"$ref": "#/$defs/utc"}, "publication_aen_event_head_sequence": {"$ref": "#/$defs/decimal"}, "publication_aen_event_head_digest": {"$ref": "#/$defs/digest"}, "publication_admission_digest": {"$ref": "#/$defs/digest"},
+        "local_admission_boot_session_id": {"$ref": "#/$defs/nonempty"}, "local_admission_observed_monotonic_ns": {"$ref": "#/$defs/decimal"}, "allowed_finality_latency_ns": {"const": "1800000000000"},
+        "finality_receipt_digest": {"$ref": "#/$defs/digest"}, "finality_validation_admission_digest": {"$ref": "#/$defs/digest"},
+        "finality_observed_boot_session_id": {"$ref": "#/$defs/nonempty"}, "finality_observed_monotonic_ns": {"$ref": "#/$defs/decimal"}, "finality_observed_at_utc": {"$ref": "#/$defs/utc"}, "deadline_monotonic_ns": {"$ref": "#/$defs/decimal"},
+        "host_binding_digest": {"$ref": "#/$defs/digest"}, "runtime_binding_digest": {"$ref": "#/$defs/digest"}, "policy_digest": {"$ref": "#/$defs/digest"}, "result": {"enum": ["ON_TIME", "LATE", "CLOCK_DOMAIN_CHANGED"]}
+      }
+    },
+    "signer": {"$ref": "#/$defs/signer"}, "signature": {"$ref": "#/$defs/signature"}
+  },
+  "$defs": {
+    "digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "decimal": {"type": "string", "pattern": "^(0|[1-9][0-9]*)$"}, "positiveDecimal": {"type": "string", "pattern": "^[1-9][0-9]*$"}, "nonempty": {"type": "string", "minLength": 1}, "utc": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d{3})?Z$"},
+    "signer": {"type": "object", "additionalProperties": false, "required": ["algorithm", "public_key_pem_base64", "public_key_fingerprint_sha256"], "properties": {"algorithm": {"const": "ED25519"}, "public_key_pem_base64": {"type": "string", "minLength": 1}, "public_key_fingerprint_sha256": {"$ref": "#/$defs/digest"}}},
+    "signature": {"type": "object", "additionalProperties": false, "required": ["state", "canonicalization", "signed_payload_digest", "value_base64"], "properties": {"state": {"const": "SIGNED"}, "canonicalization": {"const": "AGNG_SORTED_JSON_UTF8_LF_V1"}, "signed_payload_digest": {"$ref": "#/$defs/digest"}, "value_base64": {"type": "string", "minLength": 1}}}
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR9_OWNER_AUTHORIZATION_DRAFT",
+  "protocol": "AGNG-SECTOR9-PEER-FABRIC/1.0.0",
+  "status": "OWNER_INTENT_EXPRESSED_REQUIRES_AEN_LEDGER_RECORD",
+  "intent": "INSTALL_ACTIVATE_AND_MEASURE_SECTOR9_AS_A_BOUNDED_LOCAL_BUILD_METHOD",
+  "preferredInstallerForThisWorkPackage": "G0",
+  "awarenessAndIndependentVerificationRoots": ["C0", "A0", "G0"],
+  "authorizedAfterAenAdmission": [
+    "VERIFY_IMMUTABLE_PACKAGE",
+    "INSTALL_OR_REUSE_COMPATIBLE_LOCAL_REDIS",
+    "CREATE_LOCAL_RUNTIME_AND_LAUNCHAGENTS",
+    "START_LOOPBACK_A2A_PEERS_AND_REDIS",
+    "CREATE_BOUNDED_PER_ROOT_RUNTIME_LEASES",
+    "AUTOMATICALLY_DELIVER_ALREADY_ADMITTED_READ_ONLY_AND_LOCAL_LOW_TASKS_TO_EXISTING_LIVE_TERMINALS",
+    "RUN_SIX_EDGE_NONPRODUCTION_SMOKE",
+    "RUN_RECOVERY_AND_BENCHMARK",
+    "CUT_OVER_LOCAL_BUILD_TRANSPORT_IF_THRESHOLDS_AND_THREE_ROOT_RECEIPTS_CLOSE"
+  ],
+  "automaticRuntimeLimits": {
+    "existingLiveSessionsOnly": true,
+    "allowedRiskClasses": ["READ_ONLY", "LOCAL_LOW"],
+    "maximumOutstandingPerRoot": 1,
+    "maximumAutomaticDeliveriesPerRootPerHour": 30,
+    "maximumLeaseSeconds": 21600,
+    "maximumOneShotInvocationPermitsPerLease": 30,
+    "providerInvocationIsExecutingEffect": true,
+    "permitConsumedBeforeEveryTaskOrResultWakeup": true,
+    "newProviderSessions": false,
+    "agentasticAutoApprove": false
+  },
+  "notAuthorized": [
+    "AEN_CUSTODY_MINT_OR_TRANSFER",
+    "AEN_E1_THROUGH_E7_CHANGE",
+    "COSMOS_SIGN_OR_BROADCAST",
+    "SUPABASE_MUTATION",
+    "NETLIFY_PRODUCTION_DEPLOY",
+    "ACCOUNT_OR_BILLING_CHANGE",
+    "SECRET_EXPORT",
+    "SIP_REDUCTION_OR_DTRACE_SURVEILLANCE",
+    "ENDPOINTSECURITY_INSTALL",
+    "NEW_PROVIDER_SESSION_LAUNCH",
+    "A1_OR_CURSOR_ROOT_PROMOTION"
+  ],
+  "externalSurfaceEffectsAuthorized": false,
+  "cutoverRequiresFreshOwnerDecision": true
+}

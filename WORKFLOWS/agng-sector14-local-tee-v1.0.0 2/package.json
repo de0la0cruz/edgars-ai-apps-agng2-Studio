@@ -1,0 +1,19 @@
+{
+  "name": "agng-sector14-local-tee",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sector 14 hardware-bound host-assisted AEN attestation reference contract",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "bin": {
+    "sector14": "./src/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "verify": "node scripts/verify-package.mjs",
+    "verify:partial": "node scripts/verify-package.mjs --allow-incomplete",
+    "manifest": "node scripts/generate-manifest.mjs"
+  }
+}

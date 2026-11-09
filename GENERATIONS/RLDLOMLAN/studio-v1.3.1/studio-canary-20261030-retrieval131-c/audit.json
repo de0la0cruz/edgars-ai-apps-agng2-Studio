@@ -1,0 +1,67 @@
+{
+  "candidate": {
+    "bytes": 10265,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-c/candidate.final.json",
+    "sha256": "d111dd434f34082778648fb478f0ad55818cbc3803806342642db0df1aa71f1b"
+  },
+  "human_review": false,
+  "legacy_A0_claimed": false,
+  "maximum_total_revisions": 1,
+  "mechanical_validation": {
+    "bytes": 803,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-c/validation.json",
+    "sha256": "fdfdbfa809ad582917abdf090837e5065d1c0987739e6e7ea7dc1fc760fc05ec"
+  },
+  "raw": {
+    "bytes": 11067,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-c/audit.0.raw.json",
+    "sha256": "04e306667610fa9b154a89782ce119a263cea14354a6800e04ae07fef9bec5ea"
+  },
+  "review": {
+    "avoids_truth_promotion": true,
+    "decision": "PASS",
+    "grounded": true,
+    "issues": [],
+    "per_claim": [
+      {
+        "claim_id": "summary",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1 (the README .md path): D1Q006 says 'Generated semantic reconstruction. No mathematical topology ... claim', which supports 'generated semantic reconstruction' and 'disclaims any mathematical topology'. D2 (.pages): D2Q003 supports the statement that, within the frozen source boundary, topologicratics names change in the structure of possible relations. The claim shortens the list but does not reverse it. D2Q021 supports 'time rupture remains unresolved'. D3 (.svg): D3Q001 'A new editorial reading map' and D3Q004 'Tree(3) is an edition title, not a mathematical result' support the D3 sentence. D4 (.png): D4Q004, which is OCR-derived, reads 'source graph is cyclic; Tree(3) is the edition title'. The claim marks this as OCR-recognized text. Each source is reported separately, nothing is transferred from one source to another, and no relationship between documents is claimed.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.0",
+        "grounded": true,
+        "issues": [],
+        "rationale": "Both quotes come from D2. The first sentence closely paraphrases D2Q003 and keeps the subject (topologicratics), the predicate (names change in the structure of possible relations, stable states, future paths), the contrast (rather than movement inside a fixed topology) and the scope qualifier (within the frozen source boundary). The second sentence follows D2Q001 and keeps both 'source-backed inside the frozen run boundary' and the negation 'not universally true'. The claim reports the two statements separately ('separately says') and does not merge the two boundary terms.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.1",
+        "grounded": true,
+        "issues": [],
+        "rationale": "Both quotes come from D3 (.svg). D3Q010 says 'Three branches are an editorial regrouping of the source diagram's four panels', which is reported faithfully. D3Q004 says 'This diagram reports no engine, audit or publication status', which is reported faithfully with its negation kept. The claim concerns one source only and attributes nothing from another document to it.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "alternative",
+        "grounded": true,
+        "issues": [],
+        "rationale": "All three quotes come from D2. D2Q021 and D2Q030 establish the unresolved aporia over time rupture. D2Q006 says the meaning-map keeps aporias separate and that 'no disagreement is harmonized'. D2Q030 says 'No voice is subordinated'. The claim reports both statements accurately. It then offers a hedged reading ('could be read', 'On that reading') that the aporia is kept on purpose rather than left over. That is a plausible, bounded reading of D2's stated non-harmonizing stance, it is marked as inference, and it stays within D2.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "counterpressure",
+        "grounded": true,
+        "issues": [],
+        "rationale": "Both quotes come from D1. D1Q011, 'Historical source checks reported within A3 were not repeated by this task', is reported accurately. D1Q007 says Panel A retains the inherited SVG's relations and that Panel B's arrows are 'new interpretations'. That contrast supports describing Panel B's arrows as 'new interpretations, not inherited relations'. The conclusion that D1's diagram does not independently confirm its upstream claims is a bounded, clearly signalled inference ('So') from the checks not being repeated. The claim leaves out D1's note that Panel B's arrows are supported by A3 entries, but its narrower point does not contradict that note. It is anchored to a concrete qualification within one source.",
+        "source_attribution_correct": true
+      }
+    ],
+    "preserves_qualifications": true,
+    "rationale": "All five claims are supported by their own admissible quotations, and each named source title matches its source_relative_path. The summary gives a separate report for each of the four sources, citing evidence from that source. It does not claim any relationship between documents, and it keeps D4's OCR-derived status. claims.0 is about D2 only and claims.1 is about D3 only. Both report their quotes faithfully. claims.0 also keeps D2's own wording apart: 'frozen source boundary' in one statement and 'frozen run boundary' in the other. The alternative is a hedged reading drawn from D2 alone ('could be read', 'On that reading'). It rests on D2's own statements that no disagreement is harmonized and no voice is subordinated. The counterpressure is a hedged reading drawn from D1 alone. It rests on D1's statements that historical source checks were not repeated and that Panel B's arrows are new interpretations. The candidate limitations name the extraction gaps: OCR loss, SVG/PNG visual meaning that was not extracted, missing bodies of the D2 SPARK cards, and the unknown relationships between D1, D3 and D4. No hypothesis is presented as true."
+  },
+  "reviewer": "SEPARATE_PROCESS_CONTEXT_ANTHROPIC_CLOUD_REVIEW",
+  "revision_after_audit": false
+}

@@ -1,0 +1,19 @@
+packages:
+  - apps/*
+  - apps/cloud-web/netlify/sites/*
+  - packages/*
+allowBuilds:
+  "@parcel/watcher": false
+  esbuild: true
+  msgpackr-extract: false
+  netlify-cli: false
+  sharp: true
+  unix-dgram: false
+  unrs-resolver: true
+enableGlobalVirtualStore: false
+minimumReleaseAgeExclude:
+  - tsx@4.23.1
+patchedDependencies:
+  "@netlify/build@35.15.0": patches/@netlify+build@35.15.0.patch
+  "@netlify/zip-it-and-ship-it@14.7.1": patches/@netlify__zip-it-and-ship-it@14.7.1.patch
+  netlify-cli@26.2.0: patches/netlify-cli@26.2.0.patch

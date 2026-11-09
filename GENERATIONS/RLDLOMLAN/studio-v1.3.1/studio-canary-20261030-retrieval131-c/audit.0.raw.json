@@ -1,0 +1,156 @@
+{
+  "cleanup_verified": true,
+  "duration_api_ms": 26442,
+  "elapsed_seconds": 26.598,
+  "error_codes": [],
+  "finish_reason": "stop",
+  "format_repair_performed": false,
+  "formatter_schema_errors": 0,
+  "invocation": {
+    "bytes": 6229,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-c/audit.0.claude-transport.invocation.json",
+    "sha256": "cec9cfa4d30bba75d523ae2753cfed42d6c180dac650adcee024a97f37a0dd60"
+  },
+  "leader_reaped": true,
+  "model_id": "claude-opus-5-5",
+  "model_messages": 1,
+  "provider": "anthropic_claude_cli",
+  "reported_cli_turns": 2,
+  "review_profile": {
+    "api_provider": "firstParty",
+    "auth_method": "claude.ai",
+    "budget_usd_list": 2,
+    "builtin_plugins": [
+      "cc-plugin-agents-md",
+      "cc-plugin-plugin-authoring"
+    ],
+    "cli": {
+      "bytes": 275988512,
+      "path": "/Users/edgardelacruz/Library/Application Support/agng2 Studio/runtime/npm/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe",
+      "sha256": "6b5ec691195e551b02c41df9f7d723f4ea61eaa03c2df90acefe3736f1aeb620",
+      "version": "2.1.312"
+    },
+    "disable_slash_commands": true,
+    "effort": "high",
+    "environment_controls": {
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "8192",
+      "CLAUDE_CODE_MAX_RETRIES": "0",
+      "DISABLE_AUTOUPDATER": "1"
+    },
+    "environment_keys": [
+      "PATH",
+      "HOME",
+      "USER",
+      "LOGNAME",
+      "SHELL",
+      "TMPDIR",
+      "LANG"
+    ],
+    "input_limit_bytes": 131072,
+    "managed_policy_guard": {
+      "contents_read": false,
+      "paths": [
+        "/Library/Application Support/ClaudeCode/managed-settings.json",
+        "/Library/Application Support/ClaudeCode/managed-settings.d",
+        "/Library/Application Support/ClaudeCode/managed-mcp.json",
+        "/Library/Managed Preferences/edgardelacruz/com.anthropic.claudecode.plist",
+        "/Library/Managed Preferences/com.anthropic.claudecode.plist",
+        "/Users/edgardelacruz/.claude/remote-settings.json"
+      ],
+      "policy_overrides": false,
+      "present": false,
+      "rule": "all-known-pinned-macos-policy-paths-absent-v1"
+    },
+    "max_format_repairs": 1,
+    "max_model_messages": 2,
+    "max_output_tokens": 8192,
+    "max_total_output_tokens": 16384,
+    "max_turns": 2,
+    "mcp_servers": [],
+    "model_id": "claude-opus-5-5",
+    "no_chrome": true,
+    "no_session_persistence": true,
+    "output_format": "stream-json",
+    "output_limit_bytes": 1048576,
+    "permission_mode": "dontAsk",
+    "permission_prompts": "none",
+    "provider": "anthropic_claude_cli",
+    "remote_identity_scope": "Hosted service model identifier, not a pinned weight snapshot.",
+    "reported_cli_turns": [
+      2,
+      3
+    ],
+    "retries": 0,
+    "review_schema_sha256": "13f981f22801b004447e646d328b3445c276096630455ac44b93e5788b19c8ed",
+    "safe_mode": true,
+    "schema": "cerg-studio-claude-review-profile-v2",
+    "setting_sources": [],
+    "subscription_type": "max",
+    "system_prompt_sha256": "34b57459ba1a3224902f118ced5ab07c204280acc054688184081555776dcc89",
+    "timeout_seconds": 540,
+    "tools": [
+      "StructuredOutput"
+    ],
+    "verbose": true
+  },
+  "same_process_group": true,
+  "stderr_eof": true,
+  "stdout_eof": true,
+  "text": "{\n  \"avoids_truth_promotion\": true,\n  \"decision\": \"PASS\",\n  \"grounded\": true,\n  \"issues\": [],\n  \"per_claim\": [\n    {\n      \"claim_id\": \"summary\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"rationale\": \"D1 (the README .md path): D1Q006 says 'Generated semantic reconstruction. No mathematical topology ... claim', which supports 'generated semantic reconstruction' and 'disclaims any mathematical topology'. D2 (.pages): D2Q003 supports the statement that, within the frozen source boundary, topologicratics names change in the structure of possible relations. The claim shortens the list but does not reverse it. D2Q021 supports 'time rupture remains unresolved'. D3 (.svg): D3Q001 'A new editorial reading map' and D3Q004 'Tree(3) is an edition title, not a mathematical result' support the D3 sentence. D4 (.png): D4Q004, which is OCR-derived, reads 'source graph is cyclic; Tree(3) is the edition title'. The claim marks this as OCR-recognized text. Each source is reported separately, nothing is transferred from one source to another, and no relationship between documents is claimed.\",\n      \"source_attribution_correct\": true\n    },\n    {\n      \"claim_id\": \"claims.0\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"rationale\": \"Both quotes come from D2. The first sentence closely paraphrases D2Q003 and keeps the subject (topologicratics), the predicate (names change in the structure of possible relations, stable states, future paths), the contrast (rather than movement inside a fixed topology) and the scope qualifier (within the frozen source boundary). The second sentence follows D2Q001 and keeps both 'source-backed inside the frozen run boundary' and the negation 'not universally true'. The claim reports the two statements separately ('separately says') and does not merge the two boundary terms.\",\n      \"source_attribution_correct\": true\n    },\n    {\n      \"claim_id\": \"claims.1\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"rationale\": \"Both quotes come from D3 (.svg). D3Q010 says 'Three branches are an editorial regrouping of the source diagram's four panels', which is reported faithfully. D3Q004 says 'This diagram reports no engine, audit or publication status', which is reported faithfully with its negation kept. The claim concerns one source only and attributes nothing from another document to it.\",\n      \"source_attribution_correct\": true\n    },\n    {\n      \"claim_id\": \"alternative\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"rationale\": \"All three quotes come from D2. D2Q021 and D2Q030 establish the unresolved aporia over time rupture. D2Q006 says the meaning-map keeps aporias separate and that 'no disagreement is harmonized'. D2Q030 says 'No voice is subordinated'. The claim reports both statements accurately. It then offers a hedged reading ('could be read', 'On that reading') that the aporia is kept on purpose rather than left over. That is a plausible, bounded reading of D2's stated non-harmonizing stance, it is marked as inference, and it stays within D2.\",\n      \"source_attribution_correct\": true\n    },\n    {\n      \"claim_id\": \"counterpressure\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"rationale\": \"Both quotes come from D1. D1Q011, 'Historical source checks reported within A3 were not repeated by this task', is reported accurately. D1Q007 says Panel A retains the inherited SVG's relations and that Panel B's arrows are 'new interpretations'. That contrast supports describing Panel B's arrows as 'new interpretations, not inherited relations'. The conclusion that D1's diagram does not independently confirm its upstream claims is a bounded, clearly signalled inference ('So') from the checks not being repeated. The claim leaves out D1's note that Panel B's arrows are supported by A3 entries, but its narrower point does not contradict that note. It is anchored to a concrete qualification within one source.\",\n      \"source_attribution_correct\": true\n    }\n  ],\n  \"preserves_qualifications\": true,\n  \"rationale\": \"All five claims are supported by their own admissible quotations, and each named source title matches its source_relative_path. The summary gives a separate report for each of the four sources, citing evidence from that source. It does not claim any relationship between documents, and it keeps D4's OCR-derived status. claims.0 is about D2 only and claims.1 is about D3 only. Both report their quotes faithfully. claims.0 also keeps D2's own wording apart: 'frozen source boundary' in one statement and 'frozen run boundary' in the other. The alternative is a hedged reading drawn from D2 alone ('could be read', 'On that reading'). It rests on D2's own statements that no disagreement is harmonized and no voice is subordinated. The counterpressure is a hedged reading drawn from D1 alone. It rests on D1's statements that historical source checks were not repeated and that Panel B's arrows are new interpretations. The candidate limitations name the extraction gaps: OCR loss, SVG/PNG visual meaning that was not extracted, missing bodies of the D2 SPARK cards, and the unknown relationships between D1, D3 and D4. No hypothesis is presented as true.\"\n}\n",
+  "token_usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 25713,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 25713,
+    "cache_read_input_tokens": 1174,
+    "fallback_credit": null,
+    "inference_geo": "global",
+    "input_tokens": 2,
+    "iterations": [],
+    "output_tokens": 3024,
+    "output_tokens_details": {
+      "thinking_tokens": 1165
+    },
+    "server_tool_use": {
+      "web_fetch_requests": 0,
+      "web_search_requests": 0
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  },
+  "total_cost_usd_list": 0.2664268,
+  "transport_artifacts": [
+    {
+      "bytes": 67866,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-c/audit.0.claude-transport.request.json",
+      "sha256": "f13cf1541dbd410434504e7b6e2c2c148391ea5872abc342ba5c72e84450cabd"
+    },
+    {
+      "bytes": 6229,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-c/audit.0.claude-transport.invocation.json",
+      "sha256": "cec9cfa4d30bba75d523ae2753cfed42d6c180dac650adcee024a97f37a0dd60"
+    },
+    {
+      "bytes": 409,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-c/audit.0.claude-transport.transport.json",
+      "sha256": "e65cfa03ffb03f902f09972bfb16fa86c21cb8d2f5c91bf3221ce28588076319"
+    },
+    {
+      "bytes": 27737,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-c/audit.0.claude-transport.stdout.jsonl",
+      "sha256": "f47303d91626a16b0821f55c9ce3103ca1b53f3debf301f7f258d0b74700235e"
+    },
+    {
+      "bytes": 0,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-c/audit.0.claude-transport.stderr.raw",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 72,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-c/audit.0.claude-transport.started.json",
+      "sha256": "4ad2c55220f926f2048ce039dcb077c06252679579438311e359b5890ab0cd5b"
+    }
+  ]
+}

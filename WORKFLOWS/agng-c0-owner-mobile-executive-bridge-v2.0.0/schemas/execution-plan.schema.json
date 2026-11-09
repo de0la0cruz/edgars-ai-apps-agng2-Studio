@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aen.local/schemas/owner-mobile-execution-plan-v2.0.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "planId", "effectClass", "surface", "operation", "environment", "executorRoot", "adapterId", "subjectSha256", "targetScopeSha256", "gateBundleSha256", "aenRequestId", "taskId", "idempotencyKey", "resourceRevision", "custodyResource", "command", "readback", "expectedPoststate", "expectedPoststateSha256", "rollbackEvidenceSha256"],
+  "properties": {
+    "schemaVersion": { "const": "2.0" }, "documentClass": { "const": "OWNER_MOBILE_EXECUTION_PLAN" },
+    "planId": { "type": "string", "pattern": "^plan_[0-9a-f]{32}$" }, "effectClass": { "type": "string" }, "surface": { "type": "string" }, "operation": { "type": "string" }, "environment": { "type": "string" },
+    "executorRoot": { "const": "G0" }, "adapterId": { "type": "string", "pattern": "^[A-Z][A-Z0-9_]{2,63}$" },
+    "subjectSha256": { "$ref": "#/$defs/sha256" }, "targetScopeSha256": { "$ref": "#/$defs/sha256" }, "gateBundleSha256": { "$ref": "#/$defs/sha256" },
+    "aenRequestId": { "type": "string", "pattern": "^req_[0-9a-f]{32}$" }, "taskId": { "type": "string", "minLength": 4 }, "idempotencyKey": { "type": "string", "pattern": "^idem_[0-9a-f]{32}$" }, "resourceRevision": { "type": "string" }, "custodyResource": { "type": "string", "minLength": 3 },
+    "command": { "$ref": "#/$defs/command" }, "readback": { "$ref": "#/$defs/command" },
+    "expectedPoststate": { "type": "string", "minLength": 1, "maxLength": 512 }, "expectedPoststateSha256": { "$ref": "#/$defs/sha256" }, "rollbackEvidenceSha256": { "$ref": "#/$defs/sha256" }
+  },
+  "$defs": {
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "command": { "type": "object", "additionalProperties": false, "required": ["executablePath", "executableSha256", "argv", "cwd", "environmentKeys", "timeoutSeconds", "outputContract"], "properties": { "executablePath": { "type": "string", "pattern": "^/" }, "executableSha256": { "$ref": "#/$defs/sha256" }, "argv": { "type": "array", "maxItems": 64, "items": { "type": "string", "maxLength": 1024 } }, "cwd": { "type": "string", "pattern": "^/" }, "environmentKeys": { "type": "array", "uniqueItems": true, "items": { "type": "string", "pattern": "^[A-Z][A-Z0-9_]{1,63}$" } }, "timeoutSeconds": { "type": "integer", "minimum": 1, "maximum": 1800 }, "outputContract": { "enum": ["EFFECT_COMMAND_V1", "EFFECT_READBACK_V1"] } } }
+  }
+}

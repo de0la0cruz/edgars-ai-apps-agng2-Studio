@@ -1,0 +1,10 @@
+#!/bin/sh
+set -eu
+repo=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd -P)
+recovery="$repo/WORKFLOWS/agng-sector26-cerg-transport-recovery-v1.0.0"
+backend="$repo/WORKFLOWS/agng-sector26-cerg-studio-runtime-v1.3.2"
+prior="$repo/WORKFLOWS/agng-sector26-cerg-review-recovery-v1.0.0"
+export PYTHONPATH="$recovery/src:$backend/src:$prior/src:$repo/WORKFLOWS/agng-source-support-v1.0.0/src"
+export PYTHONDONTWRITEBYTECODE=1
+export LANGGRAPH_STRICT_MSGPACK=true
+exec "$repo/runtime/sector13-g-rag-op-constitutional-v2.6.1/env/bin/python" -B -m cerg_transport_recovery.cli "$@"

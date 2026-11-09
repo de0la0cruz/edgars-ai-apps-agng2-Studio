@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "2.0",
+  "documentClass": "SECTOR13_RESOLVED_COMPONENT_LOCK",
+  "protocol": "AGNG-SECTOR13-G-RAG-OP-CONSTITUTIONAL/2.0.0",
+  "status": "UNRESOLVED_TEMPLATE_NOT_ACTIVE",
+  "resolvedAtUtc": "",
+  "hostArchitecture": "arm64",
+  "python": {
+    "version": "",
+    "lockFile": "",
+    "lockSha256": "",
+    "wheels": []
+  },
+  "java": {
+    "version": "17",
+    "vendor": "",
+    "runtimeSha256": ""
+  },
+  "neo4j": {
+    "version": "5.26.x",
+    "edition": "community",
+    "imageReference": "",
+    "imageRepoDigest": "",
+    "loopbackHttp": "127.0.0.1:7474",
+    "loopbackBolt": "127.0.0.1:7687"
+  },
+  "spark": {
+    "version": "3.5.7",
+    "scala": "2.12",
+    "deltaLakeVersion": "3.3.x",
+    "neo4jConnector": "org.neo4j:neo4j-connector-apache-spark_2.12:5.4.3_for_spark_3",
+    "jarSha256": []
+  },
+  "schema": {
+    "linkmlVersion": "",
+    "pydanticVersion": "",
+    "linkmlSchemaSha256": "",
+    "generatedPydanticSha256": ""
+  },
+  "inference": {
+    "ollamaVersion": "",
+    "embeddingModel": "",
+    "embeddingModelSha256": "",
+    "embeddingDimension": 0,
+    "generationModel": "",
+    "generationModelSha256": "",
+    "mlxVersion": ""
+  },
+  "vector": {
+    "engine": "LanceDB",
+    "version": "",
+    "distance": "cosine"
+  },
+  "orchestration": {
+    "langGraphVersion": "",
+    "checkpointerVersion": "",
+    "llamaIndexVersion": ""
+  },
+  "lockSha256": ""
+}

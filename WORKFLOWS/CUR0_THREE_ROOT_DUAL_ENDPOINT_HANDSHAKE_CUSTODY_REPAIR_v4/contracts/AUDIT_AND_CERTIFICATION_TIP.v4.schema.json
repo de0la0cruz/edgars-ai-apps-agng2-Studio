@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:audit-certification-tip:v4",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "runId", "auditId", "tipArtifactPath", "tipArtifactSha256", "supersedesPriorAuditId", "intermediateArtifactsNoncurrent", "updatedAtUtc"],
+  "properties": {
+    "schemaVersion": {"const": "4.0.0"},
+    "documentClass": {"const": "AUDIT_AND_CERTIFICATION_TIP"},
+    "runId": {"type": "string", "minLength": 1},
+    "auditId": {"type": "string", "minLength": 1},
+    "tipArtifactPath": {"type": "string", "pattern": "^(?!/)(?!.*(^|/)[.][.](/|$)).+$"},
+    "tipArtifactSha256": {"$ref": "#/$defs/sha"},
+    "supersedesPriorAuditId": {"type": ["string", "null"]},
+    "intermediateArtifactsNoncurrent": {"const": true},
+    "updatedAtUtc": {"type": "string", "format": "date-time"}
+  },
+  "$defs": {"sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

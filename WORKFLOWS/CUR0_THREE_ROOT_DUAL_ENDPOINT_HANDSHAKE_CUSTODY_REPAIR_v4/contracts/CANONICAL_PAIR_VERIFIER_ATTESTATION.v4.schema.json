@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:canonical-pair-verifier-attestation:v4",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "attestationId", "auditId", "supersedesPriorAttestationId", "requestFileSha256", "canonicalRootPair", "parties", "verifierRoot", "verifierIsNonparty", "cur0EndpointReadbackFileSha256", "counterpartyEndpointReadbackFileSha256", "cur0PairStateSha256", "counterpartyPairStateSha256", "endpointEquality", "currentAtAuditTime", "sameSchema", "verdict", "failureReasons", "certificationEffectCount", "rawSecretCount", "attestedAtUtc", "expiresAtUtc"],
+  "properties": {
+    "schemaVersion": {"const": "4.0.0"},
+    "documentClass": {"const": "CANONICAL_PAIR_VERIFIER_ATTESTATION"},
+    "attestationId": {"type": "string", "minLength": 1},
+    "auditId": {"type": "string", "minLength": 1},
+    "supersedesPriorAttestationId": {"type": ["string", "null"]},
+    "requestFileSha256": {"$ref": "#/$defs/sha"},
+    "canonicalRootPair": {"enum": ["CUR0_A0", "CUR0_C0", "CUR0_G0"]},
+    "parties": {"type": "array", "minItems": 2, "maxItems": 2, "uniqueItems": true, "items": {"enum": ["CUR0", "A0", "C0", "G0"]}},
+    "verifierRoot": {"enum": ["A0", "C0"]},
+    "verifierIsNonparty": {"const": true},
+    "cur0EndpointReadbackFileSha256": {"$ref": "#/$defs/sha"},
+    "counterpartyEndpointReadbackFileSha256": {"$ref": "#/$defs/sha"},
+    "cur0PairStateSha256": {"$ref": "#/$defs/sha"},
+    "counterpartyPairStateSha256": {"$ref": "#/$defs/sha"},
+    "endpointEquality": {"type": "boolean"},
+    "currentAtAuditTime": {"type": "boolean"},
+    "sameSchema": {"type": "boolean"},
+    "verdict": {"enum": ["VERIFIED_CURRENT_MATCH", "CANNOT_ATTEST_VERIFIED_CURRENT_MATCH", "FAILED_DIVERGENT_ENDPOINT_STATE", "FAILED_HANDSHAKE_WITHOUT_CUSTODY", "FAILED_COUNTER_EPOCH_OR_FENCE_MISMATCH", "QUARANTINED_UNKNOWN"]},
+    "failureReasons": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+    "certificationEffectCount": {"const": 0},
+    "rawSecretCount": {"const": 0},
+    "attestedAtUtc": {"type": "string", "format": "date-time"},
+    "expiresAtUtc": {"type": "string", "format": "date-time"}
+  },
+  "allOf": [
+    {"if": {"properties": {"canonicalRootPair": {"const": "CUR0_A0"}}}, "then": {"properties": {"verifierRoot": {"const": "C0"}}}},
+    {"if": {"properties": {"canonicalRootPair": {"enum": ["CUR0_C0", "CUR0_G0"]}}}, "then": {"properties": {"verifierRoot": {"const": "A0"}}}},
+    {"if": {"properties": {"verdict": {"const": "VERIFIED_CURRENT_MATCH"}}}, "then": {"properties": {"endpointEquality": {"const": true}, "currentAtAuditTime": {"const": true}, "sameSchema": {"const": true}, "failureReasons": {"type": "array", "maxItems": 0}}}}
+  ],
+  "$defs": {"sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

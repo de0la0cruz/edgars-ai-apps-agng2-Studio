@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:fork-a:software-custody-drift-event:v3",
+  "title": "Create-once fail-closed software custody drift event",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "status", "eventId", "chainId", "affectedSignerScopeSha256", "category", "expectedSha256", "observedSha256", "lastGreenReceiptSha256", "firstObservedAtUtc", "freezeResult", "newSigningAllowed", "unknownOutcomeQuarantined", "successorReceiptRequired", "secretExportCount", "hardwareDependencyCount"],
+  "properties": {
+    "schemaVersion": {"const": "3.0.0"}, "documentClass": {"const": "FORK_A_SOFTWARE_CUSTODY_DRIFT_EVENT"}, "status": {"const": "DRIFT_OBSERVED_SIGNING_FROZEN"}, "eventId": {"type": "string", "minLength": 8}, "chainId": {"const": "agng-aen-value-1"},
+    "affectedSignerScopeSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "category": {"enum": ["ADDRESS", "KEYRING", "PERMISSIONS", "SERVICE_IDENTITY", "POLICY", "BINARY", "PUBLIC_SURFACE", "SEQUENCE_OR_IDEMPOTENCY", "CHALLENGE", "RECOVERY", "AUDIT", "UNKNOWN_TRANSACTION_OUTCOME"]}, "expectedSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "observedSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "lastGreenReceiptSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "firstObservedAtUtc": {"type": "string", "format": "date-time"}, "freezeResult": {"const": "COMMITTED"}, "newSigningAllowed": {"const": false}, "unknownOutcomeQuarantined": {"const": true}, "successorReceiptRequired": {"const": true}, "secretExportCount": {"const": 0}, "hardwareDependencyCount": {"const": 0}
+  }
+}

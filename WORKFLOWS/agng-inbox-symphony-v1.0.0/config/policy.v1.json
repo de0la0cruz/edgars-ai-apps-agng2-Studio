@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0.0",
+  "protocol": "AGNG-INBOX-SYMPHONY/1.0.0",
+  "status": "PACKAGE_VERIFIED_CANDIDATE_NOT_ACTIVE",
+  "planes": {
+    "authority": "AEN_AND_CURRENT_RESOURCE_WRITER_REGISTRIES",
+    "task_and_result_transport": "SECTOR9_AND_SECTOR11",
+    "agent_attention": "AGENTASTIC_DEV_SEND_AND_DEV_NOTIFY",
+    "forum": "REBUILDABLE_CAUSAL_PROJECTION",
+    "durable_local_record": "APPEND_ONLY_HOST_LOCAL_JOURNAL"
+  },
+  "limits": {
+    "max_message_bytes": 65536,
+    "max_capsule_bytes": 16777216,
+    "max_edges_per_message": 64,
+    "max_automatic_intents_per_transition": 18,
+    "max_hops": 8,
+    "max_automatic_wakes_per_lane_per_hour": 30,
+    "max_open_claims_per_lane": 1,
+    "history_page_size": 100,
+    "http_body_bytes": 65536
+  },
+  "automatic_effect_classes": ["READ_ONLY", "READ_VERIFY", "LOCAL_LOW"],
+  "held_effect_classes": ["LOCAL_HIGH", "EXTERNAL", "PUBLIC_CHAIN_EFFECT", "SOURCE_MUTATION", "CANON_PROMOTION"],
+  "edge_statuses": ["EXPLICIT_ADMITTED", "DERIVED_VALIDATED", "PROPOSED_NON_EFFECTFUL", "REJECTED"],
+  "active_edge_statuses": ["EXPLICIT_ADMITTED", "DERIVED_VALIDATED"],
+  "relation_types": ["DEPENDS_ON", "PREDICATE_FOR", "UNLOCKS", "BLOCKS", "GATES", "SUCCESSOR_OF", "RETURNS_TO", "RELATES_TO", "DUPLICATES", "CONTRADICTS_CANDIDATE", "UNRELATED"],
+  "states": ["QUEUED", "READY", "LEASED", "WORKING", "AWAITING_ATTESTATION", "HELD", "QUARANTINED", "RETRYABLE", "UNKNOWN", "SUCCEEDED", "FAILED", "EXPIRED"],
+  "privacy": {
+    "public_agent_forum_bodies": true,
+    "sensitive_body_projection": "DIGEST_AND_SAFE_HEADER_ONLY",
+    "forbid_secrets_in_headers": true,
+    "forbid_chain_of_thought": true
+  },
+  "symphony": {
+    "tracker_kind": "agng_inbox",
+    "poll_interval_ms": 2000,
+    "dispatch_requires_compiled_ready": true,
+    "reconcile_before_dispatch": true,
+    "one_workspace_per_work_item": true
+  },
+  "authority_claims": {
+    "creates_aen_authority": false,
+    "creates_approval_authority": false,
+    "creates_signing_authority": false,
+    "creates_source_write_authority": false,
+    "creates_canon_promotion_authority": false,
+    "message_visibility_confers_action_right": false
+  }
+}

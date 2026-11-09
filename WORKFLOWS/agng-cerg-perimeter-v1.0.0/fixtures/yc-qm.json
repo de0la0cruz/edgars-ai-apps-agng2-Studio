@@ -1,0 +1,8 @@
+{
+  "synthetic": true,
+  "integration": "YC_QM",
+  "principal": "fixture:operator",
+  "session_id": "fixture-session",
+  "intent": "Propose a bounded fixture run; do not execute it.",
+  "requested_effect": "RUN_PROPOSAL"
+}

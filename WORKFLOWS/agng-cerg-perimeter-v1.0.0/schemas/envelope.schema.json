@@ -1,0 +1,381 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:cerg:perimeter:draft:envelope:v1",
+  "title": "DRAFT envelope — shape only, not authorization",
+  "$comment": "Unadmitted draft. Operation-specific semantic validators and full request/response schemas remain P2 work.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "integration",
+    "operation",
+    "request_id",
+    "message_id",
+    "issued_at",
+    "issued_by",
+    "authority_class",
+    "source_refs",
+    "owner_decision_ref",
+    "data_class",
+    "policy",
+    "payload",
+    "payload_sha256",
+    "expires_at",
+    "next_exact",
+    "status"
+  ],
+  "properties": {
+    "schema": {
+      "const": "cerg.perimeter-envelope.v1"
+    },
+    "integration": {
+      "enum": [
+        "APIFY",
+        "OBSIDIAN",
+        "YC_QM",
+        "QM_TASKS",
+        "VOYAGE"
+      ]
+    },
+    "operation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "request_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"
+    },
+    "message_id": {
+      "oneOf": [
+        {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "issued_at": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "Z$"
+    },
+    "issued_by": {
+      "type": "string",
+      "minLength": 1
+    },
+    "authority_class": {
+      "enum": [
+        "PROPOSAL",
+        "OBSERVATION",
+        "CANDIDATE",
+        "PROJECTION",
+        "SHADOW"
+      ]
+    },
+    "source_refs": {
+      "type": "array",
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "verification",
+              "locator",
+              "sha256",
+              "bytes"
+            ],
+            "properties": {
+              "verification": {
+                "const": "BYTE_VERIFIED"
+              },
+              "locator": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "bytes": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              }
+            }
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "verification",
+              "locator",
+              "sha256",
+              "bytes"
+            ],
+            "properties": {
+              "verification": {
+                "const": "URI_ONLY_UNRETRIEVED"
+              },
+              "locator": {
+                "type": "string",
+                "format": "uri"
+              },
+              "sha256": {
+                "type": "null"
+              },
+              "bytes": {
+                "type": "null"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "owner_decision_ref": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "path",
+            "sha256",
+            "bytes"
+          ],
+          "properties": {
+            "path": {
+              "type": "string",
+              "pattern": "^/"
+            },
+            "sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "bytes": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            }
+          }
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "data_class": {
+      "enum": [
+        "PUBLIC_APPROVED",
+        "PUBLIC_UNREVIEWED",
+        "PRIVATE_CORPUS",
+        "PERSONAL_SENSITIVE",
+        "SECRET",
+        "AUTHORITY_MATERIAL"
+      ]
+    },
+    "policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "owner_admission_required",
+        "external_effect",
+        "source_mutation_allowed",
+        "registry_mutation_allowed",
+        "green_live_claim_allowed",
+        "g0_write_allowed"
+      ],
+      "properties": {
+        "owner_admission_required": {
+          "const": true
+        },
+        "external_effect": {
+          "type": "boolean"
+        },
+        "source_mutation_allowed": {
+          "const": false
+        },
+        "registry_mutation_allowed": {
+          "const": false
+        },
+        "green_live_claim_allowed": {
+          "const": false
+        },
+        "g0_write_allowed": {
+          "const": false
+        }
+      }
+    },
+    "payload": {
+      "type": "object"
+    },
+    "payload_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "expires_at": {
+      "oneOf": [
+        {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "Z$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "next_exact": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "enum": [
+        "UNCONFIGURED",
+        "REFERENCE_PINNED",
+        "POLICY_REVIEWED",
+        "DRY_RUN_VERIFIED",
+        "SHADOW_ENABLED",
+        "CANDIDATE_PRODUCED",
+        "OWNER_ADMISSION_WAIT",
+        "ADMITTED_TO_ONE_CERG_RUN",
+        "RESULT_WAIT",
+        "TERMINAL_RECEIPT_RETURNED",
+        "HOLD",
+        "RECONCILING_UNKNOWN_EFFECT"
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "integration": {
+            "const": "APIFY"
+          }
+        },
+        "required": [
+          "integration"
+        ]
+      },
+      "then": {
+        "properties": {
+          "operation": {
+            "enum": [
+              "DISCOVER_ACTOR",
+              "PLAN_ACQUISITION",
+              "RUN_ACQUISITION",
+              "FETCH_DATASET",
+              "FREEZE_CANDIDATE",
+              "SUBMIT_FOR_ADMISSION"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "integration": {
+            "const": "OBSIDIAN"
+          }
+        },
+        "required": [
+          "integration"
+        ]
+      },
+      "then": {
+        "properties": {
+          "operation": {
+            "enum": [
+              "BUILD_PROJECTION",
+              "VERIFY_PROJECTION",
+              "EXPORT_OWNER_DRAFT",
+              "DIFF_PROJECTION",
+              "OPEN_NOTE"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "integration": {
+            "const": "YC_QM"
+          }
+        },
+        "required": [
+          "integration"
+        ]
+      },
+      "then": {
+        "properties": {
+          "operation": {
+            "enum": [
+              "cerg_status",
+              "cerg_propose_run",
+              "cerg_get_receipt",
+              "cerg_get_result",
+              "cerg_propose_export"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "integration": {
+            "const": "QM_TASKS"
+          }
+        },
+        "required": [
+          "integration"
+        ]
+      },
+      "then": {
+        "properties": {
+          "operation": {
+            "enum": [
+              "LINK_COMMIT",
+              "LINK_PULL_REQUEST",
+              "LINK_TASK",
+              "LINK_CERG_RECEIPT",
+              "READ_DELIVERY_VIEW"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "integration": {
+            "const": "VOYAGE"
+          }
+        },
+        "required": [
+          "integration"
+        ]
+      },
+      "then": {
+        "properties": {
+          "operation": {
+            "enum": [
+              "PLAN_EGRESS_REVIEW",
+              "FREEZE_EVALUATION_SET",
+              "EMBED_SHADOW_DOCUMENTS",
+              "EMBED_SHADOW_QUERIES",
+              "BUILD_ISOLATED_INDEX",
+              "COMPARE_BASELINE",
+              "ISSUE_EVALUATION_REPORT"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
+

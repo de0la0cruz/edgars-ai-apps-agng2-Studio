@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector13b/resource-admission-receipt.v1.json",
+  "title": "ResourceAdmissionReceipt",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "admission_id", "host_profile_digest", "workload_profile_digest", "phase", "observed_at", "measurements", "exclusive_locks", "logical_ready", "resource_ready", "decision", "reason", "expires_at", "record_digest"],
+  "properties": {
+    "schema": {"const": "agng.sector13b.resource-admission-receipt.v1"},
+    "admission_id": {"type": "string", "minLength": 1},
+    "host_profile_digest": {"$ref": "#/$defs/sha256"},
+    "workload_profile_digest": {"$ref": "#/$defs/sha256"},
+    "phase": {"enum": ["STEADY_GRAPH_QUERY", "OLLAMA_EMBED_BATCH", "OLLAMA_GENERATION", "MLX_DENSE", "SPARK_CATALYSIS", "MAINTENANCE_COMPACTION"]},
+    "observed_at": {"type": "string", "format": "date-time"},
+    "measurements": {"$ref": "#/$defs/measurements"},
+    "exclusive_locks": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "logical_ready": {"type": "boolean"},
+    "resource_ready": {"type": "boolean"},
+    "decision": {"enum": ["ADMIT", "QUEUE", "BLOCK", "QUARANTINE"]},
+    "reason": {"type": "string", "minLength": 1},
+    "expires_at": {"type": "string", "format": "date-time"},
+    "record_digest": {"$ref": "#/$defs/sha256"}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "measurements": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["physical_memory_bytes", "memory_pressure", "swap_used_bytes", "swap_delta_bytes", "free_disk_bytes", "process_resident_bytes", "temporary_high_water_bytes"],
+      "properties": {
+        "physical_memory_bytes": {"type": "integer", "minimum": 1},
+        "memory_pressure": {"enum": ["NORMAL", "WARNING", "CRITICAL", "UNKNOWN"]},
+        "swap_used_bytes": {"type": "integer", "minimum": 0},
+        "swap_delta_bytes": {"type": "integer"},
+        "free_disk_bytes": {"type": "integer", "minimum": 0},
+        "process_resident_bytes": {"type": "integer", "minimum": 0},
+        "temporary_high_water_bytes": {"type": "integer", "minimum": 0},
+        "thermal_state": {"enum": ["NOMINAL", "FAIR", "SERIOUS", "CRITICAL", "UNAVAILABLE"]}
+      }
+    }
+  }
+}

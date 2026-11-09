@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR12_5_CHAIN_BINDING",
+  "status": "DRAFT_NOT_BOUND",
+  "chain": {
+    "chainId": "agng-aen-value-1",
+    "genesisSha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "gateways": [
+    { "domainId": "local", "role": "primary", "baseUrl": "https://local-unbound.invalid", "public": true, "readOnly": true, "broadcastAllowed": false },
+    { "domainId": "air", "role": "witness", "baseUrl": "https://air-unbound.invalid", "public": true, "readOnly": true, "broadcastAllowed": false },
+    { "domainId": "linode-chicago", "role": "witness", "baseUrl": "https://linode-chicago-unbound.invalid", "public": true, "readOnly": true, "broadcastAllowed": false }
+  ],
+  "transactionIngress": { "separateFromReadGateways": true, "public": false, "enabled": false },
+  "trust": {
+    "trustPeriodSeconds": 1209600,
+    "checkpointRefreshMaxSeconds": 86400,
+    "failClosedOnExpiry": true,
+    "failClosedOnDisagreement": true,
+    "failClosedOnFewerWitnesses": true
+  },
+  "authority": {
+    "administrativeIndependenceProved": false,
+    "geographicIndependenceProved": false,
+    "byzantineToleranceProved": false
+  },
+  "proof": {
+    "cryptographicLightClientVerificationPerformed": false,
+    "fullStateWitnessMatchedVerifiedAppHash": false,
+    "proofOpsUsed": false
+  }
+}

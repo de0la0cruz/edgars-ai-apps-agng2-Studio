@@ -1,0 +1,44 @@
+{
+  "schema": "agng.situationship.work-package-submission-readback.v1",
+  "state": "OWNER_APPROVAL_REQUIRED",
+  "workflow_id": "wf_0869644d71af484596873a786c6a594c",
+  "work_order_id": "wo_3dc25e341d4e43f19d989983ab617693",
+  "owner_request_id": "req_649f7ada7cef4bcca0c199d284042ef1",
+  "aen_package_digest": "ce8186402d38b53394750689fe3a974ebe710923ee295aa4f3714b2fb96e1eb0",
+  "package_file_sha256": "cc6f017e6254a33a6e54164aad921ef770d33df7d4eab0c1ba95ab4fb8f09942",
+  "scope_transcription_sha256": "f9f57dc8f52fde027340f3821c61940100018dcb29b62718972fd9eaac36179e",
+  "proposal_sha256": "cb8dc16358f85ee78a4be7d73f40c18052d22566cfc9d5f1a97dc0c2bf5ce789",
+  "submission_event": {
+    "seq": 7737,
+    "event_id": "evt_86d0ba32acdb40de903c3e93ec8aaaa8",
+    "event_hash": "e1e9c2f1ea372b909e83e321ffb523593ebe17dedcdbd0cb01bff37d0decb05b"
+  },
+  "readback": {
+    "ledger_valid": true,
+    "head_seq": 7737,
+    "request_pending": true,
+    "workflow_status": "DRAFT",
+    "active_tasks_for_workflow": 0
+  },
+  "c0_attestation": {
+    "seq": 7736,
+    "current_at_audit_time": true,
+    "endpoint_subject": "agentastic://44AFE989-590C-49C5-91FC-2662076DA6FD/5EEDAC42-9329-4519-9F89-38E3A21134BD/C0"
+  },
+  "triad_state": "NOT_GREEN",
+  "run_executed": false,
+  "research_produced": false,
+  "generations_produced": false,
+  "independent_research_audit_performed": false,
+  "independent_generation_audit_performed": false,
+  "source_admission_completed": false,
+  "canonical": false,
+  "green": false,
+  "live": false,
+  "tty_injected": false,
+  "engine_started": false,
+  "source_changed": false,
+  "s26_stop": "STOP_THIS_AUDIT_BOUND_RUNTIME_SELECTION_NOT_DEFINED",
+  "next_action": "OWNER_REVIEW_AND_APPROVE_EXACT_WORK_PACKAGE_req_649f7ada7cef4bcca0c199d284042ef1",
+  "note": "Proposal submission/readback only, not an ExecutionReceipt for the run. Local schema/dependency/hash checks are author checks, not independent audits."
+}

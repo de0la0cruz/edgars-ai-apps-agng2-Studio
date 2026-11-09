@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector14.2/source-successor-receipt.v1.json",
+  "title": "Owner-ratified source successor receipt",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "predecessor_manifest_sha256", "successor_manifest_sha256", "successor_file_count", "successor_total_bytes", "exclusions_sha256", "compatibility", "registry_impact_sha256", "owner_ratification_sha256", "a0_audit_sha256", "c0_plan_sha256", "g0_admission_sha256", "aen_epoch", "custody_fence", "status"],
+  "properties": {
+    "schema": {"const": "agng.sector14.2.source-successor-receipt.v1"},
+    "predecessor_manifest_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "successor_manifest_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "successor_file_count": {"type": "integer", "minimum": 1},
+    "successor_total_bytes": {"type": "integer", "minimum": 1},
+    "exclusions_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "compatibility": {"enum": ["COMPATIBLE_SUCCESSOR", "BREAKING_SUCCESSOR_WITH_MIGRATION"]},
+    "registry_impact_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "owner_ratification_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "a0_audit_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "c0_plan_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "g0_admission_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "aen_epoch": {"type": "integer", "minimum": 0},
+    "custody_fence": {"type": "integer", "minimum": 0},
+    "status": {"const": "SOURCE_SUCCESSOR_ADMITTED"}
+  }
+}

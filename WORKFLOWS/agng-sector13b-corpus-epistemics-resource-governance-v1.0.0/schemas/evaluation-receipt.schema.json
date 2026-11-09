@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector13b/evaluation-receipt.v1.json",
+  "title": "EpistemicEvaluationReceipt",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "evaluation_id", "run_id", "source_snapshot_digest", "probe_set_digest", "profile_digests", "metrics", "zero_tolerance_failures", "llm_judge", "nonregression", "status", "record_digest"],
+  "properties": {
+    "schema": {"const": "agng.sector13b.evaluation-receipt.v1"},
+    "evaluation_id": {"type": "string", "minLength": 1},
+    "run_id": {"type": "string", "minLength": 1},
+    "source_snapshot_digest": {"$ref": "#/$defs/sha256"},
+    "probe_set_digest": {"$ref": "#/$defs/sha256"},
+    "profile_digests": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/sha256"}, "uniqueItems": true},
+    "metrics": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/metric"}},
+    "zero_tolerance_failures": {"type": "array", "items": {"type": "string"}},
+    "llm_judge": {"$ref": "#/$defs/judge"},
+    "nonregression": {"enum": ["PASS", "FAIL", "NOT_COMPARABLE"]},
+    "status": {"enum": ["PASS", "FAIL", "INSUFFICIENT_PROBES", "QUARANTINED"]},
+    "record_digest": {"$ref": "#/$defs/sha256"}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "metric": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["metric_id", "family", "value", "unit", "sample_count", "threshold_status"],
+      "properties": {
+        "metric_id": {"type": "string", "minLength": 1},
+        "family": {"type": "string", "minLength": 1},
+        "value": {"type": "number"},
+        "unit": {"type": "string", "minLength": 1},
+        "sample_count": {"type": "integer", "minimum": 0},
+        "threshold_status": {"enum": ["PASS", "FAIL", "REPORT_ONLY", "UNBOUND"]}
+      }
+    },
+    "judge": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["used", "advisory_only", "self_judge_only", "profile_digest"],
+      "properties": {
+        "used": {"type": "boolean"},
+        "advisory_only": {"const": true},
+        "self_judge_only": {"const": false},
+        "profile_digest": {"anyOf": [{"$ref": "#/$defs/sha256"}, {"type": "null"}]}
+      }
+    }
+  }
+}

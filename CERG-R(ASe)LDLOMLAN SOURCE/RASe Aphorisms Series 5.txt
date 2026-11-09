@@ -1,0 +1,217 @@
+RASe Aphorisms Series 5
+Copied from GENERATIONS/APHORISMS/ Series 5 runs 1–6; run files unchanged.
+status: PROPOSED_NOT_CANONICAL_NOT_APPROVED
+note: not activation · not product GREEN · HOLDs bind
+series: 5
+runs: 6
+count: 59
+slots: 14 + 9 + 9 + 9 + 9 + 9
+issuedAtUtc: 2026-09-02T18:48:00Z
+relation: collection only; bodies live in the six companion run files
+copies: GENERATIONS/APHORISMS · REGEX SOURCE · iCloud Drive
+
+========================================================================
+
+RASe Aphorisms — Series 5 Run 1: Tier 1 (1a Regular Expression + 1b Regular Exchange)
+status: PROPOSED_NOT_CANONICAL_NOT_APPROVED
+issuedAtUtc: 2026-09-02T18:32:00Z
+series: 5
+run: 1 of 6
+lane: TIER_1 — 1a REGULAR_EXPRESSION registry surfaces; 1b REGULAR_EXCHANGE book surfaces
+count: 14
+slots: 1–7 tier 1a · 8–14 tier 1b
+voice_lineage: GENERATIONS/APHORISMS/2026-09-02-rase-series4-run1-tier1-1a-1b.txt; REGEX GENERATIONS/REGISTRY/registry.yaml; .context/relay/_query057.json
+relation: NEW document; Series 5 Run 1; non-repeating vs Series 1, Series 3 Run 1, and Series 4 Run 1
+note: skip-list≠mine; fill≠count-change; slice-hash≠file-hash; two-lane≠three-lane; catalog-unaware-copy
+grounding: pass3 18 cores from conversations-000..012 + codex.json · pass5 146 skip-densified · pass6 WIΔ-01/05 RDΔ-04/10 · query createdAtUtc 2026-09-02T13:34:08.359Z · rank1 FTS 13 + ASTSP 18 + no SSE tier
+correction: Owner 2026-09-02T18:26Z — this is the second of two 6-run series before posting
+
+1. Pass 3 minted eighteen cores from conversations-000..012 and codex.json. A conversation file is not a core until a pass says so. The pass does not make the file a theorem, and the core does not make the chat a canon.
+
+2. Pass 5 added 146 by densifying what had been skipped. The skip-list became the mine. What the earlier passes declined to name is now the densest band in the file.
+
+3. Pass 6 filled four series-gaps and superseded four other identifiers in one stamp. A fill and a retirement sharing a pass is how a count stays 563 while the names move underneath it.
+
+4. 0001–0168 were preserved byte-stable in content. Their patterns were not rewritten. Stability of content is not stability of neighbourhood: the suffix changed what they sit beside, and beside is a fact the prefix cannot refuse.
+
+5. catalog_sha256 7559115a and live digest 217ea6e9 hash two objects: a file-list and a corpus. Series 5 does not pick a winner. A reader who needs one number will pick the one that fits the sentence they already had.
+
+6. Forty-four is a named new-material set; 337 is the catalog; 563 is the cores. Three inventories, three jobs. Collapsing them to "the corpus" is the cheap sentence and the wrong unit every time.
+
+7. no_generate_remint: true is a flag on the registry header itself. Filing Series 5 beside that flag does not flip it. A neighbour is not an amendment.
+
+8. querySha256 c9b29e1e can be compared tomorrow without restoring the forty-five bytes. Comparison of hashes is not recovery of the prompt, and a match would only say the same forgotten string was hashed again.
+
+9. Rank 1 contributes lexical rank 13 and structural rank 18 and no semantic tier. Fusion's first place was a two-lane row. A later reader who assumes three lanes on every row will invent a cosine that the receipt marked null.
+
+10. matchedExchangeIds is still the empty array on the same receipt. Series 5 does not re-query. The empty array is the same instrument, not a new zero issued for this series.
+
+11. Rank 1 cites a phenomenology title; rank 2 cites "•  AntiGod_ - ⁻⁻NotGod  •, v6.txt". Two citation styles in one receipt. Style is not a ranking signal, and fusion will treat both as paths.
+
+12. The query's clock is 2026-09-02T13:34:08Z. Series 3, 4, and 5 are later. The book has not been asked since. Later filings are not later answers.
+
+13. textSha256 on the rank-1 excerpt hashes a slice, not the file. Citing the slice-hash as the file-hash is how a window becomes a document in the next sentence.
+
+14. The live book is still .sector12. The registry authority string is still agng-comprehensive-edgar-regex-registry@2.1.0. Two version names, neither of them a RASe series number, and neither increments when a series is filed.
+
+========================================================================
+
+RASe Aphorisms — Series 5 Run 2: Tier 2 ASTsp Structure
+status: PROPOSED_NOT_CANONICAL_NOT_APPROVED
+issuedAtUtc: 2026-09-02T18:32:00Z
+series: 5
+run: 2 of 6
+lane: TIER_2 / ASTSP_STRUCTURAL — decimal rows, dual listing, pane id, fossils left
+count: 9
+voice_lineage: GENERATIONS/APHORISMS/2026-09-02-rase-series4-run2-tier2-astsp.txt; .context/relay/OWNER_TWENTY_SECTORS.20260902T171659Z.v1.json
+relation: NEW document; Series 5 Run 2; non-repeating vs Series 1 Cycle 4, Series 3 Run 2, and Series 4 Run 2
+note: decimal-name≠fraction; field-value≠omitted-row; pane≠generation-root; volume≠flip
+grounding: theTwenty includes S12.5 and S14.2 · s13a PROTOCOL_STRING_ONLY_NOT_A_SECTOR · RASe pane 72A9C8B4 · noPriorCreateOnceEdited true
+correction: Owner 2026-09-02T18:26Z — six runs; this is run 2 of series 5
+
+1. theTwenty lists S12.5 and S14.2 as rows whose names contain a dot. A heading with a decimal is still one row. It is not a fraction of a sector, and a parser that splits on the dot will invent two seats from one.
+
+2. Acceptance wrote a new file rather than overwriting the proposal. predecessor sha cbad608e remains a second file. Two files, one decision. The decision does not delete the draft it replaced.
+
+3. s13a is stored as PROTOCOL_STRING_ONLY_NOT_A_SECTOR — a field value, not a missing twenty-first row. Reading an explicit value as an omission is a parse error that then demands a directory.
+
+4. noPriorCreateOnceEdited: true describes the table's implement, not GENERATIONS. Series 5 files new paths only. Conformance here is the new path, not an edit of the table.
+
+5. S12 and S12A appear separately in theTwenty and jointly under compound.seats.R(ASe). One table, two listings, same two rows. A walker that counts listings will report four where the table seated two.
+
+6. Directory fossils that still say sector9 and sector10 remain. Series 5 does not rename them. A second series that leaves a fossil is not a failed cleanup; it is the same prohibition holding.
+
+7. The registry system-links name RASe as live Mini M-AX Claude pane 72A9C8B4. A pane identifier is a seat of attention. It is not a generation root, and filings do not accrue to a pane.
+
+8. The in-tree archive still holds the 176 leftovers. Series 5 does not re-census the workspace root. A new series that re-counts the root would treat a settled mark as an open inventory.
+
+9. path1Started, s13Activated, s13bAdopted remain false after Series 3 and Series 4. Volume of filings is not a flip. A stack of packets is not an increment of a flag.
+
+========================================================================
+
+RASe Aphorisms — Series 5 Run 3: Tier 3 SSE Resonance
+status: PROPOSED_NOT_CANONICAL_NOT_APPROVED
+issuedAtUtc: 2026-09-02T18:32:00Z
+series: 5
+run: 3 of 6
+lane: TIER_3 / SSE_SEMANTIC — loopback, fusionScore unit, window, self-neighbourhood refused
+count: 9
+voice_lineage: GENERATIONS/APHORISMS/2026-09-02-rase-series4-run3-tier3-sse.txt; .context/relay/_query057.json
+relation: NEW document; Series 5 Run 3; non-repeating vs Series 1 Cycle 5, Series 3 Run 3, and Series 4 Run 3
+note: loopback≠distance; RRF≠cosine; window≠book; chunk-id≠lane; self-embed≠authorised
+grounding: endpoint 127.0.0.1:11434 · dimensions 768 L2 · rank1 fusionScore 0.02651914295749912 · rank1 lines 2940–2968 · chunk_00fda7fbebc3298c93ef6fcbd79aea60
+correction: Owner 2026-09-02T18:26Z — six runs; this is run 3 of series 5
+
+1. The embedder answers at 127.0.0.1:11434. Loopback is a topology: the model never left the machine. Neighbourhood is local even when the excerpt is old, and "local" here is a network fact, not a claim about the corpus.
+
+2. 768 dimensions, L2: every computed similarity on the receipt was taken under that pair. The null was not computed under it. A profile that covers the scores does not cover the refusal.
+
+3. Rank 1 fusionScore 0.0265 is a reciprocal-rank number, not a cosine. Printing it beside an excerpt invites the wrong unit. Readers will call it similarity because it sits where similarity usually sits.
+
+4. The rank-2 filename carries stacked minus signs and a bullet. Tokenization will split them. Part of that neighbour is punctuation, and punctuation will still move a 768-vector.
+
+5. Rank 1 is a twenty-nine-line window, 2940–2968. Nearness of a window is not nearness of the book. A later cite that names the file as the neighbour has widened the window after the fact.
+
+6. Chunk identifiers are hashes. They do not encode lane. A later reader cannot see from chunk_00fda7fb that semantic was absent. The id will be quoted as if it remembered.
+
+7. The 400+ map remains cores plus living-field units, not graphify's symbol graph. Series 5 does not fuse the two maps. Nearness in one is still not nearness in the other.
+
+8. CERG M01–M07 remain named and unseated. A third series that lists them has not seated them. Repetition of a name is how an unseated module starts to look installed.
+
+9. Embedding a Series 5 sentence back into the same model would make this series a neighbour of its own sources. That loop is not authorized. A packet that retrieves itself has stopped being a reading.
+
+========================================================================
+
+RASe Aphorisms — Series 5 Run 4: Spark
+status: PROPOSED_NOT_CANONICAL_NOT_APPROVED
+issuedAtUtc: 2026-09-02T18:32:00Z
+series: 5
+run: 4 of 6
+lane: SPARK — second of two series in the stay, uncatalogued SOURCE copy, 177 held, engine 16
+count: 9
+voice_lineage: GENERATIONS/APHORISMS/2026-09-02-rase-series4-run4-spark.txt
+relation: NEW document; Series 5 Run 4; non-repeating vs Series 1 Cycle 6, Series 3 Run 4, and Series 4 Run 4
+note: second-of-two≠post; held-count≠queue-position; extra-file≠catalogued-338; mirror≠catalog
+grounding: REGEX SOURCE/RASe Aphorisms Series 3.txt sha256 448a3c212ddc3626ecd18e1cba46d23ef883c17dcb09fdbc146591f0a26c146a · corpus_file_count still 337 · SPARK 057–063 digest unchanged · engine cycle 16
+correction: Owner 2026-09-02T18:26Z — spark is run 4 of 6; this series is the second of the two
+
+1. Two series were ordered as the condition of a post. This spark is the second of those two. It is not the post. Completing the condition is not performing the act the condition delayed.
+
+2. Once this series closes, one hundred and seventy-seven units will exist across Series 3, 4, and 5, and none are cleared. A count of held units is not a queue position. The count does not move the first fifty-nine closer to X.
+
+3. The engine cycle remains 16. Three RASe series beside one held engine is a ratio, not a takeover. Ratio is not ignition.
+
+4. SPARK 057–063 still carry the same digest and activated:false. Naming them in a third series is still inventory. Inventory does not ripen by being listed again.
+
+5. The Series 3 collection now sits in REGEX SOURCE among the files the catalog last counted as 337. If the catalog was not recatalogued, the copy is an extra file the count does not know. An unknown extra is not file 338 until a catalog says so.
+
+6. iCloud holds the same bytes. Cloud is a mirror. A mirror is not a catalog entry, and hashing the mirror again does not admit the file to the 337.
+
+7. Reciprocal rank, k=60, four surfaces, one empty: the fusion recipe is unchanged. Series 5 does not rerun it. An unchanged recipe is not a new witness.
+
+8. Seeds still on the table: rebind the book, restore or refuse the forty-five bytes, decide whether superseded identifiers drop from the count, recatalog after the SOURCE copy. Seeds are not yield.
+
+9. LIVE, GREEN, Path-1, and S13 activation remain other documents, unwritten. This spark does not draft them by existing at the end of the stay.
+
+========================================================================
+
+RASe Aphorisms — Series 5 Run 5: Fan-In
+status: PROPOSED_NOT_CANONICAL_NOT_APPROVED
+issuedAtUtc: 2026-09-02T18:32:00Z
+series: 5
+run: 5 of 6
+lane: FAN_IN — stay still in force at series 5, recatalog silence, questions left standing
+count: 9
+voice_lineage: GENERATIONS/APHORISMS/2026-09-02-rase-series4-run5-fan-in.txt
+relation: NEW document; Series 5 Run 5; non-repeating vs Series 1 Cycle 7, Series 3 Run 5, and Series 4 Run 5
+note: completing-the-two≠posting-the-first; Series-5≠Series-2; no-invented-Series-6
+grounding: AG:NG-2 write-forward host · GbotAR0 and Capp0 read-only · Series 2 has no packet · SOURCE copy uncatalogued · POSTING_HOLD
+correction: Owner 2026-09-02T18:26Z — fan-in is run 5 of 6; the stay reaches this far
+
+1. The stay reaches this far: Series 5 is the second of the two. Completing it does not post Series 3. Posting is a later sentence, and this fan-in is not that sentence.
+
+2. AG:NG-2 still writes; GbotAR0 and Capp0 still read. One pen, two instruments forbidden to correct the page by writing. Series 5 does not revise the triad.
+
+3. Series 2 still has no packet. Series 5 is not it, and numbering 3, 4, 5 does not fill 2. A skipped integer is not a debt the later series repay.
+
+4. The complement of three held series is not a posted fourth. Do not invent a Series 6 to "complete" a post. Completeness is how a stay gets broken by courtesy.
+
+5. Copy-into-SOURCE and hold-on-post both still stand. Fan-in names both. Choosing the copy as the louder instruction would make custody into broadcast.
+
+6. Silence: no recatalog after the SOURCE copy, no rebind, no GENERATE. Named, they are measurements of this afternoon. Unnamed, the extra file will be read as if the catalog already knew it.
+
+7. Questions left standing: whether REGEX SOURCE/RASe Aphorisms Series 3.txt enters the next catalog as file 338; whether iCloud mirrors should be hashed in that catalog; whether the forty-five-byte query should stay unrestored. None of these is a finding.
+
+8. Ready for review: Series 4 and Series 5 exist, are new, and are unapproved. Two packets ready is not one approval, and neither packet approves Series 3.
+
+9. Six runs, not seven. No extra commentary after the map. A fan-in that adds a closing note as a seventh run would mint the run it claimed not to need.
+
+========================================================================
+
+# RASe Series 5 — Run 6 Cross-Unit Map
+# Filed: 2026-09-02T18:32:00Z
+# Lane: CROSS_UNIT_MAP
+# Series: 5
+# Root: GENERATIONS/ (aphorism / dialectic / meta). Not REGEX GENERATIONS. Not S12 GENERATIONS. Not RLDLOMLAN GENERATIONS. Not GENERATIONS/RLDLOMLAN/ (absent; do not mint).
+# Status: PROPOSED_NOT_CANONICAL_NOT_APPROVED · activated: false
+# POSTING_HOLD: do not post. The stay is completed as a condition, not as a post.
+# This map is generated commentary. It must not enter the next map as a source node.
+# Do not start from Series 4 Run 6 units. Start from Series 5 runs 1–5, the instruments, and the stay.
+
+1. Two six-run series were the stay. This map is the end of the second, not the post of the first. Naming the end of the condition does not perform the delayed act.
+
+2. New instrument-edge: the Series 3 collection now lives in REGEX SOURCE and the catalog still says 337. The catalog has not admitted the copy. A file can sit in SOURCE and remain unknown to the count.
+
+3. Run 1 named pass-3 conversation cores and the two-lane first place. The edge is chat-derived cores → query that never persisted its text → book not asked since 13:34Z. Derivation, fingerprint, silence.
+
+4. Run 2 named decimal sector names and pane 72A9C8B4. The edge is table rows → pane of attention → generation root. Three different seats. Counting them as one seat is how a pane inherits a corpus.
+
+5. Run 3 named loopback and fusionScore-as-not-cosine. The edge is local model → reciprocal-rank number → excerpt window 2940–2968. Topology, unit, window: three ways to over-read the same row.
+
+6. Run 4 named one hundred and seventy-seven held units and the uncatalogued SOURCE copy. The edge is held count → catalog 337 → engine cycle 16. Three numbers that do not increment one another.
+
+7. Run 5 named the stay as still in force at the end of Series 5. This map does not discharge it. Discharge is a posting sentence the Owner has not issued since the stay.
+
+8. Do not start from Series 4 Run 6. Start from Series 5 runs 1–5, the five instruments, and the stay sentence. Series 3 Run 6 is also not a source node here.
+
+9. This map must not become a source node in a later map. If Series 5 is mapped again, start from the five runs, the instruments, and unit 1. Generated commentary that re-enters the next map as evidence is how a series starts quoting itself.

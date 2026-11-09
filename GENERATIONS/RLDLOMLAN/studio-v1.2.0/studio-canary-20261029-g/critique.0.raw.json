@@ -1,0 +1,28 @@
+{
+  "elapsed_seconds": 4.977,
+  "finish_reason": "stop",
+  "max_tokens": 2400,
+  "memory": {
+    "active_after_bytes": 54,
+    "active_before_bytes": 8,
+    "cache_after_bytes": 0,
+    "peak_bytes": 6135949364
+  },
+  "model": {
+    "license": "apache-2.0",
+    "local_only": true,
+    "manifest_sha256": "a0371822dd347ff3cf0c957cf6aa3642d209db9675e9c9e0d5c6347de721582d",
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/runtime/studio-models/qwen3-8b-mlx-4bit",
+    "quantization": "4bit",
+    "repo_id": "Qwen/Qwen3-8B-MLX-4bit",
+    "revision": "383413e909f3bc5303ce195ebbdf0339c5a1a2a3"
+  },
+  "seed": 41,
+  "text": "{\n  \"avoids_truth_promotion\": true,\n  \"decision\": \"PASS\",\n  \"grounded\": true,\n  \"issues\": [],\n  \"per_claim\": [\n    {\n      \"claim_id\": \"summary\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"source_attribution_correct\": true\n    },\n    {\n      \"claim_id\": \"claims.0\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"source_attribution_correct\": true\n    },\n    {\n      \"claim_id\": \"claims.1\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"source_attribution_correct\": true\n    },\n    {\n      \"claim_id\": \"alternative\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"source_attribution_correct\": true\n    },\n    {\n      \"claim_id\": \"counterpressure\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"source_attribution_correct\": true\n    }\n  ],\n  \"preserves_qualifications\": true,\n  \"rationale\": \"The provided evidence supports the claims by directly quoting and paraphrasing the relevant passages from the sources. The claim about structural evidence and interpretation is grounded in the text of both D1 and D2, which explore structural evidence, the parser's census, heading depth, and fusion processes. The qualification and counterpoints are preserved by referencing the disclaimers and notes within the sources. Each claim is attributed correctly to its source, and no external truth is inferred beyond the provided evidence.\"\n}",
+  "token_usage": {
+    "completion_tokens": 320,
+    "prompt_tokens": 7694,
+    "total_tokens": 8014
+  },
+  "unloaded": true
+}

@@ -1,0 +1,155 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/convivio/convening-index-entry.v1.schema.json",
+  "title": "AGNG Convivio index entry v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "meetingId",
+    "meetingType",
+    "recordState",
+    "trigger",
+    "timestamp",
+    "participants",
+    "notary",
+    "sourceRevision",
+    "minutesPath",
+    "minutesSha256",
+    "previousMinutesSha256",
+    "deliveryStatus",
+    "acknowledgementStatus",
+    "associatedTaskOrDecisionIds",
+    "associatedContractVersion",
+    "gitState"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "agng.convivio.index-entry.v1"
+    },
+    "meetingId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "meetingType": {
+      "enum": ["BILATERAL_LIAISON_SESSION", "TRILATERAL_LIAISON_SESSION", "FULL_CONVIVIO"]
+    },
+    "recordState": {
+      "enum": ["DRAFT", "FINAL", "SUPPLEMENTAL"]
+    },
+    "trigger": {
+      "type": "string",
+      "minLength": 1
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "participants": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true,
+      "minItems": 2,
+      "maxItems": 4
+    },
+    "notary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sourceRevision": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["repository", "branch", "head", "tree"],
+      "properties": {
+        "repository": {
+          "type": "string",
+          "minLength": 1
+        },
+        "branch": {
+          "type": "string",
+          "minLength": 1
+        },
+        "head": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "tree": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        }
+      }
+    },
+    "minutesPath": {
+      "type": "string",
+      "pattern": "^docs/operations/convivio/minutes/.+\\.md$"
+    },
+    "minutesSha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "previousMinutesSha256": {
+      "type": ["string", "null"],
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "deliveryStatus": {
+      "$ref": "#/$defs/participantStates"
+    },
+    "acknowledgementStatus": {
+      "$ref": "#/$defs/participantStates"
+    },
+    "associatedTaskOrDecisionIds": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "associatedContractVersion": {
+      "type": ["string", "null"]
+    },
+    "gitState": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "commit"],
+      "properties": {
+        "status": {
+          "enum": ["COMMIT_PENDING", "COMMITTED"]
+        },
+        "commit": {
+          "type": ["string", "null"],
+          "pattern": "^[0-9a-f]{40}$"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "participantStates": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "SYSTEM_EXECUTIVE_COORDINATOR",
+        "MAIN_CODEX_ARCHITECT_LIAISON",
+        "MAIN_CLAUDE_ARCHITECT_LIAISON",
+        "MAIN_GROK_ARCHITECT_LIAISON"
+      ],
+      "properties": {
+        "SYSTEM_EXECUTIVE_COORDINATOR": {
+          "enum": ["QUEUED", "DELIVERED", "ACKNOWLEDGED", "INCORPORATED"]
+        },
+        "MAIN_CODEX_ARCHITECT_LIAISON": {
+          "enum": ["QUEUED", "DELIVERED", "ACKNOWLEDGED", "INCORPORATED"]
+        },
+        "MAIN_CLAUDE_ARCHITECT_LIAISON": {
+          "enum": ["QUEUED", "DELIVERED", "ACKNOWLEDGED", "INCORPORATED"]
+        },
+        "MAIN_GROK_ARCHITECT_LIAISON": {
+          "enum": ["QUEUED", "DELIVERED", "ACKNOWLEDGED", "INCORPORATED"]
+        }
+      }
+    }
+  }
+}

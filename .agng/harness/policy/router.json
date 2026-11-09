@@ -1,0 +1,36 @@
+{
+  "schema": "agng.harness.router.v1",
+  "host": "MINI",
+  "role": "harness_host_not_ceiling_model",
+  "harmonizesWith": [
+    "CERG-R(ASe)LDLOMLAN",
+    "AGNG2",
+    "constitutional Ollama/MLX inference at 127.0.0.1:11434"
+  ],
+  "resident": {
+    "engine": "ollama",
+    "endpoint": "http://127.0.0.1:11434",
+    "pullDuringFrozenRun": false,
+    "maxConcurrentLocalInference": 1,
+    "workingSetGiB": [12, 16]
+  },
+  "cloudCeiling": {
+    "architect": "grok",
+    "implementer": "codex",
+    "critique": "claude",
+    "escalateOn": ["local_unavailable", "local_miss", "architecture", "harness_refine"]
+  },
+  "contextCache": {
+    "L1": "repl variables / hot working set",
+    "L2": ".agng/harness/skills and .agng/harness/memory",
+    "L3": "cloud transcripts; do not stuff into local KV"
+  },
+  "notInstalled": [
+    "Prime Agent package",
+    "OpenJarvis package",
+    "vLLM",
+    "SGLang",
+    "a second always-on 20B+",
+    "mind-inside-Docker"
+  ]
+}

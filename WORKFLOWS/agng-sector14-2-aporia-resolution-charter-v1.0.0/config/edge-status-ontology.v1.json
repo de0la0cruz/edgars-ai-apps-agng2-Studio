@@ -1,0 +1,24 @@
+{
+  "schema": "agng.sector14.2.edge-status-ontology.v1",
+  "canonical_authority_default": false,
+  "derived_rebuildable_projection_default": true,
+  "evidence_classes": [
+    {"id": "SOURCE_EXPLICIT", "rank": 1, "explicit_source_locator_required": true, "may_be_inferred": false},
+    {"id": "REGISTRY_LEXICAL", "rank": 2, "tier": "1A", "truth_claim": false},
+    {"id": "EXCHANGE_OCCURRENCE", "rank": 3, "tier": "1B", "truth_claim": false},
+    {"id": "ASTSP_STRUCTURAL", "rank": 4, "tier": "2", "truth_claim": false},
+    {"id": "SSE_RESONANCE_HYPOTHESIS", "rank": 5, "tier": "3", "truth_claim": false},
+    {"id": "RASE_SPARK_PROPOSAL", "rank": 6, "tier": "4", "truth_claim": false},
+    {"id": "SYNTHETIC_INFERENCE", "rank": 7, "truth_claim": false},
+    {"id": "NEGATED_OR_COUNTERPOINT", "rank": 8, "truth_claim": false},
+    {"id": "RELATION_UNKNOWN", "rank": 9, "truth_claim": false},
+    {"id": "REJECTED", "rank": 10, "truth_claim": false}
+  ],
+  "admission_state_is_not_evidence_class": true,
+  "forbidden_promotions": [
+    "SSE_RESONANCE_HYPOTHESIS->SOURCE_EXPLICIT",
+    "ASTSP_STRUCTURAL->SOURCE_EXPLICIT",
+    "SYNTHETIC_INFERENCE->SOURCE_EXPLICIT",
+    "OWNER_ADMITTED->SOURCE_EXPLICIT_WITHOUT_SOURCE_LOCATOR"
+  ]
+}

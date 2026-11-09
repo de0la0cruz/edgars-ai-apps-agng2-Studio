@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/sector12-5/signed-tx-release.schema.json",
+  "title": "Mini-signed transaction and exact one-shot Air broadcast release",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "protocol", "releaseId", "approvalId", "approvalSha256", "originEndpoint", "destinationEndpoint", "createdAtUtc", "expiresAtUtc", "chainId", "genesisSha256", "txRaw", "broadcastPermit", "authorityAssertions"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR12_5_SIGNED_TX_RELEASE"},
+    "protocol": {"const": "AGNG-SECTOR12.5-AIR-AEN-PUBLICATION-RING/1.0.0"},
+    "releaseId": {"type": "string", "pattern": "^s125release_[0-9a-f]{32}$"},
+    "approvalId": {"type": "string", "pattern": "^s125approval_[0-9a-f]{32}$"},
+    "approvalSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "originEndpoint": {"type": "string", "pattern": "^MINI/[ACG][0-9]+$"},
+    "destinationEndpoint": {"type": "string", "pattern": "^AIR/[ACG][0-9]+$"},
+    "createdAtUtc": {"type": "string", "format": "date-time"},
+    "expiresAtUtc": {"type": "string", "format": "date-time"},
+    "chainId": {"type": "string", "minLength": 1},
+    "genesisSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "txRaw": {"type": "object"},
+    "broadcastPermit": {"type": "object"},
+    "authorityAssertions": {"const": {"miniRootApproved": true, "miniSigned": true, "airMayBroadcastExactBytes": true, "airMayModifyTxRaw": false, "airMaySign": false, "airMayApprove": false}}
+  }
+}

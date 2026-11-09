@@ -1,0 +1,48 @@
+{
+  "artifacts": [
+    {
+      "bytes": 409,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/review-recovery-v1.0.0/recovery-309dc5e9f0a8c9d75cbfe71f645661e0/prepare.started.json",
+      "sha256": "96ff7e164648a0b449505c0447b64ee6bfd45bc93eb28e500d0d9e00e9518884"
+    },
+    {
+      "bytes": 28126,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/review-recovery-v1.0.0/recovery-309dc5e9f0a8c9d75cbfe71f645661e0/selection.json",
+      "sha256": "d3d7c70447a373896048e6a22f3390dedf6ee16b2fddff08991186768b7ccb0a"
+    },
+    {
+      "bytes": 350364,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/review-recovery-v1.0.0/recovery-309dc5e9f0a8c9d75cbfe71f645661e0/lenses.result.json",
+      "sha256": "06fd55f30f455cb0cf50c79a783b88427a3b3293162a86d5667443863228db14"
+    },
+    {
+      "bytes": 3288,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/review-recovery-v1.0.0/recovery-309dc5e9f0a8c9d75cbfe71f645661e0/inheritance.json",
+      "sha256": "d3ec7f91c1136be67daa37f4f81c88cde1118f0da4626a11650a0cee6d01c49e"
+    },
+    {
+      "bytes": 8094,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/review-recovery-v1.0.0/recovery-309dc5e9f0a8c9d75cbfe71f645661e0/operator-feedback.json",
+      "sha256": "383e9911b7f911b1a3b405307ee2949257e32a9bc042f42765700ae349908f68"
+    },
+    {
+      "bytes": 10623,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/review-recovery-v1.0.0/recovery-309dc5e9f0a8c9d75cbfe71f645661e0/candidate.inherited.json",
+      "sha256": "0b0fe4a71a1d246f18296fb657bafc3c1ca1d5dc9198626b4523cef7123b29fe"
+    }
+  ],
+  "at": "2026-10-30T22:35:29.887186+00:00",
+  "elapsed_seconds": 90.889,
+  "plan": {
+    "bytes": 26914,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/review-recovery-v1.0.0/recovery-309dc5e9f0a8c9d75cbfe71f645661e0/plan.json",
+    "sha256": "ec229a7a3d9a7a83ad5fae2612eeba7615baeb559cf6b31a9b1f46d5f9226456"
+  },
+  "predecessors": [],
+  "recovery_id": "recovery-309dc5e9f0a8c9d75cbfe71f645661e0",
+  "result": {
+    "inherited_execution": true,
+    "new_generation_or_audit_calls": 0
+  },
+  "stage": "prepare"
+}

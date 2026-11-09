@@ -1,0 +1,111 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector16/live-closure-receipt.v1.json",
+  "title": "Sector 16 Live Green Receipt",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema", "protocol", "status", "package_sha256", "inventory_sha256", "closure_register_sha256",
+    "source_snapshot_id", "role_map_digest", "counts", "row_result_manifest_sha256",
+    "source_immutability", "registry_immutability", "parent_statuses", "aporia_status",
+    "authority_status", "aen_finality", "session_adoption", "mgx_retirement", "created_at"
+  ],
+  "properties": {
+    "schema": {"const": "agng.sector16.live-closure-receipt.v1"},
+    "protocol": {"const": "AGNG-SECTOR16-EXHAUSTIVE-OPEN-EDGE-CLOSURE/1.0.0"},
+    "status": {"const": "LIVE_SECTOR16_ALL_104_TERMINAL_GREEN"},
+    "package_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "inventory_sha256": {"const": "7df237355acb5e7a13bdd317f3c5ae524e9166a752905261e146cabc72ccbacd"},
+    "closure_register_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "source_snapshot_id": {"type": "string", "minLength": 1},
+    "role_map_digest": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["inventory", "terminal", "open", "deferred", "conflicts", "failures"],
+      "properties": {
+        "inventory": {"const": 104},
+        "terminal": {"const": 104},
+        "open": {"const": 0},
+        "deferred": {"const": 0},
+        "conflicts": {"const": 0},
+        "failures": {"const": 0}
+      }
+    },
+    "row_result_manifest_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "source_immutability": {"$ref": "#/$defs/unchanged"},
+    "registry_immutability": {"$ref": "#/$defs/unchanged"},
+    "parent_statuses": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["qualified_identifier", "status", "receipt_sha256"],
+        "properties": {
+          "qualified_identifier": {"type": "string", "minLength": 1},
+          "status": {"enum": ["LIVE_VERIFIED", "DORMANT_FENCED", "HISTORICAL_SUPERSEDED"]},
+          "receipt_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+        }
+      }
+    },
+    "aporia_status": {"const": "TERMINAL_PRESERVED_NOT_ACTIONABLE_OPEN_WORK"},
+    "authority_status": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["approval_roots", "air_approval", "child_approval", "writer_collisions"],
+      "properties": {
+        "approval_roots": {"const": ["MINI/A0", "MINI/C0", "MINI/G0"]},
+        "air_approval": {"const": false},
+        "child_approval": {"const": false},
+        "writer_collisions": {"const": 0}
+      }
+    },
+    "aen_finality": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "tx_hash", "height", "code", "app_hash", "verifier_receipt_sha256"],
+      "properties": {
+        "status": {"const": "COMMITTED_VERIFIED"},
+        "tx_hash": {"type": "string", "minLength": 16},
+        "height": {"type": "integer", "minimum": 1},
+        "code": {"const": 0},
+        "app_hash": {"type": "string", "minLength": 16},
+        "verifier_receipt_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+      }
+    },
+    "session_adoption": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["required_count", "acknowledged_count", "manifest_sha256"],
+      "properties": {
+        "required_count": {"type": "integer", "minimum": 3},
+        "acknowledged_count": {"type": "integer", "minimum": 3},
+        "manifest_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+      }
+    },
+    "mgx_retirement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "operation_id", "receipt_sha256"],
+      "properties": {
+        "status": {"const": "RETIRED"},
+        "operation_id": {"type": "string", "minLength": 1},
+        "receipt_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+      }
+    },
+    "created_at": {"type": "string", "format": "date-time"}
+  },
+  "$defs": {
+    "unchanged": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["before_sha256", "after_sha256", "unchanged"],
+      "properties": {
+        "before_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "after_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "unchanged": {"const": true}
+      }
+    }
+  }
+}

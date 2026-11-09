@@ -1,0 +1,56 @@
+{
+  "artifacts": [
+    {
+      "bytes": 412,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/transport-recovery-v1.0.0/transport-cc437ef6047a63f218d4d418269a61cf/audit.started.json",
+      "sha256": "2b3f4c15f4002f045195bd8f79f6fbfcba460d80a0ef542dfac339426e7c3519"
+    },
+    {
+      "bytes": 80355,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/transport-recovery-v1.0.0/transport-cc437ef6047a63f218d4d418269a61cf/selection.json",
+      "sha256": "accd82d1b9b62a299c0939aed3e63e7c94909c120a2556dc83b9293178238157"
+    },
+    {
+      "bytes": 407689,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/transport-recovery-v1.0.0/transport-cc437ef6047a63f218d4d418269a61cf/lenses.result.json",
+      "sha256": "43b6edb110c547ed59d4df8c99c9e36875fb0823a6078035fd6c2256671bf086"
+    },
+    {
+      "bytes": 14011,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/transport-recovery-v1.0.0/transport-cc437ef6047a63f218d4d418269a61cf/candidate.final.json",
+      "sha256": "25a7846c0b118a1e85d4a2e2a8f4a6803c1aa51d34c7842bd61303d84f820957"
+    },
+    {
+      "bytes": 3185,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/transport-recovery-v1.0.0/transport-cc437ef6047a63f218d4d418269a61cf/inheritance.json",
+      "sha256": "933d7746f6936438220ffca9ae86e55b8be3a42cc652f693e34939fda7c42ccf"
+    },
+    {
+      "bytes": 1104,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/transport-recovery-v1.0.0/transport-cc437ef6047a63f218d4d418269a61cf/validation.json",
+      "sha256": "7775e889dd4b1c230cf8c7534302957c5ae6988062252aa7c114f1c1305eef89"
+    },
+    {
+      "bytes": 9292,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/transport-recovery-v1.0.0/transport-cc437ef6047a63f218d4d418269a61cf/audit.json",
+      "sha256": "8101200a67f1121f3d612d85e03a96f4bc110864d05c8f6da7204fdc0fdfdbdf"
+    }
+  ],
+  "at": "2026-10-31T16:50:49.663214+00:00",
+  "elapsed_seconds": 3.486,
+  "execution_mode": "LOCAL_DETERMINISTIC",
+  "new_model_calls": 0,
+  "plan": {
+    "bytes": 28261,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/transport-recovery-v1.0.0/transport-cc437ef6047a63f218d4d418269a61cf/plan.json",
+    "sha256": "ed2cb36239704774f64deab02d65ee07abfa3f7f766e1c47935d22780801e90a"
+  },
+  "predecessors": [],
+  "recovery_id": "transport-cc437ef6047a63f218d4d418269a61cf",
+  "result": {
+    "audit_mode": "preserved_response_admission",
+    "decision": "PASS",
+    "new_model_calls": 0
+  },
+  "stage": "audit"
+}

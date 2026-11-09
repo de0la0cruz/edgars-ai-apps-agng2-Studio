@@ -1,0 +1,30 @@
+{
+  "name": "@agng/cloud-db",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./connection-contract": "./src/connection-contract.ts",
+    "./runtime": "./src/runtime.ts",
+    "./runtime-login-specs": "./src/runtime-login-specs.ts"
+  },
+  "files": [
+    "src/connection-contract.ts",
+    "src/environment.ts",
+    "src/index.ts",
+    "src/runtime-login-specs.ts",
+    "src/runtime.ts"
+  ],
+  "scripts": {
+    "migrate": "node --import tsx src/migrate.ts",
+    "provision:runtime-logins": "node --import tsx src/provision-runtime-logins-cli.ts",
+    "verify:live": "node --import tsx src/verify-live.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run tests"
+  },
+  "dependencies": {
+    "@agng/cloud-contracts": "workspace:*",
+    "postgres": "3.4.9"
+  }
+}

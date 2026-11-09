@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.agng.local/sector14/1.0.0/final-activation-validation-receipt.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema", "protocol", "final_activation_id", "binding_id", "record_digest",
+    "validated_at_utc", "validated_boot_session_id", "validated_monotonic_ns",
+    "enforcement_admission_record_digest", "final_activation_authorization_status_receipt_digest",
+    "aggregate_commitment_digest", "slot_admission_clock_receipt_digest",
+    "finality_timing_receipt_digest", "sector12_5_finality_receipt_digest",
+    "chain_final_event_id", "computed_terminal", "state"
+  ],
+  "properties": {
+    "schema": {"const": "agng.sector14.final-activation-validation-receipt.v1"},
+    "protocol": {"const": "AGNG-SECTOR14-FINAL-ACTIVATION-RECORD/1.0.0"},
+    "final_activation_id": {"$ref": "#/$defs/nullableString"},
+    "binding_id": {"$ref": "#/$defs/nullableString"},
+    "record_digest": {"$ref": "#/$defs/nullableDigest"},
+    "validated_at_utc": {"$ref": "#/$defs/nullableUtc"},
+    "validated_boot_session_id": {"$ref": "#/$defs/nullableString"},
+    "validated_monotonic_ns": {"$ref": "#/$defs/nullableDecimal"},
+    "enforcement_admission_record_digest": {"$ref": "#/$defs/nullableDigest"},
+    "final_activation_authorization_status_receipt_digest": {"$ref": "#/$defs/nullableDigest"},
+    "aggregate_commitment_digest": {"$ref": "#/$defs/nullableDigest"},
+    "slot_admission_clock_receipt_digest": {"$ref": "#/$defs/nullableDigest"},
+    "finality_timing_receipt_digest": {"$ref": "#/$defs/nullableDigest"},
+    "sector12_5_finality_receipt_digest": {"$ref": "#/$defs/nullableDigest"},
+    "chain_final_event_id": {"$ref": "#/$defs/nullableString"},
+    "computed_terminal": {"oneOf": [{"type": "null"}, {"const": "LIVE_SECTOR14_LOCAL_TEE"}]},
+    "state": {"enum": ["NOT_RUN_TEMPLATE", "FINAL_ACTIVATION_VALIDATED_READY_FOR_DISTINCT_G0_REGISTRATION"]}
+  },
+  "allOf": [
+    {
+      "if": {
+        "type": "object",
+        "required": ["state"],
+        "properties": {"state": {"const": "NOT_RUN_TEMPLATE"}}
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "final_activation_id": {"type": "null"},
+          "binding_id": {"type": "null"},
+          "record_digest": {"type": "null"},
+          "validated_at_utc": {"type": "null"},
+          "validated_boot_session_id": {"type": "null"},
+          "validated_monotonic_ns": {"type": "null"},
+          "enforcement_admission_record_digest": {"type": "null"},
+          "final_activation_authorization_status_receipt_digest": {"type": "null"},
+          "aggregate_commitment_digest": {"type": "null"},
+          "slot_admission_clock_receipt_digest": {"type": "null"},
+          "finality_timing_receipt_digest": {"type": "null"},
+          "sector12_5_finality_receipt_digest": {"type": "null"},
+          "chain_final_event_id": {"type": "null"},
+          "computed_terminal": {"type": "null"}
+        }
+      },
+      "else": {
+        "type": "object",
+        "properties": {
+          "final_activation_id": {"$ref": "#/$defs/string"},
+          "binding_id": {"$ref": "#/$defs/string"},
+          "record_digest": {"$ref": "#/$defs/digest"},
+          "validated_at_utc": {"$ref": "#/$defs/utc"},
+          "validated_boot_session_id": {"$ref": "#/$defs/string"},
+          "validated_monotonic_ns": {"$ref": "#/$defs/decimal"},
+          "enforcement_admission_record_digest": {"$ref": "#/$defs/digest"},
+          "final_activation_authorization_status_receipt_digest": {"$ref": "#/$defs/digest"},
+          "aggregate_commitment_digest": {"$ref": "#/$defs/digest"},
+          "slot_admission_clock_receipt_digest": {"$ref": "#/$defs/digest"},
+          "finality_timing_receipt_digest": {"$ref": "#/$defs/digest"},
+          "sector12_5_finality_receipt_digest": {"$ref": "#/$defs/digest"},
+          "chain_final_event_id": {"$ref": "#/$defs/string"},
+          "computed_terminal": {"const": "LIVE_SECTOR14_LOCAL_TEE"},
+          "state": {"const": "FINAL_ACTIVATION_VALIDATED_READY_FOR_DISTINCT_G0_REGISTRATION"}
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "string": {"type": "string", "minLength": 1},
+    "digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "decimal": {"type": "string", "pattern": "^(0|[1-9][0-9]*)$"},
+    "utc": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d{3})?Z$"},
+    "nullableString": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/string"}]},
+    "nullableDigest": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/digest"}]},
+    "nullableDecimal": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/decimal"}]},
+    "nullableUtc": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/utc"}]}
+  }
+}

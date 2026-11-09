@@ -1,0 +1,215 @@
+{
+  "workflow": {
+    "title": "S26 playable CERG runtime successor — exact integration and independent audit",
+    "intent": "Owner request 2026-09-30: make S26 a playable unit with CERG-R(ASe)LDLOMLAN. Implement isolated successor, verify it, independently audit, bind exact bytes, and prepare the separately gated real canary. This package does not authorize provider spend or production activation."
+  },
+  "work_order": {
+    "title": "S26 runtime contract 86bd8f82 implementation to canary-ready",
+    "allocation_mode": "AUTO_SAFE",
+    "receipt_quorum": 2
+  },
+  "waves": [
+    {
+      "ordinal": 1,
+      "title": "Local successor and resource/provider admission design in parallel",
+      "lanes": [
+        {
+          "key": "c0-build",
+          "title": "C0 isolated successor implementation"
+        },
+        {
+          "key": "g0-preflight",
+          "title": "G0 integration/resource read-only preflight"
+        }
+      ],
+      "tasks": [
+        {
+          "key": "implement-runtime",
+          "lane": "c0-build",
+          "title": "Implement S26 continuation adapter and explicit CERG successor command",
+          "description": "Bound contract /Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/runtime-selection/RUNTIME_INTEGRATION_CONTRACT_PROPOSED.20260930T104700Z.v1.json sha256 86bd8f82dbec23a33cafde463cc90e8f886362e731b2c75509eec438b630ce57. Preserve historical product/source/Registry bytes. No membrane.py import, paid provider, Graphify rebuild, Path-1/Cosmos/Netlify/RFI send, canonical promotion or product GREEN/LIVE. Implement RT1/RT2 in cerg_s26 namespace; compose existing S13 controller, not a second controller. Implement real backend boundary without invoking it; enforce source catalog/span/five-lens/M06/phase/journal/canned-output guards. Add offline full-path and adversarial tests, owner manual, exact module/target manifest. Acceptance is C0_IMPLEMENTATION_COMPLETE_NOT_AUDIT_PASS, not production-playable. Never mutate bin/cerg.",
+          "preferred_root": "C0",
+          "risk": "LOCAL_LOW",
+          "depends_on": [],
+          "scopes": [
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0",
+              "mode": "WRITE"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/bin/cerg-s26",
+              "mode": "WRITE"
+            },
+            {
+              "resource": "process:s26-offline-runtime-tests",
+              "mode": "EXECUTE"
+            }
+          ]
+        },
+        {
+          "key": "integration-preflight",
+          "lane": "g0-preflight",
+          "title": "Resolve exact runtime-selection, provider-canon and M06 admission prerequisites",
+          "description": "Bound contract /Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/runtime-selection/RUNTIME_INTEGRATION_CONTRACT_PROPOSED.20260930T104700Z.v1.json sha256 86bd8f82dbec23a33cafde463cc90e8f886362e731b2c75509eec438b630ce57. Preserve historical product/source/Registry bytes. No membrane.py import, paid provider, Graphify rebuild, Path-1/Cosmos/Netlify/RFI send, canonical promotion or product GREEN/LIVE. Read-only host and provider/artifact inspection. Resolve EDC-02 Claude/OpenAI alternation versus local-model design without inventing exception. Identify current model/profile and Spark 3.5.7 collector, residency/unload isolation, input/output custodians, G0 gateway/lease references. Return current exact gaps or a non-executing canary admission contract; no M06 fabrication. Do not start services or pull a model.",
+          "preferred_root": "G0",
+          "risk": "LOCAL_LOW",
+          "depends_on": [],
+          "scopes": [
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/knowledge/regex/canon",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/runtime",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/state/g0/s26/runtime-selection-20260930",
+              "mode": "WRITE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ordinal": 2,
+      "title": "One designated independent implementation audit",
+      "lanes": [
+        {
+          "key": "a0-audit",
+          "title": "A0 exact implementation audit"
+        }
+      ],
+      "tasks": [
+        {
+          "key": "audit-runtime",
+          "lane": "a0-audit",
+          "title": "Audit frozen S26 runtime successor independently",
+          "description": "Bound contract /Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/runtime-selection/RUNTIME_INTEGRATION_CONTRACT_PROPOSED.20260930T104700Z.v1.json sha256 86bd8f82dbec23a33cafde463cc90e8f886362e731b2c75509eec438b630ce57. Preserve historical product/source/Registry bytes. No membrane.py import, paid provider, Graphify rebuild, Path-1/Cosmos/Netlify/RFI send, canonical promotion or product GREEN/LIVE. Audit RT1/RT2 and G0 preflight against exact candidate and contract. Replay offline tests without provider work. Old consider-only PASS cannot be reused. Return PASS or exact missList with module/manifest/test-evidence hashes; no custody or live selection claim.",
+          "preferred_root": "A0",
+          "risk": "LOCAL_LOW",
+          "depends_on": [
+            "implement-runtime",
+            "integration-preflight"
+          ],
+          "scopes": [
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/state/g0/s26/runtime-selection-20260930",
+              "mode": "READ"
+            },
+            {
+              "resource": "process:s26-independent-offline-tests",
+              "mode": "EXECUTE"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/state/a0/s26/runtime-selection-20260930",
+              "mode": "WRITE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ordinal": 3,
+      "title": "Exact G0 integration-candidate binding after audit",
+      "lanes": [
+        {
+          "key": "g0-bind",
+          "title": "G0 successor binding"
+        }
+      ],
+      "tasks": [
+        {
+          "key": "bind-runtime",
+          "lane": "g0-bind",
+          "title": "Bind exact audited S26 runtime candidate, not live activation",
+          "description": "Bound contract /Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/runtime-selection/RUNTIME_INTEGRATION_CONTRACT_PROPOSED.20260930T104700Z.v1.json sha256 86bd8f82dbec23a33cafde463cc90e8f886362e731b2c75509eec438b630ce57. Preserve historical product/source/Registry bytes. No membrane.py import, paid provider, Graphify rebuild, Path-1/Cosmos/Netlify/RFI send, canonical promotion or product GREEN/LIVE. Only if designated A0 PASS binds exact successor bytes: create-once G0 binding recording package namespace, executable closure, predecessor, proposed product target and remaining canary/provider/resource gates. Do not turn audit binding into activation; use fresh office and scoped custody.",
+          "preferred_root": "G0",
+          "risk": "LOCAL_LOW",
+          "depends_on": [
+            "audit-runtime"
+          ],
+          "scopes": [
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/state/a0/s26/runtime-selection-20260930",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/state/g0/s26/runtime-selection-20260930",
+              "mode": "WRITE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ordinal": 4,
+      "title": "C0 readback and exact separately gated real canary request",
+      "lanes": [
+        {
+          "key": "c0-canary-request",
+          "title": "C0 canary request, no invocation"
+        }
+      ],
+      "tasks": [
+        {
+          "key": "canary-request",
+          "lane": "c0-canary-request",
+          "title": "Read back G0 binding and prepare exact real S26 product canary request",
+          "description": "Bound contract /Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/runtime-selection/RUNTIME_INTEGRATION_CONTRACT_PROPOSED.20260930T104700Z.v1.json sha256 86bd8f82dbec23a33cafde463cc90e8f886362e731b2c75509eec438b630ce57. Preserve historical product/source/Registry bytes. No membrane.py import, paid provider, Graphify rebuild, Path-1/Cosmos/Netlify/RFI send, canonical promotion or product GREEN/LIVE. Verify G0 binding; select no provider by assumption. Prepare exact fresh run/witness/model/profile/600s-or-measured horizon/resource predicates and request lawful G0 admission. Include actual Spark execution/unload, raw output persistence, candidate, A0 live-execution audit, G0 registration and M07 reachability evidence. Fail closed on unresolved provider canon, spend, residency or freshness. No call or activation in this task; full objective remains incomplete until later RT6/RT7.",
+          "preferred_root": "C0",
+          "risk": "LOCAL_LOW",
+          "depends_on": [
+            "bind-runtime"
+          ],
+          "scopes": [
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/state/g0/s26/runtime-selection-20260930",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/state/c0/s26/runtime-selection-20260930",
+              "mode": "WRITE"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

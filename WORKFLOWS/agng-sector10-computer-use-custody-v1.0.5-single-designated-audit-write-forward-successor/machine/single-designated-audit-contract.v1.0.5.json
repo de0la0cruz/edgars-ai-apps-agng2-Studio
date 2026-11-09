@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR10_SINGLE_DESIGNATED_AUDIT_CONTRACT",
+  "protocol": "AGNG-SECTOR10-COMPUTER-USE-CUSTODY/1.0.0",
+  "packageVersion": "1.0.5",
+  "packageStatus": "CANDIDATE_NOT_ACTIVE",
+  "ownerRuling": {
+    "singleDesignatedAuditSha256": "6e40c8ab4d0deef7faae75b232e8cc48e8bd5625dbdbd06369feb09c3a775d31",
+    "executionAuthoritySha256": "46282c5568f9fa09d5441853a350adcb0939eed90148e5645f4008f328ed6c1e"
+  },
+  "frozenTuple": {
+    "candidateDigest": "7798cf6919227413c0d5fe02af7079747c53fa2cd327148eb0c5ab06e9f195fa",
+    "candidateDigestType": "SHA256_OF_V1_0_4_MANIFEST_SHA256",
+    "sourceBaseline": "b9c6c03eed86889ecbfb7f86101310bd635e3804a3a08e3a73cb2331c818488e",
+    "sourceBaselineType": "SHA256_OF_V1_0_3_MANIFEST_SHA256",
+    "authorityRevision": "OWNER_RULING_6e40c8ab_EXECUTION_AUTHORITY_46282c55",
+    "custodyRevision": "LIVE_AEN_TASK_CONTEXT_AT_CLAIM_ACCEPT_START",
+    "acceptancePredicate": "AUTHENTICATED_A0_ENDPOINT_MATCH_AND_TERMINAL_NAMESPACE_DISTINCT_MISMATCH_ZERO"
+  },
+  "designatedSemanticAuditor": "A0",
+  "semanticAuditCount": 1,
+  "semanticAuditScope": {
+    "authenticatedA0Endpoint": "agentastic://98C04EC8-C271-4A5E-8179-FCA33F789026/60C5A837-E8D5-4414-B7EA-E85721EF841D/A0",
+    "distinctLiveA0TerminalResource": "TERMINAL:7816818C-CC4A-4BDB-A505-D4BEF16B8E34",
+    "predecessorEvidence": {
+      "c0PublicationId": "pub_d0c6041965d74ae197505f4eb9b1b1bf",
+      "c0PublicationDigestSha256": "7aee01c0dbb6da5c50d151cda6d608e0a511a887cd8cf6deea3cb9b67c72eabd",
+      "g0ArtifactSha256": "2e7d7946b8722978021105487124d53b60c91e0784d9a083b9f5d0728df764d7",
+      "a0ArtifactSha256": "2e3830e24087a5aa8bbe533f6857aeacf10988e301629fdae3852685377f32a5"
+    }
+  },
+  "nonAuditRoles": {
+    "C0": "TRANSPORT_RECEIPT_AND_WRITE_FORWARD_RELEASE_ONLY",
+    "G0": "TRANSPORT_RECEIPT_THEN_ROOT_SPECIFIC_CURRENTNESS_ONLY",
+    "A0_AFTER_AUDIT": "AUDITOR_CUSTODY_RELEASE_AND_SUCCESSOR_HANDOFF_ONLY"
+  },
+  "reauditOnlyIf": [
+    "CANDIDATE_BYTES_CHANGED",
+    "SOURCE_BASELINE_CHANGED",
+    "MATERIAL_AUTHORITY_OR_CUSTODY_REVISION_CHANGED",
+    "AUDIT_CONTRACT_OR_ACCEPTANCE_PREDICATE_CHANGED",
+    "PRIOR_AUDIT_FACTUALLY_INVALID_OR_FRESHNESS_FAILED",
+    "DISTINCT_HIGHER_CONTROL_PREDICATE_REQUIRED",
+    "UNKNOWN_QUARANTINED_RECONCILIATION"
+  ],
+  "authorizedByThisContract": {
+    "singleSemanticAudit": true,
+    "exactByteTransportReceipts": true,
+    "postAuditWriteForwardArtifacts": true,
+    "materializeShadow": false,
+    "startShadow": false,
+    "w1ThroughW7": false,
+    "tccMutation": false,
+    "launchAgentOperation": false,
+    "providerInvocation": false,
+    "externalEffects": false
+  }
+}

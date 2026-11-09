@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "agng.cerg-rase-harness-membrane.PassageCandidate.v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["seg_id", "span", "method", "profile_sha256", "score", "citation_locus", "structure_kind", "evidence_class", "seg_id_is_citation"],
+  "properties": {
+    "seg_id": {"$ref": "#/$defs/sha256"},
+    "span": {
+      "type": "object", "additionalProperties": false,
+      "required": ["schema_version", "span_id", "source_snapshot_sha256", "witness_id", "source_sha256", "revision_id", "offset_unit", "start_byte", "end_byte"],
+      "properties": {
+        "schema_version": {"const": "1.0.0"},
+        "span_id": {"$ref": "#/$defs/sha256"},
+        "source_snapshot_sha256": {"$ref": "#/$defs/sha256"},
+        "witness_id": {"type": "string", "minLength": 1},
+        "source_sha256": {"$ref": "#/$defs/sha256"},
+        "revision_id": {"type": "string", "minLength": 1},
+        "offset_unit": {"const": "UTF8_BYTE"},
+        "start_byte": {"type": "integer", "minimum": 0},
+        "end_byte": {"type": "integer", "minimum": 1}
+      }
+    },
+    "method": {"const": "ATTESTED_NATIVE_STRUCTURE"},
+    "profile_sha256": {"$ref": "#/$defs/sha256"},
+    "score": {"type": "number", "minimum": 0, "maximum": 1},
+    "citation_locus": {"type": "string", "minLength": 1},
+    "structure_kind": {"type": "string", "minLength": 1},
+    "evidence_class": {"const": "PASSAGE_CANDIDATE"},
+    "seg_id_is_citation": {"const": false}
+  },
+  "$defs": {"sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

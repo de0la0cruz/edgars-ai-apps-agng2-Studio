@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "agng.cosmos-il.capsule-permit.v1",
+  "title": "COSMOS-IL one-shot capsule permit",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "capsule_id",
+    "source_message_id",
+    "performative",
+    "input_sha256",
+    "one_shot",
+    "execution_allowed",
+    "consumed"
+  ],
+  "properties": {
+    "schema": { "const": "agng.cosmos-il.capsule-permit.v1" },
+    "capsule_id": { "type": "string" },
+    "source_message_id": { "type": "string" },
+    "performative": { "type": "string" },
+    "input_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "one_shot": { "const": true },
+    "execution_allowed": { "type": "boolean" },
+    "consumed": { "type": "boolean" }
+  }
+}

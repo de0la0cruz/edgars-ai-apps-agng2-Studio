@@ -1,0 +1,203 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "C0_AUTHENTICATED_CUSTODY_RECOVERY_ADAPTER_CANDIDATE",
+  "createdAtUtc": "2026-10-06 13:57:04 UTC",
+  "taskId": "task_d082ece3b73a46d486544e7baf062ab5",
+  "workflowId": "wf_df3a6bc6c76c450594b8f3370edd47e5",
+  "root": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng3z-signed-custody-recovery-adapter-20261006",
+  "files": [
+    {
+      "path": "adapter.test.mjs",
+      "sha256": "c43827befe6e84f6e0e834f9af88f9741d2b69b829c39ff9f82d1c8eac9de33c",
+      "bytes": 13045
+    },
+    {
+      "path": "authenticated-live-adapter",
+      "sha256": "5291d3d8284ab77fe0a2fd94d45498a1b8f1457a4e2a52d02384824b18830576",
+      "bytes": 88
+    },
+    {
+      "path": "common.mjs",
+      "sha256": "1d5bda059c3637517b863619d43bce17ed17afb194da12cd32e45e47ed7971d4",
+      "bytes": 656
+    },
+    {
+      "path": "evidence/development-history.json",
+      "sha256": "362b369345aa4f20c50828594024b5f349bdda5ee5d65dea51d3334df81233af",
+      "bytes": 503
+    },
+    {
+      "path": "evidence/test-run-1.txt",
+      "sha256": "11de0ab700f25abcc0ad9af8cc8272a7dc55a462d7de00d51b70c2015754e5a4",
+      "bytes": 7117
+    },
+    {
+      "path": "evidence/test-run-2.txt",
+      "sha256": "cdd13a8e2c2a79306ca89d01bac06049fa42c323c7f291d3db280713d1d978e1",
+      "bytes": 7109
+    },
+    {
+      "path": "evidence/test-run-3.txt",
+      "sha256": "cb95b3877b9cbf2b99d09d07e28966711e1b816cd37fd141ae6178b1d25fb8a6",
+      "bytes": 8328
+    },
+    {
+      "path": "evidence/test-run-4.txt",
+      "sha256": "8299a1c01a26959ff4b42a2d6ceb3179330989a74c535309d15776e0d39cfcb7",
+      "bytes": 8332
+    },
+    {
+      "path": "evidence/test-run-5.txt",
+      "sha256": "9b29f05a29822aa60243982c2d7f1be46698b327841ae1c8c18b493c5f901430",
+      "bytes": 7372
+    },
+    {
+      "path": "evidence/test-run-6.txt",
+      "sha256": "f3b5dcf6cad50983d028ecc32b666e3225432816e8199dfd86c104199d9092fe",
+      "bytes": 7378
+    },
+    {
+      "path": "fixture.mjs",
+      "sha256": "b8620249b3d8d3056390a6f18489ae06c60b18bb850f974e217a738bd83a4d15",
+      "bytes": 7476
+    },
+    {
+      "path": "live-entry.mjs",
+      "sha256": "527ce9206a2a7f4850960fe528a37c05a456a5ea5298926f31a21257c5767c16",
+      "bytes": 3253
+    },
+    {
+      "path": "live-gates.mjs",
+      "sha256": "7304e283dbad7399928afde263fe670ff440cbf6d452159c8bf81690b8b1748d",
+      "bytes": 11496
+    },
+    {
+      "path": "offline-fixture-test-runner",
+      "sha256": "2d1eef07ce2eaaca169c43432e2562ca1565f65a45088bd9f761afb0194f6a25",
+      "bytes": 64
+    },
+    {
+      "path": "offline-fixture-test-runner.mjs",
+      "sha256": "669473a6a1bc3ad378c9effc1e26fecd815da6004eb7862958cd47e415247b38",
+      "bytes": 3268
+    },
+    {
+      "path": "package.json",
+      "sha256": "7fd253eb354e761d9dedb1035daef65d156147862398e71bf4d408bbbf5ac897",
+      "bytes": 174
+    },
+    {
+      "path": "policy.mjs",
+      "sha256": "cea1022be83fc26bb603b3448c858e2b9896018fea9aaeb9d13e09fd7fa5eb78",
+      "bytes": 1995
+    },
+    {
+      "path": "predecessors.json",
+      "sha256": "fed27989fdf5af77d0cf92f224506f31e8e3cfa7210eea1650c9a7d481551cfc",
+      "bytes": 3736
+    },
+    {
+      "path": "process-identity.mjs",
+      "sha256": "7e9531f75cbc07e5bc576bb9dfe76f51555c7a9512bac42fe02104604a7fabf1",
+      "bytes": 3540
+    },
+    {
+      "path": "README.md",
+      "sha256": "ecc8833c0fc6b820ac6d59d7c848fbb4c541ae365f99714101763939379f4c50",
+      "bytes": 7005
+    },
+    {
+      "path": "recovery.mjs",
+      "sha256": "47a612261062e627beb1d9ce5d083daa99fcb13e18f5cf014a5ea28019afb278",
+      "bytes": 22387
+    },
+    {
+      "path": "recovery.test.mjs",
+      "sha256": "d8cc36ae296be8e21368d45d740acdb5cfdd709915f5a5c4d5754b9d8b234b66",
+      "bytes": 14329
+    },
+    {
+      "path": "suite.mjs",
+      "sha256": "3c35bf0ad6458ee6e39c7e910380024eac92e62cdcbd8a21fd4f515db0406242",
+      "bytes": 60
+    }
+  ],
+  "predecessorInventoryBefore": {
+    "WORKFLOWS/aen-triad-mcp-workflow/src/service.js": "f2abea320c97b061c3752b34f110c5064b6859a48a4844a3c913710c0573cf68",
+    "WORKFLOWS/aen-triad-mcp-workflow/src/mcp-server.js": "55698175df98991dceacb55469d349acfd20af08866a8ab583b49d2f1596c62c",
+    "WORKFLOWS/aen-triad-mcp-workflow/src/cli.js": "285b6a61d7603429387decedaad0fd823fc7468a9bbccd2079c0b4d99365725f",
+    "WORKFLOWS/aen-triad-mcp-workflow/src/ledger.js": "884ca3596838960e66e19835fd8ba5fa896dbab398b7bd2250224008598c0328",
+    "WORKFLOWS/aen-triad-mcp-workflow/src/owner-key.js": "ad111a145cc285a7e501a2cf571fae1483a721fb21bea3693430a329e26ac668",
+    "WORKFLOWS/aen-triad-mcp-workflow/src/util.js": "1938f44a6a6a0912a05140196487bb99f51c0c2112562a3f4dbace6931def720",
+    "WORKFLOWS/aen-triad-mcp-workflow/src/constants.js": "36b41314512f2e3a9746d6db0a71e6cc15b21c6a3a32f9e601632ce24a3350ea",
+    "WORKFLOWS/aen-triad-mcp-workflow/migrations/001_init.sql": "a38dcf1d8e33e058814ae13c41f811cbafa948ba856195702c7578a9e213d9d0",
+    "WORKFLOWS/aen-triad-mcp-workflow/scripts/custody-recovery-once.mjs": "2af5479c4d84e6376a238bf511bf14a610d41bb21075cfa40b0cd39494df0fea",
+    "docs/ARCHITECTURE.md": "b664d6223e62fd266ec0b75d969da92d33f732f0c3a343cb14f46eac062bc4e6",
+    "docs/SECURITY.md": "6cf66efa6fc6dc055b74f9d7d713ea6c32bccab81bfcea3b947da6353b5fae0f",
+    "WORKFLOWS/agng3z-signed-custody-recovery-handler-20261006/package.json": "e8fa995572cd96e48ffe6fbbb393ea5ed1cdb252eeb8e7f211fff6769ef19bd3",
+    "WORKFLOWS/agng3z-signed-custody-recovery-handler-20261006/predecessors.json": "aca59377a6a38fb3932ff11f646c8fd0c5983196383506e0c2b293e9c055d9cb",
+    "WORKFLOWS/agng3z-signed-custody-recovery-handler-20261006/recovery.mjs": "cf7684dc16cba7e9ffd0ec38b218abbdc6e3e11e6b4a38451c89933513d71d2d",
+    "WORKFLOWS/agng3z-signed-custody-recovery-handler-20261006/fixture.mjs": "8474eb1d276a2f70e2f5e1b01650e27f94c4949eae4093cfc7d306abb2e00f88",
+    "WORKFLOWS/agng3z-signed-custody-recovery-handler-20261006/recovery.test.mjs": "4ae90bbb99195ca2f44bc5e56c0e29469f6b11de038923586541b7c6603bb3f1",
+    "WORKFLOWS/agng3z-signed-custody-recovery-handler-20261006/offline-fixture-test-runner.mjs": "7f12ad2323b98dc93eb3cf688fad9638b6314a2968fee493323fdd7c95ceea67",
+    "WORKFLOWS/agng3z-signed-custody-recovery-handler-20261006/README.md": "b16d61f169daeac82ccf16fcb09737469c10abe744806f3751b06ccb8a84dc59",
+    "WORKFLOWS/agng3z-signed-custody-recovery-handler-20261006/evidence/development-test-history.json": "714b5434dbca6a53b25f5964d65c7c13f35a478489a776d3c3aab9e3cbfabdbe",
+    "WORKFLOWS/agng3z-signed-custody-recovery-handler-20261006/evidence/final-test-run-1.txt": "9a32c5d69c0ce3b43ed31385490779d7e4ded0db82d491b683115de82e9aea63",
+    "WORKFLOWS/agng3z-signed-custody-recovery-handler-20261006/evidence/final-test-run-2.txt": "77ff170d6af5cf9b3d8d54f6900cf500dd8aa818d1d5b3caef0804b9384c8672",
+    "WORKFLOWS/agng3z-signed-custody-recovery-handler-20261006/evidence/final-test-run-3.txt": "7e8e211dc05b6842af847f44a8248fba937cee76a775121715abb0a7fe7415a6",
+    "WORKFLOWS/agng3z-signed-custody-recovery-handler-20261006/evidence/final-test-run-4.txt": "d8ea3a3a7587ff09c41fff6898bbc2f6d0fdeb4f0fcd6fd7bb887fa1d9e64076",
+    "WORKFLOWS/agng3z-signed-custody-recovery-handler-20261006/MANIFEST.20261006T121348Z.v1.json": "e62ebb8f277ba293714f874cb0982067b99569942ea26e65c5d50b8c78144085",
+    ".agng/state/a0/s26/agng3z-custody-recovery-handler-audit-20261006/A0_AGNG3Z_SIGNED_CUSTODY_RECOVERY_CONTRACT_AUDIT.20261006T123830Z.v1.json": "10a8383bf9b5bb7c18bb0a8835913bd5776cb6ee9ea1a0bbc39052e737812b61",
+    ".agng/state/c0/s26/agng3z-custody-recovery-handler-20261006/C0_AGNG3Z_CUSTODY_RECOVERY_HANDLER_IMPLEMENTATION.20261006T121348Z.v1.json": "9deaab8f227455ea960cf4384922a43e1820b8e7878c2201977b4feb57fa3487"
+  },
+  "predecessorInventoryAfter": {
+    "WORKFLOWS/aen-triad-mcp-workflow/src/service.js": "f2abea320c97b061c3752b34f110c5064b6859a48a4844a3c913710c0573cf68",
+    "WORKFLOWS/aen-triad-mcp-workflow/src/mcp-server.js": "55698175df98991dceacb55469d349acfd20af08866a8ab583b49d2f1596c62c",
+    "WORKFLOWS/aen-triad-mcp-workflow/src/cli.js": "285b6a61d7603429387decedaad0fd823fc7468a9bbccd2079c0b4d99365725f",
+    "WORKFLOWS/aen-triad-mcp-workflow/src/ledger.js": "884ca3596838960e66e19835fd8ba5fa896dbab398b7bd2250224008598c0328",
+    "WORKFLOWS/aen-triad-mcp-workflow/src/owner-key.js": "ad111a145cc285a7e501a2cf571fae1483a721fb21bea3693430a329e26ac668",
+    "WORKFLOWS/aen-triad-mcp-workflow/src/util.js": "1938f44a6a6a0912a05140196487bb99f51c0c2112562a3f4dbace6931def720",
+    "WORKFLOWS/aen-triad-mcp-workflow/src/constants.js": "36b41314512f2e3a9746d6db0a71e6cc15b21c6a3a32f9e601632ce24a3350ea",
+    "WORKFLOWS/aen-triad-mcp-workflow/migrations/001_init.sql": "a38dcf1d8e33e058814ae13c41f811cbafa948ba856195702c7578a9e213d9d0",
+    "WORKFLOWS/aen-triad-mcp-workflow/scripts/custody-recovery-once.mjs": "2af5479c4d84e6376a238bf511bf14a610d41bb21075cfa40b0cd39494df0fea",
+    "docs/ARCHITECTURE.md": "b664d6223e62fd266ec0b75d969da92d33f732f0c3a343cb14f46eac062bc4e6",
+    "docs/SECURITY.md": "6cf66efa6fc6dc055b74f9d7d713ea6c32bccab81bfcea3b947da6353b5fae0f",
+    "WORKFLOWS/agng3z-signed-custody-recovery-handler-20261006/package.json": "e8fa995572cd96e48ffe6fbbb393ea5ed1cdb252eeb8e7f211fff6769ef19bd3",
+    "WORKFLOWS/agng3z-signed-custody-recovery-handler-20261006/predecessors.json": "aca59377a6a38fb3932ff11f646c8fd0c5983196383506e0c2b293e9c055d9cb",
+    "WORKFLOWS/agng3z-signed-custody-recovery-handler-20261006/recovery.mjs": "cf7684dc16cba7e9ffd0ec38b218abbdc6e3e11e6b4a38451c89933513d71d2d",
+    "WORKFLOWS/agng3z-signed-custody-recovery-handler-20261006/fixture.mjs": "8474eb1d276a2f70e2f5e1b01650e27f94c4949eae4093cfc7d306abb2e00f88",
+    "WORKFLOWS/agng3z-signed-custody-recovery-handler-20261006/recovery.test.mjs": "4ae90bbb99195ca2f44bc5e56c0e29469f6b11de038923586541b7c6603bb3f1",
+    "WORKFLOWS/agng3z-signed-custody-recovery-handler-20261006/offline-fixture-test-runner.mjs": "7f12ad2323b98dc93eb3cf688fad9638b6314a2968fee493323fdd7c95ceea67",
+    "WORKFLOWS/agng3z-signed-custody-recovery-handler-20261006/README.md": "b16d61f169daeac82ccf16fcb09737469c10abe744806f3751b06ccb8a84dc59",
+    "WORKFLOWS/agng3z-signed-custody-recovery-handler-20261006/evidence/development-test-history.json": "714b5434dbca6a53b25f5964d65c7c13f35a478489a776d3c3aab9e3cbfabdbe",
+    "WORKFLOWS/agng3z-signed-custody-recovery-handler-20261006/evidence/final-test-run-1.txt": "9a32c5d69c0ce3b43ed31385490779d7e4ded0db82d491b683115de82e9aea63",
+    "WORKFLOWS/agng3z-signed-custody-recovery-handler-20261006/evidence/final-test-run-2.txt": "77ff170d6af5cf9b3d8d54f6900cf500dd8aa818d1d5b3caef0804b9384c8672",
+    "WORKFLOWS/agng3z-signed-custody-recovery-handler-20261006/evidence/final-test-run-3.txt": "7e8e211dc05b6842af847f44a8248fba937cee76a775121715abb0a7fe7415a6",
+    "WORKFLOWS/agng3z-signed-custody-recovery-handler-20261006/evidence/final-test-run-4.txt": "d8ea3a3a7587ff09c41fff6898bbc2f6d0fdeb4f0fcd6fd7bb887fa1d9e64076",
+    "WORKFLOWS/agng3z-signed-custody-recovery-handler-20261006/MANIFEST.20261006T121348Z.v1.json": "e62ebb8f277ba293714f874cb0982067b99569942ea26e65c5d50b8c78144085",
+    ".agng/state/a0/s26/agng3z-custody-recovery-handler-audit-20261006/A0_AGNG3Z_SIGNED_CUSTODY_RECOVERY_CONTRACT_AUDIT.20261006T123830Z.v1.json": "10a8383bf9b5bb7c18bb0a8835913bd5776cb6ee9ea1a0bbc39052e737812b61",
+    ".agng/state/c0/s26/agng3z-custody-recovery-handler-20261006/C0_AGNG3Z_CUSTODY_RECOVERY_HANDLER_IMPLEMENTATION.20261006T121348Z.v1.json": "9deaab8f227455ea960cf4384922a43e1820b8e7878c2201977b4feb57fa3487"
+  },
+  "tests": {
+    "finalRuns": [
+      "evidence/test-run-5.txt",
+      "evidence/test-run-6.txt"
+    ],
+    "testsPerRun": 105,
+    "passedPerRun": 105,
+    "failedPerRun": 0,
+    "preliminaryAndFailedHistoryPreserved": true,
+    "offlineOnly": true,
+    "productionLifecycleExecuted": false
+  },
+  "liveApplied": false,
+  "passClaimed": false,
+  "admitted": false,
+  "integrated": false,
+  "green": false,
+  "live": false,
+  "productGreen": false,
+  "productLive": false,
+  "path1Hold": true,
+  "nextExact": "A0_DESIGNATED_CHANGED_LIVE_ADAPTER_CONTRACT_AUDIT_THEN_G0_APPLY_IF_PASS"
+}

@@ -1,0 +1,164 @@
+{
+  "workflow": {
+    "title": "Sector 10 v1.0.4 authenticated A0 endpoint correction and three-root read-only join",
+    "intent": "Verify the narrow v1.0.4 successor that restores A0's authenticated AEN endpoint while retaining the distinct live Agentastic terminal resource, then close an exact three-root mismatch-zero join without entering W1-W7"
+  },
+  "work_orders": [
+    {
+      "key": "sector10-v104-authenticated-a0-endpoint-join",
+      "title": "Independently verify authenticated identity and live-pane namespace separation",
+      "allocation_mode": "OWNER_ONLY",
+      "receipt_quorum": 2,
+      "waves": [
+        {
+          "ordinal": 1,
+          "title": "Three disjoint immutable source, identity and host-pane readbacks",
+          "lanes": [
+            {
+              "key": "c0-source",
+              "title": "C0 immutable successor and evidence verification"
+            },
+            {
+              "key": "a0-audit",
+              "title": "A0 independent identity and resource-namespace audit"
+            },
+            {
+              "key": "g0-host",
+              "title": "G0 independent live-pane and AEN readback"
+            }
+          ],
+          "tasks": [
+            {
+              "key": "sector10-v104-c0-source-evidence-verify",
+              "lane": "c0-source",
+              "title": "Verify the exact v1.0.4 source correction and bound predecessor evidence",
+              "description": "Read-only. Verify the complete immutable package and prove that its only nonmechanical predecessor delta changes config roots[A0].endpointId from pane UUID 7816818C-CC4A-4BDB-A505-D4BEF16B8E34 to authenticated AEN endpoint 60C5A837-E8D5-4414-B7EA-E85721EF841D while retaining TERMINAL:7816818C-CC4A-4BDB-A505-D4BEF16B8E34. Bind C0 pub_d0c6041965d74ae197505f4eb9b1b1bf digest 7aee01c0dbb6da5c50d151cda6d608e0a511a887cd8cf6deea3cb9b67c72eabd, G0 artifact SHA 2e7d7946b8722978021105487124d53b60c91e0784d9a083b9f5d0728df764d7 and A0 artifact SHA 2e3830e24087a5aa8bbe533f6857aeacf10988e301629fdae3852685377f32a5. Publish mismatch-zero or a typed blocker. No mutation, attestation, W1-W7, install or external effect.",
+              "preferred_root": "C0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": [],
+              "scopes": [
+                {
+                  "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.4-authenticated-a0-endpoint-successor",
+                  "mode": "READ"
+                },
+                {
+                  "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/fork-a/g0/w8/G0_SECTOR10_V103_AGENTASTIC_BINDING_READBACK.20260816T112542Z.v1.json",
+                  "mode": "READ"
+                },
+                {
+                  "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/fork-a/a0/path1/A0_V103_L18_BREAKS_A0_BROKER_ACCESS_L53_IS_CORRECT.v1.json",
+                  "mode": "READ"
+                },
+                {
+                  "resource": "service:aen-publication-pub_d0c6041965d74ae197505f4eb9b1b1bf",
+                  "mode": "READ"
+                },
+                {
+                  "resource": "service:aen-triad-mcp-current-status",
+                  "mode": "READ"
+                }
+              ]
+            },
+            {
+              "key": "sector10-v104-a0-identity-resource-audit",
+              "lane": "a0-audit",
+              "title": "Independently audit A0 identity and live-terminal resource separation",
+              "description": "Read-only. Authenticated A0 verifies that config roots[A0].endpointId equals its current AEN endpoint 60C5A837-E8D5-4414-B7EA-E85721EF841D, that TERMINAL:7816818C-CC4A-4BDB-A505-D4BEF16B8E34 remains the observed live GUI pane, and that broker identity/readback comparisons therefore remain executable without reattestation. Recompute the package and evidence digests and publish mismatch-zero or a typed blocker. Do not attest, edit, install, enter W1-W7 or emit an external effect.",
+              "preferred_root": "A0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": [],
+              "scopes": [
+                {
+                  "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.4-authenticated-a0-endpoint-successor",
+                  "mode": "READ"
+                },
+                {
+                  "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/fork-a/a0/path1/A0_V103_L18_BREAKS_A0_BROKER_ACCESS_L53_IS_CORRECT.v1.json",
+                  "mode": "READ"
+                },
+                {
+                  "resource": "process:agentastic-dev-read-only",
+                  "mode": "EXECUTE"
+                },
+                {
+                  "resource": "service:aen-triad-mcp-current-status",
+                  "mode": "READ"
+                }
+              ]
+            },
+            {
+              "key": "sector10-v104-g0-live-pane-readback",
+              "lane": "g0-host",
+              "title": "Independently verify all authenticated endpoints and live terminal resources",
+              "description": "Read-only. G0 uses the supported Agentastic dev interface and fresh aen_status to prove C0/A0/G0 authenticated endpoint identities separately from the live terminal resource UUIDs. Verify the v1.0.4 config, C0 pub_d0c6041965d74ae197505f4eb9b1b1bf and exact predecessor G0/A0 artifact digests. Publish mismatch-zero or the exact divergence. Do not install, materialize, start, attest, change TCC, touch LaunchAgent state, enter W1-W7 or emit an external effect.",
+              "preferred_root": "G0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": [],
+              "scopes": [
+                {
+                  "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.4-authenticated-a0-endpoint-successor",
+                  "mode": "READ"
+                },
+                {
+                  "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/fork-a/g0/w8/G0_SECTOR10_V103_AGENTASTIC_BINDING_READBACK.20260816T112542Z.v1.json",
+                  "mode": "READ"
+                },
+                {
+                  "resource": "process:agentastic-dev-read-only",
+                  "mode": "EXECUTE"
+                },
+                {
+                  "resource": "service:aen-triad-mcp-current-status",
+                  "mode": "READ"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ordinal": 2,
+          "title": "Three-root exact host-binding mismatch-zero join",
+          "lanes": [
+            {
+              "key": "c0-join",
+              "title": "C0 immutable three-root join"
+            }
+          ],
+          "tasks": [
+            {
+              "key": "sector10-v104-c0-host-binding-join",
+              "lane": "c0-join",
+              "title": "Seal v1.0.4 authenticated identity and live-resource mismatch-zero",
+              "description": "Consume the three independently verified publications. Require identical package manifest and evidence digests, current epoch/fence, each authenticated AEN root identity, each independently observed live Agentastic terminal resource, mismatchCount=0, and terminal SECTOR10_V104_HOST_BINDING_THREE_ROOT_MISMATCH_ZERO_CANDIDATE_NOT_ACTIVE. Any difference is a typed blocker. This task cannot mutate source or host state, attest a root, install, materialize, start, enter W1-W7 or authorize an external effect.",
+              "preferred_root": "C0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": [
+                "sector10-v104-c0-source-evidence-verify",
+                "sector10-v104-a0-identity-resource-audit",
+                "sector10-v104-g0-live-pane-readback"
+              ],
+              "scopes": [
+                {
+                  "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.4-authenticated-a0-endpoint-successor",
+                  "mode": "READ"
+                },
+                {
+                  "resource": "service:aen-triad-mcp-current-status",
+                  "mode": "READ"
+                },
+                {
+                  "resource": "service:agentastic-supported-dev-interface",
+                  "mode": "READ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

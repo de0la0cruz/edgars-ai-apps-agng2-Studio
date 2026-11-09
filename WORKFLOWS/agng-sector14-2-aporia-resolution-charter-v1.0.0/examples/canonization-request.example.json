@@ -1,0 +1,11 @@
+{
+  "request_id": "CMR-MGX-OFFICE",
+  "fact_class": "ROLE_AND_LIFECYCLE",
+  "question": "What is the canonical office and lifecycle of M-GX?",
+  "locate_first": ["current role map", "installer prompts", "maintenance-office contracts", "AEN role registry"],
+  "owner_options_if_absent": ["EPHEMERAL_MAINTENANCE_OFFICE", "TEMPORARY_ROOT_AUTHORIZED_TOOL", "ONE_SHOT_INSTALLER_IDENTITY", "CHILD_LANE"],
+  "recommended_option": "EPHEMERAL_MAINTENANCE_OFFICE",
+  "recommended_constraints": ["identity M-GX/<operation-id>", "no approval", "no standing writer lease", "finite expiry", "mandatory retirement receipt"],
+  "capability_while_open": "NO_MGX_EXECUTION_OR_IDENTITY_CLAIM",
+  "related_aporia_ids": ["APORIA-24"]
+}

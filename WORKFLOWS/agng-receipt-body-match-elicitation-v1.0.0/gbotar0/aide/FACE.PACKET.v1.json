@@ -1,0 +1,17 @@
+{
+  "schema": "AGNG_GBOTAR0_AIDE_FACE_PACKET_V1",
+  "green": false,
+  "actuator": false,
+  "law": "WRITE_FORWARD.BOT.PACKET",
+  "oneRelayBot": true,
+  "loadOnto": ["Relay", "REGEX", "L1"],
+  "notNineNovels": true,
+  "summon": "look summon --slim",
+  "canSummonDead": true,
+  "inventSummonWorkaround": false,
+  "ownerStaysFull": true,
+  "speakSet": "SPEAK_SET.v1.json",
+  "entry": "ENTRY.v1.json",
+  "actScriptsOnBot": false,
+  "macOwnsClocks": true
+}

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "FORK_A_STEP3_STEP4_EXECUTION_PACKAGE_DISTRIBUTION_AUDIT",
+  "status": "PACKAGE_DISTRIBUTION_GREEN",
+  "generatedAtUtc": "2026-08-11T11:56:01Z",
+  "packageName": "FORK_A_STEP3_STEP4_EXECUTABLE_FREEZE_AND_OWNER_ACCEPTANCE_v1",
+  "manifest": {
+    "sha256": "d81d46eef4981ded86ca115d016aa977542da2f927c36fe1fa2ded283c01068e",
+    "bytes": 5550
+  },
+  "payload": {
+    "sha256": "ea065b6a91da1f82996c20c7784d2f33faa024bc4ceee40b4b59e1af7d8d1027",
+    "count": 19,
+    "bytes": 135355
+  },
+  "archive": {
+    "sha256": "d6868032def80eea21af87557ee2d91cd2ccb1f6aeeedcf699b620ec7e1129dd",
+    "bytes": 51307,
+    "detachedSidecarSha256": "1f7c9080e8cca6a948adfd7a787616becf0b95283bc5dec8b667805948332c71",
+    "deterministicIndependentRebuildEqual": true,
+    "cleanExtractionByteVerificationGreen": true
+  },
+  "embeddedStep1Authorization": {
+    "sha256": "b913a6bd9ffaa84cff9517733f72edb7dae041d433a360ea0a3cd47d389b71f8",
+    "archiveMemberCount": 7,
+    "verified": true
+  },
+  "verification": {
+    "packageVerifierStatus": "PACKAGE_VERIFY_GREEN",
+    "finalizerSelfTest": "PASS",
+    "strictJsonCount": 9,
+    "duplicateKeyCount": 0,
+    "symlinkOrSpecialFileCount": 0,
+    "cleanRoomBootstrapStatus": "BOOTSTRAP_COMPLETE",
+    "missingExternalArchiveOrSidecarDependencyCount": 0,
+    "sealedTwoPairBaseDependencyCount": 0
+  },
+  "effectBoundary": {
+    "step3SourceBuildTestAndLoopbackExecutionAuthorized": true,
+    "step4ConditionalDetachedAcceptanceAuthorized": true,
+    "step5LiveEffectAuthorized": false,
+    "packageDoesNotClaimStep3AlreadyExecutedAgainstAbsentLocalRepository": true
+  },
+  "retainedMismatchCount": 0
+}

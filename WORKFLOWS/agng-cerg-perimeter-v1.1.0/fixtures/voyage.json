@@ -1,0 +1,45 @@
+{
+  "synthetic": true,
+  "integration": "VOYAGE",
+  "model": "synthetic-unit-model",
+  "dimension": 2,
+  "query": [
+    1,
+    0
+  ],
+  "documents": [
+    {
+      "id": "a",
+      "vector": [
+        1,
+        0
+      ],
+      "chunk_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "id": "b",
+      "vector": [
+        0,
+        1
+      ],
+      "chunk_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    {
+      "id": "c",
+      "vector": [
+        -1,
+        0
+      ],
+      "chunk_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+    }
+  ],
+  "relevant_ids": [
+    "a"
+  ],
+  "baseline_ids": [
+    "b",
+    "a",
+    "c"
+  ],
+  "k": 1
+}

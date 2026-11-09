@@ -1,0 +1,37 @@
+# AGNG Sector 12.5 v1.3.0
+
+Protocol: `AGNG-SECTOR12.5-AIR-AEN-PUBLICATION-RING/1.3.0`
+
+This immutable candidate adds a package-bound live-header adapter and pinned
+Darwin verifier to the v1.2.0 complete-light-client source successor.
+
+The Go implementation pins Go 1.25.0/toolchain 1.25.12, CometBFT v1.0.1, and
+cometbft-db v1.0.1. It verifies from an Owner-accepted block hash with
+`SequentialVerification()`, an exact 86,400-second trusting period, one
+primary, and exactly two HTTPS witnesses. It separately validates both witness
+target signatures and fingerprints. Its provider wrapper refuses evidence
+broadcast, and its private store is namespaced by chain ID plus genesis digest.
+
+The adapter uses exact executable/source/policy/predecessor digests, no shell or
+PATH lookup, a random nonce and canonical input digest, strict one-result JSON,
+and a module-private ephemeral capability. It rejects caller proof booleans,
+symlinks, digest drift, expiry, malformed process output, and incomplete or
+disagreeing witness evidence.
+
+The checked-in light-client and adapter policies are intentionally unbound with
+`enabled=false`. Tests use deterministic synthetic validators, isolated fake
+processes, and temporary stores. No live endpoint, checkpoint, key,
+transaction, validator, or installed process is touched by package
+verification.
+
+The older 1,209,600-second value remains only as the offline publication-ring
+checkpoint-age constant. It is not the CometBFT trusting period.
+
+`npm test` runs the Node adapter/contract suite and Go cryptographic/fail-closed
+fixtures. `npm run verify` checks the frozen manifest, the byte-intact v1.2.0
+predecessor, pinned executable and source locks, policy boundaries, and
+dependency pins.
+
+Successful package verification means only
+`SECTOR12_5_V1_3_LIVE_HEADER_VERIFIER_SOURCE_SUCCESSOR_CANDIDATE_NOT_BOUND`.
+It is not W4 product inclusion, Gate 4 PASS, n8, GREEN, LIVE, or runtime binding.

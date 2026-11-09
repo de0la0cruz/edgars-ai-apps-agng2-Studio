@@ -1,0 +1,111 @@
+{
+  "registry_version": "1.1.0",
+  "trunk_protocol": "AEN-EXECUTABLE-TRUTH/1.1.0",
+  "arms": [
+    {
+      "arm_id": "A",
+      "name": "Regular Exchange",
+      "kind": "CLOUD_APPLICATION",
+      "status": "CANDIDATE_PENDING_ACTIVATION_AUDIT",
+      "namespace_prefix": "arm:A:",
+      "parent_arm_id": null,
+      "specification_digest": "3ca459937aa7362d667cf3deec526bb70ce4fc55efc725a89c2ac3ec3e3a29dd",
+      "owner_authorization_id": null,
+      "inherits_credentials": false,
+      "inherits_active_custody": false,
+      "surfaces": [
+        {
+          "resource_key": "arm:A:source:regular-exchange",
+          "surface_class": "SOURCE",
+          "state": "AUDIT_REQUIRED",
+          "effect_classes": ["LOCAL_SOURCE_MUTATION"]
+        },
+        {
+          "resource_key": "arm:A:supabase:data",
+          "surface_class": "DATA",
+          "state": "AUDIT_REQUIRED",
+          "effect_classes": ["RATIFIED_APPLICATION_DATA", "AGENT_DATA_REPAIR"]
+        },
+        {
+          "resource_key": "arm:A:supabase:control",
+          "surface_class": "CONTROL",
+          "state": "PARKED",
+          "effect_classes": ["SCHEMA_MIGRATION", "RLS_OR_GRANT_CHANGE", "SECRET_ROTATION"]
+        },
+        {
+          "resource_key": "arm:A:netlify:production",
+          "surface_class": "PROVIDER",
+          "state": "PARKED",
+          "effect_classes": ["PRODUCTION_PUBLICATION"]
+        },
+        {
+          "resource_key": "shared:aen-cosmos",
+          "surface_class": "LEDGER",
+          "state": "PARKED",
+          "effect_classes": ["AEN_EVENT_COMMIT"]
+        }
+      ],
+      "terminal_profiles": ["ARM_A_APPLICATION_USABLE", "ARM_A_RELEASE_LIVE", "AEN_COSMOS_EVENT_FINAL"]
+    },
+    {
+      "arm_id": "B",
+      "name": "Personal Agent Desktop",
+      "kind": "PERSONAL_AGENT_DESKTOP",
+      "status": "DESIGNATED_FUTURE",
+      "namespace_prefix": "arm:B:",
+      "parent_arm_id": null,
+      "specification_digest": "71824f5c8df128036c7119df9b140683b1f0e9117ee7512f60da84ab0b04fc2d",
+      "owner_authorization_id": null,
+      "inherits_credentials": false,
+      "inherits_active_custody": false,
+      "surfaces": [
+        {
+          "resource_key": "arm:B:host:agentastic",
+          "surface_class": "HOST",
+          "state": "AUDIT_REQUIRED",
+          "effect_classes": ["OWNER_CONTROL_SURFACE"]
+        },
+        {
+          "resource_key": "arm:B:filesystem:workspace",
+          "surface_class": "FILESYSTEM",
+          "state": "AUDIT_REQUIRED",
+          "effect_classes": ["LOCAL_SOURCE_MUTATION"]
+        },
+        {
+          "resource_key": "arm:B:process:terminal",
+          "surface_class": "PROCESS",
+          "state": "AUDIT_REQUIRED",
+          "effect_classes": ["LOCAL_PROCESS_EXECUTION"]
+        },
+        {
+          "resource_key": "shared:aen-cosmos",
+          "surface_class": "LEDGER",
+          "state": "PARKED",
+          "effect_classes": ["AEN_EVENT_COMMIT"]
+        }
+      ],
+      "terminal_profiles": ["ARM_B_LOCAL_CAPABILITY", "ARM_B_RECOVERY_GREEN", "AEN_COSMOS_EVENT_FINAL"]
+    },
+    {
+      "arm_id": "C",
+      "name": "Explicit Future Arm Template",
+      "kind": "EXPLICIT_FUTURE",
+      "status": "PROPOSED",
+      "namespace_prefix": "arm:C:",
+      "parent_arm_id": null,
+      "specification_digest": "ad2c5bab5ba2fcae6a6c62a0bab5f4d823bfd284386f69e2e23f273cc3df0499",
+      "owner_authorization_id": null,
+      "inherits_credentials": false,
+      "inherits_active_custody": false,
+      "surfaces": [
+        {
+          "resource_key": "arm:C:unallocated",
+          "surface_class": "SOURCE",
+          "state": "UNAVAILABLE",
+          "effect_classes": []
+        }
+      ],
+      "terminal_profiles": ["ARM_FORK_NOT_YET_ADMISSIBLE"]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "observed_at_utc": "2026-11-08T12:28:32.295Z",
+  "status": "OWNED_SERVER_READY",
+  "url": "http://127.0.0.1:3000/studio",
+  "existing_local_services": "READY",
+  "launcher_start_exit": 0,
+  "owned_service_check_exit": 0,
+  "owned_service_check_output": "Studio browser is live at http://127.0.0.1:3000/studio",
+  "web_http_status": 200,
+  "browser_visual_check": "UNAVAILABLE_BROWSER_ACCESS_HOST",
+  "full_application_journey": "NOT_RUN",
+  "new_research_run_started": false
+}

@@ -1,0 +1,97 @@
+{
+  "kind": "agng.convivio.acknowledgement-state.v1",
+  "meetingId": "convivio-20260726-inaugural-1",
+  "recordedAt": "2026-07-27T00:20:11Z",
+  "lastUpdatedAt": "2026-07-27T00:21:25Z",
+  "recordingMode": "ADDITIVE_FINAL_MINUTES_PRESERVED",
+  "minutes": {
+    "path": "docs/operations/convivio/minutes/20260726T235232Z-FULL_CONVIVIO-convivio-20260726-inaugural-1.md",
+    "sha256": "1aa14f7575cf0a2f55e360b0caf25ec4b104ea7e8e13ba76e887388bf11bf517",
+    "bytesRewritten": false
+  },
+  "participants": {
+    "SYSTEM_EXECUTIVE_COORDINATOR": {
+      "packetSha256": "f9852f0a57d232612b14afcdd8608a8b81bbc11c81f5b1888ca4ed2a43c7433f",
+      "delivery": "DELIVERED",
+      "acknowledgement": "RECEIVED_AND_INCORPORATED",
+      "evidence": {
+        "kind": "EXECUTIVE_THREAD_ATTESTATION",
+        "summary": "The Executive chair read and verified the packet in the controlling Codex thread."
+      }
+    },
+    "MAIN_CODEX_ARCHITECT_LIAISON": {
+      "packetSha256": "02286be864d1884cfa0dc100540ab8bc0ef85ff382c41b6902561d62156ebb4d",
+      "delivery": "DELIVERED",
+      "acknowledgement": "RECEIVED_AND_INCORPORATED",
+      "evidence": {
+        "kind": "CODEX_LIAISON_CHANNEL_ATTESTATION",
+        "event": "CONVIVIO_DISSEMINATION_ACKNOWLEDGED",
+        "minutesSha256Matched": true
+      }
+    },
+    "MAIN_CLAUDE_ARCHITECT_LIAISON": {
+      "packetSha256": "7f7fe49f37f58f44b356323ee2ba789ec48763d0f31ca4154f86bf745127dc04",
+      "delivery": "DELIVERED",
+      "acknowledgement": "RECEIVED_AND_INCORPORATED",
+      "evidence": {
+        "kind": "VISIBLE_UI_AND_DURABLE_ACK",
+        "path": "/private/tmp/agng-grok-codex-gate-plan-20260726/relay/convivio/inbox/CLAUDE_CONVIVIO_MINUTES_ACK.v1.json",
+        "sha256": "503ab367703a9604880cfd9a371ced3581359571fbc0467700a7289744e54dd5",
+        "minutesSha256Matched": true,
+        "packetSha256Matched": true
+      }
+    },
+    "MAIN_GROK_ARCHITECT_LIAISON": {
+      "packetSha256": "74831a8f4c102e59d267117f67d497883b488aa27fd389a927d5ff1389c24626",
+      "delivery": "DELIVERED",
+      "acknowledgement": "RECEIVED_AND_INCORPORATED",
+      "evidence": {
+        "kind": "GROK_TUI_DURABLE_ACK_EXECUTIVE_ADJUDICATED",
+        "path": "docs/operations/convivio/dissemination/convivio-20260726-inaugural-1/MAIN_GROK_ARCHITECT_LIAISON_ACK.v1.json",
+        "sha256": "bad8b176601ddc9b8772c775061b7524a2c82d9f572ecc03c1db9b8d44b8c324",
+        "model": "grok-4.5-build",
+        "sessionId": "019f9e17-335c-7f62-a619-dacbfed94b69",
+        "minutesSha256Matched": true,
+        "packetSha256Matched": true
+      }
+    }
+  },
+  "unadjudicatedCurrentDiskEvidence": [
+    {
+      "path": "docs/operations/convivio/dissemination/convivio-20260726-inaugural-1/MAIN_GROK_ARCHITECT_LIAISON_ACK.v1.json",
+      "sha256": "bad8b176601ddc9b8772c775061b7524a2c82d9f572ecc03c1db9b8d44b8c324",
+      "observedAfterTaskAssignment": true,
+      "incorporated": true,
+      "initialDisposition": "PENDING_EXECUTIVE_ADJUDICATION",
+      "finalDisposition": "ACCEPTED_AS_AUTHORITATIVE_DELIVERY_AND_ACKNOWLEDGEMENT_EVIDENCE"
+    }
+  ],
+  "executiveAdjudication": {
+    "status": "ACCEPTED",
+    "liaison": "MAIN_GROK_ARCHITECT_LIAISON",
+    "minutesSha256Matched": true,
+    "packetSha256Matched": true,
+    "acknowledgement": "RECEIVED_AND_INCORPORATED",
+    "claimsSourceOrProviderEffect": false,
+    "claimsMilestone": false
+  },
+  "aggregate": {
+    "delivered": 4,
+    "acknowledged": 4,
+    "required": 4,
+    "complete": true
+  },
+  "eligibility": {
+    "greenConvivio": true,
+    "conditionsEvidenced": 13,
+    "conditionsRequired": 13,
+    "ledgerCommitPending": true,
+    "emitted": false
+  },
+  "claims": {
+    "greenConvivio": false,
+    "ship": false,
+    "lock": false,
+    "handshake": false
+  }
+}

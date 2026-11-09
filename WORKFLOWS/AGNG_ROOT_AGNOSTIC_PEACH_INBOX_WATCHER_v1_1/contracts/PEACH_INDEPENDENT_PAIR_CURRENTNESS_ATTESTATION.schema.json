@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:peach:independent-pair-currentness-attestation:v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "verifierRoot", "subjectRoot", "counterpartyRoot", "pairId", "rootEpoch", "currentFenceSha256", "rootHandshakeSubjectSha256", "rootCustodyAllocationSubjectSha256", "localEndpointReadbackSha256", "counterpartyEndpointReadbackSha256", "endpointEquality", "currentAtAttestationTime", "verdict", "selfVerified", "issuedAtUtc", "expiresAtUtc", "secretMaterialIncluded"],
+  "properties": {
+    "schemaVersion": {"const": "1.0.0"}, "documentClass": {"const": "PEACH_INDEPENDENT_PAIR_CURRENTNESS_ATTESTATION"},
+    "verifierRoot": {"enum": ["A0", "C0", "CUR0", "G0"]}, "subjectRoot": {"enum": ["A0", "C0", "CUR0", "G0"]}, "counterpartyRoot": {"enum": ["A0", "C0", "CUR0", "G0"]}, "pairId": {"type": "string", "pattern": "^[A-Z0-9_]+$"},
+    "rootEpoch": {"$ref": "#/$defs/sha"}, "currentFenceSha256": {"$ref": "#/$defs/sha"}, "rootHandshakeSubjectSha256": {"$ref": "#/$defs/sha"}, "rootCustodyAllocationSubjectSha256": {"$ref": "#/$defs/sha"}, "localEndpointReadbackSha256": {"$ref": "#/$defs/sha"}, "counterpartyEndpointReadbackSha256": {"$ref": "#/$defs/sha"},
+    "endpointEquality": {"const": true}, "currentAtAttestationTime": {"const": true}, "verdict": {"const": "VERIFIED_CURRENT_MATCH"}, "selfVerified": {"const": false}, "issuedAtUtc": {"type": "string", "format": "date-time"}, "expiresAtUtc": {"type": "string", "format": "date-time"}, "secretMaterialIncluded": {"const": false}
+  },
+  "$defs": {"sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

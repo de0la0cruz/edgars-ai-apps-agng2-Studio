@@ -1,0 +1,2 @@
+-- Applied by ledger.migrate() via scripts/apply-r0-checks.mjs
+-- Expands root_id CHECKs to include R0. Live DBs only; 001 already has R0 for new DBs.

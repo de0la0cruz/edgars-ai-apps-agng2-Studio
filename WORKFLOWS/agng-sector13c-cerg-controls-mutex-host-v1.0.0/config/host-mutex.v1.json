@@ -1,0 +1,43 @@
+{
+  "schema": "agng.sector13c.host-mutex/1.0",
+  "protocol": "AGNG-S13C-CERG-CONTROLS-MUTEX-HOST/1.0.0",
+  "green": false,
+  "host": {
+    "main": { "name": "Mini Pro", "unifiedMemoryGB": 24, "role": "main" },
+    "node": { "name": "Air", "unifiedMemoryGB": 8, "role": "node" },
+    "futureMain": { "name": "Studio", "unifiedMemoryGB": 96, "role": "future-main" },
+    "supersedes": "APPLE_SILICON_M4_16GB partition matrix",
+    "sagemakerOverflow": false
+  },
+  "mutex": {
+    "exclusive": [
+      "OLLAMA_GENERATION",
+      "MLX_DENSE",
+      "SPARK_CATALYSIS",
+      "MAINTENANCE_COMPACTION"
+    ],
+    "law": "OLLAMA_GENERATION xor MLX_DENSE xor SPARK_CATALYSIS xor MAINTENANCE_COMPACTION",
+    "lockRel": ".agng/state/s13c/PHASE.lock"
+  },
+  "spark": {
+    "layer": "SPARK_CANDIDATE",
+    "dailyRuntime": false,
+    "master": "local[2]",
+    "driverMemory": "2g",
+    "shufflePartitions": 8,
+    "stopAfterReceipt": true,
+    "automaticIncreaseForbidden": true,
+    "localSubstituteWhenNotDistributed": ["polars", "duckdb"]
+  },
+  "ollama": {
+    "keepAliveAfterExclusive": "0",
+    "literalLoopbackOnly": true,
+    "doNotPullOrReplace": true
+  },
+  "mlx": {
+    "writeAuthority": false
+  },
+  "llamaIndex": {
+    "llmPathExtraction": false
+  }
+}

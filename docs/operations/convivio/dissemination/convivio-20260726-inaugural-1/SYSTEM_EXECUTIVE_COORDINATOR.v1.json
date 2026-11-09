@@ -1,0 +1,35 @@
+{
+  "kind": "agng.convivio.dissemination-packet.v1",
+  "meetingId": "convivio-20260726-inaugural-1",
+  "packetState": "PREPARED_NOT_DELIVERED",
+  "preparedAt": "2026-07-27T00:12:24Z",
+  "target": "SYSTEM_EXECUTIVE_COORDINATOR",
+  "minutes": {
+    "recordState": "FINAL",
+    "path": "docs/operations/convivio/minutes/20260726T235232Z-FULL_CONVIVIO-convivio-20260726-inaugural-1.md",
+    "sha256": "1aa14f7575cf0a2f55e360b0caf25ec4b104ea7e8e13ba76e887388bf11bf517"
+  },
+  "evidence": {
+    "grokCapsuleDetachedSha256": "00a9f80322bae78f34f73caabf02e36efd98a5d0257d0d9ebdb76fe1a42c1ee3",
+    "grokHashSupplementSha256": "a66fff0264fee062eba2e0c30aed2085095f50872c13e140c98ac151b5843b8b",
+    "claudeRegistryReleaseSha256": "2c83711438b383558745498f4e1776412bfc4040ed1d9f7e5ab64888a14d655f",
+    "claudeRegistryCommit": "1c81b484fad621aec14598daffba32a9e8c01eb1"
+  },
+  "openConditions": [
+    "independent delivery and acknowledgement evidence"
+  ],
+  "requestedAcknowledgement": {
+    "meetingId": "convivio-20260726-inaugural-1",
+    "target": "SYSTEM_EXECUTIVE_COORDINATOR",
+    "minutesSha256MustMatch": "1aa14f7575cf0a2f55e360b0caf25ec4b104ea7e8e13ba76e887388bf11bf517",
+    "stateBeforeDelivery": "QUEUED"
+  },
+  "claims": {
+    "delivered": false,
+    "acknowledged": false,
+    "greenConvivio": false,
+    "ship": false,
+    "lock": false,
+    "handshake": false
+  }
+}

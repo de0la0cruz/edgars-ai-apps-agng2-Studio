@@ -1,0 +1,7 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "urn:agng:peach:root-attention-ping:v1.3", "type": "object", "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "status", "endpointId", "messageId", "messageSha256", "semanticIdempotencyKey", "readyItemPath", "readyItemSha256", "priorityRank", "priorityClass", "signalGeneration", "substantiveReason", "workflowClass", "requestedWorkflowEffectClass", "detectedAtUtc", "awarenessDeadlineUtc", "secretMaterialIncluded"],
+  "properties": {
+    "schemaVersion": {"const": "1.3.0"}, "documentClass": {"const": "PEACH_ROOT_ATTENTION_PING"}, "status": {"const": "PENDING_ROOT_AWARENESS"}, "endpointId": {"type": "string"}, "messageId": {"type": "string"}, "messageSha256": {"$ref": "#/$defs/sha"}, "semanticIdempotencyKey": {"$ref": "#/$defs/sha"}, "readyItemPath": {"type": "string", "pattern": "^/"}, "readyItemSha256": {"$ref": "#/$defs/sha"}, "priorityRank": {"type": "integer", "minimum": 0, "maximum": 4}, "priorityClass": {"enum": ["P0", "P1", "P2", "P3", "P4"]}, "signalGeneration": {"type": "integer", "minimum": 1}, "substantiveReason": {"type": "string"}, "workflowClass": {"type": "string"}, "requestedWorkflowEffectClass": {"type": "string"}, "detectedAtUtc": {"type": "string", "format": "date-time"}, "awarenessDeadlineUtc": {"type": ["string", "null"], "format": "date-time"}, "secretMaterialIncluded": {"const": false}
+  }, "$defs": {"sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

@@ -1,0 +1,2175 @@
+{
+  "schema": "agng2.sc0.derivative-artifact-index.v1",
+  "observed_utc": "2026-11-07T21:03:05.469925+00:00",
+  "files": 269,
+  "bytes": 10833215,
+  "packages": [
+    "AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107",
+    "AGNG Spark BATCH CONTROLLER PERFORMANCE CANDIDATE v2 20261107",
+    "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+    "AGNG Spark GENERATOR OFFLINE CANDIDATE 20261107",
+    "AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107",
+    "AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107",
+    "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+    "AGNG Spark Mistral Admission DESIGN DRAFT 20261107",
+    "AGNG Spark PREPARATION ONLY 20261107T165841Z",
+    "AGNG Spark RCA NINE PATHS 20261107",
+    "AGNG Spark RTF STRICT ADAPTER 20261107",
+    "AGNG Spark THREE RCA CYCLES 20261107"
+  ],
+  "entries": [
+    {
+      "package": "AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107",
+      "path": "INDEPENDENT_TECHNICAL_REVIEW.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107/INDEPENDENT_TECHNICAL_REVIEW.md",
+      "bytes": 7456,
+      "sha256": "9971d1d0b7c91c77a0a84b8e149187c1e045492714cce765f0ddcd0957861a0a",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107",
+      "path": "README.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107/README.md",
+      "bytes": 11376,
+      "sha256": "390465a3e7693969afc452b447f35903141b77605fe3c6d2ccc643422f83fa82",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107",
+      "path": "SAVE_RECEIPT.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107/SAVE_RECEIPT.json",
+      "bytes": 5252,
+      "sha256": "c124e6f906e9f2713a203dda3945bebb4deabb2dcd5ea002c0a135a4c540635e",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107",
+      "path": "SOURCE_MANIFEST.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107/SOURCE_MANIFEST.json",
+      "bytes": 1495,
+      "sha256": "dc932008bbf35229001368dbaa452b5a04361f2ce71b180d5b270e2dab16ee0f",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107",
+      "path": "TEST_RUN.txt",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107/TEST_RUN.txt",
+      "bytes": 3057,
+      "sha256": "7947596f796146a22508bcc2bf9a39d46e857fff2324c718c5c0caf4395f17a3",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107",
+      "path": "batch_controller.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107/batch_controller.py",
+      "bytes": 17356,
+      "sha256": "6df7525ddf0ba5753a9f8de0af912aa39115c6aea4a3ec390b8cfabb2ec681cf",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-001/INDEPENDENT_TECHNICAL_REVIEW.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107/history/freeze-001/INDEPENDENT_TECHNICAL_REVIEW.md",
+      "bytes": 7456,
+      "sha256": "9971d1d0b7c91c77a0a84b8e149187c1e045492714cce765f0ddcd0957861a0a",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-001/README.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107/history/freeze-001/README.md",
+      "bytes": 9423,
+      "sha256": "027c7b21eeb62a7c39111c991f43c87c784ab44c86c75a18c76844841b0d2356",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-001/SOURCE_MANIFEST.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107/history/freeze-001/SOURCE_MANIFEST.json",
+      "bytes": 1399,
+      "sha256": "2f51d0a93c4d5ec31f7a2f3a64f91f987b33b4fc05795570aa8ca1681609ebaf",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-001/TEST_RUN.txt",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107/history/freeze-001/TEST_RUN.txt",
+      "bytes": 2313,
+      "sha256": "fd85583980284f03d72c45c4ec6cb8593e28b71c31c12d78ac7e7cb2e45a83e5",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-001/batch_controller.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107/history/freeze-001/batch_controller.py",
+      "bytes": 12962,
+      "sha256": "1751e7f2ed18e55c18e64625d53c5091bd6bfeb30deaab5e7a3ad54ef7d9d932",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-001/reviewer_ADVERSARIAL_RUN.txt",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107/history/freeze-001/reviewer_ADVERSARIAL_RUN.txt",
+      "bytes": 855,
+      "sha256": "0a45a69d2505711e0a2e4e309f0c798272db73899c66d34765802072faced838",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-001/reviewer_MANIFEST_VERIFICATION.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107/history/freeze-001/reviewer_MANIFEST_VERIFICATION.json",
+      "bytes": 605,
+      "sha256": "f53172e3a13939054b0cd065fd6966a9aeaf36ef7e0980281a0658c30dc5131c",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-001/reviewer_TEST_RUN.txt",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107/history/freeze-001/reviewer_TEST_RUN.txt",
+      "bytes": 2313,
+      "sha256": "f93e65cbf253257060f1745da047fe0d0632e059c2a71e73621956a30980fa3a",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-001/reviewer_adversarial_tests.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107/history/freeze-001/reviewer_adversarial_tests.py",
+      "bytes": 4585,
+      "sha256": "8895b133cba160ce3e95859b6c5d2df077e196959b4037281dd41475a1fc8cda",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-001/test_batch_controller.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107/history/freeze-001/test_batch_controller.py",
+      "bytes": 11555,
+      "sha256": "4b5f33cc63423c4dcc0b0231f6c95cab22d382b73f62fca7406c66f17d01d04f",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107",
+      "path": "reviewer_ADVERSARIAL_RUN.txt",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107/reviewer_ADVERSARIAL_RUN.txt",
+      "bytes": 855,
+      "sha256": "0a45a69d2505711e0a2e4e309f0c798272db73899c66d34765802072faced838",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107",
+      "path": "reviewer_MANIFEST_VERIFICATION.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107/reviewer_MANIFEST_VERIFICATION.json",
+      "bytes": 605,
+      "sha256": "f53172e3a13939054b0cd065fd6966a9aeaf36ef7e0980281a0658c30dc5131c",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107",
+      "path": "reviewer_TEST_RUN.txt",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107/reviewer_TEST_RUN.txt",
+      "bytes": 2313,
+      "sha256": "f93e65cbf253257060f1745da047fe0d0632e059c2a71e73621956a30980fa3a",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107",
+      "path": "reviewer_adversarial_tests.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107/reviewer_adversarial_tests.py",
+      "bytes": 4585,
+      "sha256": "8895b133cba160ce3e95859b6c5d2df077e196959b4037281dd41475a1fc8cda",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107",
+      "path": "reviewer_revision002_ADVERSARIAL_RUN.txt",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107/reviewer_revision002_ADVERSARIAL_RUN.txt",
+      "bytes": 950,
+      "sha256": "cc92f0fc667d6ab97dd9284aff39c2ac0a68461cff531326d374570454b21258",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107",
+      "path": "reviewer_revision002_BUNDLED_RUN.txt",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107/reviewer_revision002_BUNDLED_RUN.txt",
+      "bytes": 3057,
+      "sha256": "e44b5bcbcf00c69ec6fc9e05915e47c9a347b2cb6fc1eee73db689ef0a2fe190",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107",
+      "path": "reviewer_revision002_MANIFEST_VERIFICATION.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107/reviewer_revision002_MANIFEST_VERIFICATION.json",
+      "bytes": 606,
+      "sha256": "6dc76c047e4298cb394608094f6f021df66809c9067b554d7f3d3b5a560fd321",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107",
+      "path": "reviewer_revision002_REVIEW_ADDENDUM.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107/reviewer_revision002_REVIEW_ADDENDUM.md",
+      "bytes": 4554,
+      "sha256": "5af1c4d22601575c6a8c7a6505a51d8ecc23ca3b5db423441e6f15c00bb20654",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107",
+      "path": "reviewer_revision002_tests.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107/reviewer_revision002_tests.py",
+      "bytes": 2280,
+      "sha256": "c3943d7ee12cea4c06e23992f19e3a6799e4e6fec6bb842e3296c28deabcef85",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107",
+      "path": "test_batch_controller.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER OFFLINE CANDIDATE v1 20261107/test_batch_controller.py",
+      "bytes": 15246,
+      "sha256": "83e936c84156a92fb2c850f40356a4ccfdaf0efa26fea9ad3283e5fe5294848b",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER PERFORMANCE CANDIDATE v2 20261107",
+      "path": "BENCHMARK.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER PERFORMANCE CANDIDATE v2 20261107/BENCHMARK.json",
+      "bytes": 1386,
+      "sha256": "10e73106c04ea5920f4fd0376ae9e8328fd55ce44d03c6d12a1e117a47f990c4",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER PERFORMANCE CANDIDATE v2 20261107",
+      "path": "INDEPENDENT_TECHNICAL_REVIEW.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER PERFORMANCE CANDIDATE v2 20261107/INDEPENDENT_TECHNICAL_REVIEW.md",
+      "bytes": 4568,
+      "sha256": "8eaa3b4301f1555f44997d13ffa66cbdffb7fceb14f1fbe495117b965bb17985",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER PERFORMANCE CANDIDATE v2 20261107",
+      "path": "INITIAL_DISCOVERY_RUN.txt",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER PERFORMANCE CANDIDATE v2 20261107/INITIAL_DISCOVERY_RUN.txt",
+      "bytes": 1901,
+      "sha256": "62173bdd53c77afa525ee4455cc1b6c920e3b0d62d3c27c419f768aa50520a59",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER PERFORMANCE CANDIDATE v2 20261107",
+      "path": "README.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER PERFORMANCE CANDIDATE v2 20261107/README.md",
+      "bytes": 4994,
+      "sha256": "1c5fcfdd09f23ecea657e1156593e56ccdd51d9e7188ac39968ccf1d4dc3c931",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER PERFORMANCE CANDIDATE v2 20261107",
+      "path": "SAVE_RECEIPT.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER PERFORMANCE CANDIDATE v2 20261107/SAVE_RECEIPT.json",
+      "bytes": 3357,
+      "sha256": "32ac260021329d12c6b38fef5cb4f006e1dc7515c916898c07f8fd1a35290dc4",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER PERFORMANCE CANDIDATE v2 20261107",
+      "path": "SOURCE_MANIFEST.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER PERFORMANCE CANDIDATE v2 20261107/SOURCE_MANIFEST.json",
+      "bytes": 1159,
+      "sha256": "fb8e611110032675e21cf56885bd14021d791a4be412c3b2725a36ebf5a70186",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER PERFORMANCE CANDIDATE v2 20261107",
+      "path": "TEST_RUN.txt",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER PERFORMANCE CANDIDATE v2 20261107/TEST_RUN.txt",
+      "bytes": 4610,
+      "sha256": "0d80fcbbda14a9a4bb8fa9aaf9c8fc2913d951caf9a071ef82b5be5617afb975",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER PERFORMANCE CANDIDATE v2 20261107",
+      "path": "batch_controller.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER PERFORMANCE CANDIDATE v2 20261107/batch_controller.py",
+      "bytes": 20045,
+      "sha256": "2a6e018fd2d676997e7c8110dac86c35e841ebedac3e94afa8f4ff37d05fd4ab",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER PERFORMANCE CANDIDATE v2 20261107",
+      "path": "benchmark.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER PERFORMANCE CANDIDATE v2 20261107/benchmark.py",
+      "bytes": 1551,
+      "sha256": "49363300fe4fd96d3eb4599a5e2543abaf5cfa37fbe95e254f4ee7b279967ff4",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER PERFORMANCE CANDIDATE v2 20261107",
+      "path": "reviewer_adversarial_tests.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER PERFORMANCE CANDIDATE v2 20261107/reviewer_adversarial_tests.py",
+      "bytes": 4585,
+      "sha256": "8895b133cba160ce3e95859b6c5d2df077e196959b4037281dd41475a1fc8cda",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER PERFORMANCE CANDIDATE v2 20261107",
+      "path": "reviewer_benchmark.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER PERFORMANCE CANDIDATE v2 20261107/reviewer_benchmark.json",
+      "bytes": 1383,
+      "sha256": "b2310c797c5fd130a266ab6671381e53d3557ee681953d190d7887e7ba5326b1",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER PERFORMANCE CANDIDATE v2 20261107",
+      "path": "reviewer_incremental_results.txt",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER PERFORMANCE CANDIDATE v2 20261107/reviewer_incremental_results.txt",
+      "bytes": 515,
+      "sha256": "ceeeaa6bc7758accbc3efa9d7e55c854665be1b40235a306867a036d361bbc9d",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER PERFORMANCE CANDIDATE v2 20261107",
+      "path": "reviewer_incremental_tests.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER PERFORMANCE CANDIDATE v2 20261107/reviewer_incremental_tests.py",
+      "bytes": 3003,
+      "sha256": "9db3c2ad1397208762fe7476c3b140657f5701718d7ac4c0467a2d6f5974c92c",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER PERFORMANCE CANDIDATE v2 20261107",
+      "path": "reviewer_revision002_tests.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER PERFORMANCE CANDIDATE v2 20261107/reviewer_revision002_tests.py",
+      "bytes": 2280,
+      "sha256": "c3943d7ee12cea4c06e23992f19e3a6799e4e6fec6bb842e3296c28deabcef85",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER PERFORMANCE CANDIDATE v2 20261107",
+      "path": "test_batch_controller.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER PERFORMANCE CANDIDATE v2 20261107/test_batch_controller.py",
+      "bytes": 15246,
+      "sha256": "83e936c84156a92fb2c850f40356a4ccfdaf0efa26fea9ad3283e5fe5294848b",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark BATCH CONTROLLER PERFORMANCE CANDIDATE v2 20261107",
+      "path": "test_bulk.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark BATCH CONTROLLER PERFORMANCE CANDIDATE v2 20261107/test_bulk.py",
+      "bytes": 3275,
+      "sha256": "2d906fa20eddad6d65398fb69bd761d96692bf80ccef55778c638a52cd9fc53b",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "BASELINE_PINS.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/BASELINE_PINS.json",
+      "bytes": 813,
+      "sha256": "b8e040bcf2f096a678598610270e6a01323778177fc18149d46845cb7469fcef",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "CONCURRENT_POLICY_OBSERVATION.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/CONCURRENT_POLICY_OBSERVATION.json",
+      "bytes": 2181,
+      "sha256": "d2fb0cff2edcc515e65f8d81b696be9cd180c1c1ece33a40a1e2ef722c0ea858",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "CURRENT_ADMISSION_OBSERVATION.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/CURRENT_ADMISSION_OBSERVATION.json",
+      "bytes": 3161,
+      "sha256": "1033b567739c65e3d6e5ce9a1186248bc5e2f98cb591c3cd0bd363cf47831348",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "CURRENT_RUN_SCOPE.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/CURRENT_RUN_SCOPE.json",
+      "bytes": 1818,
+      "sha256": "ab9572ffc8c5c82a74703e30ec26dc63a52f327cc0a9f0df418e1c70eca2929b",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "DELIVERY_VERIFICATION.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/DELIVERY_VERIFICATION.json",
+      "bytes": 4223,
+      "sha256": "c760bf70c297e0000ecfff4da9c746bf19589e2b5fd8499bbad8f5a3d8d51fbd",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "FINAL_STATUS.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/FINAL_STATUS.md",
+      "bytes": 5082,
+      "sha256": "e7b1a1aa6b8e86027fad9ef02c2819d0e68f1586f4a29c1495f0dde367743f25",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "ICLOUD_SYNC_STATUS.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/ICLOUD_SYNC_STATUS.json",
+      "bytes": 7453,
+      "sha256": "e263be19f8e229e7d7bdd0b4b8ca57a1083ffb0e67e20094b93b216da7dc0176",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "INDEPENDENT_TECHNICAL_REVIEW.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/INDEPENDENT_TECHNICAL_REVIEW.md",
+      "bytes": 6608,
+      "sha256": "d4fe74688647c3ce6749e4e8cba09dd4701e309800ff7cd51f7ab9f6af9b57b1",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "ISOLATION_OBSERVATION.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/ISOLATION_OBSERVATION.json",
+      "bytes": 1906,
+      "sha256": "0ebd540c42fd759875659c655d77cb33c01c8e323a6a515677d318c9e786aaec",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "ORIGINAL_S26_INTEGRATION_MANIFEST.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/ORIGINAL_S26_INTEGRATION_MANIFEST.json",
+      "bytes": 1392,
+      "sha256": "65c989e14f55300def592b525fdead449032a06b480edad92d299360b84593d5",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "ORIGINAL_S26_INTEGRATION_TEST_RUN.txt",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/ORIGINAL_S26_INTEGRATION_TEST_RUN.txt",
+      "bytes": 602,
+      "sha256": "20bd36d82c3c7ca2274d278a4d687b52e5158bcf1c17fbf1ad1d536ef7113891",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "POST_DELIVERY_UPDATE.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/POST_DELIVERY_UPDATE.json",
+      "bytes": 3520,
+      "sha256": "b86b2d014a6b37823f41ef4520eecbe1f00c08f0b73651d93483c6467db6fce0",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "README.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/README.md",
+      "bytes": 6084,
+      "sha256": "00c212fe08319205e4923e21f55b9841aca33e2aa5122dfd99dba32f3eaccd7f",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "RESOURCE_OBSERVATION.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/RESOURCE_OBSERVATION.json",
+      "bytes": 1548,
+      "sha256": "e36c19a438467f0e5f435c3cd659c81d215850da3d2adcc14c8bdef9713214b1",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "SAVE_RECEIPT.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/SAVE_RECEIPT.json",
+      "bytes": 9554,
+      "sha256": "022b02acfe1c1acad3e17bf7f36246879c345a08071b5b70eada7bad6231c824",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "SAVE_RECEIPT_FINAL.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/SAVE_RECEIPT_FINAL.json",
+      "bytes": 9968,
+      "sha256": "e0a51a16381cce21b7376bfad9ac1b189de5dd7faf2bd4d918252f51f2654b60",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "SOURCE_MANIFEST.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/SOURCE_MANIFEST.json",
+      "bytes": 1892,
+      "sha256": "bc7d657cd9af88dfc0834da27d4ab2bb93b2b20b989bcd1d9b4f0b5eb79e46cd",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "SOURCE_READINESS_OBSERVATION.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/SOURCE_READINESS_OBSERVATION.json",
+      "bytes": 2782,
+      "sha256": "9079070a1ef5202fbc35f0b2b220a44802511bfdbe4cf08aa3513dba60a6f57d",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "TEST_RUN.txt",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/TEST_RUN.txt",
+      "bytes": 1419,
+      "sha256": "f518ca682e0ae06d76271c7df3465b5298d03f2863b623b677b4c3990ef8ea75",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "cli_driver.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/cli_driver.py",
+      "bytes": 5570,
+      "sha256": "935396ffa4555d0c7657fe00c79d09056e1eed0253f969bb1eb641f27983dcdb",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "codex_backend.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/codex_backend.py",
+      "bytes": 7326,
+      "sha256": "a949f317d900a831a7e28a8d7586b4eb694fe2f9d05f382c970e606bf512f440",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "effect_journal.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/effect_journal.py",
+      "bytes": 14622,
+      "sha256": "e809de616ddf4da12fbf54d53e4c62cae99e9f1eb8bf13ab60164a6e38e6649f",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "fixture_child.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/fixture_child.py",
+      "bytes": 982,
+      "sha256": "6a0a32a0d648e721177e16d10914790010677cf13c1cc5dedc2e4cd034260dca",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-001/BASELINE_PINS.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/history/freeze-001/BASELINE_PINS.json",
+      "bytes": 813,
+      "sha256": "b8e040bcf2f096a678598610270e6a01323778177fc18149d46845cb7469fcef",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-001/README.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/history/freeze-001/README.md",
+      "bytes": 4857,
+      "sha256": "2e65d8c9e27da99090c0e9a64c035bce60eebd189306f1631d3f6c52fdf64c8a",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-001/SOURCE_MANIFEST.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/history/freeze-001/SOURCE_MANIFEST.json",
+      "bytes": 1642,
+      "sha256": "5df8513507901bd8f59e4838826757a0d2f42c55aba4e56d9aa80c66e5629412",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-001/TEST_RUN.txt",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/history/freeze-001/TEST_RUN.txt",
+      "bytes": 1137,
+      "sha256": "c3a0162686b8269a810f9811b14e5410fd17c126e7b8ea38a69eb3820fe4c264",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-001/cli_driver.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/history/freeze-001/cli_driver.py",
+      "bytes": 4893,
+      "sha256": "84385945e00986443ad6ff012e5cf60edc31c2320482cac928a558955044b5a9",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-001/codex_backend.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/history/freeze-001/codex_backend.py",
+      "bytes": 6116,
+      "sha256": "54eccb4936ff6835607ae91dfdf9d638c81ff73cd9a6d00a29d4ee51e1311506",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-001/effect_journal.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/history/freeze-001/effect_journal.py",
+      "bytes": 14622,
+      "sha256": "e809de616ddf4da12fbf54d53e4c62cae99e9f1eb8bf13ab60164a6e38e6649f",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-001/fixture_child.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/history/freeze-001/fixture_child.py",
+      "bytes": 982,
+      "sha256": "6a0a32a0d648e721177e16d10914790010677cf13c1cc5dedc2e4cd034260dca",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-001/offline_driver.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/history/freeze-001/offline_driver.py",
+      "bytes": 4320,
+      "sha256": "7cb0b78cac130a7bbd67906b542a2f0e920a40715f677d8dbfd7060ceeee9764",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-001/output.schema.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/history/freeze-001/output.schema.json",
+      "bytes": 3927,
+      "sha256": "9d65d6306bfece93c7d172d4220d20aa7262c5c46ec330e1a0c6591d35368bef",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-001/prior_adapter.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/history/freeze-001/prior_adapter.py",
+      "bytes": 13841,
+      "sha256": "05dc2a9b81435d1b39410ffe83ed4520f4c08ba3f6f2a41dc5d3effbcc31b2a1",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-001/tests/test_backend.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/history/freeze-001/tests/test_backend.py",
+      "bytes": 8250,
+      "sha256": "181d903ed25b9146f7fa27df7173f54a6b2425965abccdba5585d0e2b1e2da45",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-002/BASELINE_PINS.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/history/freeze-002/BASELINE_PINS.json",
+      "bytes": 813,
+      "sha256": "b8e040bcf2f096a678598610270e6a01323778177fc18149d46845cb7469fcef",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-002/ORIGINAL_S26_INTEGRATION_MANIFEST.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/history/freeze-002/ORIGINAL_S26_INTEGRATION_MANIFEST.json",
+      "bytes": 1315,
+      "sha256": "a44f3fbe15e6b3712c580522e3986e8b21c26b1bd06d96b9b48d88444db50b2d",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-002/ORIGINAL_S26_INTEGRATION_TEST_RUN.txt",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/history/freeze-002/ORIGINAL_S26_INTEGRATION_TEST_RUN.txt",
+      "bytes": 585,
+      "sha256": "6ba9c0a8f4bb162ba2751b5bf3ccd6e2b3c525ba6f1f6309f97883c8a1db74db",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-002/README.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/history/freeze-002/README.md",
+      "bytes": 5668,
+      "sha256": "9e8c5142542f80fe8e0512d8c7420e09fd2e55ee0dcc0f02ae3ad6c6c98fc80c",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-002/SOURCE_MANIFEST.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/history/freeze-002/SOURCE_MANIFEST.json",
+      "bytes": 1815,
+      "sha256": "94a79d597bf906542b3936e3799badf21d19f565672f97febad925b8637d0082",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-002/TEST_RUN.txt",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/history/freeze-002/TEST_RUN.txt",
+      "bytes": 1419,
+      "sha256": "f518ca682e0ae06d76271c7df3465b5298d03f2863b623b677b4c3990ef8ea75",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-002/cli_driver.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/history/freeze-002/cli_driver.py",
+      "bytes": 5570,
+      "sha256": "935396ffa4555d0c7657fe00c79d09056e1eed0253f969bb1eb641f27983dcdb",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-002/codex_backend.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/history/freeze-002/codex_backend.py",
+      "bytes": 7326,
+      "sha256": "a949f317d900a831a7e28a8d7586b4eb694fe2f9d05f382c970e606bf512f440",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-002/effect_journal.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/history/freeze-002/effect_journal.py",
+      "bytes": 14622,
+      "sha256": "e809de616ddf4da12fbf54d53e4c62cae99e9f1eb8bf13ab60164a6e38e6649f",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-002/fixture_child.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/history/freeze-002/fixture_child.py",
+      "bytes": 982,
+      "sha256": "6a0a32a0d648e721177e16d10914790010677cf13c1cc5dedc2e4cd034260dca",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-002/offline_driver.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/history/freeze-002/offline_driver.py",
+      "bytes": 4320,
+      "sha256": "7cb0b78cac130a7bbd67906b542a2f0e920a40715f677d8dbfd7060ceeee9764",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-002/output.schema.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/history/freeze-002/output.schema.json",
+      "bytes": 3927,
+      "sha256": "9d65d6306bfece93c7d172d4220d20aa7262c5c46ec330e1a0c6591d35368bef",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-002/prior_adapter.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/history/freeze-002/prior_adapter.py",
+      "bytes": 13841,
+      "sha256": "05dc2a9b81435d1b39410ffe83ed4520f4c08ba3f6f2a41dc5d3effbcc31b2a1",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-002/run_original_s26_integration.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/history/freeze-002/run_original_s26_integration.py",
+      "bytes": 5948,
+      "sha256": "351da8318dffe5bd19fae9616a2c892985118c68744d8cc5c37da1b834dc4082",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "history/freeze-002/tests/test_backend.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/history/freeze-002/tests/test_backend.py",
+      "bytes": 11009,
+      "sha256": "76787d9589638d91f271dc5d14dcad1a08a33bbfbb1ee48d974668bc2b107ac8",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "offline_driver.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/offline_driver.py",
+      "bytes": 4320,
+      "sha256": "7cb0b78cac130a7bbd67906b542a2f0e920a40715f677d8dbfd7060ceeee9764",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "output.schema.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/output.schema.json",
+      "bytes": 3927,
+      "sha256": "9d65d6306bfece93c7d172d4220d20aa7262c5c46ec330e1a0c6591d35368bef",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "prior_adapter.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/prior_adapter.py",
+      "bytes": 13841,
+      "sha256": "05dc2a9b81435d1b39410ffe83ed4520f4c08ba3f6f2a41dc5d3effbcc31b2a1",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "reviewer-test-freeze-001-review.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/reviewer-test-freeze-001-review.md",
+      "bytes": 2481,
+      "sha256": "e79d31b5d6d9281990ba486295d9b1aed5f95b1146dd2197d01c7c2ea36594ae",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "reviewer-test-original-s26-integration-addendum.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/reviewer-test-original-s26-integration-addendum.md",
+      "bytes": 3905,
+      "sha256": "468cc3fdaa93f133b4eadfdf9abbfd3a2f31c2db9d8e382eba6caa9278a480a8",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "run_original_s26_integration.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/run_original_s26_integration.py",
+      "bytes": 5965,
+      "sha256": "fee7493cc223833e26daeecfe726b140f9db53d2c09fe23cfb742a626c2dc064",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107",
+      "path": "tests/test_backend.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark CODEX BACKEND OFFLINE CANDIDATE v1 20261107/tests/test_backend.py",
+      "bytes": 11009,
+      "sha256": "76787d9589638d91f271dc5d14dcad1a08a33bbfbb1ee48d974668bc2b107ac8",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE 20261107",
+      "path": "ICLOUD_SYNC_STATUS.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE 20261107/ICLOUD_SYNC_STATUS.json",
+      "bytes": 2449,
+      "sha256": "a02014b4b0bbbde2fcab80f2ea293695dc520248277de4653e0978f833e696e1",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE 20261107",
+      "path": "INDEPENDENT_REVIEW.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE 20261107/INDEPENDENT_REVIEW.json",
+      "bytes": 1440,
+      "sha256": "14cf94f89eaf3cdec57b34ffb1eb4277c51e9fc2f68c53ca8a34099cd0d64a97",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE 20261107",
+      "path": "README.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE 20261107/README.md",
+      "bytes": 10972,
+      "sha256": "50d2ff926bb496a74295609403317cd3ffc99031fda6c68c440c07068c5123d1",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE 20261107",
+      "path": "SAVE_RECEIPT.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE 20261107/SAVE_RECEIPT.json",
+      "bytes": 1758,
+      "sha256": "8068f8131c8d97a023327b9bfc5fc61e52517e4f9b0ee0d01b91dacd1be4b916",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE 20261107",
+      "path": "SHA256SUMS",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE 20261107/SHA256SUMS",
+      "bytes": 425,
+      "sha256": "850a66f5be54c3b3ab5826f41ef47d26c6e92cb02355a1c19b2d12f614aabb78",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE 20261107",
+      "path": "TEST_RESULTS.txt",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE 20261107/TEST_RESULTS.txt",
+      "bytes": 2850,
+      "sha256": "e1cab1281a60ee24c66b996e012e0b69d675845f0f4a3fb619c0b865d09a5b4d",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE 20261107",
+      "path": "VALIDATION_SYNTHETIC_ONLY.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE 20261107/VALIDATION_SYNTHETIC_ONLY.json",
+      "bytes": 399,
+      "sha256": "aabac350c9b4c95f7695fc4ca013ae71ecda6d84f40b6cfeb8c06e3deeba2494",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE 20261107",
+      "path": "generator.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE 20261107/generator.py",
+      "bytes": 22088,
+      "sha256": "92fe5a74e736487676074615d6651e84a8a769ab457586f059454882c2841ecb",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE 20261107",
+      "path": "tests/test_generator.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE 20261107/tests/test_generator.py",
+      "bytes": 14458,
+      "sha256": "2d2060f3c8ef5cf9aeeab3c9dddd2d699c126c99b0e29ad174273801ea4476d9",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107",
+      "path": "ICLOUD_SYNC_STATUS.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107/ICLOUD_SYNC_STATUS.json",
+      "bytes": 2449,
+      "sha256": "a02014b4b0bbbde2fcab80f2ea293695dc520248277de4653e0978f833e696e1",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107",
+      "path": "INDEPENDENT_REVIEW.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107/INDEPENDENT_REVIEW.json",
+      "bytes": 1440,
+      "sha256": "14cf94f89eaf3cdec57b34ffb1eb4277c51e9fc2f68c53ca8a34099cd0d64a97",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107",
+      "path": "README.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107/README.md",
+      "bytes": 3212,
+      "sha256": "11097ab9bb2369b33e49e04cad3518f8bc51d4aed23984bfdf94fef8ea8a5bf6",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107",
+      "path": "SAVE_RECEIPT.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107/SAVE_RECEIPT.json",
+      "bytes": 1758,
+      "sha256": "8068f8131c8d97a023327b9bfc5fc61e52517e4f9b0ee0d01b91dacd1be4b916",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107",
+      "path": "TEST_RESULTS.txt",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107/TEST_RESULTS.txt",
+      "bytes": 2850,
+      "sha256": "e1cab1281a60ee24c66b996e012e0b69d675845f0f4a3fb619c0b865d09a5b4d",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107",
+      "path": "TRANSPORT_TEST_RUN.txt",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107/TRANSPORT_TEST_RUN.txt",
+      "bytes": 5370,
+      "sha256": "ce0dc42de0c0cd8b12ba01b8edf27b40f5e1fa3e77fe20af5c39fe0273708133",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107",
+      "path": "TRANSPORT_V2.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107/TRANSPORT_V2.md",
+      "bytes": 3474,
+      "sha256": "a1990afb8dc01e1caefb930df6b951479d8ac5d69260242ca09afe71bcd320c5",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107",
+      "path": "V1_BASELINE_SHA256.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107/V1_BASELINE_SHA256.json",
+      "bytes": 832,
+      "sha256": "0fdf5fcc332c38c48fb79ffc0554ced1fd076ffd35056c2fd625f363fd29077c",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107",
+      "path": "V1_README_BASELINE.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107/V1_README_BASELINE.md",
+      "bytes": 10972,
+      "sha256": "50d2ff926bb496a74295609403317cd3ffc99031fda6c68c440c07068c5123d1",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107",
+      "path": "V1_SHA256SUMS_BASELINE",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107/V1_SHA256SUMS_BASELINE",
+      "bytes": 425,
+      "sha256": "850a66f5be54c3b3ab5826f41ef47d26c6e92cb02355a1c19b2d12f614aabb78",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107",
+      "path": "V2_ICLOUD_SYNC_STATUS.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107/V2_ICLOUD_SYNC_STATUS.json",
+      "bytes": 3821,
+      "sha256": "d5e2f4b51867f911cfe6d548a02a32caf0887e1480c3f70c5d8ca5bf40a7a837",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107",
+      "path": "V2_INDEPENDENT_REVIEW.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107/V2_INDEPENDENT_REVIEW.json",
+      "bytes": 1810,
+      "sha256": "fef0510b952a1e0f9f676f29557ab9cfd439b5da2b752eaa8b6de8f135761794",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107",
+      "path": "V2_INDEPENDENT_TEST_RUN.txt",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107/V2_INDEPENDENT_TEST_RUN.txt",
+      "bytes": 5444,
+      "sha256": "cc3b834306bf5534f210f788e28da6148a1d9c5a204d230013ceae4c1e94e189",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107",
+      "path": "V2_PROTOCOL_COMPATIBILITY.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107/V2_PROTOCOL_COMPATIBILITY.json",
+      "bytes": 3456,
+      "sha256": "c2e63ca644b6e3441938a40387e0243c5eb8bcb3f21b5dd8d09c1ef299e28b76",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107",
+      "path": "V2_SAVE_RECEIPT.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107/V2_SAVE_RECEIPT.json",
+      "bytes": 3970,
+      "sha256": "dff8c6520bf9bf8f3b7328d399cd83b54521bbfa4692c9981e76c63b158d135b",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107",
+      "path": "V2_SHA256SUMS",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107/V2_SHA256SUMS",
+      "bytes": 1787,
+      "sha256": "744201200f523c58a11b45c6cc6c3f3a2aa9f8fc502cba2921f959486fe9793a",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107",
+      "path": "VALIDATION_SYNTHETIC_ONLY.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107/VALIDATION_SYNTHETIC_ONLY.json",
+      "bytes": 399,
+      "sha256": "aabac350c9b4c95f7695fc4ca013ae71ecda6d84f40b6cfeb8c06e3deeba2494",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107",
+      "path": "generator.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107/generator.py",
+      "bytes": 22088,
+      "sha256": "92fe5a74e736487676074615d6651e84a8a769ab457586f059454882c2841ecb",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107",
+      "path": "mistral_transport.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107/mistral_transport.py",
+      "bytes": 10507,
+      "sha256": "10670b146ea7b16406008feee28d6e4b1dca7ef15eb1a227f886b75d0a5fb793",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107",
+      "path": "protocol_integration.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107/protocol_integration.py",
+      "bytes": 6400,
+      "sha256": "2b16ff71b49a85e616ed256af25ac39e11bde113bcf9dab1e08ec8f2cd1aad20",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107",
+      "path": "tests/test_generator.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107/tests/test_generator.py",
+      "bytes": 14458,
+      "sha256": "2d2060f3c8ef5cf9aeeab3c9dddd2d699c126c99b0e29ad174273801ea4476d9",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107",
+      "path": "tests/test_mistral_transport.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107/tests/test_mistral_transport.py",
+      "bytes": 11574,
+      "sha256": "f34171eab79c1f28b057f4ba6ded61863a78df916429706af29bdcedac906779",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107",
+      "path": "tests/test_protocol_integration.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v2 20261107/tests/test_protocol_integration.py",
+      "bytes": 4059,
+      "sha256": "1379f75124623290c746d282cb7c3c32672106bc462eef81fec73e3378aff00d",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107",
+      "path": "COORDINATOR_TEST_RUN.txt",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107/COORDINATOR_TEST_RUN.txt",
+      "bytes": 11073,
+      "sha256": "8c05d1959f501ca17cbfab2b7efd996b67559e4397c102976de5bd219e9f8bd1",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107",
+      "path": "ICLOUD_SYNC_STATUS.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107/ICLOUD_SYNC_STATUS.json",
+      "bytes": 3361,
+      "sha256": "7ed5bbc763d9db2ceeba00eedd7a05b707480c2b0d0ab7171f395c906f85c316",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107",
+      "path": "PROTOCOL_COMPATIBILITY.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107/PROTOCOL_COMPATIBILITY.json",
+      "bytes": 3456,
+      "sha256": "c2e63ca644b6e3441938a40387e0243c5eb8bcb3f21b5dd8d09c1ef299e28b76",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107",
+      "path": "README.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107/README.md",
+      "bytes": 6635,
+      "sha256": "912cc70354ef26ca981f01665c2164f7b030b3581f3b06feb4b48a5290a6c967",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107",
+      "path": "SAVE_RECEIPT.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107/SAVE_RECEIPT.json",
+      "bytes": 3157,
+      "sha256": "fc3faa6f42b4a6672b15fdf5244f757cec394c2c8cd5d28e2617d5c286453023",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107",
+      "path": "SHA256SUMS",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107/SHA256SUMS",
+      "bytes": 2066,
+      "sha256": "c2af7d60e8fd6ebecf422ff9a8b64555413d0e26ae6db8d13e280359084474c2",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107",
+      "path": "TECHNICAL_REVIEW.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107/TECHNICAL_REVIEW.json",
+      "bytes": 1815,
+      "sha256": "d4f25fab67561582cbc6c5c2a9590a642e0cb2ce2e443e9615da67aff3e17348",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107",
+      "path": "V2_BASELINE.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107/V2_BASELINE.json",
+      "bytes": 727,
+      "sha256": "eae51376e196ae3ac6055d26e39a8b7fd92561f0033df8f370d0b6e8485b921b",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107",
+      "path": "VALIDATION.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107/VALIDATION.json",
+      "bytes": 1602,
+      "sha256": "4a3fc431c716d10ef4a82875119f97d78167dbd655d57caf6d5a4efbbfe4ec76",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107",
+      "path": "bounded_process.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107/bounded_process.py",
+      "bytes": 10583,
+      "sha256": "16e1da5fa529f0b4b8ab1869e962408e1ae06876ff837e11f54dfeea3d2558a7",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107",
+      "path": "captured_exchange.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107/captured_exchange.py",
+      "bytes": 4773,
+      "sha256": "3746c250e51fedb60d2edc48222b0bc6d24ab6c166d646c14d11767530a1a840",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107",
+      "path": "cost_bounds.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107/cost_bounds.py",
+      "bytes": 8014,
+      "sha256": "1afa396986a3e4ac6f9fcaec77a1e298da3b0056ba28ccb57ebba239499d1f65",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107",
+      "path": "credential_custody.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107/credential_custody.py",
+      "bytes": 1742,
+      "sha256": "36f958934533cbcaa30e8d8abd2372c395a0707d04b926c85d9fee3f4bb235bb",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107",
+      "path": "effect_journal.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107/effect_journal.py",
+      "bytes": 14622,
+      "sha256": "e809de616ddf4da12fbf54d53e4c62cae99e9f1eb8bf13ab60164a6e38e6649f",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107",
+      "path": "generator.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107/generator.py",
+      "bytes": 22088,
+      "sha256": "92fe5a74e736487676074615d6651e84a8a769ab457586f059454882c2841ecb",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107",
+      "path": "mistral_transport.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107/mistral_transport.py",
+      "bytes": 10507,
+      "sha256": "10670b146ea7b16406008feee28d6e4b1dca7ef15eb1a227f886b75d0a5fb793",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107",
+      "path": "protocol_integration.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107/protocol_integration.py",
+      "bytes": 6400,
+      "sha256": "2b16ff71b49a85e616ed256af25ac39e11bde113bcf9dab1e08ec8f2cd1aad20",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107",
+      "path": "tests/test_bounded_process.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107/tests/test_bounded_process.py",
+      "bytes": 9396,
+      "sha256": "5e66b8087ae46ceed5dba55207a8dd744a9d767b619309219ae355ba37e3426d",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107",
+      "path": "tests/test_captured_exchange.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107/tests/test_captured_exchange.py",
+      "bytes": 6679,
+      "sha256": "f09a520c9c46a06cd86b626fb3f29bbeae373d5bb7bd47763577ea70db659267",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107",
+      "path": "tests/test_cost_bounds.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107/tests/test_cost_bounds.py",
+      "bytes": 4379,
+      "sha256": "653eeca641a2bf16d26d7939e00ec50f00d476d340e6b4d2cca4faf7190cd069",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107",
+      "path": "tests/test_credential_custody.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107/tests/test_credential_custody.py",
+      "bytes": 1611,
+      "sha256": "93436f710d7ea4821d7860293417e2b3da5ef66a1366d9ff593aed74d48f0338",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107",
+      "path": "tests/test_effect_journal.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107/tests/test_effect_journal.py",
+      "bytes": 10807,
+      "sha256": "f1faeb507011e814dc6fac15e43516267f88e6f8e85fb69ed9f9a671cc6ac242",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107",
+      "path": "tests/test_generator.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107/tests/test_generator.py",
+      "bytes": 14458,
+      "sha256": "2d2060f3c8ef5cf9aeeab3c9dddd2d699c126c99b0e29ad174273801ea4476d9",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107",
+      "path": "tests/test_mistral_transport.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107/tests/test_mistral_transport.py",
+      "bytes": 11574,
+      "sha256": "f34171eab79c1f28b057f4ba6ded61863a78df916429706af29bdcedac906779",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107",
+      "path": "tests/test_protocol_integration.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107/tests/test_protocol_integration.py",
+      "bytes": 4059,
+      "sha256": "1379f75124623290c746d282cb7c3c32672106bc462eef81fec73e3378aff00d",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107",
+      "path": "tests/test_safeguard_integration.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark GENERATOR OFFLINE CANDIDATE v3 20261107/tests/test_safeguard_integration.py",
+      "bytes": 3985,
+      "sha256": "d1e3945eaf0921c526201ac9eb480c9e70a191be1bd3dd7e5b8b12365cd4edfc",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "ADMISSION_OBSERVATION.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/ADMISSION_OBSERVATION.json",
+      "bytes": 1785,
+      "sha256": "e450e193ea4e0e04f67df9d9bb6df9db945a86e0dbb2a9c8f931fe2782f514f9",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "CODEX_ADAPTER_REUSE_OBSERVATION.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/CODEX_ADAPTER_REUSE_OBSERVATION.json",
+      "bytes": 1825,
+      "sha256": "154b6c44d784bb64ab37474b78038da8e85cab894cfc3cbf9888fefbde11f0a5",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "CODEX_ROUTE_OBSERVATION.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/CODEX_ROUTE_OBSERVATION.json",
+      "bytes": 1724,
+      "sha256": "73e209bf1db3a9c22a7a89f9b94eabb8bff6239547a57c3d4223708504e79098",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "FINAL_NATIVE_CHECKS.txt",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/FINAL_NATIVE_CHECKS.txt",
+      "bytes": 742,
+      "sha256": "60af521485316b751e11d2675bb4f9b6c6915fc1edff57d8a825ace92e035bc8",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "ICLOUD_SYNC_STATUS.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/ICLOUD_SYNC_STATUS.json",
+      "bytes": 534,
+      "sha256": "2306bc3acdcd2b5aaa8e239096d42c4909efe337bfa42a3846a4112e0e3144cb",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "INDEPENDENT_TECHNICAL_REVIEW.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/INDEPENDENT_TECHNICAL_REVIEW.md",
+      "bytes": 3864,
+      "sha256": "fa9df8204fea5538438f59a455f59064295ae6e2fb4d522c65c6dee3ce88e2d2",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "INDEPENDENT_TECHNICAL_REVIEW_FINAL.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/INDEPENDENT_TECHNICAL_REVIEW_FINAL.md",
+      "bytes": 4609,
+      "sha256": "6634501f7b042d8119e0df5f4fb083c207a90fa1464d6d40bbc92b61e39d75f9",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "INDEPENDENT_TECHNICAL_REVIEW_FORMATTING.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/INDEPENDENT_TECHNICAL_REVIEW_FORMATTING.md",
+      "bytes": 3612,
+      "sha256": "3fd9784ce3585dbdc2683b821f3ecdf1d05f552671c8dc04881deb8982581ca5",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "INDEPENDENT_TECHNICAL_REVIEW_REPO_FORMAT.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/INDEPENDENT_TECHNICAL_REVIEW_REPO_FORMAT.md",
+      "bytes": 2791,
+      "sha256": "7b39cf710e8d1c21c9c22bdab7a38a5001994af686a3fe059454b239ae3aa8bc",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "POLICY_ADOPTION.patch",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/POLICY_ADOPTION.patch",
+      "bytes": 24516,
+      "sha256": "ee5ac9376f05bc7721f947945cb6bb114731dc2b0640399f2a499670fca28af5",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "POLICY_ADOPTION.patch.pre_repo_format",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/POLICY_ADOPTION.patch.pre_repo_format",
+      "bytes": 30014,
+      "sha256": "95f3aaf65ce9aabeb125fc37ead6f546b403089c125a29eaa70199902ae2ec7f",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "POLICY_ADOPTION_RECEIPT.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/POLICY_ADOPTION_RECEIPT.json",
+      "bytes": 2532,
+      "sha256": "d1bc66872ae748625237c919c9a7647affca5caba075e6a57e3406f9923a7aaf",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "POLICY_CANDIDATE_SHA256.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/POLICY_CANDIDATE_SHA256.json",
+      "bytes": 3000,
+      "sha256": "de262cf0e7721b08a0501743c4030a3dd98d0dcbb50e1c39eb76a8465be2b267",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "POLICY_CANDIDATE_SHA256.json.pre_repo_format",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/POLICY_CANDIDATE_SHA256.json.pre_repo_format",
+      "bytes": 2405,
+      "sha256": "76f6a6569c7a54bfac806f337c11fe3b8d1fa7833862a3170a17539208dc66c2",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "POLICY_CURRENT_STATE.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/POLICY_CURRENT_STATE.json",
+      "bytes": 1348,
+      "sha256": "417c020c7c5bbc2f78f84c3a0d6e2a4966af5d252ce4712e03d4d7548562e035",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "POLICY_FINAL_ADOPTION_RECEIPT.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/POLICY_FINAL_ADOPTION_RECEIPT.json",
+      "bytes": 1349,
+      "sha256": "2c5b7c5db0ef2e4c09efaa28aaeb78dc6771ba1451fd7fed0aac021f7512dd5d",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "POLICY_FORMATTING_DELTA.patch",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/POLICY_FORMATTING_DELTA.patch",
+      "bytes": 20323,
+      "sha256": "b47ec74185c76a7f85c6bf26a9b93f0702f3a0dbee1cd49ab3c5e1791716a552",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "POLICY_FORMATTING_REVISION.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/POLICY_FORMATTING_REVISION.md",
+      "bytes": 1773,
+      "sha256": "2ffeccc935c975600ef07068f0848c788ad5a923d5e9fa5d635ef39545374145",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "POLICY_REPO_FORMAT_DELTA.patch",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/POLICY_REPO_FORMAT_DELTA.patch",
+      "bytes": 13210,
+      "sha256": "f92ab7eb7a539170862620352aa806a16d545df94c2e08af8ab62686ee01e3fa",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "POLICY_REPO_FORMAT_REVISION.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/POLICY_REPO_FORMAT_REVISION.md",
+      "bytes": 2054,
+      "sha256": "83639bbf7ec1f8c82956f8a655d9b451299173b9b7c3528d6e2afc56dab9b8bb",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "POLICY_REVIEW.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/POLICY_REVIEW.md",
+      "bytes": 4644,
+      "sha256": "fe740235cfb7894c553fc1269886e343bd7f28f868d8b16edb62f579f953cd2b",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "README.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/README.md",
+      "bytes": 5252,
+      "sha256": "851b52d9e67aac596cc864e752f44639a3fd4e476bedc08f4cfbf29384e98590",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "SAVE_RECEIPT.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/SAVE_RECEIPT.json",
+      "bytes": 8258,
+      "sha256": "277513ebd9d487af3c0f74787698f5f173f8798278b3b126f9ecb25e8001eab1",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "SHA256SUMS",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/SHA256SUMS",
+      "bytes": 6774,
+      "sha256": "8fa3524ed135b83a0567ae7767c432bf6fed9ae0d743ed0989af1b51841290e2",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "V3_BASELINE_SHA256.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/V3_BASELINE_SHA256.json",
+      "bytes": 1948,
+      "sha256": "037290cf1cbf652fa2b55a0a271ac2cab9a09a9ebe4f5f4fe0fed4c438952ee1",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "contracts/policy-source-pins.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/contracts/policy-source-pins.json",
+      "bytes": 1189,
+      "sha256": "8d573403187235a4a18e492f4f2779c9fb306eb78e34bcac8015360822d09bc7",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "contracts/provider-amendment.schema.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/contracts/provider-amendment.schema.json",
+      "bytes": 4427,
+      "sha256": "703db53125eb3dc16cec5108dde1eeceaa752daadcd1f67c0ada917a56e29406",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "contracts/remote-result.schema.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/contracts/remote-result.schema.json",
+      "bytes": 3716,
+      "sha256": "898860525380023e2a86943b10015f8afab1fab2b4e6752732f4a6cbd6233ed5",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "pre_adoption/AGENTS.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/pre_adoption/AGENTS.md",
+      "bytes": 13161,
+      "sha256": "e4fb38c68fc430b04594870221e69bc35ac99f6fd543f00257a036f8485963b9",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "pre_adoption/PREIMAGE_SHA256.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/pre_adoption/PREIMAGE_SHA256.json",
+      "bytes": 446,
+      "sha256": "f093b1a5d069c096c53d0e1033ab3153fb590444f8e84e52ec570b64ec4be835",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "pre_adoption/knowledge/regex/canon/manifest.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/pre_adoption/knowledge/regex/canon/manifest.json",
+      "bytes": 1041,
+      "sha256": "ddb8476ac0dec19a75067b22f21c0ca1c5f8605a0939c0cc9896051ce52e8d12",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "pre_adoption/packages/regex-ontology/src/provider-rotation.ts",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/pre_adoption/packages/regex-ontology/src/provider-rotation.ts",
+      "bytes": 10054,
+      "sha256": "63c5b533ac1d9d1e72e41cd30f1fb0347105685648adec406d1d0141698be8c8",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "pre_adoption/packages/regex-ontology/tests/provider-rotation.test.ts",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/pre_adoption/packages/regex-ontology/tests/provider-rotation.test.ts",
+      "bytes": 5237,
+      "sha256": "1575bb2624aa99b92fcfd1ee7904091aa6f8a48af85b613458c8f335be1e4503",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "pre_format/AGENTS.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/pre_format/AGENTS.md",
+      "bytes": 13569,
+      "sha256": "357f33e54d26a63f288acf7c8c6b11aff84ecf758cdc72bfb6ab52f66cc825c3",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "pre_format/knowledge/regex/canon/EDGAR_REGISTRY_PROVIDER_ROTATION_AMENDMENT.v2.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/pre_format/knowledge/regex/canon/EDGAR_REGISTRY_PROVIDER_ROTATION_AMENDMENT.v2.json",
+      "bytes": 4130,
+      "sha256": "9e70f18280afe87264a9c1e2f337fb930e05f1de6dc12b7b9fdebd52b7e5fa9f",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "pre_format/knowledge/regex/canon/manifest.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/pre_format/knowledge/regex/canon/manifest.json",
+      "bytes": 1507,
+      "sha256": "309e5e0c6610f8d6c60caee06cf95738fb3013028630f27bf1eb27b20a59532d",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "pre_format/packages/regex-ontology/src/provider-rotation.ts",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/pre_format/packages/regex-ontology/src/provider-rotation.ts",
+      "bytes": 14809,
+      "sha256": "52fabd0f0f2c87da8cfffaf952dabf72e1d309d0be1e856c408f45913fa98877",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "pre_format/packages/regex-ontology/tests/provider-rotation.test.ts",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/pre_format/packages/regex-ontology/tests/provider-rotation.test.ts",
+      "bytes": 5390,
+      "sha256": "a7855ff52c059cffe89b1492acde4efdbb3b831e5263bfe6341630fa6978fc48",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "pre_repo_format/packages/regex-ontology/src/provider-rotation.ts",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/pre_repo_format/packages/regex-ontology/src/provider-rotation.ts",
+      "bytes": 15828,
+      "sha256": "588466a2397fd7fe8fe64cbf5fb8173de347808e1378285ebc1f44c7bdb98a92",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "provider_policy.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/provider_policy.py",
+      "bytes": 7135,
+      "sha256": "78692adec9043e9edb5ad00b5a8177a0481ed3294bb2dd1fe9673863d7c4d21f",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "staged_repo/AGENTS.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/staged_repo/AGENTS.md",
+      "bytes": 13569,
+      "sha256": "357f33e54d26a63f288acf7c8c6b11aff84ecf758cdc72bfb6ab52f66cc825c3",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "staged_repo/knowledge/regex/canon/EDGAR_REGISTRY_PROVIDER_ROTATION_AMENDMENT.v2.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/staged_repo/knowledge/regex/canon/EDGAR_REGISTRY_PROVIDER_ROTATION_AMENDMENT.v2.json",
+      "bytes": 4086,
+      "sha256": "41a3f56202e235cde7091b8bbcbb94d99fab86652db70c3b20e08a2fde5aa116",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "staged_repo/knowledge/regex/canon/manifest.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/staged_repo/knowledge/regex/canon/manifest.json",
+      "bytes": 1507,
+      "sha256": "86c094fc3dbcab5ffcb2aca41ca6c65fe443f3349278aa9fd11302e7b8f15194",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "staged_repo/packages/regex-ontology/src/provider-rotation.ts",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/staged_repo/packages/regex-ontology/src/provider-rotation.ts",
+      "bytes": 15294,
+      "sha256": "42572eeffbae598bdb9a1e58cce029e50e1130aec71fe1e52f7e9e28a4c2b550",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "staged_repo/packages/regex-ontology/tests/provider-rotation.test.ts",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/staged_repo/packages/regex-ontology/tests/provider-rotation.test.ts",
+      "bytes": 5390,
+      "sha256": "a7855ff52c059cffe89b1492acde4efdbb3b831e5263bfe6341630fa6978fc48",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "tests/test_provider_policy.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/tests/test_provider_policy.py",
+      "bytes": 3703,
+      "sha256": "f1f2348947f511ccaf080babc5af5d6115f7ae6773e7333844818cd7218623ac",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "tests/test_staged_policy.mjs",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/tests/test_staged_policy.mjs",
+      "bytes": 6553,
+      "sha256": "f02664f23b0ff7f5cab26d38214e61ec7191d17cbbd21431fdd85726fea0d1d1",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "tests/typecheck_staged_policy.cjs",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/tests/typecheck_staged_policy.cjs",
+      "bytes": 1304,
+      "sha256": "36997ae972c50d750c16689affd6321bbe36f89bd72683e4bad2ce8462c30053",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "v3_baseline/TECHNICAL_REVIEW.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/v3_baseline/TECHNICAL_REVIEW.json",
+      "bytes": 1815,
+      "sha256": "d4f25fab67561582cbc6c5c2a9590a642e0cb2ce2e443e9615da67aff3e17348",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "v3_baseline/V2_BASELINE.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/v3_baseline/V2_BASELINE.json",
+      "bytes": 727,
+      "sha256": "eae51376e196ae3ac6055d26e39a8b7fd92561f0033df8f370d0b6e8485b921b",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "v3_baseline/VALIDATION.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/v3_baseline/VALIDATION.json",
+      "bytes": 1602,
+      "sha256": "4a3fc431c716d10ef4a82875119f97d78167dbd655d57caf6d5a4efbbfe4ec76",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "v3_baseline/bounded_process.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/v3_baseline/bounded_process.py",
+      "bytes": 10583,
+      "sha256": "16e1da5fa529f0b4b8ab1869e962408e1ae06876ff837e11f54dfeea3d2558a7",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "v3_baseline/captured_exchange.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/v3_baseline/captured_exchange.py",
+      "bytes": 4773,
+      "sha256": "3746c250e51fedb60d2edc48222b0bc6d24ab6c166d646c14d11767530a1a840",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "v3_baseline/cost_bounds.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/v3_baseline/cost_bounds.py",
+      "bytes": 8014,
+      "sha256": "1afa396986a3e4ac6f9fcaec77a1e298da3b0056ba28ccb57ebba239499d1f65",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "v3_baseline/credential_custody.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/v3_baseline/credential_custody.py",
+      "bytes": 1742,
+      "sha256": "36f958934533cbcaa30e8d8abd2372c395a0707d04b926c85d9fee3f4bb235bb",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "v3_baseline/effect_journal.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/v3_baseline/effect_journal.py",
+      "bytes": 14622,
+      "sha256": "e809de616ddf4da12fbf54d53e4c62cae99e9f1eb8bf13ab60164a6e38e6649f",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "v3_baseline/generator.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/v3_baseline/generator.py",
+      "bytes": 22088,
+      "sha256": "92fe5a74e736487676074615d6651e84a8a769ab457586f059454882c2841ecb",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "v3_baseline/mistral_transport.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/v3_baseline/mistral_transport.py",
+      "bytes": 10507,
+      "sha256": "10670b146ea7b16406008feee28d6e4b1dca7ef15eb1a227f886b75d0a5fb793",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "v3_baseline/protocol_integration.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/v3_baseline/protocol_integration.py",
+      "bytes": 6400,
+      "sha256": "2b16ff71b49a85e616ed256af25ac39e11bde113bcf9dab1e08ec8f2cd1aad20",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "v3_baseline/tests/test_bounded_process.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/v3_baseline/tests/test_bounded_process.py",
+      "bytes": 9396,
+      "sha256": "5e66b8087ae46ceed5dba55207a8dd744a9d767b619309219ae355ba37e3426d",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "v3_baseline/tests/test_captured_exchange.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/v3_baseline/tests/test_captured_exchange.py",
+      "bytes": 6679,
+      "sha256": "f09a520c9c46a06cd86b626fb3f29bbeae373d5bb7bd47763577ea70db659267",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "v3_baseline/tests/test_cost_bounds.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/v3_baseline/tests/test_cost_bounds.py",
+      "bytes": 4379,
+      "sha256": "653eeca641a2bf16d26d7939e00ec50f00d476d340e6b4d2cca4faf7190cd069",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "v3_baseline/tests/test_credential_custody.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/v3_baseline/tests/test_credential_custody.py",
+      "bytes": 1611,
+      "sha256": "93436f710d7ea4821d7860293417e2b3da5ef66a1366d9ff593aed74d48f0338",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "v3_baseline/tests/test_effect_journal.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/v3_baseline/tests/test_effect_journal.py",
+      "bytes": 10807,
+      "sha256": "f1faeb507011e814dc6fac15e43516267f88e6f8e85fb69ed9f9a671cc6ac242",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "v3_baseline/tests/test_generator.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/v3_baseline/tests/test_generator.py",
+      "bytes": 14458,
+      "sha256": "2d2060f3c8ef5cf9aeeab3c9dddd2d699c126c99b0e29ad174273801ea4476d9",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "v3_baseline/tests/test_mistral_transport.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/v3_baseline/tests/test_mistral_transport.py",
+      "bytes": 11574,
+      "sha256": "f34171eab79c1f28b057f4ba6ded61863a78df916429706af29bdcedac906779",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "v3_baseline/tests/test_protocol_integration.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/v3_baseline/tests/test_protocol_integration.py",
+      "bytes": 4059,
+      "sha256": "1379f75124623290c746d282cb7c3c32672106bc462eef81fec73e3378aff00d",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107",
+      "path": "v3_baseline/tests/test_safeguard_integration.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark MULTI PROVIDER S26 CANDIDATE v1 20261107/v3_baseline/tests/test_safeguard_integration.py",
+      "bytes": 3985,
+      "sha256": "d1e3945eaf0921c526201ac9eb480c9e70a191be1bd3dd7e5b8b12365cd4edfc",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark Mistral Admission DESIGN DRAFT 20261107",
+      "path": "AUDIT_CHECKLIST.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark Mistral Admission DESIGN DRAFT 20261107/AUDIT_CHECKLIST.md",
+      "bytes": 4663,
+      "sha256": "3a6c6b983f6b853ce3a8517bc2d0de442d221d06f68fb53230ffae756ce90815",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark Mistral Admission DESIGN DRAFT 20261107",
+      "path": "DESIGN.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark Mistral Admission DESIGN DRAFT 20261107/DESIGN.md",
+      "bytes": 12372,
+      "sha256": "327256278ef6d3f9b944b3a98d56323159e740938f98b73288d08ebda1d3a1a8",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark Mistral Admission DESIGN DRAFT 20261107",
+      "path": "DESIGN_VALIDATION.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark Mistral Admission DESIGN DRAFT 20261107/DESIGN_VALIDATION.json",
+      "bytes": 699,
+      "sha256": "ca3b491a8f6e8c423aa65e847ae8bae85473b2af538684a7c4a58c9401180f12",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark Mistral Admission DESIGN DRAFT 20261107",
+      "path": "PROPOSAL.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark Mistral Admission DESIGN DRAFT 20261107/PROPOSAL.json",
+      "bytes": 5375,
+      "sha256": "3e89b07b667a612eb94635da136832233a8aacba892a22463abe144a1e1ae201",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark Mistral Admission DESIGN DRAFT 20261107",
+      "path": "SAVE_RECEIPT.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark Mistral Admission DESIGN DRAFT 20261107/SAVE_RECEIPT.json",
+      "bytes": 1887,
+      "sha256": "0db527959151f5d6cc1db01a88122af94b6a6a466b36f1ca69e2ee70c4185dde",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark Mistral Admission DESIGN DRAFT 20261107",
+      "path": "SHA256SUMS",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark Mistral Admission DESIGN DRAFT 20261107/SHA256SUMS",
+      "bytes": 589,
+      "sha256": "5deb1a950f320b175889930dc7030ecdb1fd84a3a43b582403a8b910de1ea23f",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark Mistral Admission DESIGN DRAFT 20261107",
+      "path": "SOURCE_REFERENCES.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark Mistral Admission DESIGN DRAFT 20261107/SOURCE_REFERENCES.json",
+      "bytes": 6623,
+      "sha256": "35c13656a59d5e939dd76495f0bd77c2086c35d9423504b086d5fab420b99f7c",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark Mistral Admission DESIGN DRAFT 20261107",
+      "path": "TECHNICAL_REVIEW.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark Mistral Admission DESIGN DRAFT 20261107/TECHNICAL_REVIEW.md",
+      "bytes": 1680,
+      "sha256": "cf79e78937649d6a00abf179a557987ebdd953263dc811b0ce8c4041ce03a086",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark Mistral Admission DESIGN DRAFT 20261107",
+      "path": "USER_DECISIONS.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark Mistral Admission DESIGN DRAFT 20261107/USER_DECISIONS.md",
+      "bytes": 2036,
+      "sha256": "7b5d8f754ef7727cc92b2c9bee772d7c22e270f8d76aa637eecfc298e9e21aba",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark PREPARATION ONLY 20261107T165841Z",
+      "path": "APP_ENTRYPOINT_INVENTORY.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark PREPARATION ONLY 20261107T165841Z/APP_ENTRYPOINT_INVENTORY.json",
+      "bytes": 29484,
+      "sha256": "de25db47f9d9eb25e902cc9feb7c01ac688c18057229b7a1b5d13d84a72c37b0",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark PREPARATION ONLY 20261107T165841Z",
+      "path": "ICLOUD_UPLOAD_FAILURE.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark PREPARATION ONLY 20261107T165841Z/ICLOUD_UPLOAD_FAILURE.json",
+      "bytes": 3574,
+      "sha256": "045a4d2f13bb4cea1f05213107468ee6461b7d90aac37d9b74c237ebfe20c024",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark PREPARATION ONLY 20261107T165841Z",
+      "path": "PACKAGE_MANIFEST.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark PREPARATION ONLY 20261107T165841Z/PACKAGE_MANIFEST.json",
+      "bytes": 1357,
+      "sha256": "1082275f1e2d9b2dcc1cc91a54c7964467698ab810f78b1b7929a98de8f8d90b",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark PREPARATION ONLY 20261107T165841Z",
+      "path": "README.txt",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark PREPARATION ONLY 20261107T165841Z/README.txt",
+      "bytes": 1219,
+      "sha256": "3643840a965e1464e684c0fc2d3537cf6a24e630d289dec4ab567fdd6f516429",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark PREPARATION ONLY 20261107T165841Z",
+      "path": "REGEX_ARTIFACT_MANIFEST.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark PREPARATION ONLY 20261107T165841Z/REGEX_ARTIFACT_MANIFEST.json",
+      "bytes": 8456,
+      "sha256": "92905e4047a78cfe4b9f299114f6c8a8f6576d91e2acc1f5aecd65aa8875c99a",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark PREPARATION ONLY 20261107T165841Z",
+      "path": "REGEX_CATALOG_CANDIDATE.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark PREPARATION ONLY 20261107T165841Z/REGEX_CATALOG_CANDIDATE.json",
+      "bytes": 156441,
+      "sha256": "d283991cfa359e21f70bf63abd29efdb49078245b3bb716f617dca1cfe7886b9",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark PREPARATION ONLY 20261107T165841Z",
+      "path": "RESUME_CHECKLIST.txt",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark PREPARATION ONLY 20261107T165841Z/RESUME_CHECKLIST.txt",
+      "bytes": 1015,
+      "sha256": "bd403b33811247a78d116cffe5170e53613c23cd2d86d6ca01473c306662c6b3",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark PREPARATION ONLY 20261107T165841Z",
+      "path": "RUN_STARTED.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark PREPARATION ONLY 20261107T165841Z/RUN_STARTED.json",
+      "bytes": 369,
+      "sha256": "7a40c4a8bffc43f624199d8e6e9b765378c411fb056765b75741d449e6107d87",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark PREPARATION ONLY 20261107T165841Z",
+      "path": "RUN_STATUS.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark PREPARATION ONLY 20261107T165841Z/RUN_STATUS.json",
+      "bytes": 1399,
+      "sha256": "8bcd077bda7b99dc00cc0de7acaf17cd0dc52337560b20edc3887b9602b980e8",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark PREPARATION ONLY 20261107T165841Z",
+      "path": "SAVE_RECEIPT.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark PREPARATION ONLY 20261107T165841Z/SAVE_RECEIPT.json",
+      "bytes": 2793,
+      "sha256": "c1ccd366718067646d112514b23b80f1b1c309e6fa3eda9e12bf4789f23f8984",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark PREPARATION ONLY 20261107T165841Z",
+      "path": "SHA256SUMS.txt",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark PREPARATION ONLY 20261107T165841Z/SHA256SUMS.txt",
+      "bytes": 790,
+      "sha256": "12a4924f12980d98d2b69f9bb887d8194a219791ed4113f2b1a8366e0700ce43",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark PREPARATION ONLY 20261107T165841Z",
+      "path": "SOURCE_COVERAGE.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark PREPARATION ONLY 20261107T165841Z/SOURCE_COVERAGE.json",
+      "bytes": 28457,
+      "sha256": "1176ec35e5d3972a180a35e5372509890c172992f9e0cccf1f84c22e29ffa83f",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark PREPARATION ONLY 20261107T165841Z",
+      "path": "SOURCE_MANIFEST.jsonl",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark PREPARATION ONLY 20261107T165841Z/SOURCE_MANIFEST.jsonl",
+      "bytes": 9168001,
+      "sha256": "0001de90738905d72923777982f4690fac6ad787215e842c081d35571051b865",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark RCA NINE PATHS 20261107",
+      "path": "ADMISSION_REQUIREMENTS.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark RCA NINE PATHS 20261107/ADMISSION_REQUIREMENTS.md",
+      "bytes": 10489,
+      "sha256": "c6c620904ca86254308905b185478ebdb3aa89bcd168bcbc1fe82a7b12186a88",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark RCA NINE PATHS 20261107",
+      "path": "ICLOUD_SYNC_OBSERVATION.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark RCA NINE PATHS 20261107/ICLOUD_SYNC_OBSERVATION.json",
+      "bytes": 873,
+      "sha256": "03322d27a43e618541d1eecc5676ca8194695e6bbbf6ca6c799ba5ebec0cd283",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark RCA NINE PATHS 20261107",
+      "path": "RCA_REPORT.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark RCA NINE PATHS 20261107/RCA_REPORT.md",
+      "bytes": 9034,
+      "sha256": "784e4866b4458eecd5ea3c2ef2a3d45d8782f0e6645624edbef0ed73941423b9",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark RCA NINE PATHS 20261107",
+      "path": "RCA_RESULTS.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark RCA NINE PATHS 20261107/RCA_RESULTS.json",
+      "bytes": 11491,
+      "sha256": "f53a8c8a3b3d651fead0d279cf4ddd50e827e1a382b090744ac9791268b5855f",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark RCA NINE PATHS 20261107",
+      "path": "RTF_ALTERNATIVE.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark RCA NINE PATHS 20261107/RTF_ALTERNATIVE.json",
+      "bytes": 2126,
+      "sha256": "f478a4724c6b930a48bc8a13038219c40ef377e4617ba8b62b6980b034429ea1",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark RCA NINE PATHS 20261107",
+      "path": "SAVE_RECEIPT.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark RCA NINE PATHS 20261107/SAVE_RECEIPT.json",
+      "bytes": 1719,
+      "sha256": "78e91997a0cb054ca0870501dc6b853d25f6866548ddd73e1778160a94ed03e0",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark RCA NINE PATHS 20261107",
+      "path": "USAGE_ALTERNATIVE.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark RCA NINE PATHS 20261107/USAGE_ALTERNATIVE.json",
+      "bytes": 889,
+      "sha256": "269814a589c77f2acb62c04f6389864d7a730b7366f93ba3cec3ad5efc90e1ba",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark RTF STRICT ADAPTER 20261107",
+      "path": "FIXTURE_RESULTS.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark RTF STRICT ADAPTER 20261107/FIXTURE_RESULTS.json",
+      "bytes": 1946,
+      "sha256": "e0672d6c0594e8b64afc7c2edbd1194bc3a71df0143e0b853c893aee9db6c040",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark RTF STRICT ADAPTER 20261107",
+      "path": "INDEPENDENT_TECHNICAL_REVIEW.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark RTF STRICT ADAPTER 20261107/INDEPENDENT_TECHNICAL_REVIEW.md",
+      "bytes": 3123,
+      "sha256": "e829005d0f5ed66321dd9f5311b9df9af3f8b27cb6e67b5707581b271253d93f",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark RTF STRICT ADAPTER 20261107",
+      "path": "SAVE_RECEIPT.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark RTF STRICT ADAPTER 20261107/SAVE_RECEIPT.json",
+      "bytes": 1838,
+      "sha256": "48e336775837972b6fca7e6bca8309bb562ad656de609c1b15d4b14059654706",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark RTF STRICT ADAPTER 20261107",
+      "path": "SHA256SUMS",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark RTF STRICT ADAPTER 20261107/SHA256SUMS",
+      "bytes": 338,
+      "sha256": "6e0604600d173ee033020085b51c6dc3fa8610d207dc0f032378e3f4e750a9f3",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark RTF STRICT ADAPTER 20261107",
+      "path": "adapter.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark RTF STRICT ADAPTER 20261107/adapter.py",
+      "bytes": 4997,
+      "sha256": "186f600fef9e822edc22cd4e0ea3e523c821d8a70863a286e7d5cdc2e2c5b8fd",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark RTF STRICT ADAPTER 20261107",
+      "path": "qualify_fixed_fixtures.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark RTF STRICT ADAPTER 20261107/qualify_fixed_fixtures.py",
+      "bytes": 1117,
+      "sha256": "98726dba17ae7cd2ae661911e7263e9a03f030e82bebd5d5627689e100698756",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark RTF STRICT ADAPTER 20261107",
+      "path": "test_adapter.py",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark RTF STRICT ADAPTER 20261107/test_adapter.py",
+      "bytes": 2813,
+      "sha256": "0c0258f0af94ed2bca44a5d36f7edf50470d40e3e1bbbee28fe57f02ad15daa3",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark THREE RCA CYCLES 20261107",
+      "path": "CYCLE_1_MC0.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark THREE RCA CYCLES 20261107/CYCLE_1_MC0.md",
+      "bytes": 5404,
+      "sha256": "01226c44a11c9e0043e4e8ad22dd16acbcec7d05ccf28dd995503e3a6d7eede0",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark THREE RCA CYCLES 20261107",
+      "path": "CYCLE_2_BATCH.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark THREE RCA CYCLES 20261107/CYCLE_2_BATCH.md",
+      "bytes": 5120,
+      "sha256": "37c7efe045f6e5c53493d0e20072b4d4c39c70146553f02a9342d61c4dd784b8",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark THREE RCA CYCLES 20261107",
+      "path": "CYCLE_3_RTF.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark THREE RCA CYCLES 20261107/CYCLE_3_RTF.md",
+      "bytes": 6184,
+      "sha256": "e8c3890b69b8a130ec9115ddeb1748fac18f852a9c59d639f1957ca0a150720f",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark THREE RCA CYCLES 20261107",
+      "path": "ICLOUD_SYNC_STATUS.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark THREE RCA CYCLES 20261107/ICLOUD_SYNC_STATUS.json",
+      "bytes": 896,
+      "sha256": "45e7eb54e8132a38c6e6d6e0e9fd8c1cb1deb8441953b1a7c6052a9178093aa6",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark THREE RCA CYCLES 20261107",
+      "path": "LESSONS_LEARNED.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark THREE RCA CYCLES 20261107/LESSONS_LEARNED.md",
+      "bytes": 2656,
+      "sha256": "7cf0fd0cf06c33ec4f05e3883189b8e0dd9ce0f5518d546c5f965ec56b4d0c33",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark THREE RCA CYCLES 20261107",
+      "path": "SAVE_RECEIPT.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark THREE RCA CYCLES 20261107/SAVE_RECEIPT.json",
+      "bytes": 1816,
+      "sha256": "7da8de262381f12cacb06072c466fe69a19c5b0ec5abc39268f74ef119937f9f",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark THREE RCA CYCLES 20261107",
+      "path": "SUMMARY.md",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark THREE RCA CYCLES 20261107/SUMMARY.md",
+      "bytes": 2732,
+      "sha256": "f8cdfaf92c8280418cee35a7dee0eed4cc45446d7c7aaa572bcf20ffd7c4951d",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    },
+    {
+      "package": "AGNG Spark THREE RCA CYCLES 20261107",
+      "path": "THREE_CYCLES_RESULT.json",
+      "source": "/Users/edgardelacruz/Documents/AGNG Spark/AGNG Spark THREE RCA CYCLES 20261107/THREE_CYCLES_RESULT.json",
+      "bytes": 4739,
+      "sha256": "f7a0ecb1bc02409da28189ad8f7c0fa7becf1077ac40a5ac838cf1c6e8f9d61a",
+      "scope": "OFFLINE_DERIVATIVE_NOT_GENUINE_ESSAY"
+    }
+  ],
+  "limit": "References only; these packages are not all embedded in this handoff. Hash identity is not generation/admission proof."
+}

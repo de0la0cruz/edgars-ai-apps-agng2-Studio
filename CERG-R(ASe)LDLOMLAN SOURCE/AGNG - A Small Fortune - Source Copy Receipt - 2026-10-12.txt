@@ -1,0 +1,45 @@
+AG:NG — A Small Fortune in an Unfinished World
+SOURCE COPY COMPLETION RECEIPT — 2026-10-12
+run_id: agng-small-fortune-20261012-v1
+status: DONE — three local text copies verified
+
+OWNER SCOPE
+The Owner requested .txt copies in iCloud and CERG SOURCE.
+Capp0 asked whether to authorize a one-file SOURCE exception labeled AI-generated / NON_CANONICAL.
+The Owner replied: "proceed by yourself astra you can do it".
+This reply is applied narrowly to that pending one-file copy, not to general archive rules.
+
+EXACT CONTENT
+Eight aphorisms, unchanged from the prior GENERATIONS and iCloud exports.
+Each file: 1646 bytes, UTF-8.
+Each SHA-256: 411674f350d4925db18a6e5784268301323d9cc6edd0a197308309ccb7a36640
+
+LOCATIONS
+1. GENERATIONS:
+/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/GENERATIONS/RLDLOMLAN/owner-review-export/agng-small-fortune-20261012-v1/APHORISMS.txt
+2. iCloud local Documents:
+/Users/edgardelacruz/Library/Mobile Documents/com~apple~CloudDocs/Documents/AGNG - A Small Fortune in an Unfinished World - 2026-10-12.txt
+3. CERG source archive, one-file exception:
+/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE/AGNG - A Small Fortune in an Unfinished World - AI-generated NON_CANONICAL - 2026-10-12.txt
+
+PROOF
+Node fs.readFileSync + crypto SHA-256 + strict assertions: PASS, exit 0.
+3/3 file digests MATCH the original export digest.
+8/8 numbered aphorisms present in each copy.
+AI-generated / UNAUDITED / NON_CANONICAL provenance retained in each copy.
+The prior GENERATIONS and iCloud files were not rewritten.
+The SOURCE destination was confirmed absent before creation.
+Shared source canon digest remains:
+bdd59d65e813bf7f62144e25202c03dd9d164da993aa5746a39341025f793632
+
+PRECEDENT
+Capp0 application MANIFEST.sha256: verified PASS.
+Capp0 precedent: docs/operations/canons/SHARED_SOURCE_ARCHIVE.CANON.v1.md, digest above.
+Earlier BINDINGS.txt recorded SOURCE authorization as pending.
+This create-once receipt supersedes only that pending-copy status; the earlier record is preserved.
+
+LIMITS
+Archive placement does not promote this AI-generated draft into independent evidence or canonical registry-derived work.
+No general derivative-exclusion rule, source manifest, frozen snapshot, index, registry, or graph was rewritten.
+No runtime generation, audit, registration, C0 injection, provider transaction, GREEN, or LIVE status is asserted.
+Local iCloud file creation and readback are verified; remote iCloud synchronization is unverified.

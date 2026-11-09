@@ -1,0 +1,68 @@
+{
+  "$schema": "https://agng.local/schemas/aen/a1/license-summary.v1.json",
+  "schemaVersion": 1,
+  "kind": "agng.aen.a1.license-summary.v1",
+  "status": "REVIEW_REQUIRED_NO_DISTRIBUTABLE_BINARY",
+  "sourceRoot": {
+    "project": "cosmos/evm",
+    "version": "v0.7.0",
+    "commit": "f4ab9a3e3fbe353468327d5cacda94b33b41ed11",
+    "declaredLicense": "Apache-2.0",
+    "licenseFileBytes": 11456,
+    "licenseFileSha256": "33e5cc3f5bcb921350678f10efae4bba5d3d91dbdc3c772f210d90438f1e3f12",
+    "noticeFileBytes": 1445,
+    "noticeFileSha256": "be0d7b38da6d67b23020a1427c6fd46694c3d72e1006e75b1480d3ae6431bc5c",
+    "noticeRequiredForDistribution": true
+  },
+  "dependencyInputs": {
+    "goModBytes": 19204,
+    "goModSha256": "b1c7fa47069b9c123c33b31b635b6f695659428d8bc64f6684f958045f45bbcd",
+    "goSumBytes": 149932,
+    "goSumSha256": "601ff780708f6b70b55b2d1059d564ed8e7e5fb4314755dbd446d391ad5f1f61",
+    "goEthereumReplacement": "github.com/ethereum/go-ethereum => github.com/cosmos/go-ethereum v1.17.2-cosmos-0"
+  },
+  "builderSbomCoverage": {
+    "target": "docker.io/library/golang@sha256:6779780b49fee40ea72c8f30bb17e6f35c410129940be57ca3cba0efb1c4c777",
+    "componentCount": 31,
+    "dependencyRelationshipCount": 310,
+    "componentsWithAtLeastOneLicense": 20,
+    "componentsWithoutLicense": 11,
+    "interpretation": "License identifiers are overlapping file/package observations and must not be combined into a single AND expression.",
+    "notableDetectedFamilies": [
+      "Apache-2.0",
+      "BSD-2-Clause",
+      "GPL-2.0-only",
+      "MIT",
+      "MPL-2.0",
+      "Zlib"
+    ]
+  },
+  "sourceSbomCoverage": {
+    "packageCount": 2175,
+    "licenseConcludedNoAssertionCount": 2175,
+    "licenseDeclaredNoAssertionCount": 1730,
+    "licenseDeclaredKnownCount": 445,
+    "interpretation": "The generated repository-wide SBOM is an inventory aid, not a legal conclusion or compiled dependency closure."
+  },
+  "goEthereumReview": {
+    "status": "UNRESOLVED_UNTIL_COMPILED_PACKAGE_CLOSURE_EXISTS",
+    "reason": "The selected Cosmos go-ethereum repository contains LGPL-3.0 and GPL-3.0 licensing materials. The obligations depend on the packages and executable surfaces actually incorporated; the repository-wide SBOM does not establish that closure.",
+    "requiredEvidence": [
+      "compiled package and module inventory from the final binary",
+      "license text hashes tied to the selected commit",
+      "reviewed declared, detected, and concluded license fields",
+      "distribution notice and source/relinking obligations where applicable"
+    ]
+  },
+  "failClosedConditions": [
+    "a compiled dependency has NOASSERTION or no license text",
+    "declared and detected licenses conflict without review",
+    "GPL, AGPL, SSPL, LGPL, or other reciprocal obligations lack an explicit disposition",
+    "the runtime image omits required notices or corresponding-source/relinking material"
+  ],
+  "limitations": [
+    "This is an engineering inventory, not legal advice.",
+    "No AEN application or binary exists, so static-link and distribution obligations cannot yet be concluded.",
+    "Repository tooling packages are not automatically runtime dependencies."
+  ]
+}

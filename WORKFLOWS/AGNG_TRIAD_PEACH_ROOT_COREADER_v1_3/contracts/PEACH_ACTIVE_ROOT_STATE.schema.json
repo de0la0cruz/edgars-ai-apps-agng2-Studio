@@ -1,0 +1,6 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "urn:agng:peach:active-root-state:v1.3", "type": "object", "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "status", "endpointId", "rootRuntimeInstanceId", "currentWorkflowId", "currentAtomicTaskId", "affectedSurfaces", "checkpoint", "lastCoReadGeneration", "issuedAtUtc", "expiresAtUtc", "secretMaterialIncluded"],
+  "properties": {"schemaVersion": {"const": "1.3.0"}, "documentClass": {"const": "PEACH_ACTIVE_ROOT_STATE"}, "status": {"const": "ACTIVE_ROOT_CURRENT"}, "endpointId": {"type": "string"}, "rootRuntimeInstanceId": {"type": "string"}, "currentWorkflowId": {"type": "string"}, "currentAtomicTaskId": {"type": "string"}, "affectedSurfaces": {"type": "array", "items": {"type": "string"}, "uniqueItems": true}, "checkpoint": {"$ref": "#/$defs/edge"}, "lastCoReadGeneration": {"type": "integer", "minimum": 0}, "issuedAtUtc": {"type": "string", "format": "date-time"}, "expiresAtUtc": {"type": "string", "format": "date-time"}, "secretMaterialIncluded": {"const": false}},
+  "$defs": {"edge": {"enum": ["AFTER_TOOL_RESULT", "BEFORE_MUTATION", "BEFORE_COMMIT", "AFTER_TEST", "ATOMIC_STEP_COMMITTED", "BEFORE_EXTERNAL_EFFECT", "IDLE_HEARTBEAT"]}}
+}

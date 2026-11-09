@@ -1,0 +1,57 @@
+{
+  "schema": "agng.sector14.2.canonization-request-set.v1",
+  "status": "OPEN_REQUESTS_DO_NOT_GRANT_CAPABILITY",
+  "requests": [
+    {
+      "request_id": "CMR-CHILD-IDENTITIES",
+      "fact_class": "ROLE_MAP",
+      "question": "What are the exact six child logical IDs shared by the current admitted Mini and Air role maps?",
+      "locate_first": ["current admitted role-map v5 bytes", "role-map activation receipt", "Mini and Air role-map digests", "endpoint/session bindings"],
+      "owner_options_if_absent": ["Ratify one exact six-ID set with host-qualified counterpart mapping", "Keep child endpoints reserved and inactive"],
+      "recommended_option": "LOCATE_CURRENT_ADMITTED_ROLE_MAP_BEFORE_CANONIZING",
+      "capability_while_open": "NO_CHILD_ACTIVATION_OR_DISPATCH",
+      "related_aporia_ids": ["APORIA-01", "APORIA-12"]
+    },
+    {
+      "request_id": "CMR-SOURCE-SUCCESSOR",
+      "fact_class": "SOURCE_BINDING",
+      "question": "What exact current source manifest succeeds the historical binding?",
+      "locate_first": ["current source-binding receipt", "ordered file manifest", "per-file digests", "registry mirror binding", "Owner successor admission"],
+      "owner_options_if_absent": ["Ratify verified current manifest as successor", "Retain prior source binding and quarantine drift"],
+      "recommended_option": "VERIFY_OWNER_SUPPLIED_293_CANDIDATE_COUNT_AGAINST_EXACT_BYTES",
+      "capability_while_open": "NO_AUTHORITY_TRANSFER_TO_UNBOUND_SOURCE",
+      "related_aporia_ids": ["APORIA-06"]
+    },
+    {
+      "request_id": "CMR-MGX-OFFICE",
+      "fact_class": "ROLE_AND_LIFECYCLE",
+      "question": "What is the canonical office and lifecycle of M-GX?",
+      "locate_first": ["current role map", "installer prompts", "maintenance-office contracts", "AEN role registry", "transition receipts"],
+      "owner_options_if_absent": ["EPHEMERAL_MAINTENANCE_OFFICE", "TEMPORARY_ROOT_AUTHORIZED_TOOL", "ONE_SHOT_INSTALLER_IDENTITY", "CHILD_LANE"],
+      "recommended_option": "EPHEMERAL_MAINTENANCE_OFFICE",
+      "recommended_constraints": ["identity M-GX/<operation-id>", "one exact package digest and plan", "no approval", "no standing writer lease", "not an ordinary vocal lane", "finite expiry", "mandatory retirement receipt"],
+      "capability_while_open": "NO_MGX_EXECUTION_OR_IDENTITY_CLAIM",
+      "related_aporia_ids": ["APORIA-24"]
+    },
+    {
+      "request_id": "CMR-MEASUREMENT-THRESHOLDS",
+      "fact_class": "PERFORMANCE_POLICY",
+      "question": "What measured thresholds govern useful concurrency, writer batching, and generative yield?",
+      "locate_first": ["current benchmark receipts", "writer telemetry", "generation evaluation records", "adopted performance policy"],
+      "owner_options_if_absent": ["Run fixed baseline then ratify thresholds", "Retain metrics-only observation without optimization"],
+      "recommended_option": "BASELINE_BEFORE_THRESHOLD",
+      "capability_while_open": "MEASURE_ONLY_NO_AUTHORITY_TOPOLOGY_CHANGE",
+      "related_aporia_ids": ["APORIA-09", "APORIA-12", "APORIA-13"]
+    },
+    {
+      "request_id": "CMR-OWNER-REVIEW-BUDGET",
+      "fact_class": "DELEGATION_POLICY",
+      "question": "What finite review budget and batching limits does the Owner ratify?",
+      "locate_first": ["current delegation policy", "approval latency receipts", "reversal and exception history"],
+      "owner_options_if_absent": ["Ratify conservative finite budget after baseline", "Keep constitutional changes one-off and other classes at current bounds"],
+      "recommended_option": "MEASURE_THEN_RATIFY_FINITE_BUDGET",
+      "capability_while_open": "NO_AMBIENT_AUTHORITY_AND_NO_UNBOUNDED_BATCHING",
+      "related_aporia_ids": ["APORIA-23"]
+    }
+  ]
+}

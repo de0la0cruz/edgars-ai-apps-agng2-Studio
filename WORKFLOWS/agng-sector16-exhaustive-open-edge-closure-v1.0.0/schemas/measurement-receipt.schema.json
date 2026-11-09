@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector16/measurement-receipt.v1.json",
+  "title": "Sector 16 Operational Measurement Receipt",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "measurement_id", "governs", "method", "sample", "metrics", "decision", "valid_until", "created_at"],
+  "properties": {
+    "schema": {"const": "agng.sector16.measurement-receipt.v1"},
+    "measurement_id": {"type": "string", "pattern": "^S16-MEASURE-[A-Za-z0-9._-]+$"},
+    "governs": {"enum": ["SYS-09", "SYS-12", "SYS-13", "SYS-23"]},
+    "method": {"type": "string", "minLength": 20},
+    "sample": {"type": "object", "minProperties": 2},
+    "metrics": {"type": "object", "minProperties": 1},
+    "decision": {"type": "string", "minLength": 20},
+    "valid_until": {"type": "string", "format": "date-time"},
+    "created_at": {"type": "string", "format": "date-time"}
+  }
+}

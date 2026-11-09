@@ -1,0 +1,54 @@
+{
+  "artifacts": [
+    {
+      "bytes": 394,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/web-5151cf8ead034bae141e74a2d438d99e/validate.started.json",
+      "sha256": "ad6d84484facafae1c8b62a288f36ed2ff0ae8f4bc17da1bc54602f8411e8295"
+    },
+    {
+      "bytes": 801,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/web-5151cf8ead034bae141e74a2d438d99e/validation.json",
+      "sha256": "6a5ef682164424b3b5342ef955d321eaffd76c9d1b629ca683781632f0e51403"
+    }
+  ],
+  "completed_at": "2026-10-30T10:58:12.853173+00:00",
+  "elapsed_seconds": 0.254,
+  "plan": {
+    "bytes": 23040,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/web-5151cf8ead034bae141e74a2d438d99e/plan.json",
+    "sha256": "fe46f90cea949f5d227b7d2da3b83f4ed7e26bc4e130a5da5c3804ca1ea3abfb"
+  },
+  "predecessors": [
+    {
+      "bytes": 1433,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/web-5151cf8ead034bae141e74a2d438d99e/freeze.done.json",
+      "sha256": "9ec7fdeaebb300b60b9a903b10418a5528f62a1976693ec1f0672de84bde13a2"
+    },
+    {
+      "bytes": 12319,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/web-5151cf8ead034bae141e74a2d438d99e/lenses.done.json",
+      "sha256": "6d47706cc1eff439d51ccb0a5e753529def15f545f3201a47cea639e6f035288"
+    },
+    {
+      "bytes": 8320,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/web-5151cf8ead034bae141e74a2d438d99e/generate.done.json",
+      "sha256": "9d7c2ab9009dfdd1a29cc02131d8a537f0be32a1b6951c02193328134ef81e1b"
+    },
+    {
+      "bytes": 4489,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/web-5151cf8ead034bae141e74a2d438d99e/critique.done.json",
+      "sha256": "23bfccbd5f1dc4e96e616026335ce7b7b85fe1e46760b0139ced72420275cbd9"
+    },
+    {
+      "bytes": 5049,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/web-5151cf8ead034bae141e74a2d438d99e/revise.done.json",
+      "sha256": "efebb24bd4574d9cc6cf7b5e51a18c2a0f063eae8464ca10b080f91832be2cf8"
+    }
+  ],
+  "result": {
+    "semantic_truth_verified": false,
+    "validation": "PASS"
+  },
+  "run_id": "web-5151cf8ead034bae141e74a2d438d99e",
+  "stage": "validate"
+}

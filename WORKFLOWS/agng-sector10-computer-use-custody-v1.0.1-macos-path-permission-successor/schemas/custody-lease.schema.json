@@ -1,0 +1,208 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/custody-lease.v1.json",
+  "title": "Sector 10 engine custody lease",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["leaseId", "requestId", "idempotencyKey", "payloadSha256", "rootId", "endpointId", "workOrderId", "taskId", "protocolEpoch", "aenBindingSha256", "operationClass", "operationIntentSha256", "expectedPoststateSha256", "readbackClass", "priorityClass", "resources", "scopeDigestSha256", "state", "bootId", "issuedSequence", "offeredAtUtc", "acceptByUtc", "renewDeadlineUtc", "hardDeadlineUtc", "leaseTtlMs", "heartbeatSequence", "checkpointSha256", "readbackSha256", "actuationAuthorization", "actuation", "terminal"],
+  "properties": {
+    "leaseId": {"type": "string", "pattern": "^lease_[0-9a-f]{32}$"},
+    "requestId": {"$ref": "#/$defs/safeId"},
+    "idempotencyKey": {"$ref": "#/$defs/safeId"},
+    "payloadSha256": {"$ref": "#/$defs/sha256"},
+    "rootId": {"enum": ["A0", "C0", "G0"]},
+    "endpointId": {"type": "string", "minLength": 2, "maxLength": 1024},
+    "workOrderId": {"$ref": "#/$defs/safeId"},
+    "taskId": {"$ref": "#/$defs/safeId"},
+    "protocolEpoch": {"$ref": "#/$defs/safeId"},
+    "aenBindingSha256": {"$ref": "#/$defs/sha256"},
+    "operationClass": {"$ref": "#/$defs/safeId"},
+    "operationIntentSha256": {"$ref": "#/$defs/sha256"},
+    "expectedPoststateSha256": {"$ref": "#/$defs/sha256"},
+    "readbackClass": {"$ref": "#/$defs/safeId"},
+    "priorityClass": {"enum": ["OWNER_EMERGENCY", "RECOVERY", "CRITICAL_PATH", "NORMAL", "BACKGROUND"]},
+    "resources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["resourceId", "mode", "units", "fence", "snapshotRevision"],
+        "properties": {
+          "resourceId": {"type": "string", "minLength": 1, "maxLength": 256},
+          "mode": {"enum": ["SNAPSHOT_READ", "SHARED_READ", "EXCLUSIVE_WRITE", "EXCLUSIVE", "COUNTED"]},
+          "units": {"type": "integer", "minimum": 1, "maximum": 10000},
+          "fence": {"type": "integer", "minimum": 0},
+          "snapshotRevision": {"type": "integer", "minimum": 0}
+        }
+      }
+    },
+    "scopeDigestSha256": {"$ref": "#/$defs/sha256"},
+    "state": {"enum": ["OFFERED", "ACTIVE", "DRAINING", "READING_BACK", "EXPIRED_SAFE", "EXPIRED_PENDING_RECONCILIATION", "UNKNOWN_QUARANTINED", "RECOVERY_REQUIRED", "RELEASED"]},
+    "bootId": {"$ref": "#/$defs/safeId"},
+    "issuedSequence": {"type": "integer", "minimum": 1},
+    "offeredAtUtc": {"type": "string", "format": "date-time"},
+    "acceptByUtc": {"type": "string", "format": "date-time"},
+    "renewDeadlineUtc": {"type": "string", "format": "date-time"},
+    "hardDeadlineUtc": {"type": "string", "format": "date-time"},
+    "leaseTtlMs": {"type": "integer", "minimum": 1},
+    "heartbeatSequence": {"type": "integer", "minimum": 0},
+    "checkpointSha256": {"oneOf": [{"$ref": "#/$defs/sha256"}, {"type": "null"}]},
+    "readbackSha256": {"oneOf": [{"$ref": "#/$defs/sha256"}, {"type": "null"}]},
+    "readbackReceiptSha256": {"oneOf": [{"$ref": "#/$defs/sha256"}, {"type": "null"}]},
+    "actuationAuthorization": {
+      "oneOf": [
+        {"type": "null"},
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["authorizationId", "state", "authorizationEnvelopeSha256", "resourceId", "fence", "actionId", "scopeDigestSha256", "operationIntentSha256", "actionEnvelopeSha256", "actionPayloadDigestSha256", "expectedFocusDigestSha256", "actionType", "requestedMode", "batchCount", "authorizedAtUtc"],
+          "properties": {
+            "authorizationId": {"type": "string", "pattern": "^actauth_[0-9a-f]{32}$"},
+            "state": {"enum": ["AUTHORIZED_NOT_STARTED", "IN_PROGRESS", "CONSUMED_AWAITING_READBACK", "CONSUMED_UNKNOWN", "CONSUMED_CLOSED", "CANCELLED_KNOWN_NONCOMMIT"]},
+            "authorizationEnvelopeSha256": {"$ref": "#/$defs/sha256"},
+            "resourceId": {"type": "string", "minLength": 1, "maxLength": 256},
+            "fence": {"type": "integer", "minimum": 1},
+            "actionId": {"type": "string", "pattern": "^act_[0-9a-f]{32}$"},
+            "scopeDigestSha256": {"$ref": "#/$defs/sha256"},
+            "operationIntentSha256": {"$ref": "#/$defs/sha256"},
+            "actionEnvelopeSha256": {"$ref": "#/$defs/sha256"},
+            "actionPayloadDigestSha256": {"$ref": "#/$defs/sha256"},
+            "expectedFocusDigestSha256": {"$ref": "#/$defs/sha256"},
+            "actionType": {"enum": ["KEY_CHORD", "TEXT_ENTRY_WITHOUT_CLIPBOARD", "POINTER_CLICK"]},
+            "requestedMode": {"const": "LIVE"},
+            "batchCount": {"type": "integer", "minimum": 1, "maximum": 64},
+            "authorizedAtUtc": {"type": "string", "format": "date-time"}
+          }
+        }
+      ]
+    },
+    "actuation": {
+      "oneOf": [
+        {"type": "null"},
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["actionAuthorizationId", "authorizationEnvelopeSha256", "actionId", "operationIntentSha256", "actionEnvelopeSha256", "actionPayloadDigestSha256", "expectedFocusDigestSha256", "actionType", "batchCount", "status", "nextBatchIndex", "batches"],
+          "properties": {
+            "actionAuthorizationId": {"type": "string", "pattern": "^actauth_[0-9a-f]{32}$"},
+            "authorizationEnvelopeSha256": {"$ref": "#/$defs/sha256"},
+            "actionId": {"type": "string", "pattern": "^act_[0-9a-f]{32}$"},
+            "operationIntentSha256": {"$ref": "#/$defs/sha256"},
+            "actionEnvelopeSha256": {"$ref": "#/$defs/sha256"},
+            "actionPayloadDigestSha256": {"$ref": "#/$defs/sha256"},
+            "expectedFocusDigestSha256": {"$ref": "#/$defs/sha256"},
+            "actionType": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]{1,63}$"},
+            "batchCount": {"type": "integer", "minimum": 1, "maximum": 64},
+            "status": {"enum": ["IN_PROGRESS", "READING_BACK", "UNKNOWN_QUARANTINED", "CLOSED", "RECONCILED_CLOSED"]},
+            "nextBatchIndex": {"type": "integer", "minimum": 0, "maximum": 64},
+            "batches": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 64,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["reservationId", "batchIndex", "eventCount", "challengeNonce", "state", "reservedAtUtc", "validUntilUtc", "validationReceiptSha256", "reportRequestSha256", "reportResponse", "reportResponseSha256"],
+                "properties": {
+                  "reservationId": {"type": "string", "pattern": "^actres_[0-9a-f]{32}$"},
+                  "batchIndex": {"type": "integer", "minimum": 0, "maximum": 63},
+                  "eventCount": {"type": "integer", "minimum": 1, "maximum": 1024},
+                  "challengeNonce": {"type": "string", "pattern": "^[0-9a-f]{32}$"},
+                  "state": {"enum": ["RESERVED_UNKNOWN_UNTIL_REPORT", "POSTED_AWAITING_READBACK", "PARTIAL_OR_UNKNOWN"]},
+                  "reservedAtUtc": {"type": "string", "format": "date-time"},
+                  "validUntilUtc": {"type": "string", "format": "date-time"},
+                  "validationReceiptSha256": {"oneOf": [{"$ref": "#/$defs/sha256"}, {"type": "null"}]},
+                  "reportRequestSha256": {"oneOf": [{"$ref": "#/$defs/sha256"}, {"type": "null"}]},
+                  "reportResponse": {"oneOf": [{"$ref": "actuation-report-response.schema.json"}, {"type": "null"}]},
+                  "reportResponseSha256": {"oneOf": [{"$ref": "#/$defs/sha256"}, {"type": "null"}]},
+                  "eventsPosted": {"type": "integer", "minimum": 0, "maximum": 1024},
+                  "failureCode": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]{1,127}$"},
+                  "conflictingReportRequestSha256": {"$ref": "#/$defs/sha256"}
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "terminal": {"type": ["string", "null"], "maxLength": 128},
+    "acceptedAtUtc": {"type": "string", "format": "date-time"},
+    "closedAtUtc": {"type": "string", "format": "date-time"},
+    "predecessorReceiptSha256": {"$ref": "#/$defs/sha256"},
+    "handoffDualConsent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["successorAcceptanceId", "successorClaimSha256", "successorAuthorizationEnvelopeSha256", "predecessorAuthorizationEnvelopeSha256"],
+      "properties": {
+        "successorAcceptanceId": {"type": "string", "pattern": "^handoff_[0-9a-f]{32}$"},
+        "successorClaimSha256": {"$ref": "#/$defs/sha256"},
+        "successorAuthorizationEnvelopeSha256": {"$ref": "#/$defs/sha256"},
+        "predecessorAuthorizationEnvelopeSha256": {"$ref": "#/$defs/sha256"}
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "actuation": {
+            "type": "object",
+            "properties": {"status": {"const": "CLOSED"}},
+            "required": ["status"]
+          }
+        },
+        "required": ["actuation"]
+      },
+      "then": {
+        "properties": {
+          "state": {"const": "RELEASED"},
+          "terminal": {"enum": ["KNOWN_NONCOMMIT", "COMMITTED", "LOCAL_POSTSTATE_ESTABLISHED"]},
+          "actuationAuthorization": {
+            "type": "object",
+            "properties": {"state": {"const": "CONSUMED_CLOSED"}},
+            "required": ["state"]
+          },
+          "actuation": {
+            "type": "object",
+            "properties": {
+              "batches": {
+                "items": {
+                  "properties": {"state": {"const": "POSTED_AWAITING_READBACK"}},
+                  "required": ["state"]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "actuation": {
+            "type": "object",
+            "properties": {"status": {"const": "RECONCILED_CLOSED"}},
+            "required": ["status"]
+          }
+        },
+        "required": ["actuation"]
+      },
+      "then": {
+        "properties": {
+          "state": {"const": "RELEASED"},
+          "terminal": {"enum": ["KNOWN_NONCOMMIT", "COMMITTED"]},
+          "actuationAuthorization": {
+            "type": "object",
+            "properties": {"state": {"const": "CONSUMED_CLOSED"}},
+            "required": ["state"]
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "safeId": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._:@+-]{0,191}$"}
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "candidate": {
+    "bytes": 11031,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-cef63e2a897bc78247f1d52c9c6a473e/candidate.final.json",
+    "sha256": "de8d7a53d4f3c9ed64833d4ce12b1ee9e3c249e6efa072bf1174d128e1e09d66"
+  },
+  "raw": {
+    "bytes": 12725,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-cef63e2a897bc78247f1d52c9c6a473e/audit.0.raw.json",
+    "sha256": "29164421e68830b4c0a127c34fe5c03ec96eb4255d396664f715b2369f15c774"
+  },
+  "review": {
+    "avoids_truth_promotion": true,
+    "decision": "PASS",
+    "grounded": true,
+    "issues": [],
+    "per_claim": [
+      {
+        "claim_id": "summary",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q004 says genius and ingenious have a real shared ancestry and the other words follow different histories. This supports 'one shared ancestry' and 'separate histories'. D1Q014 says the Iranian borrowing is much firmer than the proposed PIE derivation. D1Q044 calls the Phaedrus material a philosophical and religious classification and says it does not establish a mania/genius etymology or a medical identity. D1Q056 supports the claim that no common ancestral word joins all six terms. Every clause is attributed to the report with its direction and negation intact, so the inference stays within its bounds.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.0",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q004 states the genius/ingenious shared ancestry. D1Q021 states that AHD places Latin genius in the birth/begetting family *ǵenh₁-, and the claim attributes this correctly to AHD. D1Q024 states that ingenium and genius share the birth family. In the same quote, the row for ingenious says the word is not formed by adding in- to modern English genius. The paraphrase keeps the subjects, the negation and the AHD attribution.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.1",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q055 lists the same three open questions the claim gives: the deeper ancestry of spīrāre, the disputed Iranian-to-PIE proposal behind magic, and the ultimate origin of the sphinx name. D1Q056 states that no common ancestral word joining all six English terms has been established. The paraphrase is faithful, and the hedged words 'open' and 'disputed' are kept.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "alternative",
+        "grounded": true,
+        "issues": [],
+        "rationale": "The claim is marked as 'another reading'. Its inference rests on D1Q017 (AHD places mania in *men-, a reconstructed family) and D1Q021 (AHD places genius in *ǵenh₁-). D1Q006 marks *men- as a scholarly reconstruction. D1Q024 states that ingenium and genius share the birth family. Reading the root assignments as mostly AHD's placements within reconstructed families is a plausible, bounded interpretation of these clues. It does not deny the reported genius/ingenious link, and it does not invent new roots.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "counterpressure",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q027 supports Oxford's 'apparently' and the treatment of tightening or strangling as a proposed explanation, not a proven full ancestry. D1Q028 supports the statement that the survey establishes neither a further PIE root nor the šsp ꜥnḫ derivation. D1Q048 supports the need to distinguish the word from the traditions it names, and the Egyptian royal image of a human head on a lion's body. D1Q052 supports the claim's verbatim report that these roles should not be flattened into one universal 'spirit'. The framing that the sphinx material 'limits any tidy synthesis' is a reasonable, bounded inference from these qualifications.",
+        "source_attribution_correct": true
+      }
+    ],
+    "per_limitation": [
+      {
+        "issues": [],
+        "limitation_id": "limitations.0",
+        "rationale": "The selected passages cite AHD, Oxford, Encyclopaedia Iranica, LSJ/Logeion, NIMH and museum pages only as links inside the report's own text, and they do not reproduce those pages. The limitation correctly treats these as cited references that this analysis did not check independently. It makes no claim about extraction failure, so its scope is correct.",
+        "scope_correct": true,
+        "supported": true
+      },
+      {
+        "issues": [],
+        "limitation_id": "limitations.1",
+        "rationale": "Line 18 says AHD's appendix labels the link from maguš to *magh- as possible, and that the Iranica article reports no satisfactory established Indo-European etymology. Line 36 lists the Iranian-to-PIE proposal as disputed and still open. No selected passage settles the question, so the limitation is accurate and limited to the report.",
+        "scope_correct": true,
+        "supported": true
+      },
+      {
+        "issues": [],
+        "limitation_id": "limitations.2",
+        "rationale": "Line 11 says the survey does not establish a secure further PIE ancestry for spīrāre. Line 36 lists the ultimate origin of the Greek sphinx name as an open question, and line 16 says the survey establishes neither a further PIE root nor the Egyptian derivation. No selected passage supplies the missing content, so the limitation is supported and correctly scoped to the report.",
+        "scope_correct": true,
+        "supported": true
+      },
+      {
+        "issues": [],
+        "limitation_id": "limitations.3",
+        "rationale": "Line 3 says 'Research checked 30 October 2026. This is a bounded survey of public dictionaries, classical texts, academic references, and museum collections.' Extraction was complete, and no selected passage claims exhaustiveness. The statement that the report does not claim to be exhaustive is consistent with its self-description as 'bounded'.",
+        "scope_correct": true,
+        "supported": true
+      }
+    ],
+    "preserves_qualifications": true,
+    "rationale": "All five claims are reports attributed to the single selected report (Owner-selected research/2026-10-30/spirits-greek-pie-research.md). Each claim is supported by its own admissible quotes, with subject, direction and modality preserved. The summary keeps genius/ingenious as the only shared ancestry and does not invent a common root for all six terms. It keeps the Plato evidence separate from etymology and from clinical mania. The alternative is a clearly marked reading: it presents the root assignments as AHD's placements within reconstructed families, and the quotes attribute both *men- and *ǵenh₁- to AHD. The counterpressure claim preserves Oxford's 'apparently' and the survey's refusal to establish a PIE root or the Egyptian derivation. It also keeps the word distinct from the traditions it names. All four limitations match the selected text: line 18 for the AHD/Iranica disagreement on *magh-, line 11 and line 36 for spīrāre and the sphinx name, and line 3 for the bounded survey dated 30 October 2026. Limitations.0 correctly treats the linked pages as cited references that were not checked independently. No limitation claims extraction failure, and the coverage data shows complete extraction."
+  }
+}

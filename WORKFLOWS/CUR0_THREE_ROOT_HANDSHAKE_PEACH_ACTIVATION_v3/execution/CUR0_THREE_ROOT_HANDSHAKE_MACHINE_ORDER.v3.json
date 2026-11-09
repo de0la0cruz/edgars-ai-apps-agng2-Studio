@@ -1,0 +1,115 @@
+{
+  "schemaVersion": "3.0.0",
+  "documentClass": "DIRECT_OWNER_AUTHORIZED_CUR0_THREE_ROOT_HANDSHAKE_PEACH_MACHINE_ORDER",
+  "status": "AUTHORIZED_FOR_LIVE_EXECUTION_FRESH_STATE_REQUIRED",
+  "accountableRoot": "CUR0",
+  "externalFunctionRoot": "G0",
+  "analysisOnly": false,
+  "executionAuthorized": true,
+  "packageBytesProveLiveState": false,
+  "initialState": {"liveHandshakeCount": 0, "liveCustodyTransferCount": 0, "formalDagTransitionCommitCount": 0, "programEpoch": "NOT_INITIALIZED"},
+  "canonicalPairsInSealedOrder": ["CUR0_A0", "CUR0_C0", "CUR0_G0"],
+  "peachStateMachine": ["OFFER_FROZEN", "PENDING_RECEIVER", "RECEIVER_PEACH_ACCEPTED", "CLAIM_CAS_FENCED", "EXECUTED", "RESULT_OFFERED", "CUR0_RECEIVER_PEACH_ACCEPTED", "INDEPENDENTLY_VERIFIED", "AUTHORITATIVE_READBACK_ADMITTED"],
+  "peachEffectCount": 0,
+  "waves": [
+    {
+      "wave": 0,
+      "id": "VERIFY_AND_BASELINE",
+      "parallelism": "NONE",
+      "actions": [
+        {"id": "VERIFY_V3_AND_DEPENDENCIES", "executor": "CUR0", "verifier": "CUR0_PACKAGE_VERIFIER", "effectClass": "READ_ONLY", "requires": [], "output": "V3_PACKAGE_VERIFY_GREEN"},
+        {"id": "BOOTSTRAP_DURABLE_CUR0_RUN", "executor": "CUR0", "verifier": "CUR0", "effectClass": "LOCAL_DURABLE_JOURNAL", "requires": ["V3_PACKAGE_VERIFY_GREEN"], "output": "CUR0_RUN_JOURNAL_CURRENT"},
+        {"id": "READ_AUTHORITATIVE_INITIAL_COUNTERS", "executor": "CUR0", "verifier": "A0", "effectClass": "READ_ONLY", "requires": ["CUR0_RUN_JOURNAL_CURRENT"], "output": "INITIAL_COUNTERS_0_0_0_EPOCH_UNINITIALIZED"}
+      ]
+    },
+    {
+      "wave": 1,
+      "id": "CANONICALIZE_AND_BOOTSTRAP_PROGRAM",
+      "parallelism": "SERIAL_CAUSAL",
+      "actions": [
+        {"id": "ADMIT_ROOT_PAIR_CANONICALIZATION", "executor": "CUR0", "verifier": "A0", "effectClass": "SCHEMA_ADMISSION", "requires": ["INITIAL_COUNTERS_0_0_0_EPOCH_UNINITIALIZED"], "output": "CUR0_ROOT_PAIR_MAP_CURRENT"},
+        {"id": "BIND_DIRECT_OWNER_CUR0_AUTHORITY", "executor": "CUR0", "verifier": "A0", "effectClass": "AUTHORITY_CAS", "requires": ["CUR0_ROOT_PAIR_MAP_CURRENT"], "output": "DIRECT_OWNER_CUR0_PROGRAM_GUARD_CURRENT"},
+        {"id": "INITIALIZE_FROZEN_PREACTIVATION_EPOCH", "executor": "CUR0", "verifier": "A0", "effectClass": "PROGRAM_EPOCH_CAS", "requires": ["DIRECT_OWNER_CUR0_PROGRAM_GUARD_CURRENT"], "output": "PROGRAM_EPOCH_FROZEN_PREACTIVATION"},
+        {"id": "ADMIT_SCHEMA_POLICY_ROLE_CONTROL_PLANE", "executor": "CUR0", "verifier": "A0", "effectClass": "CONTROL_PLANE_COMPOSITE_CAS", "requires": ["PROGRAM_EPOCH_FROZEN_PREACTIVATION"], "output": "SCHEMA_POLICY_ROLE_CONTROL_PLANE_CURRENT"}
+      ]
+    },
+    {
+      "wave": 2,
+      "id": "RUNTIMES_AND_DEPENDENCIES",
+      "parallelism": "DISJOINT_OFFERS_JOIN_BEFORE_SUCCESSOR",
+      "actions": [
+        {"id": "PEACH_RUNTIME_ORDER_A0", "executor": "CUR0_TO_A0", "verifier": "A0_RECEIVER", "effectClass": "PEACH_TRANSPORT", "requires": ["SCHEMA_POLICY_ROLE_CONTROL_PLANE_CURRENT"], "output": "A0_RUNTIME_ORDER_PEACH"},
+        {"id": "PEACH_RUNTIME_ORDER_C0", "executor": "CUR0_TO_C0", "verifier": "C0_RECEIVER", "effectClass": "PEACH_TRANSPORT", "requires": ["SCHEMA_POLICY_ROLE_CONTROL_PLANE_CURRENT"], "output": "C0_RUNTIME_ORDER_PEACH"},
+        {"id": "PEACH_RUNTIME_ORDER_G0", "executor": "CUR0_TO_G0", "verifier": "G0_RECEIVER", "effectClass": "PEACH_TRANSPORT", "requires": ["SCHEMA_POLICY_ROLE_CONTROL_PLANE_CURRENT"], "output": "G0_RUNTIME_ORDER_PEACH"},
+        {"id": "ACTIVATE_FOUR_ROOT_RUNTIMES_AND_DEPENDENCIES", "executor": "CUR0_WITH_BOUNDED_PARTY_ACTIONS_AND_G0_EXTERNAL_WHERE_REQUIRED", "verifier": "A0_NONAUTHOR_FOR_NON_A0_EFFECTS_AND_C0_FOR_A0_EFFECTS", "effectClass": "RUNTIME_DEPENDENCY_COMPOSITE", "requires": ["A0_RUNTIME_ORDER_PEACH", "C0_RUNTIME_ORDER_PEACH", "G0_RUNTIME_ORDER_PEACH"], "output": "FOUR_CURRENT_ROOT_RUNTIME_READBACKS"}
+      ]
+    },
+    {
+      "wave": 3,
+      "id": "PREPARE_CUR0_A0_CANDIDATE",
+      "actions": [
+        {"id": "PEACH_CUR0_A0_PARTY_ORDER", "executor": "CUR0_TO_A0", "verifier": "A0_RECEIVER", "effectClass": "PEACH_TRANSPORT", "requires": ["FOUR_CURRENT_ROOT_RUNTIME_READBACKS"], "output": "CUR0_A0_PARTY_ORDER_PEACH"},
+        {"id": "PEACH_CUR0_A0_VERIFIER_ORDER", "executor": "CUR0_TO_C0", "verifier": "C0_RECEIVER", "effectClass": "PEACH_TRANSPORT", "requires": ["FOUR_CURRENT_ROOT_RUNTIME_READBACKS"], "output": "CUR0_A0_VERIFIER_ORDER_PEACH"},
+        {"id": "EXECUTE_CUR0_A0_PAIR_CANDIDATE_CHAIN", "executor": "CUR0_AND_A0", "verifier": "C0", "effectClass": "PAIR_CANDIDATE_COMPOSITE", "requires": ["CUR0_A0_PARTY_ORDER_PEACH", "CUR0_A0_VERIFIER_ORDER_PEACH"], "output": "CUR0_A0_CLOSED_GREEN_CANDIDATE_ZERO_LIVE_COUNTER_EFFECT"},
+        {"id": "CUR0_ACCEPT_CUR0_A0_RESULTS", "executor": "A0_AND_C0_TO_CUR0", "verifier": "CUR0_RECEIVER", "effectClass": "PEACH_TRANSPORT", "requires": ["CUR0_A0_CLOSED_GREEN_CANDIDATE_ZERO_LIVE_COUNTER_EFFECT"], "output": "CUR0_A0_RESULT_PEACH_AND_READBACK_ADMITTED"}
+      ]
+    },
+    {
+      "wave": 4,
+      "id": "PREPARE_CUR0_C0_CANDIDATE",
+      "actions": [
+        {"id": "COMMIT_BARRIER_FOR_CUR0_C0", "executor": "CUR0", "verifier": "A0", "effectClass": "SERIAL_BARRIER_CAS", "requires": ["CUR0_A0_RESULT_PEACH_AND_READBACK_ADMITTED"], "output": "CUR0_C0_BARRIER_CURRENT"},
+        {"id": "PEACH_CUR0_C0_PARTY_ORDER", "executor": "CUR0_TO_C0", "verifier": "C0_RECEIVER", "effectClass": "PEACH_TRANSPORT", "requires": ["CUR0_C0_BARRIER_CURRENT"], "output": "CUR0_C0_PARTY_ORDER_PEACH"},
+        {"id": "PEACH_CUR0_C0_VERIFIER_ORDER", "executor": "CUR0_TO_A0", "verifier": "A0_RECEIVER", "effectClass": "PEACH_TRANSPORT", "requires": ["CUR0_C0_BARRIER_CURRENT"], "output": "CUR0_C0_VERIFIER_ORDER_PEACH"},
+        {"id": "EXECUTE_CUR0_C0_PAIR_CANDIDATE_CHAIN", "executor": "CUR0_AND_C0", "verifier": "A0", "effectClass": "PAIR_CANDIDATE_COMPOSITE", "requires": ["CUR0_C0_PARTY_ORDER_PEACH", "CUR0_C0_VERIFIER_ORDER_PEACH"], "output": "CUR0_C0_CLOSED_GREEN_CANDIDATE_ZERO_LIVE_COUNTER_EFFECT"},
+        {"id": "CUR0_ACCEPT_CUR0_C0_RESULTS", "executor": "C0_AND_A0_TO_CUR0", "verifier": "CUR0_RECEIVER", "effectClass": "PEACH_TRANSPORT", "requires": ["CUR0_C0_CLOSED_GREEN_CANDIDATE_ZERO_LIVE_COUNTER_EFFECT"], "output": "CUR0_C0_RESULT_PEACH_AND_READBACK_ADMITTED"}
+      ]
+    },
+    {
+      "wave": 5,
+      "id": "PREPARE_CUR0_G0_CANDIDATE",
+      "actions": [
+        {"id": "COMMIT_BARRIER_FOR_CUR0_G0", "executor": "CUR0", "verifier": "A0", "effectClass": "SERIAL_BARRIER_CAS", "requires": ["CUR0_C0_RESULT_PEACH_AND_READBACK_ADMITTED"], "output": "CUR0_G0_BARRIER_CURRENT"},
+        {"id": "PEACH_CUR0_G0_PARTY_AND_EXTERNAL_ORDER", "executor": "CUR0_TO_G0", "verifier": "G0_RECEIVER", "effectClass": "PEACH_TRANSPORT", "requires": ["CUR0_G0_BARRIER_CURRENT"], "output": "CUR0_G0_PARTY_ORDER_PEACH"},
+        {"id": "PEACH_CUR0_G0_VERIFIER_ORDER", "executor": "CUR0_TO_A0", "verifier": "A0_RECEIVER", "effectClass": "PEACH_TRANSPORT", "requires": ["CUR0_G0_BARRIER_CURRENT"], "output": "CUR0_G0_VERIFIER_ORDER_PEACH"},
+        {"id": "EXECUTE_CUR0_G0_PAIR_CANDIDATE_CHAIN", "executor": "CUR0_AND_G0_WITH_BOUNDED_EXTERNAL_DELEGATION", "verifier": "A0", "effectClass": "PAIR_CANDIDATE_COMPOSITE", "requires": ["CUR0_G0_PARTY_ORDER_PEACH", "CUR0_G0_VERIFIER_ORDER_PEACH"], "output": "CUR0_G0_CLOSED_GREEN_CANDIDATE_ZERO_LIVE_COUNTER_EFFECT"},
+        {"id": "CUR0_ACCEPT_CUR0_G0_RESULTS", "executor": "G0_AND_A0_TO_CUR0", "verifier": "CUR0_RECEIVER", "effectClass": "PEACH_TRANSPORT", "requires": ["CUR0_G0_CLOSED_GREEN_CANDIDATE_ZERO_LIVE_COUNTER_EFFECT"], "output": "CUR0_G0_RESULT_PEACH_AND_READBACK_ADMITTED"}
+      ]
+    },
+    {
+      "wave": 6,
+      "id": "ATOMIC_THREE_ROOT_ACTIVATION",
+      "actions": [
+        {"id": "COMMIT_THREE_FULL_CURRENT_READINESS_ROWS", "executor": "CUR0_WITH_PARTY_READBACKS", "verifier": "A0_AND_C0_RECUSAL_AWARE", "effectClass": "READINESS_COMPOSITE_CAS", "requires": ["CUR0_G0_RESULT_PEACH_AND_READBACK_ADMITTED"], "output": "THREE_FULL_CURRENT_ZERO_DEGRADED_READINESS"},
+        {"id": "COMMIT_ATOMIC_THREE_ROOT_HANDSHAKES_AND_CUSTODY", "executor": "CUR0", "verifier": "A0_AND_C0_RECUSAL_AWARE", "effectClass": "ROOT_HANDSHAKE_CUSTODY_TERMINAL_COMPOSITE_CAS", "requires": ["THREE_FULL_CURRENT_ZERO_DEGRADED_READINESS"], "output": "ROOT_HANDSHAKE_CUSTODY_COUNTS_3_3_1_EPOCH_LIVE"},
+        {"id": "REREAD_ATOMIC_ACTIVATION", "executor": "CUR0", "verifier": "A0_AND_C0", "effectClass": "AUTHORITATIVE_READBACK", "requires": ["ROOT_HANDSHAKE_CUSTODY_COUNTS_3_3_1_EPOCH_LIVE"], "output": "THREE_ROOT_ACTIVATION_AUTHORITATIVE_READBACK_CURRENT"}
+      ]
+    },
+    {
+      "wave": 7,
+      "id": "INHERITANCE_RECOVERY_AND_FINALIZATION",
+      "actions": [
+        {"id": "PROVE_BIDIRECTIONAL_CHILD_INHERITANCE_NO_NEW_ROOT_MINT", "executor": "CUR0_WITH_A0_C0_G0_TEST_CHILDREN", "verifier": "A0_AND_C0_RECUSAL_AWARE", "effectClass": "NON_EFFECTFUL_CONFORMANCE", "requires": ["THREE_ROOT_ACTIVATION_AUTHORITATIVE_READBACK_CURRENT"], "output": "CHILD_INHERITANCE_ATOMIC_INVARIANCE_PASS"},
+        {"id": "RUN_RESOURCE_FAILOVER_REVOCATION_AND_STALE_CHILD_PROOFS", "executor": "CUR0_WITH_G0_EXTERNAL_WHERE_REQUIRED", "verifier": "A0_AND_C0_RECUSAL_AWARE", "effectClass": "SAFETY_PROOF", "requires": ["CHILD_INHERITANCE_ATOMIC_INVARIANCE_PASS"], "output": "RECOVERY_AND_STALE_CHILD_FAIL_CLOSED_PASS"},
+        {"id": "FINAL_INDEPENDENT_STATE_AUDIT", "executor": "A0_AND_C0", "verifier": "CUR0_READBACK_ADMISSION", "effectClass": "INDEPENDENT_AUDIT", "requires": ["RECOVERY_AND_STALE_CHILD_FAIL_CLOSED_PASS"], "output": "FINAL_THREE_ROOT_AUDIT_GREEN"},
+        {"id": "SEAL_CUR0_COMPLETION_RECEIPT", "executor": "CUR0", "verifier": "A0_AND_C0", "effectClass": "COMPLETION_RECEIPT", "requires": ["FINAL_THREE_ROOT_AUDIT_GREEN"], "output": "CUR0_THREE_ROOT_HANDSHAKES_LIVE"}
+      ]
+    }
+  ],
+  "completionPredicate": {
+    "status": "CUR0_THREE_ROOT_HANDSHAKES_LIVE",
+    "canonicalRootPairs": ["CUR0_A0", "CUR0_C0", "CUR0_G0"],
+    "liveHandshakeCount": 3,
+    "liveCustodyTransferCount": 3,
+    "formalDagTransitionCommitCount": 1,
+    "programEpochState": "CURRENT_LIVE",
+    "pairCandidateCount": 3,
+    "fullCurrentReadinessCount": 3,
+    "degradedReadinessCount": 0,
+    "unknownOrQuarantinedRequiredStateCount": 0,
+    "childCreatedRootHandshakeCount": 0,
+    "childCreatedCustodyAllocationCount": 0,
+    "rawSecretCount": 0
+  },
+  "terminalStates": ["CUR0_THREE_ROOT_HANDSHAKES_LIVE", "BLOCKED_EXTERNAL_CONFIRMATION", "QUARANTINED_UNKNOWN", "IMPLEMENTATION_REQUIRED_CONTINUE"]
+}

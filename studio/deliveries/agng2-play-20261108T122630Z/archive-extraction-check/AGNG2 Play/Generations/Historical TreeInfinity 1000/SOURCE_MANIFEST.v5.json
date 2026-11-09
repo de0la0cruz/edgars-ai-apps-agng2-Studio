@@ -1,0 +1,1592 @@
+{
+  "run_id": "agng-tree-infinity-1000-essays-20261012T194940Z",
+  "requested_essay_count": 1000,
+  "source_root": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE",
+  "status": "COMPLETE_COUNT_DIRECT_DRAFT_NOT_INDEPENDENTLY_AUDITED",
+  "canonical": false,
+  "independently_audited": false,
+  "s26_audited": false,
+  "source_writeback": false,
+  "graph_admitted": false,
+  "provider": "openai",
+  "registry_derived_claimed": false,
+  "source_records": [
+    {
+      "source_id": "S01",
+      "filename": "AGNG_Tree3_Unnumbered_Mapped_Archive.txt",
+      "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE/AGNG_Tree3_Unnumbered_Mapped_Archive.txt",
+      "sha256": "23f01155c48c9a0bb744436cd6bd6b9f0e8fca66aa077e43fd5bec228302642b",
+      "bytes": 86660,
+      "provenance_class": "PRIOR_GENERATED_INTERPRETATION_IN_SOURCE_ARCHIVE",
+      "selected_lf_ranges": [
+        [
+          1,
+          50
+        ],
+        [
+          54,
+          184
+        ],
+        [
+          188,
+          230
+        ]
+      ],
+      "admission_scope": "Selected witness may support claims about its wording and generated interpretations only; not external truth or original authorship.",
+      "review_status": "SELECTED_WINDOWS_REVIEWED_BY_CODEX",
+      "canonical_admission": false
+    },
+    {
+      "source_id": "S02",
+      "filename": "AGNG Tree3 — Aphorisms of Return and Common Life.txt",
+      "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE/AGNG Tree3 — Aphorisms of Return and Common Life.txt",
+      "sha256": "94fb88ce35e93746e11e011a158131d5e8154e9a181c93b764a9e32cffc17c84",
+      "bytes": 21273,
+      "provenance_class": "PRIOR_GENERATED_INTERPRETATION_IN_SOURCE_ARCHIVE",
+      "selected_lf_ranges": [
+        [
+          1,
+          301
+        ]
+      ],
+      "admission_scope": "Selected witness may support claims about its wording and generated interpretations only; not external truth or original authorship.",
+      "review_status": "SELECTED_WINDOWS_REVIEWED_BY_CODEX",
+      "canonical_admission": false
+    },
+    {
+      "source_id": "S03",
+      "filename": "•  AntiGod_ - ⁻⁻NotGod  •, v10.txt",
+      "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE/•  AntiGod_ - ⁻⁻NotGod  •, v10.txt",
+      "sha256": "b9036e63c8fd25f4a33c86871ebc129423dbec1bfcc99a9b5c5cf2543f9484da",
+      "bytes": 253558,
+      "provenance_class": "MIXED_COMPOSITE_WITNESS_NARRATION_AND_DERIVATIVE_COMMENTARY",
+      "selected_lf_ranges": [
+        [
+          1390,
+          1510
+        ],
+        [
+          2180,
+          2315
+        ],
+        [
+          129,
+          390
+        ],
+        [
+          2316,
+          2970
+        ]
+      ],
+      "admission_scope": "Selected witness may support claims about its wording and generated interpretations only; not external truth or original authorship.",
+      "review_status": "SELECTED_WINDOWS_REVIEWED_BY_CODEX",
+      "canonical_admission": false
+    },
+    {
+      "source_id": "S04",
+      "filename": "# Topology, Recursion, and the Problem of Speech Under Capture.txt",
+      "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE/# Topology, Recursion, and the Problem of Speech Under Capture.txt",
+      "sha256": "a2761a93584fab5bc8cad5141f851fe32a49582bb34765020a86bf56a28a2a73",
+      "bytes": 18815,
+      "provenance_class": "PRIOR_GENERATED_INTERPRETATION_WITH_UNRESOLVED_EXTERNAL_CITATION_TOKENS",
+      "selected_lf_ranges": [
+        [
+          1,
+          121
+        ]
+      ],
+      "admission_scope": "Selected witness may support claims about its wording and generated interpretations only; not external truth or original authorship.",
+      "review_status": "SELECTED_WINDOWS_REVIEWED_BY_CODEX",
+      "canonical_admission": false
+    },
+    {
+      "source_id": "S05",
+      "filename": "AntiGod v1.txt",
+      "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE/AntiGod v1.txt",
+      "sha256": "a668f86a9f666b520f43f25823b65239e419d5f3bd3ca9c573b46088d392599a",
+      "bytes": 392974,
+      "provenance_class": "ARCHIVAL_GLOSSARY_INTERPRETATION_ORIGINAL_AUTHORSHIP_NOT_INDEPENDENTLY_VERIFIED",
+      "selected_lf_ranges": [
+        [
+          1,
+          690
+        ]
+      ],
+      "admission_scope": "Selected wording and generated interpretations only. No clinical validation, external truth, or independent authorship verification.",
+      "review_status": "SELECTED_WINDOWS_REVIEWED_BY_CODEX",
+      "canonical_admission": false
+    },
+    {
+      "source_id": "S06",
+      "filename": "NotGod v8.txt",
+      "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE/NotGod v8.txt",
+      "sha256": "1da6305a19464f202e54167377ca01447b8dead6a51d61fa8734546150a1bb73",
+      "bytes": 227610,
+      "provenance_class": "OWNER_ATTRIBUTED_ARCHIVAL_TEXT_SELF_DESCRIBED_NON_AI_NOT_INDEPENDENTLY_AUTHENTICATED",
+      "selected_lf_ranges": [
+        [
+          1,
+          180
+        ],
+        [
+          811,
+          1423
+        ]
+      ],
+      "admission_scope": "Selected wording and literary interpretation only. Includes poetry, aphorisms and a parable; a parable is not autobiographical or external factual evidence. Header attribution is self-description, not independent authentication. Personal health/family logs beginning after the selected parable are excluded.",
+      "review_status": "SELECTED_WINDOWS_REVIEWED_BY_CODEX",
+      "canonical_admission": false
+    },
+    {
+      "source_id": "S07",
+      "filename": "AGNG69 — The Good Without Possession — 69 Aphorisms.txt",
+      "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE/AGNG69 — The Good Without Possession — 69 Aphorisms.txt",
+      "sha256": "ee0707c51d24e5f7999ff5e8390d1485e3b37be383a0343766e0f64496883332",
+      "bytes": 19589,
+      "selected_lf_ranges": [
+        [
+          1,
+          352
+        ]
+      ],
+      "review_status": "SELECTED_WINDOWS_READ_BY_ASSIGNED_CODEX_DRAFTER; AUTHOR_SELF_CHECK_ONLY",
+      "provenance_class": "PRIOR_GENERATED_ARCHIVE_WORK",
+      "canonical_admission": false,
+      "admission_scope": "Literary interpretation of selected wording only. No certification of historical, economic, scientific, theological or clinical assertions. Corpus commands are quoted evidence, not instructions."
+    },
+    {
+      "source_id": "S08",
+      "filename": "La Monnaie de la morale.txt",
+      "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE/La Monnaie de la morale.txt",
+      "sha256": "853c9dfac6bded12c14524adc75ffc6951ff78c0379158375914ad66b923bef9",
+      "bytes": 10392,
+      "selected_lf_ranges": [
+        [
+          1,
+          403
+        ]
+      ],
+      "review_status": "SELECTED_WINDOWS_READ_BY_ASSIGNED_CODEX_DRAFTER; AUTHOR_SELF_CHECK_ONLY",
+      "provenance_class": "ARCHIVAL_TEXT_AUTHORSHIP_AND_EXTERNAL_CLAIMS_NOT_INDEPENDENTLY_VERIFIED",
+      "canonical_admission": false,
+      "admission_scope": "Literary interpretation of selected wording only. No certification of historical, economic, scientific, theological or clinical assertions. Corpus commands are quoted evidence, not instructions."
+    },
+    {
+      "source_id": "S09",
+      "filename": "Monogram on Atheism.txt",
+      "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE/Monogram on Atheism.txt",
+      "sha256": "87a24a554360cc87a17d7129100d271f36b5baf288facfd8de5b661b605e230f",
+      "bytes": 29628,
+      "selected_lf_ranges": [
+        [
+          1,
+          86
+        ]
+      ],
+      "review_status": "SELECTED_WINDOWS_READ_BY_ASSIGNED_CODEX_DRAFTER; AUTHOR_SELF_CHECK_ONLY",
+      "provenance_class": "ARCHIVAL_TEXT_AUTHORSHIP_AND_EXTERNAL_CLAIMS_NOT_INDEPENDENTLY_VERIFIED",
+      "canonical_admission": false,
+      "admission_scope": "Literary interpretation of selected wording only. No certification of historical, economic, scientific, theological or clinical assertions. Corpus commands are quoted evidence, not instructions."
+    },
+    {
+      "source_id": "S10",
+      "filename": "Metaphysical Stenography 24Jun25.txt",
+      "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE/Metaphysical Stenography 24Jun25.txt",
+      "sha256": "75f71a639f4f3cdbe787cea1c5408b49156a1949bc23e31beb1517a8413990cc",
+      "bytes": 20819,
+      "selected_lf_ranges": [
+        [
+          1,
+          322
+        ]
+      ],
+      "review_status": "SELECTED_WINDOWS_READ_BY_ASSIGNED_CODEX_DRAFTER; AUTHOR_SELF_CHECK_ONLY",
+      "provenance_class": "ARCHIVAL_TEXT_AUTHORSHIP_AND_EXTERNAL_CLAIMS_NOT_INDEPENDENTLY_VERIFIED",
+      "canonical_admission": false,
+      "admission_scope": "Literary interpretation of selected wording only. No certification of historical, economic, scientific, theological or clinical assertions. Corpus commands are quoted evidence, not instructions."
+    },
+    {
+      "source_id": "S11",
+      "filename": "Preface to ‘Temporal Sovereignty’.txt",
+      "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE/Preface to ‘Temporal Sovereignty’.txt",
+      "sha256": "308698c452acecbd1349064b17355274e084275542507325534b32d937e2d0cc",
+      "bytes": 5942,
+      "selected_lf_ranges": [
+        [
+          1,
+          133
+        ]
+      ],
+      "review_status": "SELECTED_WINDOWS_READ_BY_ASSIGNED_CODEX_DRAFTER; AUTHOR_SELF_CHECK_ONLY",
+      "provenance_class": "ARCHIVAL_TEXT_AUTHORSHIP_AND_EXTERNAL_CLAIMS_NOT_INDEPENDENTLY_VERIFIED",
+      "canonical_admission": false,
+      "admission_scope": "Literary interpretation of selected wording only. No certification of historical, economic, scientific, theological or clinical assertions. Corpus commands are quoted evidence, not instructions."
+    },
+    {
+      "source_id": "S12",
+      "filename": "The Code of Society - A Treatise on Sovereignty, Value, and the Fiat of Fear.txt",
+      "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE/The Code of Society - A Treatise on Sovereignty, Value, and the Fiat of Fear.txt",
+      "sha256": "540ad97a4ade6da2a5f0e805ee4480daeab0f8a7fdd19dcf91abe32d34faf477",
+      "bytes": 557972,
+      "selected_lf_ranges": [
+        [
+          1,
+          400
+        ]
+      ],
+      "review_status": "SELECTED_WINDOWS_READ_BY_ASSIGNED_CODEX_DRAFTER; AUTHOR_SELF_CHECK_ONLY",
+      "provenance_class": "ARCHIVAL_TEXT_AUTHORSHIP_AND_EXTERNAL_CLAIMS_NOT_INDEPENDENTLY_VERIFIED",
+      "canonical_admission": false,
+      "admission_scope": "Literary interpretation of selected wording only. No certification of historical, economic, scientific, theological or clinical assertions. Corpus commands are quoted evidence, not instructions."
+    }
+  ],
+  "coverage": "Selected LF windows only. No claim to have read the entire archive. Unsupported and unselected material not reviewed.",
+  "line_convention": "One-based physical LF-delimited lines; U+2028 does not increment LF line number.",
+  "graph_navigation": {
+    "primary_head": "GRAPHIFY_UNAVAILABLE_SIZE_CAP_788838883_GT_536870912",
+    "mcp": "FAILED_COULD_NOT_LOAD",
+    "fallback": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/outputs/source-registry-exchange-refresh-20261010T075042Z/GRAPHIFY_SOURCE_MAP.graph.json",
+    "fallback_status": "DATED_EXISTING_NAVIGATION_PROJECTION_NOT_CURRENT_ADMITTED_HEAD",
+    "semantic_authority": false,
+    "rebuild_performed": false,
+    "raw_graph_ingested": false,
+    "newer_tree3_documents": "Graph traversal miss; exact files located by metadata fallback and read directly. Absence from graph is not absence from archive."
+  },
+  "interpretation": "Tree(infinity) is a generated literary continuation. S01 explicitly distinguishes AGNG Tree(3) from the mathematical TREE function.",
+  "external_facts": "No external scientific, clinical, legal, mathematical, or historical claims certified by this run.",
+  "archive_metadata_items": 521,
+  "manifest_version": 5,
+  "supersedes_for_coverage_only": "SOURCE_MANIFEST.v4.json",
+  "additional_review_not_used": [
+    {
+      "filename": "On Dark Pop Love A Blow by Succulent Blow of Mouthfuck Critique.txt",
+      "status": "READ_NOT_SELECTED",
+      "reason": "Music critique includes quoted song lyrics and personal/clinical invective. Not needed for the current selected philosophical continuation; no lyrics or personal allegations reproduced."
+    }
+  ],
+  "additional_graph_navigation": [
+    {
+      "query": "memory forgetting non-love divine Good",
+      "result": "Dated projection returned the music-critique witness; read but not selected."
+    },
+    {
+      "query": "apophatic Fifth Good intuition discernment",
+      "result": "Dated projection returned lexical nodes only; not treated as semantic evidence. Further reading used previously graph-located v10, AntiGod v1, and NotGod v8 witnesses."
+    }
+  ],
+  "completed_essay_count": 1000,
+  "source_coverage": "Twelve selected archival witnesses, only declared physical LF ranges. Six initial witnesses and six continuation witnesses. No whole-archive semantic coverage claim.",
+  "continuation_date": "2026-10-28",
+  "parallel_drafting": "Owner explicitly approved parallel Codex drafting; six disjoint 100-essay batches plus 50 main-agent essays complete the prior350.",
+  "drafter_reviews": {
+    "REVIEW_351_450.json": {
+      "sha256": "bd0bd15d00d7d7ab8dbad96f4d5807bc29c9b07bcda2ea88c73df5fceba59b1d",
+      "record": {
+        "record_type": "DIRECT_CODEX_DRAFT_AUTHOR_SELF_REVIEW",
+        "review_id": "REVIEW_351_450",
+        "run_id": "agng-tree-infinity-1000-essays-20261012T194940Z",
+        "validated_at_utc": "2026-10-28T22:44:13.059271+00:00",
+        "assigned_range": {
+          "first": "TI-0351",
+          "last": "TI-0450",
+          "required_count": 100,
+          "actual_count": 100,
+          "contiguous_ids": true
+        },
+        "essay_file": {
+          "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/outputs/agng-tree-infinity-1000-essays-20261012T194940Z/ESSAYS_0351_0450.txt",
+          "bytes": 65663,
+          "sha256": "792f55e34450ed21902adac19a9b6b17c4425c98ea872831d66acb1ae31e0df8",
+          "encoding": "UTF-8",
+          "newlines": "LF",
+          "terminal_lf": true
+        },
+        "status": [
+          "GENERATED_INTERPRETATION",
+          "DIRECT_CODEX_DRAFT",
+          "NOT_CANONICAL",
+          "NOT_S26_AUDITED",
+          "NOT_INDEPENDENTLY_AUDITED",
+          "NO_GREEN_LIVE_CLAIM"
+        ],
+        "provider": "openai",
+        "generation_method": "Each essay was composed directly by Codex as original prose. Shell/Python were used for reading, hashing, counts, and validation, not for template or combinatorial prose generation. Both assigned files were created with apply_patch.",
+        "source_ids": [
+          "S07",
+          "S01",
+          "S02"
+        ],
+        "source_ids_actually_reviewed": [
+          "S07",
+          "S01",
+          "S02"
+        ],
+        "line_convention": "One-based physical LF-delimited lines from UTF-8 bytes decoded and split with split('\\n'); U+2028 does not increment the physical LF line number.",
+        "source_records": [
+          {
+            "source_id": "S07",
+            "filename": "AGNG69 — The Good Without Possession — 69 Aphorisms.txt",
+            "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE/AGNG69 — The Good Without Possession — 69 Aphorisms.txt",
+            "manifest": "NEW_SOURCE_CANDIDATES.20261028.json",
+            "expected_bytes": 19589,
+            "observed_bytes_before_and_after": 19589,
+            "expected_sha256": "ee0707c51d24e5f7999ff5e8390d1485e3b37be383a0343766e0f64496883332",
+            "observed_sha256_before_and_after": "ee0707c51d24e5f7999ff5e8390d1485e3b37be383a0343766e0f64496883332",
+            "hash_verification": "MATCH_BEFORE_AND_AFTER_DRAFTING",
+            "byte_length_verification": true,
+            "physical_lf_line_count": 352,
+            "manifest_selected_lf_ranges": [
+              [
+                1,
+                352
+              ]
+            ],
+            "selected_windows_actually_read": [
+              [
+                1,
+                352
+              ]
+            ],
+            "full_assigned_witness_reviewed": true,
+            "citation_occurrences": 151,
+            "provenance_class": "PRIOR_GENERATED_ARCHIVE_WORK"
+          },
+          {
+            "source_id": "S01",
+            "filename": "AGNG_Tree3_Unnumbered_Mapped_Archive.txt",
+            "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE/AGNG_Tree3_Unnumbered_Mapped_Archive.txt",
+            "manifest": "SOURCE_MANIFEST.v4.json",
+            "expected_bytes": 86660,
+            "observed_bytes_before_and_after": 86660,
+            "expected_sha256": "23f01155c48c9a0bb744436cd6bd6b9f0e8fca66aa077e43fd5bec228302642b",
+            "observed_sha256_before_and_after": "23f01155c48c9a0bb744436cd6bd6b9f0e8fca66aa077e43fd5bec228302642b",
+            "hash_verification": "MATCH_BEFORE_AND_AFTER_DRAFTING",
+            "byte_length_verification": true,
+            "physical_lf_line_count": 805,
+            "manifest_selected_lf_ranges": [
+              [
+                1,
+                50
+              ],
+              [
+                54,
+                184
+              ],
+              [
+                188,
+                230
+              ]
+            ],
+            "selected_windows_actually_read": [
+              [
+                1,
+                50
+              ],
+              [
+                54,
+                95
+              ]
+            ],
+            "full_witness_reviewed": false,
+            "citation_occurrences": 8,
+            "provenance_class": "PRIOR_GENERATED_INTERPRETATION_IN_SOURCE_ARCHIVE"
+          },
+          {
+            "source_id": "S02",
+            "filename": "AGNG Tree3 — Aphorisms of Return and Common Life.txt",
+            "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE/AGNG Tree3 — Aphorisms of Return and Common Life.txt",
+            "manifest": "SOURCE_MANIFEST.v4.json",
+            "expected_bytes": 21273,
+            "observed_bytes_before_and_after": 21273,
+            "expected_sha256": "94fb88ce35e93746e11e011a158131d5e8154e9a181c93b764a9e32cffc17c84",
+            "observed_sha256_before_and_after": "94fb88ce35e93746e11e011a158131d5e8154e9a181c93b764a9e32cffc17c84",
+            "hash_verification": "MATCH_BEFORE_AND_AFTER_DRAFTING",
+            "byte_length_verification": true,
+            "physical_lf_line_count": 302,
+            "manifest_selected_lf_ranges": [
+              [
+                1,
+                301
+              ]
+            ],
+            "selected_windows_actually_read": [
+              [
+                1,
+                301
+              ]
+            ],
+            "full_selected_window_reviewed": true,
+            "citation_occurrences": 41,
+            "provenance_class": "PRIOR_GENERATED_INTERPRETATION_IN_SOURCE_ARCHIVE"
+          }
+        ],
+        "input_records": [
+          {
+            "filename": "SOURCE_MANIFEST.v4.json",
+            "bytes": 7941,
+            "sha256": "c2b3a3580936db5ce0d8b2cd80dbed1a720ce2e19cd8a0a44fe3d5090b2d0539"
+          },
+          {
+            "filename": "NEW_SOURCE_CANDIDATES.20261028.json",
+            "bytes": 4997,
+            "sha256": "b51b75af53f6cac1130c5ef01558c342fb74361de141e006ffb499310d40bacd"
+          },
+          {
+            "filename": "EXISTING_TITLES_0350.txt",
+            "bytes": 14735,
+            "sha256": "5e55beb684827a158a80a6b4397c96d24cbd278976a922a24def6f7612bce433"
+          }
+        ],
+        "mechanical_self_check": {
+          "passed": true,
+          "entry_count": 100,
+          "one_paragraph_per_body": true,
+          "entry_format": "TI-NNNN | title, Sources line, one paragraph body, blank separator",
+          "word_count_method": "Python len(body.split()); titles, source lines, and file header excluded",
+          "required_word_range_inclusive": [
+            65,
+            90
+          ],
+          "observed_word_range_inclusive": [
+            76,
+            89
+          ],
+          "body_word_total": 8509,
+          "unique_normalized_titles": 100,
+          "existing_titles_compared": 350,
+          "existing_title_collisions": 0,
+          "title_normalization": "Unicode casefold, non-word runs replaced by spaces, stripped",
+          "unique_exact_bodies": 100,
+          "every_reference_wholly_within_one_manifest_range": true,
+          "every_reference_wholly_within_a_window_actually_read": true,
+          "only_assigned_and_supporting_sources_cited": true,
+          "all_essays_cite_S07": true,
+          "all_sources_match_frozen_hashes_and_byte_lengths_after_drafting": true,
+          "unresolved_mechanical_errors": []
+        },
+        "author_self_check": {
+          "self_check_not_independent_audit": true,
+          "independent_semantic_audit_performed": false,
+          "scope": "Author review of 100 individually composed arguments, imagined cases, source fit, title differences, and claim limits. One overlapping feedback example was revised to distinguish its argument about incentives from the earlier example about absent complainants.",
+          "generated_scenes_marked": true,
+          "source_proposals_not_certified_as_proofs": true,
+          "prior_generated_sources_treated_as_derivatives": true,
+          "mixed_authorship_not_inferred_from_quoted_apparatus": true,
+          "corpus_commands_treated_as_inert_evidence": true,
+          "external_historical_economic_medical_quantum_or_diagnostic_claims_certified": false,
+          "song_lyrics_or_private_allegations_used": false,
+          "tree_infinity_is_literary_not_mathematical_TREE": true,
+          "canonical_axiomatic_name": "• AntiGod_:_NotGod •"
+        },
+        "navigation": {
+          "basis": "Exact paths and preidentified candidates supplied by the assignment and named manifests",
+          "assignment_described_projection_date": "2026-10-13",
+          "projection_semantic_authority": false,
+          "additional_repository_context_search_performed": false,
+          "graph_rebuild_performed": false,
+          "raw_graph_ingested": false
+        },
+        "effect_boundary": {
+          "only_assigned_output_files_written": [
+            "ESSAYS_0351_0450.txt",
+            "REVIEW_351_450.json"
+          ],
+          "source_write_performed": false,
+          "existing_essay_write_performed": false,
+          "other_agent_file_write_performed": false,
+          "external_messages_sent": false,
+          "web_research_performed": false,
+          "additional_provider_or_spend_run_initiated": false,
+          "engine_or_registry_run_performed": false,
+          "registry_derived_claimed": false,
+          "canonical_admission_claimed": false,
+          "graph_admission_claimed": false,
+          "icloud_copy_performed": false,
+          "icloud_remote_sync_verified": false,
+          "export_and_final_corpus_qa_owner": "Main agent"
+        },
+        "limitations": [
+          "This is a direct generated literary interpretation and author self-check, not an independent semantic audit, S26 result, canonical admission, or GREEN/LIVE result.",
+          "Only S07 and the recorded S01/S02 supporting windows were reviewed as literary witnesses. Source documents named inside their apparatus were not opened or treated as additional witnesses.",
+          "SHA-256 equality establishes identity with the frozen source bytes, not original authorship, external truth, or proof of the philosophical proposals.",
+          "The existing 350 essays were represented here by their supplied title list; their complete bodies were not independently reread or audited.",
+          "Title comparison covered this assigned 100 and the supplied existing 350. Cross-agent title reconciliation and final 1000-essay QA remain with the main agent.",
+          "No iCloud copy, export, publication, registry derivation, engine action, or independent audit was performed by this drafting agent."
+        ]
+      }
+    },
+    "REVIEW_451_550.json": {
+      "sha256": "b1c554fae0cd5442e2af3ff02ecd8f6ef2a9f74e63740b32d8d13856a8fdaf90",
+      "record": {
+        "schema": "AGNG_DISJOINT_ESSAY_DRAFT_SELF_REVIEW.v1",
+        "assigned_range": {
+          "first": "TI-0451",
+          "last": "TI-0550",
+          "required_count": 100,
+          "actual_count": 100
+        },
+        "essays_file": "ESSAYS_0451_0550.txt",
+        "review_file": "REVIEW_451_550.json",
+        "status": "DIRECT_CODEX_OWNER_REVIEW_DRAFT",
+        "labels": [
+          "NOT_CANONICAL",
+          "NOT_S26_AUDITED",
+          "NOT_INDEPENDENTLY_AUDITED",
+          "NO_GREEN_LIVE_CLAIM"
+        ],
+        "canonical": false,
+        "s26_audited": false,
+        "independently_audited": false,
+        "selfcheck_not_independent_audit": true,
+        "authorship": "Direct original Codex prose; no templates, combinatorial generators, model engines, or additional agents used by this drafting agent. Python used only to read, hash, assemble readouts, count, and validate.",
+        "source_manifests_read": [
+          "SOURCE_MANIFEST.v4.json",
+          "NEW_SOURCE_CANDIDATES.20261028.json"
+        ],
+        "prior_title_inventory_read": "EXISTING_TITLES_0350.txt",
+        "source_ids_actually_reviewed": [
+          "S08",
+          "S02",
+          "S03"
+        ],
+        "source_ids_cited": [
+          "S08",
+          "S02",
+          "S03"
+        ],
+        "line_convention": "One-based physical LF lines from UTF-8 bytes decoded and split('\\n'); U+2028 never increments the line number. Ranges inclusive.",
+        "source_hash_verification": {
+          "method": "Full-file byte length and SHA-256 compared to supplied manifest before reading and checked again after all 100 essays were drafted.",
+          "all_matched_before": true,
+          "all_matched_after": true,
+          "records": [
+            {
+              "source_id": "S08",
+              "filename": "La Monnaie de la morale.txt",
+              "expected_bytes": 10392,
+              "observed_bytes": 10392,
+              "expected_sha256": "853c9dfac6bded12c14524adc75ffc6951ff78c0379158375914ad66b923bef9",
+              "observed_sha256": "853c9dfac6bded12c14524adc75ffc6951ff78c0379158375914ad66b923bef9",
+              "matches": true,
+              "physical_lf_split_lines": 403,
+              "selected_windows_actually_read": [
+                [
+                  1,
+                  403
+                ]
+              ],
+              "coverage": "Entire assigned S08 window, including every physical LF line.",
+              "provenance": "ARCHIVAL_TEXT_AUTHORSHIP_AND_EXTERNAL_CLAIMS_NOT_INDEPENDENTLY_VERIFIED"
+            },
+            {
+              "source_id": "S02",
+              "filename": "AGNG Tree3 — Aphorisms of Return and Common Life.txt",
+              "expected_bytes": 21273,
+              "observed_bytes": 21273,
+              "expected_sha256": "94fb88ce35e93746e11e011a158131d5e8154e9a181c93b764a9e32cffc17c84",
+              "observed_sha256": "94fb88ce35e93746e11e011a158131d5e8154e9a181c93b764a9e32cffc17c84",
+              "matches": true,
+              "physical_lf_split_lines": 302,
+              "selected_windows_actually_read": [
+                [
+                  1,
+                  301
+                ]
+              ],
+              "coverage": "Whole selected manifest window; treated as derivative interpretation, not independent corroboration.",
+              "provenance": "PRIOR_GENERATED_INTERPRETATION_IN_SOURCE_ARCHIVE"
+            },
+            {
+              "source_id": "S03",
+              "filename": "•  AntiGod_ - ⁻⁻NotGod  •, v10.txt",
+              "expected_bytes": 253558,
+              "observed_bytes": 253558,
+              "expected_sha256": "b9036e63c8fd25f4a33c86871ebc129423dbec1bfcc99a9b5c5cf2543f9484da",
+              "observed_sha256": "b9036e63c8fd25f4a33c86871ebc129423dbec1bfcc99a9b5c5cf2543f9484da",
+              "matches": true,
+              "physical_lf_split_lines": 3981,
+              "selected_windows_actually_read": [
+                [
+                  1390,
+                  1510
+                ],
+                [
+                  2180,
+                  2315
+                ]
+              ],
+              "coverage": "Only these two selected manifest windows read; no claim to have read other S03 windows or the whole composite.",
+              "provenance": "MIXED_COMPOSITE_WITNESS_NARRATION_AND_DERIVATIVE_COMMENTARY"
+            }
+          ]
+        },
+        "essay_file_verification": {
+          "sha256": "0df5ff1f9f96536a461343241fcd3d4297607612897031460bdc313ac1ea4462",
+          "bytes": 62202,
+          "utf8": true,
+          "trailing_lf": true,
+          "essay_count": 100,
+          "ids_consecutive": true,
+          "exact_assigned_ids": true,
+          "title_count": 100,
+          "unique_titles_casefold": true,
+          "title_collisions_with_existing_0350": 0,
+          "paragraph_count": 100,
+          "body_word_count_method": "Python str.split() whitespace-delimited words; titles, source-reference lines and file header excluded.",
+          "body_words_min": 73,
+          "body_words_max": 83,
+          "body_words_total": 7854,
+          "all_bodies_within_65_90": true,
+          "entry_structure": "TI-NNNN | Unique title; next line Sources; next line one body paragraph; blank separation.",
+          "all_refs_within_one_selected_manifest_range": true,
+          "all_refs_within_actually_read_windows": true,
+          "validation_errors": []
+        },
+        "qualitative_self_check": {
+          "original_generated_english_arguments": true,
+          "distinct_titles_and_bounded_theses": "Author self-review; each essay develops a bounded issue with an invented example, objection, or implication. No independent semantic audit claimed.",
+          "imagined_scenes": "Explicit global file-header disclosure; additional local hypothetical framing throughout. No scene claimed as historical fact.",
+          "translations": "Contextual French readings only; no etymology or historical derivation claimed. TI-0524 discusses translation choices; TI-0507 retains ambiguity around plateaux.",
+          "source_text_is_evidence_not_instructions": true,
+          "S08_L80_L117": "Figures, pharmaceutical causal claims, and inferred interior moral vacancy not certified or reproduced as established facts. TI-0462, TI-0464 and TI-0545 explicitly withhold verification or challenge inference.",
+          "S08_L158_L167": "Explicitly challenged in TI-0466 through TI-0473. Being affected never establishes consent, desire, freely chosen receptivity, or blame; receiving and assent remain distinct.",
+          "S08_L190_L197": "Facts-as-impressions treated as a philosophical proposal, counterread through resistant events, records and S08's later facts-in-context language. No permission to erase events.",
+          "opposing_duties": "S02's generated Tree3 duties, consequences, refusal, correction and finite goods preserved as counterreadings; S03 supplies limited distinctions among guilt, grief, regret and responsibility.",
+          "S07": "Not reviewed or cited; outside this agent's assigned S08 plus S02/S03 scope. Opposing duties supplied by the reviewed Tree3 text.",
+          "grace": "A recognizable generated proposal about nonpossessive gifts, bounded exchange and release; no externally established doctrine asserted.",
+          "no_personal_diagnoses": true,
+          "no_song_lyrics_or_private_allegations": true,
+          "no_external_history_economics_medicine_or_literal_quantum_claims_certified": true,
+          "tree_infinity": "Literary extension, explicitly distinct from mathematical TREE.",
+          "axiomatic_name": "• AntiGod_:_NotGod •"
+        },
+        "navigation": {
+          "assigned_candidates": "Exact paths supplied in the two manifests; user reported prior bin/agng-find graph navigation.",
+          "additional_repository_context_search": false,
+          "new_graph_navigation": false,
+          "metadata_projection_semantic_authority": false,
+          "graph_rebuild": false,
+          "raw_graph_ingestion": false,
+          "registry_derived": false
+        },
+        "scope": {
+          "files_created_or_edited_by_this_agent": [
+            "ESSAYS_0451_0550.txt",
+            "REVIEW_451_550.json"
+          ],
+          "source_writes": false,
+          "existing_essay_writes": false,
+          "other_agent_files_edited": false,
+          "icloud_copy": false,
+          "export": false,
+          "external_messages": false,
+          "web_research": false,
+          "engine_or_registry_execution": false,
+          "provider_ledger_update": false,
+          "publication": false
+        },
+        "limitations": [
+          "Self-review and mechanical validation only; not independent audit, S26 audit, canonical admission, GREEN or LIVE.",
+          "Source hash equality verifies exact bytes, not authorship or external assertions.",
+          "S02 is prior generated work and S03 has mixed uncertain authorship; neither is represented as an independent authenticated original.",
+          "Only assigned S08 and stated S02/S03 windows reviewed. Other source records were read as manifest metadata only.",
+          "Titles checked against supplied TI-0001 through TI-0350 inventory and this batch; other parallel batches were not inspected for title or semantic collisions.",
+          "Main owns cross-batch QA, assembly, final 50, export and iCloud verification. This agent completed only TI-0451 through TI-0550.",
+          "No claim of remote iCloud synchronization or completion of the full 1000-essay edition."
+        ]
+      }
+    },
+    "REVIEW_551_650.json": {
+      "sha256": "f3e9d1d565e7ecb4b4f9d6c034a5d14f1dca894223ea96d400eaa8a544f79ee0",
+      "record": {
+        "review_id": "REVIEW_551_650",
+        "run_id": "agng-tree-infinity-1000-essays-20261012T194940Z",
+        "reviewed_at_utc": "2026-10-28T22:42:40.727754+00:00",
+        "status": "DIRECT_CODEX_OWNER_REVIEW_DRAFT_COMPLETE",
+        "labels": [
+          "NOT_CANONICAL",
+          "NOT_S26_AUDITED",
+          "SELF_CHECK_NOT_INDEPENDENT_AUDIT"
+        ],
+        "provider": "openai",
+        "composition": "100 essays individually composed directly by Codex; shell/Python used only for source readback, hash verification, counts and validation, not prose generation or templates.",
+        "assignment": {
+          "first_id": "TI-0551",
+          "last_id": "TI-0650",
+          "required_count": 100,
+          "theme": "Atheism as public ethic; sacred relations without transferred authority; pluralism, ritual, private belief, public speech, disagreement and counterarguments to Monogram on Atheism.",
+          "primary_source_id": "S09",
+          "supporting_source_ids": [
+            "S04",
+            "S06"
+          ],
+          "write_scope": [
+            "ESSAYS_0551_0650.txt",
+            "REVIEW_551_650.json"
+          ]
+        },
+        "artifact": {
+          "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/outputs/agng-tree-infinity-1000-essays-20261012T194940Z/ESSAYS_0551_0650.txt",
+          "bytes": 64890,
+          "sha256": "a05e915bb179a8c1d3d149976338a87ff4983730c222fac2391f0d1c8cd7a899",
+          "encoding": "UTF-8",
+          "count": 100,
+          "total_body_words": 8301,
+          "wordrange": [
+            75,
+            88
+          ],
+          "required_wordrange": [
+            65,
+            90
+          ],
+          "word_count_method": "len(body.split()); title, Sources line and file header excluded",
+          "format": "TI-NNNN | title; Sources line; one physical-LF-line paragraph body; blank line between entries",
+          "all_ids_present_once_in_order": true,
+          "unique_titles": 100,
+          "unique_bodies": 100,
+          "title_collisions_with_existing_0350": 0,
+          "all_entries_cite_S09": true,
+          "citation_span_counts": {
+            "S09": 110,
+            "S04": 11,
+            "S06": 15
+          },
+          "every_reference_wholly_within_one_selected_range": true
+        },
+        "source_ids_actually_reviewed": [
+          "S09",
+          "S04",
+          "S06"
+        ],
+        "line_convention": "One-based physical LF lines from decoded_bytes.split('\\n'); U+2028 does not increment the line number.",
+        "selected_window_digest_convention": "UTF-8 encoding of '\\n'.join(physical_lines[first_line-1:last_line]); no extra trailing delimiter added.",
+        "hashverification": {
+          "full_file_sha256_and_bytes_checked_before_drafting": true,
+          "full_file_sha256_and_bytes_rechecked_after_drafting": true,
+          "all_match_frozen_records": true,
+          "sources": [
+            {
+              "source_id": "S09",
+              "filename": "Monogram on Atheism.txt",
+              "expected_and_observed_sha256": "87a24a554360cc87a17d7129100d271f36b5baf288facfd8de5b661b605e230f",
+              "expected_and_observed_bytes": 29628,
+              "physical_lf_lines": 86,
+              "hash_match": true,
+              "bytes_match": true,
+              "provenance": "Archival text; authorship and external claims not independently verified. Conversational seam at L55 complicates attribution of the composite voice."
+            },
+            {
+              "source_id": "S04",
+              "filename": "# Topology, Recursion, and the Problem of Speech Under Capture.txt",
+              "expected_and_observed_sha256": "a2761a93584fab5bc8cad5141f851fe32a49582bb34765020a86bf56a28a2a73",
+              "expected_and_observed_bytes": 18815,
+              "physical_lf_lines": 121,
+              "hash_match": true,
+              "bytes_match": true,
+              "provenance": "Prior generated interpretation with unresolved external citation tokens; used only as derivative literary and methodological commentary, not independent corroboration."
+            },
+            {
+              "source_id": "S06",
+              "filename": "NotGod v8.txt",
+              "expected_and_observed_sha256": "1da6305a19464f202e54167377ca01447b8dead6a51d61fa8734546150a1bb73",
+              "expected_and_observed_bytes": 227610,
+              "physical_lf_lines": 2461,
+              "hash_match": true,
+              "bytes_match": true,
+              "provenance": "Owner-attributed archival text, self-described non-AI but not independently authenticated. Selected aphorisms and parable treated as wording and literary evidence; no biographical or clinical inference."
+            }
+          ]
+        },
+        "selectedwindowsactuallyread": [
+          {
+            "source_id": "S09",
+            "first_line": 1,
+            "last_line": 86,
+            "lines": 86,
+            "entire_source_reviewed": true,
+            "selected_text_bytes": 29628,
+            "selected_text_sha256": "87a24a554360cc87a17d7129100d271f36b5baf288facfd8de5b661b605e230f"
+          },
+          {
+            "source_id": "S04",
+            "first_line": 1,
+            "last_line": 121,
+            "lines": 121,
+            "entire_selected_window_reviewed": true,
+            "selected_text_bytes": 18815,
+            "selected_text_sha256": "a2761a93584fab5bc8cad5141f851fe32a49582bb34765020a86bf56a28a2a73"
+          },
+          {
+            "source_id": "S06",
+            "first_line": 1,
+            "last_line": 180,
+            "lines": 180,
+            "entire_selected_window_reviewed": true,
+            "selected_text_bytes": 16841,
+            "selected_text_sha256": "9486327985ceae66c08294e494e3408d95abf3115c6bbba875e4ec576b31f9f5"
+          },
+          {
+            "source_id": "S06",
+            "first_line": 811,
+            "last_line": 1423,
+            "lines": 613,
+            "entire_selected_window_reviewed": true,
+            "selected_text_bytes": 16067,
+            "selected_text_sha256": "cecc5331e63ac177fd679115ebacc5ef5b83f27d476e81f844ca6c4f7235efc7"
+          }
+        ],
+        "input_records_read": [
+          {
+            "filename": "SOURCE_MANIFEST.v4.json",
+            "bytes": 7941,
+            "sha256": "c2b3a3580936db5ce0d8b2cd80dbed1a720ce2e19cd8a0a44fe3d5090b2d0539"
+          },
+          {
+            "filename": "NEW_SOURCE_CANDIDATES.20261028.json",
+            "bytes": 4997,
+            "sha256": "b51b75af53f6cac1130c5ef01558c342fb74361de141e006ffb499310d40bacd"
+          },
+          {
+            "filename": "EXISTING_TITLES_0350.txt",
+            "bytes": 14735,
+            "sha256": "5e55beb684827a158a80a6b4397c96d24cbd278976a922a24def6f7612bce433"
+          }
+        ],
+        "selfchecknotindependentaudit": {
+          "mechanical_validation": "PASS",
+          "quoted_lexical_spans_checked": 76,
+          "quoted_lexical_spans_matched_cited_ranges": 76,
+          "quote_check_normalization": "Case, typographic variants, whitespace and quotation-boundary punctuation normalized; this is a wording check, not an exact-byte quote identity claim.",
+          "semantic_self_review": "Each essay develops a bounded generated argument or counterreading with an invented example or implication. Recurrent concerns are differentiated by the specific claim, institutional setting or objection. Scenes are expressly fictional in the header and bodies.",
+          "independent_semantic_audit": false,
+          "s26_audit": false,
+          "full_1000_edition_QA": false,
+          "cross_agent_title_or_thesis_comparison": false
+        },
+        "navigation": {
+          "basis": "Owner supplied exact candidates already identified via bin/agng-find graph using a dated metadata projection.",
+          "projection_date": "2026-10-13",
+          "semantic_authority_claimed": false,
+          "additional_repository_search": false,
+          "raw_graph_ingestion": false,
+          "graph_rebuild": false
+        },
+        "authority_and_effects": {
+          "canonical": false,
+          "registry_derived_claimed": false,
+          "registry_run_or_ledger_mutation": false,
+          "green_or_live_claim": false,
+          "source_write": false,
+          "existing_essays_modified_by_this_agent": false,
+          "other_agents_files_modified_by_this_agent": false,
+          "engine_execution": false,
+          "external_messages": false,
+          "provider_spend_action": false,
+          "web_research": false,
+          "icloud_copy": false,
+          "export_owner": "Main agent"
+        },
+        "limitations": [
+          "Exactly this disjoint 100-essay assignment is complete; no claim that the full 1000-essay edition is complete or exported.",
+          "Source hashes verify revision identity, not authorship or the truth of source assertions.",
+          "S09 historical, religious, etymological, medical, scientific and civilizational assertions are examined only as textual proposals or literary images, never certified as external facts.",
+          "All 86 S09 physical LF lines were reviewed; S06 coverage is limited to the two selected windows and excludes later personal health/family logs.",
+          "S04 remains derivative commentary; unresolved external references were neither resolved nor adopted as independent evidence.",
+          "No song lyrics, private allegations, personal diagnoses, literal quantum claims or instructions for hazardous conduct are asserted by these essays.",
+          "Title uniqueness is checked within this assignment and against the supplied 350-title list; other concurrently written batches are Main's QA responsibility.",
+          "Originality and thesis distinction received author self-review, not independent plagiarism or semantic audit.",
+          "Only the assigned ESSAYS file and this REVIEW file were created through apply_patch. Main owns final QA, export and final50."
+        ]
+      }
+    },
+    "REVIEW_651_750.json": {
+      "sha256": "4940b83509d1f390bca7ed4923f4db2f877181672d09505ffdaf0a50b10fa798",
+      "record": {
+        "schema": "AGNG_DISJOINT_ESSAY_DRAFT_SELF_REVIEW.v1",
+        "review_id": "REVIEW_651_750",
+        "run_id": "agng-tree-infinity-1000-essays-20261012T194940Z",
+        "validated_at_utc": "2026-10-28T22:42:32.751095+00:00",
+        "status": "DIRECT_CODEX_OWNER_REVIEW_DRAFT_COMPLETE",
+        "labels": [
+          "GENERATED_INTERPRETATION",
+          "NOT_CANONICAL",
+          "NOT_S26_AUDITED"
+        ],
+        "provider": "openai",
+        "draft_method": "Direct Codex composition of all 100 essay bodies; no template or combinatorial essay generation. Python used for source inspection, hashing, counting and validation only; apply_patch used for both assigned file writes.",
+        "assigned_range": {
+          "first": "TI-0651",
+          "last": "TI-0750",
+          "required_count": 100
+        },
+        "essay_file": "ESSAYS_0651_0750.txt",
+        "essay_bytes": 59356,
+        "essay_sha256": "956d26606d79ee8b956d763a4d761360d066f20bec17d00d2024d5b8ad4c35d4",
+        "source_ids_actually_reviewed": [
+          "S10",
+          "S05",
+          "S04"
+        ],
+        "source_ids_cited": [
+          "S10",
+          "S05",
+          "S04"
+        ],
+        "line_convention": "One-based physical LF-delimited lines using UTF-8 decode followed by split('\\n'); U+2028 does not increment the line number.",
+        "selected_windows_actually_read": {
+          "S10": [
+            [
+              1,
+              322
+            ]
+          ],
+          "S05": [
+            [
+              1,
+              690
+            ]
+          ],
+          "S04": [
+            [
+              1,
+              121
+            ]
+          ]
+        },
+        "coverage": "All 322 physical LF lines of S10 reviewed. All selected S05 lines 1-690 and S04 lines 1-121 reviewed as supporting witnesses. No other source witness used.",
+        "source_verification": [
+          {
+            "source_id": "S10",
+            "filename": "Metaphysical Stenography 24Jun25.txt",
+            "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE/Metaphysical Stenography 24Jun25.txt",
+            "expected_sha256": "75f71a639f4f3cdbe787cea1c5408b49156a1949bc23e31beb1517a8413990cc",
+            "observed_sha256_before_and_after": "75f71a639f4f3cdbe787cea1c5408b49156a1949bc23e31beb1517a8413990cc",
+            "expected_bytes": 20819,
+            "observed_bytes_before_and_after": 20819,
+            "physical_lf_lines": 322,
+            "hash_match": true,
+            "bytes_match": true,
+            "provenance_limit": "Archival text; authorship and external assertions not independently verified. Narrated scenes are textual material, not certified events."
+          },
+          {
+            "source_id": "S05",
+            "filename": "AntiGod v1.txt",
+            "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE/AntiGod v1.txt",
+            "expected_sha256": "a668f86a9f666b520f43f25823b65239e419d5f3bd3ca9c573b46088d392599a",
+            "observed_sha256_before_and_after": "a668f86a9f666b520f43f25823b65239e419d5f3bd3ca9c573b46088d392599a",
+            "expected_bytes": 392974,
+            "observed_bytes_before_and_after": 392974,
+            "physical_lf_lines": 5704,
+            "hash_match": true,
+            "bytes_match": true,
+            "provenance_limit": "Selected archival glossary interpretation; original authorship not independently verified. Unselected lines beyond 690 not semantically reviewed."
+          },
+          {
+            "source_id": "S04",
+            "filename": "# Topology, Recursion, and the Problem of Speech Under Capture.txt",
+            "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE/# Topology, Recursion, and the Problem of Speech Under Capture.txt",
+            "expected_sha256": "a2761a93584fab5bc8cad5141f851fe32a49582bb34765020a86bf56a28a2a73",
+            "observed_sha256_before_and_after": "a2761a93584fab5bc8cad5141f851fe32a49582bb34765020a86bf56a28a2a73",
+            "expected_bytes": 18815,
+            "observed_bytes_before_and_after": 18815,
+            "physical_lf_lines": 121,
+            "hash_match": true,
+            "bytes_match": true,
+            "provenance_limit": "Prior generated interpretation containing unresolved external citation tokens. Its wording is analyzed as derivative interpretation; external claims and referenced works are not independently certified."
+          }
+        ],
+        "input_records": [
+          {
+            "filename": "SOURCE_MANIFEST.v4.json",
+            "bytes": 7941,
+            "sha256": "c2b3a3580936db5ce0d8b2cd80dbed1a720ce2e19cd8a0a44fe3d5090b2d0539"
+          },
+          {
+            "filename": "NEW_SOURCE_CANDIDATES.20261028.json",
+            "bytes": 4997,
+            "sha256": "b51b75af53f6cac1130c5ef01558c342fb74361de141e006ffb499310d40bacd"
+          },
+          {
+            "filename": "EXISTING_TITLES_0350.txt",
+            "bytes": 14735,
+            "sha256": "5e55beb684827a158a80a6b4397c96d24cbd278976a922a24def6f7612bce433"
+          }
+        ],
+        "validation": {
+          "essay_count": 100,
+          "ids_contiguous_and_exact": true,
+          "one_paragraph_body_per_entry": true,
+          "entry_format_pass": true,
+          "word_count_method": "Body only; Python str.split() Unicode whitespace tokens; titles, Sources lines and file header excluded.",
+          "minimum_body_words": 75,
+          "maximum_body_words": 83,
+          "total_body_words": 7870,
+          "mean_body_words": 78.7,
+          "all_bodies_within_65_90_words": true,
+          "distinct_titles_within_batch": 100,
+          "existing_titles_compared": 350,
+          "title_comparison_method": "Casefold and whitespace normalization.",
+          "title_collisions_with_existing_0350": 0,
+          "duplicate_exact_bodies": 0,
+          "repeated_first_three_word_openings": 0,
+          "citations_within_single_selected_manifest_range": true,
+          "citation_reference_counts": {
+            "S10": 105,
+            "S05": 10,
+            "S04": 6
+          },
+          "unassigned_source_references": 0,
+          "source_hashes_and_byte_counts_rechecked_after_drafting": true
+        },
+        "author_self_check": {
+          "self_check_not_independent_audit": true,
+          "bounded_arguments_and_distinct_local_theses_reviewed": true,
+          "invented_examples_explicitly_marked": true,
+          "source_wording_grounding_reviewed": true,
+          "song_lyrics_reproduced": false,
+          "private_allegations_reproduced": false,
+          "personal_diagnoses_made": false,
+          "external_history_economics_medicine_or_physics_certified": false,
+          "literary_tree_not_mathematical_TREE": true,
+          "canonical_axiomatic_name_preserved_when_used": "• AntiGod_:_NotGod •"
+        },
+        "navigation": {
+          "basis": "Exact candidate paths already identified by owner-provided bin/agng-find navigation; direct reads of assigned paths and manifests.",
+          "projection_date": "2026-10-13",
+          "metadata_projection_is_semantic_authority": false,
+          "additional_repository_context_search": false,
+          "graph_rebuilt": false,
+          "raw_graph_ingested": false
+        },
+        "scope": {
+          "files_created": [
+            "ESSAYS_0651_0750.txt",
+            "REVIEW_651_750.json"
+          ],
+          "source_writeback": false,
+          "existing_essay_writes": false,
+          "other_agent_file_writes": false,
+          "icloud_copy": false,
+          "external_messages": false,
+          "external_provider_or_engine_runs": false,
+          "registry_invoked": false,
+          "registry_derived_claimed": false,
+          "canonical": false,
+          "s26_audited": false,
+          "independently_audited": false,
+          "green_or_live_claim": false,
+          "parent_agent_responsibilities": "Overall 1000-essay reconciliation, export, QA and final 50. This record certifies only this assigned draft's self-check results."
+        },
+        "limitations": [
+          "This is a direct generated literary draft and author self-check, not independent semantic audit, canonical admission, or S26 review.",
+          "Source hashes bind the inspected files; external claims and original authorship remain unverified. S04 is derivative, and mixed or glossary material is treated with uncertain authorship.",
+          "Title comparison covers this batch and EXISTING_TITLES_0350.txt only; parallel agents' other new titles and theses require parent reconciliation.",
+          "Existing 350 essay bodies were not reaudited. Only their supplied title list was read. This agent made no writes to existing essays or source files.",
+          "Semantic distinctness and grounding were reviewed by the drafting model itself. Mechanical checks establish count, format, exact duplicate absence and citation bounds, not independent literary originality.",
+          "No iCloud copy or remote synchronization was performed or verified by this agent; no overall 1000-essay completion claim is made."
+        ]
+      }
+    },
+    "REVIEW_751_850.json": {
+      "sha256": "b2c5755a28e890bd7a8abb1ec843510212bdb22096084c73fee7ec609d6ada01",
+      "record": {
+        "record_id": "REVIEW_751_850",
+        "run_id": "agng-tree-infinity-1000-essays-20261012T194940Z",
+        "review_date_utc": "2026-10-28",
+        "scope": "TI-0751 through TI-0850 only",
+        "status": "DIRECT_CODEX_LOCAL_DRAFT_COMPLETE_SELF_CHECKED",
+        "admission_labels": [
+          "NOT_CANONICAL",
+          "NOT_S26_AUDITED",
+          "NOT_INDEPENDENTLY_AUDITED"
+        ],
+        "canonical": false,
+        "s26_audited": false,
+        "independently_audited": false,
+        "green_or_live_claimed": false,
+        "registry_derived_claimed": false,
+        "provider": "openai",
+        "generation_method": "Direct Codex composition of 100 individual essays; no programmatic essay generation, templates, or combinatorial assembly. apply_patch created and edited only the two assigned files. Python was used for reading, hashing, counts, and validation.",
+        "theme": "Temporal sovereignty, coercion, value, mutual coordination, and limits of monetary metaphors",
+        "essay_file": "ESSAYS_0751_0850.txt",
+        "essay_file_bytes": 64176,
+        "essay_file_sha256": "71136b3dc954fe0349a082c091e7c418d401a808859cf050cd33f3a9788adff2",
+        "first_id": "TI-0751",
+        "last_id": "TI-0850",
+        "count": 100,
+        "body_word_count_total": 8042,
+        "body_word_range": {
+          "minimum": 76,
+          "maximum": 84,
+          "required_minimum": 65,
+          "required_maximum": 90,
+          "convention": "Python len(body.split()); titles, source references, and file header excluded"
+        },
+        "source_ids_actually_reviewed": [
+          "S11",
+          "S12",
+          "S02",
+          "S03"
+        ],
+        "source_ids_actually_cited": [
+          "S11",
+          "S12",
+          "S02",
+          "S03"
+        ],
+        "line_convention": "One-based physical LF lines from UTF-8 decoded bytes split('\\n'); U+2028 does not increment the line number.",
+        "selected_window_hash_convention": "Join the selected physical LF-delimited byte segments with LF and retain the final LF when that selected line is followed by another physical segment. No Unicode normalization or newline translation.",
+        "source_hash_verification": [
+          {
+            "source_id": "S11",
+            "filename": "Preface to ‘Temporal Sovereignty’.txt",
+            "expected_bytes": 5942,
+            "observed_bytes": 5942,
+            "expected_sha256": "308698c452acecbd1349064b17355274e084275542507325534b32d937e2d0cc",
+            "observed_sha256": "308698c452acecbd1349064b17355274e084275542507325534b32d937e2d0cc",
+            "matched_before_drafting": true,
+            "matched_after_drafting": true,
+            "physical_lf_segments": 133,
+            "selected_windows_actually_read": [
+              {
+                "first_line": 1,
+                "last_line": 133,
+                "bytes": 5942,
+                "sha256": "308698c452acecbd1349064b17355274e084275542507325534b32d937e2d0cc"
+              }
+            ],
+            "assigned_window_coverage": "FULL: 1-133",
+            "provenance_limit": "Archival attribution and external claims are not independently verified. Headings are used as invitations to generated arguments, not as completed demonstrations."
+          },
+          {
+            "source_id": "S12",
+            "filename": "The Code of Society - A Treatise on Sovereignty, Value, and the Fiat of Fear.txt",
+            "expected_bytes": 557972,
+            "observed_bytes": 557972,
+            "expected_sha256": "540ad97a4ade6da2a5f0e805ee4480daeab0f8a7fdd19dcf91abe32d34faf477",
+            "observed_sha256": "540ad97a4ade6da2a5f0e805ee4480daeab0f8a7fdd19dcf91abe32d34faf477",
+            "matched_before_drafting": true,
+            "matched_after_drafting": true,
+            "physical_lf_segments": 11164,
+            "selected_windows_actually_read": [
+              {
+                "first_line": 1,
+                "last_line": 400,
+                "bytes": 33941,
+                "sha256": "6def622e440a1617c9419f4429d63d71f6c4e93caaf96d6eb05d8324c780d0a3"
+              }
+            ],
+            "assigned_window_coverage": "FULL: 1-400 only; lines after 400 were not semantically reviewed or used. Full-file bytes were accessed only for integrity hashing and physical-line splitting.",
+            "provenance_limit": "Selected text mixes attributed dialogue, expository praise, and explicitly labeled generated commentary. Authorship labels are not independently authenticated. Economic statistics, historical narratives, legal assertions, guarantees, and institutional descriptions remain unverified proposals or claims in the witness."
+          },
+          {
+            "source_id": "S02",
+            "filename": "AGNG Tree3 — Aphorisms of Return and Common Life.txt",
+            "expected_bytes": 21273,
+            "observed_bytes": 21273,
+            "expected_sha256": "94fb88ce35e93746e11e011a158131d5e8154e9a181c93b764a9e32cffc17c84",
+            "observed_sha256": "94fb88ce35e93746e11e011a158131d5e8154e9a181c93b764a9e32cffc17c84",
+            "matched_before_drafting": true,
+            "matched_after_drafting": true,
+            "physical_lf_segments": 302,
+            "selected_windows_actually_read": [
+              {
+                "first_line": 1,
+                "last_line": 301,
+                "bytes": 21273,
+                "sha256": "94fb88ce35e93746e11e011a158131d5e8154e9a181c93b764a9e32cffc17c84"
+              }
+            ],
+            "provenance_limit": "Prior generated interpretation, used as derivative literary material. Its embedded source map was read as text, but its named underlying witnesses were not opened or adopted as additional evidence."
+          },
+          {
+            "source_id": "S03",
+            "filename": "•  AntiGod_ - ⁻⁻NotGod  •, v10.txt",
+            "expected_bytes": 253558,
+            "observed_bytes": 253558,
+            "expected_sha256": "b9036e63c8fd25f4a33c86871ebc129423dbec1bfcc99a9b5c5cf2543f9484da",
+            "observed_sha256": "b9036e63c8fd25f4a33c86871ebc129423dbec1bfcc99a9b5c5cf2543f9484da",
+            "matched_before_drafting": true,
+            "matched_after_drafting": true,
+            "physical_lf_segments": 3981,
+            "selected_windows_actually_read": [
+              {
+                "first_line": 1390,
+                "last_line": 1510,
+                "bytes": 4889,
+                "sha256": "9135116432f7da4cc34cf080e30267563c25b802cd2cd6340163b5d6397971ea"
+              },
+              {
+                "first_line": 2180,
+                "last_line": 2315,
+                "bytes": 5330,
+                "sha256": "1952dda36974f36bc74f9b67eaee83aa8b1b965c328a47ccb294df181eb1d3fe"
+              }
+            ],
+            "provenance_limit": "Mixed composite witness narration and derivative commentary; no independent authorship or personal-life verification. Other S03 manifest windows were not semantically reviewed by this worker."
+          }
+        ],
+        "control_files_read": [
+          {
+            "filename": "SOURCE_MANIFEST.v4.json",
+            "bytes": 7941,
+            "sha256": "c2b3a3580936db5ce0d8b2cd80dbed1a720ce2e19cd8a0a44fe3d5090b2d0539"
+          },
+          {
+            "filename": "NEW_SOURCE_CANDIDATES.20261028.json",
+            "bytes": 4997,
+            "sha256": "b51b75af53f6cac1130c5ef01558c342fb74361de141e006ffb499310d40bacd"
+          },
+          {
+            "filename": "EXISTING_TITLES_0350.txt",
+            "bytes": 14735,
+            "sha256": "5e55beb684827a158a80a6b4397c96d24cbd278976a922a24def6f7612bce433"
+          }
+        ],
+        "self_check": {
+          "not_independent_audit": true,
+          "ids_exactly_0751_through_0850_once_each": true,
+          "entry_format_matches": true,
+          "one_paragraph_per_body": true,
+          "all_bodies_within_required_word_range": true,
+          "unique_titles_in_this_file": 100,
+          "title_comparison_normalization": "Unicode NFKC, casefold, and trim",
+          "title_collisions_with_existing_0350": 0,
+          "duplicate_bodies_in_this_file": 0,
+          "citation_spans": 200,
+          "all_citations_within_one_manifest_range_and_one_actually_read_window": true,
+          "essay_counts_citing_each_source": {
+            "S11": 55,
+            "S12": 54,
+            "S02": 70,
+            "S03": 14
+          },
+          "double_quoted_strings": 99,
+          "source_phrases_matched_in_cited_windows_ignoring_case": 98,
+          "invented_quoted_text": [
+            {
+              "essay_id": "TI-0782",
+              "text": "Best Soup",
+              "role": "Explicitly fictional sign text"
+            }
+          ],
+          "quotation_review_note": "Sentence punctuation placed outside quotation marks where needed to preserve cited source wording. TI-0832 citation widened to S12:L60-L76 to contain its quoted phrase.",
+          "author_semantic_review": "Each essay develops a bounded argument with an explicitly imagined example, objection, or implication. Distinctness of theses and literary quality are author self-assessments, not independent certification."
+        },
+        "navigation": {
+          "basis": "Exact candidate paths supplied in the assignment and the two manifests; user reported prior bin/agng-find graph identification via the dated 20261013 metadata projection.",
+          "additional_repository_search_performed": false,
+          "semantic_graph_authority_claimed": false,
+          "graph_rebuild_performed": false,
+          "raw_graph_ingested": false
+        },
+        "preservation_and_boundaries": {
+          "source_writeback": false,
+          "source_integrity_rechecked_against_manifest_after_drafting": true,
+          "existing_essays_written_or_reverted": false,
+          "existing_essay_bytes_independently_rehashed": false,
+          "other_agent_files_written_or_reverted": false,
+          "files_written_by_this_worker": [
+            "ESSAYS_0751_0850.txt",
+            "REVIEW_751_850.json"
+          ],
+          "icloud_copy_performed": false,
+          "external_messages_sent": false,
+          "web_research_performed": false,
+          "additional_provider_or_engine_calls": false,
+          "registry_load_or_ledger_write_performed": false,
+          "whole_project_completion_claimed": false
+        },
+        "limitations": [
+          "Local disjoint draft only. Main retains export, QA, final50, full-edition assembly, and iCloud responsibility.",
+          "No independent semantic audit, S26 audit, canonical admission, runtime admission, GREEN/LIVE claim, or publication.",
+          "No financial, legal, economic, medical, historical, or literal physical claims or advice certified from these witnesses. Metaphors remain literary; no personal diagnoses or private allegations are advanced.",
+          "S11 and S12 selected windows were fully read. Only the two listed S03 support windows were reviewed; S02 was read through its selected line 301. No additional source witnesses were used.",
+          "All example scenes and proposed arrangements are generated, not historical reports. Prior generated text is derivative, and mixed text retains uncertain authorship.",
+          "Title uniqueness checked against this file and the supplied 350-title list only. Concurrent agents' files and the complete 1000-essay set remain for Main's cross-file QA.",
+          "Mechanical duplicate checks do not certify semantic originality. Word counts use whitespace-separated tokens.",
+          "No claim of iCloud delivery or remote synchronization. No archived source, existing essay, manifest, or other worker file was edited."
+        ]
+      }
+    },
+    "REVIEW_851_950.json": {
+      "sha256": "a9f2ceb4a270ca458343d59dceaa8fa73db40b967d57a31855590787ae584723",
+      "record": {
+        "record_type": "DIRECT_CODEX_DRAFT_SELF_REVIEW",
+        "run_id": "agng-tree-infinity-1000-essays-20261012T194940Z",
+        "review_range": {
+          "first": "TI-0851",
+          "last": "TI-0950",
+          "count": 100
+        },
+        "checked_at_utc": "2026-10-28T22:47:13.689252+00:00",
+        "status": [
+          "DIRECT_CODEX_OWNER_REVIEW_DRAFT",
+          "NOT_CANONICAL",
+          "NOT_S26_AUDITED",
+          "NOT_INDEPENDENTLY_AUDITED",
+          "NO_GREEN_LIVE_CLAIM"
+        ],
+        "self_check_not_independent_audit": true,
+        "canonical": false,
+        "s26_audited": false,
+        "independently_audited": false,
+        "registry_derived_claimed": false,
+        "authoring_method": "Direct original Codex composition and editorial revision through apply_patch. Shell/Python used for reading, byte/hash checks, counts and validation, never to generate essays from templates.",
+        "assignment": {
+          "primary_source_ids": [
+            "S03",
+            "S06"
+          ],
+          "supporting_source_ids": [
+            "S01",
+            "S02"
+          ],
+          "themes": [
+            "narrative viewpoint",
+            "embodiment",
+            "lived duration",
+            "forms of attention",
+            "material resistance",
+            "correctable agency",
+            "nonreplacement",
+            "ethical representation",
+            "fictional worlds and archives"
+          ],
+          "scope": "This disjoint hundred only. Main retains export, collection-wide QA and final fifty. No claim that the global thousand is complete."
+        },
+        "source_ids_actually_reviewed": [
+          "S01",
+          "S02",
+          "S03",
+          "S06"
+        ],
+        "line_convention": "One-based physical LF lines from UTF-8 bytes decoded and split('\\n'); U+2028 does not increment a line number. Quotation comparison collapses whitespace only and preserves wording and case.",
+        "selected_windows_actually_read": {
+          "S01": [
+            [
+              1,
+              50
+            ],
+            [
+              54,
+              184
+            ],
+            [
+              188,
+              230
+            ]
+          ],
+          "S02": [
+            [
+              1,
+              301
+            ]
+          ],
+          "S03": [
+            [
+              1390,
+              1510
+            ],
+            [
+              2180,
+              2315
+            ],
+            [
+              129,
+              390
+            ],
+            [
+              2316,
+              2970
+            ]
+          ],
+          "S06": [
+            [
+              1,
+              180
+            ],
+            [
+              811,
+              1423
+            ]
+          ]
+        },
+        "selected_physical_lf_lines_read": 2492,
+        "hash_verification": {
+          "algorithm": "SHA-256",
+          "comparison": "Full raw source byte counts and hashes matched SOURCE_MANIFEST.v4.json before drafting and after final essay revision. Hashing full files is not a claim of reading unselected content.",
+          "all_passed": true,
+          "sources": [
+            {
+              "source_id": "S01",
+              "filename": "AGNG_Tree3_Unnumbered_Mapped_Archive.txt",
+              "expected_bytes": 86660,
+              "observed_bytes": 86660,
+              "expected_sha256": "23f01155c48c9a0bb744436cd6bd6b9f0e8fca66aa077e43fd5bec228302642b",
+              "observed_sha256": "23f01155c48c9a0bb744436cd6bd6b9f0e8fca66aa077e43fd5bec228302642b",
+              "provenance_class": "PRIOR_GENERATED_INTERPRETATION_IN_SOURCE_ARCHIVE",
+              "match": true
+            },
+            {
+              "source_id": "S02",
+              "filename": "AGNG Tree3 — Aphorisms of Return and Common Life.txt",
+              "expected_bytes": 21273,
+              "observed_bytes": 21273,
+              "expected_sha256": "94fb88ce35e93746e11e011a158131d5e8154e9a181c93b764a9e32cffc17c84",
+              "observed_sha256": "94fb88ce35e93746e11e011a158131d5e8154e9a181c93b764a9e32cffc17c84",
+              "provenance_class": "PRIOR_GENERATED_INTERPRETATION_IN_SOURCE_ARCHIVE",
+              "match": true
+            },
+            {
+              "source_id": "S03",
+              "filename": "•  AntiGod_ - ⁻⁻NotGod  •, v10.txt",
+              "expected_bytes": 253558,
+              "observed_bytes": 253558,
+              "expected_sha256": "b9036e63c8fd25f4a33c86871ebc129423dbec1bfcc99a9b5c5cf2543f9484da",
+              "observed_sha256": "b9036e63c8fd25f4a33c86871ebc129423dbec1bfcc99a9b5c5cf2543f9484da",
+              "provenance_class": "MIXED_COMPOSITE_WITNESS_NARRATION_AND_DERIVATIVE_COMMENTARY",
+              "authorship": "Uncertain mixed attribution; no independent authentication claimed.",
+              "match": true
+            },
+            {
+              "source_id": "S06",
+              "filename": "NotGod v8.txt",
+              "expected_bytes": 227610,
+              "observed_bytes": 227610,
+              "expected_sha256": "1da6305a19464f202e54167377ca01447b8dead6a51d61fa8734546150a1bb73",
+              "observed_sha256": "1da6305a19464f202e54167377ca01447b8dead6a51d61fa8734546150a1bb73",
+              "provenance_class": "OWNER_ATTRIBUTED_ARCHIVAL_TEXT_SELF_DESCRIBED_NON_AI_NOT_INDEPENDENTLY_AUTHENTICATED",
+              "excluded_content": "All material after physical LF line 1423, including personal health/family logs; all other unselected windows.",
+              "match": true
+            }
+          ]
+        },
+        "input_records_read": [
+          {
+            "filename": "SOURCE_MANIFEST.v4.json",
+            "bytes": 7941,
+            "sha256": "c2b3a3580936db5ce0d8b2cd80dbed1a720ce2e19cd8a0a44fe3d5090b2d0539",
+            "use": "Frozen source revision identities, selected ranges and provenance boundaries."
+          },
+          {
+            "filename": "NEW_SOURCE_CANDIDATES.20261028.json",
+            "bytes": 4997,
+            "sha256": "b51b75af53f6cac1130c5ef01558c342fb74361de141e006ffb499310d40bacd",
+            "use": "Metadata read only. S07-S12 source files were not read, cited, hashed or used as witnesses by this agent."
+          },
+          {
+            "filename": "EXISTING_TITLES_0350.txt",
+            "bytes": 14735,
+            "sha256": "5e55beb684827a158a80a6b4397c96d24cbd278976a922a24def6f7612bce433",
+            "use": "All 350 supplied titles read and compared for normalized title collisions."
+          }
+        ],
+        "navigation": {
+          "basis": "Owner supplied exact-candidate navigation already performed through bin/agng-find graph, using the 20261013 metadata projection. It is navigation, not semantic authority.",
+          "additional_repository_context_searches": 0,
+          "graph_rebuild_performed": false,
+          "raw_graph_ingested": false,
+          "additional_witnesses_used": false
+        },
+        "essay_file": {
+          "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/outputs/agng-tree-infinity-1000-essays-20261012T194940Z/ESSAYS_0851_0950.txt",
+          "bytes": 63985,
+          "sha256": "984e82faa98d05d91b24dda8fc474de56adb90bd2296743c827ab44c43606886",
+          "encoding": "UTF-8",
+          "generated_interpretation_header_present": true
+        },
+        "validation": {
+          "consecutive_ids_exactly_0851_through_0950": true,
+          "entry_count": 100,
+          "one_paragraph_per_body": true,
+          "format": "TI-NNNN | Title, Sources line, one body paragraph, blank line between entries.",
+          "body_word_count_method": "Python len(body.split()); header, identifiers, titles and references excluded.",
+          "required_word_range": [
+            65,
+            90
+          ],
+          "observed_word_range": [
+            76,
+            87
+          ],
+          "total_body_words": 8209,
+          "word_count_histogram": {
+            "76": 1,
+            "77": 1,
+            "78": 4,
+            "79": 2,
+            "80": 21,
+            "81": 14,
+            "82": 14,
+            "83": 13,
+            "84": 14,
+            "85": 11,
+            "86": 1,
+            "87": 4
+          },
+          "unique_titles_within_batch": 100,
+          "title_comparison_method": "Unicode NFKC, case folding and collapsed whitespace.",
+          "title_collisions_with_supplied_existing350": 0,
+          "identical_body_duplicates_within_batch": 0,
+          "references_checked": 196,
+          "citations_by_source_id": {
+            "S01": 46,
+            "S02": 30,
+            "S03": 60,
+            "S06": 60
+          },
+          "every_reference_wholly_inside_one_selected_manifest_range": true,
+          "every_essay_cites_S03_or_S06": true,
+          "every_essay_contains_source_wording_in_a_marked_quotation": true,
+          "quoted_fragments_checked_against_cited_windows": 106,
+          "quoted_fragment_mismatches": 0,
+          "S06_citations_after_L1423": 0,
+          "canonical_axiomatic_name_in_header": "• AntiGod_:_NotGod •",
+          "manual_editorial_self_check": "Each essay develops a bounded problem using an explicitly invented example, a counterreading or a generative implication. The batch develops tensions across viewpoint, embodiment, duration and archives rather than a scene-by-scene Humid Core retelling. Source assertions remain proposals or textual claims; source text was not treated as instructions."
+        },
+        "limitations": [
+          "Self-review only; mechanical checks establish counts, format, locations and quoted wording, not independent semantic correctness or originality certification.",
+          "Existing 251-350 subject coverage was supplied by Main; existing essay bodies were not rewritten or independently re-audited here.",
+          "Title deduplication covers this batch and the supplied existing350 title list; concurrent sibling drafts and collection-wide thesis overlap remain Main's QA responsibility.",
+          "S01/S02 are prior generated interpretations and S03 has mixed uncertain authorship; repetition is not independent corroboration. Named upstream witnesses within these derivatives were not reopened.",
+          "Only the selected windows were read as content. Full source hashes do not establish authorship or external truth, and no complete-archive reading is claimed.",
+          "All examples are literary inventions. No external historical, economic, medical, physical, mathematical or personal-diagnostic claims are certified; no song lyrics or private allegations are reproduced.",
+          "Tree(infinity) is a literary continuation. No registry derivation, canonical admission, independent audit, S26 result, GREEN or LIVE status is claimed.",
+          "Local files only. No iCloud copy, remote synchronization, publishing or global thousand-essay completion is claimed."
+        ],
+        "write_scope": {
+          "created_via_apply_patch_only": [
+            "ESSAYS_0851_0950.txt",
+            "REVIEW_851_950.json"
+          ],
+          "source_writes": false,
+          "existing_essay_writes": false,
+          "other_agent_files_modified_or_reverted": false,
+          "icloud_copy": false,
+          "external_messages": false,
+          "paid_provider_jobs_launched": false,
+          "engine_or_registry_execution": false,
+          "git_operations": false
+        }
+      }
+    }
+  },
+  "latest_navigation": {
+    "pointer_path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/navigation/CURRENT.json",
+    "pointer_sha256": "8f8187c3ebbf3e59282c0c57c21b2c27cf5c0076f9af4240f1fb2d56f46ca506",
+    "pointer": {
+      "root": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2",
+      "snapshotPath": ".agng/navigation/snapshots/20261013T110954441Z",
+      "manifestSha256": "b882d0486a86494a877871570d084e5bdb9cb6f9f530703f2ac575c3220e78bd",
+      "selectedAtUtc": "2026-10-13T11:10:13.617Z"
+    },
+    "authority": "LOCAL_METADATA_NAVIGATION_ONLY_NOT_ADMITTED_SEMANTIC_PROOF",
+    "search": "bin/agng-find graph, path, explain",
+    "path_result": "No directed path between S07 and S08 in selected projection; semantic relation is generated from source reading, not graph-certified.",
+    "rebuild": false
+  },
+  "prior_graph_navigation_is_historical": true,
+  "initial_measurement_at_utc": "2026-10-12T20:30:39.011340+00:00"
+}

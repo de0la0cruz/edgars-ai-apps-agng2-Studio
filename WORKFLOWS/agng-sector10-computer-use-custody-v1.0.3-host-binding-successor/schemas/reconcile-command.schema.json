@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/reconcile-command.v1.json",
+  "title": "Executable Sector 10 RECONCILE payload",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["leaseId", "outcome", "readbackId", "readbackReceiptSha256", "recoveryIssuerSha256", "recoveryRootId", "recoveryEndpointId", "aenRecoveryBindingSha256"],
+  "properties": {
+    "leaseId": {"type": "string", "pattern": "^lease_[0-9a-f]{32}$"},
+    "outcome": {"enum": ["KNOWN_NONCOMMIT", "COMMITTED"]},
+    "readbackId": {"type": "string", "pattern": "^readback_[0-9a-f]{32}$"},
+    "readbackReceiptSha256": {"$ref": "#/$defs/sha256"},
+    "recoveryIssuerSha256": {"$ref": "#/$defs/sha256"},
+    "recoveryRootId": {"enum": ["A0", "C0", "G0"]},
+    "recoveryEndpointId": {"type": "string", "pattern": "^[A-Za-z][A-Za-z0-9:/.?&=_+-]{1,1023}$"},
+    "aenRecoveryBindingSha256": {"$ref": "#/$defs/sha256"}
+  },
+  "$defs": {"sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

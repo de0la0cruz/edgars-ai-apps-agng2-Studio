@@ -1,0 +1,53 @@
+{
+  "activation_state": "SECTOR14_SHADOW_BOUND",
+  "node_runtime_executable_path": "/ABSOLUTE/PATH/TO/PINNED/NODE",
+  "node_runtime_executable_sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+  "node_runtime_code_requirement_sha256": "3333333333333333333333333333333333333333333333333333333333333333",
+  "coordinator_adapter_module_path": "/ABSOLUTE/PATH/TO/sector14-coordinator-adapter.mjs",
+  "coordinator_adapter_module_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "watchdog_adapter_module_path": "/ABSOLUTE/PATH/TO/sector14-watchdog-adapter.mjs",
+  "watchdog_adapter_module_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+  "binding": {
+    "activated": true,
+    "adopted_aen_epoch_id": "REPLACE_ADOPTED_AEN_EPOCH_ID",
+    "chain_id": "REPLACE_CHAIN_ID",
+    "g0_writer_binding_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+    "host_binding_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+    "initial_aen_event_head_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+    "initial_aen_event_head_sequence": "0",
+    "initial_cadence_anchor_monotonic_ns": "0",
+    "initial_cadence_boot_session_id": "REPLACE_INITIAL_BOOT_SESSION_ID",
+    "minimum_aen_fence_anchor": "0",
+    "mode": "SECTOR14_SHADOW_BOUND",
+    "policy_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+    "signer_key_fingerprint": "0000000000000000000000000000000000000000000000000000000000000000",
+    "trusted_minimum_block_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "trusted_minimum_height": "0"
+  },
+  "capabilities": {
+    "live_aen_append": false,
+    "public_chain_broadcast": false,
+    "public_chain_publish": false,
+    "public_chain_sign": false,
+    "source_mutation": false
+  },
+  "effect_mode": "STAGING_ONLY",
+  "host_binding_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+  "host_binding_path": "/ABSOLUTE/PATH/TO/host-binding.json",
+  "loop_mode": "DAEMON",
+  "policy_candidate_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+  "policy_candidate_path": "/ABSOLUTE/PATH/TO/package-policy-candidate.v1.json",
+  "policy_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+  "policy_path": "/ABSOLUTE/PATH/TO/policy.v1.json",
+  "runtime_binding_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+  "schema": "agng.sector14.runtime-config.v1",
+  "staging_root": "/ABSOLUTE/PATH/TO/sector14-staging",
+  "state_root": "/ABSOLUTE/PATH/TO/sector14-state",
+  "writer_binding": {
+    "atomic_slot_commit": true,
+    "authority": "MINI/G0",
+    "store_scope": "SHADOW_STAGING",
+    "writer_binding_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+    "writer_identity_digest": "0000000000000000000000000000000000000000000000000000000000000000"
+  }
+}

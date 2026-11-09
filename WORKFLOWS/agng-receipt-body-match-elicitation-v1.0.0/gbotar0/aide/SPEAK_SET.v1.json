@@ -1,0 +1,20 @@
+{
+  "schema": "AGNG_GBOTAR0_AIDE_SPEAK_SET_V1",
+  "green": false,
+  "audience": ["Relay", "REGEX", "L1"],
+  "speak": ["stall", "gate", "join", "green-claim-STOP"],
+  "else": "SILENCE",
+  "routines": {
+    "morning": "STOP-classes-only",
+    "steer": "stall|gate|join-only",
+    "decide": "FIRE-none-until-Owner-yes",
+    "wave": "no-lane_wave-from-check",
+    "pulse": "stall-only",
+    "join": "ExecutionReceipt-required",
+    "attest": "skip-current-roots; Mini-GREEN-neq-product-GREEN",
+    "close": "Owner-close-day-only"
+  },
+  "greenClaim": "speak-and-STOP",
+  "productGreen": false,
+  "miniGreenIsNotProductGreen": true
+}

@@ -1,0 +1,126 @@
+{
+  "schemaVersion": "agng-aen-manifest-set-v0",
+  "inventoryExcludesSelf": true,
+  "entries": [
+    {
+      "path": "aen/manifests/a0-checkpoint.v0.json",
+      "kind": "MANIFEST",
+      "schemaVersion": "agng-aen-a0-checkpoint-v0",
+      "semanticId": "AEN_A0_CHECKPOINT_V0",
+      "bytes": 7162,
+      "sha256": "2de8cedbe0ad354306efe193ffbc2a05581f23be2b8391f4719db0f06027f60b"
+    },
+    {
+      "path": "aen/manifests/stack.v0.json",
+      "kind": "MANIFEST",
+      "schemaVersion": "agng-aen-stack-v0",
+      "semanticId": "AEN_STACK_V0",
+      "bytes": 4483,
+      "sha256": "6cdf822199416fb28c3dcb3948d3401c1ccd6677397aa8ad4a9af65e3fadffe5"
+    },
+    {
+      "path": "aen/manifests/deployment-ratchet.v1.json",
+      "kind": "MANIFEST",
+      "schemaVersion": "agng-aen-deployment-ratchet-v1",
+      "semanticId": "AEN_DEPLOYMENT_RATCHET_V1",
+      "bytes": 1941,
+      "sha256": "9e61c9bb23111124ff8e5b2466596a858eec2093d932f9a7949d17f7d7140b07"
+    },
+    {
+      "path": "aen/manifests/build-toolchain.v1.json",
+      "kind": "MANIFEST",
+      "schemaVersion": "agng-aen-build-toolchain-v1",
+      "semanticId": "AEN_BUILD_TOOLCHAIN_V1",
+      "bytes": 5680,
+      "sha256": "b038498083dec74276a78f66293dfed14fb6dbb1e75f660c593e5866bb2e5654"
+    },
+    {
+      "path": "aen/manifests/a1-evidence.v1.json",
+      "kind": "MANIFEST",
+      "schemaVersion": "agng-aen-a1-evidence-v1",
+      "semanticId": "AEN_A1_EVIDENCE_V1",
+      "bytes": 5260,
+      "sha256": "a50268ea1b1df9e78e3edd04d2855b226d2853d7e5ab34a8bbbdca055cd31475"
+    },
+    {
+      "path": "aen/manifests/runtime-profile.v0.json",
+      "kind": "MANIFEST",
+      "schemaVersion": "agng-aen-runtime-profile-v0",
+      "semanticId": "AEN_RUNTIME_PROFILE_V0",
+      "bytes": 1404,
+      "sha256": "51a5019159cb8d3658291bf949ddabfa6bee94fa2dbbdeb0ec689dba5d8c2bd1"
+    },
+    {
+      "path": "aen/manifests/network.v0.json",
+      "kind": "MANIFEST",
+      "schemaVersion": "agng-aen-network-v0",
+      "semanticId": "AEN_NETWORK_V0",
+      "bytes": 2350,
+      "sha256": "77d4ba35bba6541073098bb42d8667fb86bceb6f24e6f4c89ca93d18cce3c6c4"
+    },
+    {
+      "path": "aen/manifests/native-asset.v0.json",
+      "kind": "MANIFEST",
+      "schemaVersion": "agng-aen-native-asset-v0",
+      "semanticId": "AEN_NATIVE_ASSET_V0",
+      "bytes": 1267,
+      "sha256": "8f2ffdc5f9bc322799d8f45b95d1201553d9eec35fda84916774f02cdff46e41"
+    },
+    {
+      "path": "aen/manifests/execution-allowlist.v0.json",
+      "kind": "MANIFEST",
+      "schemaVersion": "agng-aen-execution-allowlist-v0",
+      "semanticId": "AEN_EXECUTION_ALLOWLIST_V0",
+      "bytes": 3072,
+      "sha256": "7d4f17a89c620a8e0824df4fceeaa18c5d7ef082a509473b753f6c5107009e65"
+    },
+    {
+      "path": "aen/manifests/economic-parameters.v0.json",
+      "kind": "MANIFEST",
+      "schemaVersion": "agng-aen-economic-parameters-v0",
+      "semanticId": "AEN_ECONOMIC_PARAMETERS_V0",
+      "bytes": 929,
+      "sha256": "2f7705dabcba76c0e5310aad6fbf9aad9248c7f6a5d0916614dcde39d7220814"
+    },
+    {
+      "path": "aen/manifests/genesis/GENESIS_ALLOCATION.json",
+      "kind": "MANIFEST",
+      "schemaVersion": "agng-aen-genesis-allocation-v0",
+      "semanticId": "AEN_GENESIS_ALLOCATION_V0",
+      "bytes": 6146,
+      "sha256": "645e3e13e9eadadadb0b40bb6dc4930f180b18857bdb8faf46eace2d246845ee"
+    },
+    {
+      "path": "aen/manifests/genesis/GENESIS_ALLOCATION.schema.json",
+      "kind": "JSON_SCHEMA",
+      "schemaVersion": null,
+      "semanticId": "AEN_GENESIS_ALLOCATION_JSON_SCHEMA_V0",
+      "bytes": 3971,
+      "sha256": "811757d04c50b7919cb6c6dc061ff41fd51d7ad9a6958d437a06fdda53f46a87"
+    },
+    {
+      "path": "aen/manifests/genesis/GENESIS_ALLOCATION.md",
+      "kind": "HUMAN_DOCUMENT",
+      "schemaVersion": null,
+      "semanticId": "AEN_GENESIS_ALLOCATION_HUMAN_V0",
+      "bytes": 2141,
+      "sha256": "70c211c0f78edae79b916aadc22d08254061cf64c2ad96f264261b9332cbfdf6"
+    },
+    {
+      "path": "aen/manifests/stark-reservation.v0.json",
+      "kind": "MANIFEST",
+      "schemaVersion": "agng-aen-stark-reservation-v0",
+      "semanticId": "AEN_STARK_RESERVATION_V0",
+      "bytes": 1997,
+      "sha256": "cdfcee362aa337a7372f48d018294bf62db17f857c7e974d65300ebcdf799213"
+    },
+    {
+      "path": "aen/manifests/value-profile.v1.json",
+      "kind": "MANIFEST",
+      "schemaVersion": "agng-aen-value-profile-v1",
+      "semanticId": "AEN_VALUE_PROFILE_V1",
+      "bytes": 1747,
+      "sha256": "cd46116917788c807848f1da914b356d2ce981c26bff5b97c4b014d425c5d0e3"
+    }
+  ]
+}

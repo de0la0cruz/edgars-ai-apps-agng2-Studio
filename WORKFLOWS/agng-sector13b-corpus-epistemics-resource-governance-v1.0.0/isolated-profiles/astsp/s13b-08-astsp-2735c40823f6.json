@@ -1,0 +1,13 @@
+{
+  "schema": "agng.sector13b.isolated-profile.v1",
+  "documentClass": "S13B_08_ISOLATED_PROFILE",
+  "lens": "astsp",
+  "profile_id": "s13b-08-astsp-2735c40823f6",
+  "isolatedReceipt": "2735c40823f627061494cd5bc3776269d26a8d4a16aa24e79ab04996eb53b210",
+  "contribution": 19,
+  "source_kind": "S13B_ISOLATED_MEASUREMENT",
+  "legacy_s12a_promoted": false,
+  "evidence_path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/GENERATIONS/RLDLOMLAN/s13rase-e848f0b228250754/20260910T161956Z-owner/01-rase-export/sector-13b-witness/s13-rase-seated-canary.json",
+  "note": "Producer measured 19 ASTSP_STRUCTURAL node(s). Not a format-change of 001233Z.",
+  "record_digest": "7074a241d9c1adb238284c7f43e7e8ae089dce60ce593637466cb65bf29c2b1d"
+}

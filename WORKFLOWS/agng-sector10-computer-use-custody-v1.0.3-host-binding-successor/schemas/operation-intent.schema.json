@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/operation-intent.v1.json",
+  "title": "Sector 10 operation intent",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "protocol", "operationId", "worktreeAbsPath", "effectClass", "primitive", "summary", "preconditions", "expectedPoststate", "readback", "recovery", "secretBearing", "externalEffectsAuthorizedBySector10"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR10_OPERATION_INTENT"},
+    "protocol": {"const": "AGNG-SECTOR10-COMPUTER-USE-CUSTODY/1.0.0"},
+    "operationId": {"type": "string", "pattern": "^op_[0-9a-f]{32}$"},
+    "worktreeAbsPath": {"type": "string", "pattern": "^/", "maxLength": 4096},
+    "effectClass": {"enum": ["READ_ONLY", "LOCAL_LOW", "LOCAL_HIGH", "EXTERNAL"]},
+    "primitive": {"enum": ["SNAPSHOT", "FILESET_MUTATION", "TERMINAL_SEND", "PROCESS_CONTROL", "GUI_TYPED_ACTION", "PASTEBOARD_FUTURE_ONLY", "EXTERNAL_EFFECT_EXECUTION", "READBACK_ONLY", "RECOVERY_ONLY"]},
+    "summary": {"type": "string", "minLength": 1, "maxLength": 240},
+    "subjectSha256": {"$ref": "#/$defs/sha256"},
+    "aenExternalRequestId": {"type": "string", "pattern": "^req_[0-9a-f]{32}$"},
+    "preconditions": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/predicate"}},
+    "expectedPoststate": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/predicate"}},
+    "readback": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["observerRootId", "method", "freshnessMs", "independentFromEffectPath"],
+      "properties": {
+        "observerRootId": {"enum": ["A0", "C0", "G0"]},
+        "method": {"enum": ["FILE_DIGEST", "PROCESS_STATE", "AGENTASTIC_STATUS", "ACCESSIBILITY_STATE", "SCREEN_CAPTURE_SCOPED", "DATABASE_HEAD", "PROVIDER_READBACK", "CHAIN_READBACK", "FIXTURE_ASSERTION"]},
+        "freshnessMs": {"type": "integer", "minimum": 1, "maximum": 3600000},
+        "independentFromEffectPath": {"type": "boolean"}
+      }
+    },
+    "recovery": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["lastSafePoint", "firstEffectPoint", "unknownTerminal", "retryAllowedWhenUnknown"],
+      "properties": {
+        "lastSafePoint": {"type": "string", "minLength": 1, "maxLength": 240},
+        "firstEffectPoint": {"type": "string", "minLength": 1, "maxLength": 240},
+        "unknownTerminal": {"const": "UNKNOWN_QUARANTINED"},
+        "retryAllowedWhenUnknown": {"const": false}
+      }
+    },
+    "secretBearing": {"const": false},
+    "externalEffectsAuthorizedBySector10": {"const": false}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "predicate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["predicateId", "statement", "evidenceSha256"],
+      "properties": {
+        "predicateId": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]{1,95}$"},
+        "statement": {"type": "string", "minLength": 1, "maxLength": 500},
+        "evidenceSha256": {"$ref": "#/$defs/sha256"}
+      }
+    }
+  }
+}

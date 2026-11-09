@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:aen:schema:root-calibration-result:1.0.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "protocol",
+    "package_status",
+    "primary_objective",
+    "root_id",
+    "endpoint_subject",
+    "bridge_state",
+    "canonical_database_path_digest",
+    "protocol_epoch_id",
+    "protocol_epoch_fence",
+    "ledger_head",
+    "ledger_valid",
+    "triad_state",
+    "local_triad_readback",
+    "pair_states",
+    "triad_readiness",
+    "path1_chain_state",
+    "host_pointer_state",
+    "c0_peach_path_state",
+    "surface_gate_bundles",
+    "release_contract_digest",
+    "joined_product_state",
+    "next_admissible_edges",
+    "blocked_edges",
+    "unknown_effects",
+    "external_effects_authorized",
+    "canonical_changes_authorized",
+    "semantic_outcome_established",
+    "custody_transferred",
+    "result_terminal"
+  ],
+  "properties": {
+    "protocol": { "const": "AEN-CRITICAL-MAP/1.0.0" },
+    "package_status": { "const": "CALIBRATION_CANDIDATE_NOT_ACTIVE" },
+    "primary_objective": { "const": "JOINED_PRODUCT_GREEN" },
+    "root_id": { "enum": ["C0", "A0", "G0"] },
+    "endpoint_subject": { "type": "string", "minLength": 1 },
+    "bridge_state": { "enum": ["AVAILABLE", "BRIDGE_UNAVAILABLE"] },
+    "canonical_database_path_digest": { "type": ["string", "null"], "pattern": "^[0-9a-f]{64}$" },
+    "protocol_epoch_id": { "type": ["string", "null"] },
+    "protocol_epoch_fence": { "type": ["integer", "null"], "minimum": 1 },
+    "ledger_head": {
+      "type": ["object", "null"],
+      "properties": {
+        "seq": { "type": "integer", "minimum": 0 },
+        "hash": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+      },
+      "required": ["seq", "hash"]
+    },
+    "ledger_valid": { "type": ["boolean", "null"] },
+    "triad_state": { "enum": ["GREEN", "NOT_GREEN", "UNAVAILABLE"] },
+    "local_triad_readback": {
+      "type": "object",
+      "required": ["owner_report_consumed", "ceremonies_replayed", "canonical_snapshot_digest"]
+    },
+    "pair_states": { "type": "array", "items": { "type": "object" } },
+    "triad_readiness": { "type": "array", "items": { "type": "object" } },
+    "path1_chain_state": { "type": "object" },
+    "host_pointer_state": { "type": "object" },
+    "c0_peach_path_state": { "type": "object" },
+    "surface_gate_bundles": {
+      "type": "object",
+      "required": ["AEN_COSMOS", "SUPABASE", "NETLIFY", "OTHER_MODEL_PROVIDER"]
+    },
+    "release_contract_digest": { "type": ["string", "null"], "pattern": "^[0-9a-f]{64}$" },
+    "joined_product_state": { "enum": ["PARKED", "PREFLIGHTING", "ADMISSION_READY", "EFFECTS_IN_PROGRESS", "GREEN", "BLOCKED", "QUARANTINED"] },
+    "next_admissible_edges": { "type": "array", "uniqueItems": true, "items": { "type": "string" } },
+    "blocked_edges": { "type": "array", "items": { "type": "object" } },
+    "unknown_effects": { "type": "array", "items": { "type": "object" } },
+    "external_effects_authorized": { "const": false },
+    "canonical_changes_authorized": { "const": false },
+    "semantic_outcome_established": { "const": false },
+    "custody_transferred": { "const": false },
+    "result_terminal": {
+      "enum": [
+        "CRITICAL_MAP_CALIBRATED",
+        "BRIDGE_UNAVAILABLE",
+        "PACKAGE_DIGEST_MISMATCH",
+        "ROOT_IDENTITY_UNRESOLVED",
+        "LEDGER_INVALID",
+        "FACTUAL_PREREQUISITE_UNAVAILABLE",
+        "UNKNOWN_EFFECT_QUARANTINED"
+      ]
+    }
+  }
+}

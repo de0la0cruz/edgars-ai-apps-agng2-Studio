@@ -1,0 +1,235 @@
+{
+  "allowed_span_ids": [
+    "Sd7cd16750276c4f9ffcfece4",
+    "Sbb1417fff76d3bb67c3548d4",
+    "Sd051bfa9eb8d86808ef0936c",
+    "Sc31ac397500ff18f34f12d4d",
+    "S72cb5a94ff8ab3d192155c2d",
+    "S11274267f9762b24ebb53901",
+    "S433e6b2f1937d8db7f9f2b81",
+    "Scc3168b90dd5279f3701ffcf",
+    "Sce7c1a95dd382ba5229ae711",
+    "Seb27480ec6c920e3d2aae89e",
+    "S81cc9b650107f2df4fd9a813",
+    "S84297f5f12a3f76f17733b67",
+    "S27ca2b9d51f7fb7c0c3b315a",
+    "S14c9b99e96a2c45ef0cd81d5",
+    "Sf535970d59b3960a6f541e5c",
+    "See1be83fd73bbcba01dd1a26",
+    "Sc550aca5c68f029c69cd1fd9",
+    "Sae4d4d0dcd132d5d823bd988",
+    "S71e5a42e9e058d54111c3c73",
+    "Sa97e2646b27041ad91fc9ebe",
+    "S1d5ba51a23d9812b5e6726a5",
+    "S5185daf23a31065b2cb42fa5",
+    "Scd68a9661377895636b29b25",
+    "S8502675a839f707c31e48895",
+    "Se24983f73f9ada0bc8590f5c",
+    "S336a9749547092f3d4e2092e",
+    "S9e2c3982541642978dd82650",
+    "Se626949c89b32564a64d39fb",
+    "Sf66d853c6a4e7e580009696f",
+    "S23b6e6a59420b64f2c76a055",
+    "S3199f14ca5095df941eb5a8e",
+    "S2c0e07ed5bad95fce01c0dc9",
+    "S81f16b813ce0d3330bf4229b",
+    "S7fdd6c02f60b24e1e1e63726",
+    "S6968e4dd9c6ece2821056131",
+    "S87c37687e26859bd49dd468a",
+    "S1d0aef1fd5807656c7b88565",
+    "S53bfa2d550f3d7c74f4d6d9e",
+    "S391c25d8415f11581e46345c"
+  ],
+  "candidate": {
+    "alternative": {
+      "evidence": [
+        {
+          "quote": "The survey distinguishes a broad sense covering bad states and wrongdoing from a narrower sense reserved for especially grave moral wrongdoing. It separates natural from moral evil in the broad sense.",
+          "quote_id": "D3Q009",
+          "span_id": "S9e2c3982541642978dd82650"
+        },
+        {
+          "quote": "The passage names Cyrus, asserts the LORD’s uniqueness, and places light/darkness and prosperity/calamity under divine agency. The NAB rendering uses weal/woe; the note reads the verse as God’s control of creation.",
+          "quote_id": "D2Q017",
+          "span_id": "Sae4d4d0dcd132d5d823bd988"
+        },
+        {
+          "quote": "Two kinds of Strife are distinguished: destructive conflict and rivalry that stimulates work. The Pandora narrative explains human troubles through a divine-human story; the receptacle is a jar.",
+          "quote_id": "D1Q007",
+          "span_id": "S72cb5a94ff8ab3d192155c2d"
+        }
+      ],
+      "kind": "INFERENCE",
+      "span_ids": [
+        "S9e2c3982541642978dd82650",
+        "Sae4d4d0dcd132d5d823bd988",
+        "S72cb5a94ff8ab3d192155c2d"
+      ],
+      "text": "A different reading is possible. Calder's survey (R06) describes a broad sense of evil that covers bad states as well as wrongdoing, and it separates natural evil from moral evil. On that basis, the calamity in Isaiah 45 (H08) and the human troubles in Hesiod's Pandora story (H02) could count as evil in the broad, natural sense. This would group them with suffering rather than with especially grave moral wrongdoing, without turning either into moral wickedness."
+    },
+    "claims": [
+      {
+        "evidence": [
+          {
+            "quote": "AHD analyzes god through Germanic *gudam and a reconstructed invocation family, gheu(ə)-. It analyzes evil through Germanic *ubilaz, a suffixed zero-grade reconstruction and wap-. These are separate reconstructed lexical families.",
+            "quote_id": "D4Q003",
+            "span_id": "S81f16b813ce0d3330bf4229b"
+          },
+          {
+            "quote": "Asterisks denote reconstructions; the appendix is not a surviving PIE text. No common ancestry between God and evil follows from these entries. The invocation entry is separate from the similarly spelled pouring entry.",
+            "quote_id": "D4Q004",
+            "span_id": "S81f16b813ce0d3330bf4229b"
+          },
+          {
+            "quote": "Word-family reconstruction is not divine genealogy.",
+            "quote_id": "D4Q005",
+            "span_id": "S81f16b813ce0d3330bf4229b"
+          }
+        ],
+        "kind": "PARAPHRASE",
+        "span_ids": [
+          "S81f16b813ce0d3330bf4229b"
+        ],
+        "text": "The H09 brief says AHD traces god through Germanic *gudam and gheu(ə)-, and evil through Germanic *ubilaz and wap-. It calls these separate reconstructed lexical families. It states that no common ancestry between God and evil follows from these entries, and that word-family reconstruction is not divine genealogy."
+      },
+      {
+        "evidence": [
+          {
+            "quote": "The passage names Cyrus, asserts the LORD’s uniqueness, and places light/darkness and prosperity/calamity under divine agency. The NAB rendering uses weal/woe; the note reads the verse as God’s control of creation.",
+            "quote_id": "D2Q017",
+            "span_id": "Sae4d4d0dcd132d5d823bd988"
+          },
+          {
+            "quote": "Do not silently replace calamity/woe with moral wickedness, or treat a translation choice as an exhaustive definition of the Hebrew term. Distinguish the ancient verse from the modern Catholic explanatory note.",
+            "quote_id": "D2Q018",
+            "span_id": "Sae4d4d0dcd132d5d823bd988"
+          }
+        ],
+        "kind": "PARAPHRASE",
+        "span_ids": [
+          "Sae4d4d0dcd132d5d823bd988"
+        ],
+        "text": "The H08 brief reports that Isaiah 45 places light/darkness and prosperity/calamity under divine agency, and that the NAB translates the pair as weal/woe. It warns against silently replacing calamity/woe with moral wickedness. It also says to keep the ancient verse separate from the modern Catholic note."
+      }
+    ],
+    "counterpressure": {
+      "evidence": [
+        {
+          "quote": "RESEARCH-BRIEF PARAPHRASES | Divine genealogy | Sources below were summarized by research agents; these are not original-page excerpts.",
+          "quote_id": "D1Q001",
+          "span_id": "Sd7cd16750276c4f9ffcfece4"
+        },
+        {
+          "quote": "This page was readable through official-domain search-index excerpts; direct opens returned 502/timeouts, so do not claim a newly captured complete page.",
+          "quote_id": "D1Q017",
+          "span_id": "Sce7c1a95dd382ba5229ae711"
+        },
+        {
+          "quote": "The composite translation explicitly contains gaps, uncertain readings and manuscript alternatives. Do not equate bodily disability with moral evil, or present this account as all Mesopotamian theology.",
+          "quote_id": "D1Q012",
+          "span_id": "S433e6b2f1937d8db7f9f2b81"
+        },
+        {
+          "quote": "It presents competing views about retaining the concept, including criticism of Nietzsche and of privation theories. This disagreement prevents treating one theory as the established final account.",
+          "quote_id": "D3Q010",
+          "span_id": "S9e2c3982541642978dd82650"
+        },
+        {
+          "quote": "Discovery scope only: four public searches used Ahmia and DuckDuckGo onion services. Ahmia indexes onion services; DuckDuckGo returned ordinary-web leads via onion transport. Zero result links were followed;",
+          "quote_id": "D3Q015",
+          "span_id": "S23b6e6a59420b64f2c76a055"
+        },
+        {
+          "quote": "no discovery claim is admitted as historical evidence. Ahmia origin-evil normalized text is partial; complete raw response bytes are preserved. This was bounded discovery, not an exhaustive dark-web search.",
+          "quote_id": "D3Q016",
+          "span_id": "S23b6e6a59420b64f2c76a055"
+        }
+      ],
+      "kind": "INFERENCE",
+      "span_ids": [
+        "Sd7cd16750276c4f9ffcfece4",
+        "Sce7c1a95dd382ba5229ae711",
+        "S433e6b2f1937d8db7f9f2b81",
+        "S9e2c3982541642978dd82650",
+        "S23b6e6a59420b64f2c76a055"
+      ],
+      "text": "Any comparison is limited by what these records are. The poetic-and-Mesopotamian genealogies file says its sources were summarized by research agents and are not original-page excerpts. The ORACC Enki/Ea page (H04) was read only through search-index excerpts. The Enki and Ninmaḫ translation (H03) has gaps and uncertain readings. Calder (R06) records disagreement that prevents treating any one theory as final. The onion-service searches followed zero links and are not admitted as historical evidence."
+    },
+    "limitations": [
+      "All four selected files describe their contents as summaries written by research agents, not excerpts from the original pages, so the original wording of Hesiod, Isaiah, the Quran, Augustine, Nietzsche and the other works cannot be checked against these passages.",
+      "The four onion-service searches were bounded discovery only: zero result links were followed, the Ahmia normalized text is partial, and no discovery claim is admitted as historical evidence.",
+      "Several dates are left unsettled. The Hesiod translation page does not independently settle the Theogony's composition date. The date of the Enki/Ea merger is explicitly unclear. The suggested final editing range for biblical texts is explicitly approximate.",
+      "In the H06 brief, the hypothesized southern origin of Yahweh and the timing of differentiation from neighboring traditions remain uncertain or debated, and the precise etymology of the divine name is not settled.",
+      "The briefs do not decide which metaphysical account is true. Comparing the texts establishes only how their claims differ, and Calder's survey records competing views rather than one established final account.",
+      "The H07 brief says later Jewish and Christian developments are diverse and that Hayes's lecture is not an exhaustive genealogy of Satan, demons or all explanations of evil."
+    ],
+    "summary": {
+      "evidence": [
+        {
+          "quote": "AHD analyzes god through Germanic *gudam and a reconstructed invocation family, gheu(ə)-. It analyzes evil through Germanic *ubilaz, a suffixed zero-grade reconstruction and wap-. These are separate reconstructed lexical families.",
+          "quote_id": "D4Q003",
+          "span_id": "S81f16b813ce0d3330bf4229b"
+        },
+        {
+          "quote": "Word-family reconstruction is not divine genealogy.",
+          "quote_id": "D4Q005",
+          "span_id": "S81f16b813ce0d3330bf4229b"
+        },
+        {
+          "quote": "The poem distinguishes initial emergence from named parent-child relations: Chaos precedes other first powers; Gaia bears Ouranos; Gaia and Ouranos generate Titans; Kronos and Rhea parent Zeus.",
+          "quote_id": "D1Q003",
+          "span_id": "Sd051bfa9eb8d86808ef0936c"
+        },
+        {
+          "quote": "This is a particular poetic genealogy, not a universal Greek creed or evidence of biological descent. The translation page does not independently settle composition date.",
+          "quote_id": "D1Q005",
+          "span_id": "Sd051bfa9eb8d86808ef0936c"
+        },
+        {
+          "quote": "The surah asserts divine unity and denies that Allah has offspring or was born. In this textual theology, a literal divine birth genealogy is expressly excluded. This differs in kind from the parent-child genealogies in Hesiod.",
+          "quote_id": "D2Q021",
+          "span_id": "Sa97e2646b27041ad91fc9ebe"
+        },
+        {
+          "quote": "The passage names Cyrus, asserts the LORD’s uniqueness, and places light/darkness and prosperity/calamity under divine agency. The NAB rendering uses weal/woe; the note reads the verse as God’s control of creation.",
+          "quote_id": "D2Q017",
+          "span_id": "Sae4d4d0dcd132d5d823bd988"
+        },
+        {
+          "quote": "Do not silently replace calamity/woe with moral wickedness, or treat a translation choice as an exhaustive definition of the Hebrew term. Distinguish the ancient verse from the modern Catholic explanatory note.",
+          "quote_id": "D2Q018",
+          "span_id": "Sae4d4d0dcd132d5d823bd988"
+        },
+        {
+          "quote": "The survey distinguishes a broad sense covering bad states and wrongdoing from a narrower sense reserved for especially grave moral wrongdoing. It separates natural from moral evil in the broad sense.",
+          "quote_id": "D3Q009",
+          "span_id": "S9e2c3982541642978dd82650"
+        }
+      ],
+      "kind": "INFERENCE",
+      "span_ids": [
+        "S81f16b813ce0d3330bf4229b",
+        "Sd051bfa9eb8d86808ef0936c",
+        "Sa97e2646b27041ad91fc9ebe",
+        "Sae4d4d0dcd132d5d823bd988",
+        "S9e2c3982541642978dd82650"
+      ],
+      "text": "Read together, the four briefs keep separate kinds of claim. AHD word histories (H09) are reconstructed lexical families. Hesiod's Theogony (H01) gives a particular poetic parentage. Surah Al-Ikhlas (R08) and Isaiah 45 (H08) are scriptural claims about divine identity and agency. Calder's survey (R06) is a philosophical analysis of the concept of evil. The briefs repeatedly warn against turning one kind of claim into another."
+    }
+  },
+  "canonical_derivation": false,
+  "provider": "anthropic_claude_cli",
+  "raw_generation": {
+    "bytes": 12154,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-3ee7bd60c1b6bdc28eb9e4dfa4658671/revision.0.raw.json",
+    "sha256": "7d20e78f560fc69219fbb8d18ba5613422f6c66aa6d34f0c3d55f378fca9db13"
+  },
+  "run_id": "web-3ee7bd60c1b6bdc28eb9e4dfa4658671",
+  "schema": "cerg-studio-candidate-v1",
+  "selection": {
+    "bytes": 80355,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-3ee7bd60c1b6bdc28eb9e4dfa4658671/selection.json",
+    "sha256": "accd82d1b9b62a299c0939aed3e63e7c94909c120a2556dc83b9293178238157"
+  },
+  "status": "PROPOSED_NOT_CANONICAL_NOT_APPROVED"
+}

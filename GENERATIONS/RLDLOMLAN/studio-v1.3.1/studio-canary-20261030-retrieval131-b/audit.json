@@ -1,0 +1,75 @@
+{
+  "candidate": {
+    "bytes": 11020,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-b/candidate.audit-revision.json",
+    "sha256": "bb622276ca6904ad4f9472dc3bf21f518d67f476bdc0468946309b668e9d1218"
+  },
+  "human_review": false,
+  "legacy_A0_claimed": false,
+  "maximum_total_revisions": 1,
+  "mechanical_validation": {
+    "bytes": 812,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-b/validation.audit-revision.json",
+    "sha256": "86664422cb1cd6424e987d8bb851eaf91487f496b5269aa4253bd274402fb1d3"
+  },
+  "raw": {
+    "bytes": 12880,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-b/audit.1.raw.json",
+    "sha256": "20d055f98d7828a6064e27e15873b4e49428dc81c9dd73c44974bfb87d75c2dc"
+  },
+  "review": {
+    "avoids_truth_promotion": true,
+    "decision": "REVISE",
+    "grounded": false,
+    "issues": [
+      "counterpressure: The claim uses D2's caveats to limit how 'return' is read. They are D2's unresolved question about whether time ruptures in a topologicratic event (D2Q003), its statement that no disagreement is harmonized (D2Q005), and its SOURCE_EXPLICIT scope note (D2Q001). None of the D2 quotes mentions return or the diagrams' feedback loop, so this moves D2's subjects (topologicratic events, its meaning-map method, its labeling convention) onto the diagrams' 'return'. The link between 'smooth' and 'rupture' rests only on shared vocabulary.",
+      "counterpressure: The candidate's own limitation says the selected passages don't state whether the diagrams apply or illustrate D2's topologicratics concept. The counterpressure claim assumes they do by calling D2's caveats 'the sources' own caveats' on return. Only D1Q004 ('Return can distort') directly qualifies return.",
+      "counterpressure (minor): 'source-backed only inside the frozen run boundary' adds 'only'. D2Q001 says 'source-backed inside the frozen run boundary; it does not mean universally true.' The meaning is close, but the wording should follow the quote."
+    ],
+    "per_claim": [
+      {
+        "claim_id": "summary",
+        "grounded": true,
+        "issues": [],
+        "rationale": "Each clause matches its quote. D1Q003 (D1 README alt text) says 'trace returning into possibility and judgment', which matches the claim. D3Q002 (AGNG_Tree3_Topology.svg) says 'action returning through trace to possibility and discernment', which the claim shortens faithfully to 'action returning through trace'. D2Q002 is reported nearly word for word, keeping the 'rather than movement inside a fixed topology' contrast. D4Q005 is OCR from the PNG and says 'source graph is cyclic'; the claim flags it as machine-extracted and possibly wrong. The opening inference is that return appears as a diagram relation rather than a defined concept. It is limited to 'these selected passages' and is a reasonable reading of the quoted relational descriptions. Every source named is cited, and no visual relationships are taken from the image.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.0",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q003 says Panel A shows 'trace returning into possibility and judgment, and other-person response entering that', and D1Q004 continues with 'return.' The claim keeps that direction: the trace returns into possibility and judgment, and the other person's response enters the return. D1Q004 also says 'Return can distort, and release remains possible.' This appears in the alt text before Panel B begins, so presenting it as an addition in D1's alt text is accurate. The modality ('can', 'remains possible') is kept. Attribution to the D1 README alt text is correct.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.1",
+        "grounded": true,
+        "issues": [],
+        "rationale": "The claim is a near-verbatim, attributed restatement of D2Q002. It keeps the 'within the frozen source boundary' scope, all three objects (possible relations, stable states, future paths) and the contrast with 'movement inside a fixed topology'. The source path is the AGNG1 Topologicratics .pages document, which matches the D2 label.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "alternative",
+        "grounded": true,
+        "issues": [],
+        "rationale": "The alternative reading is hedged ('could be read'). D1Q007 calls the diagram a 'Generated semantic reconstruction' and lists 'No mathematical topology ... claim', so 'makes no mathematical-topology claim' matches. D3Q001 ('A new editorial reading map in three branches') and D3Q010 ('Three branches are an editorial regrouping of the source diagram's four panels') support the D3 clause, with the direction of the regrouping kept. D2Q002 supports the description of the topologicratics concept. The statement that the passages don't say whether the diagrams apply that concept is limited to the selected passages and is consistent with the quotes. The file names come from file-path metadata, which is enough for a statement about names.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "counterpressure",
+        "grounded": false,
+        "issues": [
+          "The D2 aporia about time rupture (D2Q003) and the non-harmonization statement (D2Q005) concern topologicratic events and D2's meaning-map method, not return. Calling them caveats that limit a reading of return moves them onto a different subject.",
+          "Using D2's caveats this way conflicts with the candidate's own limitation that the selected passages don't connect the diagrams to D2's topologicratics.",
+          "'source-backed only inside' adds 'only', which D2Q001 does not say."
+        ],
+        "rationale": "D1Q004 ('Return can distort') does support a counterweight to reading return as smooth. Each D2 clause, taken alone, is a fair report of what D2 says: D2Q003 records the unresolved question of whether time 'need not rupture' or 'is also ruptured' in a topologicratic event; D2Q005 says 'no disagreement is harmonized'; D2Q001 gives the scope of SOURCE_EXPLICIT. But the claim's main assertion is that these are 'the sources' own caveats' limiting how return is read. None of the D2 quotes mentions return, trace, feedback or the diagrams. The relationship the quotes state is about D2's own topic and method, not a qualification of the diagrams' return loop. The bridge from 'rupture' to 'smooth' is only shared vocabulary. The candidate also says elsewhere that the link between the diagrams and D2 is unconfirmed, so this inference stretches the scope without saying so.",
+        "source_attribution_correct": true
+      }
+    ],
+    "preserves_qualifications": true,
+    "rationale": "summary, claims.0, claims.1 and alternative are supported by their own admissible quotes, with correct attribution. They mark interpretation as interpretation, and they keep D4 framed as uncertain OCR. counterpressure fails. Its framing sentence says the sources' caveats limit a smooth, corrective reading of return, but only D1Q004 says anything about return ('Return can distort'). The D2 quotes are about whether time ruptures in a topologicratic event, about D2's method of not harmonizing disagreements, and about the scope of the SOURCE_EXPLICIT label. None of them refers to return or the diagrams. Presenting them as caveats on return moves properties onto a different subject. It also conflicts with the candidate's own limitation that the link between the diagrams and D2's topologicratics is unresolved. To fix it, restrict the counterpressure about return to D1. If the D2 caveats are kept, say they apply to D2's own topologicratics claims and that the selected passages don't connect them to the diagrams' return."
+  },
+  "reviewer": "SEPARATE_PROCESS_CONTEXT_ANTHROPIC_CLOUD_REVIEW",
+  "revision_after_audit": true
+}

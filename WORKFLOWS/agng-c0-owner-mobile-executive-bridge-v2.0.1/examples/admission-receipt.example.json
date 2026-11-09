@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "2.0",
+  "documentClass": "C0_OWNER_MOBILE_ADMISSION_RECEIPT",
+  "requestId": "C0-20260814T130000Z-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "terminal": "OWNER_MOBILE_DECISION_APPROVED",
+  "responseStatus": "APPROVED",
+  "canonicalRoute": "ROUTE:A0",
+  "requestSha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+  "responseSha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+  "signedDecisionSha256": "4444444444444444444444444444444444444444444444444444444444444444",
+  "rootTrustSha256": "9999999999999999999999999999999999999999999999999999999999999999",
+  "admissionContextSha256": "5555555555555555555555555555555555555555555555555555555555555555",
+  "handoffs": [
+    {
+      "target": "A0",
+      "directory": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/inbox/a0/incoming/C0-20260814T130000Z-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "sha256": "6666666666666666666666666666666666666666666666666666666666666666"
+    }
+  ],
+  "routedWorkAuthorized": false,
+  "externalEffectsAuthorized": false,
+  "e4Established": false,
+  "custodyTransferred": false,
+  "semanticOutcomeEstablished": false,
+  "recordedAtUtc": "2026-08-14T13:05:01.000Z"
+}

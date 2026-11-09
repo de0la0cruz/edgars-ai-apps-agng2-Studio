@@ -1,0 +1,31 @@
+{
+  "kind": "agng.agent-bridge.worktree-inventory-after-retire.v1",
+  "recordedAt": "2026-07-26T11:25:10Z",
+  "formalHandshake": "T_NOT_SEALABLE",
+  "worktrees": [
+    {
+      "worktree": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2",
+      "HEAD": "18dadcab78ced08cee1ca3653217b71be6b8e37d",
+      "branch": "refs/heads/codex/aen-sovereign-devnet",
+      "existsOnDisk": true
+    },
+    {
+      "worktree": "/private/tmp/agng-agent-bridge-executor-bootstrap",
+      "HEAD": "90de4cd157cec5b4c567b829bc90ea9e7bd2f94d",
+      "branch": "refs/heads/coordination/20260722-4c7e9b9c/executor/bootstrap",
+      "existsOnDisk": true
+    },
+    {
+      "worktree": "/private/tmp/agng-handshake-claude-codex-r2",
+      "HEAD": "719c6368d59ac6f88e23f0532eef26e38849253b",
+      "branch": "refs/heads/coordination/20260725/handshake/claude-codex",
+      "existsOnDisk": true
+    },
+    {
+      "worktree": "/private/tmp/agng-handshake-grok-codex",
+      "HEAD": "9539f4062cd8a2c5a2f913d7d3af231db1aa2f45",
+      "branch": "refs/heads/coordination/20260725/handshake/grok-codex",
+      "existsOnDisk": true
+    }
+  ]
+}

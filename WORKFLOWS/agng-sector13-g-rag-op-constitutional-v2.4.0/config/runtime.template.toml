@@ -1,0 +1,40 @@
+[identity]
+protocol = "AGNG-SECTOR13-G-RAG-OP-CONSTITUTIONAL/2.0.0"
+host = "MINI"
+status = "UNBOUND"
+
+[paths]
+project_root = "BIND_ABSOLUTE_PATH"
+sector12_root = "BIND_ABSOLUTE_PATH"
+output_root = "BIND_ABSOLUTE_PATH"
+runtime_root = "BIND_ABSOLUTE_PATH"
+delta_root = "BIND_ABSOLUTE_PATH"
+lancedb_root = "BIND_ABSOLUTE_PATH"
+checkpoint_db = "BIND_ABSOLUTE_PATH"
+
+[neo4j]
+uri = "bolt://127.0.0.1:7687"
+database = "neo4j"
+username = "neo4j"
+password_env = "SECTOR13_NEO4J_PASSWORD"
+
+[ollama]
+base_url = "http://127.0.0.1:11434"
+embedding_model = "BIND_EXACT_LOCAL_MODEL"
+embedding_model_digest = "BIND_SHA256"
+generation_model = "BIND_EXACT_LOCAL_MODEL"
+generation_model_digest = "BIND_SHA256"
+dimension = 0
+
+[spark]
+master = "local[2]"
+driver_memory = "2g"
+executor_memory = "2g"
+shuffle_partitions = 8
+neo4j_connector_coordinate = "org.neo4j:neo4j-connector-apache-spark_2.12:5.4.3_for_spark_3"
+
+[custody]
+writer = "MINI/G0"
+aen_epoch = "BIND_LIVE_EPOCH"
+aen_fence = "BIND_LIVE_FENCE"
+writer_lease_path = "BIND_ABSOLUTE_PATH"

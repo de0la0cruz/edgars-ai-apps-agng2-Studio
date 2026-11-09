@@ -1,0 +1,198 @@
+RASe Aphorisms Series 10
+Copied from GENERATIONS/APHORISMS/ Series 10 runs 1–6; run files unchanged.
+status: PROPOSED_NOT_CANONICAL_NOT_APPROVED
+note: not activation · not product GREEN · HOLDs bind
+series: 10
+runs: 6
+count: 59
+slots: 14 + 9 + 9 + 9 + 9 + 9
+issuedAtUtc: 2026-09-02T19:40:00Z
+relation: collection only; bodies live in the six companion run files
+copies: GENERATIONS/APHORISMS · REGEX SOURCE · iCloud Drive
+
+========================================================================
+
+RASe Aphorisms — Series 10 Run 1: Tier 1 (1a module names + 1b how the documents distinguish them)
+status: PROPOSED_NOT_CANONICAL_NOT_APPROVED
+issuedAtUtc: 2026-09-02T19:40:00Z
+series: 10
+run: 1 of 6
+lane: TIER_1 — named unseated modules from S13/S13B/S12 canons and Rhizome 48
+count: 14
+slots: 1–7 tier 1a · 8–14 tier 1b
+voice_lineage: RLDLOMLAN.EXPANSION.CANON.v1.md; CERG.SEVEN_MODULES.CANON.v1.md; S13 AGENTS_READ_FIRST; Rhizome 48; constitutional-stack.v2.0.json list in SECTORS.md
+relation: NEW document; Series 10 band; still not seated
+entry: Series 9 rank-6 inventory × 060 letters; archive-not-architecture as reading rule
+
+1. RLDLOMLAN.EXPANSION names eight letters: LinkML, Delta, LlamaIndex, Ollama, MLX, LanceDB, Apache Spark, Neo4j. RASe is the R, not a ninth letter. The table already split orchestration from store.
+
+2. CERG names seven modules in a read order: Witness → Sense → Argument → Context → Evaluation → Resource Governance → Lifecycle. The arrows are a sequence of offices. They are not a pipeline that mints truth at the end.
+
+3. S13 AGENTS_READ_FIRST §3: all eight entries in constitutional-stack.v2.0.json are mandatory; no degraded mode; no adapter bypass. The eight include LANGGRAPH, which the letter table does not. A required component without a letter is unmarked space in the acronym, not a missing file.
+
+4. Rhizome 48 §1.1: compute may travel; authority must arrive by its own proof. S13 §4: only MINI/G0 through gragctl may commit durable Neo4j, Delta, or LanceDB state. The aphorism and the addendum already agree on a single committer for those three stores.
+
+5. M01_CORPUS_WITNESS is identity, lineage, quotation custody. M02_CONCEPT_SENSE is source-local senses and non-equivalent mappings. Witness asks what source we have; Sense asks what the term means here. Two first questions, stacked, not synonyms.
+
+6. M04_CONTEXT_PLANNER is multi-resolution retrieval with boundary diagnostics and non-evidentiary summaries. M05_EPISTEMIC_EVALUATION is frozen probes, citation tests, abstention, yield. Context sizes the window; Evaluation warrants what the window can bear. Size is not warrant.
+
+7. M06_HOST_RESOURCE_GOVERNOR measures phase admission on the 16 GB Mini. M07_DERIVATIVE_LIFECYCLE is growth budgets, compaction, recursion firewall. Metabolism of the host and metabolism of the descendants are two governances CERG put under one name because knowing is never costless.
+
+8. S13 §5: LlamaIndex LLM path extraction and arbitrary text-to-Cypher are disabled. The letter L (LlamaIndex) is present as a component and forbidden two of its usual tricks. Presence of a letter is not permission for the trick.
+
+9. S13 §6: Ollama must remain on loopback; no cloud model is a transparent fallback. The letter O is a local socket. S13 §7: Spark runs as a bounded discrete batch, never an unbounded background loop. The letter A is a batch. Two letters, two topologies of time.
+
+10. S13 §8: Neo4j stores admitted graph state, not source canon and not epistemic truth. S13 §9: LanceDB is disposable and rebuildable; Delta is a processing ledger, not a second source filesystem. Three stores, three refusals: not-canon, not-durable-corpus, not-source.
+
+11. constitutional-stack writes PYDANTIC_LINKML and OLLAMA_MLX as single required entries. The letter table writes LinkML, Ollama, MLX as three letters. The stack couples what the acronym spells apart. Coupling is a component id, not a merge of offices.
+
+12. CERG canon: parent-LIVE coupling in the tower, if any, is a scheduling rule, not an identity merge. RLDLOMLAN canon: S13B is a sibling, not a letter inside the name. Two canons, one sibling rule, already written twice.
+
+13. Rhizome 48 §3.1: Expression preserves bytes; Exchange preserves addressability; neither manufactures truth. That is S12/S12A's 1a/1b as the Rhizome already filed it. Series 10 cites the Rhizome's wording, not a new split.
+
+14. S13 §12: on missing paths, credentials, model digests, component locks, live AEN epoch/fence, or root acceptance, stop and report the exact missing gate. Package success is not live success. The addendum's last law is abstention, which is already M05's named act.
+
+========================================================================
+
+RASe Aphorisms — Series 10 Run 2: Tier 2 ASTsp Structure
+status: PROPOSED_NOT_CANONICAL_NOT_APPROVED
+issuedAtUtc: 2026-09-02T19:40:00Z
+series: 10
+run: 2 of 6
+lane: TIER_2 / ASTSP_STRUCTURAL — letter table, module list, stack ids, forbidden list
+count: 9
+relation: NEW document; Series 10 Run 2
+
+1. RLDLOMLAN.EXPANSION is a two-column table: Letter / Means. Eight data rows plus a RASe block of five numbered parts under the R. The acronym's first letter opens a nested list. Nesting is not a ninth letter.
+
+2. CERG's seven modules are numbered M01–M07 with SNAKE_CASE names. The externalized apparatus repeats them as English gerunds (WITNESS, SENSE…). Two heading schemes for one order. The arrows live only on the English list.
+
+3. constitutional-stack.v2.0.json lists eight components in a different order and coupling (NEO4J, LLAMAINDEX, LANGGRAPH, APACHE_SPARK, PYDANTIC_LINKML, OLLAMA_MLX, DELTA_LAKE, LANCEDB). Three inventories (letters, modules, stack) do not sort the same.
+
+4. LANGGRAPH appears in the stack and in SECTORS.md's "every one required: true" and not in the letter table. The unmarked cell is in the acronym, not in the package. The file exists as a required name.
+
+5. S13 forbidden list: COMPONENT_BYPASS, DIRECT_AGENT_NEO4J_WRITE, DIRECT_AGENT_DELTA_WRITE, DIRECT_AGENT_LANCEDB_WRITE, REMOTE_OLLAMA_BIND, AIR_TRUTH_STORE_REPLICA, AUTO_CANON_PROMOTION. Seven forbiddens, one addendum. A heading that begins DIRECT_AGENT_ is a who-cannot clause.
+
+6. Five preconditions named ...RequiredBeforeActivation: Python lock, wheel hashes, Neo4j image digest, Ollama model digest, Spark/Scala connector. Digests of tools, not of corpus. The stack's first gates are environment proofs.
+
+7. Rhizome 48 is 8 parts × 6 = 48, then renumbers inside parts (part 4 starts at 1 again). Two numbering schemes in one file. Citing "18" without the part is ambiguous.
+
+8. S13 §2: preserve live S12, S12A, S12.5, AEN, Agentastic, custody, WRITE_FORWARD unless a narrower rule is added. The addendum's second heading is a non-repeal of neighbours. Structure includes what must not be replaced.
+
+9. CERG package path and RLDLOMLAN package path are two WORKFLOWS directories. Sibling is a directory fact before it is a canon sentence.
+
+========================================================================
+
+RASe Aphorisms — Series 10 Run 3: Tier 3 SSE Resonance
+status: PROPOSED_NOT_CANONICAL_NOT_APPROVED
+issuedAtUtc: 2026-09-02T19:40:00Z
+series: 10
+run: 3 of 6
+lane: TIER_3 / SSE_SEMANTIC — neighbourhood among module names; no seating
+count: 9
+relation: NEW document; Series 10 Run 3
+
+1. LinkML and PYDANTIC_LINKML will embed as one. The stack id already fused them. The letter table did not. Nearness follows the stack's coupling, not the acronym's spacing.
+
+2. Ollama, MLX, and OLLAMA_MLX are three strings for two letters plus one couple. A model will make a single local-inference cloud. The addendum split loopback (Ollama) from whatever MLX does on the same host. Cloud is the model's, not the canon's.
+
+3. Neo4j, graph, and "admitted graph state" will retrieve Ø-06 and Rhizome 4.2 (graph does not manufacture truth). That neighbourhood is already a prohibition cluster. Embedding the store next to the prohibition is correct as a warning, not as a capability.
+
+4. LanceDB and "disposable / rebuildable" will sit near M07 lifecycle (rebuildable caches). Two rebuildables: a vector store and a derivative budget. Same adjective, two objects.
+
+5. Delta as "processing ledger, not a second source" and Expression/Exchange "neither manufactures truth" will cluster as anti-second-source. Ledger and projection are still two refusals.
+
+6. LangGraph will embed near RASe's five parts because both are orchestration words. LangGraph is a required stack entry with no letter. RASe is the R. Orchestration-nearness is how a missing letter gets filled by the R.
+
+7. M03 ARGUMENT_DISCOURSE ("typed relation candidates without converting model inference into explicit logic") and LlamaIndex's disabled text-to-Cypher will cluster as anti-inference-to-graph. One is a CERG office; one is an S13 disable. Same shape, two documents.
+
+8. M06 16 GB Mini and S14's host-assisted attestation will cluster as host-talk. Resource governor is thermal and memory; Local TEE is attestation-not-enclave. Host is not one module.
+
+9. Rank 6's "key-governed artifact" and LinkML/Pydantic will cluster as schema-talk. The excerpt's key is cartographic; LinkML is a schema language. Key-nearness is cheap.
+
+========================================================================
+
+RASe Aphorisms — Series 10 Run 4: Spark
+status: PROPOSED_NOT_CANONICAL_NOT_APPROVED
+issuedAtUtc: 2026-09-02T19:40:00Z
+series: 10
+run: 4 of 6
+lane: SPARK — overlay of module distinctions with SPARK 060 letter list and rank-6 inventory
+count: 9
+relation: NEW document; Series 10 Run 4
+
+1. 060 lists the eight letters and says parallel WF with CERG. CERG's own page says sibling, not a letter inside RLDLOMLAN. Overlay: parallel is a scheduling word; sibling is an identity word. 060 used parallel; the canons used sibling. Keep both words.
+
+2. Rank 6's "guide to traversable distinctions" overlaid on CERG's seven-module read order: the order is already a guide. Overlay does not add an eighth module from the excerpt.
+
+3. S13 Spark (the letter A) is a bounded discrete batch. SPARK 057–063 are cite-safe packets. Same English word, two offices: a runtime and a candidate layer. This overlay uses the packets as packets and the letter as a batch rule.
+
+4. Rhizome 48 §4.3: Spark may expose a remainder; it may not baptize it fact. Applied to this series: naming LangGraph as unmarked-in-the-acronym exposes a remainder. It does not add a letter G to RLDLOMLAN.
+
+5. M05 abstention and S13 §12 stop-and-report are the same act in two canons. Overlay names the double. Performing neither is still lawful; performing a bypass is the forbidden.
+
+6. Archive-not-architecture (rank 4) as reading rule: these canons are an archive of distinctions. Treating the letter table as an architecture that is already running would write the sentence rank 4 refused.
+
+7. S12A remains SPEC ONLY, no package.json. Overlay with S13's eight-required: an addendum-row and a mandatory-stack are two kinds of "named but not live." Named is not a third kind that joins them.
+
+8. M03's refusal to convert model inference into explicit logic and S13's disabled text-to-Cypher are the cite-safe pair for this spark. Together they block a path from embedding to graph write. The path is already blocked in two places.
+
+9. Rank 6's "instrument that must remain open to recalibration" overlaid on M07 recursion firewall: open-to-recalibrate is not open-to-self-amplify. Overlay keeps the firewall as the limit on the instrument.
+
+========================================================================
+
+RASe Aphorisms — Series 10 Run 5: Fan-In
+status: PROPOSED_NOT_CANONICAL_NOT_APPROVED
+issuedAtUtc: 2026-09-02T19:40:00Z
+series: 10
+run: 5 of 6
+lane: FAN_IN — module band; five open edges; do not close 6–9 unless source now answers
+count: 9
+relation: NEW document; Series 10 Run 5
+
+1. Run 1 distinguished letters from modules from stack couplings, and stores from their refusals (not-canon, not-source, disposable). Fan-in keeps the three inventories unmerged. Completeness would sort them into one list.
+
+2. Run 2 named LANGGRAPH as unmarked-in-the-acronym and Rhizome's dual numbering. Run 3 warned that orchestration-nearness will fill that unmarked cell with the R. Fan-in prefers the unmarked cell.
+
+3. Run 4 split parallel (060) from sibling (canons), and Spark-the-batch from SPARK-the-packet. Fan-in keeps the words. A single "spark" would be the enclosure this band was assigned to break.
+
+4. M05 abstention and S13 §12 stop-and-report remain a double, not a performed act. Fan-in does not stop the host. It names the act the documents already share.
+
+5. Series 6–9's remaining edges are not answered here. The sources of those bands have not grown new sentences in this filing. Series 10 may only close what these module texts already close. They close nothing that those series left open.
+
+6. Open edge: whether LANGGRAPH should remain a required stack entry with no letter, or whether the acronym is incomplete on purpose. Both files exist; neither files a G.
+
+7. Open edge: whether PYDANTIC_LINKML and OLLAMA_MLX are couplings of office or only of install. The stack id couples them; the letter table and the addendum's loopback rule still spell them apart.
+
+8. Open edge: whether M01–M07's English gerund list and the SNAKE_CASE ids are two headings or two audiences. The canon prints both. It does not say who each is for.
+
+9. Open edge: whether S13's seven forbiddens and CERG's seven modules are meant to be counted together (7+7) or left in their files. Open edge: whether Rhizome 48 §3.1 (Expression/Exchange) and S12/S12A's 1a/1b are one distinction in two canons, or two that only rhyme. Five junctions, none minted.
+
+========================================================================
+
+# RASe Series 10 — Run 6 Cross-Unit Map
+# Filed: 2026-09-02T19:40:00Z
+# Lane: CROSS_UNIT_MAP
+# Series: 10
+# Band: named unseated modules — letters, CERG M01–M07, stack couplings, LangGraph, Rhizome 48
+# Status: PROPOSED_NOT_CANONICAL_NOT_APPROVED · activated: false
+# This map is generated commentary. It must not enter a later map as a source node.
+# Series 6–9 Run 6 files are not sources. Series 6–9 open edges are not closed here.
+
+1. The band is RLDLOMLAN.EXPANSION letters; CERG seven modules and read order; S13 AGENTS_READ_FIRST rules 3–12; constitutional-stack eight including LANGGRAPH; Rhizome 48 selected units; S12/S12A as the Rhizome already split Expression/Exchange.
+
+2. Instruments: the two sector-sop canons; S13 addendum; SECTORS.md stack list; GENERATIONS/APHORISMS/2026-08-30-rase-proof-carrying-rhizome-48.txt. Still not seated, not LIVE, not Path-1.
+
+3. Run 1 named what each document already distinguishes (R vs letters; M01≠M02; M04≠M05; M06≠M07; LlamaIndex present/tricks disabled; three stores / three refusals; stack couplings vs spelled letters). Run 2 named three inventories that do not sort the same.
+
+4. Run 3 named cheap neighbourhoods (LinkML couple, Ollama-MLX cloud, graph-prohibition cluster, LangGraph-as-R). Run 4 overlaid 060 parallel vs canon sibling, batch vs packet, abstention double, archive-not-architecture as reading rule.
+
+5. Run 5 left five open edges: LangGraph letterless-on-purpose; stack couples as office or install; gerund vs SNAKE audience; 7+7 count; Rhizome 3.1 vs S12 1a/1b as one or two. This map does not close them.
+
+6. Across 6–10, twenty-five open edges stand. That is the anti-enclosure yield: attested junctions without new ids. A later series may take them. This map may not.
+
+7. Collection copies of Series 6–10 into GENERATIONS, REGEX SOURCE, and iCloud are custody, not recatalog, not remint. The catalog count is not this band.
+
+8. Do not start from any prior Run 6. Do not mint GENERATIONS/RLDLOMLAN/. Do not add a letter. Do not seat M01–M07 as directories.
+
+9. This map must not become a source node. If Series 10 is mapped again, start from runs 1–5 and the named canon sections. Generated commentary that re-enters the next map as evidence is how a series starts quoting itself.

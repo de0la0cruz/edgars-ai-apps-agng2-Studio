@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/sector11/mirror-envelope.schema.json",
+  "title": "Sector 11 signed mirror envelope",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "protocol", "messageId", "kind", "originEndpoint", "destinationEndpoint", "createdAtUtc", "expiresAtUtc", "sequence", "previousMessageSha256", "topologySha256", "baseCommit", "payload", "authorityAssertions", "signer", "signatureAlgorithm", "signature"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR11_MIRROR_ENVELOPE"},
+    "protocol": {"const": "AGNG-SECTOR11-DUAL-HOST-MIRROR/1.0.0"},
+    "messageId": {"type": "string", "pattern": "^s11msg_[0-9a-f]{32}$"},
+    "kind": {"enum": ["TASK_PROPOSAL", "RESULT_PROPOSAL", "PEACH_EXACT_BYTES_PROPOSAL", "PEACH_LOCAL_RECEIPT", "DELIVERY_RECEIPT", "STATUS"]},
+    "originEndpoint": {"type": "string", "pattern": "^(MINI|AIR)/[ACG][0-9]+$"},
+    "destinationEndpoint": {"type": "string", "pattern": "^(MINI|AIR)/[ACG][0-9]+$"},
+    "createdAtUtc": {"type": "string", "format": "date-time"},
+    "expiresAtUtc": {"type": "string", "format": "date-time"},
+    "sequence": {"type": "integer", "minimum": 1},
+    "previousMessageSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "topologySha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "baseCommit": {"type": ["string", "null"], "pattern": "^(?:[0-9a-f]{40}|[0-9a-f]{64})$"},
+    "payload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mediaType", "encoding", "uncompressedBytes", "compressedBytes", "sha256", "data"],
+      "properties": {
+        "mediaType": {"type": "string", "minLength": 1, "maxLength": 128},
+        "encoding": {"const": "br+base64"},
+        "uncompressedBytes": {"type": "integer", "minimum": 0, "maximum": 4194304},
+        "compressedBytes": {"type": "integer", "minimum": 1, "maximum": 1048576},
+        "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "data": {"type": "string", "minLength": 1}
+      }
+    },
+    "authorityAssertions": {
+      "const": {"aenAuthorityEstablished": false, "custodyTransferred": false, "publicationGranted": false, "approvalGranted": false, "semanticOutcomeEstablished": false}
+    },
+    "signer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["endpointId", "keyId", "publicKeySha256"],
+      "properties": {
+        "endpointId": {"type": "string"},
+        "keyId": {"type": "string", "pattern": "^s11-(MINI|AIR)-[ACG][0-9]+-[0-9a-f]{16}$"},
+        "publicKeySha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+      }
+    },
+    "signatureAlgorithm": {"const": "Ed25519"},
+    "signature": {"type": "string", "pattern": "^[A-Za-z0-9_-]{86}$"}
+  }
+}

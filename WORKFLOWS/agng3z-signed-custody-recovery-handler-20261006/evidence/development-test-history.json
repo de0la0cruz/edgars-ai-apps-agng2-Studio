@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "1.0.0",
+  "developmentRuns": [
+    {
+      "run": 1,
+      "result": "RUNNER_DID_NOT_START_TEST_FILE_PERMISSION_DISCOVERY",
+      "liveMutation": false
+    },
+    {
+      "run": 2,
+      "result": "RUNNER_DID_NOT_START_TEST_FILE_PERMISSION_DISCOVERY",
+      "liveMutation": false
+    },
+    {
+      "run": 3,
+      "tests": 51,
+      "passed": 48,
+      "failed": 3,
+      "findings": [
+        "SQLite row null-prototype assertion mismatch",
+        "Fixture directory Node write permission missing",
+        "Node filesystem permission did not prevent native SQLite read-only open"
+      ],
+      "liveDatabaseProbe": {
+        "openedReadOnly": true,
+        "queries": 0,
+        "writes": 0,
+        "childExited": true
+      },
+      "ownerPrivateKeyRead": false
+    },
+    {
+      "run": 4,
+      "result": "OS_SANDBOX_DENIED_ANCESTOR_METADATA_TESTS_NOT_STARTED",
+      "liveMutation": false
+    },
+    {
+      "run": 5,
+      "tests": 51,
+      "passed": 51,
+      "failed": 0,
+      "osSandbox": true
+    },
+    {
+      "run": 6,
+      "tests": 60,
+      "passed": 60,
+      "failed": 0,
+      "osSandbox": true
+    }
+  ],
+  "finalRuns": [
+    {
+      "tests": 61,
+      "passed": 61,
+      "failed": 0,
+      "osSandbox": true
+    },
+    {
+      "tests": 61,
+      "passed": 61,
+      "failed": 0,
+      "osSandbox": true
+    }
+  ],
+  "note": "Final evidence does not relabel earlier failed isolation probe. Test fixture directories were removed after close; no production data was removed or changed."
+}
+

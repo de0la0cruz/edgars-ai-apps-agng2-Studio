@@ -1,0 +1,26 @@
+{
+  "schema": "cerg.perimeter.fixture-plan.v1",
+  "scope": "OFFLINE_FIXTURE_ONLY",
+  "request_ref": {
+    "path": "requests/qm-tasks.json",
+    "sha256": "cec0cdd29e8ee89cce8940bb71792af9771d3ac6332fed3b3da29eeabcd6a1fd",
+    "bytes": 981
+  },
+  "request_id": "fixture-qm-tasks",
+  "integration": "QM_TASKS",
+  "operation": "READ_DELIVERY_VIEW",
+  "fixture_ref": {
+    "path": "fixtures/qm-tasks.json",
+    "sha256": "cf9e6bafe35cda166173c5dd88b16948fc07832e14fff01ee3f76500c758591f",
+    "bytes": 251
+  },
+  "expires_at": "2099-01-01T00:00:00Z",
+  "effects": {
+    "network": 0,
+    "filesystem": 0,
+    "core": 0
+  },
+  "green": false,
+  "live": false,
+  "plan_sha256": "3faefcebe9b5c3119c6f3738fdfbd290cc2ff51598924b4310a91b2985d577d8"
+}

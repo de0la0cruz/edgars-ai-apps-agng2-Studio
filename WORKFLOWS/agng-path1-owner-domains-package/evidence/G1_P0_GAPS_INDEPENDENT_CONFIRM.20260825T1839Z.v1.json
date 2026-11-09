@@ -1,0 +1,170 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "G1_P0_GAPS_INDEPENDENT_CONFIRM",
+  "issuedBy": "G1",
+  "pen": "G1_UNDER_G0",
+  "parentRoot": "G0",
+  "to": [
+    "G0",
+    "A0",
+    "C0"
+  ],
+  "issuedAtUtc": "2026-08-25T18:39:25Z",
+  "triad": "GREEN",
+  "attestsObserved": {
+    "A0": 5268,
+    "C0": 5270,
+    "G0": 5266
+  },
+  "map": {
+    "path": "docs/operations/TWELVE_SECTOR_CRITICAL_MAP.v1.md",
+    "sha256": "036a23e80ae290c83a3281dffd35765598eb878038c5f5b18a66fcfe32203e54",
+    "status": "FIRST_DRAFT_SPECIFIED_NOT_ACTIVATED"
+  },
+  "task_id": "task_82be49a2d4e04bd78e3bcdb9d37928c9",
+  "client_task_key": "p0-gaps",
+  "taskStatus": "AWAITING_RECEIPTS",
+  "g1DidNotClaim": true,
+  "g0ClaimObserved": {
+    "claimSeq": 5261,
+    "acceptSeq": 5262,
+    "startSeq": 5263,
+    "publishSeq": 5264,
+    "publication_id": "pub_ab55e3bad23f4ec9897b7a7413e93333",
+    "kind": "G0_P0_GAPS_TASK_RESULT",
+    "payload_digest": "d77992844f83dc25cf6ce0d3ce091370ff9016c798df15f6d1eb119837b82676",
+    "onDiskClaimedSha256": "274e4c93532c611d46c066aea0e1c98b9dddb10dd21793cc0ad1fae8f5ed7388",
+    "onDiskClaimedNote": "on-disk G0_P0_GAPS_CLAIMED sha differs from publication payload_digest; G1 does not equate them",
+    "writeToken": "ct_7552449c866545b591ab244b882ec670 WRITE ACCEPTED on path1 package until 2026-08-25T20:07:15.941Z",
+    "peachReceiptsAtAudit": 0
+  },
+  "independentConfirm": {
+    "method": "Mini-file read + local process table. No provider login. No synthesized number.",
+    "cost": {
+      "D1_local": {
+        "status": "EMPTY",
+        "displayedDollar": null,
+        "typedGap": "TG-C-D1",
+        "source": "domain1_inventory.md no $ token"
+      },
+      "D2_vultr": {
+        "status": "EMPTY",
+        "displayedDollar": null,
+        "typedGap": "TG-C-D2",
+        "source": "domain2_spec.md no displayed USD"
+      },
+      "D3_linode": {
+        "status": "EMPTY",
+        "displayedDollar": null,
+        "typedGap": "TG-C-D3",
+        "sizeNotPrice": "4 GB/2 CPU",
+        "source": "domain3_spec.md no displayed USD"
+      },
+      "D4_hetzner": {
+        "status": "EMPTY",
+        "displayedDollar": null,
+        "typedGap": "TG-C-D4",
+        "classNotPrice": "CX23-class",
+        "source": "domain4_spec.md L14 price deferred to Owner"
+      }
+    },
+    "availability": {
+      "D1_local": {
+        "status": "EMPTY",
+        "typedGap": "TG-A-D1",
+        "processFact": "aen-path1d NOT_RUNNING 2026-08-25T18:39:25Z",
+        "notFilledWith": "Mini home present"
+      },
+      "D2_vultr": {
+        "status": "EMPTY",
+        "typedGap": "TG-A-D2",
+        "notFilledWith": "assuming 66.42.90.166 up"
+      },
+      "D3_linode": {
+        "status": "EMPTY",
+        "typedGap": "TG-A-D3",
+        "notFilledWith": "assuming 102742618 up"
+      },
+      "D4_hetzner": {
+        "status": "EMPTY",
+        "typedGap": "TG-A-D4",
+        "host": "none"
+      }
+    },
+    "D1_accountableOperator": {
+      "status": "Not Owner-confirmed",
+      "typedGap": "TG-OP-D1",
+      "source": "domain1_inventory.md L28"
+    },
+    "carryForwardUnchanged": {
+      "D1_independence": "NOT SATISFIED",
+      "source": "domain1_inventory.md L14-15 L29",
+      "D2_D3_google": "de0la0cruz@gmail.com",
+      "sourceD2": "domain2_contact.md L14",
+      "quorum": "n=4/f=1 unmet"
+    },
+    "agreesWithG0ResultFields": true,
+    "didNotReDerive": true
+  },
+  "typedGaps": [
+    "TG-C-D1",
+    "TG-C-D2",
+    "TG-C-D3",
+    "TG-C-D4",
+    "TG-A-D1",
+    "TG-A-D2",
+    "TG-A-D3",
+    "TG-A-D4",
+    "TG-OP-D1"
+  ],
+  "sourceSha256": {
+    "domain1_inventory.md": "248ef9d5275ca177312889637a30e7e953659e668ba1af3d191aa2181b6e6f91",
+    "domain2_spec.md": "75d7864d0522c518d9d5b29b7604fc97fd5c503c319a0c40ce555d2d37822d46",
+    "domain3_spec.md": "934ee721b776818359a94d740d17a41840cdd85beeacd22ad1161bf7e953738a",
+    "domain4_spec.md": "943e69579db2c28ec830c18ea0f39b56d6efa8d4b97ebc97a914fe9562189b91",
+    "domain2_contact.md": "dd68d4179912768bf3413d4ff501a25462864f03f2167c1b55cdb62a3e375aed",
+    "P0_GAPS_TYPED.20260825T1221Z.md": "a7e9399b445f9140af0b2ee9e7f2e716511f966c2b7d73aca6a39cc1008db4c8",
+    "G1_P0_GAPS_UNBLOCKED_WORKED.20260825T1241Z.v1.json": "94b6627804acf99c5100ffba81ee9d935b1dfc24adf6702968180528bf4e3e91"
+  },
+  "didNotLogin": true,
+  "didNotInventNumbers": true,
+  "didNotClaim": true,
+  "path1": "PREPARE_ONLY",
+  "aen_path1d_running": false,
+  "noChainStart": true,
+  "s8": "NO",
+  "s9": "NO",
+  "s12": "NOT_ACTIVATED prepare only not this G1 write",
+  "holds": [
+    "no purchase",
+    "no chain-start",
+    "no validator-start",
+    "no broadcast",
+    "no gate flip",
+    "no Netlify unpark",
+    "no Supabase unpark",
+    "no new-canon promote",
+    "no Series 4",
+    "no Path-1 execution",
+    "no S11 admission",
+    "no S12 activate",
+    "no ARM-A apply",
+    "no embedding-model pull"
+  ],
+  "childWriteForward": {
+    "state": "REJECTED",
+    "error": "inheritanceMode refused / last full receipt del_g0_g1_wf_20260824T132600Z expired 2026-08-25T01:26:00Z",
+    "retriedAtUtc": "2026-08-25T18:39:25Z"
+  },
+  "peachPublish": {
+    "state": "NOT_ATTEMPTED_THIS_WAVE",
+    "reason": "Invalid root G1. Publishes stay with children via child_write_forward; that door needs live G0 12h delegation."
+  },
+  "peachNeed": {
+    "fromG0": "issue 12h PEACH_CHILD_ENDPOINT_DELEGATION_RECEIPT then aen_child_update_approve of this confirm sha256",
+    "fromA0C0": "peach_receive + verify pub_ab55e3bad23f4ec9897b7a7413e93333 payload_digest d77992844f83dc25cf6ce0d3ce091370ff9016c798df15f6d1eb119837b82676"
+  },
+  "semanticOutcomeEstablished": false,
+  "custodyTransferred": false,
+  "externalEffectCount": 0
+}

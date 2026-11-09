@@ -1,0 +1,398 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:capp0:proposed:playable-run-plan:1",
+  "title": "PROPOSED CERG RASe LDLOMLAN run admission envelope",
+  "description": "Design contract only. Not installed in gragctl. Schema validation does not authorize execution or prove file hashes, custody, source membership, or semantic evidence.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "status",
+    "run_id",
+    "wave_set_id",
+    "request",
+    "source_selection",
+    "registry_binding",
+    "component_lock",
+    "routing_binding",
+    "role_map",
+    "custody",
+    "resource_profile",
+    "evidence_contract",
+    "audit_contract",
+    "derivation_mode",
+    "limits",
+    "output",
+    "acceptance",
+    "effects"
+  ],
+  "properties": {
+    "schema": {
+      "const": "agng.capp0.playable-run-plan.proposed.v1"
+    },
+    "status": {
+      "const": "PLAN_NOT_EXECUTION_AUTHORITY"
+    },
+    "run_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,127}$"
+    },
+    "wave_set_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,127}$"
+    },
+    "request": {
+      "$ref": "#/$defs/artifactRef"
+    },
+    "source_selection": {
+      "$ref": "#/$defs/artifactRef"
+    },
+    "registry_binding": {
+      "$ref": "#/$defs/artifactRef"
+    },
+    "component_lock": {
+      "$ref": "#/$defs/artifactRef"
+    },
+    "routing_binding": {
+      "$ref": "#/$defs/artifactRef"
+    },
+    "role_map": {
+      "$ref": "#/$defs/artifactRef"
+    },
+    "custody": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "writer",
+        "lease",
+        "currentness_proof",
+        "aen_epoch",
+        "aen_fence",
+        "allowed_effects"
+      ],
+      "properties": {
+        "writer": {
+          "const": "MINI/G0"
+        },
+        "lease": {
+          "$ref": "#/$defs/artifactRef"
+        },
+        "currentness_proof": {
+          "$ref": "#/$defs/artifactRef"
+        },
+        "aen_epoch": {
+          "type": "string",
+          "minLength": 1
+        },
+        "aen_fence": {
+          "type": "string",
+          "minLength": 1
+        },
+        "allowed_effects": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "STAGE_DELTA",
+              "STAGE_TYPED_GRAPH",
+              "BUILD_VECTOR_CACHE",
+              "ADMIT_GRAPH",
+              "EXPORT_GRAPH",
+              "REGISTER_CANDIDATE"
+            ]
+          }
+        }
+      }
+    },
+    "resource_profile": {
+      "$ref": "#/$defs/artifactRef"
+    },
+    "evidence_contract": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "graph_schema",
+        "task_schema",
+        "result_schema",
+        "cerg_schema_manifest",
+        "required_lenses"
+      ],
+      "properties": {
+        "graph_schema": {
+          "$ref": "#/$defs/artifactRef"
+        },
+        "task_schema": {
+          "$ref": "#/$defs/artifactRef"
+        },
+        "result_schema": {
+          "$ref": "#/$defs/artifactRef"
+        },
+        "cerg_schema_manifest": {
+          "$ref": "#/$defs/artifactRef"
+        },
+        "required_lenses": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 5,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "REGISTRY",
+              "EXCHANGE",
+              "ASTSP",
+              "SSE",
+              "RASE_SPARK"
+            ]
+          }
+        }
+      }
+    },
+    "audit_contract": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "contract",
+        "auditor_endpoint",
+        "eligibility_proof",
+        "one_designated_auditor"
+      ],
+      "properties": {
+        "contract": {
+          "$ref": "#/$defs/artifactRef"
+        },
+        "auditor_endpoint": {
+          "type": "string",
+          "minLength": 1
+        },
+        "eligibility_proof": {
+          "$ref": "#/$defs/artifactRef"
+        },
+        "one_designated_auditor": {
+          "const": true
+        }
+      }
+    },
+    "derivation_mode": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "product_mode",
+        "canon",
+        "provider_policy",
+        "compatibility_review",
+        "publication_permitted"
+      ],
+      "properties": {
+        "product_mode": {
+          "enum": [
+            "LOCAL_ENGINEERING_CANDIDATE_NON_CANONICAL",
+            "EDGAR_CANONICAL_DERIVATION"
+          ]
+        },
+        "canon": {
+          "$ref": "#/$defs/artifactRef"
+        },
+        "provider_policy": {
+          "$ref": "#/$defs/artifactRef"
+        },
+        "compatibility_review": {
+          "$ref": "#/$defs/artifactRef"
+        },
+        "publication_permitted": {
+          "const": false
+        }
+      }
+    },
+    "limits": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "max_graph_nodes",
+        "max_resonance_neighbors",
+        "max_context_tokens",
+        "max_embedding_batch",
+        "max_generation_output_tokens",
+        "max_elapsed_seconds",
+        "max_new_output_bytes",
+        "max_revisions",
+        "max_task_retries"
+      ],
+      "properties": {
+        "max_graph_nodes": {
+          "type": "integer",
+          "minimum": 20,
+          "maximum": 2000
+        },
+        "max_resonance_neighbors": {
+          "type": "integer",
+          "minimum": 3,
+          "maximum": 100
+        },
+        "max_context_tokens": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_embedding_batch": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_generation_output_tokens": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_elapsed_seconds": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_new_output_bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_revisions": {
+          "const": 1
+        },
+        "max_task_retries": {
+          "const": 1
+        }
+      }
+    },
+    "output": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "logical_run_root",
+        "resolved_run_root",
+        "root_identity_proof",
+        "create_once",
+        "candidate_status"
+      ],
+      "properties": {
+        "logical_run_root": {
+          "$ref": "#/$defs/absolutePath"
+        },
+        "resolved_run_root": {
+          "$ref": "#/$defs/absolutePath"
+        },
+        "root_identity_proof": {
+          "$ref": "#/$defs/artifactRef"
+        },
+        "create_once": {
+          "const": true
+        },
+        "candidate_status": {
+          "const": "PROPOSED_NOT_CANONICAL_NOT_APPROVED"
+        }
+      }
+    },
+    "acceptance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "frozen_thresholds",
+        "blind_probe_manifest",
+        "require_all_seven_cerg_controls",
+        "require_five_exact_results",
+        "require_independent_audit",
+        "require_source_unchanged",
+        "require_resource_release",
+        "require_repeatability_proof"
+      ],
+      "properties": {
+        "frozen_thresholds": {
+          "$ref": "#/$defs/artifactRef"
+        },
+        "blind_probe_manifest": {
+          "$ref": "#/$defs/artifactRef"
+        },
+        "require_all_seven_cerg_controls": {
+          "const": true
+        },
+        "require_five_exact_results": {
+          "const": true
+        },
+        "require_independent_audit": {
+          "const": true
+        },
+        "require_source_unchanged": {
+          "const": true
+        },
+        "require_resource_release": {
+          "const": true
+        },
+        "require_repeatability_proof": {
+          "const": true
+        }
+      }
+    },
+    "effects": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path1_control",
+        "signing",
+        "new_keys",
+        "chain_broadcast",
+        "source_mutation",
+        "registry_mutation",
+        "canon_promotion",
+        "sector_green_claim"
+      ],
+      "properties": {
+        "path1_control": {
+          "const": false
+        },
+        "signing": {
+          "const": false
+        },
+        "new_keys": {
+          "const": false
+        },
+        "chain_broadcast": {
+          "const": false
+        },
+        "source_mutation": {
+          "const": false
+        },
+        "registry_mutation": {
+          "const": false
+        },
+        "canon_promotion": {
+          "const": false
+        },
+        "sector_green_claim": {
+          "const": false
+        }
+      }
+    }
+  },
+  "$defs": {
+    "absolutePath": {
+      "type": "string",
+      "pattern": "^/"
+    },
+    "artifactRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "file_sha256",
+        "bytes"
+      ],
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/absolutePath"
+        },
+        "file_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    }
+  },
+  "$comment": "Runtime validator MUST also check: exactly eight unique S13 component bindings; v2 OrchestrationRequest strict validation; unique source revisions and actual byte/line membership; safe realpath containment and single alias target; all referenced hashes; legal G0 endpoint/current epoch/fence/time/scope; fresh measured M06 admissions; independent auditor eligibility; EDC-02 compatibility; immutable checkpoint/effect reconciliation. Reject . and .. and reserved control identifiers even if the lexical ID pattern accepts them."
+}

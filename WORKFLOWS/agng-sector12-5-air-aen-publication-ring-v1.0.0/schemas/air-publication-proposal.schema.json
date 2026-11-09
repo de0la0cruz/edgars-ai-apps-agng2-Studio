@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/sector12-5/air-publication-proposal.schema.json",
+  "title": "Air-authored AEN publication proposal",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "protocol", "proposalId", "originEndpoint", "counterpartEndpoint", "approverRoot", "createdAtUtc", "expiresAtUtc", "chainId", "genesisSha256", "task", "publication", "expectedPoststate", "authorityAssertions"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR12_5_AIR_PUBLICATION_PROPOSAL"},
+    "protocol": {"const": "AGNG-SECTOR12.5-AIR-AEN-PUBLICATION-RING/1.0.0"},
+    "proposalId": {"type": "string", "pattern": "^s125prop_[0-9a-f]{32}$"},
+    "originEndpoint": {"type": "string", "pattern": "^AIR/[ACG][0-9]+$"},
+    "counterpartEndpoint": {"type": "string", "pattern": "^MINI/[ACG][0-9]+$"},
+    "approverRoot": {"enum": ["MINI/A0", "MINI/C0", "MINI/G0"]},
+    "createdAtUtc": {"type": "string", "format": "date-time"},
+    "expiresAtUtc": {"type": "string", "format": "date-time"},
+    "chainId": {"type": "string", "minLength": 1},
+    "genesisSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "task": {"type": "object"},
+    "publication": {"type": "object"},
+    "expectedPoststate": {"type": "object"},
+    "authorityAssertions": {
+      "const": {"airAuthorshipEstablished": true, "airApprovalGranted": false, "airSignaturePresent": false, "airBroadcastBeforeRootApprovalAllowed": false, "canonicalMiniWriteEstablished": false}
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "urn:agng:peach:flat-inbox-ingress-cursor:v1", "type": "object", "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "rootId", "baselineSha256", "revision", "processed", "updatedAtUtc", "secretMaterialIncluded"],
+  "properties": {"schemaVersion": {"const": "1.0.0"}, "documentClass": {"const": "PEACH_FLAT_INBOX_INGRESS_CURSOR"}, "rootId": {"enum": ["A0", "C0", "CUR0", "G0"]}, "baselineSha256": {"$ref": "#/$defs/sha"}, "revision": {"type": "integer", "minimum": 0}, "processed": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["sourceFilename", "sourceSha256", "byteCount", "mtimeMs", "status", "receiptSha256"], "properties": {"sourceFilename": {"type": "string"}, "sourceSha256": {"$ref": "#/$defs/sha"}, "byteCount": {"type": "integer", "minimum": 0}, "mtimeMs": {"type": "integer", "minimum": 0}, "status": {"enum": ["PUBLISHED_READY_LAST", "IDENTICAL_ALREADY_PUBLISHED", "QUARANTINED"]}, "receiptSha256": {"$ref": "#/$defs/sha"}}}}, "updatedAtUtc": {"type": "string", "format": "date-time"}, "secretMaterialIncluded": {"const": false}},
+  "$defs": {"sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

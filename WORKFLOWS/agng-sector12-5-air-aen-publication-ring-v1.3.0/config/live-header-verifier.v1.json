@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR12_5_LIVE_HEADER_VERIFIER_BINDING",
+  "status": "SOURCE_SUCCESSOR_CANDIDATE_NOT_BOUND",
+  "enabled": false,
+  "packageVersion": "1.3.0",
+  "predecessor": {
+    "root": "../agng-sector12-5-air-aen-publication-ring-v1.2.0",
+    "manifestSha256": "76cfe38647e439ed9c5acfbd725d6ef2a39bc82b47915289bc496fa49ffb52e8",
+    "manifestEntries": 36
+  },
+  "executable": {
+    "path": "bin/agng-complete-light-client-darwin-arm64",
+    "sha256": "2f73c28acc79b6f7f1635a50ff82dace49f3b7f943a21e4e553f43aaded4d489",
+    "platform": "darwin-arm64",
+    "regularFileRequired": true,
+    "executableRequired": true,
+    "symlinkForbidden": true
+  },
+  "policy": {
+    "path": "config/light-client-policy.v1.json",
+    "sha256": "80393ad06ec39ad37f2430fd395247814abef29f2cacb67031ca09f5e621346a"
+  },
+  "sources": {
+    "cmd/agng-complete-light-client/main.go": "61c6c5e1148213a057149796c1f648120f59a27f63ccd484c0230748f18b34d5",
+    "internal/lightclient/config.go": "d3508feb5f80377b1836d46b331551fbf8c02aade6e76a4d00196b8f9cb9d011",
+    "internal/lightclient/provider.go": "7fa959887c9e50f58fbd1ba344fedc45defcad6782e9c3e775aa9f741d417401",
+    "internal/lightclient/result.go": "b61d78b33e138839d24d29601a789827fd5267bc0656568adf80a3dccea9483c",
+    "internal/lightclient/store.go": "f426a15ecfc5da1a75f17e5e955432f5266567ead77fce443149610a2dcf56f9",
+    "internal/lightclient/verifier.go": "1d97697884fb04e7e9fe848d9f9434cd112e33e0f1051aa0f6e7190802fa957c",
+    "src/cli.mjs": "66603ca8859d09f7fbe9633683ac97d1ade7dd38458049ea2f7434d32a908e20",
+    "src/live-header-verifier.mjs": "ab6a7de0eb363e2e29bb08f20c01693665f757c546cbec5fb695ec2b4a94d285",
+    "src/native-product-transaction.mjs": "11f6a4411620bc146e2bd8e23fb571313352bfae23ce37111ed21858d7d3fa44",
+    "src/security.mjs": "96066adb6dafbb67c0df170f3b421b9d56af969f25cddfb0c7c00f455f4d2191"
+  },
+  "process": {
+    "timeoutMs": 15000,
+    "maxOutputBytes": 1048576,
+    "stderrAllowed": false,
+    "shell": false,
+    "minimalEnvironment": true,
+    "storeRoot": "/private/tmp/agng-sector12-5-light-client-owner-bound-store-required"
+  },
+  "chain": {
+    "chainId": "agng-aen-value-1",
+    "genesisSha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "gateways": [
+    { "domainId": "local", "role": "primary", "baseUrl": "https://local-unbound.invalid", "public": true, "readOnly": true, "broadcastAllowed": false },
+    { "domainId": "air", "role": "witness", "baseUrl": "https://air-unbound.invalid", "public": true, "readOnly": true, "broadcastAllowed": false },
+    { "domainId": "linode-chicago", "role": "witness", "baseUrl": "https://linode-chicago-unbound.invalid", "public": true, "readOnly": true, "broadcastAllowed": false }
+  ],
+  "trust": {
+    "trustingPeriodSeconds": 86400,
+    "primaryRequired": 1,
+    "witnessesRequired": 2
+  },
+  "proof": {
+    "completeLightClient": false,
+    "cryptographicHeaderVerificationPerformed": false,
+    "productInclusionProven": false,
+    "gate4Pass": false,
+    "green": false,
+    "live": false
+  }
+}

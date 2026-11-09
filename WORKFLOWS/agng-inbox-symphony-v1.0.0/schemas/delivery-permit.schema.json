@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:inbox-symphony:delivery-permit:1.0.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "document_class", "intent_id", "target_lane", "capsule_sha256", "effect_class", "issued_at_utc", "expires_at_utc", "approval_receipt_sha256", "activation_publication_sha256", "one_shot"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"}, "document_class": {"const": "INBOX_SYMPHONY_ONE_SHOT_DELIVERY_PERMIT"}, "intent_id": {"type": "string", "pattern": "^isint_[0-9a-f]{32}$"}, "target_lane": {"type": "string", "pattern": "^(MINI|AIR)/[A-Z][A-Z0-9_-]{0,31}$"}, "capsule_sha256": {"$ref": "#/$defs/sha256"}, "effect_class": {"type": "string", "minLength": 1, "maxLength": 64}, "issued_at_utc": {"type": "string", "format": "date-time"}, "expires_at_utc": {"type": "string", "format": "date-time"}, "approval_receipt_sha256": {"$ref": "#/$defs/sha256"}, "activation_publication_sha256": {"$ref": "#/$defs/sha256"}, "one_shot": {"const": true}
+  },
+  "$defs": {"sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

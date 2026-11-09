@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector12/source-binding.v1.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "status", "regularExpressionRegistry", "corpus", "runtime"],
+  "properties": {
+    "schemaVersion": { "const": "1.0" },
+    "documentClass": { "const": "SECTOR12_SOURCE_BINDING" },
+    "status": { "enum": ["HOST_BINDING_REQUIRED", "BOUND_NOT_ACTIVE", "ACTIVE"] },
+    "regularExpressionRegistry": {
+      "type": "object",
+      "required": ["relativePath", "expectedSha256", "readOnly"],
+      "properties": {
+        "relativePath": { "type": "string", "minLength": 1 },
+        "expectedSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "expectedSizeBytes": { "type": ["integer", "null"], "minimum": 1 },
+        "readOnly": { "const": true }
+      }
+    },
+    "corpus": { "type": "object" },
+    "runtime": { "type": "object" }
+  }
+}

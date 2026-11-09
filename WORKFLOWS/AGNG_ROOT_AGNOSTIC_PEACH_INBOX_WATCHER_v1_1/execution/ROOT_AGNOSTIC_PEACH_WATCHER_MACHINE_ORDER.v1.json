@@ -1,0 +1,111 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "AGNG_ROOT_AGNOSTIC_PEACH_WATCHER_MACHINE_ORDER",
+  "status": "DIRECT_OWNER_AUTHORIZED_ROOT_LOCAL_INSTALLATION",
+  "owner": "Edgar de la Cruz",
+  "protocolId": "AGNG_ROOT_AGNOSTIC_PEACH_INBOX_WATCHER_V1_1",
+  "rootLaw": {
+    "supportedRootIds": ["A0", "C0", "CUR0", "G0"],
+    "oneWatcherPerRoot": true,
+    "globalMultiRootWatcherForbidden": true,
+    "selfIdentityMustComeFromAuthenticatedLocalControlPlane": true,
+    "currentHandshakeCustodyProofRequired": true,
+    "ownerDesignatedCandidateRootsRequiringLocalProof": ["A0", "C0", "G0"],
+    "conditionalRoot": "CUR0",
+    "conditionalRootDormantUntilHandshakeCustodyGreen": true
+  },
+  "messageLaw": {
+    "documentClass": "PEACH_REFERENTIAL_INBOX_MESSAGE",
+    "bodyEmbedded": false,
+    "subjectIsPackagePathAtManifestDigest": true,
+    "chatAuthoritative": false,
+    "transportAcceptanceSemanticEffectCount": 0,
+    "messageSuppliedShellForbidden": true,
+    "absoluteOrTraversalPathForbidden": true,
+    "readyMarkerPublishedLast": true,
+    "sidecarAndTwoStableObservationsRequired": true,
+    "secretMaterialCount": 0
+  },
+  "outboxAndPeerRouteLaw": {
+    "peerDestinationComesOnlyFromConfiguredRoute": true,
+    "senderOutboxJournalRequired": true,
+    "recipientReadyMarkerPublishedLast": true,
+    "arbitraryDestinationArgumentForbidden": true,
+    "oneRootNeverRewritesAnotherRootsRunState": true,
+    "everyPeerRouteEndsInIncoming": true,
+    "flatPeerRouteForbidden": true
+  },
+  "flatInboxIngressLaw": {
+    "canonicalWatcherIngress": ".agng/inbox/<root>/incoming/",
+    "existingFlatBacklogBaselineRequired": true,
+    "existingFlatBacklogReplayCount": 0,
+    "postBaselineExactReferentialPeachMayBeRepublished": true,
+    "matchingSidecarRequired": true,
+    "readyMarkerPublishedLast": true,
+    "flatSourceRetained": true,
+    "baselineFilenameMutationQuarantined": true,
+    "nonReferentialFlatAutoExecutionAllowed": false,
+    "historicalWorkRequiresAuthorizedSenderReissue": true,
+    "secondBridgeDaemonForbidden": true
+  },
+  "rootAgentLaw": {
+    "readyItemIsSemanticAuthorization": false,
+    "watcherExecutesCommands": false,
+    "authenticatedResidentRootAgentClaims": true,
+    "claimExecuteCompleteAreDistinct": true,
+    "authorityRereadBeforeExecution": true,
+    "unknownExternalOutcomeQuarantinesOverlap": true
+  },
+  "priorityOrder": [
+    "P0_SAFETY_OR_UNKNOWN_RECONCILIATION",
+    "P1_CRITICAL_PATH_TO_PUBLIC_LIVE",
+    "P2_BLOCKING_PREDECESSOR_OR_REPLY",
+    "P3_NORMAL_AUTHORIZED_WORKFLOW",
+    "P4_MAINTENANCE"
+  ],
+  "handlerTable": {
+    "TRANSPORT_ONLY": "ACCEPT_TRANSPORT_RECEIPT_NO_READY_ITEM",
+    "READ_ONLY_AUDIT_OR_QUERY": "READY_AFTER_PACKAGE_AND_DEPENDENCY_VERIFICATION",
+    "AUTHORIZED_WORKFLOW_PACKAGE": "READY_AFTER_HANDSHAKE_AUTHORITY_EXECUTOR_SCOPE_FENCE_AND_DEPENDENCY_VERIFICATION",
+    "RESULT_OR_REPLY_REFERENCE": "CORRELATE_AND_REOPEN_EXACT_WAITING_FRONTIER",
+    "LEDGER_ANCHOR_REQUEST": "HOLD_UNTIL_TYPED_CHAIN_ADAPTER_AND_SIGNER_POLICY_CURRENT",
+    "UNKNOWN": "QUARANTINE_ZERO_EFFECT"
+  },
+  "ledgerLaw": {
+    "localHashChainAlwaysRequired": true,
+    "defaultAnchorState": "PENDING_CHAIN_ANCHOR",
+    "fullWorkflowBodyOnChainForbidden": true,
+    "secretMaterialOnChainForbidden": true,
+    "typedAuditAnchorTransactionRequired": true,
+    "memoTransferFallbackForbidden": true,
+    "broadcastIsNotCommit": true,
+    "unknownAnchorOutcomeFreezesBatch": true
+  },
+  "resourceLaw": {
+    "defaultPollIntervalMs": 15000,
+    "maximumIdlePollIntervalMs": 120000,
+    "nonrecursiveReadyMarkerScan": true,
+    "cursorAvoidsHistoricalReparse": true,
+    "nativeWatchIsHintOnly": true,
+    "modelInvocationPerPollForbidden": true,
+    "heavyWorkDefersAtLoadBarrier": true,
+    "transportAndSafetyDrainContinueAtLoadBarrier": true
+  },
+  "waves": [
+    {"wave": 0, "id": "PACKAGE_AND_ROOT_DISCOVERY", "effectClass": "READ_ONLY", "terminal": "PEACH_WATCHER_PACKAGE_AND_ROOT_DISCOVERY_GREEN"},
+    {"wave": 1, "id": "HANDSHAKE_CUSTODY_PREREQUISITE", "effectClass": "READ_ONLY", "green": "ROOT_HANDSHAKE_CUSTODY_GATE_CURRENT", "dormant": "DORMANT_AWAITING_CURRENT_HANDSHAKE_CUSTODY"},
+    {"wave": 2, "id": "ROOT_LOCAL_NAMESPACE_AND_TRUST_ROOTS", "effectClass": "LOCAL_CONTROL_PLANE_WRITE", "terminal": "ROOT_LOCAL_PEACH_NAMESPACE_GREEN"},
+    {"wave": 3, "id": "REFERENTIAL_TRANSPORT_AND_FLAT_INGRESS_REPAIR", "effectClass": "LOCAL_TRANSPORT", "terminal": "REFERENTIAL_PEACH_INCOMING_AND_NO_REPLAY_TRANSPORT_GREEN"},
+    {"wave": 4, "id": "CURSOR_CLASSIFICATION_AND_SCHEDULER", "effectClass": "LOCAL_CONTROL_PLANE_WRITE", "terminal": "PEACH_DRAIN_AND_READY_FRONTIER_GREEN"},
+    {"wave": 5, "id": "RESIDENT_ROOT_AGENT_EXECUTION_BRIDGE", "effectClass": "LOCAL_EXECUTION_ADAPTER", "terminal": "ROOT_AGENT_EXECUTION_BRIDGE_GREEN"},
+    {"wave": 6, "id": "QUERY_REPLY_WAIT_AND_STATUS", "effectClass": "PEACH_TRANSPORT", "terminal": "PEACH_QUERY_REPLY_WAIT_RESUME_GREEN"},
+    {"wave": 7, "id": "AUDIT_LEDGER_AND_CHAIN_ADAPTER_CLASSIFICATION", "effectClass": "LOCAL_LEDGER_WRITE_AND_READ_ONLY_CHAIN_PROBE", "terminal": "PEACH_LEDGER_BACKLOG_GREEN"},
+    {"wave": 8, "id": "ADVERSARIAL_AND_LOAD_TESTS", "effectClass": "LOCAL_TEST", "terminal": "PEACH_WATCHER_ADVERSARIAL_AND_RESOURCE_GREEN"},
+    {"wave": 9, "id": "REAL_NON_TTY_CANARY", "effectClass": "NO_EXTERNAL_EFFECT_CANARY", "terminal": "REFERENTIAL_CANARY_DUAL_END_GREEN"},
+    {"wave": 10, "id": "LOADED_SERVICE_AND_INDEPENDENT_AUDIT", "effectClass": "LOCAL_USER_SERVICE_INSTALL", "terminal": "PEACH_WATCHER_V1_1_INDEPENDENT_AUDIT_GREEN"},
+    {"wave": 11, "id": "ACTIVATION_AND_CONTINUOUS_DRAIN", "effectClass": "LOCAL_CONTROL_PLANE_ACTIVATION", "terminal": "PEACH_WATCHER_V1_1_ACTIVE_CURRENT_FLAT_INGRESS_REPAIRED"}
+  ],
+  "activeTerminal": "PEACH_WATCHER_V1_1_ACTIVE_CURRENT_FLAT_INGRESS_REPAIRED",
+  "dormantTerminal": "DORMANT_AWAITING_CURRENT_HANDSHAKE_CUSTODY",
+  "packageLiveEffectCount": 0
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR12_5_POLICY",
+  "protocol": "AGNG-SECTOR12.5-AIR-AEN-PUBLICATION-RING/1.0.0",
+  "status": "OWNER_ISSUED_LIVE_SUCCESSOR_ADDENDUM_NOT_YET_BOUND",
+  "lineage": {
+    "extends": [
+      "AGNG-SECTOR9-PEER-FABRIC/1.0.0",
+      "AGNG-SECTOR10-COMPUTER-USE-CUSTODY/1.0.0",
+      "AGNG-SECTOR11-DUAL-HOST-MIRROR/1.0.0",
+      "REGEX-ASTsp-SSE/1.0.0"
+    ],
+    "writeForward": true,
+    "rewritesHistoricalReceipts": false
+  },
+  "topology": {
+    "canonicalHost": "MINI",
+    "publicationAuthors": "ALL_NINE_BOUND_AIR_LANES",
+    "approvers": ["MINI/A0", "MINI/C0", "MINI/G0"],
+    "exactCounterpartVerificationRequired": true,
+    "domainRootApprovalRequired": true
+  },
+  "authority": {
+    "airMayAuthorAenPublication": true,
+    "airMayApprove": false,
+    "airMaySign": false,
+    "airMayHoldSignerKey": false,
+    "airMayBroadcastExactMiniSignedTxRaw": true,
+    "airMayBroadcastUnsignedOrModifiedBytes": false,
+    "miniRootsAreOnlyApprovers": true,
+    "rootApprovalMaterializesExactOneShotBroadcastPermit": true,
+    "relayReceiptMintsAuthority": false
+  },
+  "scope": {
+    "allowlistedAenPublicationMessagesOnly": true,
+    "publicCommitmentsPreferred": true,
+    "fullPrivateCorpusOnPublicChainAllowed": false,
+    "bankTransferAllowed": false,
+    "stakingAllowed": false,
+    "governanceAllowed": false,
+    "validatorOperationAllowed": false,
+    "authzOrFeegrantAllowed": false,
+    "ibcAllowed": false,
+    "contractAdminOrUpgradeAllowed": false
+  },
+  "effects": {
+    "signAndBroadcastRemainSeparateRecordedFacts": true,
+    "secondInteractiveApprovalAfterExactRootApprovalRequired": false,
+    "checkTxIsCommitment": false,
+    "unknownOutcomeAutoRetryAllowed": false,
+    "finalityRequiresLightClientAndApplicationReadback": true
+  }
+}

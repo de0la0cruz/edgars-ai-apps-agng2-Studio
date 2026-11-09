@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>HOST_BOUND_LABEL</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>HOST_BOUND_NODE_PATH</string>
+    <string>HOST_BOUND_PACKAGE_PATH/src/cli.mjs</string>
+    <string>serve</string>
+    <string>--config</string><string>HOST_BOUND_CONFIG_PATH</string>
+    <string>--policy</string><string>HOST_BOUND_PACKAGE_PATH/config/policy.v1.json</string>
+  </array>
+  <key>WorkingDirectory</key><string>HOST_BOUND_PROJECT_ROOT</string>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><dict><key>SuccessfulExit</key><false/></dict>
+  <key>ThrottleInterval</key><integer>10</integer>
+  <key>StandardOutPath</key><string>HOST_BOUND_RUNTIME_ROOT/logs/service.stdout.log</string>
+  <key>StandardErrorPath</key><string>HOST_BOUND_RUNTIME_ROOT/logs/service.stderr.log</string>
+</dict>
+</plist>

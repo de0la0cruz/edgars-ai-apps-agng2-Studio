@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector14.2/takeover-receipt.v1.json",
+  "title": "Fenced canonical-host takeover receipt",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "predecessor_host_binding_sha256", "successor_host_binding_sha256", "last_trusted_aen_head_sha256", "prior_fence", "successor_fence", "outstanding_effect_quarantine_sha256", "owner_ratification_sha256", "a0_audit_sha256", "c0_transition_sha256", "g0_admission_sha256", "predecessor_state", "canary_sha256", "status"],
+  "properties": {
+    "schema": {"const": "agng.sector14.2.takeover-receipt.v1"},
+    "predecessor_host_binding_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "successor_host_binding_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "last_trusted_aen_head_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "prior_fence": {"type": "integer", "minimum": 0},
+    "successor_fence": {"type": "integer", "minimum": 1},
+    "outstanding_effect_quarantine_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "owner_ratification_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "a0_audit_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "c0_transition_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "g0_admission_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "predecessor_state": {"enum": ["FENCED_STANDBY", "QUARANTINED", "RETIRED"]},
+    "canary_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "status": {"const": "CANONICAL_HOST_TAKEOVER_ADMITTED"}
+  }
+}

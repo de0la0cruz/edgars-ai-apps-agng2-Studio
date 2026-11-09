@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "1.3.0",
+  "documentClass": "AGNG_ROOT_COREADER_MACHINE_ORDER",
+  "ownerTranscriptionCorrection": {
+    "misTranscribedTerm": "route",
+    "controllingTerm": "ROOT",
+    "appliesToEveryOccurrenceInOriginatingOwnerRequest": true,
+    "literalMessageRoutingIsTransportOnly": true
+  },
+  "canonicalAutonomousRoots": ["A0", "C0", "G0"],
+  "cursorPolicy": "OPTIONAL_BOUNDED_HARD_PEN_NEVER_REQUIRED_FOR_GREEN",
+  "inputClass": "PEACH_READY_WORK_ITEM",
+  "stateProgression": ["READY", "PINGED", "PRESENTED", "CO_READ_ACKNOWLEDGED", "DISPATCHED", "COMPLETED_OR_HELD"],
+  "mandatorySafeEdges": ["AFTER_TOOL_RESULT", "BEFORE_MUTATION", "BEFORE_COMMIT", "AFTER_TEST", "ATOMIC_STEP_COMMITTED", "BEFORE_EXTERNAL_EFFECT", "IDLE_HEARTBEAT"],
+  "dispositions": ["BLOCK_BEFORE_NEXT_MUTATION", "RUN_PARALLEL_NOW", "EXECUTE_AT_NEXT_SAFE_EDGE", "DEFER_UNTIL_ATOMIC_COMMIT", "HOLD_PENDING_DEPENDENCY", "READ_AND_ASSIMILATE_NO_EXECUTION", "QUARANTINE_CONFLICT_OR_UNKNOWN"],
+  "awarenessSlaSeconds": {"P0": 15, "P1": 60, "P2": 300, "P3": 900},
+  "substantivePolicy": {
+    "priorityRanksZeroThroughThree": "PING_REQUIRED",
+    "priorityRankFour": "NO_PING_UNLESS_EXPLICITLY_PROMOTED",
+    "unknownClassification": "PING_FAIL_CLOSED",
+    "transportOnly": "NO_ROOT_ATTENTION_PING"
+  },
+  "parallelGate": {
+    "authorityCurrent": true,
+    "dependenciesCurrent": true,
+    "writeAndEffectSurfacesDisjoint": true,
+    "executorCapacityAvailable": true,
+    "sharedAtomicCasOrPlanHeadMutation": false
+  },
+  "greenTerminal": "PEACH_ROOT_COREADER_V1_3_ACTIVE_RECURSIVE_AWARENESS_GREEN",
+  "greenPredicates": {
+    "substantiveReadyWithoutPingCount": 0,
+    "pendingUnpresentedPingCount": 0,
+    "unacknowledgedPresentationCount": 0,
+    "overdueUnpresentedPingCount": 0,
+    "overdueUnacknowledgedPresentationCount": 0,
+    "dueButUndispatchedCount": 0,
+    "rootHeartbeatCurrent": true,
+    "trustedRootAdapterCurrent": true,
+    "pingerHeartbeatCurrent": true,
+    "coReadGenerationLag": 0,
+    "messageSuppliedCommandExecutionCount": 0,
+    "secretMaterialCount": 0
+  },
+  "forbidden": ["EXECUTE_MESSAGE_SUPPLIED_COMMAND", "INFER_SEMANTIC_COMPLETION_FROM_TRANSPORT", "SILENTLY_DROP_OR_PARK_SUBSTANTIVE_READY_ITEM", "BUSY_LOOP", "CURSOR_REQUIRED_FOR_CANONICAL_GREEN", "UNAUTHORIZED_CUSTODY_GATE_COUNTER_DEPLOY_SIGN_OR_BROADCAST_EFFECT"]
+}

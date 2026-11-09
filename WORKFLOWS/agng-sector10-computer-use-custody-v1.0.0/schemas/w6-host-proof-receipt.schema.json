@@ -1,0 +1,196 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/w6-host-proof-receipt.v1.json",
+  "title": "Sector 10 non-effectful W6 host proof receipt",
+  "description": "Closed receipt for the ephemeral engine, journal, broker, recovery, WRITE_FORWARD, singleton, privacy, and timing proof suite. It is not installation, activation, custody, or external-effect authority.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "documentClass",
+    "protocol",
+    "packageStatus",
+    "proofMode",
+    "terminal",
+    "generatedAtUtc",
+    "configSha256",
+    "sourceSha256",
+    "proofSuiteSourceSha256",
+    "sourceFileCount",
+    "caseCatalogSha256",
+    "caseCount",
+    "passedCount",
+    "failedCount",
+    "timing",
+    "journalBytes",
+    "runtime",
+    "cases",
+    "effectBoundary",
+    "temporaryStateRemoved"
+  ],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "AGNG_SECTOR10_W6_HOST_PROOF_RECEIPT"},
+    "protocol": {"const": "AGNG-SECTOR10-COMPUTER-USE-CUSTODY/1.0.0"},
+    "packageStatus": {"const": "CANDIDATE_NOT_ACTIVE"},
+    "proofMode": {"const": "NON_EFFECTFUL_TEMP_STATE"},
+    "terminal": {
+      "enum": [
+        "SECTOR10_W6_HOST_PROOF_GREEN_NON_EFFECTFUL",
+        "SECTOR10_W6_HOST_PROOF_FAILED_NON_EFFECTFUL"
+      ]
+    },
+    "generatedAtUtc": {"type": "string", "format": "date-time", "pattern": "Z$"},
+    "configSha256": {"$ref": "#/$defs/sha256"},
+    "sourceSha256": {"$ref": "#/$defs/sha256"},
+    "proofSuiteSourceSha256": {"$ref": "#/$defs/sha256"},
+    "sourceFileCount": {"type": "integer", "minimum": 1, "maximum": 1024},
+    "caseCatalogSha256": {"const": "6d17748fb9786353c01336da16fe1cc453733c1f2f4bd734d0f9f255868e55ed"},
+    "caseCount": {"const": 43},
+    "passedCount": {"type": "integer", "minimum": 0, "maximum": 43},
+    "failedCount": {"type": "integer", "minimum": 0, "maximum": 43},
+    "timing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["unit", "p50", "p95", "total"],
+      "properties": {
+        "unit": {"const": "microseconds"},
+        "p50": {"type": "integer", "minimum": 0, "maximum": 9007199254740991},
+        "p95": {"type": "integer", "minimum": 0, "maximum": 9007199254740991},
+        "total": {"type": "integer", "minimum": 0, "maximum": 9007199254740991}
+      }
+    },
+    "journalBytes": {"type": "integer", "minimum": 0, "maximum": 9007199254740991},
+    "runtime": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["nodeVersion", "platform", "architecture"],
+      "properties": {
+        "nodeVersion": {"type": "string", "pattern": "^v[0-9]+\\.[0-9]+\\.[0-9]+(?:[-+][A-Za-z0-9._-]+)?$"},
+        "platform": {"type": "string", "pattern": "^[a-z][a-z0-9_-]{1,31}$"},
+        "architecture": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{1,31}$"}
+      }
+    },
+    "cases": {
+      "type": "array",
+      "minItems": 43,
+      "maxItems": 43,
+      "uniqueItems": true,
+      "items": {"$ref": "#/$defs/caseRecord"}
+    },
+    "effectBoundary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "actuatorInvocations",
+        "authorityEstablished",
+        "clipboardReads",
+        "clipboardWrites",
+        "custodyTransferred",
+        "externalEffects",
+        "externalEffectsAuthorized",
+        "externalNetworkRequests",
+        "guiEventsPosted",
+        "hostConfigurationMutations",
+        "receiptFilesWritten",
+        "runtimeActivated",
+        "semanticOutcomeEstablished",
+        "socketsListened",
+        "subprocessesSpawned",
+        "syntheticActiveFixtureOnly",
+        "tccMutations",
+        "tccPrompts",
+        "temporaryFilesCreated"
+      ],
+      "properties": {
+        "actuatorInvocations": {"const": 0},
+        "authorityEstablished": {"const": false},
+        "clipboardReads": {"const": 0},
+        "clipboardWrites": {"const": 0},
+        "custodyTransferred": {"const": false},
+        "externalEffects": {"const": 0},
+        "externalEffectsAuthorized": {"const": false},
+        "externalNetworkRequests": {"const": 0},
+        "guiEventsPosted": {"const": 0},
+        "hostConfigurationMutations": {"const": 0},
+        "receiptFilesWritten": {"const": 1},
+        "runtimeActivated": {"const": false},
+        "semanticOutcomeEstablished": {"const": false},
+        "socketsListened": {"const": 0},
+        "subprocessesSpawned": {"const": 0},
+        "syntheticActiveFixtureOnly": {"const": true},
+        "tccMutations": {"const": 0},
+        "tccPrompts": {"const": 0},
+        "temporaryFilesCreated": {"const": true}
+      }
+    },
+    "temporaryStateRemoved": {"type": "boolean"}
+  },
+  "oneOf": [
+    {
+      "properties": {
+        "terminal": {"const": "SECTOR10_W6_HOST_PROOF_GREEN_NON_EFFECTFUL"},
+        "passedCount": {"const": 43},
+        "failedCount": {"const": 0},
+        "temporaryStateRemoved": {"const": true}
+      },
+      "not": {
+        "properties": {
+          "cases": {
+            "contains": {
+              "type": "object",
+              "required": ["status"],
+              "properties": {"status": {"const": "FAIL"}}
+            }
+          }
+        }
+      }
+    },
+    {
+      "properties": {
+        "terminal": {"const": "SECTOR10_W6_HOST_PROOF_FAILED_NON_EFFECTFUL"},
+        "failedCount": {"type": "integer", "minimum": 1}
+      }
+    }
+  ],
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "caseRecord": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["caseId", "category", "status", "durationMicros", "evidenceSha256"],
+      "properties": {
+        "caseId": {"type": "string", "pattern": "^[a-z][a-z0-9_]{2,95}$"},
+        "category": {
+          "enum": [
+            "CONFLICT_DOMAIN",
+            "FAIRNESS",
+            "CONCURRENCY",
+            "FENCE_REPLAY",
+            "ROLLBACK",
+            "RECOVERY",
+            "WRITE_FORWARD",
+            "JOURNAL",
+            "RUNTIME_SINGLETON",
+            "PRIVACY_SOURCE",
+            "TEMP_STATE"
+          ]
+        },
+        "status": {"enum": ["PASS", "FAIL"]},
+        "durationMicros": {"type": "integer", "minimum": 0, "maximum": 9007199254740991},
+        "evidenceSha256": {"$ref": "#/$defs/sha256"},
+        "errorCode": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]{1,127}$"}
+      },
+      "oneOf": [
+        {
+          "properties": {"status": {"const": "PASS"}},
+          "not": {"required": ["errorCode"]}
+        },
+        {
+          "properties": {"status": {"const": "FAIL"}},
+          "required": ["errorCode"]
+        }
+      ]
+    }
+  }
+}

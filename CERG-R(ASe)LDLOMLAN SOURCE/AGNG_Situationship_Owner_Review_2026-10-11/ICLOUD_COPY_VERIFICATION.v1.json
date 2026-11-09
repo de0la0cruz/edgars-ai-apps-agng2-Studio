@@ -1,0 +1,202 @@
+{
+  "schema": "agng.situationship.icloud-copy/1.0",
+  "at": "2026-10-11T18:09:12.813Z",
+  "source": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/direct-unaudited-successor-20261011",
+  "destination": "/Users/edgardelacruz/Library/Mobile Documents/com~apple~CloudDocs/AGNG_Situationship_Owner_Review_2026-10-11",
+  "fileCount": 30,
+  "failures": [],
+  "files": [
+    {
+      "file": "CLAIM_LEDGER.v1.json",
+      "bytes": 35932,
+      "sha256": "160e5cfaa219c8a2ea45b773902214062141ebb7e540f67158c485d74247f912",
+      "exactCopy": true
+    },
+    {
+      "file": "CLAIM_LEDGER.v1.json.sha256",
+      "bytes": 87,
+      "sha256": "49a489532b63d561b79e4bdc1341c9183ae2f5fc3372c97bbb88d16a358a41e7",
+      "exactCopy": true
+    },
+    {
+      "file": "COVERAGE_READBACK.v1.json",
+      "bytes": 2485,
+      "sha256": "d13233747908652fec6f6c45b85fb45a332d8a2e39fda3ef81bef3fdb0c6ddcd",
+      "exactCopy": true
+    },
+    {
+      "file": "COVERAGE_READBACK.v1.json.sha256",
+      "bytes": 92,
+      "sha256": "27de4ab07fa8865b5136f46bf0362140a2fc852abf203fba20797450eb1cb479",
+      "exactCopy": true
+    },
+    {
+      "file": "DRAFT_MANIFEST.v1.json",
+      "bytes": 2784,
+      "sha256": "19b98a36e84785b5a8a83aec687833a0a02fd17f3032fb491cc0f6fc64c1238f",
+      "exactCopy": true
+    },
+    {
+      "file": "DRAFT_MANIFEST.v1.json.sha256",
+      "bytes": 89,
+      "sha256": "0191b49628b7c2027d1863b4bf355e85e6f2585ac0668eac1195e82e774be5c1",
+      "exactCopy": true
+    },
+    {
+      "file": "DRAFT_MECHANICAL_CHECK.v1.json",
+      "bytes": 1773,
+      "sha256": "aeb3e5d60dbc81276bbadc29d9249a2885b1cafabb853625603ca197bb5a0417",
+      "exactCopy": true
+    },
+    {
+      "file": "DRAFT_MECHANICAL_CHECK.v1.json.sha256",
+      "bytes": 97,
+      "sha256": "f09ba2955dcce5cd8e742cd1b92fb5f4e24228a3b57569ef294a4fc9b41e6d13",
+      "exactCopy": true
+    },
+    {
+      "file": "EXECUTION_RECEIPT.v1.json",
+      "bytes": 3254,
+      "sha256": "af749a4eef5f8528685f27f43f80b9a3d06353aac08fa1f8824bfbbf4bf11fce",
+      "exactCopy": true
+    },
+    {
+      "file": "EXECUTION_RECEIPT.v1.json.sha256",
+      "bytes": 92,
+      "sha256": "d766c3c9db854634d05528c166d05ebd7f0693104ef5ac710e47ddd90516525b",
+      "exactCopy": true
+    },
+    {
+      "file": "GENERATIONS.txt",
+      "bytes": 24949,
+      "sha256": "72004e98115750f84d9ea15bef276f8ef5c7b91a9084f06e98dd77973413a3e6",
+      "exactCopy": true
+    },
+    {
+      "file": "GENERATIONS.txt.sha256",
+      "bytes": 82,
+      "sha256": "aa94fe9fa9112ec3f311ebfe35794d35b805fc109bc1ed5c35cb73c4a6e8c9a3",
+      "exactCopy": true
+    },
+    {
+      "file": "GENERATION_INDEX.v1.json",
+      "bytes": 24582,
+      "sha256": "e024597a47d288b2f9406c16df9f803faea2dc3ce51e25cf5309aeae5105d4d4",
+      "exactCopy": true
+    },
+    {
+      "file": "GENERATION_INDEX.v1.json.sha256",
+      "bytes": 91,
+      "sha256": "d01ac4e227bbfa78363d6d0ed58b3dac8b98e9b417ecb056b7a2119a2cbf4e4d",
+      "exactCopy": true
+    },
+    {
+      "file": "GENERATION_SELF_CHECK.v1.json",
+      "bytes": 3023,
+      "sha256": "813cefdb80d55b9937e967423c0578bd5c82f79a458c689fd1f9ded9343086ae",
+      "exactCopy": true
+    },
+    {
+      "file": "GENERATION_SELF_CHECK.v1.json.sha256",
+      "bytes": 96,
+      "sha256": "ffe92be504fdf4cc3c9d340553ff8ce3218cdf43208c0af52836710efe07ff16",
+      "exactCopy": true
+    },
+    {
+      "file": "READ_ME_FIRST.txt",
+      "bytes": 2343,
+      "sha256": "917785c8b0bf12cfec20b0a12f4071abfcdaf773177831b5f6171b050979f687",
+      "exactCopy": true
+    },
+    {
+      "file": "READ_ME_FIRST.txt.sha256",
+      "bytes": 84,
+      "sha256": "7363274dc8ff67a136ccb557f4f9372ced8c08a22bf68dc4ee08065cde44fb94",
+      "exactCopy": true
+    },
+    {
+      "file": "RESEARCH.txt",
+      "bytes": 28287,
+      "sha256": "dcbb39fcc8a036de99cb9fbae5b3bb9af80e94954c3e41d86ea12fd8edbdae37",
+      "exactCopy": true
+    },
+    {
+      "file": "RESEARCH.txt.sha256",
+      "bytes": 79,
+      "sha256": "0f16d1cdecb70a4790bf5103e8328320a82fcbaeead344eb2d8704fbc314ac6c",
+      "exactCopy": true
+    },
+    {
+      "file": "RESEARCH_SELF_CHECK.v1.json",
+      "bytes": 2737,
+      "sha256": "b006ae00fef956317cbd791bc33d82c4496acf6204aea40db389aedf6c995782",
+      "exactCopy": true
+    },
+    {
+      "file": "RESEARCH_SELF_CHECK.v1.json.sha256",
+      "bytes": 94,
+      "sha256": "b62952996a2e818ce84ed20457ae050ce04369598ce999391da2f8bdb5fdd8ef",
+      "exactCopy": true
+    },
+    {
+      "file": "SCOPE_AMENDMENT.v1.json",
+      "bytes": 1490,
+      "sha256": "080271aa06430d0b5c24064e96258257f7771330d10f2938318e9f5c5069972c",
+      "exactCopy": true
+    },
+    {
+      "file": "SCOPE_AMENDMENT.v1.json.sha256",
+      "bytes": 90,
+      "sha256": "73e2f04e3a697e1a71bbd0909c19cd380cfcdf8aaf9da4acb09859bb762a082c",
+      "exactCopy": true
+    },
+    {
+      "file": "SOURCE_FINAL_READBACK.v1.json",
+      "bytes": 2030,
+      "sha256": "f164ce558332b83ad9511625cc94b260593b312319708e6115aa44a3bc50b852",
+      "exactCopy": true
+    },
+    {
+      "file": "SOURCE_FINAL_READBACK.v1.json.sha256",
+      "bytes": 96,
+      "sha256": "55dd33dfa17342dd57a0d09afcfd7cae94c96a5fc06bda82e1a8c59ceac5ec71",
+      "exactCopy": true
+    },
+    {
+      "file": "TRANSPORT_PUBLICATION.v1.json",
+      "bytes": 4158,
+      "sha256": "005b7f057e6b6604553442d9121490424512fd6075f3cafa54ee9da31d34ea7d",
+      "exactCopy": true
+    },
+    {
+      "file": "TRANSPORT_PUBLICATION.v1.json.sha256",
+      "bytes": 96,
+      "sha256": "b0c91f8600a8993aade1faa7e2f62abf33d48406d6f26d63b806de246464a271",
+      "exactCopy": true
+    },
+    {
+      "file": "VERIFY_DRAFT.v1.mjs",
+      "bytes": 5750,
+      "sha256": "d78e20d962a1748cc4ddbc53bf8dec9fd89d836c7242351b6e7b5d2730b258e7",
+      "exactCopy": true
+    },
+    {
+      "file": "VERIFY_DRAFT.v1.mjs.sha256",
+      "bytes": 86,
+      "sha256": "5cec57d7e2fd9e69a4af47a82f0ce5eef2a6b302bd58e52ee4a783f85d97a431",
+      "exactCopy": true
+    }
+  ],
+  "authority": "Subsequent explicit Owner chat instruction: export to icloud",
+  "operation": "CREATE_NEW_READING_COPY_NO_OVERWRITE",
+  "sourceFilesModified": false,
+  "originalReceiptsModified": false,
+  "sourceArchiveExported": false,
+  "icloudServerSyncVerified": false,
+  "independentAuditPerformed": false,
+  "canonical": false,
+  "productGreen": false,
+  "productLive": false,
+  "path1Hold": true
+}
+

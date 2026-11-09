@@ -1,0 +1,206 @@
+{
+  "schemaVersion": "4.0.0",
+  "documentClass": "CUR0_THREE_ROOT_DUAL_ENDPOINT_REPAIR_PACKAGE_MANIFEST",
+  "status": "LIVE_REPAIR_AUTHORIZED_PACKAGE_BYTES_FROZEN_NOT_LIVE_STATE",
+  "accountableRoot": "CUR0",
+  "sourcePackageEffectCount": 0,
+  "packageBytesProveLiveHandshakeCount": 0,
+  "packageBytesProveLiveCustodyTransferCount": 0,
+  "liveRepairExecutionAuthorized": true,
+  "externalArchiveRequiredForPackageVerification": false,
+  "canonicalRootPairs": [
+    "CUR0_A0",
+    "CUR0_C0",
+    "CUR0_G0"
+  ],
+  "payloadEntryCount": 37,
+  "payloadTotalBytes": 142356,
+  "payloadAggregateSha256": "b6a80f149e50d6e1d8b879b37496dbea9e832ff2c91f865d2308c24e13a1cd93",
+  "entries": [
+    {
+      "path": "OWNER_DIRECT_CUR0_DUAL_ENDPOINT_REPAIR_AND_COMPLETION_AUTHORIZATION.v4.md",
+      "bytes": 8653,
+      "sha256": "9609cfc60894478a39aa281af3397fd7fc4d8d524ca9ff273e1dc3d64bbfd661"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2930,
+      "sha256": "d730508b3c192ee57638a817e8371f797ac3236b2a8cd192f338d120dee460ce"
+    },
+    {
+      "path": "bin/bootstrap-cur0-v4-run.mjs",
+      "bytes": 2456,
+      "sha256": "f60d4512f52388bb0bd3230f4b45657a7ce5ce526efa2c502bc883eee47821eb"
+    },
+    {
+      "path": "bin/build-deterministic-archive.mjs",
+      "bytes": 1783,
+      "sha256": "350ac0aa54a4e30ec5657155a24110f942a2cd06e2980e8d7d7200cfd9d76596"
+    },
+    {
+      "path": "bin/build-package-manifest.mjs",
+      "bytes": 2819,
+      "sha256": "2480493dc89890d70977438af538c408fa3ecf6fad404b54379f768acc025ba2"
+    },
+    {
+      "path": "bin/create-live-adapter-skeleton.mjs",
+      "bytes": 1723,
+      "sha256": "37d94e863de8535ed108e5962f266ea1b699e8c6955e50ac4e950704fc8e4e5e"
+    },
+    {
+      "path": "bin/lib.mjs",
+      "bytes": 6001,
+      "sha256": "c3b57f7b28799f2744ee7fc22de51d34fe023bd2d1edcac83f49997171986e9a"
+    },
+    {
+      "path": "bin/run-cur0-v4-waves.mjs",
+      "bytes": 12090,
+      "sha256": "fdbcda82cb75a87bcdd9567016f570d669bb147a1809d7fa96717451ff4571ba"
+    },
+    {
+      "path": "bin/self-test.mjs",
+      "bytes": 12407,
+      "sha256": "1e9867f34fb0e2e20ef8388ffea2171e6fdd3a00c4b19894e5c25f4aee02508a"
+    },
+    {
+      "path": "bin/validate-completion-bundle.mjs",
+      "bytes": 12923,
+      "sha256": "9af5590d740505f979461dd691e3da23f13ff3a4f633c7cf49a73761a0c5afe1"
+    },
+    {
+      "path": "bin/verify-package.mjs",
+      "bytes": 9367,
+      "sha256": "9fe072dbfa796cd0e97ffd63b830b2a53ca84265411366e6f7cf7a3fe4b82f9c"
+    },
+    {
+      "path": "contracts/AUDIT_AND_CERTIFICATION_TIP.v4.schema.json",
+      "bytes": 965,
+      "sha256": "4b67b52f39a8a73b3faf2c49f494c09d63bbf558c6fdef324bafb8761625f9c7"
+    },
+    {
+      "path": "contracts/CANONICAL_PAIR_VERIFIER_ATTESTATION.v4.schema.json",
+      "bytes": 2866,
+      "sha256": "56c2317605d3727e8ce4f44aff8bf70975d647cab8d7302e8f9988f111d33d30"
+    },
+    {
+      "path": "contracts/COMPREHENSIVE_THREE_PAIR_RCA_RESULT.v4.schema.json",
+      "bytes": 4450,
+      "sha256": "1c254d320562eb0143b26725b3a52335c8c56cbcebf55f76054ca9e9a222f570"
+    },
+    {
+      "path": "contracts/CONTROL_PLANE_RECONCILIATION_RESULT.v4.schema.json",
+      "bytes": 2487,
+      "sha256": "3002bb32efb989dcf070841566214071aebebb03607786ead70357883d536ad6"
+    },
+    {
+      "path": "contracts/CUR0_LIVE_REPAIR_ADAPTER.v4.schema.json",
+      "bytes": 1604,
+      "sha256": "141301a566669dd0a2ad7cb2725982c39ba59a9f8af8e679fdb20c664c0cdc7e"
+    },
+    {
+      "path": "contracts/OPEN_VERDICT_VERIFIER_REQUEST.v4.schema.json",
+      "bytes": 2205,
+      "sha256": "a67f20b41ec6b61c8e2be6d8ac86bd1df90d09a24e5b6a8e99a170831fdb9511"
+    },
+    {
+      "path": "contracts/PARTY_HANDSHAKE_CUSTODY_MATERIALIZATION_INTENT.v4.schema.json",
+      "bytes": 2825,
+      "sha256": "bbbcf69c64dc0ee3014de04e6440fe24d09de41c96e9fbde1874cf10a33a5bab"
+    },
+    {
+      "path": "contracts/PARTY_HANDSHAKE_CUSTODY_MATERIALIZATION_RESULT.v4.schema.json",
+      "bytes": 3319,
+      "sha256": "e9836433ba3bbc88508dc5b04f4849d5ec30b4e8fbae384bf368108fd5ec46ed"
+    },
+    {
+      "path": "contracts/PEACH_TRANSPORT_ACCEPTANCE.v4.schema.json",
+      "bytes": 1636,
+      "sha256": "7f29883e51048b905e6ff458d70ae2911b4a08e56402df44a7bb9918c646e530"
+    },
+    {
+      "path": "contracts/ROOT_PAIR_ENDPOINT_READBACK.v2.schema.json",
+      "bytes": 3338,
+      "sha256": "91cd944c003c6b95be92e055b3aff3293ef879e28d5b3b2897b925fe4d166c2d"
+    },
+    {
+      "path": "contracts/TASK_CUSTODY_MODULATION_POST_ROOT_GREEN.v4.schema.json",
+      "bytes": 2850,
+      "sha256": "594eb1592577129f9f97e7f1ad0fa576cde54288e0c1f0cef2c35ee45f6e6193"
+    },
+    {
+      "path": "contracts/THREE_PAIR_DUAL_ENDPOINT_COMPLETION.v4.schema.json",
+      "bytes": 5161,
+      "sha256": "28b4db9681dcda7629bd04886ff608656ba24dc009743fe0bfe3561139b7b8ee"
+    },
+    {
+      "path": "execution/CUR0_DUAL_ENDPOINT_REPAIR_MACHINE_ORDER.v4.json",
+      "bytes": 10051,
+      "sha256": "31e5b509a71107a6ff0dec41f437182b6f7fe3b3cb92e3f627c96a231d5287ad"
+    },
+    {
+      "path": "execution/CUR0_DUAL_ENDPOINT_REPAIR_WORKFLOW.v4.md",
+      "bytes": 3607,
+      "sha256": "aa4d0a3c7b60482f07d411f76204312f04c8193846ce99b12309e910826216b5"
+    },
+    {
+      "path": "execution/CUR0_LIVE_REPAIR_ADAPTER_CONTRACT.v4.json",
+      "bytes": 1416,
+      "sha256": "2d6213d0b07a3842df903f3f5ec1eaed7dd26efd6e323a5e2b7a05f0d770677c"
+    },
+    {
+      "path": "execution/DEPENDENCY_AND_EVIDENCE_PINS.v4.json",
+      "bytes": 1721,
+      "sha256": "4032eebee97725211eda0aab8478abba558de97d5b6d7f73eac1bf365c61fbe8"
+    },
+    {
+      "path": "execution/EVIDENCE_DISCOVERY_AND_SINGLE_RCA_PROTOCOL.v4.md",
+      "bytes": 4326,
+      "sha256": "7a98476101936ef77efc22bd1eb1164034661535c53a87605642647a333c4003"
+    },
+    {
+      "path": "execution/PASTE_THIS_TO_CUR0.v4.md",
+      "bytes": 3821,
+      "sha256": "80c3ae407666e71aa307070439a74e4415b48d3769424458d1782da5e0377f80"
+    },
+    {
+      "path": "execution/ROOT_PAIR_ROLE_AND_VERIFIER_MAP.v4.json",
+      "bytes": 1811,
+      "sha256": "f51cc6ff4ad4a7ef00631ae767ad879c3db98cfbd42b224fd903f1728d0a5f20"
+    },
+    {
+      "path": "prompts/CUR0_TO_A0_PARTY_MATERIALIZATION.v4.md",
+      "bytes": 1310,
+      "sha256": "9daf911a025d8949cffeb67978ffd0d8080f51b2ee7ca3acf872533fe4ea0f12"
+    },
+    {
+      "path": "prompts/CUR0_TO_C0_PARTY_MATERIALIZATION.v4.md",
+      "bytes": 1046,
+      "sha256": "7f018560237e51d172016475f652ad59aa8a6075bdbca78d329d0914ed241534"
+    },
+    {
+      "path": "prompts/CUR0_TO_CANONICAL_VERIFIER_OPEN_VERDICT.v4.md",
+      "bytes": 1146,
+      "sha256": "eb0c8809556fdd00f04036cc70d9a03db2e103e0224fa73eb51f3f3cdf8c8b3c"
+    },
+    {
+      "path": "prompts/CUR0_TO_G0_PARTY_MATERIALIZATION.v4.md",
+      "bytes": 1408,
+      "sha256": "d93e4c3065388c4d76f7a97dc32f20ee02e059e43ef8bcf664ba40812f3fcd4d"
+    },
+    {
+      "path": "templates/OPEN_VERDICT_REQUEST.v4.template.json",
+      "bytes": 1032,
+      "sha256": "55fa34bcbb167a0ee51bc39616338f9da020cafb7d47b720e7bd3b5fa3c4fa99"
+    },
+    {
+      "path": "templates/PARTY_MATERIALIZATION_INTENT.v4.template.json",
+      "bytes": 1341,
+      "sha256": "3555bd76ba07b41a0c74919e408ed70b836e602b05c1cf6051aa5a4e8980abe7"
+    },
+    {
+      "path": "templates/ROOT_PAIR_ENDPOINT_READBACK.v2.template.json",
+      "bytes": 1462,
+      "sha256": "3a854256aab71f4f3c32443ccdb3b1e1b87b56bdf313f59d5cb6b318305063f9"
+    }
+  ]
+}

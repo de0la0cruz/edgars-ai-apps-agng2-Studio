@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "2.0",
+  "documentClass": "AGNG_IOS_EXECUTIVE_SHORTCUT_BLUEPRINT",
+  "shortcutName": "AGNG_C0_OwnerAction",
+  "buildStatus": "BUILD_REQUIRED",
+  "transport": "OPENSSH_OVER_TAILSCALE",
+  "sshAccount": "_agngmobile",
+  "rootTrustRequired": true,
+  "standingDelegationRequiredForExternalApproval": true,
+  "externalApprovalIsExecutingPredicate": true,
+  "automaticDispatchAfterApproval": true,
+  "perEffectDesktopApprovalRequired": false,
+  "inputGrammar": "MODE||C0-YYYYMMDDThhmmssZ-32hex",
+  "displayBeforeApproval": [
+    "effectClass", "exactTarget", "surface", "operation", "environment", "aenRequestId",
+    "subjectSha256", "targetScopeSha256", "gateBundleSha256", "executionPlanSha256", "expiresAtUtc",
+    "APPROVE WILL AUTOMATICALLY EXECUTE THIS EXACT EFFECT; THERE IS NO SECOND DESKTOP APPROVAL"
+  ],
+  "steps": [
+    "validate_input",
+    "confirm_tailscale_identity_and_pinned_host_key",
+    "ssh_inspect_exact_request",
+    "display_exact_effect_and_execution_warning",
+    "choose_status_and_only_server_allowed_route",
+    "construct_strict_response_json",
+    "encode_unpadded_base64url",
+    "ssh_submit_exact_request",
+    "display_signed_decision_terminal"
+  ],
+  "forbidden": [
+    "arbitrary SSH or SFTP",
+    "shell interpolation",
+    "direct provider or AEN owner command",
+    "route outside inspect response",
+    "trust or delegation widening",
+    "claim that notification delivery itself executes"
+  ]
+}

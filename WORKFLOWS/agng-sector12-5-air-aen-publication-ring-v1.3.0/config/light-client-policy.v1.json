@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR12_5_COMPLETE_LIGHT_CLIENT_POLICY",
+  "status": "SOURCE_SUCCESSOR_CANDIDATE_NOT_BOUND",
+  "enabled": false,
+  "chain": {
+    "chainId": "agng-aen-value-1",
+    "genesisSha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "verification": {
+    "mode": "SEQUENTIAL",
+    "trustingPeriodSeconds": 86400,
+    "maxClockDriftSeconds": 10,
+    "primaryRequired": 1,
+    "witnessesRequired": 2,
+    "failClosedOnExpiry": true,
+    "failClosedOnDisagreement": true,
+    "failClosedOnFewerWitnesses": true,
+    "denyDestructiveReset": true
+  },
+  "gateways": [
+    {
+      "domainId": "local",
+      "role": "primary",
+      "baseUrl": "https://local-unbound.invalid",
+      "public": true,
+      "readOnly": true,
+      "broadcastAllowed": false
+    },
+    {
+      "domainId": "air",
+      "role": "witness",
+      "baseUrl": "https://air-unbound.invalid",
+      "public": true,
+      "readOnly": true,
+      "broadcastAllowed": false
+    },
+    {
+      "domainId": "linode-chicago",
+      "role": "witness",
+      "baseUrl": "https://linode-chicago-unbound.invalid",
+      "public": true,
+      "readOnly": true,
+      "broadcastAllowed": false
+    }
+  ],
+  "transactionIngress": {
+    "separateFromReadGateways": true,
+    "public": false,
+    "enabled": false
+  },
+  "store": {
+    "private": true,
+    "namespaceByChainAndGenesis": true
+  },
+  "proof": {
+    "completeLightClient": false,
+    "productInclusionProven": false,
+    "gate4Pass": false,
+    "green": false,
+    "live": false
+  }
+}

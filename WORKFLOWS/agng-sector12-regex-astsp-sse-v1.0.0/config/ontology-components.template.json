@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR12_ORDERED_ONTOLOGY_COMPONENT_BINDING",
+  "status": "HOST_DISCOVERY_REQUIRED",
+  "components": [
+    {
+      "order": 0,
+      "kind": "immutable_base",
+      "id": "phenomenological-differential-topologics-regex-base",
+      "version": "2026-07-13",
+      "sha256": "6282609efd8f88126b6cf4d7b81e82fa49b95d1125a98b21f51aacde7c5ee9d9"
+    },
+    {
+      "order": 1,
+      "kind": "field_modulation",
+      "id": "HOST_DISCOVER_INSTALLED_ID",
+      "version": "HOST_DISCOVER_INSTALLED_VERSION",
+      "sha256": "HOST_DISCOVER_INSTALLED_SHA256"
+    },
+    {
+      "order": 2,
+      "kind": "seed_terminology",
+      "id": "HOST_DISCOVER_INSTALLED_ID",
+      "version": "HOST_DISCOVER_INSTALLED_VERSION",
+      "sha256": "HOST_DISCOVER_INSTALLED_SHA256"
+    },
+    {
+      "order": 3,
+      "kind": "corpus17_correction",
+      "id": "HOST_DISCOVER_INSTALLED_ID",
+      "version": "HOST_DISCOVER_INSTALLED_VERSION",
+      "sha256": "HOST_DISCOVER_INSTALLED_SHA256"
+    }
+  ]
+}

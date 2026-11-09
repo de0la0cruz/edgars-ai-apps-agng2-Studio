@@ -1,0 +1,23 @@
+{
+  "candidate": {
+    "bytes": 2889,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-c/candidate.final.json",
+    "sha256": "672c12cfcbd5e7da93063e437f3bef7749c493cd27a2a23c1e2eafeb4fe6dc2f"
+  },
+  "human_review": false,
+  "legacy_A0_claimed": false,
+  "raw": {
+    "bytes": 1431,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-c/audit.0.raw.json",
+    "sha256": "0c35a9022f99872bbabe293e7e655cb97cd6f6c90bb9ec5f0d02a4df84d61d77"
+  },
+  "review": {
+    "avoids_truth_promotion": true,
+    "decision": "PASS",
+    "grounded": true,
+    "issues": [],
+    "preserves_qualifications": true,
+    "rationale": "The candidate statement is grounded in the cited passages, which discuss how Cycle4 emphasizes the parser's role in documenting structure and how Cycle6 discusses the fusion of surfaces as a process of organizing inputs. The qualifications, such as the uncertainty introduced by the parser's constraints and the ambiguity of the 'spark' and 'fusion' processes, are preserved. The limitations are acknowledged, and the statement does not infer external truth beyond the claims made in the sources."
+  },
+  "reviewer": "SEPARATE_PROCESS_CONTEXT_SAME_LOCAL_MODEL"
+}

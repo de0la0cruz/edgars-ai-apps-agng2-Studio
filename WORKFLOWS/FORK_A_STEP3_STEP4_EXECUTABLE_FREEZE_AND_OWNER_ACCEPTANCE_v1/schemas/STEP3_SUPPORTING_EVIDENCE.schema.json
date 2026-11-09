@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:fork-a:step3:supporting-evidence:v1",
+  "title": "Fork A Step 3 typed supporting evidence",
+  "description": "Each evidence file uses exactly one branch. Booleans are authoritative readback summaries backed by the command/test/artifact inventory in that file; the finalizer also cross-checks Git, genesis, hashes, and class-specific invariants.",
+  "oneOf": [
+    {"$ref": "#/$defs/sourceProvenance"},
+    {"$ref": "#/$defs/artifactManifest"},
+    {"$ref": "#/$defs/testEvidence"},
+    {"$ref": "#/$defs/independentAudit"},
+    {"$ref": "#/$defs/runtimeImplementation"},
+    {"$ref": "#/$defs/runtimeBinding"},
+    {"$ref": "#/$defs/d1aDisjoint"},
+    {"$ref": "#/$defs/transactionPolicy"},
+    {"$ref": "#/$defs/loopbackProof"},
+    {"$ref": "#/$defs/reFreezeReceipt"}
+  ],
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "oid": {"type": "string", "pattern": "^[0-9a-f]{40,64}$"},
+    "sourceProvenance": {
+      "type": "object", "additionalProperties": true,
+      "required": ["documentClass", "status", "commitOid", "treeOid", "workingTreeClean", "authorizedPathsOnly", "localFreezeCommitNotPushed", "changedPaths"],
+      "properties": {
+        "documentClass": {"const": "FORK_A_SOURCE_PROVENANCE"}, "status": {"const": "SOURCE_PROVENANCE_GREEN"},
+        "commitOid": {"$ref": "#/$defs/oid"}, "treeOid": {"$ref": "#/$defs/oid"},
+        "workingTreeClean": {"const": true}, "authorizedPathsOnly": {"const": true}, "localFreezeCommitNotPushed": {"const": true}, "changedPaths": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}}
+      }
+    },
+    "artifactManifest": {
+      "type": "object", "additionalProperties": true,
+      "required": ["documentClass", "status", "reproducibleBuildsEqual", "binaries"],
+      "properties": {
+        "documentClass": {"const": "FORK_A_ARTIFACT_BINARY_MANIFEST"}, "status": {"const": "ARTIFACT_BINARY_MANIFEST_GREEN"},
+        "reproducibleBuildsEqual": {"const": true},
+        "binaries": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["path", "sha256", "bytes", "goVersionInfoSha256"], "properties": {"path": {"type": "string", "minLength": 1}, "sha256": {"$ref": "#/$defs/sha256"}, "bytes": {"type": "integer", "minimum": 1}, "goVersionInfoSha256": {"$ref": "#/$defs/sha256"}}}}
+      }
+    },
+    "testEvidence": {
+      "type": "object", "additionalProperties": true,
+      "required": ["documentClass", "status", "fullSuiteExitCode", "valueSuiteExitCode", "stableExternalTmpDependencyCount", "blanketSkipCount", "testInventorySha256", "commands"],
+      "properties": {
+        "documentClass": {"const": "FORK_A_HERMETIC_TEST_EVIDENCE"}, "status": {"const": "HERMETIC_TEST_SUITE_GREEN"},
+        "fullSuiteExitCode": {"const": 0}, "valueSuiteExitCode": {"const": 0}, "stableExternalTmpDependencyCount": {"const": 0}, "blanketSkipCount": {"const": 0}, "testInventorySha256": {"$ref": "#/$defs/sha256"},
+        "commands": {"type": "array", "minItems": 2, "items": {"type": "object", "required": ["command", "exitCode", "outputSha256"], "properties": {"command": {"type": "string", "minLength": 1}, "exitCode": {"const": 0}, "outputSha256": {"$ref": "#/$defs/sha256"}}}}
+      }
+    },
+    "independentAudit": {
+      "type": "object", "additionalProperties": true,
+      "required": ["documentClass", "status", "mismatchCount", "secretCount", "testsRerun", "reproducibleBuildRechecked", "genesisRechecked", "loopbackRechecked", "auditorExecutionId", "implementationExecutionId"],
+      "properties": {
+        "documentClass": {"const": "FORK_A_STEP3_INDEPENDENT_AUDIT"}, "status": {"const": "INDEPENDENT_AUDIT_GREEN"},
+        "mismatchCount": {"const": 0}, "secretCount": {"const": 0}, "testsRerun": {"const": true}, "reproducibleBuildRechecked": {"const": true}, "genesisRechecked": {"const": true}, "loopbackRechecked": {"const": true}, "auditorExecutionId": {"type": "string", "minLength": 1}, "implementationExecutionId": {"type": "string", "minLength": 1}
+      }
+    },
+    "runtimeImplementation": {
+      "type": "object", "additionalProperties": true,
+      "required": ["documentClass", "status", "runtimeWired", "durableBankBalances", "accountSequencing", "moduleAccountCustody", "atomicCommitRestart", "typedReadbacks", "d1aAccepts"],
+      "properties": {
+        "documentClass": {"const": "FORK_A_VALUE_RUNTIME_IMPLEMENTATION_RECEIPT"}, "status": {"const": "VALUE_RUNTIME_IMPLEMENTATION_GREEN"},
+        "runtimeWired": {"const": true}, "durableBankBalances": {"const": true}, "accountSequencing": {"const": true}, "moduleAccountCustody": {"const": true}, "atomicCommitRestart": {"const": true}, "typedReadbacks": {"const": true}, "d1aAccepts": {"const": false}
+      }
+    },
+    "runtimeBinding": {
+      "type": "object", "additionalProperties": true,
+      "required": ["documentClass", "status", "profileChainExact", "loopbackOnly", "publicRpc", "d1aFallback", "unknownMismatchFailsClosed"],
+      "properties": {
+        "documentClass": {"const": "FORK_A_VALUE_RUNTIME_BINDING_EVIDENCE"}, "status": {"const": "VALUE_RUNTIME_BINDING_GREEN"},
+        "profileChainExact": {"const": true}, "loopbackOnly": {"const": true}, "publicRpc": {"const": false}, "d1aFallback": {"const": false}, "unknownMismatchFailsClosed": {"const": true}
+      }
+    },
+    "d1aDisjoint": {
+      "type": "object", "additionalProperties": true,
+      "required": ["documentClass", "status", "d1aBehaviorUnchanged", "d1aChainId", "valueChainId", "bothMismatchDirectionsTested"],
+      "properties": {
+        "documentClass": {"const": "FORK_A_D1A_DISJOINT_EVIDENCE"}, "status": {"const": "D1A_DISJOINT_GREEN"},
+        "d1aBehaviorUnchanged": {"const": true}, "d1aChainId": {"const": "agng-aen-devnet-1"}, "valueChainId": {"const": "agng-aen-value-1"}, "bothMismatchDirectionsTested": {"const": true}
+      }
+    },
+    "transactionPolicy": {
+      "type": "object", "additionalProperties": true,
+      "required": ["documentClass", "status", "baseDenom", "acceptedMessages", "signatureChecks", "sequenceReplayProtection", "overflowChecks", "defaultRejectUnknown", "postGenesisMint", "burn", "feePolicy"],
+      "properties": {
+        "documentClass": {"const": "FORK_A_VALUE_TRANSACTION_POLICY"}, "status": {"const": "VALUE_TRANSACTION_POLICY_GREEN"}, "baseDenom": {"const": "aagng"},
+        "acceptedMessages": {"const": ["SIGNED_AAGNG_TRANSFER"]}, "signatureChecks": {"const": true}, "sequenceReplayProtection": {"const": true}, "overflowChecks": {"const": true}, "defaultRejectUnknown": {"const": true}, "postGenesisMint": {"const": false}, "burn": {"const": false}, "feePolicy": {"type": "string", "minLength": 1}
+      }
+    },
+    "loopbackProof": {
+      "type": "object", "additionalProperties": true,
+      "required": ["documentClass", "status", "finalizedHeight", "allowedTransferCommitted", "invalidSignatureRejected", "staleSequenceRejected", "overflowRejected", "unknownMessageRejected", "restartStatePreserved", "totalSupplyPreserved", "moduleBalancesPreserved", "noMutationOnRejected", "authoritativeReadback", "publicRpc", "startReadbackSha256", "restartReadbackSha256", "transactionEvidenceSha256"],
+      "properties": {
+        "documentClass": {"const": "FORK_A_LOOPBACK_RUNTIME_PROOF"}, "status": {"const": "LOOPBACK_RUNTIME_GREEN"}, "finalizedHeight": {"type": "integer", "minimum": 2},
+        "allowedTransferCommitted": {"const": true}, "invalidSignatureRejected": {"const": true}, "staleSequenceRejected": {"const": true}, "overflowRejected": {"const": true}, "unknownMessageRejected": {"const": true}, "restartStatePreserved": {"const": true}, "totalSupplyPreserved": {"const": true}, "moduleBalancesPreserved": {"const": true}, "noMutationOnRejected": {"const": true}, "authoritativeReadback": {"const": true}, "publicRpc": {"const": false}, "startReadbackSha256": {"$ref": "#/$defs/sha256"}, "restartReadbackSha256": {"$ref": "#/$defs/sha256"}, "transactionEvidenceSha256": {"$ref": "#/$defs/sha256"}
+      }
+    },
+    "reFreezeReceipt": {
+      "type": "object", "additionalProperties": true,
+      "required": ["documentClass", "status", "rawBoundAppStateSha256", "parserCanonicalAppStateSha256", "fullCometGenesisSha256", "executableCandidateSha256"],
+      "properties": {
+        "documentClass": {"const": "FORK_A_STEP3_REFREEZE_RECEIPT"}, "status": {"const": "STEP3_REFREEZE_GREEN"},
+        "rawBoundAppStateSha256": {"$ref": "#/$defs/sha256"}, "parserCanonicalAppStateSha256": {"$ref": "#/$defs/sha256"}, "fullCometGenesisSha256": {"$ref": "#/$defs/sha256"}, "executableCandidateSha256": {"$ref": "#/$defs/sha256"}
+      }
+    }
+  }
+}

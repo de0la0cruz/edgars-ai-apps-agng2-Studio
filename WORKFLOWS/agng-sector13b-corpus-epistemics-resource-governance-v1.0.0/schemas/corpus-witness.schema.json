@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector13b/corpus-witness.v1.json",
+  "title": "CorpusWitness",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "witness_id", "source_snapshot_digest", "source_revision", "relative_path", "content_digest", "work_id", "witness_type", "language", "metadata_status", "lineage", "record_digest"],
+  "properties": {
+    "schema": {"const": "agng.sector13b.corpus-witness.v1"},
+    "witness_id": {"type": "string", "minLength": 1},
+    "source_snapshot_digest": {"$ref": "#/$defs/sha256"},
+    "source_revision": {"type": "string", "minLength": 1},
+    "relative_path": {"type": "string", "minLength": 1, "pattern": "^(?!/)(?!.*\\.\\./).+$"},
+    "content_digest": {"$ref": "#/$defs/sha256"},
+    "work_id": {"type": "string", "minLength": 1},
+    "witness_type": {"enum": ["AUTHORIAL_WORK", "EDITION", "TRANSLATION", "MANUSCRIPT", "FRAGMENT", "EDITORIAL_APPARATUS", "QUOTED_WITNESS", "OTHER"]},
+    "language": {"type": "string", "minLength": 2},
+    "edition": {"type": ["string", "null"]},
+    "translator": {"type": ["string", "null"]},
+    "date": {"type": ["string", "null"]},
+    "voice_or_posture": {"enum": ["AUTHORIAL", "QUOTED", "INTERLOCUTOR", "REPORTED", "EDITORIAL", "IRONIC_CANDIDATE", "UNKNOWN"]},
+    "metadata_status": {"enum": ["SOURCE_EXPLICIT", "OWNER_ADMITTED", "EXTERNAL_REFERENCE", "UNKNOWN"]},
+    "lineage": {
+      "type": "array",
+      "items": {"type": "string", "minLength": 1},
+      "uniqueItems": true
+    },
+    "record_digest": {"$ref": "#/$defs/sha256"}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+  }
+}

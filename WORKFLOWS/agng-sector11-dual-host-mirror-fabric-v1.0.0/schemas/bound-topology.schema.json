@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/sector11/bound-topology.schema.json",
+  "title": "Sector 11 bound topology",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "protocol", "status", "canonicalHost", "mirrorHost", "requiredRoots", "children", "hosts", "pairs", "activation", "authority"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR11_BOUND_TOPOLOGY"},
+    "protocol": {"const": "AGNG-SECTOR11-DUAL-HOST-MIRROR/1.0.0"},
+    "status": {"enum": ["BOUND_NOT_ACTIVE", "ROOTS_ACTIVE", "ALL_ENDPOINTS_ACTIVE", "SUSPENDED"]},
+    "canonicalHost": {"const": "MINI"},
+    "mirrorHost": {"const": "AIR"},
+    "requiredRoots": {"const": ["A0", "C0", "G0"]},
+    "children": {"type": "array", "minItems": 6, "maxItems": 6, "uniqueItems": true, "items": {"type": "string", "pattern": "^[ACG][1-9][0-9]*$"}},
+    "hosts": {"type": "object", "required": ["MINI", "AIR"], "additionalProperties": false},
+    "pairs": {"type": "array", "minItems": 9, "maxItems": 9},
+    "activation": {"type": "object"},
+    "authority": {"type": "object"}
+  }
+}

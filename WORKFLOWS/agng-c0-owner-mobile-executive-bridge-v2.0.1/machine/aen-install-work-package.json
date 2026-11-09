@@ -1,0 +1,306 @@
+{
+  "workflow": {
+    "title": "Install and prove the two-way Owner mobile executive bridge v2",
+    "intent": "Preserve the current C0/A0/G0 triad while installing a dedicated mobile decision boundary, Owner-signed standing delegation, exact per-request E4 permit CAS, root-sealed effect registry, automatic broker, and non-production two-way smoke in which iPhone approval causes exactly one external test effect without a second desktop approval"
+  },
+  "work_orders": [
+    {
+      "key": "executive-independent-audit",
+      "title": "Independent exact-byte and host compatibility audits",
+      "allocation_mode": "AUTO_SAFE",
+      "receipt_quorum": 2,
+      "waves": [
+        {
+          "ordinal": 1,
+          "title": "Parallel constitutional, security, and transport audits",
+          "lanes": [
+            { "key": "c0-source", "title": "C0 AEN/source compatibility" },
+            { "key": "a0-security", "title": "A0 adversarial authority audit" },
+            { "key": "g0-transport", "title": "G0 host/transport/adapter audit" }
+          ],
+          "tasks": [
+            {
+              "key": "exec-mobile-c0-audit",
+              "lane": "c0-source",
+              "title": "Audit AEN v1 and v2 executive extension",
+              "description": "Verify candidate manifest/tests, resolve actual installed AEN source through authenticated MCP configuration, validate migration 003 and scheduler JSON, and prove the external request binding can coexist additively with the v1 ledger. Do not install or mutate.",
+              "preferred_root": "C0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": [],
+              "scopes": [
+                { "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-c0-owner-mobile-executive-bridge-v2.0.1", "mode": "READ" },
+                { "resource": "service:aen-triad-mcp-installed-source", "mode": "READ" }
+              ]
+            },
+            {
+              "key": "exec-mobile-a0-audit",
+              "lane": "a0-security",
+              "title": "Adversarially audit delegated mobile execution",
+              "description": "Verify standing-delegation signature, exact E4 semantics, decision signature, split spools, permit CAS, 32-worker exact-once proof, stale-gate block, deny/no-effect, unknown quarantine, A1 exclusion, and absence of a second per-effect desktop gate or ambient authority.",
+              "preferred_root": "A0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": [],
+              "scopes": [
+                { "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-c0-owner-mobile-executive-bridge-v2.0.1", "mode": "READ" }
+              ]
+            },
+            {
+              "key": "exec-mobile-g0-audit",
+              "lane": "g0-transport",
+              "title": "Audit OpenSSH/Tailscale and effect adapter boundary",
+              "description": "Verify ordinary macOS OpenSSH over Tailscale, dedicated gateway, Pushover/Shortcut semantics, root-sealed registry model, exact command/readback contract, LaunchAgent design, and hard separation of sign/broadcast, preview/production, and generation/admission.",
+              "preferred_root": "G0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": [],
+              "scopes": [
+                { "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-c0-owner-mobile-executive-bridge-v2.0.1", "mode": "READ" },
+                { "resource": "process:owner-mobile-host-doctor", "mode": "EXECUTE" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "executive-owner-host-ceremony",
+      "title": "Owner-only host, registry, and trust ceremony",
+      "allocation_mode": "OWNER_ONLY",
+      "receipt_quorum": 2,
+      "waves": [
+        {
+          "ordinal": 1,
+          "title": "Prepare exact root plan and effect registry candidate",
+          "lanes": [
+            { "key": "registry", "title": "Registry candidate" },
+            { "key": "host-plan", "title": "Owner host facts" }
+          ],
+          "tasks": [
+            {
+              "key": "exec-mobile-registry-candidate",
+              "lane": "registry",
+              "title": "Build bounded effect-registry candidate",
+              "description": "G0 resolves exact root-sealable adapter executables and readback adapters for only the Owner-selected non-production smoke and future explicitly admitted classes. C0 binds active source; A0 verifies. Output is a candidate digest only; no provider effect.",
+              "preferred_root": "G0",
+              "risk": "LOCAL_HIGH",
+              "receipt_quorum": 2,
+              "depends_on": ["exec-mobile-c0-audit", "exec-mobile-a0-audit", "exec-mobile-g0-audit"],
+              "scopes": [
+                { "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/c0/owner-mobile-bridge/owner/effect-registry-candidate.v2.json", "mode": "WRITE" },
+                { "resource": "process:owner-mobile-registry-verifier", "mode": "EXECUTE" }
+              ]
+            },
+            {
+              "key": "exec-mobile-owner-plan-readback",
+              "lane": "host-plan",
+              "title": "Verify Owner-authored root plan and live host evidence",
+              "description": "After the Owner confirms Mac/iPhone Tailscale identities, tcp:22 grant, host key, root Node, dedicated account/sshd posture, AEN source manifest, registry digest, and explicit phone-Approve-executes semantics, verify the redacted plan. Agents never run sudo or create host identities.",
+              "preferred_root": "A0",
+              "risk": "LOCAL_HIGH",
+              "receipt_quorum": 2,
+              "depends_on": ["exec-mobile-c0-audit", "exec-mobile-a0-audit", "exec-mobile-g0-audit"],
+              "scopes": [
+                { "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/c0/owner-mobile-bridge/owner", "mode": "READ" },
+                { "resource": "process:owner-mobile-host-doctor", "mode": "EXECUTE" }
+              ]
+            }
+          ]
+        },
+        {
+          "ordinal": 2,
+          "title": "Root stage receipt readback",
+          "lanes": [{ "key": "root-stage", "title": "Root stage" }],
+          "tasks": [
+            {
+              "key": "exec-mobile-root-stage-readback",
+              "lane": "root-stage",
+              "title": "Verify root-owned stage and split spools",
+              "description": "Only after the Owner runs the system-hash-pinned Stage 0 bootstrap: verify ROOT_GATEWAY_STAGED_NOT_TRUSTED, root-owned source/runtime, registry digest, migration digest, distinct principals, decision key, request/decision/execution spools, and negative-write probes. Do not perform the root action.",
+              "preferred_root": "C0",
+              "risk": "LOCAL_HIGH",
+              "receipt_quorum": 2,
+              "depends_on": ["exec-mobile-registry-candidate", "exec-mobile-owner-plan-readback"],
+              "scopes": [
+                { "resource": "fs:/usr/local/libexec/agng-owner-mobile-executive-bridge-v2.0.1", "mode": "READ" },
+                { "resource": "fs:/var/db/agng-owner-mobile-bridge/root-stage-receipt.v2.json", "mode": "READ" }
+              ]
+            }
+          ]
+        },
+        {
+          "ordinal": 3,
+          "title": "Restricted SSH probe and final trust readback",
+          "lanes": [{ "key": "trust", "title": "Root trust" }],
+          "tasks": [
+            {
+              "key": "exec-mobile-root-trust-readback",
+              "lane": "trust",
+              "title": "Verify final root trust and sealed registry",
+              "description": "After Owner installs the restricted key/sshd policy, runs the iPhone nonce probe, and invokes the root-only sealer: verify exact signed probe, Tailscale/host-key/effective-sshd facts, registry, AEN provenance, spools, root trust, ambientExternalEffectsAuthorized=false, and requestScopedMobileExecutionAuthorized=true.",
+              "preferred_root": "A0",
+              "risk": "LOCAL_HIGH",
+              "receipt_quorum": 2,
+              "depends_on": ["exec-mobile-root-stage-readback"],
+              "scopes": [
+                { "resource": "fs:/etc/agng-owner-mobile-bridge/host-trust.v2.json", "mode": "READ" },
+                { "resource": "fs:/etc/agng-owner-mobile-bridge/effect-registry.v2.json", "mode": "READ" },
+                { "resource": "process:owner-mobile-root-trust-readback", "mode": "EXECUTE" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "executive-activation",
+      "title": "Local install, standing delegation, automatic broker, and two-way smoke",
+      "allocation_mode": "OWNER_ONLY",
+      "receipt_quorum": 2,
+      "waves": [
+        {
+          "ordinal": 1,
+          "title": "Local helper and offline hostile tests",
+          "lanes": [{ "key": "local", "title": "Local stage" }],
+          "tasks": [
+            {
+              "key": "exec-mobile-local-stage",
+              "lane": "local",
+              "title": "Install local helper and run hostile suite",
+              "description": "Using only the root-owned runtime, install the local runtime receipt and run the full manifested suite. No production effect. Verify external decisions cannot enter local handoff admission.",
+              "preferred_root": "C0",
+              "risk": "LOCAL_HIGH",
+              "receipt_quorum": 2,
+              "depends_on": ["exec-mobile-root-trust-readback"],
+              "scopes": [
+                { "resource": "fs:/usr/local/libexec/agng-owner-mobile-executive-bridge-v2.0.1", "mode": "READ" },
+                { "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/c0/owner-mobile-bridge", "mode": "WRITE" },
+                { "resource": "process:agng-owner-mobile-test-runner", "mode": "EXECUTE" }
+              ]
+            }
+          ]
+        },
+        {
+          "ordinal": 2,
+          "title": "Shortcut and transport smoke",
+          "lanes": [{ "key": "shortcut", "title": "Owner-built Shortcut" }],
+          "tasks": [
+            {
+              "key": "exec-mobile-shortcut-smoke",
+              "lane": "shortcut",
+              "title": "Verify Owner-built Shortcut and non-effect transport",
+              "description": "After Owner builds the exact Shortcut, verify inspect display, explicit executes-automatically warning, approve/deny grammar, malformed quarantine, and Pushover/SSH path without a provider/control/chain effect.",
+              "preferred_root": "C0",
+              "risk": "EXTERNAL",
+              "receipt_quorum": 2,
+              "depends_on": ["exec-mobile-local-stage"],
+              "scopes": [
+                { "resource": "service:pushover", "mode": "EXECUTE" },
+                { "resource": "fs:/var/db/agng-owner-mobile-bridge/requests", "mode": "WRITE" },
+                { "resource": "fs:/var/db/agng-owner-mobile-bridge/decisions", "mode": "READ" }
+              ]
+            }
+          ]
+        },
+        {
+          "ordinal": 3,
+          "title": "Standing Owner delegation readback",
+          "lanes": [{ "key": "delegation", "title": "One-time delegation" }],
+          "tasks": [
+            {
+              "key": "exec-mobile-delegation-readback",
+              "lane": "delegation",
+              "title": "Verify Owner-ratified standing delegation",
+              "description": "After Owner reviews and signs the immutable delegation candidate in an untagged TTY, verify OWNER_MOBILE_DELEGATION_ACTIVE, exact key/policy/registry/root-trust digests, class/TTL/expiry bounds, automatic dispatch true, and per-effect desktop approval false. Agents do not access the Owner private key.",
+              "preferred_root": "A0",
+              "risk": "LOCAL_HIGH",
+              "receipt_quorum": 2,
+              "depends_on": ["exec-mobile-shortcut-smoke"],
+              "scopes": [
+                { "resource": "service:aen-triad-mcp-owner-mobile-delegation", "mode": "READ" },
+                { "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/c0/owner-mobile-bridge/owner/mobile-delegation-candidate.v2.json", "mode": "READ" }
+              ]
+            }
+          ]
+        },
+        {
+          "ordinal": 4,
+          "title": "Automatic broker install",
+          "lanes": [{ "key": "broker", "title": "LaunchAgent" }],
+          "tasks": [
+            {
+              "key": "exec-mobile-broker-install",
+              "lane": "broker",
+              "title": "Install root-sealed automatic broker LaunchAgent",
+              "description": "Install the exact LaunchAgent using the root-sealed CLI, prove delegation/registry binding and broker health, and preserve no-secret plist. This local action does not itself dispatch a provider effect.",
+              "preferred_root": "C0",
+              "risk": "LOCAL_HIGH",
+              "receipt_quorum": 2,
+              "depends_on": ["exec-mobile-delegation-readback"],
+              "scopes": [
+                { "resource": "fs:/Users/edgardelacruz/Library/LaunchAgents/local.aen.owner-mobile-executive-broker.plist", "mode": "WRITE" },
+                { "resource": "process:launchctl-owner-mobile-executive-broker", "mode": "EXECUTE" },
+                { "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/c0/owner-mobile-bridge", "mode": "WRITE" }
+              ]
+            }
+          ]
+        },
+        {
+          "ordinal": 5,
+          "title": "Two-way request-scoped external smoke",
+          "lanes": [{ "key": "two-way", "title": "Phone-to-effect proof" }],
+          "tasks": [
+            {
+              "key": "exec-mobile-two-way-open-and-observe",
+              "lane": "two-way",
+              "title": "Prove phone approval automatically executes exactly one non-production effect",
+              "description": "Wait until the sibling G0 smoke-effect task is RUNNING with its actual accepted surface custody. C0 then creates the exact AEN owner request and mobile request using that returned task ID, token/fence, request-spool custody, gate bundle, and plan digest; phone-approve once; observe exact E4 plus automatic broker dispatch with no second desktop approval; and prove replay creates no second request or effect. C0 never claims the G0 surface token.",
+              "preferred_root": "C0",
+              "risk": "EXTERNAL",
+              "receipt_quorum": 2,
+              "depends_on": ["exec-mobile-broker-install"],
+              "scopes": [
+                { "resource": "service:pushover", "mode": "EXECUTE" },
+                { "resource": "service:aen-owner-mobile-executive-smoke", "mode": "CONTROL" },
+                { "resource": "fs:/var/db/agng-owner-mobile-bridge/requests", "mode": "WRITE" },
+                { "resource": "fs:/var/db/agng-owner-mobile-bridge/decisions", "mode": "READ" },
+                { "resource": "fs:/var/db/agng-owner-mobile-bridge/executions", "mode": "READ" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "executive-nonproduction-effect-lane",
+      "title": "G0 accountable one-shot non-production effect lane",
+      "allocation_mode": "OWNER_ONLY",
+      "receipt_quorum": 2,
+      "waves": [
+        {
+          "ordinal": 1,
+          "title": "Hold exact G0 custody while C0 mobile gate and the sealed broker operate",
+          "lanes": [{ "key": "g0-effect", "title": "G0 accountable external effect" }],
+          "tasks": [
+            {
+              "key": "exec-mobile-two-way-g0-effect",
+              "lane": "g0-effect",
+              "title": "Own and close the exact non-production smoke effect",
+              "description": "Claim and start this task before C0 opens the paired mobile request. Publish the actual task ID, accepted surface token, fence, revision, and registry adapter digest for the execution plan. The root-sealed broker is the bounded executor endpoint accountable to this G0 task; it may dispatch only after the phone-signed one-shot permit. G0 closes only from the exact execution/readback receipt, and A0 independently verifies mismatch zero.",
+              "preferred_root": "G0",
+              "risk": "EXTERNAL",
+              "receipt_quorum": 2,
+              "depends_on": ["exec-mobile-broker-install"],
+              "scopes": [
+                { "resource": "surface:AEN_COSMOS:owner-mobile-executive-smoke", "mode": "EXECUTE" },
+                { "resource": "service:aen-owner-mobile-executive-smoke-adapter", "mode": "EXECUTE" },
+                { "resource": "fs:/var/db/agng-owner-mobile-bridge/executions", "mode": "WRITE" }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

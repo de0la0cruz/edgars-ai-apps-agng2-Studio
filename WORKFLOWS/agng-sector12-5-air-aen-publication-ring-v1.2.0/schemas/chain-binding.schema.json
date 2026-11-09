@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "agng://sector12.5/chain-binding/1.2.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "status", "chain", "gateways", "transactionIngress", "trust", "authority", "proof"],
+  "properties": {
+    "schemaVersion": { "const": "1.0" },
+    "documentClass": { "const": "SECTOR12_5_CHAIN_BINDING" },
+    "status": { "enum": ["DRAFT_NOT_BOUND", "MEASURED_NOT_BOUND"] },
+    "chain": {
+      "type": "object", "additionalProperties": false, "required": ["chainId", "genesisSha256"],
+      "properties": { "chainId": { "type": "string", "minLength": 1, "maxLength": 128 }, "genesisSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" } }
+    },
+    "gateways": {
+      "type": "array", "minItems": 3, "maxItems": 3,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["domainId", "role", "baseUrl", "public", "readOnly", "broadcastAllowed"],
+        "properties": {
+          "domainId": { "enum": ["local", "air", "linode-chicago"] }, "role": { "enum": ["primary", "witness"] },
+          "baseUrl": { "type": "string", "pattern": "^https://" }, "public": { "const": true }, "readOnly": { "const": true }, "broadcastAllowed": { "const": false }
+        }
+      }
+    },
+    "transactionIngress": {
+      "type": "object", "additionalProperties": false, "required": ["separateFromReadGateways", "public", "enabled"],
+      "properties": { "separateFromReadGateways": { "const": true }, "public": { "const": false }, "enabled": { "const": false } }
+    },
+    "trust": {
+      "type": "object", "additionalProperties": false,
+      "required": ["publicationRingTrustPeriodSeconds", "lightClientTrustingPeriodSeconds", "checkpointRefreshMaxSeconds", "failClosedOnExpiry", "failClosedOnDisagreement", "failClosedOnFewerWitnesses"],
+      "properties": {
+        "publicationRingTrustPeriodSeconds": { "const": 1209600 }, "lightClientTrustingPeriodSeconds": { "const": 86400 }, "checkpointRefreshMaxSeconds": { "const": 86400 },
+        "failClosedOnExpiry": { "const": true }, "failClosedOnDisagreement": { "const": true }, "failClosedOnFewerWitnesses": { "const": true }
+      }
+    },
+    "authority": {
+      "type": "object", "additionalProperties": false,
+      "required": ["administrativeIndependenceProved", "geographicIndependenceProved", "byzantineToleranceProved"],
+      "properties": { "administrativeIndependenceProved": { "const": false }, "geographicIndependenceProved": { "const": false }, "byzantineToleranceProved": { "const": false } }
+    },
+    "proof": {
+      "type": "object", "additionalProperties": false,
+      "required": ["cryptographicLightClientVerificationPerformed", "fullStateWitnessMatchedVerifiedAppHash", "proofOpsUsed"],
+      "properties": { "cryptographicLightClientVerificationPerformed": { "const": false }, "fullStateWitnessMatchedVerifiedAppHash": { "const": false }, "proofOpsUsed": { "const": false } }
+    }
+  }
+}

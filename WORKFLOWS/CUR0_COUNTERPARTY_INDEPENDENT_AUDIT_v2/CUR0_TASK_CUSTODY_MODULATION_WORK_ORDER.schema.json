@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:cur0:task-custody-modulation-work-order:v2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "workOrderId", "semanticIdempotencyKey", "canonicalRootPair", "partyRoots", "currentRootHandshakeSubjectSha256", "currentRootCustodyAllocationSubjectSha256", "programEpochId", "programEpochGeneration", "rootGeneration", "rootFenceSha256", "workflowId", "waveId", "actionId", "custodyMode", "executorRoot", "counterpartyRoot", "canonicalIndependentVerifierRoot", "scope", "explicitExclusions", "startsAtUtc", "expiresAtUtc", "budget", "concurrencyLimit", "expectedPrestateSha256", "intendedPoststateSha256", "atomicCasRequired", "authoritativeReadbackRequired", "unknownQuarantineRequired", "returnOrRevocationRule", "rootHandshakeCounterDelta", "rootCustodyAllocationCounterDelta", "formalDagTransitionCommitCounterDelta", "secretMaterialIncluded", "acceptanceState"],
+  "properties": {
+    "schemaVersion": {"const": "2.0.0"},
+    "documentClass": {"const": "CUR0_TASK_CUSTODY_MODULATION_WORK_ORDER"},
+    "workOrderId": {"type": "string", "minLength": 1},
+    "semanticIdempotencyKey": {"$ref": "#/$defs/sha"},
+    "canonicalRootPair": {"enum": ["CUR0_A0", "CUR0_C0", "CUR0_G0"]},
+    "partyRoots": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"enum": ["CUR0", "A0", "C0", "G0"]}},
+    "currentRootHandshakeSubjectSha256": {"$ref": "#/$defs/sha"},
+    "currentRootCustodyAllocationSubjectSha256": {"$ref": "#/$defs/sha"},
+    "programEpochId": {"type": "string", "minLength": 1},
+    "programEpochGeneration": {"type": ["string", "integer"]},
+    "rootGeneration": {"type": ["string", "integer"]},
+    "rootFenceSha256": {"$ref": "#/$defs/sha"},
+    "workflowId": {"type": "string", "minLength": 1},
+    "waveId": {"type": "string", "minLength": 1},
+    "actionId": {"type": "string", "minLength": 1},
+    "custodyMode": {"enum": ["DELEGATE_TO_CUR0", "SHARE_BIDIRECTIONALLY", "RETURN_TO_COUNTERPARTY", "FREEZE", "REVOKE", "FENCED_IDENTICAL_RENEWAL"]},
+    "executorRoot": {"enum": ["CUR0", "A0", "C0", "G0"]},
+    "counterpartyRoot": {"enum": ["A0", "C0", "G0"]},
+    "canonicalIndependentVerifierRoot": {"enum": ["A0", "C0"]},
+    "scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["resources", "paths", "capabilities", "effectClasses", "scopeIsSubsetOfRootAllocation"],
+      "properties": {
+        "resources": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}, "uniqueItems": true},
+        "paths": {"type": "array", "items": {"type": "string", "minLength": 1}, "uniqueItems": true},
+        "capabilities": {"type": "array", "items": {"type": "string", "minLength": 1}, "uniqueItems": true},
+        "effectClasses": {"type": "array", "items": {"type": "string", "minLength": 1}, "uniqueItems": true},
+        "scopeIsSubsetOfRootAllocation": {"const": true}
+      }
+    },
+    "explicitExclusions": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}, "uniqueItems": true},
+    "startsAtUtc": {"type": "string", "format": "date-time"},
+    "expiresAtUtc": {"type": "string", "format": "date-time"},
+    "budget": {"type": "object", "minProperties": 1},
+    "concurrencyLimit": {"type": "integer", "minimum": 1},
+    "expectedPrestateSha256": {"$ref": "#/$defs/sha"},
+    "intendedPoststateSha256": {"$ref": "#/$defs/sha"},
+    "atomicCasRequired": {"const": true},
+    "authoritativeReadbackRequired": {"const": true},
+    "unknownQuarantineRequired": {"const": true},
+    "returnOrRevocationRule": {"type": "string", "minLength": 1},
+    "rootHandshakeCounterDelta": {"const": 0},
+    "rootCustodyAllocationCounterDelta": {"const": 0},
+    "formalDagTransitionCommitCounterDelta": {"const": 0},
+    "secretMaterialIncluded": {"const": false},
+    "acceptanceState": {"const": "PENDING_COUNTERPARTY_PEACH_AND_SEMANTIC_ADMISSION"}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"canonicalRootPair": {"const": "CUR0_A0"}}, "required": ["canonicalRootPair"]},
+      "then": {"properties": {"partyRoots": {"const": ["CUR0", "A0"]}, "counterpartyRoot": {"const": "A0"}, "canonicalIndependentVerifierRoot": {"const": "C0"}, "executorRoot": {"enum": ["CUR0", "A0"]}}}
+    },
+    {
+      "if": {"properties": {"canonicalRootPair": {"const": "CUR0_C0"}}, "required": ["canonicalRootPair"]},
+      "then": {"properties": {"partyRoots": {"const": ["CUR0", "C0"]}, "counterpartyRoot": {"const": "C0"}, "canonicalIndependentVerifierRoot": {"const": "A0"}, "executorRoot": {"enum": ["CUR0", "C0"]}}}
+    },
+    {
+      "if": {"properties": {"canonicalRootPair": {"const": "CUR0_G0"}}, "required": ["canonicalRootPair"]},
+      "then": {"properties": {"partyRoots": {"const": ["CUR0", "G0"]}, "counterpartyRoot": {"const": "G0"}, "canonicalIndependentVerifierRoot": {"const": "A0"}, "executorRoot": {"enum": ["CUR0", "G0"]}}}
+    }
+  ],
+  "$defs": {"sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

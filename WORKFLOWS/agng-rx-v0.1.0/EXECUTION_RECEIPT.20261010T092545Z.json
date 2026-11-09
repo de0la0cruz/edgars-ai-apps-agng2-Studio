@@ -1,0 +1,165 @@
+{
+  "schema": "agng.rx.bounded_research_execution_receipt/1.0",
+  "message_id": "IR.C0.AGNG_RX.20261010T090159Z",
+  "createdAtUtc": "2026-10-10T09:25:45Z",
+  "completionStatus": "RESEARCH_COMPLETE_WITH_DOCUMENTED_LIMITATIONS",
+  "researchSliceComplete": true,
+  "executingAgent": "Codex",
+  "handoffRecipient": "M-C0",
+  "aenCredentialAsserted": false,
+  "aenCeremonyPerformed": false,
+  "host": "Edgars-Mac-mini",
+  "computerName": "Edgar’s Mac mini",
+  "worktree": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2",
+  "branchObserved": "cursor/agng3z-c0-g0-reoffer-claim-plan-8765",
+  "scope": "WORKFLOWS/agng-rx-v0.1.0/",
+  "subject": "Established, indirect and unknown evidence about paliperidone with N,N-DMT or psilocybin",
+  "authority": "Exact Owner-authorized Capp0 handoff; public-literature research and package-local documentation only",
+  "inputs": [
+    {
+      "path": "WORKFLOWS/agng-rx-v0.1.0/C0_HANDOFF.md",
+      "sha256": "3df0b8f9239004ba2d28e56d51799cbab3556997701417d14ca0433f1b31629c",
+      "bytes": 2324,
+      "suppliedPinMatched": true,
+      "unchangedAfterResearch": true
+    },
+    {
+      "path": "WORKFLOWS/agng-rx-v0.1.0/README.md",
+      "sha256": "4b265d125a32191f4445f7ba0d958b31e35b5359fb80a2155ab567c7d379c8f3",
+      "bytes": 4567,
+      "suppliedPinMatched": true,
+      "unchangedAfterResearch": true
+    },
+    {
+      "path": "WORKFLOWS/agng-rx-v0.1.0/SOURCE_REGISTER.md",
+      "sha256": "c110674c7ffd9aaf9e29ed1ddaa034fbf81a073f58fe3f61da35de58da51a9d5",
+      "bytes": 2397,
+      "suppliedPinMatched": true,
+      "unchangedAfterResearch": true
+    }
+  ],
+  "preservedExistingDeliveryReceipt": {
+    "path": "WORKFLOWS/agng-rx-v0.1.0/DELIVERY_RECEIPT.20261010T090444Z.json",
+    "sha256": "548a7cc27c7bcb93a4611dc9ede0d4fcd3f78986c4baca828293d7bc0a031566",
+    "bytes": 2568,
+    "unchanged": true,
+    "notTreatedAsResearchCompletion": true
+  },
+  "outputs": [
+    {
+      "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-rx-v0.1.0/EVIDENCE_TABLE.md",
+      "sha256": "1700c9a1be4786914f9d4f3daa4e74b785b410c990209373b86fdb7fca94589b",
+      "bytes": 10742
+    },
+    {
+      "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-rx-v0.1.0/REVIEW.md",
+      "sha256": "1a04e5b1b54e1770f38bf72e247bc82c0bf5e8d0336679a5e80e8c45a6fa2506",
+      "bytes": 13496
+    }
+  ],
+  "research": {
+    "searchDateUtc": "2026-10-10",
+    "method": "Bounded narrative review; not systematic or exhaustive",
+    "centralPrimaryStudies": 7,
+    "maximumAuthorizedCentralStudies": 10,
+    "directControlledPaliperidoneCombinationStudiesLocated": 0,
+    "universalAbsenceClaimed": false,
+    "discoveryWebQueriesLogged": 13,
+    "nativePubMedQueriesLogged": 1,
+    "pubMedESearch": {
+      "observedAtUtc": "2026-10-10T09:17:51.744Z",
+      "httpStatus": 200,
+      "query": "(paliperidone[All Fields] OR \"9-hydroxyrisperidone\"[All Fields] OR Invega[All Fields]) AND (dimethyltryptamine[All Fields] OR psilocybin[All Fields] OR psilocin[All Fields])",
+      "returnedCount": 1,
+      "pmids": ["38585774"],
+      "screening": "EFetch identity and abstract inspected; ALS computational repurposing preprint, not clinical coadministration evidence; excluded from central studies"
+    },
+    "suppliedStartingPointsAttempted": 5,
+    "fullTextRelevantSectionsAccessed": ["S1 third-party reformatted mirror", "S2 PMC", "S5 Europe PMC XML", "S6 Europe PMC XML", "S7 publisher"],
+    "partialAccess": ["S3 PubMed abstract and figure captions", "S4 PubMed abstract"],
+    "officialSourcesRead": ["US oral INVEGA manufacturer-hosted label, displayed revision January 2025", "NCCIH psilocybin safety guidance"],
+    "emaCurrentRevisionVerified": false,
+    "rawClinicalDataReanalyzed": false,
+    "formalRiskOfBiasAssessmentPerformed": false,
+    "independentMedicalReviewPerformed": false
+  },
+  "checksRun": [
+    {
+      "check": "Host/worktree identity and package scope",
+      "method": "pwd, git rev-parse --show-toplevel, hostname, scutil computer name, branch and scoped git status",
+      "result": "MATCHED_REQUESTED_WORKTREE; package was untracked; no commit performed"
+    },
+    {
+      "check": "Mandatory Graphify lookup before repository fallback",
+      "method": "graphify query AGNG RX paliperidone DMT research package --budget 700",
+      "result": "GRAPHIFY_UNAVAILABLE_CONFIGURED_SIZE_CAP",
+      "detail": "Exit 1: graph size 788838883 bytes exceeded configured 536870912-byte cap. No cap override or rebuild; exact package inspection used."
+    },
+    {
+      "check": "Input and existing delivery bytes",
+      "method": "Node SHA-256 and byte-count comparisons before writes and after drafting",
+      "result": "MATCH: three supplied pins; all four pre-existing package files unchanged"
+    },
+    {
+      "check": "Primary-source attribution and access boundaries",
+      "method": "Reopened original publication records; checked author/title/DOI identities and relevant methods/results or explicitly limited abstracts; cross-checked alternate repository article identities",
+      "result": "COMPLETED_WITH_DOCUMENTED_ACCESS_LIMITS; snippets not represented as full studies; S7 paliperidone exclusion verified in publisher Appendix"
+    },
+    {
+      "check": "Markdown, links, study count and query identifiers",
+      "method": "Node assertions run at 2026-10-10T09:25:45.312Z; git diff --check additionally run but does not cover untracked content",
+      "result": "7 study rows; 7 access rows; 14 query identifiers; 2 documents checked; 0 unresolved relative links; 0 HTTPS URL syntax errors; 0 trailing-whitespace lines; final newlines present",
+      "limitation": "URL syntax/local-target validation is not a claim that every remote link returned HTTP 200; failed accesses are recorded in the documents"
+    },
+    {
+      "check": "Forbidden-scope and clinical-instruction review",
+      "method": "Manual review of drafted documents plus numeric dose-unit and placeholder scans",
+      "result": "No individualized dosing, medication-change protocol, self-experiment instructions, personal transcript, clinical clearance or operational GREEN claim; numeric dose-unit matches 0; TODO/TBD/PLACEHOLDER matches 0",
+      "limitation": "Document validation only, not an independent medical safety audit"
+    },
+    {
+      "check": "Report output integrity",
+      "method": "Read-back byte counts and SHA-256 of both Markdown outputs",
+      "result": "RECORDED_IN_OUTPUTS"
+    }
+  ],
+  "missList": [
+    "DIRECT_CONTROLLED_PALIPERIDONE_COMBINATION_EVIDENCE_NOT_LOCATED_IN_BOUNDED_SEARCH",
+    "CURRENT_EU_EMA_PRODUCT_INFORMATION_UNVERIFIED_HTTP_429",
+    "S3_FULL_TEXT_UNAVAILABLE_ABSTRACT_AND_CAPTIONS_ONLY",
+    "S4_FULL_TEXT_UNAVAILABLE_ABSTRACT_ONLY",
+    "S1_FULL_TEXT_USED_REFORMATTED_THIRD_PARTY_MIRROR_NOT_PUBLISHER_VERIFIED"
+  ],
+  "evidenceLimitations": [
+    "No exhaustive literature, trial-registry or pharmacovigilance search; negative search does not prove universal absence",
+    "Small selected samples and differing drugs, preparations, routes and populations limit transfer to paliperidone-treated patients",
+    "Reduced subjective effects are not evidence of reduced physiological or psychiatric risk",
+    "No combination-specific incidence estimate, meta-analysis, independent audit or clinical clearance",
+    "Detailed injectable formulation pharmacokinetics not verified or inferred from the oral label"
+  ],
+  "flags": {
+    "clinicalClearance": false,
+    "auditPassClaimed": false,
+    "green": false,
+    "live": false,
+    "admitted": false,
+    "integrated": false,
+    "canonical": false,
+    "publiclyPublished": false,
+    "sourceOrCanonModified": false,
+    "otherLaneFanout": false,
+    "modelOrEngineStarted": false,
+    "signingOrActivationPerformed": false,
+    "commitOrPushPerformed": false,
+    "personalHealthHistoryUsed": false
+  },
+  "holds": ["Path-1 unchanged", "S13/S26 unchanged", "No clinical clearance"],
+  "returnTransport": {
+    "mode": "PACKAGE_LOCAL_RETRIEVAL",
+    "courierDeliveryAttempted": false,
+    "courierDeliveryClaimed": false,
+    "reason": "No admitted courier was verified for this act; handoff expressly permits leaving the receipt for Capp0 retrieval. Transport was not provisioned or repaired."
+  },
+  "nextExact": "CAPPO_RETRIEVE_AGNG_RX_BOUNDED_REVIEW_AND_RECEIPT",
+  "completionBoundary": "The bounded documentation slice is complete with the listed limitations. Receipt creation does not imply clinical validation, transport delivery, runtime readiness or GREEN/LIVE."
+}

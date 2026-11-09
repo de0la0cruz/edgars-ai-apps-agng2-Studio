@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "agng.cerg-rase-harness-membrane.ContextPlan.v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["plan_id", "witness_id", "primary_span_id", "selected_span_ids", "qualification_span_ids", "countercontext_span_ids", "omitted_levels", "token_limit", "evidence_class"],
+  "properties": {
+    "plan_id": {"$ref": "#/$defs/sha256"},
+    "witness_id": {"type": "string", "minLength": 1},
+    "primary_span_id": {"$ref": "#/$defs/sha256"},
+    "selected_span_ids": {"$ref": "#/$defs/spans"},
+    "qualification_span_ids": {"$ref": "#/$defs/spans"},
+    "countercontext_span_ids": {"$ref": "#/$defs/spans"},
+    "omitted_levels": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "token_limit": {"type": "integer", "minimum": 1},
+    "evidence_class": {"const": "DERIVED_NAVIGATION_ONLY"}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "spans": {"type": "array", "items": {"$ref": "#/$defs/sha256"}}
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR10_AUTHENTICATED_A0_ENDPOINT_SUCCESSOR",
+  "protocol": "AGNG-SECTOR10-COMPUTER-USE-CUSTODY/1.0.0",
+  "packageVersion": "1.0.4",
+  "packageStatus": "CANDIDATE_NOT_ACTIVE",
+  "runtimeMode": "CANDIDATE",
+  "allowActivation": false,
+  "sourcePackage": "agng-sector10-computer-use-custody-v1.0.3-host-binding-successor",
+  "sourceManifestSha256": "b9c6c03eed86889ecbfb7f86101310bd635e3804a3a08e3a73cb2331c818488e",
+  "boundEvidence": {
+    "c0Publication": {
+      "publicationId": "pub_d0c6041965d74ae197505f4eb9b1b1bf",
+      "payloadDigestSha256": "7aee01c0dbb6da5c50d151cda6d608e0a511a887cd8cf6deea3cb9b67c72eabd",
+      "terminal": "SECTOR10_V103_C0_HOST_BINDING_READBACK_A0_ENDPOINT_DIVERGENCE_PRESERVED_NO_W1"
+    },
+    "g0Artifact": {
+      "path": ".agng/fork-a/g0/w8/G0_SECTOR10_V103_AGENTASTIC_BINDING_READBACK.20260816T112542Z.v1.json",
+      "sha256": "2e7d7946b8722978021105487124d53b60c91e0784d9a083b9f5d0728df764d7",
+      "terminal": "SECTOR10_V103_AGENTASTIC_BINDING_READBACK_ONLY_NO_RUNTIME_MUTATION"
+    },
+    "a0Artifact": {
+      "path": ".agng/fork-a/a0/path1/A0_V103_L18_BREAKS_A0_BROKER_ACCESS_L53_IS_CORRECT.v1.json",
+      "sha256": "2e3830e24087a5aa8bbe533f6857aeacf10988e301629fdae3852685377f32a5",
+      "terminal": "V103_L53_CORRECT_L18_BLOCKS_ALL_A0_BROKER_COMMANDS_AND_REMOVES_THE_INDEPENDENT_VERIFIER_EXACT_TWO_LINE_REPAIR_PROPOSED"
+    }
+  },
+  "identityBindings": {
+    "authenticatedAenEndpoints": {
+      "A0": "agentastic://98C04EC8-C271-4A5E-8179-FCA33F789026/60C5A837-E8D5-4414-B7EA-E85721EF841D/A0",
+      "C0": "agentastic://98C04EC8-C271-4A5E-8179-FCA33F789026/1BAB5740-A4A2-41E8-B91D-2C60BADD55CC/C0",
+      "G0": "agentastic://98C04EC8-C271-4A5E-8179-FCA33F789026/D94C140A-FE85-4DB5-BDE0-BDD41115AC12/G0"
+    },
+    "liveAgentasticPanes": {
+      "A0": "7816818C-CC4A-4BDB-A505-D4BEF16B8E34",
+      "C0": "1BAB5740-A4A2-41E8-B91D-2C60BADD55CC",
+      "G0": "D94C140A-FE85-4DB5-BDE0-BDD41115AC12"
+    },
+    "a0TerminalResource": "TERMINAL:7816818C-CC4A-4BDB-A505-D4BEF16B8E34"
+  },
+  "singleSemanticCorrection": {
+    "path": "config/host-bound.v1.0.json",
+    "field": "roots[A0].endpointId",
+    "from": "agentastic://98C04EC8-C271-4A5E-8179-FCA33F789026/7816818C-CC4A-4BDB-A505-D4BEF16B8E34/A0",
+    "to": "agentastic://98C04EC8-C271-4A5E-8179-FCA33F789026/60C5A837-E8D5-4414-B7EA-E85721EF841D/A0",
+    "retainedResource": "TERMINAL:7816818C-CC4A-4BDB-A505-D4BEF16B8E34"
+  },
+  "preW1Gate": {
+    "requiredTerminal": "SECTOR10_V104_HOST_BINDING_THREE_ROOT_MISMATCH_ZERO_CANDIDATE_NOT_ACTIVE",
+    "requiredMismatchCount": 0,
+    "requiresCurrentAenIdentityMatch": true,
+    "requiresLiveTerminalResourceMatch": true,
+    "requiresThreeDistinctRootReceipts": true,
+    "w1ThroughW7Authorized": false
+  },
+  "authorizedByThisCandidate": {
+    "readOnlyAudit": true,
+    "threeRootJoin": true,
+    "materializeShadow": false,
+    "startShadow": false,
+    "w1ThroughW7": false,
+    "tccMutation": false,
+    "launchAgentOperation": false,
+    "providerInvocation": false,
+    "externalEffects": false
+  }
+}

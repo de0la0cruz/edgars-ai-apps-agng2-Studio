@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0.0",
+  "protocol": "AGNG-INBOX-SYMPHONY/1.0.0",
+  "status": "UNBOUND_TEMPLATE_NOT_ACTIVE",
+  "host_role": "LOCATE_MINI_OR_AIR",
+  "runtime_root": "LOCATE_ABSOLUTE_RUNTIME_ROOT",
+  "project_root": "LOCATE_ABSOLUTE_CANONICAL_PROJECT_ROOT",
+  "journal_path": "LOCATE_ABSOLUTE_RUNTIME_ROOT/journal/events.jsonl",
+  "socket_path": "LOCATE_ABSOLUTE_RUNTIME_ROOT/run/inbox-symphony.sock",
+  "http": {"host": "127.0.0.1", "port": 8765},
+  "role_map_sha256": "LOCATE_OR_CANONIZE_MISSING",
+  "critical_map_path": "LOCATE_CURRENT_CRITICAL_MAP",
+  "critical_map_sha256": "LOCATE_OR_CANONIZE_MISSING",
+  "sector9": {
+    "cli_path": "LOCATE_SECTOR9_CLI",
+    "config_path": "LOCATE_ACTIVE_SECTOR9_CONFIG",
+    "policy_path": "LOCATE_ACTIVE_SECTOR9_POLICY",
+    "runtime_root": "LOCATE_ACTIVE_SECTOR9_RUNTIME"
+  },
+  "sector11": {
+    "cli_path": "LOCATE_SECTOR11_CLI",
+    "topology_path": "LOCATE_ACTIVE_SECTOR11_TOPOLOGY",
+    "trust_path": "LOCATE_ACTIVE_SECTOR11_TRUST",
+    "activation_path": "LOCATE_ACTIVE_SECTOR11_ACTIVATION",
+    "runtime_root": "LOCATE_ACTIVE_SECTOR11_RUNTIME"
+  },
+  "agentastic": {
+    "dev_path": "LOCATE_SUPPORTED_DEV_SHIM",
+    "instance_id": "LOCATE_ACTIVE_INSTANCE"
+  },
+  "lanes": [],
+  "lane_bindings": {},
+  "session_bindings": {},
+  "state_importers": ["MINI/G0"],
+  "transport_operators": ["MINI/G0", "AIR/G0"],
+  "automatic_delivery": {
+    "enabled": false,
+    "poll_interval_ms": 2000,
+    "permit_directory": "LOCATE_ABSOLUTE_RUNTIME_ROOT/permits",
+    "consumption_directory": "LOCATE_ABSOLUTE_RUNTIME_ROOT/permit-consumption"
+  },
+  "approver_offices": ["MINI/A0", "MINI/C0", "MINI/G0"],
+  "owner_authorization_sha256": "LOCATE_OR_CANONIZE_MISSING",
+  "activation_publication_sha256": "LOCATE_OR_CANONIZE_MISSING",
+  "expires_at_utc": "LOCATE_AFTER_BINDING"
+}

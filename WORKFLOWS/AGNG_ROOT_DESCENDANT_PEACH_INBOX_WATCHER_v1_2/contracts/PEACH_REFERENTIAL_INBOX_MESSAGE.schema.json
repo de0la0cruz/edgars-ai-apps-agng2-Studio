@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:peach:referential-inbox-message:v1.2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "specversion", "id", "source", "type", "subject", "messageId", "senderEndpoint", "senderEndpointClass", "senderAccountableRoot", "recipientEndpoint", "recipientEndpointClass", "recipientAccountableRoot", "senderEpoch", "recipientEpoch", "correlationId", "causationIdOrNull", "semanticIdempotencyKey", "issuedAtUtc", "expiresAtUtc", "priority", "dependencies", "packageReference", "authorityEnvelope", "replyRoute", "bodyEmbedded", "secretMaterialIncluded"],
+  "properties": {
+    "schemaVersion": {"const": "1.2.0"},
+    "documentClass": {"const": "PEACH_REFERENTIAL_INBOX_MESSAGE"},
+    "specversion": {"const": "1.0"},
+    "id": {"type": "string", "minLength": 8, "maxLength": 160},
+    "source": {"type": "string", "pattern": "^agng-endpoint://[A-Z][A-Z0-9_]{1,31}$"},
+    "type": {"const": "org.agng.peach.workflow.reference.v1.2"},
+    "subject": {"type": "string", "minLength": 1, "maxLength": 240},
+    "messageId": {"type": "string", "pattern": "^[A-Za-z0-9._:-]{8,160}$"},
+    "senderEndpoint": {"$ref": "#/$defs/endpoint"},
+    "senderEndpointClass": {"enum": ["ROOT", "CHILD"]},
+    "senderAccountableRoot": {"$ref": "#/$defs/root"},
+    "recipientEndpoint": {"$ref": "#/$defs/endpoint"},
+    "recipientEndpointClass": {"enum": ["ROOT", "CHILD"]},
+    "recipientAccountableRoot": {"$ref": "#/$defs/root"},
+    "senderEpoch": {"$ref": "#/$defs/sha"},
+    "recipientEpoch": {"$ref": "#/$defs/sha"},
+    "correlationId": {"type": "string", "minLength": 8, "maxLength": 160},
+    "causationIdOrNull": {"type": ["string", "null"], "minLength": 8, "maxLength": 160},
+    "semanticIdempotencyKey": {"$ref": "#/$defs/sha"},
+    "issuedAtUtc": {"type": "string", "format": "date-time"},
+    "expiresAtUtc": {"type": "string", "format": "date-time"},
+    "priority": {"type": "object", "additionalProperties": false, "required": ["class", "criticalPathOrdinal", "deadlineUtcOrNull", "estimatedWorkClass"], "properties": {"class": {"enum": ["P0_SAFETY_OR_UNKNOWN_RECONCILIATION", "P1_CRITICAL_PATH_TO_PUBLIC_LIVE", "P2_BLOCKING_PREDECESSOR_OR_REPLY", "P3_NORMAL_AUTHORIZED_WORKFLOW", "P4_MAINTENANCE"]}, "criticalPathOrdinal": {"type": "integer", "minimum": 0, "maximum": 1000000}, "deadlineUtcOrNull": {"type": ["string", "null"], "format": "date-time"}, "estimatedWorkClass": {"enum": ["LIGHT", "MEDIUM", "HEAVY"]}}},
+    "dependencies": {"type": "array", "maxItems": 64, "items": {"type": "object", "additionalProperties": false, "required": ["receiptSha256", "requiredStatus"], "properties": {"receiptSha256": {"$ref": "#/$defs/sha"}, "requiredStatus": {"type": "string", "pattern": "^[A-Z0-9_]+$"}}}},
+    "packageReference": {"type": "object", "additionalProperties": false, "required": ["trustRootId", "packageRelativePath", "manifestRelativePath", "manifestSha256", "entrypointRelativePath", "entrypointSha256", "workflowClass", "requestedTerminal"], "properties": {"trustRootId": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]{1,63}$"}, "packageRelativePath": {"$ref": "#/$defs/relativePath"}, "manifestRelativePath": {"$ref": "#/$defs/relativePath"}, "manifestSha256": {"$ref": "#/$defs/sha"}, "entrypointRelativePath": {"$ref": "#/$defs/relativePath"}, "entrypointSha256": {"$ref": "#/$defs/sha"}, "workflowClass": {"type": "string", "pattern": "^[A-Z0-9_]+$"}, "requestedTerminal": {"type": "string", "pattern": "^[A-Z0-9_]+$"}}},
+    "authorityEnvelope": {"type": "object", "additionalProperties": false, "required": ["messageEffectClass", "requestedWorkflowEffectClass", "authorityRelativePath", "ownerOrRootAuthoritySha256", "scopeRelativePath", "scopeSha256", "allowedExecutorEndpoint", "handshakeCustodyRequired", "maximumExternalEffectCount"], "properties": {"messageEffectClass": {"enum": ["TRANSPORT_ONLY", "READ_ONLY_AUDIT_OR_QUERY", "AUTHORIZED_WORKFLOW_PACKAGE", "RESULT_OR_REPLY_REFERENCE", "LEDGER_ANCHOR_REQUEST"]}, "requestedWorkflowEffectClass": {"type": "string", "pattern": "^[A-Z0-9_]+$"}, "authorityRelativePath": {"$ref": "#/$defs/relativePath"}, "ownerOrRootAuthoritySha256": {"$ref": "#/$defs/sha"}, "scopeRelativePath": {"$ref": "#/$defs/relativePath"}, "scopeSha256": {"$ref": "#/$defs/sha"}, "allowedExecutorEndpoint": {"$ref": "#/$defs/endpoint"}, "handshakeCustodyRequired": {"const": true}, "maximumExternalEffectCount": {"type": "integer", "minimum": 0, "maximum": 1000000}}},
+    "replyRoute": {"type": "object", "additionalProperties": false, "required": ["recipientEndpoint", "correlationId"], "properties": {"recipientEndpoint": {"$ref": "#/$defs/endpoint"}, "correlationId": {"type": "string", "minLength": 8, "maxLength": 160}}},
+    "bodyEmbedded": {"const": false},
+    "secretMaterialIncluded": {"const": false}
+  },
+  "$defs": {
+    "endpoint": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]{1,31}$"},
+    "root": {"enum": ["A0", "C0", "CUR0", "G0"]},
+    "sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "relativePath": {"type": "string", "minLength": 1, "maxLength": 512, "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*\\\\)[A-Za-z0-9._/@+-]+(?:/[A-Za-z0-9._@+-]+)*$"}
+  }
+}

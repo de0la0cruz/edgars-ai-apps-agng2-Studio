@@ -1,0 +1,19 @@
+{
+  "schema_version": "agng-regex-library-suite-registry-manifest-v1",
+  "base_database_sha256": "6282609efd8f88126b6cf4d7b81e82fa49b95d1125a98b21f51aacde7c5ee9d9",
+  "provenance_note": "COMPREHENSIVE EDGAR REGEX Registry. The 291-file REGEX SOURCE corpus is the live foundation. The v1.0.0 Library / Suite / Registry with its 28-file overlay and the audited C01-C18 contract, including C18 NotGod v5, are composed as archived history and as inputs, not as live pins.",
+  "registries": [
+    {
+      "registry_id": "agng-comprehensive-edgar-regex-registry",
+      "registry_version": "2.0.0",
+      "filename": "AGNG_COMPREHENSIVE_EDGAR_REGEX_REGISTRY.v2.json",
+      "sha256": "e333601177d87bb2755c4c61dd6f4582430abd6730b6bb4cbc3763cc9cde7027",
+      "bytes": 166438,
+      "foundation": "regex_source_291",
+      "foundation_file_count": 291,
+      "archived_history": "c01-c18-pinned-contract",
+      "archived_predecessor": "suite-registry-v1-regex-source-28",
+      "default_enabled": true
+    }
+  ]
+}

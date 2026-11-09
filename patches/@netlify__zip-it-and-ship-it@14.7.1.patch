@@ -1,0 +1,66 @@
+diff --git a/dist/runtimes/node/bundlers/nft/index.js b/dist/runtimes/node/bundlers/nft/index.js
+--- a/dist/runtimes/node/bundlers/nft/index.js
++++ b/dist/runtimes/node/bundlers/nft/index.js
+@@ -10,6 +10,7 @@
+ import { processESM } from './es_modules.js';
+ import { getSideFiles } from './side_files.js';
+ import { transform, getTransformer } from './transformer.js';
++export const AGNG_NFT_V2_TYPESCRIPT_ALIAS_PATCH_V1 = 'AGNG_NFT_V2_TYPESCRIPT_ALIAS_PATCH_V1';
+ const appearsToBeModuleName = (name) => !name.startsWith('.');
+ const bundle = async ({ basePath, cache, config, featureFlags, mainFile, name, pluginsModulesPath, repositoryRoot = basePath, runtimeAPIVersion, srcPath, stat, }) => {
+     const { includedFiles = [], includedFilesBasePath, nodeBundler } = config;
+@@ -46,7 +47,7 @@ const bundle = async ({ basePath, cache, config, featureFlags, mainFile, name, p
+     const srcFiles = [...filteredIncludedPaths].sort();
+     // The inputs are the union of any traced paths (included as files in the end
+     // result) and any bundled paths (merged together in the bundle).
+-    const inputs = bundledPaths.length === 0 ? tracedPaths : [...new Set([...tracedPaths, ...bundledPaths])];
++    const inputs = [...new Set([...tracedPaths, ...bundledPaths, ...includedPaths])].sort();
+     return {
+         aliases,
+         basePath: getBasePath(dirnames),
+@@ -95,7 +96,9 @@
+                     // have been set by the transformer. It's fine to do this, since the
+                     // only place where this file will be imported from is our entry file
+                     // and we'll know the right path to use.
+-                    const newPath = transformer?.newMainFile ?? getPathWithExtension(path, MODULE_FILE_EXTENSION.JS);
++                    const newPath = isMainFile && transformer?.newMainFile !== undefined
++                        ? transformer.newMainFile
++                        : getPathWithExtension(path, MODULE_FILE_EXTENSION.JS);
+                     // Overriding the contents of the `.ts` file.
+                     transformer?.rewrites.set(path, transpiled);
+                     // Rewriting the `.ts` path to `.js` in the bundle.
+diff --git a/dist/manifest.js b/dist/manifest.js
+--- a/dist/manifest.js
++++ b/dist/manifest.js
+@@ -12,7 +12,8 @@ export const createManifest = async ({ functions, path }) => {
+     };
+     await fs.writeFile(path, JSON.stringify(payload));
+ };
+-const formatFunctionForManifest = ({ bootstrapVersion, bundler, displayName, eventSubscriptions, excludedRoutes, generator, invocationMode, mainFile, memory, name, path, priority, region, trafficRules, routes, runtime, runtimeVersion, runtimeAPIVersion, schedule, timeout, vcpu, }) => {
++export const AGNG_BUNDLE_INPUT_MANIFEST_PATCH_V1 = 'AGNG_BUNDLE_INPUT_MANIFEST_PATCH_V1';
++const formatFunctionForManifest = ({ bootstrapVersion, bundler, displayName, eventSubscriptions, excludedRoutes, generator, inputs, invocationMode, mainFile, memory, name, path, priority, region, trafficRules, routes, runtime, runtimeVersion, runtimeAPIVersion, schedule, timeout, vcpu, }) => {
+     const manifestFunction = {
+         bundler,
+         displayName,
+@@ -31,6 +32,9 @@ const formatFunctionForManifest = ({ bootstrapVersion, bundler, displayName, eve
+         schedule,
+         vcpu,
+     };
++    if (Array.isArray(inputs)) {
++        manifestFunction.agngBundleInputs = inputs;
++    }
+     if (eventSubscriptions?.length) {
+         manifestFunction.eventSubscriptions = eventSubscriptions;
+     }
+diff --git a/dist/runtimes/node/bundlers/esbuild/index.js b/dist/runtimes/node/bundlers/esbuild/index.js
+--- a/dist/runtimes/node/bundlers/esbuild/index.js
++++ b/dist/runtimes/node/bundlers/esbuild/index.js
+@@ -70,7 +70,7 @@ const bundle = async ({ basePath, config = {}, extension, featureFlags, filename
+         basePath: functionBasePath,
+         bundlerWarnings,
+         includedFiles,
+-        inputs,
++        inputs: [...new Set([...inputs, ...supportingSrcFiles, ...includedFiles, mainFile])].sort(),
+         mainFile: normalizedMainFile,
+         moduleFormat,
+         nativeNodeModules,

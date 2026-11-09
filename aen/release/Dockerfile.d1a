@@ -1,0 +1,227 @@
+# syntax=docker/dockerfile:1@sha256:87999aa3d42bdc6bea60565083ee17e86d1f3339802f543c0d03998580f9cb89
+
+# A2/D1A builds only the repository-native CometBFT bootstrap node and its two
+# owner-local lifecycle helpers. The exact
+# linux/arm64/v8 Go platform manifest is pinned; no mutable tag is build
+# authority. The output is a native Darwin/arm64 Mach-O binary for the owner
+# Mac, not a Linux runtime image.
+ARG AEN_BUILDER_PLATFORM=linux/arm64/v8
+ARG SOURCE_DATE_EPOCH=0
+ARG SOURCE_COMMIT
+ARG SOURCE_TREE
+ARG SOURCE_SET_SHA256
+ARG SOURCE_LOCK_SHA256
+ARG CONTEXT_ARCHIVE_SHA256
+ARG RELEASE_DOCKERFILE_SHA256
+ARG RELEASE_CONTRACT_SHA256
+ARG RELEASE_VERIFIER_SHA256
+ARG SCANNER_POLICY_SHA256
+ARG GO_MOD_SHA256
+ARG GO_SUM_SHA256
+
+FROM --platform=$AEN_BUILDER_PLATFORM docker.io/library/golang@sha256:6779780b49fee40ea72c8f30bb17e6f35c410129940be57ca3cba0efb1c4c777 AS dependency-acquisition
+
+ENV CGO_ENABLED=0 \
+    GOARCH=arm64 \
+    GOENV=off \
+    GOFLAGS=-mod=readonly \
+    GOOS=darwin \
+    GOPROXY=https://proxy.golang.org \
+    GOSUMDB=sum.golang.org \
+    GOTOOLCHAIN=local \
+    GOWORK=off \
+    LANG=C \
+    LC_ALL=C \
+    SOURCE_DATE_EPOCH=0 \
+    TZ=UTC
+
+WORKDIR /src/aen/node
+
+COPY aen/node/ ./
+COPY aen/release/contracts/Dockerfile.d1a.bound /opt/aen/release/Dockerfile.d1a
+COPY aen/release/contracts/d1a-release-contract.v1.json /opt/aen/release/d1a-release-contract.v1.json
+COPY aen/release/contracts/scanner-policy.v1.json /opt/aen/release/scanner-policy.v1.json
+COPY aen/release/cmd/source-verify/main.go /opt/aen/release/source-verify.go
+
+ARG AEN_BUILDER_PLATFORM
+ARG SOURCE_DATE_EPOCH
+ARG SOURCE_COMMIT
+ARG SOURCE_TREE
+ARG SOURCE_SET_SHA256
+ARG SOURCE_LOCK_SHA256
+ARG CONTEXT_ARCHIVE_SHA256
+ARG RELEASE_DOCKERFILE_SHA256
+ARG RELEASE_CONTRACT_SHA256
+ARG RELEASE_VERIFIER_SHA256
+ARG SCANNER_POLICY_SHA256
+ARG GO_MOD_SHA256
+ARG GO_SUM_SHA256
+
+# Verify the copied context before even dependency acquisition. The verifier is
+# stdlib-only and is compiled for the Linux builder with the network disabled.
+RUN --network=none \
+    test "$(go env GOVERSION)" = "go1.25.12" && \
+    test "$(sha256sum /opt/aen/release/source-verify.go)" = "${RELEASE_VERIFIER_SHA256}  /opt/aen/release/source-verify.go" && \
+    mkdir -p /out /opt/aen/bin && \
+    GOOS=linux GOARCH=arm64 CGO_ENABLED=0 GOPROXY=off go build \
+      -buildmode=exe -buildvcs=false -trimpath -ldflags=-buildid= \
+      -o /opt/aen/bin/source-verify /opt/aen/release/source-verify.go && \
+    GOOS=linux GOARCH=arm64 CGO_ENABLED=0 GOPROXY=off go build \
+      -buildmode=exe -buildvcs=false -trimpath -ldflags=-buildid= \
+      -o /opt/aen/bin/buildid cmd/buildid && \
+    /opt/aen/bin/source-verify \
+      --source-root /src/aen/node \
+      --source-lock /src/aen/node/source-lock.v1.json \
+      --dockerfile /opt/aen/release/Dockerfile.d1a \
+      --release-contract /opt/aen/release/d1a-release-contract.v1.json \
+      --release-verifier /opt/aen/release/source-verify.go \
+      --scanner-policy /opt/aen/release/scanner-policy.v1.json \
+      --output /out/compile-binding.v1.json \
+      --expected-source-set "${SOURCE_SET_SHA256}" \
+      --expected-source-lock "${SOURCE_LOCK_SHA256}" \
+      --expected-context-archive "${CONTEXT_ARCHIVE_SHA256}" \
+      --expected-dockerfile "${RELEASE_DOCKERFILE_SHA256}" \
+      --expected-release-contract "${RELEASE_CONTRACT_SHA256}" \
+      --expected-release-verifier "${RELEASE_VERIFIER_SHA256}" \
+      --expected-scanner-policy "${SCANNER_POLICY_SHA256}" \
+      --expected-go-mod "${GO_MOD_SHA256}" \
+      --expected-go-sum "${GO_SUM_SHA256}" \
+      --source-commit "${SOURCE_COMMIT}" \
+      --source-tree "${SOURCE_TREE}"
+
+# This is the sole network-enabled build step. Module content is retained in
+# the stage filesystem rather than an opaque cache mount so the compile stage
+# can run without network access and fail if the lock is incomplete.
+RUN --network=default \
+    mkdir -p /opt/aen/modcache && \
+    GOMODCACHE=/opt/aen/modcache go mod download && \
+    GOMODCACHE=/opt/aen/modcache go mod verify && \
+    GOMODCACHE=/opt/aen/modcache go mod tidy -diff && \
+    GOMODCACHE=/opt/aen/modcache go list -mod=readonly -m -json all > /out/go-modules.json
+
+FROM --platform=$AEN_BUILDER_PLATFORM docker.io/library/golang@sha256:6779780b49fee40ea72c8f30bb17e6f35c410129940be57ca3cba0efb1c4c777 AS compile
+
+ARG AEN_BUILDER_PLATFORM
+ARG SOURCE_DATE_EPOCH
+ARG SOURCE_COMMIT
+ARG SOURCE_TREE
+ARG SOURCE_SET_SHA256
+ARG SOURCE_LOCK_SHA256
+ARG CONTEXT_ARCHIVE_SHA256
+ARG RELEASE_DOCKERFILE_SHA256
+ARG RELEASE_CONTRACT_SHA256
+ARG RELEASE_VERIFIER_SHA256
+ARG SCANNER_POLICY_SHA256
+ARG GO_MOD_SHA256
+ARG GO_SUM_SHA256
+
+ENV CGO_ENABLED=0 \
+    GOARCH=arm64 \
+    GOENV=off \
+    GOFLAGS=-mod=readonly \
+    GOOS=darwin \
+    GOPROXY=off \
+    GOSUMDB=sum.golang.org \
+    GOTOOLCHAIN=local \
+    GOWORK=off \
+    LANG=C \
+    LC_ALL=C \
+    SOURCE_DATE_EPOCH=0 \
+    TZ=UTC
+
+WORKDIR /src/aen/node
+
+COPY --from=dependency-acquisition /opt/aen/modcache /opt/aen/modcache
+COPY --from=dependency-acquisition /opt/aen/bin/source-verify /opt/aen/bin/source-verify
+COPY --from=dependency-acquisition /opt/aen/bin/buildid /opt/aen/bin/buildid
+COPY aen/node/ ./
+COPY aen/release/contracts/Dockerfile.d1a.bound /opt/aen/release/Dockerfile.d1a
+COPY aen/release/contracts/d1a-release-contract.v1.json /opt/aen/release/d1a-release-contract.v1.json
+COPY aen/release/contracts/scanner-policy.v1.json /opt/aen/release/scanner-policy.v1.json
+COPY aen/release/cmd/source-verify/main.go /opt/aen/release/source-verify.go
+
+# BuildKit enforces network isolation on the complete package-closure and
+# compile step. -trimpath, -buildvcs=false, and an empty Go build ID remove
+# known host path, VCS-time, and random build-ID inputs. Reproducibility is not
+# claimed until two isolated executions produce the same Mach-O bytes.
+RUN --network=none \
+    mkdir -p /out && \
+    test "${AEN_BUILDER_PLATFORM}" = "linux/arm64/v8" && \
+    test "${SOURCE_DATE_EPOCH}" = "0" && \
+    test "${#SOURCE_COMMIT}" = "40" && \
+    test "${#SOURCE_TREE}" = "40" && \
+    test "${#SOURCE_SET_SHA256}" = "64" && \
+    test "${#SOURCE_LOCK_SHA256}" = "64" && \
+    test "${#CONTEXT_ARCHIVE_SHA256}" = "64" && \
+    test "${#RELEASE_DOCKERFILE_SHA256}" = "64" && \
+    test "${#RELEASE_CONTRACT_SHA256}" = "64" && \
+    test "${#RELEASE_VERIFIER_SHA256}" = "64" && \
+    test "${#SCANNER_POLICY_SHA256}" = "64" && \
+    test "${#GO_MOD_SHA256}" = "64" && \
+    test "${#GO_SUM_SHA256}" = "64" && \
+    case "${SOURCE_COMMIT}${SOURCE_TREE}${SOURCE_SET_SHA256}${SOURCE_LOCK_SHA256}${CONTEXT_ARCHIVE_SHA256}${RELEASE_DOCKERFILE_SHA256}${RELEASE_CONTRACT_SHA256}${RELEASE_VERIFIER_SHA256}${SCANNER_POLICY_SHA256}${GO_MOD_SHA256}${GO_SUM_SHA256}" in *[!0-9a-f]*) exit 93 ;; esac && \
+    test "$(go env GOVERSION)" = "go1.25.12" && \
+    /opt/aen/bin/source-verify \
+      --source-root /src/aen/node \
+      --source-lock /src/aen/node/source-lock.v1.json \
+      --dockerfile /opt/aen/release/Dockerfile.d1a \
+      --release-contract /opt/aen/release/d1a-release-contract.v1.json \
+      --release-verifier /opt/aen/release/source-verify.go \
+      --scanner-policy /opt/aen/release/scanner-policy.v1.json \
+      --output /out/compile-binding.v1.json \
+      --expected-source-set "${SOURCE_SET_SHA256}" \
+      --expected-source-lock "${SOURCE_LOCK_SHA256}" \
+      --expected-context-archive "${CONTEXT_ARCHIVE_SHA256}" \
+      --expected-dockerfile "${RELEASE_DOCKERFILE_SHA256}" \
+      --expected-release-contract "${RELEASE_CONTRACT_SHA256}" \
+      --expected-release-verifier "${RELEASE_VERIFIER_SHA256}" \
+      --expected-scanner-policy "${SCANNER_POLICY_SHA256}" \
+      --expected-go-mod "${GO_MOD_SHA256}" \
+      --expected-go-sum "${GO_SUM_SHA256}" \
+      --source-commit "${SOURCE_COMMIT}" \
+      --source-tree "${SOURCE_TREE}" && \
+    GOMODCACHE=/opt/aen/modcache go mod verify && \
+    GOMODCACHE=/opt/aen/modcache GOPROXY=off go mod tidy -diff && \
+    GOMODCACHE=/opt/aen/modcache go list -mod=readonly -m -json all > /out/go-modules.json && \
+    GOMODCACHE=/opt/aen/modcache go mod edit -json > /out/go-mod-edit.json && \
+    GOMODCACHE=/opt/aen/modcache go list -mod=readonly -deps -json ./cmd/aend > /out/go-packages.json && \
+    GOMODCACHE=/opt/aen/modcache go list -mod=readonly -deps -json ./cmd/aen-process-probe > /out/aen-process-probe.go-packages.json && \
+    GOMODCACHE=/opt/aen/modcache go list -mod=readonly -deps -json ./cmd/aen-provision > /out/aen-provision.go-packages.json && \
+    GOMODCACHE=/opt/aen/modcache go build \
+      -buildmode=exe \
+      -buildvcs=false \
+      -trimpath \
+      -ldflags=-buildid= \
+      -o /out/aend \
+      ./cmd/aend && \
+    GOMODCACHE=/opt/aen/modcache go build \
+      -buildmode=exe \
+      -buildvcs=false \
+      -trimpath \
+      -ldflags=-buildid= \
+      -o /out/aen-process-probe \
+      ./cmd/aen-process-probe && \
+    GOMODCACHE=/opt/aen/modcache go build \
+      -buildmode=exe \
+      -buildvcs=false \
+      -trimpath \
+      -ldflags=-buildid= \
+      -o /out/aen-provision \
+      ./cmd/aen-provision && \
+    go version -m /out/aend > /out/go-version-m.txt && \
+    go version -m /out/aen-process-probe > /out/aen-process-probe.go-version-m.txt && \
+    go version -m /out/aen-provision > /out/aen-provision.go-version-m.txt && \
+    test -z "$(/opt/aen/bin/buildid /out/aend)" && \
+    test -z "$(/opt/aen/bin/buildid /out/aen-process-probe)" && \
+    test -z "$(/opt/aen/bin/buildid /out/aen-provision)" && \
+    : > /out/go-build-id.txt && \
+    : > /out/aen-process-probe.go-build-id.txt && \
+    : > /out/aen-provision.go-build-id.txt && \
+    sha256sum /out/aend > /out/aend.sha256 && \
+    sha256sum /out/aen-process-probe > /out/aen-process-probe.sha256 && \
+    sha256sum /out/aen-provision > /out/aen-provision.sha256
+
+# Export this target with type=local. It is an evidence/artifact carrier, not
+# an OCI runtime and not an activation attestation.
+FROM scratch AS artifact
+COPY --from=compile /out/ /

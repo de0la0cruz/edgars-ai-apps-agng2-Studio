@@ -1,0 +1,18 @@
+{
+  "schema_version": "agng-regex-library-suite-registry-manifest-v1",
+  "base_database_sha256": "6282609efd8f88126b6cf4d7b81e82fa49b95d1125a98b21f51aacde7c5ee9d9",
+  "provenance_note": "Synthetic REGEX Library / Suite / Registry. The 28-file REGEX SOURCE corpus is the live foundation. Archived C01–C18, including C18 NotGod v5, is composed as history, not as the live pin.",
+  "registries": [
+    {
+      "registry_id": "agng-regex-library-suite-registry",
+      "registry_version": "1.0.0",
+      "filename": "AGNG_REGEX_LIBRARY_SUITE_REGISTRY.v1.json",
+      "sha256": "8d241e4d55979c637bf336f2d90659825b29ec731a9d209250b973e5f02eced7",
+      "bytes": 21887,
+      "foundation": "regex_source_28",
+      "foundation_file_count": 28,
+      "archived_history": "c01-c18-pinned-contract",
+      "default_enabled": true
+    }
+  ]
+}

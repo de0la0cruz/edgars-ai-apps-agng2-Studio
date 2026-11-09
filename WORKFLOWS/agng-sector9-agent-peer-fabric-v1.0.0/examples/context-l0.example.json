@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR9_CONTEXT_CAPSULE",
+  "layer": "L0",
+  "createdAtUtc": "2026-08-15T12:00:00.000Z",
+  "producerRoot": "C0",
+  "contentType": "application/json",
+  "content": {
+    "protocol": "AGNG-SECTOR9-PEER-FABRIC/1.0.0",
+    "root": "A0",
+    "aenTaskId": "task_sector9_example",
+    "epochId": "epoch_local_20260813_9cb592af",
+    "fence": 1,
+    "authorityEstablishedByCapsule": false
+  },
+  "redactions": []
+}

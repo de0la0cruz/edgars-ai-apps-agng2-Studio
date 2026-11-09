@@ -1,0 +1,73 @@
+{
+  "schema": "agng.sector13b.control-modules.v1",
+  "protocol": "AGNG-SECTOR13B-CORPUS-EPISTEMICS-RESOURCE-GOVERNANCE/1.0.0",
+  "status": "CANDIDATE_NOT_ADOPTED",
+  "topology_effect": "CROSS_CUTTING_CONTROLS_ONLY_NO_NEW_COMPONENT_OR_AUTHORITY_PLANE",
+  "parent_protocols": [
+    "AGNG-SECTOR13-G-RAG-OP-CONSTITUTIONAL/2.0.0",
+    "AGNG-SECTOR13A-RLDLOMLAN-GENERATION-ROUTING/1.0.0",
+    "AGNG-SECTOR14.2-SYSTEM-INVARIANTS/1.0.0"
+  ],
+  "typed_non_equivalence": "S != M != X != E != H != C != A != L",
+  "modules": [
+    {
+      "id": "M01_CORPUS_WITNESS",
+      "name": "Corpus Witness and Edition Custody",
+      "required_inputs": ["SOURCE_SNAPSHOT_MANIFEST", "SOURCE_LOCATORS"],
+      "records": ["CORPUS_WITNESS"],
+      "forbids": ["GUESSED_BIBLIOGRAPHIC_FACT", "TRANSLATION_AS_IDENTITY", "SOURCE_MUTATION"]
+    },
+    {
+      "id": "M02_CONCEPT_SENSE",
+      "name": "Concept Sense and Drift",
+      "required_inputs": ["CORPUS_WITNESS", "REGISTRY_LEXICAL", "EXCHANGE_OCCURRENCE"],
+      "records": ["CONCEPT_SENSE_OBSERVATION"],
+      "forbids": ["EXTERNAL_ONTOLOGY_AS_CANON", "GLOBAL_IDENTITY_BY_DEFAULT", "TIER1A_ENRICHMENT"]
+    },
+    {
+      "id": "M03_ARGUMENT_DISCOURSE",
+      "name": "Argument and Discourse Candidates",
+      "required_inputs": ["CORPUS_WITNESS", "ASTSP_STRUCTURAL"],
+      "records": ["ARGUMENT_CANDIDATE"],
+      "forbids": ["CUE_AS_PROOF", "NESTING_AS_ENTAILMENT", "MODEL_PROPOSAL_AS_SOURCE_EXPLICIT"]
+    },
+    {
+      "id": "M04_CONTEXT_PLANNER",
+      "name": "Multi-Resolution Context Planner",
+      "required_inputs": ["CORPUS_WITNESS", "TIER_ISOLATED_RECEIPTS"],
+      "records": ["CONTEXT_ENVELOPE"],
+      "forbids": ["SUMMARY_AS_PRIMARY_EVIDENCE", "SILENT_TRUNCATION", "HIDDEN_TIER_FUSION"]
+    },
+    {
+      "id": "M05_EPISTEMIC_EVALUATION",
+      "name": "Epistemic Evaluation and Calibration",
+      "required_inputs": ["FROZEN_PROBE_SET", "CONTEXT_ENVELOPE", "CANDIDATE_OUTPUTS"],
+      "records": ["EVALUATION_RECEIPT"],
+      "forbids": ["SELF_RATIFICATION", "ARTIFACT_COUNT_AS_QUALITY", "LLM_JUDGE_AS_SOLE_AUTHORITY"]
+    },
+    {
+      "id": "M06_HOST_RESOURCE_GOVERNOR",
+      "name": "Host Resource Governor",
+      "required_inputs": ["HOST_PROFILE", "WORKLOAD_PROFILE", "COMPILED_READY_SET"],
+      "records": ["RESOURCE_ADMISSION_RECEIPT"],
+      "forbids": ["UNMEASURED_HEAVY_PHASE", "FIXED_MODEL_LABEL_AS_MEMORY_PROOF", "CRITICAL_PRESSURE_ADMISSION"]
+    },
+    {
+      "id": "M07_DERIVATIVE_LIFECYCLE",
+      "name": "Derivative Lifecycle and Recursion Firewall",
+      "required_inputs": ["ARTIFACT_MANIFEST", "ANCESTRY_GRAPH", "ACTIVE_REFERENCE_SET"],
+      "records": ["ARTIFACT_LIFECYCLE_RECORD"],
+      "forbids": ["IMMUTABLE_RECEIPT_AS_CACHE", "BLIND_VACUUM", "DESCENDANT_AS_INDEPENDENT_ANCESTOR_EVIDENCE"]
+    }
+  ],
+  "offices": {
+    "C0": ["COMPILE_PLAN", "COORDINATE", "WEAVE_WITH_LINEAGE"],
+    "A0": ["INDEPENDENT_AUDIT", "NEGATIVE_TESTS", "NONREGRESSION_REVIEW"],
+    "G0": ["SECTOR13_DURABLE_REGISTRATION_UNDER_LIVE_CUSTODY"],
+    "children_and_air": ["BOUNDED_EVIDENCE", "CANDIDATE_PRODUCTION", "EXACT_RETURN"]
+  },
+  "universal_writer": false,
+  "new_approval_office": false,
+  "new_generation_root": false,
+  "automatic_canon_promotion": false
+}

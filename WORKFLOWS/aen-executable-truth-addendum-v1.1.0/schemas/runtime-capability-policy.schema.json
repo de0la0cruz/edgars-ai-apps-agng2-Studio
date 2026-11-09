@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:aen:schema:runtime-capability-policy:1.1.0",
+  "title": "AEN Owner-ratified runtime capability policy",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "policy_id",
+    "arm_id",
+    "effect_class",
+    "target_resource_prefix",
+    "provider_allowlist",
+    "input_schema_digest",
+    "output_schema_digest",
+    "cost_limit_minor_units",
+    "max_input_bytes",
+    "max_output_bytes",
+    "max_parallel_invocations",
+    "idempotency_required",
+    "owner_authorization_id",
+    "status"
+  ],
+  "properties": {
+    "schema_version": { "const": "1.1.0" },
+    "policy_id": { "type": "string", "minLength": 1 },
+    "arm_id": { "type": "string", "pattern": "^[A-Z][A-Z0-9_-]{0,15}$" },
+    "effect_class": { "const": "MODEL_GENERATION_CANDIDATE_ONLY" },
+    "target_resource_prefix": { "type": "string", "pattern": "^arm:[A-Z][A-Z0-9_-]*:model-provider:invocation:" },
+    "provider_allowlist": { "type": "array", "minItems": 1, "items": { "enum": ["CODEX", "CLAUDE", "GROK"] }, "uniqueItems": true },
+    "input_schema_digest": { "$ref": "#/$defs/sha256" },
+    "output_schema_digest": { "$ref": "#/$defs/sha256" },
+    "cost_limit_minor_units": { "type": "integer", "minimum": 0 },
+    "max_input_bytes": { "type": "integer", "minimum": 1 },
+    "max_output_bytes": { "type": "integer", "minimum": 1 },
+    "max_parallel_invocations": { "type": "integer", "minimum": 1 },
+    "idempotency_required": { "const": true },
+    "owner_authorization_id": { "type": ["string", "null"] },
+    "status": { "enum": ["CANDIDATE", "ACTIVE", "SUSPENDED", "SUPERSEDED"] }
+  },
+  "$defs": {
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+  }
+}

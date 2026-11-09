@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.1.0",
+  "claim_id": "arm:A:effect:netlify-release-candidate-001",
+  "predecessor_claim_id": null,
+  "arm_id": "A",
+  "surface": "NETLIFY",
+  "effect_class": "PRODUCTION_PUBLICATION",
+  "target_resource": "arm:A:netlify:production",
+  "pen_id": "pen_netlify_release_candidate_001",
+  "provider_id": null,
+  "runtime_policy_id": null,
+  "candidate_digest": "dfdcd1daab056886d9f269fb00a27ab07240a9978f65530e39b0a9af3427186b",
+  "expected_poststate_digest": "095884ce539dec64cbe632acef77414e4358b76bd251088aa246a09d90e7c7f6",
+  "resource_epoch": 1,
+  "expected_revision": 0,
+  "idempotency_key": "arm-A-netlify-production-release-001",
+  "claim_status": "CANDIDATE_SEALED",
+  "attempt_state": "NOT_ATTEMPTED",
+  "one_shot": true,
+  "owner_authorization_id": "NOT_ISSUED_EXAMPLE_ONLY",
+  "executor_root": "C0",
+  "independent_verifier_root": "A0",
+  "terminal_profile": "ARM_A_RELEASE_LIVE",
+  "quarantine": {
+    "required": false,
+    "reservation_id": null
+  }
+}

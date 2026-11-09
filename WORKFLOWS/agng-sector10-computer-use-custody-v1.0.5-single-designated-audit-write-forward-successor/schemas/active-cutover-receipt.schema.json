@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/active-cutover-receipt.v1.json",
+  "title": "Sector 10 durable active launchd cutover receipt",
+  "description": "Establishes the local active custody runtime only; it never authorizes a product/provider/chain effect.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "terminal", "packageManifestSha256", "activeConfigSha256", "authorizationRecordSha256", "materializationReceiptSha256", "aenCutoverAdmissionSha256", "aenStartAdmissionSha256", "launchAgentLabel", "launchAgentPlistPath", "predecessorBrokerStatusSha256", "predecessorServiceReadback", "bootout", "canonicalPlistReplacementSha256", "bootstrap", "kickstart", "serviceReadback", "brokerStatusSha256", "runtimeMode", "allowActivation", "externalEffectsAuthorized", "startedAtUtc"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR10_ACTIVE_CUTOVER_RECEIPT"},
+    "terminal": {"const": "SECTOR10_ACTIVE_RUNTIME_STARTED_LOCAL_CUSTODY_ONLY"},
+    "packageManifestSha256": {"$ref": "#/$defs/sha256"},
+    "activeConfigSha256": {"$ref": "#/$defs/sha256"},
+    "authorizationRecordSha256": {"$ref": "#/$defs/sha256"},
+    "materializationReceiptSha256": {"$ref": "#/$defs/sha256"},
+    "aenCutoverAdmissionSha256": {"$ref": "#/$defs/sha256"},
+    "aenStartAdmissionSha256": {"$ref": "#/$defs/sha256"},
+    "launchAgentLabel": {"const": "local.agng.sector10.custodyd"},
+    "launchAgentPlistPath": {"const": "/Users/edgardelacruz/Library/LaunchAgents/local.agng.sector10.custodyd.plist"},
+    "predecessorBrokerStatusSha256": {"$ref": "#/$defs/sha256"},
+    "predecessorServiceReadback": {"$ref": "#/$defs/launchctlResult"},
+    "bootout": {"$ref": "#/$defs/launchctlResult"},
+    "canonicalPlistReplacementSha256": {"$ref": "#/$defs/sha256"},
+    "bootstrap": {"$ref": "#/$defs/launchctlResult"},
+    "kickstart": {"$ref": "#/$defs/launchctlResult"},
+    "serviceReadback": {"$ref": "#/$defs/launchctlResult"},
+    "brokerStatusSha256": {"$ref": "#/$defs/sha256"},
+    "runtimeMode": {"const": "ACTIVE"},
+    "allowActivation": {"const": true},
+    "externalEffectsAuthorized": {"const": false},
+    "startedAtUtc": {"type": "string", "format": "date-time"}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "launchctlResult": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["exitCode", "stdoutSha256", "stderrSha256"],
+      "properties": {
+        "exitCode": {"type": "integer"},
+        "stdoutSha256": {"$ref": "#/$defs/sha256"},
+        "stderrSha256": {"$ref": "#/$defs/sha256"}
+      }
+    }
+  }
+}

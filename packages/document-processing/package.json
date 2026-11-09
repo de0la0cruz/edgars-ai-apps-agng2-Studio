@@ -1,0 +1,16 @@
+{
+  "name": "@agng/document-processing",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@agng/shared": "workspace:*",
+    "csv-parse": "7.0.1",
+    "mammoth": "1.12.0",
+    "pdf-parse": "2.4.5",
+    "zod": "4.4.3"
+  }
+}

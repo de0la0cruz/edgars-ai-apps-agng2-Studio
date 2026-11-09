@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/focus-probe.v1.json",
+  "title": "Native macOS read-only focus and display probe",
+  "description": "A privacy-minimized observation record. It never contains the raw window title and proves no event, broker, clipboard, screenshot, or TCC mutation occurred.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "documentClass",
+    "probeMode",
+    "terminal",
+    "tccAccessibilityTrusted",
+    "eventListenAccessTrusted",
+    "eventPostAccessTrusted",
+    "rawWindowTitlePresent",
+    "screenshotsCaptured",
+    "eventsPosted",
+    "brokerContacted",
+    "clipboardAccessed",
+    "tccMutationAttempted",
+    "secretValuesPresent",
+    "observedAtUtc"
+  ],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "AGNG_COMPUTER_USE_FOCUS_PROBE"},
+    "probeMode": {"const": "READ_ONLY"},
+    "terminal": {"enum": ["FOCUS_PROBE_OBSERVED_NO_EFFECT", "FOCUS_PROBE_UNAVAILABLE_NO_EFFECT"]},
+    "errorCode": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]{1,127}$"},
+    "observation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["consoleUser", "consoleUid", "frontmostBundleId", "frontmostPid", "focusedWindow"],
+      "properties": {
+        "consoleUser": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$"},
+        "consoleUid": {"type": "integer", "minimum": 1, "maximum": 4294967295},
+        "frontmostBundleId": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9.-]{0,254}$"},
+        "frontmostPid": {"type": "integer", "minimum": 1, "maximum": 2147483647},
+        "focusedWindow": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["role", "subrole", "titleSha256", "frameRoundedPoints"],
+          "properties": {
+            "role": {"const": "AXWindow"},
+            "subrole": {"type": "string", "pattern": "^AX[A-Za-z0-9_]{1,126}$"},
+            "titleSha256": {"$ref": "#/$defs/sha256"},
+            "frameRoundedPoints": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["x", "y", "width", "height"],
+              "properties": {
+                "x": {"type": "integer", "minimum": -100000, "maximum": 100000},
+                "y": {"type": "integer", "minimum": -100000, "maximum": 100000},
+                "width": {"type": "integer", "minimum": 1, "maximum": 100000},
+                "height": {"type": "integer", "minimum": 1, "maximum": 100000}
+              }
+            }
+          }
+        }
+      }
+    },
+    "displayTopologyDigestSha256": {"$ref": "#/$defs/sha256"},
+    "tccAccessibilityTrusted": {"type": "boolean"},
+    "eventListenAccessTrusted": {"type": "boolean"},
+    "eventPostAccessTrusted": {"type": "boolean"},
+    "rawWindowTitlePresent": {"const": false},
+    "screenshotsCaptured": {"const": false},
+    "eventsPosted": {"const": 0},
+    "brokerContacted": {"const": false},
+    "clipboardAccessed": {"const": false},
+    "tccMutationAttempted": {"const": false},
+    "secretValuesPresent": {"const": false},
+    "observedAtUtc": {"type": "string", "format": "date-time", "pattern": "Z$"}
+  },
+  "oneOf": [
+    {
+      "properties": {
+        "terminal": {"const": "FOCUS_PROBE_OBSERVED_NO_EFFECT"},
+        "tccAccessibilityTrusted": {"const": true}
+      },
+      "required": ["observation", "displayTopologyDigestSha256"],
+      "not": {"required": ["errorCode"]}
+    },
+    {
+      "properties": {"terminal": {"const": "FOCUS_PROBE_UNAVAILABLE_NO_EFFECT"}},
+      "required": ["errorCode"],
+      "not": {"required": ["observation"]}
+    }
+  ],
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  }
+}

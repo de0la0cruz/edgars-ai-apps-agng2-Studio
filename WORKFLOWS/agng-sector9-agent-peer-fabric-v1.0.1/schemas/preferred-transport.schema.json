@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:sector9:preferred-transport:1.0",
+  "title": "Sector 9 cutover pointer",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "protocol", "cutoverAtUtc", "packageManifestSha256", "installReceiptSha256", "benchmarkReceiptSha256", "verificationReceiptDigests", "cutoverAuthoritySha256", "aenLedgerHeadSequence", "aenStatusSha256", "preferredBuildTransport", "authorityTransport", "fallbackBuildTransport", "externalSurfaceEffectsAuthorized", "terminal"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR9_PREFERRED_TRANSPORT"},
+    "protocol": {"const": "AGNG-SECTOR9-PEER-FABRIC/1.0.0"},
+    "cutoverAtUtc": {"type": "string", "format": "date-time"},
+    "packageManifestSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "installReceiptSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "benchmarkReceiptSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "verificationReceiptDigests": {
+      "type": "object", "additionalProperties": false, "required": ["C0", "A0", "G0"],
+      "properties": {"C0": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "A0": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "G0": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+    },
+    "cutoverAuthoritySha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "aenLedgerHeadSequence": {"type": "integer", "minimum": 0},
+    "aenStatusSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "preferredBuildTransport": {"const": "SECTOR9"},
+    "authorityTransport": {"const": "AEN_MCP"},
+    "fallbackBuildTransport": {"const": "PEACH_MCP"},
+    "externalSurfaceEffectsAuthorized": {"const": false},
+    "terminal": {"const": "SECTOR9_PREFERRED_BUILD_TRANSPORT_ACTIVE"}
+  }
+}

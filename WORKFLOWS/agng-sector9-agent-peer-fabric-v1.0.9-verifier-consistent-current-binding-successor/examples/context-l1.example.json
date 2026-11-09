@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR9_CONTEXT_CAPSULE",
+  "layer": "L1",
+  "createdAtUtc": "2026-08-15T12:00:00.000Z",
+  "producerRoot": "C0",
+  "contentType": "application/json",
+  "content": {
+    "objective": "Verify one immutable Sector 9 example without changing source.",
+    "scopes": ["fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2:READ"],
+    "negativeBounds": ["NO_WRITE", "NO_EXTERNAL_EFFECT"],
+    "expectedTerminal": "SECTOR9_EXAMPLE_VERIFIED"
+  },
+  "redactions": []
+}

@@ -1,0 +1,78 @@
+{
+  "schema": "agng2.saved-app-final-verification.v1",
+  "observed_at_utc": "2026-11-08T12:30:06.649232+00:00",
+  "result": "APP_SAVED_MILLION_RUN_INCOMPLETE",
+  "requested_accepted_essays": 1000000,
+  "accepted_essays_recorded_in_verified_handoff": 0,
+  "handoff_record_date": "2026-11-07",
+  "historical_drafts_included": 1000,
+  "historical_drafts_count_toward_million_run": false,
+  "new_essays_generated": 0,
+  "runtime_check": {
+    "observed_at_utc": "2026-11-08T12:28:32.295Z",
+    "status": "OWNED_SERVER_READY",
+    "url": "http://127.0.0.1:3000/studio",
+    "existing_local_services": "READY",
+    "launcher_start_exit": 0,
+    "owned_service_check_exit": 0,
+    "owned_service_check_output": "Studio browser is live at http://127.0.0.1:3000/studio",
+    "web_http_status": 200,
+    "browser_visual_check": "UNAVAILABLE_BROWSER_ACCESS_HOST",
+    "full_application_journey": "NOT_RUN",
+    "new_research_run_started": false
+  },
+  "byte_verification": [
+    {
+      "destination": "/Users/edgardelacruz/Desktop/agng2/AGNG2 Play - 20261108T122630Z",
+      "manifest_files_checked": 44,
+      "errors": [],
+      "archive_verified": true,
+      "native_signature_exit": 0,
+      "native_signature_stderr": ""
+    },
+    {
+      "destination": "/Users/edgardelacruz/Library/Mobile Documents/com~apple~CloudDocs/AGNG2/AGNG2 Play - 20261108T122630Z",
+      "manifest_files_checked": 44,
+      "errors": [],
+      "archive_verified": true,
+      "native_signature_exit": 1,
+      "native_signature_stderr": "/Users/edgardelacruz/Library/Mobile Documents/com~apple~CloudDocs/AGNG2/AGNG2 Play - 20261108T122630Z/AGNG2 Play/AGNG Play.app: resource fork, Finder information, or similar detritus not allowed"
+    }
+  ],
+  "icloud_archive_native_upload_metadata": {
+    "is_ubiquitous": true,
+    "is_uploaded": true,
+    "is_uploading": false,
+    "path": "AGNG2 Play.zip",
+    "upload_error": null
+  },
+  "icloud_bundle_native_upload_metadata": {
+    "is_package": true,
+    "is_ubiquitous": true,
+    "is_uploaded": true,
+    "is_uploading": false,
+    "observed_at_utc": "2026-11-08T12:29:19Z",
+    "path": "/Users/edgardelacruz/Library/Mobile Documents/com~apple~CloudDocs/AGNG2/AGNG2 Play - 20261108T122630Z/AGNG2 Play/AGNG Play.app",
+    "upload_error": null
+  },
+  "icloud_child_package_upload_flags": "Unknown child flags; native app-package parent reports uploaded.",
+  "icloud_raw_app_strict_signature": "FAIL_AFTER_ICLOUD_FINDER_METADATA; signed file bytes unchanged",
+  "local_app_strict_signature": "PASS",
+  "archive_extracted_with_ditto_strict_signature": "PASS",
+  "recommended_icloud_delivery": "Download AGNG2 Play.zip and extract outside iCloud on this Studio before opening the app.",
+  "self_contained_portable_engine": false,
+  "million_run_complete": false,
+  "remaining": [
+    "Authenticated Mini source/application transfer",
+    "Full frozen source preparation and reading",
+    "Current Studio generation admission and included-only billing controls",
+    "Generation and acceptance of 1000000 genuine outputs"
+  ],
+  "prohibited_claims": [
+    "One million essays completed",
+    "Fresh production admission",
+    "Full application visual journey passed",
+    "Remote retrieval from another device verified"
+  ],
+  "supersedes": "Only the NOT_YET_OBSERVED upload fields in the earlier delivery receipts; the frozen package bytes remain unchanged."
+}

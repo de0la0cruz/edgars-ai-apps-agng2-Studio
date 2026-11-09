@@ -1,0 +1,193 @@
+{
+  "schema": "agng2.sc0.parameterized-handoff.v1",
+  "package_id": "AGNG2 SC0 FULL PARAMETERIZED HANDOFF v2 20261107T2107Z",
+  "prepared_at_utc": "2026-11-07T21:05:52.371937+00:00",
+  "mode": "IMPLEMENT_AUTHORIZED_WITH_UNRESOLVED_EXECUTION_GATES",
+  "delivery_state": "PREPARED_NOT_TRANSFERRED_NOT_ACKNOWLEDGED_BY_SC0",
+  "objective": "Complete the full CERG-R(ASe)LDLOMLAN workflow including embedded Spark under genuine S13/S26 controls, producing exactly 1000000 accepted source-grounded essays/interconnections through SC0 on Studio.",
+  "target": {
+    "accepted_essays": 1000000,
+    "historical_superseded_targets": [
+      1000,
+      1100111
+    ],
+    "count_policy": "Count only unique accepted genuine generated essays with source revision provenance; exclude fixtures, inventories, drafts, rejected outputs, transport retries and duplicates.",
+    "completed_genuine_essays": 0,
+    "complete": false
+  },
+  "identity": {
+    "source": {
+      "device": "Edgar's Mac mini",
+      "hostname_observed": "unknown3249AD9DABCF",
+      "account": "edgardelacruz",
+      "repository": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2",
+      "head": "25e5e1e64904d5a242dae3ea00cb8a98e2e454b1",
+      "branch": "cursor/agng3z-c0-g0-reoffer-claim-plan-8765",
+      "worktree": "DIRTY_CURRENT_BYTES_REQUIRED",
+      "generation_authority": "WITHDRAWN_AND_ACKNOWLEDGED_BY_MC0"
+    },
+    "destination": {
+      "device": "Studio",
+      "user_supplied_tailscale_ip": "100.82.160.85",
+      "verified_hostname": null,
+      "verified_account": null,
+      "verified_ssh_host_key": null,
+      "verified_home": null,
+      "environment_id": null,
+      "executor_lane": "SC0",
+      "canonical_aen_root": null,
+      "endpoint_identity": "UNKNOWN",
+      "epoch": null,
+      "task_id": null,
+      "custody": null
+    }
+  },
+  "destinations": {
+    "studio_desktop_agng2": "${VERIFIED_STUDIO_HOME}/Desktop/AGNG2",
+    "handoff": "${VERIFIED_STUDIO_HOME}/Desktop/AGNG2/Handoff/AGNG2 SC0 FULL PARAMETERIZED HANDOFF v2 20261107T2107Z",
+    "engine": "${VERIFIED_STUDIO_HOME}/Desktop/AGNG2/Engine/${VERIFIED_BUILD_ID}",
+    "sources": "${VERIFIED_STUDIO_HOME}/Desktop/AGNG2/Sources/${SOURCE_SNAPSHOT_ID}",
+    "generations": "${VERIFIED_STUDIO_HOME}/Desktop/AGNG2/Generations/${EXACT_RUN_ID}",
+    "provenance": "${VERIFIED_STUDIO_HOME}/Desktop/AGNG2/Provenance/${EXACT_RUN_ID}",
+    "evidence": "${VERIFIED_STUDIO_HOME}/Desktop/AGNG2/Evidence/${EXACT_RUN_ID}",
+    "icloud": "${VERIFIED_ICLOUD_ROOT}/AGNG2/${VERIFIED_BUILD_AND_RUN_ID}",
+    "rule": "Resolve real paths on Studio. Preserve existing files. Use a unique non-overwriting staging location and hashes before promotion. Do not copy into arbitrary unrelated Desktop folders or create aliases to fake completion."
+  },
+  "providers": {
+    "selected_provider": "openai",
+    "selected_interface": "Codex via authenticated SC0",
+    "exact_model": null,
+    "model_alias_rule": "Spark is the workflow, not a demand for a model named Codex Spark.",
+    "membership": [
+      "openai",
+      "claude",
+      "xai",
+      "mistral"
+    ],
+    "canonical_policy": "Preserve current v3 and the exact v2 run-9 exception. Reconcile current run identity with the ledger; do not fabricate or silently consume a rotation slot.",
+    "provider_mixing_allowed": false
+  },
+  "spending": {
+    "spark": {
+      "approved_new_paid_spend_usd": 0,
+      "included_only_route": "Must be demonstrably included and technically protected from paid-credit/API fallback.",
+      "account_quota_verified": false,
+      "hard_billing_lock_verified": false,
+      "limit_on_exhaustion": "STOP_AND_REPORT; do not buy credits or change provider."
+    },
+    "follow_on": {
+      "provider": "Anthropic Claude API",
+      "maximum_usd": 25,
+      "currency": "USD",
+      "task": "613 aphorisms on actual Spark results using A13 + S13",
+      "must_follow_spark": true,
+      "owner": "Parent orchestration; SC0 must not duplicate dispatch.",
+      "cap_enforceable": false,
+      "calls_made_by_this_work": 0,
+      "actual_spark_essay_results_required": true,
+      "all_million_required_before_follow_on": "NOT_ESTABLISHED_BY_THIS_HANDOFF",
+      "timing": "Parent orchestration reconciles the exact user sequencing; SC0 must not dispatch the follow-on."
+    }
+  },
+  "corpus": {
+    "roots": "See historical 57-root preparation manifest; refresh against actual Studio paths and ongoing source-copy changes.",
+    "canonical_root": "${VERIFIED_AGNG2_REPO}/CERG-R(ASe)LDLOMLAN SOURCE",
+    "include": [
+      "All GENERATIONS",
+      "Growing shared source canon",
+      "CERG-R(ASe)LDLOMLAN artifacts",
+      "Registry and regex histories/catalogs",
+      "Historical archives",
+      "Graphify graph navigation and RAG evidence",
+      "Safely inspected playable app/folder inputs"
+    ],
+    "snapshot_id": null,
+    "revision_manifest": null,
+    "semantic_consumption_complete": false,
+    "full_corpus_before_generation": true,
+    "selected_subset_pilot_authorized": false,
+    "unsupported_inputs": "Keep explicit pending records and native spans, never silently omit.",
+    "secret_inputs": "Exclude credentials and record the scope gap without copying values."
+  },
+  "workflow": {
+    "full_protocol": true,
+    "s13": "Fresh current host/source/evidence conditions required; preserve local-only limits until genuine reviewed compatible successor exists.",
+    "s26": "Original v1.1 local MLX one-call zero-spend witness contract is not million-job remote admission.",
+    "same_run_five_lens_evidence": "REQUIRED_NOT_ESTABLISHED",
+    "runtime_successor": "OFFLINE_CANDIDATE_ONLY",
+    "canonical_admission": false,
+    "full_run_pass": false
+  },
+  "batch": {
+    "total_target": 1000000,
+    "concurrency_proposed": 1,
+    "concurrency_admitted": null,
+    "batch_size_admitted": null,
+    "prompt_input_token_limit": null,
+    "output_token_limit": null,
+    "per_call_cost_bound": null,
+    "total_cost_bound_usd": 0,
+    "rate_limit": null,
+    "hard_deadline_seconds": null,
+    "storage_reservation_bytes": null,
+    "effect_journal": "Durable committed reservation before dispatch; raw response captured before validation; exact request/source/protocol pins; UNKNOWN_EFFECT never automatically retried.",
+    "production_batch_controller": "NOT_ESTABLISHED; fixture controller is not effect authority."
+  },
+  "outputs": {
+    "default_format_proposed": [
+      "UTF-8 Markdown essay",
+      "JSON provenance/acceptance receipt"
+    ],
+    "essay_word_target": null,
+    "deduplication": "Stable run/ordinal/request identifiers plus content hashes; semantic acceptance distinct from byte uniqueness.",
+    "source_citations": "Actual immutable filename/revision digest and line or format-native span.",
+    "raw_evidence": "Retain source/request/response/model/interface/usage/cost and validation receipts without secrets.",
+    "all_counted_as": "Accepted genuine essays only"
+  },
+  "admission": {
+    "current_studio_binding": null,
+    "owner_request": null,
+    "current_custody": null,
+    "independent_designated_auditor": null,
+    "exact_admission_digest": null,
+    "legacy_requests_reusable": false,
+    "do_not_self_attest": true
+  },
+  "transfer": {
+    "status": "NOT_VERIFIED",
+    "approved_target_ip": "100.82.160.85",
+    "trusted_existing_access_required": true,
+    "host_key_changes_allowed": false,
+    "persistent_credentials_changes_allowed": false,
+    "overwrite_allowed": false,
+    "delete_allowed": false,
+    "secret_transfer_allowed": false,
+    "full_worktree_not_head_archive": true,
+    "remote_staging": null,
+    "manifest": null,
+    "remote_hash_receipt": null,
+    "icloud_upload_receipt": null,
+    "candidate_manifest": "BUNDLED_EVIDENCE/STUDIO_TRANSFER_PREPARATION_ONLY.json",
+    "candidate_manifest_sha256": "caea2033c6946898ed4a15fdc1a71286af7055931446c03d8774d800da82375d",
+    "candidate_manifest_status": "PREPARATION_ONLY_NOT_FINAL_APPROVED_ALLOWLIST"
+  },
+  "first_unfinished_action": "Authenticate and verify the existing Studio endpoint and SC0 identity through approved access without changing trust settings; stop on unresolved identity/access before transfer.",
+  "unresolved": [
+    "Actual Tailscale/SSH access approval outcome",
+    "Studio identity, capacity, current application and SC0 endpoint",
+    "Safe complete application/source transfer manifest and remote hashes",
+    "Full source freeze, extraction and genuine consumption coverage",
+    "Exact model, supported isolated transport and enforceable included-only billing",
+    "Fresh host-bound S13/S26 successor/admission, custody and same-run evidence",
+    "Authoritative resumable real-effect controller and hard lifecycle/resource limits"
+  ],
+  "non_claims": [
+    "No genuine essays generated",
+    "No Studio transfer or SC0 receipt verified",
+    "No playable bundle delivered",
+    "No production admission",
+    "No full-run PASS",
+    "No paid provider calls"
+  ],
+  "supersedes_package": "AGNG2 SC0 FULL PARAMETERIZED HANDOFF 20261107T2100Z"
+}

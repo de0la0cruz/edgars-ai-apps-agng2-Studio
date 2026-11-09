@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "3.0.0",
+  "documentClass": "CUR0_THREE_ROOT_HANDSHAKE_DETERMINISTIC_PACKAGING_RECIPE",
+  "packageDirectoryName": "CUR0_THREE_ROOT_HANDSHAKE_PEACH_ACTIVATION_v3",
+  "manifestPath": "verification/PACKAGE_MANIFEST.v3.json",
+  "manifestSidecarPath": "verification/PACKAGE_MANIFEST.v3.json.sha256",
+  "archivePathOutsidePackageDirectory": "../CUR0_THREE_ROOT_HANDSHAKE_PEACH_ACTIVATION_v3.tar.gz",
+  "archiveSidecarPathOutsidePackageDirectory": "../CUR0_THREE_ROOT_HANDSHAKE_PEACH_ACTIVATION_v3.tar.gz.sha256",
+  "payloadInventory": "every regular package file except the manifest and its sidecar, lexically sorted by package-relative UTF-8 path bytes",
+  "payloadAggregateLineFormat": "<lowercase_sha256><two_spaces><decimal_byte_count><two_spaces><package_relative_path><LF>",
+  "manifestSelfExclusion": true,
+  "manifestSidecarExclusion": true,
+  "archiveAndArchiveSidecarExternal": true,
+  "sidecarByteFormat": "<lowercase_sha256><two_spaces><same_directory_basename><LF>",
+  "archive": {
+    "format": "GNU_TAR_USTAR_PLUS_GZIP",
+    "memberOrder": "LEXICAL",
+    "mtimeEpochSeconds": 0,
+    "uid": 0,
+    "gid": 0,
+    "fileMode": "0644",
+    "directoryMode": "0755",
+    "symlinkCount": 0,
+    "gzipHeaderNameAndTimestamp": "OMITTED_BY_GZIP_N",
+    "gzipLevel": 9
+  }
+}

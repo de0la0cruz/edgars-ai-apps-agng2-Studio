@@ -1,0 +1,30 @@
+{
+  "schema": "agng.situationship.transport-publication-record/1.0",
+  "recorded_at": "2026-10-11T18:04:13.433Z",
+  "publication_id": "pub_8a3aa1b5d0fb4dfc857e8c5b96591c7e",
+  "payload_digest": "b492c3610214143eb8c330ac9bb41ddc175fe687baebb5044fccd048142fa38c",
+  "payload_bytes": "{\"admitted\":false,\"checks\":{\"draft_checks\":498,\"draft_failures\":0,\"generation_entries\":36,\"research_claims\":32,\"selected_source_bytes_unchanged\":true,\"source_checks\":233,\"source_failures\":0},\"decision\":\"DIRECT_UNAUDITED_DRAFTS_WRITTEN_AND_AUTHOR_CHECKED\",\"execution_receipt\":{\"bytes\":3254,\"path\":\"/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/direct-unaudited-successor-20261011/EXECUTION_RECEIPT.v1.json\",\"sha256\":\"af749a4eef5f8528685f27f43f80b9a3d06353aac08fa1f8824bfbbf4bf11fce\"},\"green\":false,\"independent_generation_audit\":\"DEFERRED_NOT_PERFORMED\",\"independent_research_audit\":\"DEFERRED_NOT_PERFORMED\",\"integrated\":false,\"limitations\":[\"Three selected corpus files, not the entire archive; eleven bounded external records.\",\"Eight unadmitted records remain excluded; E04 abstract-only fresh access failure preserved.\",\"Original audited workflow and G0 boundary task not declared complete.\"],\"live\":false,\"manifest\":{\"path\":\"/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/direct-unaudited-successor-20261011/DRAFT_MANIFEST.v1.json\",\"sha256\":\"19b98a36e84785b5a8a83aec687833a0a02fd17f3032fb491cc0f6fc64c1238f\"},\"nextExact\":\"A0_G0_EXACT_TRANSPORT_RECEIPTS_THEN_OWNER_REVIEW_NO_SEMANTIC_AUDIT_CLAIM\",\"outputs\":[{\"bytes\":35932,\"path\":\"/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/direct-unaudited-successor-20261011/CLAIM_LEDGER.v1.json\",\"sha256\":\"160e5cfaa219c8a2ea45b773902214062141ebb7e540f67158c485d74247f912\"},{\"bytes\":24949,\"path\":\"/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/direct-unaudited-successor-20261011/GENERATIONS.txt\",\"sha256\":\"72004e98115750f84d9ea15bef276f8ef5c7b91a9084f06e98dd77973413a3e6\"},{\"bytes\":28287,\"path\":\"/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/direct-unaudited-successor-20261011/RESEARCH.txt\",\"sha256\":\"dcbb39fcc8a036de99cb9fbae5b3bb9af80e94954c3e41d86ea12fd8edbdae37\"}],\"owner_approval_seq\":7750,\"passClaimed\":false,\"path1Hold\":true,\"productGreen\":false,\"productLive\":false,\"provenance\":[\"DIRECT_CODEX_OWNER_REVIEW_DRAFT\",\"UNAUDITED\",\"NOT_S26_AUDITED\",\"NOT_CANONICAL\",\"NOT_GRAPH_ADMITTED\"],\"request_to_recipients\":\"Exact-byte transport verification only for configured two-sibling quorum. No independent semantic audit, admission, custody transfer or runtime selection is asserted.\",\"run\":\"agng-situationship\",\"runtime_stop_preserved\":\"STOP_THIS_AUDIT_BOUND_RUNTIME_SELECTION_NOT_DEFINED\",\"schema\":\"agng.situationship.direct-draft-task-result/1.0\",\"source_packet_manifest_sha256\":\"0005e10f2431967a28a6149aa89bd034d906a5056668633db8d753084727e447\",\"terminal\":\"C0_DIRECT_UNAUDITED_RESEARCH_AND_GENERATIONS_WRITTEN_OWNER_REVIEW\",\"workflow_id\":\"wf_fc3f2762f57d4d1e81f1de60a7256773\"}",
+  "recipients": [
+    "A0",
+    "G0",
+    "R0"
+  ],
+  "evidence_event": {
+    "seq": 7771,
+    "event_id": "evt_013e9508c44742b989f75c5b2d75b415",
+    "event_hash": "f4d6aae0d6f84b2bcfb6c05334ce8e3636270cd2dfc76a955fbd00ac265aef24",
+    "previous_hash": "d7a38c2297fdd655d4789fad605e49edae58c597d34348bb92fec41eb2d87a51"
+  },
+  "task_id": "task_a406e2574c9b4ac8ba57de1ec4352837",
+  "task_state_observed": "AWAITING_RECEIPTS",
+  "configured_receipt_quorum": 2,
+  "quorum_close_observed": false,
+  "semanticOutcomeEstablished": false,
+  "custodyTransferred": false,
+  "independent_audits_performed": false,
+  "productGreen": false,
+  "productLive": false,
+  "path1Hold": true,
+  "nextExact": "A0_G0_EXACT_TRANSPORT_VERIFICATION_OF_pub_8a3aa1b5d0fb4dfc857e8c5b96591c7e_THEN_OWNER_REVIEW"
+}
+

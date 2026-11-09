@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aen.local/schemas/c0-owner-mobile-root-stage-receipt-v1.1.json",
+  "title": "Root-staged gateway receipt before final trust",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion", "documentClass", "state", "packageManifestSha256", "hostConfigSha256", "policySha256",
+    "rootStagePlanSha256", "worktreeAbsPath", "installedSourceRoot", "nodeExecutablePath", "nodeExecutableSha256",
+    "forcedCommandSha256", "gatewayAccountName", "gatewayUid", "gatewayGid", "c0Uid", "requestSpool",
+    "decisionSpool", "signingPrivateKeyPath", "decisionPublicKeyPem", "decisionPublicKeySha256", "tailscaleIpv4",
+    "iphoneTailscaleIpv4", "expectedTailnetName", "sshHostKeySha256", "bridgePublicKeySha256",
+    "externalEffectsAuthorized", "stagedAtUtc"
+  ],
+  "properties": {
+    "schemaVersion": { "const": "1.1" },
+    "documentClass": { "const": "C0_OWNER_MOBILE_ROOT_STAGE_RECEIPT" },
+    "state": { "const": "ROOT_GATEWAY_STAGED_NOT_TRUSTED" },
+    "packageManifestSha256": { "$ref": "#/$defs/sha256" },
+    "hostConfigSha256": { "$ref": "#/$defs/sha256" },
+    "policySha256": { "$ref": "#/$defs/sha256" },
+    "rootStagePlanSha256": { "$ref": "#/$defs/sha256" },
+    "worktreeAbsPath": { "const": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2" },
+    "installedSourceRoot": { "const": "/usr/local/libexec/agng-owner-mobile-auth-bridge-v1.1.0" },
+    "nodeExecutablePath": { "const": "/usr/local/libexec/agng-owner-mobile-auth-bridge-v1.1.0/runtime/node" },
+    "nodeExecutableSha256": { "$ref": "#/$defs/sha256" },
+    "forcedCommandSha256": { "$ref": "#/$defs/sha256" },
+    "gatewayAccountName": { "const": "_agngmobile" },
+    "gatewayUid": { "type": "integer", "minimum": 1 },
+    "gatewayGid": { "type": "integer", "minimum": 1 },
+    "c0Uid": { "type": "integer", "minimum": 1 },
+    "requestSpool": { "const": "/var/db/agng-owner-mobile-bridge/requests" },
+    "decisionSpool": { "const": "/var/db/agng-owner-mobile-bridge/decisions" },
+    "signingPrivateKeyPath": { "const": "/var/db/agng-owner-mobile-bridge/secrets/decision-signing-private.pem" },
+    "decisionPublicKeyPem": { "type": "string", "pattern": "^-----BEGIN PUBLIC KEY-----\\n[A-Za-z0-9+/=]+\\n-----END PUBLIC KEY-----\\n$" },
+    "decisionPublicKeySha256": { "$ref": "#/$defs/sha256" },
+    "tailscaleIpv4": { "$ref": "#/$defs/tailscaleIpv4" },
+    "iphoneTailscaleIpv4": { "$ref": "#/$defs/tailscaleIpv4" },
+    "expectedTailnetName": { "type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9.-]{0,252}$" },
+    "sshHostKeySha256": { "type": "string", "pattern": "^SHA256:[A-Za-z0-9+/=]+$" },
+    "bridgePublicKeySha256": { "$ref": "#/$defs/sha256" },
+    "externalEffectsAuthorized": { "const": false },
+    "stagedAtUtc": { "type": "string", "format": "date-time" }
+  },
+  "not": { "properties": { "gatewayUid": { "const": 0 } } },
+  "$defs": {
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "tailscaleIpv4": { "type": "string", "pattern": "^100\\.(?:6[4-9]|[7-9][0-9]|1[01][0-9]|12[0-7])\\.(?:25[0-5]|2[0-4][0-9]|1[0-9]{2}|[1-9]?[0-9])\\.(?:25[0-5]|2[0-4][0-9]|1[0-9]{2}|[1-9]?[0-9])$" }
+  }
+}

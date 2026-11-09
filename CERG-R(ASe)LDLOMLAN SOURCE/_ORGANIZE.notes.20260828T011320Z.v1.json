@@ -1,0 +1,26 @@
+{
+  "kind": "icloud-notes-12-rooms",
+  "ts": "20260828T011320Z",
+  "account": "iCloud",
+  "source_folder": "Notes",
+  "indexed": 10257,
+  "moved": 1258,
+  "failed": 0,
+  "by_folder": {
+    "01 Courthouse": 96,
+    "02 Clinic": 76,
+    "03 Accounts": 39,
+    "04 Workbench": 22,
+    "05 Study": 431,
+    "06 Library": 163,
+    "07 Gallery": 35,
+    "08 Household": 138,
+    "09 Files": 200,
+    "10 Workshop": 37,
+    "11 Practice": 21
+  },
+  "left_in_inbox_est": 8999,
+  "existing_folders_untouched": true,
+  "pages_moved": 0,
+  "failures": []
+}

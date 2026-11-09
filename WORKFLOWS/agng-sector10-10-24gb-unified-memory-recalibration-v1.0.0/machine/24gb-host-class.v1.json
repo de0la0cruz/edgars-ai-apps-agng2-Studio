@@ -1,0 +1,20 @@
+{
+  "schema": "agng.sector10.10.expected-host-class.v1",
+  "status": "EXPECTED_NOT_OBSERVED_BY_PACKAGE_BUILD",
+  "host_class": "APPLE_SILICON_M4_24GB",
+  "required_observations": {
+    "operating_system": "Darwin",
+    "architecture": "arm64",
+    "chip_brand_contains": "Apple M4",
+    "physical_memory_bytes": 25769803776
+  },
+  "scope": "PHYSICAL_CANONICAL_MINI_ONLY",
+  "not_equivalent_to": [
+    "Air host capacity",
+    "Docker VM allocation",
+    "free or available memory",
+    "dedicated GPU VRAM",
+    "memory bandwidth",
+    "admitted workload working set"
+  ]
+}

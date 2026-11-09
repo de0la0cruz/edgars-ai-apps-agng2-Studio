@@ -1,0 +1,28 @@
+{
+  "elapsed_seconds": 6.283,
+  "finish_reason": "stop",
+  "max_tokens": 1800,
+  "memory": {
+    "active_after_bytes": 54,
+    "active_before_bytes": 8,
+    "cache_after_bytes": 0,
+    "peak_bytes": 6214133800
+  },
+  "model": {
+    "license": "apache-2.0",
+    "local_only": true,
+    "manifest_sha256": "a0371822dd347ff3cf0c957cf6aa3642d209db9675e9c9e0d5c6347de721582d",
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/runtime/studio-models/qwen3-8b-mlx-4bit",
+    "quantization": "4bit",
+    "repo_id": "Qwen/Qwen3-8B-MLX-4bit",
+    "revision": "383413e909f3bc5303ce195ebbdf0339c5a1a2a3"
+  },
+  "seed": 0,
+  "text": "{\n  \"alternative\": {\n    \"kind\": \"INFERENCE\",\n    \"span_ids\": [\"S060b3d8d53321e035ecf7609\"],\n    \"text\": \"A plausible alternative reading\"\n  },\n  \"claims\": [\n    {\n      \"kind\": \"PARAPHRASE\",\n      \"span_ids\": [\"S060b3d8d53321e035ecf7609\"],\n      \"text\": \"One supported observation\"\n    },\n    {\n      \"kind\": \"PARAPHRASE\",\n      \"span_ids\": [\"S7754286a90559c966f71d51d\"],\n      \"text\": \"One supported observation\"\n    }\n  ],\n  \"counterpressure\": {\n    \"kind\": \"PARAPHRASE\",\n    \"span_ids\": [\"S7754286a90559c966f71d51d\"],\n    \"text\": \"A qualification or limit in the supplied evidence\"\n  },\n  \"limitations\": [\n    \"What this selected evidence cannot establish\"\n  ],\n  \"summary\": {\n    \"kind\": \"INFERENCE\",\n    \"span_ids\": [\"S060b3d8d53321e035ecf7609\"],\n    \"text\": \"A cautious synthesis\"\n  },\n  \"span_ids\": [\n    \"S060b3d8d53321e035ecf7609\",\n    \"S7754286a90559c966f71d51d\",\n    \"Se2fe6a5786329e6c7e94e8e8\",\n    \"Sac93dc51cd1bb52604a3378e\"\n  ]\n}",
+  "token_usage": {
+    "completion_tokens": 422,
+    "prompt_tokens": 8642,
+    "total_tokens": 9064
+  },
+  "unloaded": true
+}

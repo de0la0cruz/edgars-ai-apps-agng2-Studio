@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "2.0",
+  "documentClass": "SECTOR13_INSTALLATION_PLAN",
+  "phases": [
+    {"id":"P0","name":"Verify replacement package and freeze v1","effect":"READ_ONLY"},
+    {"id":"P1","name":"Discover live RASe and custody bindings","effect":"READ_ONLY"},
+    {"id":"P2","name":"Resolve exact dependency and image hashes","effect":"STAGING_ONLY"},
+    {"id":"P3","name":"Install isolated Python and Neo4j runtimes","effect":"LOCAL_REVERSIBLE"},
+    {"id":"P4","name":"Generate Pydantic from LinkML and validate parity","effect":"LOCAL_REVERSIBLE"},
+    {"id":"P5","name":"Initialize empty Delta, LanceDB, checkpoints, and Neo4j schema","effect":"LOCAL_REVERSIBLE"},
+    {"id":"P6","name":"Hydrate one immutable shadow wave","effect":"DERIVED_ONLY"},
+    {"id":"P7","name":"Run all component and negative authority canaries","effect":"DERIVED_ONLY"},
+    {"id":"P8","name":"Owner-accepted canary synthesis","effect":"NONCANONICAL_GENERATION"},
+    {"id":"P9","name":"Root audit and G0 activation registration","effect":"LOCAL_CONSTITUTIONAL_ACTIVATION"}
+  ],
+  "prohibitedDuringInstall": [
+    "SOURCE_EDIT",
+    "REGISTRY_EDIT",
+    "CANON_PROMOTION",
+    "AIR_DATABASE_REPLICA",
+    "PUBLIC_CHAIN_PUBLICATION_WITHOUT_SEPARATE_ORDER"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.agng.local/sector14/1.0.0/slot-execution-binding-receipt.schema.json",
+  "type": "object", "additionalProperties": false,
+  "required": ["schema", "payload", "signer", "signature"],
+  "properties": {
+    "schema": {"const": "agng.sector14.slot-execution-binding-receipt.v1"},
+    "payload": {
+      "type": "object", "additionalProperties": false,
+      "required": ["protocol", "state", "directive_digest", "host_id", "host_binding_digest", "runtime_binding_digest", "policy_digest", "g0_writer_binding_digest", "cadence_boot_session_id", "cadence_anchor_monotonic_ns", "signer_key_fingerprint", "aen_epoch_id", "aen_fence", "aen_event_head_sequence", "aen_event_head_digest", "chain_id", "finalized_height", "finalized_block_hash", "sector12_5_binding_digest", "finality_ancestry_validation_admission_digest", "finality_provenance", "observed_boot_session_id", "observed_monotonic_ns", "observed_utc", "authorization_status_receipt_digest", "enforcement_admission_record_digest"],
+      "properties": {
+        "protocol": {"const": "AGNG-SECTOR14-SLOT-EXECUTION-BINDING/1.0"},
+        "state": {"const": "SLOT_EXECUTION_BINDING_AUTHENTICATED_CURRENT"},
+        "directive_digest": {"$ref": "#/$defs/digest"},
+        "host_id": {"$ref": "#/$defs/nonempty"},
+        "host_binding_digest": {"$ref": "#/$defs/digest"},
+        "runtime_binding_digest": {"$ref": "#/$defs/digest"},
+        "policy_digest": {"$ref": "#/$defs/digest"},
+        "g0_writer_binding_digest": {"$ref": "#/$defs/digest"},
+        "cadence_boot_session_id": {"$ref": "#/$defs/nonempty"},
+        "cadence_anchor_monotonic_ns": {"$ref": "#/$defs/decimal"},
+        "signer_key_fingerprint": {"$ref": "#/$defs/digest"},
+        "aen_epoch_id": {"$ref": "#/$defs/nonempty"},
+        "aen_fence": {"$ref": "#/$defs/decimal"},
+        "aen_event_head_sequence": {"$ref": "#/$defs/decimal"},
+        "aen_event_head_digest": {"$ref": "#/$defs/digest"},
+        "chain_id": {"$ref": "#/$defs/nonempty"},
+        "finalized_height": {"$ref": "#/$defs/decimal"},
+        "finalized_block_hash": {"$ref": "#/$defs/digest"},
+        "sector12_5_binding_digest": {"$ref": "#/$defs/digest"},
+        "finality_ancestry_validation_admission_digest": {"$ref": "#/$defs/digest"},
+        "finality_provenance": {"oneOf": [{"$ref": "#/$defs/anchorProvenance"}, {"$ref": "#/$defs/sector14Provenance"}]},
+        "observed_boot_session_id": {"$ref": "#/$defs/nonempty"},
+        "observed_monotonic_ns": {"$ref": "#/$defs/decimal"},
+        "observed_utc": {"$ref": "#/$defs/utc"},
+        "authorization_status_receipt_digest": {"$ref": "#/$defs/digest"},
+        "enforcement_admission_record_digest": {"$ref": "#/$defs/digest"}
+      }
+    },
+    "signer": {"$ref": "#/$defs/signer"},
+    "signature": {"$ref": "#/$defs/signature"}
+  },
+  "$defs": {
+    "digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "decimal": {"type": "string", "pattern": "^(0|[1-9][0-9]*)$"},
+    "nonempty": {"type": "string", "minLength": 1},
+    "utc": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d{3})?Z$"},
+    "anchorProvenance": {"type": "object", "additionalProperties": false, "required": ["kind", "adopted_predecessor_anchor_digest", "predecessor_anchor_validation_admission_digest", "predecessor_anchor_adoption_event_digest", "no_eligible_sector14_validated_finality_exists"], "properties": {"kind": {"const": "ADOPTED_ANCHOR_BOOTSTRAP"}, "adopted_predecessor_anchor_digest": {"$ref": "#/$defs/digest"}, "predecessor_anchor_validation_admission_digest": {"$ref": "#/$defs/digest"}, "predecessor_anchor_adoption_event_digest": {"$ref": "#/$defs/digest"}, "no_eligible_sector14_validated_finality_exists": {"const": true}}},
+    "sector14Provenance": {"type": "object", "additionalProperties": false, "required": ["kind", "aggregate_commitment_digest", "finalized_aggregate_digest", "finality_projection_digest", "sector12_5_full_finality_receipt_digest", "signed_validation_wrapper_digest", "finality_validation_admission_digest"], "properties": {"kind": {"const": "SECTOR14_VALIDATED_FINALITY"}, "aggregate_commitment_digest": {"$ref": "#/$defs/digest"}, "finalized_aggregate_digest": {"$ref": "#/$defs/digest"}, "finality_projection_digest": {"$ref": "#/$defs/digest"}, "sector12_5_full_finality_receipt_digest": {"$ref": "#/$defs/digest"}, "signed_validation_wrapper_digest": {"$ref": "#/$defs/digest"}, "finality_validation_admission_digest": {"$ref": "#/$defs/digest"}}},
+    "signer": {"type": "object", "additionalProperties": false, "required": ["algorithm", "public_key_pem_base64", "public_key_fingerprint_sha256"], "properties": {"algorithm": {"const": "ED25519"}, "public_key_pem_base64": {"type": "string", "minLength": 1}, "public_key_fingerprint_sha256": {"$ref": "#/$defs/digest"}}},
+    "signature": {"type": "object", "additionalProperties": false, "required": ["state", "canonicalization", "signed_payload_digest", "value_base64"], "properties": {"state": {"const": "SIGNED"}, "canonicalization": {"const": "AGNG_SORTED_JSON_UTF8_LF_V1"}, "signed_payload_digest": {"$ref": "#/$defs/digest"}, "value_base64": {"type": "string", "minLength": 1}}}
+  }
+}

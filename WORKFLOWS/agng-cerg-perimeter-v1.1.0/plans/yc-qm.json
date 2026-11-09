@@ -1,0 +1,26 @@
+{
+  "schema": "cerg.perimeter.fixture-plan.v1",
+  "scope": "OFFLINE_FIXTURE_ONLY",
+  "request_ref": {
+    "path": "requests/yc-qm.json",
+    "sha256": "0f1f7f82ae28423943b1a4ca9a4f05d419a85c7a3cd91fc262a08604f8f02e13",
+    "bytes": 967
+  },
+  "request_id": "fixture-yc-qm",
+  "integration": "YC_QM",
+  "operation": "cerg_propose_run",
+  "fixture_ref": {
+    "path": "fixtures/yc-qm.json",
+    "sha256": "2ccb0bdd7a88793e3290431226bccdfb7fa39dce03abe5f54512092de45a7f27",
+    "bytes": 223
+  },
+  "expires_at": "2099-01-01T00:00:00Z",
+  "effects": {
+    "network": 0,
+    "filesystem": 0,
+    "core": 0
+  },
+  "green": false,
+  "live": false,
+  "plan_sha256": "5f5e549f15f27e6ecd449a2881f2c733d05226eb06ed192de85710a2bf694bd7"
+}

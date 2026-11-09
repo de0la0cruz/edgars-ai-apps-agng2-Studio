@@ -1,0 +1,68 @@
+id: https://agng.local/schema/cerg-studio-selection-v1
+name: cerg_studio_selection
+description: Exact local source revisions and bounded UTF-8 passages; corpus text is untrusted evidence.
+prefixes:
+  linkml: https://w3id.org/linkml/
+  cerg: https://agng.local/schema/
+imports:
+  - linkml:types
+default_prefix: cerg
+default_range: string
+types:
+  sha256:
+    typeof: string
+    pattern: '^[a-f0-9]{64}$'
+classes:
+  Selection:
+    tree_root: true
+    attributes:
+      run_id: {required: true, pattern: '^[A-Za-z0-9][A-Za-z0-9._-]{0,95}$'}
+      snapshot_sha256: {required: true, range: sha256}
+      sources: {required: true, range: SourceRecord, multivalued: true, inlined_as_list: true, minimum_cardinality: 1, maximum_cardinality: 4}
+      spans: {required: true, range: SpanRecord, multivalued: true, inlined_as_list: true, minimum_cardinality: 1, maximum_cardinality: 48}
+      registry: {required: true, range: RegistryRecord, inlined: true}
+      coverage: {required: true, range: CoverageRecord, inlined: true}
+      validation: {required: true, range: ValidationRecord, inlined: true}
+  SourceRecord:
+    attributes:
+      relative_path: {required: true}
+      source_path: {required: true}
+      sha256: {required: true, range: sha256}
+      bytes: {required: true, range: integer, minimum_value: 1, maximum_value: 2097152}
+  SpanRecord:
+    attributes:
+      span_id: {required: true, pattern: '^S[0-9a-f]{24}$'}
+      source_path: {required: true}
+      source_relative_path: {required: true}
+      source_sha256: {required: true, range: sha256}
+      start_byte: {required: true, range: integer, minimum_value: 0}
+      end_byte: {required: true, range: integer, minimum_value: 1}
+      line_start: {required: true, range: integer, minimum_value: 1}
+      line_end: {required: true, range: integer, minimum_value: 1}
+      text: {required: true}
+  RegistryRecord:
+    attributes:
+      path: {required: true}
+      sha256: {required: true, range: sha256}
+      id: {required: true}
+      version: {required: true}
+  FileCoverage:
+    attributes:
+      source_relative_path: {required: true}
+      total_lines: {required: true, range: integer, minimum_value: 1}
+      selected_windows: {required: true, range: integer, minimum_value: 1, maximum_value: 48}
+      selected_bytes: {required: true, range: integer, minimum_value: 1}
+      omitted_bytes: {required: true, range: integer, minimum_value: 0}
+  CoverageRecord:
+    attributes:
+      scope: {required: true, equals_string: EXPLICIT_SELECTED_DOCUMENTS_ONLY}
+      countercontext_search: {required: true, equals_string: LEXICAL_SCAN_OF_ALL_SELECTED_DOCUMENT_TEXT_NOT_SEMANTIC_EXHAUSTIVENESS}
+      candidate_windows: {required: true, range: integer, minimum_value: 1}
+      selected_windows: {required: true, range: integer, minimum_value: 1, maximum_value: 48}
+      selected_characters: {required: true, range: integer, minimum_value: 1, maximum_value: 12000}
+      files: {required: true, range: FileCoverage, multivalued: true, inlined_as_list: true, minimum_cardinality: 1, maximum_cardinality: 4}
+  ValidationRecord:
+    attributes:
+      linkml_schema_sha256: {required: true, range: sha256}
+      json_schema_sha256: {required: true, range: sha256}
+      methods: {required: true, multivalued: true, minimum_cardinality: 2, maximum_cardinality: 2}

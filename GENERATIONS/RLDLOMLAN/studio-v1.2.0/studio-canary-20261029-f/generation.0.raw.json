@@ -1,0 +1,28 @@
+{
+  "elapsed_seconds": 8.633,
+  "finish_reason": "stop",
+  "max_tokens": 4096,
+  "memory": {
+    "active_after_bytes": 54,
+    "active_before_bytes": 8,
+    "cache_after_bytes": 0,
+    "peak_bytes": 6688254004
+  },
+  "model": {
+    "license": "apache-2.0",
+    "local_only": true,
+    "manifest_sha256": "a0371822dd347ff3cf0c957cf6aa3642d209db9675e9c9e0d5c6347de721582d",
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/runtime/studio-models/qwen3-8b-mlx-4bit",
+    "quantization": "4bit",
+    "repo_id": "Qwen/Qwen3-8B-MLX-4bit",
+    "revision": "383413e909f3bc5303ce195ebbdf0339c5a1a2a3"
+  },
+  "seed": 0,
+  "text": "{\n  \"summary\": {\n    \"evidence_ids\": [\"Q001\", \"Q002\", \"Q003\", \"Q004\", \"Q005\", \"Q006\", \"Q007\", \"Q008\", \"Q009\", \"Q010\", \"Q011\", \"Q012\", \"Q013\", \"Q014\", \"Q015\", \"Q016\", \"Q017\", \"Q018\", \"Q019\", \"Q020\", \"Q021\", \"Q022\", \"Q023\", \"Q024\"],\n    \"kind\": \"INFERENCE\",\n    \"text\": \"These two sources explore structural evidence and interpretation, emphasizing the distinction between parser and document, and the importance of precision and interpretation in structural analysis.\"\n  },\n  \"claims\": [\n    {\n      \"evidence_ids\": [\"Q001\", \"Q002\", \"Q003\", \"Q004\", \"Q005\", \"Q006\"],\n      \"kind\": \"PARAPHRASE\",\n      \"text\": \"The first source discusses the census, heading depth, and conformance limit, highlighting the parser's role in interpreting the structure of a document.\"\n    },\n    {\n      \"evidence_ids\": [\"Q007\", \"Q008\", \"Q009\", \"Q010\", \"Q011\", \"Q012\"],\n      \"kind\": \"PARAPHRASE\",\n      \"text\": \"The second source explores fusion, seed inventory, and reciprocal rank, emphasizing the importance of disjointness and the relationship between the generated and the given.\"\n    }\n  ],\n  \"alternative\": {\n    \"evidence_ids\": [\"Q001\"],\n    \"kind\": \"INFERENCE\",\n    \"text\": \"A plausible alternative reading is that the structural analysis in both sources is influenced by the parser's interpretation, which may not always align with the document's actual content.\"\n  },\n  \"counterpressure\": {\n    \"evidence_ids\": [\"Q001\"],\n    \"kind\": \"PARAPHRASE\",\n    \"text\": \"A qualification or limit in the supplied evidence is that the parser's interpretation is a theory, and the census is its only public form, which may not reflect the document's actual structure.\"\n  },\n  \"limitations\": [\n    \"What this selected evidence cannot establish is the actual impact of the parser's interpretation on the document's structure and meaning.\",\n    \"The evidence does not clarify the exact relationship between the parser and the document in all contexts.\",\n    \"The selected evidence does not provide a comprehensive overview of the structural analysis beyond the mentioned points.\",\n    \"The evidence does not explain how the parser's interpretation may differ in different contexts or documents.\",\n    \"The evidence does not clarify the exact role of the conformance limit in the structural analysis.\",\n    \"The evidence does not explain the exact implications of the generated being kept disjoint from the given.\"\n  ]\n}",
+  "token_usage": {
+    "completion_tokens": 655,
+    "prompt_tokens": 11606,
+    "total_tokens": 12261
+  },
+  "unloaded": true
+}

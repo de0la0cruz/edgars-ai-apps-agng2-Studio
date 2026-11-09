@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:cur0:three-root-completion:v3",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "status", "runId", "accountableRoot", "canonicalRootPairs", "programEpochId", "programEpochState", "liveHandshakeCount", "liveCustodyTransferCount", "formalDagTransitionCommitCount", "pairCandidateCount", "fullCurrentReadinessCount", "degradedReadinessCount", "unknownOrQuarantinedRequiredStateCount", "rootHandshakeSubjects", "rootCustodyAllocationSubjects", "finalAtomicTransactionId", "finalAuthoritativeReadbackSha256", "peachAcceptanceCount", "peachSemanticEffectCount", "childCreatedRootHandshakeCount", "childCreatedCustodyAllocationCount", "rawSecretCount", "completedAtUtc"],
+  "properties": {
+    "schemaVersion": {"const": "3.0.0"}, "documentClass": {"const": "CUR0_THREE_ROOT_HANDSHAKE_COMPLETION_RECEIPT"}, "status": {"const": "CUR0_THREE_ROOT_HANDSHAKES_LIVE"}, "runId": {"type": "string", "minLength": 1}, "accountableRoot": {"const": "CUR0"}, "canonicalRootPairs": {"const": ["CUR0_A0", "CUR0_C0", "CUR0_G0"]}, "programEpochId": {"type": "string", "minLength": 1}, "programEpochState": {"const": "CURRENT_LIVE"},
+    "liveHandshakeCount": {"const": 3}, "liveCustodyTransferCount": {"const": 3}, "formalDagTransitionCommitCount": {"const": 1}, "pairCandidateCount": {"const": 3}, "fullCurrentReadinessCount": {"const": 3}, "degradedReadinessCount": {"const": 0}, "unknownOrQuarantinedRequiredStateCount": {"const": 0},
+    "rootHandshakeSubjects": {"type": "object", "additionalProperties": false, "required": ["CUR0_A0", "CUR0_C0", "CUR0_G0"], "properties": {"CUR0_A0": {"$ref": "#/$defs/sha"}, "CUR0_C0": {"$ref": "#/$defs/sha"}, "CUR0_G0": {"$ref": "#/$defs/sha"}}},
+    "rootCustodyAllocationSubjects": {"type": "object", "additionalProperties": false, "required": ["CUR0_A0", "CUR0_C0", "CUR0_G0"], "properties": {"CUR0_A0": {"$ref": "#/$defs/sha"}, "CUR0_C0": {"$ref": "#/$defs/sha"}, "CUR0_G0": {"$ref": "#/$defs/sha"}}},
+    "finalAtomicTransactionId": {"type": "string", "minLength": 1}, "finalAuthoritativeReadbackSha256": {"$ref": "#/$defs/sha"}, "peachAcceptanceCount": {"type": "integer", "minimum": 1}, "peachSemanticEffectCount": {"const": 0}, "childCreatedRootHandshakeCount": {"const": 0}, "childCreatedCustodyAllocationCount": {"const": 0}, "rawSecretCount": {"const": 0}, "completedAtUtc": {"type": "string", "format": "date-time"}
+  },
+  "$defs": {"sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

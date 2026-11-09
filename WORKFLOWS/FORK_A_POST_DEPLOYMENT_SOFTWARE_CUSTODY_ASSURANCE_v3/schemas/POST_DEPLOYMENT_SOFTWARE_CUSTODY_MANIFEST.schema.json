@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:fork-a:post-deployment-software-custody-manifest:v3",
+  "title": "Fork A post-deployment address-preserving software custody manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "status", "profile", "chainId", "custodyMode", "predecessor", "liveChain", "lineage", "backend", "policy", "roles", "challengeSetSha256", "recovery", "continuousAssurance", "security", "createdAtUtc"],
+  "properties": {
+    "schemaVersion": {"const": "3.0.0"},
+    "documentClass": {"const": "FORK_A_POST_DEPLOYMENT_SOFTWARE_CUSTODY_MANIFEST"},
+    "status": {"const": "POST_DEPLOYMENT_SOFTWARE_CUSTODY_MANIFEST_SEALED"},
+    "profile": {"const": "AGNG_AEN_VALUE_V1"},
+    "chainId": {"const": "agng-aen-value-1"},
+    "custodyMode": {"const": "ADDRESS_PRESERVING_ENCRYPTED_KEYRINGS_WITH_POLICY_QUORUM"},
+    "predecessor": {"$ref": "#/$defs/predecessor"},
+    "liveChain": {"$ref": "#/$defs/liveChain"},
+    "lineage": {"$ref": "#/$defs/lineage"},
+    "backend": {"$ref": "#/$defs/backend"},
+    "policy": {"$ref": "#/$defs/policy"},
+    "roles": {"type": "array", "minItems": 5, "maxItems": 5, "items": {"$ref": "#/$defs/role"}},
+    "challengeSetSha256": {"$ref": "#/$defs/sha256"},
+    "recovery": {"$ref": "#/$defs/recovery"},
+    "continuousAssurance": {"$ref": "#/$defs/continuous"},
+    "security": {"$ref": "#/$defs/security"},
+    "createdAtUtc": {"type": "string", "format": "date-time"}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "predecessor": {
+      "type": "object", "additionalProperties": false,
+      "required": ["v2ArchiveSha256", "v2ManifestSha256", "focusedCustodyReceiptSha256", "publicDeploymentResultSha256", "focusedCustodyStatus", "publicDeploymentStatus", "actualPredecessorBytesVerified"],
+      "properties": {
+        "v2ArchiveSha256": {"$ref": "#/$defs/sha256"}, "v2ManifestSha256": {"$ref": "#/$defs/sha256"},
+        "focusedCustodyReceiptSha256": {"$ref": "#/$defs/sha256"}, "publicDeploymentResultSha256": {"$ref": "#/$defs/sha256"},
+        "focusedCustodyStatus": {"const": "OWNER_ACCEPTED_SOFTWARE_ONLY_PRODUCTION_CUSTODY_GREEN"},
+        "publicDeploymentStatus": {"const": "FORK_A_PUBLIC_DEPLOYMENT_GREEN_SOFTWARE_ONLY_CUSTODY"},
+        "actualPredecessorBytesVerified": {"const": true}
+      }
+    },
+    "liveChain": {
+      "type": "object", "additionalProperties": false,
+      "required": ["genesisSha256", "binarySha256", "appHash", "latestHeight", "latestBlockHash", "networkReadbackSha256", "chainIdMatches", "heightContinuityVerified", "publicRpcHealthVerified"],
+      "properties": {
+        "genesisSha256": {"$ref": "#/$defs/sha256"}, "binarySha256": {"$ref": "#/$defs/sha256"}, "appHash": {"type": "string", "pattern": "^[0-9A-Fa-f]{64}$"},
+        "latestHeight": {"type": "string", "pattern": "^[1-9][0-9]*$"}, "latestBlockHash": {"type": "string", "pattern": "^[0-9A-Fa-f]{64}$"},
+        "networkReadbackSha256": {"$ref": "#/$defs/sha256"}, "chainIdMatches": {"const": true}, "heightContinuityVerified": {"const": true}, "publicRpcHealthVerified": {"const": true}
+      }
+    },
+    "lineage": {
+      "type": "object", "additionalProperties": false,
+      "required": ["step1BindingSha256", "step3ExecutableFreezeSha256", "step4AcceptanceSha256", "currentLineageVerified"],
+      "properties": {"step1BindingSha256": {"$ref": "#/$defs/sha256"}, "step3ExecutableFreezeSha256": {"$ref": "#/$defs/sha256"}, "step4AcceptanceSha256": {"$ref": "#/$defs/sha256"}, "currentLineageVerified": {"const": true}}
+    },
+    "backend": {
+      "type": "object", "additionalProperties": false,
+      "required": ["implementation", "backendName", "persistent", "encryptedAtRest", "headlessCompatible", "testOrMemoryBackend", "plaintextSecretStorage", "publicInboundSignerApi", "singleWriter", "leastPrivilegeVerified", "fiveIsolatedLogicalScopes", "signerHomeSetSha256", "serviceIdentitySetSha256"],
+      "properties": {
+        "implementation": {"const": "AGNG_CHAIN_NATIVE_COSMOS_SDK_COMPATIBLE_SOFTWARE_KEYRING"},
+        "backendName": {"enum": ["file", "pass", "OTHER_VERIFIED_SOFTWARE_ONLY"]}, "persistent": {"const": true}, "encryptedAtRest": {"const": true}, "headlessCompatible": {"const": true}, "testOrMemoryBackend": {"const": false}, "plaintextSecretStorage": {"const": false}, "publicInboundSignerApi": {"const": false}, "singleWriter": {"const": true}, "leastPrivilegeVerified": {"const": true}, "fiveIsolatedLogicalScopes": {"const": true}, "signerHomeSetSha256": {"$ref": "#/$defs/sha256"}, "serviceIdentitySetSha256": {"$ref": "#/$defs/sha256"}
+      }
+    },
+    "policy": {
+      "type": "object", "additionalProperties": false,
+      "required": ["policySha256", "onChainMultisig", "chainSignatureThreshold", "policyApprovalThreshold", "policyApprovalPrincipalCount", "policyQuorumMisrepresentedAsMultisig", "defaultDeny", "signDocFieldsBound", "idempotencyAndReplayProtection", "rateAndAmountLimits", "unknownOutcomeQuarantine", "zeroMutationOnRejectedIntent"],
+      "properties": {
+        "policySha256": {"$ref": "#/$defs/sha256"}, "onChainMultisig": {"const": false}, "chainSignatureThreshold": {"const": 1}, "policyApprovalThreshold": {"type": "integer", "minimum": 2}, "policyApprovalPrincipalCount": {"type": "integer", "minimum": 2}, "policyQuorumMisrepresentedAsMultisig": {"const": false}, "defaultDeny": {"const": true}, "signDocFieldsBound": {"const": true}, "idempotencyAndReplayProtection": {"const": true}, "rateAndAmountLimits": {"const": true}, "unknownOutcomeQuarantine": {"const": true}, "zeroMutationOnRejectedIntent": {"const": true}
+      }
+    },
+    "challenge": {
+      "type": "object", "additionalProperties": false,
+      "required": ["domain", "allocationClass", "accountAddress", "publicKeySha256", "chainId", "appHash", "height", "publicDeploymentResultSha256", "step1BindingSha256", "policySha256", "nonceHex", "issuedAtUtc", "expiresAtUtc"],
+      "properties": {
+        "domain": {"const": "AGNG_POST_DEPLOYMENT_SOFTWARE_CUSTODY_CHALLENGE_V3"}, "allocationClass": {"type": "string"}, "accountAddress": {"type": "string"}, "publicKeySha256": {"$ref": "#/$defs/sha256"}, "chainId": {"const": "agng-aen-value-1"}, "appHash": {"type": "string"}, "height": {"type": "string"}, "publicDeploymentResultSha256": {"$ref": "#/$defs/sha256"}, "step1BindingSha256": {"$ref": "#/$defs/sha256"}, "policySha256": {"$ref": "#/$defs/sha256"}, "nonceHex": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "issuedAtUtc": {"type": "string", "format": "date-time"}, "expiresAtUtc": {"type": "string", "format": "date-time"}
+      }
+    },
+    "role": {
+      "type": "object", "additionalProperties": false,
+      "required": ["allocationClass", "accountAddress", "algorithm", "publicKeyHex", "accountNumber", "sequence", "keyAliasSha256", "signerScopeSha256", "addressMatchesStep1", "addressMatchesGenesis", "addressMatchesV2CustodyReceipt", "addressMatchesV2DeploymentResult", "addressMatchesLiveChain", "addressMatchesKeyring", "publicKeyAddressBindingVerifiedByAgngCodec", "agngCodecReceiptSha256", "challenge", "challengeSha256", "signatureEncoding", "signatureHex", "signatureSha256", "challengeSignatureVerified"],
+      "properties": {
+        "allocationClass": {"type": "string"}, "accountAddress": {"type": "string", "pattern": "^agng1[023456789acdefghjklmnpqrstuvwxyz]{38}$"}, "algorithm": {"const": "eth_secp256k1"}, "publicKeyHex": {"type": "string", "pattern": "^(02|03)[0-9a-f]{64}$"}, "accountNumber": {"type": "string", "pattern": "^[0-9]+$"}, "sequence": {"type": "string", "pattern": "^[0-9]+$"}, "keyAliasSha256": {"$ref": "#/$defs/sha256"}, "signerScopeSha256": {"$ref": "#/$defs/sha256"}, "addressMatchesStep1": {"const": true}, "addressMatchesGenesis": {"const": true}, "addressMatchesV2CustodyReceipt": {"const": true}, "addressMatchesV2DeploymentResult": {"const": true}, "addressMatchesLiveChain": {"const": true}, "addressMatchesKeyring": {"const": true}, "publicKeyAddressBindingVerifiedByAgngCodec": {"const": true}, "agngCodecReceiptSha256": {"$ref": "#/$defs/sha256"}, "challenge": {"$ref": "#/$defs/challenge"}, "challengeSha256": {"$ref": "#/$defs/sha256"}, "signatureEncoding": {"enum": ["IEEE_P1363_64", "DER"]}, "signatureHex": {"type": "string", "pattern": "^[0-9a-f]+$"}, "signatureSha256": {"$ref": "#/$defs/sha256"}, "challengeSignatureVerified": {"const": true}
+      }
+    },
+    "recovery": {
+      "type": "object", "additionalProperties": false,
+      "required": ["encryptedBundleSetSha256", "unlockMaterialStoredSeparately", "isolatedNetworkDisabledRestorePassed", "fiveAddressReadbackPassed", "fiveFreshRecoveryChallengesPassed", "temporaryPrivateMaterialDestroyed", "unattendedRestartPassed", "corruptBundleDenied", "failedUnlockDenied", "stalePolicyDenied", "wrongUidOrHomeDenied", "twoWriterDenied", "freezeRevokeSuccessorProcedureSha256"],
+      "properties": {"encryptedBundleSetSha256": {"$ref": "#/$defs/sha256"}, "unlockMaterialStoredSeparately": {"const": true}, "isolatedNetworkDisabledRestorePassed": {"const": true}, "fiveAddressReadbackPassed": {"const": true}, "fiveFreshRecoveryChallengesPassed": {"const": true}, "temporaryPrivateMaterialDestroyed": {"const": true}, "unattendedRestartPassed": {"const": true}, "corruptBundleDenied": {"const": true}, "failedUnlockDenied": {"const": true}, "stalePolicyDenied": {"const": true}, "wrongUidOrHomeDenied": {"const": true}, "twoWriterDenied": {"const": true}, "freezeRevokeSuccessorProcedureSha256": {"$ref": "#/$defs/sha256"}}
+    },
+    "continuous": {
+      "type": "object", "additionalProperties": false,
+      "required": ["policySha256", "startupChecksInstalled", "dailyChecksInstalled", "scheduledChallengeChecksInstalled", "scheduledRestoreChecksInstalled", "preSignCurrentnessInstalled", "postBroadcastReadbackInstalled", "requiredDriftFreezesNewSigning", "immutableDriftEvents", "successorReceiptRequired"],
+      "properties": {"policySha256": {"$ref": "#/$defs/sha256"}, "startupChecksInstalled": {"const": true}, "dailyChecksInstalled": {"const": true}, "scheduledChallengeChecksInstalled": {"const": true}, "scheduledRestoreChecksInstalled": {"const": true}, "preSignCurrentnessInstalled": {"const": true}, "postBroadcastReadbackInstalled": {"const": true}, "requiredDriftFreezesNewSigning": {"const": true}, "immutableDriftEvents": {"const": true}, "successorReceiptRequired": {"const": true}}
+    },
+    "security": {
+      "type": "object", "additionalProperties": false,
+      "required": ["softwareOnly", "hardwareDependencyCount", "hardwareCeremonyRequired", "secretExportCount", "repositorySecretCount", "logSecretCount", "evidenceSecretCount", "promptOrChatSecretCount", "modulePrivateKeyCount", "hardwareEquivalenceClaim", "coldStorageClaim", "sharedHostRiskAcknowledged"],
+      "properties": {"softwareOnly": {"const": true}, "hardwareDependencyCount": {"const": 0}, "hardwareCeremonyRequired": {"const": false}, "secretExportCount": {"const": 0}, "repositorySecretCount": {"const": 0}, "logSecretCount": {"const": 0}, "evidenceSecretCount": {"const": 0}, "promptOrChatSecretCount": {"const": 0}, "modulePrivateKeyCount": {"const": 0}, "hardwareEquivalenceClaim": {"const": false}, "coldStorageClaim": {"const": false}, "sharedHostRiskAcknowledged": {"const": true}}
+    }
+  }
+}

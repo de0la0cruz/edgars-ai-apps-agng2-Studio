@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector12/embedding-profile.v1.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "status", "profileId", "provider", "endpoint", "model", "modelDigest", "dimensions", "normalization", "truncate", "productionEligibleAfterEvaluation"],
+  "properties": {
+    "schemaVersion": { "const": "1.0" },
+    "documentClass": { "const": "SECTOR12_EMBEDDING_PROFILE" },
+    "status": { "enum": ["HOST_BINDING_REQUIRED", "BOUND_NOT_EVALUATED", "EVALUATED_NOT_ACTIVE", "ACTIVE"] },
+    "profileId": { "type": "string", "pattern": "^[A-Za-z0-9._-]{3,128}$" },
+    "provider": { "const": "OLLAMA_LOOPBACK" },
+    "endpoint": { "enum": ["http://127.0.0.1:11434", "http://localhost:11434", "http://[::1]:11434"] },
+    "model": { "type": "string", "minLength": 1, "maxLength": 256 },
+    "modelDigest": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "dimensions": { "type": "integer", "minimum": 32, "maximum": 8192 },
+    "normalization": { "const": "L2" },
+    "truncate": { "const": false },
+    "productionEligibleAfterEvaluation": { "type": "boolean" },
+    "notes": { "type": "string" }
+  }
+}

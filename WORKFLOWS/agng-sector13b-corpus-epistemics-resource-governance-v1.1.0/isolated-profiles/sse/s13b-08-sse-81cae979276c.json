@@ -1,0 +1,13 @@
+{
+  "schema": "agng.sector13b.isolated-profile.v1",
+  "documentClass": "S13B_08_ISOLATED_PROFILE",
+  "lens": "sse",
+  "profile_id": "s13b-08-sse-81cae979276c",
+  "isolatedReceipt": "81cae979276ce2dbe655753f0709215e52848fe9484c1dfc8fd5d1de51759cda",
+  "contribution": 4,
+  "source_kind": "S13B_ISOLATED_MEASUREMENT",
+  "legacy_s12a_promoted": false,
+  "evidence_path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/GENERATIONS/RLDLOMLAN/s13rase-e848f0b228250754/20260910T161956Z-owner/01-rase-export/sector-13b-witness/s13-rase-seated-canary.json",
+  "note": "Producer measured 4 SSE_RESONANCE_HYPOTHESIS node(s). Not a format-change of 001233Z.",
+  "record_digest": "bb4a91c3a694644b1541323d789f807c34184df299eae9bd2379878d9778ce5b"
+}

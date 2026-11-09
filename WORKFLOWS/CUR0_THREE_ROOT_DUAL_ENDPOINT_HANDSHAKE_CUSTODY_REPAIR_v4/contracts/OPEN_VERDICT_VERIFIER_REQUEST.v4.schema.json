@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:open-verdict-verifier-request:v4",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "requestId", "auditId", "supersedesPriorRequestId", "canonicalRootPair", "parties", "requesterRoot", "canonicalVerifierRoot", "cur0EndpointReadbackFileSha256", "counterpartyEndpointReadbackFileSha256", "cur0PairStateSha256", "counterpartyPairStateSha256", "programEpochId", "generation", "fenceTokenSha256", "requestedVerdictDomain", "verifierMustAcquireBothReadbacksIndependently", "notBeforeUtc", "expiresAtUtc", "rawSecretCount"],
+  "properties": {
+    "schemaVersion": {"const": "4.0.0"},
+    "documentClass": {"const": "OPEN_VERDICT_CANONICAL_VERIFIER_REQUEST"},
+    "requestId": {"type": "string", "minLength": 1},
+    "auditId": {"type": "string", "minLength": 1},
+    "supersedesPriorRequestId": {"type": ["string", "null"]},
+    "canonicalRootPair": {"enum": ["CUR0_A0", "CUR0_C0", "CUR0_G0"]},
+    "parties": {"type": "array", "minItems": 2, "maxItems": 2, "uniqueItems": true, "items": {"enum": ["CUR0", "A0", "C0", "G0"]}},
+    "requesterRoot": {"const": "CUR0"},
+    "canonicalVerifierRoot": {"enum": ["A0", "C0"]},
+    "cur0EndpointReadbackFileSha256": {"$ref": "#/$defs/sha"},
+    "counterpartyEndpointReadbackFileSha256": {"$ref": "#/$defs/sha"},
+    "cur0PairStateSha256": {"$ref": "#/$defs/sha"},
+    "counterpartyPairStateSha256": {"$ref": "#/$defs/sha"},
+    "programEpochId": {"type": "string", "minLength": 1},
+    "generation": {"type": "integer", "minimum": 1},
+    "fenceTokenSha256": {"$ref": "#/$defs/sha"},
+    "requestedVerdictDomain": {"const": ["VERIFIED_CURRENT_MATCH", "CANNOT_ATTEST_VERIFIED_CURRENT_MATCH", "FAILED_DIVERGENT_ENDPOINT_STATE", "FAILED_HANDSHAKE_WITHOUT_CUSTODY", "FAILED_COUNTER_EPOCH_OR_FENCE_MISMATCH", "QUARANTINED_UNKNOWN"]},
+    "verifierMustAcquireBothReadbacksIndependently": {"const": true},
+    "notBeforeUtc": {"type": "string", "format": "date-time"},
+    "expiresAtUtc": {"type": "string", "format": "date-time"},
+    "rawSecretCount": {"const": 0}
+  },
+  "$defs": {"sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

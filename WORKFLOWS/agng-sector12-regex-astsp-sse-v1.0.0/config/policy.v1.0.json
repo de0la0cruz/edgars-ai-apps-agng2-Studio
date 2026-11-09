@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR12_POLICY",
+  "protocol": "REGEX-ASTsp-SSE/1.0.0",
+  "status": "VERIFIED_CANDIDATE_NOT_ACTIVE",
+  "registries": {
+    "regularExpression": {
+      "role": "IMMUTABLE_LEXICAL_AUTHORITY",
+      "mutationAllowed": false
+    },
+    "regularExchange": {
+      "role": "INDEPENDENT_DIGEST_BOUND_COMPLEMENT",
+      "replacesRegularExpression": false,
+      "requiresOneToOneParity": true
+    }
+  },
+  "tiers": {
+    "tier1": "REGULAR_EXCHANGE_DETERMINISTIC_LEXICAL",
+    "tier2": "ASTSP_STRUCTURAL_EVIDENCE",
+    "tier3": "SSE_SEMANTIC_HYPOTHESIS"
+  },
+  "semantic": {
+    "similarityEstablishesTruth": false,
+    "similarityEstablishesIdentity": false,
+    "similarityEstablishesContradiction": false,
+    "sameModelRequiredForIndexAndQuery": true,
+    "modelDigestAndDimensionsRequired": true,
+    "cloudEmbeddingDefault": false
+  },
+  "generation": {
+    "autoWritesSource": false,
+    "candidateOnly": true,
+    "minimumEvidenceChunks": 2,
+    "promotionRequiresSeparateCustody": true
+  },
+  "authority": {
+    "c0ImplementationLead": true,
+    "g0RegistrarOperationsLead": true,
+    "g0SingleWriter": true,
+    "a0AuditLead": true,
+    "rootsApprove": true,
+    "childrenApprove": false,
+    "airMayMutateCanonicalRegistry": false,
+    "retrievalReceiptMintsAuthority": false
+  },
+  "operations": {
+    "writeForward": true,
+    "sourceCorpusReadOnly": true,
+    "singleWriterMultiReader": true,
+    "incrementalByContentDigest": true,
+    "silentTombstoneReconciliation": false,
+    "testEmbeddingProductionEligible": false
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "allowed_span_ids": [
+    "S060b3d8d53321e035ecf7609",
+    "S7754286a90559c966f71d51d",
+    "Se2fe6a5786329e6c7e94e8e8",
+    "Sac93dc51cd1bb52604a3378e"
+  ],
+  "candidate": {
+    "alternative": {
+      "evidence": [
+        {
+          "quote": "Every tree the parser builds is a tree it was built to find. Root, heading, list, fence: four names for four decisions taken before the file was opened, and none of them were made by the writer.\n\nEND RASe Aphorisms — Cycle4 — 9/9",
+          "quote_id": "D1Q010",
+          "span_id": "S7754286a90559c966f71d51d"
+        },
+        {
+          "quote": "1. Fusion orders retrieval. Four surfaces converging is four instruments, not four witnesses — and the word for instruments that share their input is one instrument with four dials.\n\n2. Four surfaces were fused because four were available.",
+          "quote_id": "D2Q002",
+          "span_id": "Se2fe6a5786329e6c7e94e8e8"
+        },
+        {
+          "quote": "They read the same bytes. What multiplies is not confidence but the number of places the same reading is written down.\n\n8. The generated is kept disjoint from the given, by path and by proof.",
+          "quote_id": "D2Q008",
+          "span_id": "Sac93dc51cd1bb52604a3378e"
+        }
+      ],
+      "kind": "INFERENCE",
+      "span_ids": [
+        "S7754286a90559c966f71d51d",
+        "Se2fe6a5786329e6c7e94e8e8",
+        "Sac93dc51cd1bb52604a3378e"
+      ],
+      "text": "Interpretation: the two passages may describe different failure modes rather than one shared limit. Cycle4 locates the problem inside a single parser's built-in decisions, made before the file was opened. Cycle6 locates it in several surfaces sharing one input. On this reading, Cycle4 is about how one instrument is built, and Cycle6 is about counting agreement among instruments that are not independent."
+    },
+    "claims": [
+      {
+        "evidence": [
+          {
+            "quote": "When the parser types no statement in a range, it has told you which syntax it required and not what the passage asserted. An instrument reports its own conditions first; everything after that is inference the instrument did not make.",
+            "quote_id": "D1Q004",
+            "span_id": "S060b3d8d53321e035ecf7609"
+          }
+        ],
+        "kind": "PARAPHRASE",
+        "span_ids": [
+          "S060b3d8d53321e035ecf7609"
+        ],
+        "text": "Cycle4 says that when the parser types no statement in a range, it has reported the syntax it required, not what the passage asserted. It adds that an instrument reports its own conditions first, and that everything after that is inference the instrument did not make."
+      },
+      {
+        "evidence": [
+          {
+            "quote": "Publishing the seed list as an outcome is how a backlog gets reported as an achievement — the inventory is real, the accomplishment is scheduling.\n\n7. Agreement across surfaces would multiply confidence if the surfaces were independent.",
+            "quote_id": "D2Q007",
+            "span_id": "Sac93dc51cd1bb52604a3378e"
+          },
+          {
+            "quote": "They read the same bytes. What multiplies is not confidence but the number of places the same reading is written down.\n\n8. The generated is kept disjoint from the given, by path and by proof.",
+            "quote_id": "D2Q008",
+            "span_id": "Sac93dc51cd1bb52604a3378e"
+          }
+        ],
+        "kind": "PARAPHRASE",
+        "span_ids": [
+          "Sac93dc51cd1bb52604a3378e"
+        ],
+        "text": "Cycle6 says agreement across surfaces would multiply confidence if the surfaces were independent. It then says they read the same bytes, and that what multiplies is not confidence but the number of places the same reading is written down."
+      }
+    ],
+    "counterpressure": {
+      "evidence": [
+        {
+          "quote": "Publishing the seed list as an outcome is how a backlog gets reported as an achievement — the inventory is real, the accomplishment is scheduling.\n\n7. Agreement across surfaces would multiply confidence if the surfaces were independent.",
+          "quote_id": "D2Q007",
+          "span_id": "Sac93dc51cd1bb52604a3378e"
+        },
+        {
+          "quote": "The conformance limit is the shortest line under the table and it is doing more work than the table. Where a lane states what it does not claim, that sentence is the finding; the numbers above it are the material the sentence is about.\n\n7.",
+          "quote_id": "D1Q007",
+          "span_id": "S7754286a90559c966f71d51d"
+        }
+      ],
+      "kind": "PARAPHRASE",
+      "span_ids": [
+        "Sac93dc51cd1bb52604a3378e",
+        "S7754286a90559c966f71d51d"
+      ],
+      "text": "Cycle6's caveat is conditional: it says agreement would multiply confidence if the surfaces were independent. So it does not reject convergence across surfaces as such. Separately, Cycle4 says the conformance limit, a lane's statement of what it does not claim, is the finding. That gives such caveats a positive role, not only a debunking one."
+    },
+    "limitations": [
+      "Neither passage says whether the Cycle4 parser is one of the four surfaces fused in Cycle6, so it is unknown whether they describe the same instrument.",
+      "Both documents are marked PROPOSED_NOT_CANONICAL_NOT_APPROVED aphorisms, and neither gives any empirical test of its claims about parsers or fusion.",
+      "Cycle6 does not explain what independence between surfaces would require, beyond saying they read the same bytes.",
+      "The passages do not settle whether an item that scores on every lens is the corpus's subject or only its vocabulary; Cycle6 says the score is computed identically in both cases."
+    ],
+    "summary": {
+      "evidence": [
+        {
+          "quote": "1. A census tells you what the parser can see. A parser is a theory of a document with no way to state its own theory, so the census is that theory's only public form — read as counts, believed as structure.\n\n2.",
+          "quote_id": "D1Q002",
+          "span_id": "S060b3d8d53321e035ecf7609"
+        },
+        {
+          "quote": "1. Fusion orders retrieval. Four surfaces converging is four instruments, not four witnesses — and the word for instruments that share their input is one instrument with four dials.\n\n2. Four surfaces were fused because four were available.",
+          "quote_id": "D2Q002",
+          "span_id": "Se2fe6a5786329e6c7e94e8e8"
+        }
+      ],
+      "kind": "PARAPHRASE",
+      "span_ids": [
+        "S060b3d8d53321e035ecf7609",
+        "Se2fe6a5786329e6c7e94e8e8"
+      ],
+      "text": "Cycle4 says a census tells you what the parser can see and calls it the only public form of the parser's theory, which gets read as counts but believed as structure. Cycle6 says four converging surfaces are four instruments, not four witnesses, and that instruments sharing their input amount to one instrument with four dials."
+    }
+  },
+  "canonical_derivation": false,
+  "provider": "anthropic_claude_cli",
+  "raw_generation": {
+    "bytes": 9902,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-p/revision.0.raw.json",
+    "sha256": "d2b5076b7ec9faa5f84ba20487178ed117b5a71637d8b4969a609821cb75ccb4"
+  },
+  "run_id": "studio-canary-20261029-p",
+  "schema": "cerg-studio-candidate-v1",
+  "selection": {
+    "bytes": 9185,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-p/selection.json",
+    "sha256": "5dd74382e6c805efbc7cd696fde886b16b2c1bd9bff4fce9e292a9e89900b45f"
+  },
+  "status": "PROPOSED_NOT_CANONICAL_NOT_APPROVED"
+}

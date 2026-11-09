@@ -1,0 +1,206 @@
+{
+  "allowed_span_ids": [
+    "S6af8306cf1ddb57c04e2dae6",
+    "Sa7323510522383984089dfc0",
+    "S678d39bb1e0c7a9bb07c6fb5",
+    "S08ca56bda064b6973954cbbd",
+    "S4ebc648b329015dc1dfa95fe",
+    "S3e77d3ee0c7abcacb7d13bf5",
+    "S88d67011862216ae82ea6736",
+    "S50af52c7c97bd54ee58206bf",
+    "S384eefdd921a4f10576cc319",
+    "Sefb53a523f09af825dde5135",
+    "Sf582b13885ba962e5c71965c",
+    "S0351ce9d083e3d0eb76aa4e1",
+    "S84d1e360a092832de0486e69",
+    "S46fa22939e5ad31d92ea385b",
+    "S292f85fef7cd0ec1b1a29c5d",
+    "S3f90a7d116c9ff3fdec4e2f8",
+    "Sd7cc6f05f08a5e1e9259bd24",
+    "S346a41b111061581f9294de7",
+    "S35faa7c4e7e104184aa29543",
+    "S5655ea8a062168201bf7b8c0",
+    "Scf60349ecfab38a92f16b681",
+    "S034369494abbadffdd38aaf9",
+    "S49c9bb2d6b6cf6eae012c8a2",
+    "S56f2ceeb5396c71827b6092b",
+    "S6890e7141b4a92e6decd6dc9",
+    "Sc3cd0d658079bf6ac6ca5935",
+    "Sedcafdb3536f8369a1ab3458",
+    "S8870530bbe03ed66e7c7f996",
+    "Sbfe8cfcbe72eee19c8d417c4",
+    "S0cbd6b1ec47af92f51e50e46",
+    "S2e1c0a6a9e07cc1e367ff56c",
+    "Sd4216c04496faab575a260fc",
+    "S72025a6b42fe85cb5ce60f7d",
+    "Sc93c1b84ceabbb6b617abda6",
+    "S04001b80dd42faeb167a300f",
+    "Sa4986db0fb9162acdcbeddb1",
+    "S09752272cd76177cb8935c3f",
+    "Sdee062fa009316cd982a5fe6",
+    "S3fd7cfdf55d37ebf3d7d729b",
+    "S68c7cfa666e082d4c51cd785",
+    "S3c6bc27a9b6f073f4e5fd87e",
+    "See6a4f00ccdd9aaeb9f4b58c",
+    "S19347504b4e6ca34be1d679f",
+    "S89ea5b826b18817728958e6e",
+    "S2c4f1b21321794d44995c780",
+    "Sf7888615db05af2cad9eb703",
+    "S31d70c04c4ec0f63875b7ccc",
+    "Sb21a8450b09a7feb71ba16ca"
+  ],
+  "candidate": {
+    "alternative": {
+      "evidence": [
+        {
+          "quote": "The corpus figures that change as a temporal seam, while preserving an unresolved aporia: one passage says time need not rupture and another says that, in a truly topologicratic event, time is also ruptured.",
+          "quote_id": "D2Q004",
+          "span_id": "S88d67011862216ae82ea6736"
+        },
+        {
+          "quote": "Yet the source leaves an aporia: time need not rupture; elsewhere, time is also ruptured. No voice is subordinated.",
+          "quote_id": "D2Q030",
+          "span_id": "S2e1c0a6a9e07cc1e367ff56c"
+        }
+      ],
+      "kind": "INFERENCE",
+      "span_ids": [
+        "S88d67011862216ae82ea6736",
+        "S2e1c0a6a9e07cc1e367ff56c"
+      ],
+      "text": "D2 can be read another way. One of its time passages is limited to 'a truly topologicratic event.' That qualifier could mark a narrower class of events than the passage saying time need not rupture, so the two might differ in scope rather than flatly conflict. D2 itself still says the source leaves an aporia here, and it says no voice is subordinated."
+    },
+    "claims": [
+      {
+        "evidence": [
+          {
+            "quote": "- SOURCE_EXPLICIT means source-backed inside the frozen run boundary; it does not mean universally true.",
+            "quote_id": "D2Q001",
+            "span_id": "S4ebc648b329015dc1dfa95fe"
+          },
+          {
+            "quote": "Whether a topologicratic event ruptures time remains unresolved: the source says time need not rupture and elsewhere says time is also ruptured.",
+            "quote_id": "D2Q021",
+            "span_id": "S034369494abbadffdd38aaf9"
+          }
+        ],
+        "kind": "PARAPHRASE",
+        "span_ids": [
+          "S4ebc648b329015dc1dfa95fe",
+          "S034369494abbadffdd38aaf9"
+        ],
+        "text": "D2 states that SOURCE_EXPLICIT means source-backed inside the frozen run boundary, not universally true. It also says that whether a topologicratic event ruptures time remains unresolved: the source says time need not rupture, and elsewhere says time is also ruptured."
+      },
+      {
+        "evidence": [
+          {
+            "quote": "**Status:** Generated semantic reconstruction. No mathematical topology, proven independence of axes, Graphify export, institutional admission, or newly executed source-recovery claim.",
+            "quote_id": "D1Q006",
+            "span_id": "Sa7323510522383984089dfc0"
+          },
+          {
+            "quote": "Historical source checks reported within A3 were not repeated by this task.",
+            "quote_id": "D1Q011",
+            "span_id": "S08ca56bda064b6973954cbbd"
+          }
+        ],
+        "kind": "PARAPHRASE",
+        "span_ids": [
+          "Sa7323510522383984089dfc0",
+          "S08ca56bda064b6973954cbbd"
+        ],
+        "text": "D1 calls its diagram a generated semantic reconstruction. It says the diagram makes no claim of mathematical topology, proven independence of axes, or institutional admission. It also says that historical source checks reported within A3 were not repeated by this task."
+      }
+    ],
+    "counterpressure": {
+      "evidence": [
+        {
+          "quote": "- SOURCE_EXPLICIT means source-backed inside the frozen run boundary; it does not mean universally true.",
+          "quote_id": "D2Q001",
+          "span_id": "S4ebc648b329015dc1dfa95fe"
+        },
+        {
+          "quote": "RASE_SPARK introduces zero new source locators; its contribution is form-assignment and disciplined refusal, not an independent evidentiary base.",
+          "quote_id": "D2Q029",
+          "span_id": "S0cbd6b1ec47af92f51e50e46"
+        }
+      ],
+      "kind": "INFERENCE",
+      "span_ids": [
+        "S4ebc648b329015dc1dfa95fe",
+        "S0cbd6b1ec47af92f51e50e46"
+      ],
+      "text": "D2 qualifies its own labels and method. It says SOURCE_EXPLICIT means source-backed inside the frozen run boundary, not universally true. It also says RASE_SPARK introduces zero new source locators and contributes form-assignment and disciplined refusal, 'not an independent evidentiary base.' So a SOURCE_EXPLICIT label in D2 marks support within that boundary, not universal truth, and RASE_SPARK's contribution should not be treated as evidence beyond the frozen source."
+    },
+    "limitations": [
+      "D4's text comes from Tesseract OCR of a PNG, and its visual meaning was not extracted. The selected text alone does not show whether D4's arrows, layout or panels match D3's.",
+      "D3's SVG text was extracted, but its non-text visual meaning was not. The arrow directions described in D3's text are not checked against the diagram's geometry.",
+      "Several of D2's selected windows are only card headers (for example SPARK-02, SPARK-05, SPARK-08, SPARK-10 and VOID-P1). The selected passages do not include their body text, so what those cards claim is not reported here.",
+      "D2 names a frozen source file (v10.txt), and D1 cites A3 entries (A3-022–025, 027, 030) and an AGNG(1).txt source. None of these is among the selected documents, so their contents cannot be checked here.",
+      "D2's Pages extraction is marked incomplete: non-text visuals were not interpreted, and its locators point to converted paragraphs, not native coordinates."
+    ],
+    "summary": {
+      "evidence": [
+        {
+          "quote": "**Alt text:** Three panels distinguish correction, transfer, and limits.",
+          "quote_id": "D1Q001",
+          "span_id": "S6af8306cf1ddb57c04e2dae6"
+        },
+        {
+          "quote": "**Status:** Generated semantic reconstruction. No mathematical topology, proven independence of axes, Graphify export, institutional admission, or newly executed source-recovery claim.",
+          "quote_id": "D1Q006",
+          "span_id": "Sa7323510522383984089dfc0"
+        },
+        {
+          "quote": "Within the frozen source boundary, topologicratics names change in the structure of possible relations, stable states, and future paths rather than movement inside a fixed topology.",
+          "quote_id": "D2Q003",
+          "span_id": "S88d67011862216ae82ea6736"
+        },
+        {
+          "quote": "The corpus figures that change as a temporal seam, while preserving an unresolved aporia: one passage says time need not rupture and another says that, in a truly topologicratic event, time is also ruptured.",
+          "quote_id": "D2Q004",
+          "span_id": "S88d67011862216ae82ea6736"
+        },
+        {
+          "quote": "A new editorial reading map in three branches: Relations, Claims, and Transformations and limits.",
+          "quote_id": "D3Q001",
+          "span_id": "Sc93c1b84ceabbb6b617abda6"
+        },
+        {
+          "quote": "Protected voids, generated questions, access gaps and non-exhaustion remain distinct. Tree(3) is an edition title, not a mathematical result. This diagram reports no engine, audit or publication status.",
+          "quote_id": "D3Q004",
+          "span_id": "Sc93c1b84ceabbb6b617abda6"
+        },
+        {
+          "quote": "New reading map; source graph is cyclic; Tree(3) is the edition title.",
+          "quote_id": "D4Q004",
+          "span_id": "S2c4f1b21321794d44995c780"
+        }
+      ],
+      "kind": "INFERENCE",
+      "span_ids": [
+        "S6af8306cf1ddb57c04e2dae6",
+        "Sa7323510522383984089dfc0",
+        "S88d67011862216ae82ea6736",
+        "Sc93c1b84ceabbb6b617abda6",
+        "S2c4f1b21321794d44995c780"
+      ],
+      "text": "Each of the four selected sources gives its own report. D1, a README, calls its three-panel diagram a generated semantic reconstruction and says it makes no mathematical-topology claim. D2 says that, within its frozen source boundary, topologicratics names change in the structure of possible relations, and that it keeps an unresolved aporia about whether time ruptures. D3's SVG text calls itself a new editorial reading map in three branches and says Tree(3) is an edition title, not a mathematical result. D4's OCR-derived text, which may be imperfect, reads that it is a new reading map, that the source graph is cyclic, and that Tree(3) is the edition title."
+    }
+  },
+  "canonical_derivation": false,
+  "provider": "anthropic_claude_cli",
+  "raw_generation": {
+    "bytes": 11503,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/studio-canary-20261030-review132/revision.0.raw.json",
+    "sha256": "6767f95412bbf4fe852cb3efd1601702806deb58b41a615e07c8ac57de7d3ffc"
+  },
+  "run_id": "studio-canary-20261030-review132",
+  "schema": "cerg-studio-candidate-v1",
+  "selection": {
+    "bytes": 82366,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/studio-canary-20261030-review132/selection.json",
+    "sha256": "6334c106180a2e280d7d8c5879da27e064a4f9a74a50af1d2b522660781f0f6e"
+  },
+  "status": "PROPOSED_NOT_CANONICAL_NOT_APPROVED"
+}

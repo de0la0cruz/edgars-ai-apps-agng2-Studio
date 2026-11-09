@@ -1,0 +1,15 @@
+{
+  "name": "aen-executable-truth-addendum",
+  "version": "1.1.0",
+  "description": "Additive executable-truth constitution for the AEN C0/A0/G0 MCP triad",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "verify": "node scripts/verify-addendum.mjs",
+    "check": "npm run test && npm run verify"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng3z:prestart-engine-inventory:v2:identity-repair",
+  "title": "G0 flat prestart inventory; schema validity is not admission",
+  "type": "object",
+  "required": ["schema","issued_by","run_id","decision","startupObserved","embeddingQualified","admitted","cached_model_only","no_cloud","runtime_automatic_download","runtime_automatic_key_creation","files","ollama","ollama_version","model_manifest","modelDigest","model","model_root","ollama_home","existing_key","admittedDownloads"],
+  "properties": {
+    "schema": {"const":"agng3z.prestart-engine-inventory.v2"},
+    "issued_by": {"const":"G0"},
+    "run_id": {"const":"agng3z-gothic-20261001T170600Z"},
+    "decision": {"const":"PRESTART_INVENTORY_ONLY"},
+    "fixture": {"const":false},
+    "startupObserved": {"const":false},
+    "embeddingQualified": {"const":false},
+    "admitted": {"const":false},
+    "cached_model_only": {"const":true},
+    "no_cloud": {"const":true},
+    "runtime_automatic_download": {"const":false},
+    "runtime_automatic_key_creation": {"const":false},
+    "ollama": {"$ref":"#/$defs/pin"},
+    "ollama_version": {"type":"string","pattern":"^[0-9]+\\.[0-9]+\\.[0-9]+$"},
+    "model_manifest": {"$ref":"#/$defs/pin"},
+    "modelDigest": {"type":"string","pattern":"^[a-f0-9]{64}$"},
+    "model": {"const":"embeddinggemma:latest"},
+    "model_root": {"type":"string","pattern":"^/"},
+    "ollama_home": {"type":"string","pattern":"^/"},
+    "files": {"type":"array","minItems":1,"items":{"$ref":"#/$defs/pin"}},
+    "existing_key": {
+      "type":"object","required":["path","bytes","inode","uid","mode","bytesRead","hashed","generated","copied"],
+      "properties":{"path":{"type":"string","pattern":"^/"},"bytes":{"type":"integer","minimum":1},"inode":{"type":"integer","minimum":1},"uid":{"type":"integer","minimum":0},"mode":{"const":"0600"},"bytesRead":{"const":false},"hashed":{"const":false},"generated":{"const":false},"copied":{"const":false}}
+    },
+    "admittedDownloads": {
+      "type":"array","minItems":1,"items":{"type":"object","required":["request_id","authorization_id","scope","receipt"],"properties":{"request_id":{"type":"string","minLength":1},"authorization_id":{"type":"string","minLength":1},"scope":{"type":"string","minLength":1},"receipt":{"$ref":"#/$defs/pin"}}}
+    }
+  },
+  "$defs": {"pin":{"type":"object","required":["path","bytes","sha256"],"properties":{"path":{"type":"string","pattern":"^/"},"bytes":{"type":"integer","minimum":0},"sha256":{"type":"string","pattern":"^[a-f0-9]{64}$"}}}},
+  "$comment": "contracts.mjs also checks realpath, exact file hashes/bytes, exact manifest-to-blob closure, no key-content pin, Owner UID, and historical receipt pins. No key stat in offline validator. G0 provenance/authorization must be independently audited; JSON shape alone cannot establish authorship."
+}

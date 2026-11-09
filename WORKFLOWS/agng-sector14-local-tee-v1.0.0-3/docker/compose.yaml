@@ -1,0 +1,39 @@
+name: agng-sector14-verifier
+
+services:
+  verifier:
+    image: "${SECTOR14_VERIFIER_IMAGE_REFERENCE:?set the already-built verifier by immutable sha256 image ID or repository digest}"
+    pull_policy: never
+    network_mode: none
+    read_only: true
+    restart: "no"
+    init: false
+    user: "1000:1000"
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 128m
+    memswap_limit: 128m
+    cpus: "0.25"
+    pids_limit: 32
+    stop_grace_period: 5s
+    ulimits:
+      nofile:
+        soft: 64
+        hard: 64
+    environment:
+      SECTOR14_VERIFIER_MODE: "${SECTOR14_VERIFIER_MODE:?set precheck or postcheck}"
+      SECTOR14_EXPECTED_KEY_FINGERPRINT: "${SECTOR14_EXPECTED_KEY_FINGERPRINT:?set the admitted 64-character lowercase Secure Enclave public-key fingerprint}"
+      SECTOR14_VERIFIER_IMAGE_BINDING: "${SECTOR14_VERIFIER_IMAGE_BINDING:?set the inspected local image ID as sha256:<64 hex>}"
+    volumes:
+      - type: bind
+        source: "${SECTOR14_VERIFIER_INPUT:?set an absolute regular-file path}"
+        target: /input/attestation.json
+        read_only: true
+      - type: bind
+        source: "${SECTOR14_VERIFIER_OUTPUT:?set an absolute output-directory path owned by uid 1000}"
+        target: /output
+        read_only: false
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,nodev,size=8m,uid=1000,gid=1000,mode=0700

@@ -1,0 +1,180 @@
+{
+  "schemaVersion": "2.0.0",
+  "documentClass": "FORK_A_STEP1_DIRECT_EXECUTION_MACHINE_ORDER",
+  "owner": "Edgar de la Cruz",
+  "authorization": "DIRECT_OWNER_AUTHORIZED",
+  "supersedesPriorMissingCustodyAsStep1Blocker": true,
+  "ownerManualAddressRetrievalOrTranscriptionRequired": false,
+  "requiredTerminalResult": "STEP_1_COMPLETE",
+  "fixedIdentity": {
+    "profile": "AGNG_AEN_VALUE_V1",
+    "chainId": "agng-aen-value-1",
+    "accountBech32Hrp": "agng",
+    "accountIdLengthBytes": 20,
+    "keyAlgorithm": "eth_secp256k1",
+    "bip44CoinType": 60,
+    "baseDenom": "aagng",
+    "displayDenom": "AGNG",
+    "displayExponent": 18,
+    "totalSupplyBaseUnits": "1000000000000000000000000",
+    "allocationCount": 7,
+    "step2ResultDocument": "C0_FORK_A_STEP2_SOURCE_INTEGRATION_RESULT.v1.json",
+    "step2ResultSha256": "c47c0850febc10583c41bc7a0b0382762211669ace0d182946a103c7cddaf039"
+  },
+  "ownerAuthorizedActions": [
+    "CREATE_OWNER_BOUND_ISOLATED_LOCAL_SIGNER",
+    "GENERATE_FIVE_ROLE_SEPARATED_KEYS_INSIDE_SIGNER",
+    "EXPORT_PUBLIC_ADDRESSES_ONLY",
+    "IMPLEMENT_OR_EXPOSE_MODULE_ADDRESS_HELPER",
+    "REGISTER_FIXED_MODULE_ACCOUNTS_IF_MISSING",
+    "DERIVE_TWO_MODULE_ADDRESSES",
+    "CREATE_FILL_VALIDATE_SEAL_AND_CHECKSUM_STEP1",
+    "UPDATE_PUBLIC_INTAKE_AND_FILL_SHEET",
+    "WIRE_VALUE_PROFILE_LOCAL_RUNTIME_IF_NEEDED",
+    "REFREEZE_GENESIS_CANDIDATE",
+    "MATERIALIZE_EXACT_LOCAL_GENESIS",
+    "MINT_EXACT_FIXED_SUPPLY_AS_GENESIS_STATE",
+    "START_LOOPBACK_ONLY_G1_SMOKE",
+    "VERIFY_BLOCK_BALANCES_AND_SUPPLY",
+    "REPAIR_MISSING_HELPERS_TESTS_SCHEMAS_COMMANDS_AND_WIRING",
+    "CONTINUE_THROUGH_ORDINARY_FAILURES"
+  ],
+  "forbiddenActions": [
+    "RETURN_BLANK_STEP1_FORM",
+    "ASK_OWNER_TO_RETRIEVE_OR_TRANSCRIBE_ADDRESSES",
+    "USE_MISSING_PREEXISTING_WALLET_AS_BLOCKER",
+    "USE_NO_LIVE_CHAIN_AS_BLOCKER",
+    "EXPOSE_SEED_MNEMONIC_PRIVATE_KEY_XPRV_KEYSTORE_PASSWORD_OR_RECOVERY_MATERIAL",
+    "USE_TEST_KEYRING_BACKEND",
+    "SUBSTITUTE_CONSENSUS_IDENTITY_AS_BANK_ACCOUNT",
+    "PUBLIC_RPC_EXPOSURE",
+    "CLOUD_TUNNEL_OR_ROUTER_FORWARDING",
+    "BRIDGE_OR_EXTERNAL_FUNDING",
+    "PUBLIC_TESTNET_OR_MAINNET_LAUNCH",
+    "POST_GENESIS_EXTRA_MINT",
+    "EXTERNAL_VALUE_OR_MARKET_CLAIM"
+  ],
+  "currentCustodyDecision": {
+    "source": "OWNER_BOUND_ISOLATED_LOCAL_SIGNER",
+    "sufficientForStep1AndLocalG1": true,
+    "independentMultisigOrHardwareClaim": false,
+    "laterPublicValueCustodyPromotionIsSeparateGate": true,
+    "laterPromotionDoesNotBlockCurrentStep1": true
+  },
+  "stableKeyIdentifiers": {
+    "founder": "fork-a-founder-v1",
+    "validator_operator": "fork-a-validator-operator-v1",
+    "future_validator_security": "fork-a-future-validator-security-v1",
+    "developer_contributor": "fork-a-developer-contributor-v1",
+    "devnet_liquidity": "fork-a-devnet-liquidity-v1"
+  },
+  "allocations": [
+    {
+      "role": "founder",
+      "allocationClass": "FOUNDER_ORIGINATOR_ALLOCATION",
+      "amountBaseUnits": "100000000000000000000000",
+      "moduleAccount": null,
+      "addressSource": "OWNER_BOUND_ISOLATED_LOCAL_SIGNER"
+    },
+    {
+      "role": "validator_operator",
+      "allocationClass": "GENESIS_VALIDATOR_BOOTSTRAP_STAKE",
+      "amountBaseUnits": "100000000000000000000000",
+      "moduleAccount": null,
+      "addressSource": "OWNER_BOUND_ISOLATED_LOCAL_SIGNER",
+      "requiredAddressType": "ACCOUNT_BECH32_AGNG_NOT_VALOPER_VALCONS_OR_CONSENSUS_HEX"
+    },
+    {
+      "role": "protocol_treasury",
+      "allocationClass": "PROTOCOL_TREASURY_ALLOCATION",
+      "amountBaseUnits": "200000000000000000000000",
+      "moduleAccount": "protocol_treasury",
+      "addressSource": "DETERMINISTIC_REGISTERED_MODULE_ACCOUNT"
+    },
+    {
+      "role": "community_pool",
+      "allocationClass": "COMMUNITY_ECOSYSTEM_ALLOCATION",
+      "amountBaseUnits": "200000000000000000000000",
+      "moduleAccount": "community_pool",
+      "addressSource": "DETERMINISTIC_REGISTERED_MODULE_ACCOUNT"
+    },
+    {
+      "role": "future_validator_security",
+      "allocationClass": "FUTURE_VALIDATOR_AND_SECURITY_ALLOCATION",
+      "amountBaseUnits": "150000000000000000000000",
+      "moduleAccount": null,
+      "addressSource": "OWNER_BOUND_ISOLATED_LOCAL_SIGNER"
+    },
+    {
+      "role": "developer_contributor",
+      "allocationClass": "DEVELOPER_CONTRIBUTOR_ALLOCATION",
+      "amountBaseUnits": "100000000000000000000000",
+      "moduleAccount": null,
+      "addressSource": "OWNER_BOUND_ISOLATED_LOCAL_SIGNER"
+    },
+    {
+      "role": "devnet_liquidity",
+      "allocationClass": "DEVNET_LIQUIDITY_FIXTURE",
+      "amountBaseUnits": "150000000000000000000000",
+      "moduleAccount": null,
+      "addressSource": "OWNER_BOUND_ISOLATED_LOCAL_SIGNER",
+      "nonzeroAmountIsFixedByCurrentProfile": true
+    }
+  ],
+  "secretBoundary": {
+    "privateMaterialFieldCountInPublicArtifacts": 0,
+    "aiMayInvokeKeyCreation": true,
+    "aiMayReceiveSecretMaterial": false,
+    "mnemonicOutputMustBeDisabled": true,
+    "preferredKeyringBackend": "os",
+    "fallback": "NARROW_HELPER_WITH_MACOS_KEYCHAIN_WRAPPED_ENCRYPTED_LOCAL_KEYSTORE_AND_PUBLIC_ONLY_OUTPUT",
+    "runtimeDirectoryMode": "0700",
+    "fileMode": "0600",
+    "shellTracing": false
+  },
+  "recoveryLadder": {
+    "NO_WALLET_OR_KEYRING": "CREATE_ISOLATED_SIGNER_KEYRING",
+    "NO_FIVE_KEY_BACKED_ROLES": "GENERATE_INSIDE_SIGNER",
+    "NO_MODULE_DERIVATION_HELPER": "IMPLEMENT_HELPER_AND_TESTS",
+    "MODULE_NAME_NOT_REGISTERED": "REGISTER_EXACT_MODULE_AND_TEST",
+    "NO_ADDRESS_ENCODER": "IMPLEMENT_CANONICAL_AGNG_CODEC",
+    "PARSER_ONLY_PROFILE": "WIRE_LOCAL_LOADER_AND_PROFILE",
+    "NO_GENESIS_BUILDER": "IMPLEMENT_DETERMINISTIC_MATERIALIZER",
+    "NO_LIVE_LOCAL_CHAIN": "INITIALIZE_AND_RUN_LOOPBACK_SMOKE",
+    "BLANK_OR_MISSING_FILLED_FORM": "CREATE_FILL_VALIDATE_SEAL_CHECKSUM",
+    "STALE_FREEZE": "REGENERATE_FROM_ADMITTED_STEP1_AND_STEP2",
+    "ORDINARY_TEST_OR_BUILD_FAILURE": "DIAGNOSE_REPAIR_AND_RERUN_DEFINITION_OF_DONE"
+  },
+  "phases": [
+    "P0_CONTINUITY_AND_SOURCE_ENVELOPE",
+    "P1_VERIFY_STEP2_AND_CLOSE_HELPERS",
+    "P2_CREATE_FIVE_KEY_BACKED_IDENTITIES",
+    "P3_DERIVE_AND_REGISTER_TWO_MODULE_ACCOUNTS",
+    "P4_VALIDATE_ONE_TYPED_SEVEN_ROW_OBJECT",
+    "P5_FILL_AND_SEAL_STEP1",
+    "P6_EMIT_C0_G0_ADMISSION_EVIDENCE",
+    "P7_REFREEZE_GENESIS_CANDIDATE",
+    "P8_BOUNDED_LOCAL_G1_RUNTIME_SMOKE",
+    "P9_RETURN_EXACT_PUBLIC_RESULT"
+  ],
+  "requiredFilledBindingPath": "docs/operations/continuity/authority/c0-v2-20260809/OWNER_FORK_A_PUBLIC_BECH32_ALLOCATION_BINDING_FILLED.v1.json",
+  "requiredFilledBindingSidecarPath": "docs/operations/continuity/authority/c0-v2-20260809/OWNER_FORK_A_PUBLIC_BECH32_ALLOCATION_BINDING_FILLED.v1.json.sha256",
+  "requiredResultFields": {
+    "STEP_1_STATUS": "COMPLETE",
+    "account_bech32_hrp": "agng",
+    "chain_id": "agng-aen-value-1",
+    "profile": "AGNG_AEN_VALUE_V1",
+    "publicAddressesBound": true,
+    "ownerStep1BindingRequired": false,
+    "privateMaterialFieldCount": 0,
+    "public_or_external_value_launch_count": 0
+  },
+  "trueTerminalConditionsOnly": [
+    "CURRENT_HIGHER_PRIORITY_OWNER_ORDER_REVOKES_AUTHORIZATION",
+    "LIVE_REPOSITORY_INACCESSIBLE_TO_LOCAL_AGENT",
+    "OS_POLICY_MAKES_ALL_SECRET_PRESERVING_SIGNER_IMPLEMENTATIONS_IMPOSSIBLE",
+    "UNREMEDIABLE_SECRET_BOUNDARY_INCIDENT",
+    "UNRESOLVABLE_CONFLICT_IN_FIXED_AUTHORITATIVE_CONSTANTS",
+    "REPOSITORY_CORRUPTION_PREVENTS_TRUSTWORTHY_RESULT"
+  ]
+}

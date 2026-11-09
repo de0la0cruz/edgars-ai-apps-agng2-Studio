@@ -1,0 +1,14 @@
+{
+  "name": "agng-sector9-agent-peer-fabric-v1.0.6-post-a0-audit-write-forward-health-readback-successor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "verify": "node scripts/verify-package.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
+

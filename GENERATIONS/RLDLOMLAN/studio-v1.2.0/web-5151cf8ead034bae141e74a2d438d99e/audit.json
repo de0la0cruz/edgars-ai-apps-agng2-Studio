@@ -1,0 +1,67 @@
+{
+  "candidate": {
+    "bytes": 10231,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/web-5151cf8ead034bae141e74a2d438d99e/candidate.final.json",
+    "sha256": "0ab00f6f5bc9eeb6c91449b25f24c088d053ecb8d45261c5b621ec73d778f74a"
+  },
+  "human_review": false,
+  "legacy_A0_claimed": false,
+  "maximum_total_revisions": 1,
+  "mechanical_validation": {
+    "bytes": 801,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/web-5151cf8ead034bae141e74a2d438d99e/validation.json",
+    "sha256": "6a5ef682164424b3b5342ef955d321eaffd76c9d1b629ca683781632f0e51403"
+  },
+  "raw": {
+    "bytes": 11630,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/web-5151cf8ead034bae141e74a2d438d99e/audit.0.raw.json",
+    "sha256": "e4deecf6482d9fcfac6ce0207191ad7b7940a1e7eedb1c461fa18570d6cc3afb"
+  },
+  "review": {
+    "avoids_truth_promotion": true,
+    "decision": "PASS",
+    "grounded": true,
+    "issues": [],
+    "per_claim": [
+      {
+        "claim_id": "summary",
+        "grounded": true,
+        "issues": [],
+        "rationale": "This is an INFERENCE claim and it is marked as one: 'Calling this a shared theme is an interpretation'. Cycle4 clause: D1Q002 says 'the census is that theory's only public form — read as counts, believed as structure'. D1Q004 says 'an instrument reports its own conditions first; everything after that is inference the instrument did not make'. Together they support both the census-as-public-form-of-the-parser's-theory clause and the warning against over-reading. Cycle6 clause: D2Q002 says 'four instruments, not four witnesses' and 'instruments that share their input is one instrument with four dials'. D2Q008 says 'What multiplies is not confidence'. Combining these into 'converging surfaces that share their input as one instrument with four dials, not ... independent witnesses' is a reasonable composition. The phrase 'that share their input' keeps the condition rather than asserting the fact. Each source gets substantive support, and nothing is credited to the wrong document.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.0",
+        "grounded": true,
+        "issues": [],
+        "rationale": "This is a PARAPHRASE of D1 (Cycle4), and the path matches. 'A census tells you what the parser can see' is quoted directly in D1Q002. 'A parser is a theory of a document with no way to state its own theory, so the census is that theory's only public form' is rendered faithfully, including 'only'. 'An instrument reports its own conditions first; everything after that is inference the instrument did not make' comes from D1Q004. Subject, predicate and direction are all kept.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.1",
+        "grounded": true,
+        "issues": [],
+        "rationale": "This is a PARAPHRASE of D2 (Cycle6), and the path matches. 'Four instruments, not four witnesses' and 'one instrument with four dials' for instruments sharing input come from D2Q002 without distortion. The conditional 'would multiply confidence if the surfaces were independent' comes verbatim from D2Q007, and the claim keeps its modality. 'They read the same bytes. What multiplies is not confidence but the number of places the same reading is written down' comes from D2Q008. The claim's linking word 'so' stays close to the source's juxtaposition of the two sentences and adds no outside cause.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "alternative",
+        "grounded": true,
+        "issues": [],
+        "rationale": "This is an INFERENCE claim, hedged with 'may be' and 'On this reading'. Cycle4 clause: 'the syntax it required rather than what the passage asserted' matches D1Q004. 'Editorial rulings shown as counts' matches D1Q006: 'made an editorial ruling and then printed it as arithmetic'. Cycle6 clause: 'shared input means agreement does not multiply confidence' matches D2Q007 (the conditional on independence) together with D2Q008 ('They read the same bytes... not confidence'). This is a plausible, bounded alternative reading. It is properly marked and contradicts no source role.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "counterpressure",
+        "grounded": true,
+        "issues": [],
+        "rationale": "This is an INFERENCE claim. 'Agreement would multiply confidence if the surfaces were independent' comes from D2Q007 (D2), and the claim correctly calls it conditional. 'Exact by design, such as byte ranges' comes from D1Q009 (D1): 'The byte range is exact... the exactness is deliberate'. 'Position but not content' matches D1Q009: 'Precision about position buys nothing about content'. 'Ordering of a pool but not facts about the world' matches D2Q010: 'a rank is a statement about the pool, and never yet about the world'. Each limit is credited to the right source. The conclusion that neither source calls instrument output worthless is a bounded interpretation that fits these quoted qualifications.",
+        "source_attribution_correct": true
+      }
+    ],
+    "preserves_qualifications": true,
+    "rationale": "Each claim is supported by its own admissible quotes. Every quote's source_relative_path matches the source it is credited to: D1 is Cycle4 ASTsp Structure and D2 is Cycle6 Spark Fusion. The two PARAPHRASE claims (claims.0, claims.1) report the quoted aphorisms with the same subject, predicate and direction. claims.1 keeps Cycle6's conditional: agreement 'would multiply confidence if the surfaces were independent'. The three INFERENCE claims (summary, alternative, counterpressure) are hedged and say outright that they are interpretations. They use only the quoted clues and do not enlarge scope. The summary credits Cycle4's census as the public form of the parser's theory. It credits Cycle6's one-instrument-with-four-dials point to instruments that share their input. Neither property is moved to the other source. The alternative reading (a single output is limited vs. several outputs are not independent) is substantive and supported by D1Q004, D1Q006, D2Q007 and D2Q008. The counterpressure claim draws on D1Q009 (exact position, not content) and D2Q010 (rank is about the pool, not the world) to show that neither source calls instrument output worthless. The limitations are specific: whether the census is one of the four surfaces is unknown, there is no empirical test, the sources are not canonical, and only two documents were selected. They do not overstate what the sources prove. No source statement is presented as externally verified fact."
+  },
+  "reviewer": "SEPARATE_PROCESS_CONTEXT_ANTHROPIC_CLOUD_REVIEW",
+  "revision_after_audit": false
+}

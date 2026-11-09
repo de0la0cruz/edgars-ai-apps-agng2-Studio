@@ -1,0 +1,23 @@
+{
+  "schema": "cerg.perimeter.implementation-status.v1",
+  "scope": "OWNER_APPROVED_P0_P2_P3_P4_OFFLINE_ONLY",
+  "phases": {
+    "P0": "OFFLINE_DEFAULTS_BOUND_EXTERNAL_CHOICES_HELD",
+    "P1a": "EXACT_REFERENCES_VERIFIED",
+    "P1b": "SCOPED_TOWER_REPAIRED_CORE_BOOT_RECOVERY_HELD",
+    "P2": "IMPLEMENTED_FIXTURE_CONTRACTS_ONLY",
+    "P3": "IMPLEMENTED_FIVE_FIXTURE_ADAPTERS_REPLAY_MODEL_ONLY",
+    "P4": "IMPLEMENTED_NONMUTATING_FACE",
+    "P5": "NOT_RUN_ALL_FIVE_CANARIES_HELD",
+    "P6": "NOT_RUN",
+    "P7": "NOT_AUDITED",
+    "P8": "NOT_APPLICABLE_NO_CORE_SUCCESSOR",
+    "P9": "NOT_REGISTERED_NOT_LIVE"
+  },
+  "classification": "P2_P4_OFFLINE_TEST_CANDIDATE",
+  "green": false,
+  "live": false,
+  "externalIntegrationsEnabled": [],
+  "fullProgramAcceptance": "machine/acceptance.json remains original plan; do not treat fixture tests as live-case completion.",
+  "next": "Current-boot core recovery and exact P5.1 vault/config/privacy/auditor binding; guarded projection writer is a later slice."
+}

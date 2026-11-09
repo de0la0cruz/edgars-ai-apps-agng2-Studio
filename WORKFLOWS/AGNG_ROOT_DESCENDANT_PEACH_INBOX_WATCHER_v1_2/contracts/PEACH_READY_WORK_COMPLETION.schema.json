@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:peach:ready-work-completion:v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "endpointId", "messageSha256", "executionId", "claimSha256", "executionResultReferenceSha256", "status", "requestedTerminalReached", "committedExternalEffectCount", "unknownExternalEffectCount", "dependencyReceiptAdmitted", "secretMaterialIncluded", "completedAtUtc"],
+  "properties": {
+    "schemaVersion": {"const": "1.0.0"},
+    "documentClass": {"const": "PEACH_READY_WORK_COMPLETION"},
+    "endpointId": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]{1,31}$"},
+    "messageSha256": {"$ref": "#/$defs/sha"},
+    "executionId": {"type": "string", "minLength": 8},
+    "claimSha256": {"$ref": "#/$defs/sha"},
+    "executionResultReferenceSha256": {"$ref": "#/$defs/sha"},
+    "status": {"enum": ["COMMITTED_TERMINAL", "NOT_COMMITTED", "WAITING_FOR_REPLY", "BLOCKED_EXTERNAL_CONFIRMATION", "UNKNOWN_QUARANTINED"]},
+    "requestedTerminalReached": {"type": "boolean"},
+    "committedExternalEffectCount": {"type": "integer", "minimum": 0},
+    "unknownExternalEffectCount": {"type": "integer", "minimum": 0},
+    "dependencyReceiptAdmitted": {"type": "boolean"},
+    "secretMaterialIncluded": {"const": false},
+    "completedAtUtc": {"type": "string", "format": "date-time"}
+  },
+  "$defs": {"sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

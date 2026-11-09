@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "2.0",
+  "documentClass": "SECTOR13_G_RAG_OP_CONSTITUTION",
+  "protocol": "AGNG-SECTOR13-G-RAG-OP-CONSTITUTIONAL/2.0.0",
+  "status": "PACKAGE_VERIFIED_PLAYABLE_B3_STORE_WRITE_BOUNDARY_CANDIDATE_NOT_ACTIVE",
+  "supersession": {
+    "replaces": "AGNG-SECTOR13-G-RAG-OP/1.0.0",
+    "moment": "BEFORE_OWNER_ACCEPTANCE",
+    "v1MayBeActivated": false
+  },
+  "rase": {
+    "parts": 5,
+    "tiers": 4,
+    "tier1a": "REGULAR_EXPRESSION_REGISTRY",
+    "tier1b": "REGULAR_EXCHANGE",
+    "tier2": "ASTSP",
+    "tier3": "SSE",
+    "tier4Input": "RASE_SPARK_CAPSULE",
+    "tier4Runtime": "APACHE_SPARK_CATALYSIS"
+  },
+  "asrr": {
+    "anchor": ["REGULAR_EXPRESSION_REGISTRY", "REGULAR_EXCHANGE"],
+    "structure": ["ASTSP"],
+    "resonance": ["SSE", "LANCEDB_NEIGHBORS"],
+    "remainder": ["RASE_SPARK_CAPSULE", "APACHE_SPARK_DERIVED_COVERAGE_DELTA"]
+  },
+  "truthSemantics": {
+    "neo4jTitle": "CONSTITUTIONAL_TRUTH_ENGINE",
+    "meaning": "ADMITTED_TYPED_GRAPH_STATE_ONLY",
+    "similarityIsTruth": false,
+    "recurrenceIsTruth": false,
+    "modelInferenceIsTruth": false,
+    "graphAdmissionPromotesCanon": false
+  },
+  "writeGateway": {
+    "singleWriter": "MINI/G0",
+    "facade": "gragctl",
+    "directFrameworkWritesByAgents": false,
+    "requiresWriterLease": true,
+    "requiresAenEpochAndFence": true,
+    "requiresFreshG0CurrentnessOnEveryWritePath": true,
+    "requiresRunAndPlayableCaseBinding": true,
+    "consumeOnlyOnAdmittedDurableWriteSet": true,
+    "sameIdDifferentBytes": "CONFLICT_QUARANTINE",
+    "atomicExportFinalization": "CREATE_ONCE_NO_REPLACE",
+    "crossStoreExactlyOnceClaimed": false,
+    "supportSeats": {
+      "DELTA_LAKE": "MINI/C1",
+      "LANCEDB": "MINI/G1",
+      "NEO4J": "MINI/G0"
+    },
+    "forbiddenSupportSeat": "MINI/G4"
+  },
+  "sourceSafety": {
+    "sourceImmutable": true,
+    "registriesImmutable": true,
+    "completedWavesImmutable": true,
+    "priorCandidatesImmutable": true,
+    "autoCanonPromotion": false
+  },
+  "generation": {
+    "root": "06-synthetic-fan-in/generations/sector-13-g-rag-op",
+    "status": "PROPOSED_NOT_CANONICAL_NOT_APPROVED",
+    "requiresPrimaryCitations": true,
+    "requiresRemainder": true,
+    "requiresA0Audit": true,
+    "requiresG0Registration": true
+  },
+  "publicChain": {
+    "privateCorpusAllowed": false,
+    "embeddingsAllowed": false,
+    "candidateProseAllowed": false,
+    "digestCommitmentUsesSector12_5Only": true,
+    "chainFinalityOnLocalSynthesisCriticalPath": false
+  }
+}

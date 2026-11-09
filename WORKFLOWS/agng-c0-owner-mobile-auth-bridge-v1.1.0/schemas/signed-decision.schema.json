@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aen.local/schemas/c0-owner-mobile-signed-decision-v1.1.json",
+  "title": "Gateway-signed mobile predicate decision",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["payload", "signatureAlgorithm", "signerPublicKeySha256", "signatureBase64url"],
+  "properties": {
+    "payload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion", "documentClass", "protocol", "requestId", "requestSha256", "requestNonce", "policySha256",
+        "requestSnapshot", "requestSnapshotSha256", "serverCommittedAtUtc", "serverDeadlineUtc", "testOnly", "status",
+        "terminal", "responseEnvelopeSha256", "phonePredicateOnly", "e4Established", "custodyTransferred",
+        "externalEffectAuthorized", "semanticOutcomeEstablished"
+      ],
+      "properties": {
+        "schemaVersion": { "const": "1.1" },
+        "documentClass": { "const": "C0_OWNER_MOBILE_SIGNED_DECISION_PAYLOAD" },
+        "protocol": { "const": "AGNG-C0-OWNER-MOBILE-AUTH-BRIDGE/1.1.0" },
+        "requestId": { "$ref": "#/$defs/requestId" },
+        "requestSha256": { "$ref": "#/$defs/sha256" },
+        "requestNonce": { "type": "string", "pattern": "^[0-9a-f]{32}$" },
+        "policySha256": { "$ref": "#/$defs/sha256" },
+        "requestSnapshot": { "$ref": "https://aen.local/schemas/c0-owner-mobile-committed-request-v1.1.json" },
+        "requestSnapshotSha256": { "$ref": "#/$defs/sha256" },
+        "serverCommittedAtUtc": { "type": "string", "format": "date-time" },
+        "serverDeadlineUtc": { "type": "string", "format": "date-time" },
+        "testOnly": { "type": "boolean" },
+        "status": { "enum": ["APPROVED", "DENIED", "MODIFIED", "NEED_INFO", "EXPIRED", "QUARANTINED"] },
+        "terminal": { "enum": ["MOBILE_PREDICATE_ACCEPTED", "MOBILE_PREDICATE_DENIED", "MODIFIED_CANDIDATE", "NEED_INFO", "EXPIRED", "QUARANTINED"] },
+        "responseEnvelopeSha256": { "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/sha256" }] },
+        "route": { "$ref": "#/$defs/route" },
+        "canonicalRoute": { "$ref": "#/$defs/route" },
+        "response": { "$ref": "https://aen.local/schemas/c0-owner-mobile-response-v1.1.json" },
+        "responseCanonicalSha256": { "$ref": "#/$defs/sha256" },
+        "bodySha256": { "$ref": "#/$defs/sha256" },
+        "bodyBytes": { "type": "integer", "minimum": 0, "maximum": 4096 },
+        "reasonCodes": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string", "pattern": "^[A-Z0-9_:-]{1,160}$" } },
+        "rawResponseStored": { "const": false },
+        "phonePredicateOnly": { "const": true },
+        "e4Established": { "const": false },
+        "custodyTransferred": { "const": false },
+        "externalEffectAuthorized": { "const": false },
+        "semanticOutcomeEstablished": { "const": false }
+      },
+      "oneOf": [
+        {
+          "required": ["route", "canonicalRoute", "response", "responseCanonicalSha256", "bodySha256", "bodyBytes"],
+          "properties": {
+            "status": { "const": "APPROVED" },
+            "terminal": { "const": "MOBILE_PREDICATE_ACCEPTED" },
+            "responseEnvelopeSha256": { "$ref": "#/$defs/sha256" }
+          }
+        },
+        {
+          "required": ["route", "canonicalRoute", "response", "responseCanonicalSha256", "bodySha256", "bodyBytes"],
+          "properties": {
+            "status": { "const": "DENIED" },
+            "terminal": { "const": "MOBILE_PREDICATE_DENIED" },
+            "responseEnvelopeSha256": { "$ref": "#/$defs/sha256" }
+          }
+        },
+        {
+          "required": ["route", "canonicalRoute", "response", "responseCanonicalSha256", "bodySha256", "bodyBytes"],
+          "properties": {
+            "status": { "const": "MODIFIED" },
+            "terminal": { "const": "MODIFIED_CANDIDATE" },
+            "responseEnvelopeSha256": { "$ref": "#/$defs/sha256" }
+          }
+        },
+        {
+          "required": ["route", "canonicalRoute", "response", "responseCanonicalSha256", "bodySha256", "bodyBytes"],
+          "properties": {
+            "status": { "const": "NEED_INFO" },
+            "terminal": { "const": "NEED_INFO" },
+            "responseEnvelopeSha256": { "$ref": "#/$defs/sha256" }
+          }
+        },
+        {
+          "required": ["reasonCodes"],
+          "properties": {
+            "status": { "const": "EXPIRED" },
+            "terminal": { "const": "EXPIRED" }
+          },
+          "not": { "anyOf": [{ "required": ["response"] }, { "required": ["route"] }, { "required": ["canonicalRoute"] }, { "required": ["bodySha256"] }, { "required": ["bodyBytes"] }] }
+        },
+        {
+          "required": ["reasonCodes", "rawResponseStored"],
+          "properties": {
+            "status": { "const": "QUARANTINED" },
+            "terminal": { "const": "QUARANTINED" },
+            "responseEnvelopeSha256": { "$ref": "#/$defs/sha256" }
+          },
+          "not": { "anyOf": [{ "required": ["response"] }, { "required": ["route"] }, { "required": ["canonicalRoute"] }, { "required": ["bodySha256"] }, { "required": ["bodyBytes"] }] }
+        }
+      ]
+    },
+    "signatureAlgorithm": { "const": "Ed25519" },
+    "signerPublicKeySha256": { "$ref": "#/$defs/sha256" },
+    "signatureBase64url": { "type": "string", "pattern": "^[A-Za-z0-9_-]{86}$" }
+  },
+  "$defs": {
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "requestId": { "type": "string", "pattern": "^C0-[0-9]{8}T[0-9]{6}Z-[0-9a-f]{32}$" },
+    "route": { "enum": ["", "ROUTE:C0", "ROUTE:A0", "ROUTE:G0", "ROUTE:A1", "ROUTE:TRIAD", "ROUTE:A0,G0", "ROUTE:A0,A1"] }
+  }
+}

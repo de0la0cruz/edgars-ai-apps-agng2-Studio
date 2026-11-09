@@ -1,0 +1,80 @@
+{
+  "schema": "agng.rx.direct_generation_receipt/1.0",
+  "recordedAtUtc": "2026-10-10T09:41:48Z",
+  "authority": "Owner follow-up: GENERATE AGNG RX",
+  "parentWorkOrder": "IR.C0.AGNG_RX.20261010T090159Z",
+  "scope": "New package-local interpretive manuscript and generation receipt; preserve completed research and all prior files",
+  "completionStatus": "GENERATION_COMPLETE_DIRECT_CODEX_OWNER_REVIEW_DRAFT",
+  "producer": "Codex; no AEN credential, other-root execution or independent audit asserted",
+  "worktree": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2",
+  "artifact": {
+    "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-rx-v0.1.0/GENERATIONS_AGNG_RX.v1.txt",
+    "title": "AGNG RX — Experience, Mechanism, and the Limits of Permission",
+    "sha256": "5bc4fd223f9e28b075982d8cc0b496571bdb2ce259f05a3d1bdff13dae5324b8",
+    "bytes": 18275,
+    "wordsIncludingNotes": 2521,
+    "entries": 27,
+    "forms": {
+      "aphorisms": 7,
+      "claims": 5,
+      "compactEssays": 7,
+      "metas": 3,
+      "aporias": 3,
+      "generatedVoids": 2
+    },
+    "citationOccurrences": 10,
+    "uniqueSourceURLs": 9
+  },
+  "boundInputs": [
+    {
+      "path": "WORKFLOWS/agng-rx-v0.1.0/REVIEW.md",
+      "sha256": "1a04e5b1b54e1770f38bf72e247bc82c0bf5e8d0336679a5e80e8c45a6fa2506"
+    },
+    {
+      "path": "WORKFLOWS/agng-rx-v0.1.0/EVIDENCE_TABLE.md",
+      "sha256": "1700c9a1be4786914f9d4f3daa4e74b785b410c990209373b86fdb7fca94589b"
+    },
+    {
+      "path": "WORKFLOWS/agng-rx-v0.1.0/EXECUTION_RECEIPT.20261010T092545Z.json",
+      "sha256": "a7e9fad3c128467e93df1ff0f8f6c7882bf0c090f2c11a017179ac459a1d66f4"
+    }
+  ],
+  "checksRun": [
+    "Re-read charter, handoff, full review and evidence table; previous report/receipt hashes matched",
+    "Graphify query attempted first; configured size cap rejected 788838883-byte graph against 536870912-byte limit; no cap override or rebuild",
+    "Reopened nine cited public-source URLs; Erritzoe browser retrieval did not expose article text, so identity and abstract verified by NLM EFetch HTTP 200",
+    "Node assertions at 2026-10-10T09:41:48.585Z: exactly 27 sequential numbered entries, six explicit form categories, nine distinct HTTPS source URLs, no numeric dose-unit matches, no placeholders or trailing whitespace, required provenance labels present",
+    "SHA-256 remeasurement: all seven pre-existing package files unchanged",
+    "Manual editorial check: evidence-linked claims distinguished from original interpretation; no personal health history, medication-change instructions or claim of combination safety",
+    "Manuscript read back and SHA-256/byte count recorded"
+  ],
+  "limitations": [
+    "Derivative of the existing bounded seven-study review, not a new systematic search or experiment",
+    "Direct controlled paliperidone-combination trial not located in that search; universal absence not established",
+    "Underlying partial access for Clarke and Valle, third-party mirror for Vollenweider, and unverified current EU EMA label remain disclosed",
+    "Conceptual cross-links are authored interpretations, not Graphify traversal results or graph admission",
+    "Document checks are not independent medical review or an A0/G0 audit"
+  ],
+  "flags": {
+    "clinicalClearance": false,
+    "independentlyAudited": false,
+    "s26Executed": false,
+    "canonical": false,
+    "graphAdmitted": false,
+    "admitted": false,
+    "integrated": false,
+    "green": false,
+    "live": false,
+    "sourceOrRegistryModified": false,
+    "existingGenerationsWarehouseModified": false,
+    "iCloudModified": false,
+    "publiclyPublished": false,
+    "courierSent": false,
+    "otherLaneFanout": false,
+    "modelPullOrExternalProviderInvocation": false,
+    "commitOrPush": false
+  },
+  "holds": ["Path-1 unchanged", "Cosmos unchanged", "Netlify unchanged", "P2 RFI unchanged", "No runtime activation"],
+  "nextExact": "OWNER_REVIEW_AGNG_RX_DIRECT_CODEX_GENERATIONS",
+  "delivery": "Package-local file for retrieval in this lane; no external delivery claimed"
+}

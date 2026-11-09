@@ -1,0 +1,181 @@
+{
+  "schemaVersion": "1.3.0",
+  "documentClass": "AGNG_TRIAD_PEACH_ROOT_COREADER_PACKAGE_MANIFEST",
+  "packageName": "AGNG_TRIAD_PEACH_ROOT_COREADER_v1_3",
+  "status": "SEALED_EXECUTABLE_WORK_ORDER_PACKAGE",
+  "generatedAtUtc": "2026-08-12T15:52:33.350Z",
+  "payloadFileCount": 33,
+  "payloadByteCount": 100131,
+  "payloadAggregateSha256": "d59d27b1568dcf71d2ac6767edb14591c805343cec50eaf34e259bd5622fe517",
+  "payloadAggregateSerialization": "LEXICAL_PATH_ORDER_SHA256_TWO_SPACES_DECIMAL_BYTES_TWO_SPACES_PATH_LF",
+  "files": [
+    {
+      "path": "00_OWNER_ROOT_NOT_ROUTE_TRANSCRIPTION_CORRECTION.v1.3.md",
+      "sha256": "4c318eb42eb7ac40979604c8afa4d234385038c24ade20e5e81e29dcdf2edc15",
+      "bytes": 1463
+    },
+    {
+      "path": "bin/ack-coread-batch.mjs",
+      "sha256": "aacab5895db73d9af26f58edeb228f8cc218bb34b8a1dd65f25eb8edb65b6918",
+      "bytes": 5647
+    },
+    {
+      "path": "bin/build-package-manifest.mjs",
+      "sha256": "ef4068f85949c5d340f90082521c9e97d8eeebd8c9e65a0b8362da17ac4cee5a",
+      "bytes": 1986
+    },
+    {
+      "path": "bin/build-test-evidence.mjs",
+      "sha256": "db877f44328ef830ee18df12613558655217120d667c2607b095cab2bb630fe3",
+      "bytes": 1931
+    },
+    {
+      "path": "bin/common.mjs",
+      "sha256": "5f995deb81c642aaf3ba983e34519805833884a71523a889e05dc776669237c5",
+      "bytes": 17668
+    },
+    {
+      "path": "bin/dispatch-due-work.mjs",
+      "sha256": "b75798c40457bbf4cbe9c2eff8068f1dbb29f1a7a641de878ffa211b51296130",
+      "bytes": 1938
+    },
+    {
+      "path": "bin/install-root-adapter-receipt.mjs",
+      "sha256": "24a6a83416662eede08e59c6f37b4d8f5dea7addfe797ac6f4c5df1bce6254c6",
+      "bytes": 2166
+    },
+    {
+      "path": "bin/publish-root-state.mjs",
+      "sha256": "222e1b83dc5817d0c07985a06d98663a2011246bd7b97c53e937b5f6772d7501",
+      "bytes": 1600
+    },
+    {
+      "path": "bin/root-attention-doorbell-watch.mjs",
+      "sha256": "fdbd3e987c7202a56cd3f59dc5a7da816f3024cdf17a03a5c4d3e26d599c9255",
+      "bytes": 915
+    },
+    {
+      "path": "bin/root-awareness-health.mjs",
+      "sha256": "538b98a61f602f28c5588dc117038a977230751d77f0dc9303c62739957c0221",
+      "bytes": 4189
+    },
+    {
+      "path": "bin/root-coreader.mjs",
+      "sha256": "32791e7f72967da1c84fd863acb3ad118e44300ae9d0b5bee9563f068517f256",
+      "bytes": 4582
+    },
+    {
+      "path": "bin/root-safe-edge.mjs",
+      "sha256": "6fcbd14386bf757c04c3fe1cd0ee08ad9ec38a880c9fa2f76512f77f6d809814",
+      "bytes": 1582
+    },
+    {
+      "path": "bin/self-test.mjs",
+      "sha256": "7fff5827b29c822f417466ea12b233c5f023a4d980115070e43be093671127a6",
+      "bytes": 8346
+    },
+    {
+      "path": "bin/signal-ready-backlog.mjs",
+      "sha256": "59cf52e399946652ea5de6ab1cad053047e9b5b8b0f579a3e00bd5dbeaf015a5",
+      "bytes": 3296
+    },
+    {
+      "path": "bin/verify-package.mjs",
+      "sha256": "7b183dd28d0093090ed9ef96ddf364d97ed66e910d401a90c0cbf4b4961365ca",
+      "bytes": 2540
+    },
+    {
+      "path": "contracts/PEACH_ACTIVE_ROOT_STATE.schema.json",
+      "sha256": "6830eca45a727c3f4b2e39437f8be8273ab6f41e994917e00dc4e69b1fdc02c8",
+      "bytes": 1258
+    },
+    {
+      "path": "contracts/PEACH_ROOT_ATTENTION_PING.schema.json",
+      "sha256": "4b3424d6f2a93d2c09393744419eb97d3707bc21e4c99e3e1a6a9a0ce0509243",
+      "bytes": 1501
+    },
+    {
+      "path": "contracts/PEACH_ROOT_AWARENESS_HEALTH.schema.json",
+      "sha256": "db4030b07b4ec310bf00ab8e20b147575ac867b2f5ffccbfa9c52ba3d3ced0f0",
+      "bytes": 1864
+    },
+    {
+      "path": "contracts/PEACH_ROOT_COREAD_DECISION_BATCH.schema.json",
+      "sha256": "19605ff7fc0b89e4686b599e2677c93f715a542634b6e0b8e89ace6274055922",
+      "bytes": 2483
+    },
+    {
+      "path": "contracts/PEACH_ROOT_COREADER_CONFIG.schema.json",
+      "sha256": "a588a912a952922c5c5c1fc6cbce890b4eae164b440c4e55c217726d88db27f7",
+      "bytes": 2167
+    },
+    {
+      "path": "contracts/PEACH_ROOT_RUNTIME_ADAPTER_BINDING_EVIDENCE.schema.json",
+      "sha256": "9831e5bb0ec1d435cae535b8afd3fd9cca1b8a3c7bc15425c981831035cfa6de",
+      "bytes": 1157
+    },
+    {
+      "path": "execution/INSTALL_AND_OPERATE_ROOT_COREADER_WAVES.v1.3.md",
+      "sha256": "b47247c4596ccaeeeeaa6065da85c908bad1622dcdf57260d62f59e32e2235ae",
+      "bytes": 4459
+    },
+    {
+      "path": "execution/PASTE_THIS_TO_ANY_CANONICAL_ROOT.v1.3.md",
+      "sha256": "6eb116b018c5e0f0815f139ebe1629b77ed967931dc64aa3ead938d72738c996",
+      "bytes": 3539
+    },
+    {
+      "path": "execution/ROOT_COREADER_MACHINE_ORDER.v1.3.json",
+      "sha256": "92aa091cd479bb7f54ff61a948ef88ec78c9b24e3f2b5ef2a82e1af0f7fa469e",
+      "bytes": 2335
+    },
+    {
+      "path": "OWNER_ROOT_COREADER_AUTHORIZATION.v1.3.md",
+      "sha256": "3c09a8090831bc5b147ada3277eef6e2141bca279ba7b86b3f37a1b6895c158f",
+      "bytes": 3284
+    },
+    {
+      "path": "PEACH_ROOT_AWARENESS_CONSTITUTION.v1.3.md",
+      "sha256": "8c8ee7485410a0c21abbbfda055718b49af5749d7f4717b5a24922616b6f86c4",
+      "bytes": 4541
+    },
+    {
+      "path": "README.md",
+      "sha256": "a3771521cf2f600b71253de0cd0f91ed358ceba14ac32c8aed99e31ee6fe2385",
+      "bytes": 3250
+    },
+    {
+      "path": "research/IMPLEMENTATION_BOUNDARY.v1.3.md",
+      "sha256": "59f3f7d0cc0a355db211c26cb2626bbb76b8a421eb36823ba22f67282e517ee2",
+      "bytes": 1957
+    },
+    {
+      "path": "service/INSTALLATION_AND_SUPERVISION.v1.3.md",
+      "sha256": "cb932d0f63d7d007f60e60dbda3ba3ba65190de62fe8b79fc9bb7641c00b1a0d",
+      "bytes": 2892
+    },
+    {
+      "path": "templates/PEACH_ROOT_COREAD_DECISION_BATCH.draft.json",
+      "sha256": "36f09a865fa23f6dc1b060a915e1fdc1b3108256eff76060c4833bf4a7472ea3",
+      "bytes": 940
+    },
+    {
+      "path": "templates/PEACH_ROOT_COREADER_CONFIG.draft.json",
+      "sha256": "d269bb78dde496885bf1962b5e0be2174ab1496efa6fcbabdc3358c0c80567e9",
+      "bytes": 1260
+    },
+    {
+      "path": "templates/PEACH_ROOT_RUNTIME_ADAPTER_BINDING_EVIDENCE.draft.json",
+      "sha256": "f7f92dddfd2db349c93e485cd118e3a8acf020915590b3c06d1efb4d84c245d2",
+      "bytes": 601
+    },
+    {
+      "path": "verification/BUILD_AND_TEST_EVIDENCE.v1.3.json",
+      "sha256": "d0e66a9f9524bc4dd2f7c7156cd53cb9b21c8baf00b675eedde0a1bbb6c594ef",
+      "bytes": 794
+    }
+  ],
+  "archiveIncludedInPayload": false,
+  "manifestSelfIncludedInPayload": false,
+  "secretMaterialIncluded": false
+}

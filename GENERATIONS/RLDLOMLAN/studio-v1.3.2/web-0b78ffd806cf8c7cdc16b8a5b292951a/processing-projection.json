@@ -1,0 +1,256 @@
+{
+  "adjacency": "NO_NATIVE_ADJACENCY_CLAIM",
+  "mapping": [
+    {
+      "derivative_end_byte": 149285206,
+      "derivative_start_byte": 149283806,
+      "extraction_sha256": "560f91ec6aa61100d57f870017e17f5be1af15313de61bbe3dd9a111f0f65a00",
+      "native_locator_json": "{\"kind\":\"jsonl_record\",\"pointer\":\"/payload/item/stdout\",\"record\":21761,\"segment\":1,\"source_line\":21761,\"value_segment\":1}",
+      "original_sha256": "6a24293390034f51eabfb8f7cd29e0ebcc9afa4dc787a9b7c48e89ecd524f7ee",
+      "processing_end_byte": 1400,
+      "processing_file": {
+        "bytes": 11230,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-0b78ffd806cf8c7cdc16b8a5b292951a/processing-inputs/dc4f71f86048f5faeb27f9fba12a4923d5f0647ea000f8ff027105c616f7588b.txt",
+        "sha256": "d62b1c25699505f8899aa5b03508a5d574c414f547e6a994b1fed58e38e06242"
+      },
+      "processing_start_byte": 0,
+      "source_id": "dc4f71f86048f5faeb27f9fba12a4923d5f0647ea000f8ff027105c616f7588b",
+      "span_id": "S43fcfebe7b690d4f8fe43aa4",
+      "text_sha256": "12d9d7ada5c855df5cf8d01a24c11e14d5da86dd67bf55ad8b8b13a5dab87ac2"
+    },
+    {
+      "derivative_end_byte": 151283209,
+      "derivative_start_byte": 151281809,
+      "extraction_sha256": "560f91ec6aa61100d57f870017e17f5be1af15313de61bbe3dd9a111f0f65a00",
+      "native_locator_json": "{\"kind\":\"jsonl_record\",\"pointer\":\"/payload/item/stdout\",\"record\":22060,\"segment\":1,\"source_line\":22060,\"value_segment\":17}",
+      "original_sha256": "6a24293390034f51eabfb8f7cd29e0ebcc9afa4dc787a9b7c48e89ecd524f7ee",
+      "processing_end_byte": 2802,
+      "processing_file": {
+        "bytes": 11230,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-0b78ffd806cf8c7cdc16b8a5b292951a/processing-inputs/dc4f71f86048f5faeb27f9fba12a4923d5f0647ea000f8ff027105c616f7588b.txt",
+        "sha256": "d62b1c25699505f8899aa5b03508a5d574c414f547e6a994b1fed58e38e06242"
+      },
+      "processing_start_byte": 1402,
+      "source_id": "dc4f71f86048f5faeb27f9fba12a4923d5f0647ea000f8ff027105c616f7588b",
+      "span_id": "Sa27fac7a0a082f0267052682",
+      "text_sha256": "12d9d7ada5c855df5cf8d01a24c11e14d5da86dd67bf55ad8b8b13a5dab87ac2"
+    },
+    {
+      "derivative_end_byte": 170028768,
+      "derivative_start_byte": 170027368,
+      "extraction_sha256": "560f91ec6aa61100d57f870017e17f5be1af15313de61bbe3dd9a111f0f65a00",
+      "native_locator_json": "{\"kind\":\"jsonl_record\",\"pointer\":\"/payload/item/stdout\",\"record\":24398,\"segment\":1,\"source_line\":24398,\"value_segment\":5}",
+      "original_sha256": "6a24293390034f51eabfb8f7cd29e0ebcc9afa4dc787a9b7c48e89ecd524f7ee",
+      "processing_end_byte": 4204,
+      "processing_file": {
+        "bytes": 11230,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-0b78ffd806cf8c7cdc16b8a5b292951a/processing-inputs/dc4f71f86048f5faeb27f9fba12a4923d5f0647ea000f8ff027105c616f7588b.txt",
+        "sha256": "d62b1c25699505f8899aa5b03508a5d574c414f547e6a994b1fed58e38e06242"
+      },
+      "processing_start_byte": 2804,
+      "source_id": "dc4f71f86048f5faeb27f9fba12a4923d5f0647ea000f8ff027105c616f7588b",
+      "span_id": "S2246f897b3c82c03093aa61d",
+      "text_sha256": "12d9d7ada5c855df5cf8d01a24c11e14d5da86dd67bf55ad8b8b13a5dab87ac2"
+    },
+    {
+      "derivative_end_byte": 226108906,
+      "derivative_start_byte": 226107506,
+      "extraction_sha256": "560f91ec6aa61100d57f870017e17f5be1af15313de61bbe3dd9a111f0f65a00",
+      "native_locator_json": "{\"kind\":\"jsonl_record\",\"pointer\":\"/payload/item/changes/~1Users~1edgardelacruz~1Desktop~1openai-codex-execution-prompt-ag-ng-2~1WORKFLOWS~1agng-sector13-g-rag-op-constitutional-v2.4.1~1docs~1B4_PROMPT_BUDGET_SUCCESSOR.md/content\",\"record\":30586,\"segment\":1,\"source_line\":30586,\"value_segment\":2}",
+      "original_sha256": "6a24293390034f51eabfb8f7cd29e0ebcc9afa4dc787a9b7c48e89ecd524f7ee",
+      "processing_end_byte": 5606,
+      "processing_file": {
+        "bytes": 11230,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-0b78ffd806cf8c7cdc16b8a5b292951a/processing-inputs/dc4f71f86048f5faeb27f9fba12a4923d5f0647ea000f8ff027105c616f7588b.txt",
+        "sha256": "d62b1c25699505f8899aa5b03508a5d574c414f547e6a994b1fed58e38e06242"
+      },
+      "processing_start_byte": 4206,
+      "source_id": "dc4f71f86048f5faeb27f9fba12a4923d5f0647ea000f8ff027105c616f7588b",
+      "span_id": "S1dcd295860c3f5b9c37221db",
+      "text_sha256": "12d9d7ada5c855df5cf8d01a24c11e14d5da86dd67bf55ad8b8b13a5dab87ac2"
+    },
+    {
+      "derivative_end_byte": 226971543,
+      "derivative_start_byte": 226970143,
+      "extraction_sha256": "560f91ec6aa61100d57f870017e17f5be1af15313de61bbe3dd9a111f0f65a00",
+      "native_locator_json": "{\"kind\":\"jsonl_record\",\"pointer\":\"/payload/item/stdout\",\"record\":30770,\"segment\":1,\"source_line\":30770,\"value_segment\":2}",
+      "original_sha256": "6a24293390034f51eabfb8f7cd29e0ebcc9afa4dc787a9b7c48e89ecd524f7ee",
+      "processing_end_byte": 7008,
+      "processing_file": {
+        "bytes": 11230,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-0b78ffd806cf8c7cdc16b8a5b292951a/processing-inputs/dc4f71f86048f5faeb27f9fba12a4923d5f0647ea000f8ff027105c616f7588b.txt",
+        "sha256": "d62b1c25699505f8899aa5b03508a5d574c414f547e6a994b1fed58e38e06242"
+      },
+      "processing_start_byte": 5608,
+      "source_id": "dc4f71f86048f5faeb27f9fba12a4923d5f0647ea000f8ff027105c616f7588b",
+      "span_id": "Sce12074f0d20c9ba7352b855",
+      "text_sha256": "12d9d7ada5c855df5cf8d01a24c11e14d5da86dd67bf55ad8b8b13a5dab87ac2"
+    },
+    {
+      "derivative_end_byte": 869878093,
+      "derivative_start_byte": 869876685,
+      "extraction_sha256": "560f91ec6aa61100d57f870017e17f5be1af15313de61bbe3dd9a111f0f65a00",
+      "native_locator_json": "{\"kind\":\"jsonl_record\",\"pointer\":\"/payload/item/content/0/text\",\"record\":81425,\"segment\":1,\"source_line\":81425,\"value_segment\":1}",
+      "original_sha256": "6a24293390034f51eabfb8f7cd29e0ebcc9afa4dc787a9b7c48e89ecd524f7ee",
+      "processing_end_byte": 8418,
+      "processing_file": {
+        "bytes": 11230,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-0b78ffd806cf8c7cdc16b8a5b292951a/processing-inputs/dc4f71f86048f5faeb27f9fba12a4923d5f0647ea000f8ff027105c616f7588b.txt",
+        "sha256": "d62b1c25699505f8899aa5b03508a5d574c414f547e6a994b1fed58e38e06242"
+      },
+      "processing_start_byte": 7010,
+      "source_id": "dc4f71f86048f5faeb27f9fba12a4923d5f0647ea000f8ff027105c616f7588b",
+      "span_id": "S570d2bd8d668d802f8e7a033",
+      "text_sha256": "12d9d7ada5c855df5cf8d01a24c11e14d5da86dd67bf55ad8b8b13a5dab87ac2"
+    },
+    {
+      "derivative_end_byte": 869891532,
+      "derivative_start_byte": 869890126,
+      "extraction_sha256": "560f91ec6aa61100d57f870017e17f5be1af15313de61bbe3dd9a111f0f65a00",
+      "native_locator_json": "{\"kind\":\"jsonl_record\",\"pointer\":\"/payload/content/0/text\",\"record\":81433,\"segment\":1,\"source_line\":81433,\"value_segment\":1}",
+      "original_sha256": "6a24293390034f51eabfb8f7cd29e0ebcc9afa4dc787a9b7c48e89ecd524f7ee",
+      "processing_end_byte": 9826,
+      "processing_file": {
+        "bytes": 11230,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-0b78ffd806cf8c7cdc16b8a5b292951a/processing-inputs/dc4f71f86048f5faeb27f9fba12a4923d5f0647ea000f8ff027105c616f7588b.txt",
+        "sha256": "d62b1c25699505f8899aa5b03508a5d574c414f547e6a994b1fed58e38e06242"
+      },
+      "processing_start_byte": 8420,
+      "source_id": "dc4f71f86048f5faeb27f9fba12a4923d5f0647ea000f8ff027105c616f7588b",
+      "span_id": "S70c6adcca04d0a5c6af83baf",
+      "text_sha256": "12d9d7ada5c855df5cf8d01a24c11e14d5da86dd67bf55ad8b8b13a5dab87ac2"
+    },
+    {
+      "derivative_end_byte": 869892935,
+      "derivative_start_byte": 869891533,
+      "extraction_sha256": "560f91ec6aa61100d57f870017e17f5be1af15313de61bbe3dd9a111f0f65a00",
+      "native_locator_json": "{\"kind\":\"jsonl_record\",\"pointer\":\"/payload/content/0/text\",\"record\":81433,\"segment\":1,\"source_line\":81433,\"value_segment\":2}",
+      "original_sha256": "6a24293390034f51eabfb8f7cd29e0ebcc9afa4dc787a9b7c48e89ecd524f7ee",
+      "processing_end_byte": 11230,
+      "processing_file": {
+        "bytes": 11230,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-0b78ffd806cf8c7cdc16b8a5b292951a/processing-inputs/dc4f71f86048f5faeb27f9fba12a4923d5f0647ea000f8ff027105c616f7588b.txt",
+        "sha256": "d62b1c25699505f8899aa5b03508a5d574c414f547e6a994b1fed58e38e06242"
+      },
+      "processing_start_byte": 9828,
+      "source_id": "dc4f71f86048f5faeb27f9fba12a4923d5f0647ea000f8ff027105c616f7588b",
+      "span_id": "S55c9c548b1dc5b01dc72ee50",
+      "text_sha256": "12d9d7ada5c855df5cf8d01a24c11e14d5da86dd67bf55ad8b8b13a5dab87ac2"
+    }
+  ],
+  "processing_selection": {
+    "registry": {
+      "id": "agng-comprehensive-edgar-regex-registry",
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/knowledge/regex/library/AGNG_COMPREHENSIVE_EDGAR_REGEX_REGISTRY.v2.json",
+      "sha256": "e333601177d87bb2755c4c61dd6f4582430abd6730b6bb4cbc3763cc9cde7027",
+      "version": "2.0.0"
+    },
+    "run_id": "web-0b78ffd806cf8c7cdc16b8a5b292951a",
+    "snapshot_sha256": "cf97228b3059329edc6bb05e885af39288920d2a8e79379b51261880a712bc72",
+    "sources": [
+      {
+        "bytes": 11230,
+        "relative_path": "dc4f71f86048f5faeb27f9fba12a4923d5f0647ea000f8ff027105c616f7588b.txt",
+        "sha256": "d62b1c25699505f8899aa5b03508a5d574c414f547e6a994b1fed58e38e06242",
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-0b78ffd806cf8c7cdc16b8a5b292951a/processing-inputs/dc4f71f86048f5faeb27f9fba12a4923d5f0647ea000f8ff027105c616f7588b.txt"
+      }
+    ],
+    "spans": [
+      {
+        "end_byte": 1400,
+        "line_end": 38,
+        "line_start": 1,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-0b78ffd806cf8c7cdc16b8a5b292951a/processing-inputs/dc4f71f86048f5faeb27f9fba12a4923d5f0647ea000f8ff027105c616f7588b.txt",
+        "source_relative_path": "dc4f71f86048f5faeb27f9fba12a4923d5f0647ea000f8ff027105c616f7588b.txt",
+        "source_sha256": "d62b1c25699505f8899aa5b03508a5d574c414f547e6a994b1fed58e38e06242",
+        "span_id": "S43fcfebe7b690d4f8fe43aa4",
+        "start_byte": 0,
+        "text": "# Precedence, Succession, and Green\n\n## Precedence\n\nWhen descriptions disagree, the executor applies this order:\n\n1. exact current Owner-ratified constitutional bytes;\n2. current epoch/fence and committed AEN receipts;\n3. exact live source and registry manifests;\n4. adopted sector contracts and successor maps;\n5. verified package candidates;\n6. generated reports and historical notes;\n7. prose expectations, filenames, and recollection.\n\nA lower layer may locate evidence. It may not override a higher layer.\n\nThe host flags printed in the input inventory are observations at its filing\ntime. They are not trusted as present-tense facts. Each is reconciled against\nthe newest valid receipt. Package presence is not activation.\n\n## Successor rules\n\nSector 16 may create only these durable successor classes:\n\n- a complete `SOURCE.INDEX` successor covering all twenty accepted seats;\n- D002, linked to immutable D001;\n- live-evidence result records and their manifest;\n- expiring measurement profiles;\n- a 104-row closure register successor;\n- a Sector 16 adoption record;\n- an AEN commitment and finality receipt.\n\nSource texts, the Regular Expression Registry, historical generation files,\nOPEN_PROBLEMS, older indices, and older receipts are never rewritten. If an\nexact source-successor is later ratified, it is a separate ceremony outside the\nautomatic close-out granted here.\n\n## Source/index d"
+      },
+      {
+        "end_byte": 2802,
+        "line_end": 44,
+        "line_start": 40,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-0b78ffd806cf8c7cdc16b8a5b292951a/processing-inputs/dc4f71f86048f5faeb27f9fba12a4923d5f0647ea000f8ff027105c616f7588b.txt",
+        "source_relative_path": "dc4f71f86048f5faeb27f9fba12a4923d5f0647ea000f8ff027105c616f7588b.txt",
+        "source_sha256": "d62b1c25699505f8899aa5b03508a5d574c414f547e6a994b1fed58e38e06242",
+        "span_id": "Sa27fac7a0a082f0267052682",
+        "start_byte": 1402,
+        "text": "ral SHARED_LOCATOR_MULTI_SURFACE class; punctuation subtypes such as colon, conjunction, and adjacency remain separately recorded.\"},\n    {\"id\":\"Q-073\",\"kind\":\"Q\",\"cluster\":\"REGISTRY_LOCATOR_AUDIT\",\"target\":\"CLOSED_BY_LIVE_EVIDENCE\",\"evidence_mode\":\"LIVE_READ\",\"mutation\":\"SUCCESSOR_ONLY\",\"determination\":\"Audit 0158 and 0159 independently against exact source bytes. Preserve each outcome; any correction is a new registry successor, never an in-place rewrite.\"},\n    {\"id\":\"Q-074\",\"kind\":\"Q\",\"cluster\":\"REGISTER_POLYSEMY\",\"target\":\"CLOSED_BY_DISTINCTION\",\"evidence_mode\":\"OWNER_RATIFICATION\",\"mutation\":\"SUCCESSOR_ONLY\",\"determination\":\"Keep one exact surface entry with at least two contextual sense records: modal/registerial and contextual. Do not collapse senses or silently relock Tier 1A.\"},\n    {\"id\":\"Q-075\",\"kind\":\"Q\",\"cluster\":\"PARANOSTIC_STALE_FINDING\",\"target\":\"CLOSED_AS_HISTORICAL\",\"evidence_mode\":\"LIVE_READ\",\"mutation\":\"NONE\",\"determination\":\"If live NG-CORE-0071 matches the current digest, it closes the present absence while the 3.5 no-core statement remains historically correct only for its older snapshot.\"},\n    {\"id\":\"Q-076\",\"kind\":\"Q\",\"cluster\":\"CENTER_OF_MY_AFFAIRS\",\"target\":\"CLOSED_BY_NEGATIVE_DECISION\",\"evidence_mode\":\"OWNER_RATIFICATION\",\"mutation\":\"NONE\",\"determination\":\"Retain Center of My Affairs as cited glossary/source evidence without minting a new core; futu"
+      },
+      {
+        "end_byte": 4204,
+        "line_end": 68,
+        "line_start": 46,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-0b78ffd806cf8c7cdc16b8a5b292951a/processing-inputs/dc4f71f86048f5faeb27f9fba12a4923d5f0647ea000f8ff027105c616f7588b.txt",
+        "source_relative_path": "dc4f71f86048f5faeb27f9fba12a4923d5f0647ea000f8ff027105c616f7588b.txt",
+        "source_sha256": "d62b1c25699505f8899aa5b03508a5d574c414f547e6a994b1fed58e38e06242",
+        "span_id": "S2246f897b3c82c03093aa61d",
+        "start_byte": 2804,
+        "text": "anged bytes; a newer revision cannot satisfy an old hash.\nIn particular, keep the Owner's longer v10 intact. Its predecessor hash remains\nhistorical evidence, not an instruction to restore a shorter file.\n\n## Operational adoption and acceptance\n\n1. Read the pinned shared-source contract; bind the actual host and worktree.\n2. Inventory all documents read-only, recording relative paths, bytes and hashes;\n   distinguish retained OS metadata. Never follow source symlinks or silently\n   skip unreadable files.\n3. Freeze a run-specific manifest and selected source revisions. Record contract\n   and manifest digests, run ID, component version, resource budget and output root.\n4. For each consumer, report selected/indexed/pending/unsupported/failed coverage\n   against that snapshot. Additions and revised v10 require explicit successor\n   indexing or derivation; archive admission is not proof of completed indexing.\n5. Change active source-root bindings through their supported configuration or\n   versioned successor. Do not edit immutable WORKFLOWS packages, old receipts,\n   source manifests or generated assemblies owned by another lane in place.\n6. Emit derivatives outside this archive. Preserve tenant isolation, source\n   locators, evidence classes, independent-audit rules and resource holds.\n\nUse `pnpm source:inventory` for metadata-only inventory; its success proves\ninventory, not a mo"
+      },
+      {
+        "end_byte": 5606,
+        "line_end": 92,
+        "line_start": 70,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-0b78ffd806cf8c7cdc16b8a5b292951a/processing-inputs/dc4f71f86048f5faeb27f9fba12a4923d5f0647ea000f8ff027105c616f7588b.txt",
+        "source_relative_path": "dc4f71f86048f5faeb27f9fba12a4923d5f0647ea000f8ff027105c616f7588b.txt",
+        "source_sha256": "d62b1c25699505f8899aa5b03508a5d574c414f547e6a994b1fed58e38e06242",
+        "span_id": "S1dcd295860c3f5b9c37221db",
+        "start_byte": 4206,
+        "text": " attached to the resulting claims. Critique uses the exact\n  same prefix and passes only claim ID/text/evidence IDs, not repeated locators.\n- Candidate/critique prompts are checked before admission/model calls. Large\n  questions or unusually large outputs can still fail closed; no retry, cap\n  increase, semantic acceptance or guaranteed model success is inferred.\n- Failure receipts retain phase and completed-call digests, never source text\n  or model prose. The incomplete phase may have an unrecorded transport effect.\n\n## Execution remains gated\n\nNo new live selection exists in this package. A separate Owner-office adoption\nmust bind its exact manifest, run/snapshot/model locks, packing policy, unchanged\ncaps and fresh G0 M06 requirement. Base v2.4.0 authority alone is rejected.\nThe new selection's `successor_adoption` path+SHA is itself covered by the\nexternally supplied selection SHA. This is local evidence integrity, not a\ncryptographic Owner signature or protection from a malicious same-user writer.\n\nKeep the existing v2.4.0 B4_COMPUTE lock path for cross-version mutual exclusion;\ndo not create disjoint locks that permit concurrent predecessor/successor calls.\nThe shared canary/exclusivity monitor and current G0 admissions remain mandatory.\n\nOne changed request may execute only after exact selection and current M06. Never\nreplay the spent request SHA `7186e48eac90dada3bec7d"
+      },
+      {
+        "end_byte": 7008,
+        "line_end": 117,
+        "line_start": 94,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-0b78ffd806cf8c7cdc16b8a5b292951a/processing-inputs/dc4f71f86048f5faeb27f9fba12a4923d5f0647ea000f8ff027105c616f7588b.txt",
+        "source_relative_path": "dc4f71f86048f5faeb27f9fba12a4923d5f0647ea000f8ff027105c616f7588b.txt",
+        "source_sha256": "d62b1c25699505f8899aa5b03508a5d574c414f547e6a994b1fed58e38e06242",
+        "span_id": "Sce12074f0d20c9ba7352b855",
+        "start_byte": 5608,
+        "text": "al\n  locators remain attached to the resulting claims. Critique uses the exact\n  same prefix and passes only claim ID/text/evidence IDs, not repeated locators.\n- Candidate/critique prompts are checked before admission/model calls. Large\n  questions or unusually large outputs can still fail closed; no retry, cap\n  increase, semantic acceptance or guaranteed model success is inferred.\n- Failure receipts retain phase and completed-call digests, never source text\n  or model prose. The incomplete phase may have an unrecorded transport effect.\n\nThe source-bound offline matrix exercises all 212520 ordered four-record cases\nfrom the current 23 records. It proves exact packing and prompt sizes only.\nSynthetic three-claim critique fixtures are not actual inference or a semantic\nquality result. Real output still has to pass the unchanged model/schema guards.\n\n## Execution remains gated\n\nNo new live selection exists in this package. A separate Owner-office adoption\nmust bind its exact manifest, run/snapshot/model locks, packing policy, unchanged\ncaps and fresh G0 M06 requirement. Base v2.4.0 authority alone is rejected.\nThe new selection's `successor_adoption` path+SHA is itself covered by the\nexternally supplied selection SHA. This is local evidence integrity, not a\ncryptographic Owner signature or protection from a malicious same-user writer.\n\nKeep the existing v2.4.0 B4_COMPUTE lock pat"
+      },
+      {
+        "end_byte": 8418,
+        "line_end": 164,
+        "line_start": 119,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-0b78ffd806cf8c7cdc16b8a5b292951a/processing-inputs/dc4f71f86048f5faeb27f9fba12a4923d5f0647ea000f8ff027105c616f7588b.txt",
+        "source_relative_path": "dc4f71f86048f5faeb27f9fba12a4923d5f0647ea000f8ff027105c616f7588b.txt",
+        "source_sha256": "d62b1c25699505f8899aa5b03508a5d574c414f547e6a994b1fed58e38e06242",
+        "span_id": "S570d2bd8d668d802f8e7a033",
+        "start_byte": 7010,
+        "text": "Fill only these Owner decisions. Technical pins, provider alternation, source freezing, citations, admissions, and resource checks will be handled automatically.\n\n```text\nCERG-R(ASe)LDLOMLAN — AGNG2 OWNER QUESTIONNAIRE\n\n1. Run name\nAGNG2\n\n2. Primary question\n“What is __________________________________________?”\n\n3. Final deliverable\nDefault: a structured series of:\n- aphorisms\n- aporias\n- metas\n- claims\n- protected voids\n- generated voids\n\nChanges/additions: __________________________________\n\n4. Semantic objective\nWhat must the result reveal, map, compare, or accomplish?\n\n____________________________________________________\n____________________________________________________\n\nDefault: maximize corpus-supported rhizombic interconnection at the level of meanings—not merely words or lexical coincidence.\n\n5. Distinctions and disagreements\nWhich tensions, disagreements, ambiguities, traditions, voices, or distinctions must remain separate?\n\n____________________________________________________\n____________________________________________________\n\nDefault: preserve every corpus-supported disagreement; do not harmonize, resolve, or invent beyond the corpus.\n\n6. Source/body scope\nChoose one:\n\n[ ] Entire semantically relevant CERG-R(ASe)LDLOMLAN shared source archive\n[ ] Named subset: ___________________________________\n[ ] Exact documents only: ____________________________\n\n7. Externa"
+      },
+      {
+        "end_byte": 9826,
+        "line_end": 198,
+        "line_start": 166,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-0b78ffd806cf8c7cdc16b8a5b292951a/processing-inputs/dc4f71f86048f5faeb27f9fba12a4923d5f0647ea000f8ff027105c616f7588b.txt",
+        "source_relative_path": "dc4f71f86048f5faeb27f9fba12a4923d5f0647ea000f8ff027105c616f7588b.txt",
+        "source_sha256": "d62b1c25699505f8899aa5b03508a5d574c414f547e6a994b1fed58e38e06242",
+        "span_id": "S70c6adcca04d0a5c6af83baf",
+        "start_byte": 8420,
+        "text": "CERG-R(ASe)LDLOMLAN — AGNG2 OWNER QUESTIONNAIRE\n\n1. Run name\n\nAGNG2\n\n⸻\n\n2. Primary question\n\nWhat are the unknown unknowns of the relationships among the para-real, the mixed, and the real, including all of their interconnections?\n\nMore precisely: as the corpus presently stands, what remains unknown not merely as an acknowledged gap, but as an as-yet-unformulated problem, relation, contradiction, bridge, overlap, displacement, or possibility among the para-real, the mixed, and the real?\n\nThe run should investigate not only each register in isolation but the relations among them: where they cross, blur, generate one another, resist one another, become mutually constitutive, falsely appear commensurable, or reveal distinctions not yet explicitly named. The object is therefore not simply to catalogue what the corpus already says about these three registers, but to discover what the corpus makes possible to ask once their semantic relations are treated as a system.\n\n⸻\n\n3. Final deliverable\n\nThe final deliverable is Generations, produced as a structured series of:\n\n* aphorisms\n* aporias\n* metas\n* claims\n* protected voids\n* generated voids\n* short essays\n\nThis is not to be written as a monograph.\n\nNevertheless, the completed body should collectively attain the conceptual density, evidentiary sufficiency, internal architecture, and breadth of a monograph. It should contain enough arti"
+      },
+      {
+        "end_byte": 11230,
+        "line_end": 214,
+        "line_start": 200,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-0b78ffd806cf8c7cdc16b8a5b292951a/processing-inputs/dc4f71f86048f5faeb27f9fba12a4923d5f0647ea000f8ff027105c616f7588b.txt",
+        "source_relative_path": "dc4f71f86048f5faeb27f9fba12a4923d5f0647ea000f8ff027105c616f7588b.txt",
+        "source_sha256": "d62b1c25699505f8899aa5b03508a5d574c414f547e6a994b1fed58e38e06242",
+        "span_id": "S55c9c548b1dc5b01dc72ee50",
+        "start_byte": 9828,
+        "text": "culated structure that a full monograph could later be written from these materials alone without requiring the underlying conceptual investigation to be performed again.\n\nThe individual forms should remain native to themselves rather than becoming disguised sections of a conventional book. Aphorisms should remain aphoristic; aporias should preserve genuine impasse or tension; claims should be explicit enough to test; metas should operate at the appropriate reflexive level; voids should retain their proper status; essays should develop a bounded point rather than absorb the entire argument.\n\n⸻\n\n4. Semantic objective\n\nThe run must reveal, map, compare, generate, and test the semantic relationships among the para-real, the mixed, and the real, with special attention to relations not already explicitly formulated by the corpus.\n\nIt must maximize corpus-supported rhizomic interconnection at the level of semantic meaning, not merely root words, terminology, lexical similarity, or coincidental verbal recurrence.\n\nThe relevant unit is therefore not the word but the meaning-bearing relation: concepts, distinctions, implications, latent structures, phenomenological correspondences, modal relations, contradictions, echoes, inversions, dependencies, and productive discontinuities.\n\nThe run should search especially for places where distant parts of the corpus illuminate one another without"
+      }
+    ]
+  },
+  "schema": "cerg-selected-block-processing-v1",
+  "scope": "SELECTED_EXTRACTED_TEXT_ONLY",
+  "selection": {
+    "bytes": 28126,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-0b78ffd806cf8c7cdc16b8a5b292951a/selection.json",
+    "sha256": "d3d7c70447a373896048e6a22f3390dedf6ee16b2fddff08991186768b7ccb0a"
+  }
+}

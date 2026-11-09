@@ -1,0 +1,80 @@
+{
+  "version": "1.0.0",
+  "description": "Evidence-bound progressive states for AGNG cross-agent synchronization. Transitions require re-computable evidence. Fail-closed on missing evidence.",
+  "states": [
+    {
+      "id": "ABSENT",
+      "stage": 0,
+      "workflow_received": false,
+      "description": "No packet or correlation known"
+    },
+    {
+      "id": "TRANSPORT_DELIVERED",
+      "stage": 1,
+      "workflow_received": false,
+      "description": "ready-last + non-empty .ready (sha256) + hash match + PEACH drain observed",
+      "evidence": ["file presence", "hash recompute", "PEACH drain log"]
+    },
+    {
+      "id": "ROOT_AWARE",
+      "stage": 2,
+      "workflow_received": false,
+      "description": "Recipient has bound the packet into working context",
+      "evidence": ["explicit awareness receipt or terminal reference"]
+    },
+    {
+      "id": "ACTION_STARTED",
+      "stage": 3,
+      "workflow_received": true,
+      "description": "Work on the intent has begun",
+      "evidence": ["worktree claim", "live PID", "started log entry with correlation_id", "ACTION_STARTED receipt"]
+    },
+    {
+      "id": "CONTRIBUTION_COMPLETE",
+      "stage": 4,
+      "workflow_received": true,
+      "description": "Artifact(s) emitted ready-last with digests (partial or full)",
+      "evidence": ["new ready-last packet + digest"]
+    },
+    {
+      "id": "JOIN_READY",
+      "stage": 5,
+      "workflow_received": true,
+      "description": "All required contributors (per map cardinality) have CONTRIBUTION_COMPLETE",
+      "evidence": ["map query + all required digests present"]
+    },
+    {
+      "id": "CONSUMER_ACTED",
+      "stage": 6,
+      "workflow_received": true,
+      "description": "Consumer has started or completed integration of the joined package",
+      "evidence": ["action-start or completion evidence on consumer side bound to correlation(s)"]
+    },
+    {
+      "id": "TERMINAL_GREEN",
+      "stage": 7,
+      "workflow_received": true,
+      "description": "Node satisfies its success predicate",
+      "evidence": ["map + all required receipts"]
+    },
+    {
+      "id": "BLOCKED_RCA",
+      "stage": 7,
+      "workflow_received": true,
+      "description": "Persistent failure or absurdity threshold reached",
+      "evidence": ["blocker packet + RCA request with correlation history"]
+    }
+  ],
+  "transition_rules": [
+    "A state may only be claimed when its evidence exists and is re-computable.",
+    "No skipping stages for 'received' claims; ACTION_STARTED is the minimum for workflow receipt.",
+    "Fail-closed: missing evidence keeps the intent at the last proven stage.",
+    "Last contributor is responsible for driving JOIN_READY → CONSUMER_ACTED when cardinality > 1.",
+    "Any waiter must initiate nudge after timeout; passivity is forbidden."
+  ],
+  "correlation": {
+    "stable_across_retries": true,
+    "physical_attempts_distinct": true,
+    "idempotency_key": "correlation_id + content_digest"
+  }
+}

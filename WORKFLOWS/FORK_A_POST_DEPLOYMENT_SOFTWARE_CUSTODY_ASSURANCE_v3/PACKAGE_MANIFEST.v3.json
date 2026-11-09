@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "3.0.0",
+  "documentClass": "FORK_A_POST_DEPLOYMENT_SOFTWARE_CUSTODY_ASSURANCE_PACKAGE_MANIFEST",
+  "packageName": "FORK_A_POST_DEPLOYMENT_SOFTWARE_CUSTODY_ASSURANCE_v3",
+  "packageStatus": "DIRECT_OWNER_AUTHORIZED_DORMANT_UNTIL_EXACT_DEPLOYMENT_GREEN",
+  "generatedAtUtc": "2026-08-11T18:40:48Z",
+  "payloadCount": 26,
+  "payloadBytes": 126585,
+  "payloadAggregateSha256": "4ec868dd4e144a403283e03269e4bda16b84f54c7415d5202081ad56686ab246",
+  "payloadAggregateLineFormat": "<sha256><two-spaces><decimal-bytes><two-spaces><package-relative-path><LF>; bytewise lexical order",
+  "payloadFiles": [
+    {"path": "FORK_A_POST_DEPLOYMENT_SOFTWARE_CUSTODY_MACHINE_ORDER.v3.json", "sha256": "e0607e218849f2fefd7654c50b94347c69fa427e9cb9e3bf15f9fbe3a83ae384", "bytes": 6799},
+    {"path": "OWNER_POST_DEPLOYMENT_SOFTWARE_CUSTODY_ASSURANCE_AUTHORIZATION.v3.md", "sha256": "0c9bbea0a3cf61271ee5cc42013eaa0701a2c095c4adbd341998883a842fd26b", "bytes": 6642},
+    {"path": "PASTE_THIS_TO_G0_POST_DEPLOYMENT_CUSTODY.v3.md", "sha256": "ac43fbf47becda2ce3ef8dd3342f47980bc3cfd68ce0ccaddae67e2c35b5d7f4", "bytes": 2333},
+    {"path": "PEACH_POST_DEPLOYMENT_WAVE_CONTRACT.v3.md", "sha256": "35e2450459f31e6caa07ffdb9a480f13a5533dc8d7d6c19564f1855d34ae2f7a", "bytes": 2748},
+    {"path": "POST_DEPLOYMENT_SOFTWARE_CUSTODY_WAVES.v3.md", "sha256": "d4dc12e4da13116b8f8f8d98106f1f2f0d3e06a61752df290be88cee7785cb99", "bytes": 7686},
+    {"path": "README.md", "sha256": "69ccd112ee93ad016ed3aba44fb38fe09523965efb98300867071b942c1bf6e0", "bytes": 2987},
+    {"path": "bin/bootstrap-post-deployment-run.mjs", "sha256": "6985266a469cb37780c568260457fe5da5ac93503d806fa1f7babb752843f0d4", "bytes": 2194},
+    {"path": "bin/common.mjs", "sha256": "6c053e3030901e3da2e53e96b3cd82813e7e95c207fc1a93ccf494a10805bce0", "bytes": 8790},
+    {"path": "bin/finalize-post-deployment-custody.mjs", "sha256": "78c815f6e72be4fc20e9d33dc045ae21d5bfc21749dff52eeba8483c8477adf5", "bytes": 16172},
+    {"path": "bin/self-test.mjs", "sha256": "89023d4bb9fa9a38cc6a19072144be24f1b617120914d49234d77f9b65326549", "bytes": 13625},
+    {"path": "bin/validate-true-multisig-plan.mjs", "sha256": "0c20ccb1bd7ec6d6b3bb4b48fb942172007ba230c238ce377752bc319e259d57", "bytes": 7605},
+    {"path": "bin/verify-package.mjs", "sha256": "4cc84eccab31a8294283ced43c66e89c324aee1b3389394de134722fb6e3d3c4", "bytes": 6126},
+    {"path": "research/RESEARCH_BASIS_AND_POST_LIVE_MULTISIG_DECISION.v3.md", "sha256": "c2cadd12dc121381095507ac530da126425f7905588cf8bda58431d1cac11639", "bytes": 4345},
+    {"path": "schemas/CONTINUOUS_SOFTWARE_CUSTODY_ASSURANCE_POLICY.schema.json", "sha256": "99d7d2de8c9e7716bc690ee72cab0a0c11e82fcd36e46a762d0a1683c46092bb", "bytes": 3122},
+    {"path": "schemas/POST_DEPLOYMENT_SOFTWARE_CUSTODY_EVIDENCE.schema.json", "sha256": "334b6fefbe62b8c5547d851d2c88de1e2f2063b81301207a8974fb67cbeeec65", "bytes": 2159},
+    {"path": "schemas/POST_DEPLOYMENT_SOFTWARE_CUSTODY_GREEN_RECEIPT.schema.json", "sha256": "f55c941290544b11e738f43a5b4d303d6339cb7ed35a6d445e39b485d25b9411", "bytes": 2315},
+    {"path": "schemas/POST_DEPLOYMENT_SOFTWARE_CUSTODY_MANIFEST.schema.json", "sha256": "717b9dd026670720e46da2b0610fef1ba2257062f1766c0783e90b3488b9f2f0", "bytes": 11363},
+    {"path": "schemas/SOFTWARE_CUSTODY_DRIFT_EVENT.schema.json", "sha256": "8018311444473659d45d272b4283c933a42daff7599f87f75229efb450aca6c2", "bytes": 1679},
+    {"path": "schemas/TRUE_ON_CHAIN_SOFTWARE_MULTISIG_MIGRATION_PLAN.schema.json", "sha256": "97dfe193cd546e0fe0f91a2fb9a47c67ecb46d2ec82965124a32cba3bbb4cec6", "bytes": 4468},
+    {"path": "templates/CONTINUOUS_SOFTWARE_CUSTODY_ASSURANCE_POLICY.draft.json", "sha256": "3d259c1dcc1f89bb8fa2299d4aaef8c259a625be439501a40195579e52d76301", "bytes": 1520},
+    {"path": "templates/OWNER_TRUE_MULTISIG_MODE_SELECTION.draft.json", "sha256": "1e2af06b96685bb5da748790ea32b2c8e81d6fcad6f9bedf0f32eef98e85b21f", "bytes": 783},
+    {"path": "templates/POST_DEPLOYMENT_SOFTWARE_CUSTODY_EVIDENCE.draft.json", "sha256": "66a641fbe208b5fe88b3102dc8df99b44926daa837ab529692826d5586fecca7", "bytes": 1047},
+    {"path": "templates/POST_DEPLOYMENT_SOFTWARE_CUSTODY_MANIFEST.draft.json", "sha256": "e186494e1083bdbfee6d4aaad84a011893968451fabd7113c2751d84fb94dd8d", "bytes": 6035},
+    {"path": "templates/SOFTWARE_CUSTODY_DRIFT_EVENT.draft.json", "sha256": "88cf90d3b2d2b2f454581156e3119128441cfb475d5565f2fef7881bd1c5ad55", "bytes": 743},
+    {"path": "templates/TRUE_ON_CHAIN_SOFTWARE_MULTISIG_MIGRATION_PLAN.draft.json", "sha256": "6a3ee89c68373b9612acfc5a4f2514b2aebf895d5b5e9d5b114d132adb154a65", "bytes": 2135},
+    {"path": "verification/DETERMINISTIC_PACKAGING_RECIPE.v3.md", "sha256": "d0289ba9bb43c3501e69be5ada3654a9a427c6c44549b591497625c342531f7d", "bytes": 1164}
+  ],
+  "manifestExclusionLaw": {
+    "payloadExcludesManifest": true,
+    "payloadExcludesManifestSidecar": true,
+    "manifestDoesNotContainOwnOrArchiveDigest": true
+  },
+  "pinnedPredecessor": {
+    "v2ArchiveSha256": "6b532b61e60e9eb79b79412f24666e215480ffc22d5d87e0525ee554e9d83ade",
+    "v2ManifestSha256": "e6239562fc576701db023c729332f0eca8472e47109c0c7982ad979c2c356709",
+    "externalBytesRequiredForPackageVerification": false,
+    "externalBytesRequiredBeforeExecutionTriggerCanBecomeGreen": true
+  },
+  "executionEntrypoints": {
+    "verify": "node bin/verify-package.mjs",
+    "bootstrapDormantRun": "node bin/bootstrap-post-deployment-run.mjs --output <new-run-directory>",
+    "fastPathFinalizer": "node bin/finalize-post-deployment-custody.mjs --manifest <json> --evidence <json> --continuous-policy <json> --output <new-directory>",
+    "optionalMultisigPlanValidator": "node bin/validate-true-multisig-plan.mjs --plan <json> --owner-selection <json> --output <new-directory>"
+  },
+  "authorityAndEffectBoundary": {
+    "selectedImmediateMode": "ADDRESS_PRESERVING_ENCRYPTED_KEYRINGS_WITH_POLICY_QUORUM",
+    "onChainMultisig": false,
+    "chainSignatureThreshold": 1,
+    "optionalTrueMultisigSelected": false,
+    "optionalTrueMultisigRequiresSeparateOwnerSelection": true,
+    "postLiveStateMigrationRequiredForNewAddresses": true,
+    "hardwareDependencyCount": 0,
+    "secretExportCount": 0,
+    "liveEffectCountAtPackaging": 0
+  }
+}

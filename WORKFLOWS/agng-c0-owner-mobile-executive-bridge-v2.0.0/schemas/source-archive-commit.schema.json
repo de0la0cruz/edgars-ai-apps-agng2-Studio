@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aen.local/schemas/c0-owner-mobile-source-archive-commit-v2.0.json",
+  "title": "C0 source archive file-set commit",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "requestId", "requestSha256", "entries", "archivedAtUtc"],
+  "properties": {
+    "schemaVersion": { "const": "2.0" },
+    "documentClass": { "const": "C0_OWNER_MOBILE_SOURCE_ARCHIVE_COMMIT" },
+    "requestId": { "type": "string", "pattern": "^C0-[0-9]{8}T[0-9]{6}Z-[0-9a-f]{32}$" },
+    "requestSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "entries": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 6,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["path", "sha256", "bytes"],
+        "properties": {
+          "path": { "enum": ["prepop.v2.txt", "pushover.v2.json", "request.commit.json", "request.v2.json", "request.v2.sha256", "status.v2.txt"] },
+          "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+          "bytes": { "type": "integer", "minimum": 0, "maximum": 131072 }
+        }
+      },
+      "allOf": [
+        { "contains": { "properties": { "path": { "const": "pushover.v2.json" } }, "required": ["path"] }, "minContains": 1, "maxContains": 1 },
+        { "contains": { "properties": { "path": { "const": "request.commit.json" } }, "required": ["path"] }, "minContains": 1, "maxContains": 1 },
+        { "contains": { "properties": { "path": { "const": "request.v2.json" } }, "required": ["path"] }, "minContains": 1, "maxContains": 1 },
+        { "contains": { "properties": { "path": { "const": "request.v2.sha256" } }, "required": ["path"] }, "minContains": 1, "maxContains": 1 },
+        { "contains": { "properties": { "path": { "const": "status.v2.txt" } }, "required": ["path"] }, "minContains": 1, "maxContains": 1 }
+      ]
+    },
+    "archivedAtUtc": { "type": "string", "format": "date-time" }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "schema": "AGNG_GBOTAR0_AIDE_SLIM_BIND_V1",
+  "green": false,
+  "GBOTAR0_SUMMON": "slim",
+  "appliesTo": ["REGEX", "L1", "Relay-agents"],
+  "ownerBare": "full",
+  "prefer": "look summon --slim",
+  "refuse": "can summon",
+  "refuseWhy": "DEAD No module named engine — do not invent workaround"
+}

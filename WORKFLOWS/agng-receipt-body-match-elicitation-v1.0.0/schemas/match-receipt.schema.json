@@ -1,0 +1,131 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:schema:receipt-body-match-receipt:1.0.0",
+  "title": "LOOK match-receipt — never self-issued CORRESPONDS",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "protocol",
+    "issuer",
+    "lookOnly",
+    "green",
+    "actuator",
+    "claimDigest",
+    "bodyClass",
+    "bodyDigest",
+    "body_match",
+    "outcomeTag",
+    "writeClass",
+    "measureDigest",
+    "measureDigestKind",
+    "measuredAt",
+    "openBody",
+    "inventSecondOpener",
+    "mayAct",
+    "autoUnpark",
+    "funnel",
+    "tags",
+    "refuse",
+    "next"
+  ],
+  "properties": {
+    "schema": { "const": "AGNG_RECEIPT_BODY_MATCH_RECEIPT_V1" },
+    "protocol": { "const": "AGNG-RECEIPT-BODY-MATCH/1.0.0" },
+    "issuer": { "enum": ["GbotAR0", "PACKAGE_LOOK"] },
+    "lookOnly": { "const": true },
+    "green": { "const": false },
+    "actuator": { "const": false },
+    "claimPath": { "type": "string" },
+    "claimDigest": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "bodyClass": { "type": "string" },
+    "bodyPath": { "type": ["string", "null"] },
+    "bodyDigest": { "type": ["string", "null"], "pattern": "^[0-9a-f]{64}$" },
+    "claimedManifestSha256": { "type": ["string", "null"] },
+    "body_match": { "type": "boolean" },
+    "outcomeTag": {
+      "enum": [
+        "CORRESPONDS",
+        "MISMATCH_MISTAKE",
+        "MISMATCH_STALE_MAP",
+        "MISMATCH_BARRIER",
+        "MISMATCH_PARENT_ABSENT",
+        "MISMATCH_PERMIT_FORBIDS",
+        "MISMATCH_WRONG_PLANE",
+        "REFUSE_NO_ELICITATION",
+        "REFUSE_LINEAGE_ONLY",
+        "STOP_NO_PIN",
+        "STOP_SELF_CORRESPONDS",
+        "STOP_UNKNOWN_WRITE_CLASS",
+        "STOP_CITE_HASH_NOT_OPEN_BODY",
+        "STOP_MAIL_NOT_ASSET"
+      ]
+    },
+    "writeClass": {
+      "type": ["string", "null"],
+      "enum": [
+        "WF_SUCCESSOR_MAP",
+        "WF_ADDENDUM_PACKAGE",
+        "WF_NEW_VERSION",
+        "WF_STEP_SEAT",
+        "GENERATIONS_ROUTE_ONLY",
+        "NO_WF_WRITE",
+        null
+      ]
+    },
+    "seatPathTemplate": { "type": ["string", "null"] },
+    "measureDigest": { "type": ["string", "null"], "pattern": "^[0-9a-f]{64}$" },
+    "measureDigestKind": { "enum": ["PACKAGE_LOOK", "GBOTAR0_TOWER"] },
+    "measuredAt": { "type": "string", "minLength": 1 },
+    "openBody": {
+      "enum": ["REUSED_CITE_TO_BYTES", "CITE_HASH_NOT_OPEN_BODY", "NOT_ELICITED"]
+    },
+    "inventSecondOpener": { "const": false },
+    "mayAct": { "const": "DOCUMENTED_ONLY" },
+    "autoUnpark": { "const": false },
+    "funnel": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "elicitation",
+        "lookMatch",
+        "body_match",
+        "writeClassSeat",
+        "mayAct",
+        "autoUnpark"
+      ],
+      "properties": {
+        "elicitation": {
+          "enum": [
+            "FIRED",
+            "REFUSED_LINEAGE",
+            "REFUSED_NO_TAG",
+            "STOP_NO_PIN",
+            "STOP_SELF",
+            "STOP_MAIL"
+          ]
+        },
+        "lookMatch": { "const": "ISSUED_NOT_SELF" },
+        "body_match": { "type": "boolean" },
+        "writeClassSeat": { "enum": ["NAMED", "NONE", "NOT_REACHED"] },
+        "mayAct": { "const": "DOCUMENTED_ONLY" },
+        "autoUnpark": { "const": false }
+      }
+    },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "refuse": { "type": "array", "items": { "type": "string" } },
+    "notes": { "type": "string" },
+    "next": {
+      "enum": [
+        "NONE",
+        "LOOK_ONLY",
+        "OWNER_WRITE_CLASS",
+        "STOP",
+        "NO_INJECT"
+      ]
+    }
+  }
+}

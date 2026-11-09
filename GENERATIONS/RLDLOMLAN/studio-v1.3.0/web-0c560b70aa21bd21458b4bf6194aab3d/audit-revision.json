@@ -1,0 +1,24 @@
+{
+  "feedback": {
+    "bytes": 7173,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.0/web-0c560b70aa21bd21458b4bf6194aab3d/audit.0.review.json",
+    "sha256": "265a8826d4e983cd0c5ee5faf6e553defecf7e2fa9be72153096091787f810b2"
+  },
+  "final": {
+    "bytes": 11424,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.0/web-0c560b70aa21bd21458b4bf6194aab3d/candidate.audit-revision.json",
+    "sha256": "fc16f765d0e6a4d8932ddd777969ae70129c424d0218c7746c2a6ad098f3aac6"
+  },
+  "initial": {
+    "bytes": 11329,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.0/web-0c560b70aa21bd21458b4bf6194aab3d/candidate.final.json",
+    "sha256": "1aa15ebefdf731615be23daae35b296d47537356eb69ff9e14c779375c5fb61e"
+  },
+  "maximum_total_revisions": 1,
+  "revision_performed": true,
+  "validation": {
+    "bytes": 810,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.0/web-0c560b70aa21bd21458b4bf6194aab3d/validation.audit-revision.json",
+    "sha256": "1933cc6b1657d18b1a5364b95e156a7ce68824b44553b027a67fc25fb9428bbd"
+  }
+}

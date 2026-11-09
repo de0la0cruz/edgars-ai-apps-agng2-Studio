@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.agng.local/sector14/1.0.0/gap-receipt.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "assurance_profile", "host_id", "host_binding_digest", "runtime_binding_digest", "policy_digest", "root_id", "previous_boot_session_id", "current_boot_session_id", "previous_slot_id", "current_slot_id", "previous_sequence", "current_sequence", "previous_continuity_kind", "previous_continuity_digest", "expected_deadline_monotonic_ns", "observed_monotonic_ns", "observed_utc", "interval_ns", "allowed_lateness_ns", "missed_intervals", "aen_epoch_id", "aen_fence", "aen_event_head_sequence", "aen_event_head_digest", "reason", "state"],
+  "properties": {
+    "schema": {"const": "agng.sector14.gap-receipt.v1"},
+    "assurance_profile": {"const": "HOST_ASSISTED_HARDWARE_BACKED_ATTESTATION_NOT_CONFIDENTIAL_TEE"},
+    "host_id": {"type": "string", "minLength": 1},
+    "host_binding_digest": {"$ref": "#/$defs/digest"},
+    "runtime_binding_digest": {"$ref": "#/$defs/digest"},
+    "policy_digest": {"$ref": "#/$defs/digest"},
+    "root_id": {"enum": ["A0", "C0", "G0"]},
+    "previous_boot_session_id": {"type": "string", "minLength": 1},
+    "current_boot_session_id": {"type": "string", "minLength": 1},
+    "previous_slot_id": {"oneOf": [{"type": "null"}, {"type": "string", "minLength": 1}]},
+    "current_slot_id": {"type": "string", "minLength": 1},
+    "previous_sequence": {"$ref": "#/$defs/decimal"},
+    "current_sequence": {"$ref": "#/$defs/decimal"},
+    "previous_continuity_kind": {"enum": ["GENESIS", "ADMITTED_ATTESTATION", "ROOT_GAP"]},
+    "previous_continuity_digest": {"oneOf": [{"$ref": "#/$defs/digest"}, {"const": "GENESIS"}]},
+    "expected_deadline_monotonic_ns": {"$ref": "#/$defs/decimal"},
+    "observed_monotonic_ns": {"$ref": "#/$defs/decimal"},
+    "observed_utc": {"$ref": "#/$defs/utc"},
+    "interval_ns": {"$ref": "#/$defs/positiveDecimal"},
+    "allowed_lateness_ns": {"$ref": "#/$defs/decimal"},
+    "missed_intervals": {"$ref": "#/$defs/positiveDecimal"},
+    "aen_epoch_id": {"type": "string", "minLength": 1},
+    "aen_fence": {"$ref": "#/$defs/decimal"},
+    "aen_event_head_sequence": {"$ref": "#/$defs/decimal"},
+    "aen_event_head_digest": {"$ref": "#/$defs/digest"},
+    "reason": {"enum": ["SLEEP_RESUME", "PROCESS_DOWN", "POWER_CYCLE", "REBOOT", "WATCHDOG_MISS", "COMMIT_DEADLINE_EXPIRED", "STALE_EXECUTION_BINDING", "UNKNOWN"]},
+    "state": {"const": "LOCAL_HW_RED"}
+  },
+  "allOf": [
+    {
+      "if": {"type": "object", "properties": {"previous_continuity_kind": {"const": "GENESIS"}}},
+      "then": {
+        "type": "object",
+        "properties": {
+          "previous_continuity_digest": {"const": "GENESIS"},
+          "previous_sequence": {"const": "0"},
+          "previous_slot_id": {"type": "null"}
+        }
+      },
+      "else": {
+        "type": "object",
+        "properties": {
+          "previous_continuity_digest": {"$ref": "#/$defs/digest"},
+          "previous_sequence": {"$ref": "#/$defs/positiveDecimal"},
+          "previous_slot_id": {"type": "string", "minLength": 1}
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "decimal": {"type": "string", "pattern": "^(0|[1-9][0-9]*)$"},
+    "positiveDecimal": {"type": "string", "pattern": "^[1-9][0-9]*$"},
+    "utc": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d{3})?Z$"}
+  }
+}

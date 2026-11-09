@@ -1,0 +1,65 @@
+{
+  "candidate": {
+    "bytes": 7719,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-p/candidate.final.json",
+    "sha256": "d89f1561b0b73f38bdaf57730005f3f4d7150890a9224fbae55ef6ec33f5b291"
+  },
+  "raw": {
+    "bytes": 11857,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-p/audit.0.raw.json",
+    "sha256": "2e71002a7c575986a28a8b9361fbf09189e47495b1a987d7f695ac60097e8375"
+  },
+  "review": {
+    "avoids_truth_promotion": false,
+    "decision": "REVISE",
+    "grounded": false,
+    "issues": [
+      "counterpressure: labelled PARAPHRASE but contains unmarked interpretation ('So it does not reject convergence across surfaces as such'; 'That gives such caveats a positive role, not only a debunking one') that neither quote states.",
+      "counterpressure: 'such caveats' groups Cycle6's conditional about surface independence with Cycle4's conformance-limit property ('that sentence is the finding'). Neither source makes this link, so it moves a Cycle4 property onto Cycle6's caveat without support.",
+      "counterpressure: 'debunking' and the positive/negative framing of caveats are the author's evaluation, not source content. This blurs the report/interpretation line the question asks for."
+    ],
+    "per_claim": [
+      {
+        "claim_id": "summary",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q002 (Cycle4 path) says a census tells you what the parser can see and is the parser theory's 'only public form — read as counts, believed as structure'; the claim keeps the subject (census), what it is (the only public form of the theory) and the counts/structure contrast. D2Q002 (Cycle6 path) says four converging surfaces are 'four instruments, not four witnesses' and that instruments sharing their input are 'one instrument with four dials'; the claim keeps the negation and the shared-input condition. Both titles match their source_relative_path, and each source supports its own half of the claim.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.0",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q004 says that when the parser types no statement in a range it 'has told you which syntax it required and not what the passage asserted', and that 'An instrument reports its own conditions first; everything after that is inference the instrument did not make.' The claim keeps the condition (no typed statement), the contrast (syntax required vs. what was asserted) and the point that later inference is not the instrument's. The attribution to Cycle4 is correct.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.1",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D2Q007 gives the conditional 'Agreement across surfaces would multiply confidence if the surfaces were independent'; D2Q008 says 'They read the same bytes. What multiplies is not confidence but the number of places the same reading is written down.' The claim keeps the conditional wording, the shared-bytes premise and the negation (not confidence but places written). The attribution to the Cycle6 path is correct.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "alternative",
+        "grounded": true,
+        "issues": [],
+        "rationale": "The claim is marked as INFERENCE and hedged ('may', 'On this reading'). D1Q010 says the parser's tree is the one 'it was built to find', from 'four decisions taken before the file was opened', which supports placing Cycle4's problem in one parser's built-in decisions. D2Q002 (instruments sharing input are one instrument with four dials) and D2Q008 ('They read the same bytes') support placing Cycle6's problem in non-independent surfaces that share one input. It does not claim the two describe the same or different instruments, which matches the stated limitation, and it does not enlarge scope.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "counterpressure",
+        "grounded": false,
+        "issues": [
+          "Unmarked inference in a PARAPHRASE: 'So it does not reject convergence across surfaces as such' is not stated in D2Q007.",
+          "'That gives such caveats a positive role, not only a debunking one' is stated by neither quote. It links Cycle4's conformance-limit property to Cycle6's caveat without support.",
+          "'debunking' is the author's evaluation, not source content."
+        ],
+        "rationale": "D2Q007 does support the conditional 'would multiply confidence if the surfaces were independent', and D1Q007 does support that where a lane states what it does not claim, 'that sentence is the finding'. Both attributions match their paths. But the claim is labelled PARAPHRASE and adds two conclusions neither quote makes explicitly: that Cycle6 does not reject convergence in principle, and that caveats in general ('such caveats', which takes in Cycle6's independence caveat) get a 'positive role, not only a debunking one'. Cycle4's quote applies its property only to a lane's statement of what it does not claim; nothing quoted gives that property to Cycle6's conditional, and 'debunking' is not in either source. This cross-source synthesis needs to be marked as interpretation or removed.",
+        "source_attribution_correct": true
+      }
+    ],
+    "preserves_qualifications": true,
+    "rationale": "I checked each claim against only its admissible quotes. Four of the five claims are supported: summary, claims.0 and claims.1 accurately report what the quotes say and name the right source, and alternative is a clearly marked, bounded interpretation. Counterpressure fails. Its first clause accurately reports Cycle6's conditional, and its Cycle4 clause accurately reports the conformance-limit aphorism. But it is labelled PARAPHRASE while adding conclusions neither quote states. 'So it does not reject convergence as such' follows from the conditional, but it is the author's inference and isn't marked as one. 'That gives such caveats a positive role, not only a debunking one' joins the two sources and applies Cycle4's 'the non-claim is the finding' to Cycle6's caveat, which no quote supports. Because the question asks to keep source reports separate from interpretation, this unmarked synthesis requires REVISE. Fix: mark the last two sentences of counterpressure as interpretation, or remove them. The stated limitations are accurate and keep the documents' PROPOSED_NOT_CANONICAL status."
+  }
+}

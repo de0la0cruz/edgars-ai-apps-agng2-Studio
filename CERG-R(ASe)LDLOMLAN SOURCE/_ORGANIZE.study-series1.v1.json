@@ -1,0 +1,30 @@
+{
+  "kind": "icloud-study-series1-schema",
+  "account": "iCloud",
+  "method": "3 series × 8 cycles × 1000 notes; series 1 = quick read of title/first line (Notes title is the opening of each document)",
+  "indexed_at_series1": 7668,
+  "cycles": [
+    {"cycle": 1, "n": 1000, "unmapped_share": 0.783, "signal": "named NotGod/lyric mixed with field prose"},
+    {"cycle": 2, "n": 1000, "unmapped_share": 0.893, "signal": "field prose dominant"},
+    {"cycle": 3, "n": 1000, "unmapped_share": 0.964, "signal": "field prose / conversation"},
+    {"cycle": 4, "n": 1000, "unmapped_share": 0.940, "signal": "field prose"},
+    {"cycle": 5, "n": 1000, "unmapped_share": 0.781, "signal": "Allocations + books + prose"},
+    {"cycle": 6, "n": 1000, "unmapped_share": 0.989, "signal": "almost all field prose"},
+    {"cycle": 7, "n": 1000, "unmapped_share": 0.714, "signal": "Allocations / NotGod denser"},
+    {"cycle": 8, "n": 668, "unmapped_share": 0.995, "signal": "remainder prose"}
+  ],
+  "topologies": [
+    {"annex": "Study Annex: NotGod", "writing": "AntiGod/NotGod monograph, segments, glossary, field-manual entries, admissibility"},
+    {"annex": "Study Annex: New Allocations", "writing": "dated #New_Allocations series"},
+    {"annex": "Study Annex: Lyric", "writing": "cadence poems, Aullido, Grief, Armageddon/Jellypus, World Split Open"},
+    {"annex": "Study Annex: Journals", "writing": "Good morning dated entries, first entry of the day"},
+    {"annex": "Study Annex: Collected Books", "writing": "Book N collected notes, REFORM notebooks"},
+    {"annex": "Study Annex: Phenomenology", "writing": "para-real, monad, topologicracy, mirrorality, ontology, prefaces"},
+    {"annex": "Study Annex: Exegesis", "writing": "Proof of Weapons, Adorno/Benjamin, commentary"},
+    {"annex": "Study Annex: Essays", "writing": "titled standalone essays (Teleological Prosperity, mirror dimensions)"},
+    {"annex": "Study Annex: Drafts", "writing": "verbatim reformat copies, outlines, separators"},
+    {"annex": "Study Annex: Field Prose", "writing": "unlabeled discursive/conversational study writing — the majority topology"}
+  ],
+  "off_study": "Obvious tooling bleed (G0 reports, openai_client, AG:NG) files to 10 Workshop, not an annex",
+  "examples_removed": ["Study Annex: A", "Study Annex: B"]
+}

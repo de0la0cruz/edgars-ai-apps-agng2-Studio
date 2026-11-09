@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/policy.v1.json",
+  "title": "Sector 10 constitutional policy",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "protocol", "status", "writeForward", "defaultEnforcementLevel", "activationRequires", "conflictRules", "priority", "gui", "pasteboard", "tcc", "externalEffects", "deferredByDefault"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR10_POLICY"},
+    "protocol": {"const": "AGNG-SECTOR10-COMPUTER-USE-CUSTODY/1.0.0"},
+    "status": {"const": "CANDIDATE_NOT_ACTIVE"},
+    "writeForward": {"const": true},
+    "defaultEnforcementLevel": {"enum": ["OBSERVED_ONLY", "COOPERATIVE_FENCED", "MEDIATED", "HARD_ISOLATED"]},
+    "activationRequires": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string"}},
+    "conflictRules": {"type": "object", "minProperties": 1, "additionalProperties": {"type": "string"}},
+    "priority": {"type": "object", "minProperties": 1, "additionalProperties": {"type": ["integer", "boolean", "string"]}},
+    "gui": {"type": "object", "minProperties": 1, "additionalProperties": {"type": ["integer", "boolean", "string"]}},
+    "pasteboard": {"type": "object", "minProperties": 1, "additionalProperties": {"type": ["boolean", "string"]}},
+    "tcc": {"type": "object", "minProperties": 1, "additionalProperties": {"type": ["boolean", "string"]}},
+    "externalEffects": {"type": "object", "minProperties": 1, "additionalProperties": {"type": ["boolean", "string"]}},
+    "deferredByDefault": {"type": "array", "uniqueItems": true, "items": {"type": "string"}}
+  }
+}

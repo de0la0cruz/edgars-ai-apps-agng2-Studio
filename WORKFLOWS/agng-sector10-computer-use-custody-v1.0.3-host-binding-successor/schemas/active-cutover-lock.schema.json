@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/active-cutover-lock.v1.json",
+  "title": "Sector 10 ACTIVE cutover singleton",
+  "description": "Private durable singleton. It is a concurrency/recovery fence, never an authority token.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "pid", "processStartApproxUtc", "acquiredAtUtc", "activeConfigSha256", "admissionSha256", "materializationReceiptSha256", "nonce"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR10_ACTIVE_CUTOVER_LOCK"},
+    "pid": {"type": "integer", "minimum": 1},
+    "processStartApproxUtc": {"type": "string", "format": "date-time"},
+    "acquiredAtUtc": {"type": "string", "format": "date-time"},
+    "activeConfigSha256": {"$ref": "#/$defs/sha256"},
+    "admissionSha256": {"$ref": "#/$defs/sha256"},
+    "materializationReceiptSha256": {"$ref": "#/$defs/sha256"},
+    "nonce": {"type": "string", "pattern": "^[0-9a-f]{32}$"}
+  },
+  "$defs": {"sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

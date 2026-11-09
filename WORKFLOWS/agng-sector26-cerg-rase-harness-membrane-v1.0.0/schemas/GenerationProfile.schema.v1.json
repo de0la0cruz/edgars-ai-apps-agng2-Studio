@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "agng://schemas/GenerationProfile.schema.v1.json",
+  "title": "GenerationProfile",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "profile_id",
+    "profile_sha256",
+    "model_sha256",
+    "phase",
+    "backend_kind",
+    "max_output_tokens",
+    "max_claims",
+    "min_substantive_chars",
+    "forbidden_output_sha256s",
+    "paid_provider"
+  ],
+  "properties": {
+    "profile_id": {"type": "string", "minLength": 1, "maxLength": 128},
+    "profile_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "model_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "phase": {"enum": ["OLLAMA_GENERATION", "MLX_DENSE"]},
+    "backend_kind": {"enum": ["DETERMINISTIC_TEST_DOUBLE", "LOCAL_ADMITTED"]},
+    "max_output_tokens": {"type": "integer", "minimum": 1},
+    "max_claims": {"type": "integer", "minimum": 1},
+    "min_substantive_chars": {"type": "integer", "minimum": 1},
+    "forbidden_output_sha256s": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+    },
+    "paid_provider": {"const": false}
+  }
+}

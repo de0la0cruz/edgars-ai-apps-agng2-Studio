@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/sector12-5/air-broadcast-attempt.schema.json",
+  "title": "Air broadcast attempt receipt",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "protocol", "attemptId", "releaseId", "releaseSha256", "originEndpoint", "rpcId", "attemptOrdinal", "startedAtUtc", "completedAtUtc", "state", "txHash", "checkTx", "effectFacts"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR12_5_AIR_BROADCAST_ATTEMPT"},
+    "protocol": {"const": "AGNG-SECTOR12.5-AIR-AEN-PUBLICATION-RING/1.0.0"},
+    "attemptId": {"type": "string", "pattern": "^s125attempt_[0-9a-f]{32}$"},
+    "releaseId": {"type": "string", "pattern": "^s125release_[0-9a-f]{32}$"},
+    "releaseSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "originEndpoint": {"type": "string", "pattern": "^AIR/[ACG][0-9]+$"},
+    "rpcId": {"type": "string", "minLength": 1},
+    "attemptOrdinal": {"const": 1},
+    "startedAtUtc": {"type": "string", "format": "date-time"},
+    "completedAtUtc": {"type": "string", "format": "date-time"},
+    "state": {"enum": ["CHECKTX_ACCEPTED", "CHECKTX_REJECTED", "UNKNOWN"]},
+    "txHash": {"type": "string", "pattern": "^[0-9A-F]{64}$"},
+    "checkTx": {"type": "object"},
+    "effectFacts": {"const": {"broadcastAttempted": true, "checkTxIsCommitment": false, "transactionFinal": false}}
+  }
+}

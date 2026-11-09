@@ -1,0 +1,87 @@
+{
+  "schema": "agng.spark.full-corpus-readiness-observation.v1",
+  "observed_at_utc": "2026-11-07T18:53:00Z",
+  "status": "FULL_CORPUS_MODEL_CONSUMPTION_NOT_ESTABLISHED",
+  "current_known_roots": {
+    "root_count": 57,
+    "files": 22233,
+    "logical_bytes": 32361441439,
+    "dataless_placeholders": 6977,
+    "added_from_prep": 1,
+    "changed_size_or_mtime": 1,
+    "removed": 0,
+    "deltas_under": "repository knowledge/regex"
+  },
+  "canon": {
+    "files": 8541,
+    "logical_bytes": 30433261465,
+    "metadata_changes_from_prep": 0,
+    "supported_extension_entries": 7619,
+    "unsupported_body_entries": 917,
+    "housekeeping": 4,
+    "secret_name_excluded": 1,
+    "unsupported_samples": {
+      "epub": 172,
+      "pages": 38,
+      "rtf": 16,
+      "djvu": 10,
+      "doc": 6,
+      "mobi": 1,
+      "zip": 58
+    }
+  },
+  "prep_identity": {
+    "unique_paths": 22232,
+    "hashed_entries": 15242,
+    "distinct_digests": 6903
+  },
+  "extraction": {
+    "supported_extensions": [
+      "txt",
+      "md",
+      "markdown",
+      "json",
+      "csv",
+      "pdf",
+      "docx"
+    ],
+    "document_size_limit_bytes": 52428800,
+    "extracted_char_limit": 5000000,
+    "timeout_seconds": 30,
+    "supported_extension_files_over_size_limit": 65,
+    "over_size_limit_breakdown": {
+      "pdf": 64,
+      "json": 1
+    },
+    "over_size_limit_total_bytes": 6812727152,
+    "ocr_provided": false,
+    "available_tool": "/usr/bin/textutil",
+    "not_found_in_PATH": [
+      "pdftotext",
+      "pandoc",
+      "tesseract",
+      "ebook-convert",
+      "djvutxt"
+    ]
+  },
+  "required": [
+    "Bind exact revisions and reconcile source growth/current registry changes",
+    "Authorized and capacity-planned hydration of cloud placeholders",
+    "Revision-preserving extraction/native-span citations for unsupported and large inputs, OCR/encryption failures",
+    "Extraction coverage receipts followed by separate actual model-consumption evidence"
+  ],
+  "limits": [
+    "Metadata consistency is not fresh digest verification or immutable snapshot",
+    "Bounded scan covers prior57roots only, not all possible GENERATIONS/source roots",
+    "Counts include duplicate work/revisions",
+    "No extraction, hashing, hydration, app launch, source modification or model call"
+  ],
+  "sources": [
+    "AGNG Spark PREPARATION ONLY 20261107T165841Z/SOURCE_COVERAGE.json",
+    "AGNG Spark PREPARATION ONLY 20261107T165841Z/SOURCE_MANIFEST.jsonl",
+    "knowledge/corpus/source-archive.v1.json",
+    "packages/document-processing/src/parsers.ts",
+    "packages/document-processing/src/types.ts"
+  ],
+  "navigation": "Consulted bound compact Graphify graph/path/explain; traversal miss for document-processing, then AGENTS-identified package fallback. Raw full graph was not read."
+}

@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aen.local/schemas/c0-owner-mobile-handoff-completion-v1.1.json",
+  "title": "Admission and handoff completion projection",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion", "documentClass", "requestId", "terminal", "archiveDirectory", "handoffs", "agentasticPointers", "next",
+    "externalEffectsAuthorized", "e4Established", "custodyTransferred", "semanticOutcomeEstablished", "completedAtUtc"
+  ],
+  "properties": {
+    "schemaVersion": { "const": "1.1" },
+    "documentClass": { "const": "C0_OWNER_MOBILE_HANDOFF_COMPLETION" },
+    "requestId": { "$ref": "#/$defs/requestId" },
+    "terminal": { "enum": ["MOBILE_PREDICATE_ACCEPTED", "MOBILE_PREDICATE_DENIED", "MODIFIED_CANDIDATE", "NEED_INFO", "EXPIRED", "QUARANTINED"] },
+    "archiveDirectory": { "type": "string", "pattern": "^/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/\\.agng/state/c0/owner-mobile-bridge/archive/C0-" },
+    "handoffs": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/handoffReference" } },
+    "agentasticPointers": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/agentasticPointer" } },
+    "next": { "enum": ["ROOT_REREADS_FRESH_CUSTODY_AND_GATES_BEFORE_ANY_ACTION", "STOP_NO_ACTION", "SEAL_NEW_CANDIDATE_AND_OPEN_NEW_REQUEST_ID", "OPEN_SUCCESSOR_REQUEST_ID", "STOP_EXPIRED_NO_ACTION", "STOP_QUARANTINED_NO_ACTION", "STOP_TYPED_NON_SUCCESS"] },
+    "externalEffectsAuthorized": { "const": false },
+    "e4Established": { "const": false },
+    "custodyTransferred": { "const": false },
+    "semanticOutcomeEstablished": { "const": false },
+    "completedAtUtc": { "type": "string", "format": "date-time" }
+  },
+  "$defs": {
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "requestId": { "type": "string", "pattern": "^C0-[0-9]{8}T[0-9]{6}Z-[0-9a-f]{32}$" },
+    "handoffReference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["target", "directory", "sha256"],
+      "properties": {
+        "target": { "enum": ["A0", "G0", "A1"] },
+        "directory": { "type": "string", "pattern": "^/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/" },
+        "sha256": { "$ref": "#/$defs/sha256" }
+      }
+    },
+    "agentasticPointer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["target", "inbox"],
+      "properties": {
+        "target": { "enum": ["A0", "G0", "A1"] },
+        "inbox": { "type": "string", "pattern": "^/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/\\.agentastic/inbox/[0-9A-F-]+\\.md$" }
+      }
+    }
+  }
+}

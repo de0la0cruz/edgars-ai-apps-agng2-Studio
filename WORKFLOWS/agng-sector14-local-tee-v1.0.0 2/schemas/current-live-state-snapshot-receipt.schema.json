@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.agng.local/sector14/1.0.0/current-live-state-snapshot-receipt.schema.json",
+  "type": "object", "additionalProperties": false, "required": ["schema", "payload", "signer", "signature"],
+  "properties": {
+    "schema": {"const": "agng.sector14.current-live-state-snapshot-receipt.v1"},
+    "payload": {
+      "type": "object", "additionalProperties": false,
+      "required": ["protocol", "state", "binding_id", "host_binding_digest", "runtime_binding_digest", "policy_digest", "protocol_mode", "runtime_convergence_state", "latest_slot_id", "latest_sequence", "latest_root_sequences", "final_activation_validation_receipt_digest", "final_activation_record_digest", "final_activation_registration_receipt_digest", "historical_final_activation_state", "no_newer_slot_or_failure", "current_aen_event_head_sequence", "current_aen_event_head_digest", "observed_boot_session_id", "observed_monotonic_ns", "observed_utc", "latest_local_source_kind", "latest_local_source_digest", "latest_local_source_event_sequence", "latest_local_source_event_digest", "latest_local_state", "historical_finalized_aggregate_digest", "historical_finality_validation_admission_digest", "runtime_health_observation_digest", "runtime_health_state"],
+      "properties": {
+        "protocol": {"const": "AGNG-SECTOR14-CURRENT-LIVE-SNAPSHOT/1.0"}, "state": {"const": "CURRENT_STATE_SNAPSHOT_AUTHENTICATED"},
+        "binding_id": {"$ref": "#/$defs/nonempty"}, "host_binding_digest": {"$ref": "#/$defs/digest"}, "runtime_binding_digest": {"$ref": "#/$defs/digest"}, "policy_digest": {"$ref": "#/$defs/digest"},
+        "protocol_mode": {"const": "SECTOR14_ENFORCED"}, "runtime_convergence_state": {"enum": ["CONVERGED", "PENDING_POSTCOMMIT", "RED_CUTOVER_RUNTIME_MISMATCH"]},
+        "latest_slot_id": {"$ref": "#/$defs/nonempty"}, "latest_sequence": {"$ref": "#/$defs/positiveDecimal"},
+        "latest_root_sequences": {"type": "object", "additionalProperties": false, "required": ["A0", "C0", "G0"], "properties": {"A0": {"$ref": "#/$defs/positiveDecimal"}, "C0": {"$ref": "#/$defs/positiveDecimal"}, "G0": {"$ref": "#/$defs/positiveDecimal"}}},
+        "final_activation_validation_receipt_digest": {"$ref": "#/$defs/digest"}, "final_activation_record_digest": {"$ref": "#/$defs/digest"}, "final_activation_registration_receipt_digest": {"$ref": "#/$defs/digest"}, "historical_final_activation_state": {"const": "FINAL_ACTIVATION_REGISTERED"}, "no_newer_slot_or_failure": {"type": "boolean"},
+        "current_aen_event_head_sequence": {"$ref": "#/$defs/decimal"}, "current_aen_event_head_digest": {"$ref": "#/$defs/digest"},
+        "observed_boot_session_id": {"$ref": "#/$defs/nonempty"}, "observed_monotonic_ns": {"$ref": "#/$defs/decimal"}, "observed_utc": {"$ref": "#/$defs/utc"},
+        "latest_local_source_kind": {"enum": ["GREEN_AGGREGATE", "ADMITTED_NON_GREEN_TRIAD", "ADMITTED_GREEN_TRIAD_BLOCKED", "AGGREGATE_GAP"]},
+        "latest_local_source_digest": {"$ref": "#/$defs/digest"},
+        "latest_local_source_event_sequence": {"$ref": "#/$defs/positiveDecimal"},
+        "latest_local_source_event_digest": {"$ref": "#/$defs/digest"},
+        "latest_local_state": {"enum": ["LOCAL_TRIAD_GREEN_PUBLICATION_ELIGIBLE", "LOCAL_TRIAD_ADMITTED_NOT_PUBLIC", "LOCAL_TRIAD_GREEN_PREDECESSOR_FINALITY_BLOCKED", "LOCAL_TRIAD_RED_GAP"]},
+        "historical_finalized_aggregate_digest": {"$ref": "#/$defs/digest"},
+        "historical_finality_validation_admission_digest": {"$ref": "#/$defs/digest"},
+        "runtime_health_observation_digest": {"$ref": "#/$defs/digest"},
+        "runtime_health_state": {"enum": ["CONVERGED", "DRIFTED", "UNKNOWN"]}
+      },
+      "allOf": [
+        {"if": {"type": "object", "required": ["latest_local_source_kind"], "properties": {"latest_local_source_kind": {"const": "GREEN_AGGREGATE"}}}, "then": {"type": "object", "properties": {"latest_local_state": {"const": "LOCAL_TRIAD_GREEN_PUBLICATION_ELIGIBLE"}}}},
+        {"if": {"type": "object", "required": ["latest_local_source_kind"], "properties": {"latest_local_source_kind": {"const": "ADMITTED_NON_GREEN_TRIAD"}}}, "then": {"type": "object", "properties": {"latest_local_state": {"const": "LOCAL_TRIAD_ADMITTED_NOT_PUBLIC"}}}},
+        {"if": {"type": "object", "required": ["latest_local_source_kind"], "properties": {"latest_local_source_kind": {"const": "ADMITTED_GREEN_TRIAD_BLOCKED"}}}, "then": {"type": "object", "properties": {"latest_local_state": {"const": "LOCAL_TRIAD_GREEN_PREDECESSOR_FINALITY_BLOCKED"}}}},
+        {"if": {"type": "object", "required": ["latest_local_source_kind"], "properties": {"latest_local_source_kind": {"const": "AGGREGATE_GAP"}}}, "then": {"type": "object", "properties": {"latest_local_state": {"const": "LOCAL_TRIAD_RED_GAP"}}}}
+      ]
+    },
+    "signer": {"$ref": "#/$defs/signer"}, "signature": {"$ref": "#/$defs/signature"}
+  },
+  "$defs": {
+    "digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "decimal": {"type": "string", "pattern": "^(0|[1-9][0-9]*)$"}, "positiveDecimal": {"type": "string", "pattern": "^[1-9][0-9]*$"}, "nonempty": {"type": "string", "minLength": 1}, "utc": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d{3})?Z$"},
+    "signer": {"type": "object", "additionalProperties": false, "required": ["algorithm", "public_key_pem_base64", "public_key_fingerprint_sha256"], "properties": {"algorithm": {"const": "ED25519"}, "public_key_pem_base64": {"type": "string", "minLength": 1}, "public_key_fingerprint_sha256": {"$ref": "#/$defs/digest"}}},
+    "signature": {"type": "object", "additionalProperties": false, "required": ["state", "canonicalization", "signed_payload_digest", "value_base64"], "properties": {"state": {"const": "SIGNED"}, "canonicalization": {"const": "AGNG_SORTED_JSON_UTF8_LF_V1"}, "signed_payload_digest": {"$ref": "#/$defs/digest"}, "value_base64": {"type": "string", "minLength": 1}}}
+  }
+}

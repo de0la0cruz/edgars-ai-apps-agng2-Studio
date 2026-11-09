@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aen.local/schemas/c0-owner-mobile-root-stage-plan-v1.1.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "decision", "expectedManifestSha256", "worktreeAbsPath", "gatewayAccountName", "c0AccountName", "expectedNodeSha256", "expectedNodeVersion", "expectedArchitecture", "tailscaleIpv4", "iphoneTailscaleIpv4", "expectedTailnetName", "tailscaleSshInterceptionDisabled", "sshHostKeySha256", "bridgePublicKeySha256", "externalEffectsAuthorized", "authorizedAtUtc"],
+  "properties": {
+    "schemaVersion": { "const": "1.1" },
+    "documentClass": { "const": "C0_OWNER_MOBILE_ROOT_STAGE_PLAN" },
+    "decision": { "const": "YES" },
+    "expectedManifestSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "worktreeAbsPath": { "const": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2" },
+    "gatewayAccountName": { "const": "_agngmobile" },
+    "c0AccountName": { "const": "edgardelacruz" },
+    "expectedNodeSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "expectedNodeVersion": { "type": "string", "pattern": "^v[0-9]+\\.[0-9]+\\.[0-9]+$" },
+    "expectedArchitecture": { "enum": ["arm64", "x64"] },
+    "tailscaleIpv4": { "type": "string" },
+    "iphoneTailscaleIpv4": { "type": "string" },
+    "expectedTailnetName": { "type": "string" },
+    "tailscaleSshInterceptionDisabled": { "const": true },
+    "sshHostKeySha256": { "type": "string", "pattern": "^SHA256:" },
+    "bridgePublicKeySha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "externalEffectsAuthorized": { "const": false },
+    "authorizedAtUtc": { "type": "string", "format": "date-time" }
+  }
+}

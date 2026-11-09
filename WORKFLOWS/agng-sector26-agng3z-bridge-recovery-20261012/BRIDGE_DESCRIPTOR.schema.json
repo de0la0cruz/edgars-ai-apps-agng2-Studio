@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Frozen sampled bridge provenance; no engine authority",
+  "type": "object",
+  "required": ["schema", "uid", "comm", "args", "cwd", "pythonpath", "interpreter", "venvConfig", "trees", "names", "shadow", "module", "resolution", "sitePackages", "stdlib", "limits", "engineAuthority"],
+  "properties": {
+    "schema": {"const": "agng3z.bridge-stdio-provenance.v1"},
+    "uid": {"type": "integer", "minimum": 1},
+    "module": {"const": "bridge.stdio"},
+    "engineAuthority": {"const": false},
+    "trees": {"type": "array", "minItems": 3, "maxItems": 3},
+    "resolution": {"type": "array", "minItems": 2, "maxItems": 2}
+  }
+}

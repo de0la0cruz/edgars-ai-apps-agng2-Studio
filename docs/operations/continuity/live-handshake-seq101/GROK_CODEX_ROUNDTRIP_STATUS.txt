@@ -1,0 +1,14 @@
+GROK↔CODEX TRANSPORT ROUNDTRIP STATUS
+recordedAt=2026-07-26T11:11:42Z
+seq=101 presence handshake: ACKED by Codex
+ackSha256=5487ad424b487ea4eb64f95f235554f75719577a5e3316811604e1b38cd57518
+allIndependentChecksPass=True
+formalHandshake=T_NOT_SEALABLE (NO 🤝)
+formalLock=OPEN (NO 🔒)
+ownerEmoji=🟡
+
+Codex independently matched HEAD/tree/dirty/activation/contentHash.
+This completes transport presence roundtrip only.
+
+Recovery plan: PLAN_ONLY (Option A recommended: executor + Grok worktrees)
+Watcher: still running for further replies / seal-claim challenges

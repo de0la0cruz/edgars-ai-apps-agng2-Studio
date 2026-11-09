@@ -1,0 +1,86 @@
+{
+  "candidate": {
+    "bytes": 6682,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-m/candidate.json",
+    "sha256": "6e8cc4b6cd371910273298741ff173ba7a366de8bffc7ee18b571b67897866e9"
+  },
+  "legacy_A0_claimed": false,
+  "raw": {
+    "bytes": 13573,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-m/critique.0.raw.json",
+    "sha256": "69f2d8b2856a95923dbf86e2ecf8847a0a593de6c560f4fb3ed5ffc1b1cbd0d1"
+  },
+  "review": {
+    "avoids_truth_promotion": false,
+    "decision": "REVISE",
+    "grounded": false,
+    "issues": [
+      "summary/claims.0: 'census' assertions (census reflects parser limitations/assumptions) have no support in admissible quotes D1Q001 or D1Q010; 'census' appears only in D1 aphorism 1, which is not selected.",
+      "summary/claims.0: 'theory' framing comes from unselected D1 aphorism 1, not from D1Q001/D1Q010.",
+      "summary/claims.1: 'rather than external truth' / 'rather than objective validity' is unsupported; D2Q009 contains only 'First place is computed over a fixed pool.' The pool-vs-world contrast is in an unselected part of aphorism 9.",
+      "summary: merges D2Q002's two separate statements ('four instruments, not four witnesses' and 'fused because four were available') into one claim that convergence 'represents instrument availability'. That changes the relationship the source states.",
+      "claims.1: 'as instruments share inputs' turns the quote's definitional clause ('the word for instruments that share their input is one instrument') into a flat factual assertion; the explicit 'They read the same bytes' (aphorism 7) is not admissible.",
+      "counterpressure: the quote says 'the disclaimer is part of the finding' and does not attribute the disclaimer to the parser; that subject is changed. 'structural inferences are bounded by the instrument's design limitations' has no support in D1Q001.",
+      "counterpressure: the claim restates D1's own position and adds no substantive counterpoint, so it does not do the work of a counterpressure section.",
+      "limitations: the claim that seed/outcome is kept apart by 'directory discipline' attaches the wrong property to the wrong subject. D2 says directory discipline maintains the partition between generated and given (corpus vs commentary), not between seed and outcome.",
+      "limitations: cites quote IDs D1Q009 and D2Q008, which do not appear among the supplied evidence quotes; D2Q009 is again used for the unsupported 'rather than external truth' assertion.",
+      "Overall: the comparison of how the two sources organize structural evidence is thin. No qualifications from D2 such as 'would multiply confidence if the surfaces were independent' or 'may be the subject... or may simply be its vocabulary' are preserved in admissible support."
+    ],
+    "per_claim": [
+      {
+        "claim_id": "summary",
+        "grounded": false,
+        "issues": [
+          "'census data reflects the parser's limitations' unsupported by D1Q001/D1Q010",
+          "'theory' framing not in admissible quotes",
+          "'ranks depend on fixed pools rather than external truth' exceeds D2Q009, which only says first place is computed over a fixed pool",
+          "Conflates 'fused because four were available' with what convergence 'represents'"
+        ],
+        "rationale": "The D1 and D2 attributions match the source paths. D1Q001 ('parser≠document') supports the parser being distinct from the document. D1Q010 supports structure being pre-decided and not made by the writer. Neither quote mentions a census or parser 'limitations', and neither calls the parser a 'theory'. D2Q002 supports 'four instruments, not four witnesses' and 'fused because four were available'. But it states these as separate points, and the claim merges them into convergence 'representing availability'. D2Q009 contains only 'First place is computed over a fixed pool'. The contrast with external truth is not in the admissible quote.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.0",
+        "grounded": false,
+        "issues": [
+          "'census counts reflecting parser assumptions' has no admissible support",
+          "'structural theories' wording not in D1Q001/D1Q010",
+          "'writer's intent' slightly widens 'none of them were made by the writer'"
+        ],
+        "rationale": "D1Q010 ('Every tree the parser builds is a tree it was built to find... four decisions taken before the file was opened, and none of them were made by the writer') supports parsers imposing pre-decided structure that the writer did not choose. D1Q001 supports parser≠document. Neither admissible quote mentions census counts, so the census clause lacks support of its own. The quotes say the decisions were not made by the writer. They say nothing about the writer's 'intent', so that framing is a mild widening.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.1",
+        "grounded": false,
+        "issues": [
+          "'ranks reflect pool composition rather than objective validity' unsupported by D2Q009's fragment",
+          "'as instruments share inputs' turns a definitional clause into a factual causal premise"
+        ],
+        "rationale": "D2Q002 supports 'four instruments, not four witnesses'. Its clause 'the word for instruments that share their input is one instrument with four dials' is framed as a definition. The claim's causal 'as instruments share inputs' would need aphorism 7 ('They read the same bytes'), which is not admissible. D2Q009 says only 'First place is computed over a fixed pool'. It supports pool dependence but not the 'rather than objective validity' contrast, which comes from the unselected 'never yet about the world'.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "alternative",
+        "grounded": true,
+        "issues": [],
+        "rationale": "This is marked as INFERENCE and hedged ('might', 'remains unaddressed in the provided evidence'). D1Q001 says parser≠document. That sets the parser and the document apart but does not rule out the parser's assumptions sometimes matching implicit structure. The alternative is a bounded, clearly marked reading that does not contradict the quote or claim the source says this. It is acceptable as a speculative alternative limited to the admissible quote.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "counterpressure",
+        "grounded": false,
+        "issues": [
+          "Changes the subject: the quote says 'the disclaimer', not 'the parser's disclaimer'",
+          "'structural inferences are bounded by the instrument's design limitations' not in D1Q001",
+          "Gives no real counterpressure; it restates D1's thesis"
+        ],
+        "rationale": "D1Q001 says only 'the disclaimer is part of the finding' and never says whose disclaimer it is. In D1, the disclaimer is a lane's conformance-limit statement (aphorism 6), not the parser's. Calling it the parser's disclaimer shifts the property to a different subject. The added clause about inferences being bounded by the instrument's design limitations is not stated in the admissible quote. The claim also gives no counterpoint to the main claims.",
+        "source_attribution_correct": true
+      }
+    ],
+    "preserves_qualifications": false,
+    "rationale": "I checked each claim only against its admissible quotes. Several clauses rely on wording that sits in unselected parts of the source documents. The census and theory framing for D1 comes from aphorism 1; the pool-vs-world and same-bytes points for D2 come from aphorisms 9 and 7. None of these were quoted, so the claims overreach and add unsupported 'rather than external truth/objective validity' contrasts. The counterpressure claim changes the subject of 'the disclaimer' to 'the parser's disclaimer' and adds an unsupported clause about design limitations. It also gives no real counterpoint. One candidate limitation attaches directory discipline to the wrong distinction (seed/outcome instead of generated/given) and cites quote IDs that don't exist. Only the hedged alternative inference is acceptable. Decision: REVISE."
+  },
+  "reviewer": "SEPARATE_PROCESS_CONTEXT_ANTHROPIC_CLOUD_REVIEW"
+}

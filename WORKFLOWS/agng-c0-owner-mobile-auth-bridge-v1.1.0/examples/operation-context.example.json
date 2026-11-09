@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.1",
+  "documentClass": "AEN_C0_OPERATION_CONTEXT",
+  "rootId": "C0",
+  "endpointSubject": "agentastic://98C04EC8-C271-4A5E-8179-FCA33F789026/1BAB5740-A4A2-41E8-B91D-2C60BADD55CC/C0",
+  "observedAtUtc": "2026-08-14T00:00:00.000Z",
+  "epochId": "epoch_local_20260813_9cb592af",
+  "fence": 1,
+  "aenStatusSha256": "7777777777777777777777777777777777777777777777777777777777777777",
+  "authorityEvidenceState": "CLAIMED_NOT_ESTABLISHED_REQUIRES_AEN_MCP_READBACK",
+  "taskId": "task_synthetic_schema_fixture",
+  "acceptedCustody": [
+    {
+      "tokenId": "ct_00000000000000000000000000000000",
+      "taskId": "task_synthetic_schema_fixture",
+      "holderRoot": "C0",
+      "resource": "fs:/var/db/agng-owner-mobile-bridge/requests",
+      "mode": "WRITE",
+      "epochId": "epoch_local_20260813_9cb592af",
+      "fence": 1000,
+      "state": "ACCEPTED",
+      "expiresAtUtc": "2099-01-01T00:00:00.000Z"
+    }
+  ],
+  "authorizedOperations": [
+    "OPEN_MOBILE_REQUEST"
+  ],
+  "notes": "SYNTHETIC_SCHEMA_FIXTURE_NOT_AEN_READBACK_NOT_AUTHORITY"
+}

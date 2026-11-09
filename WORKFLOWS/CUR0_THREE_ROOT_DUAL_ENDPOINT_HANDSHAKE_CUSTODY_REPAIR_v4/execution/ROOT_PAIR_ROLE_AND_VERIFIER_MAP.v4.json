@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "4.0.0",
+  "documentClass": "CUR0_ROOT_PAIR_ROLE_AND_VERIFIER_MAP",
+  "status": "DIRECT_OWNER_AUTHORIZED_CURRENT_REPAIR_MAP",
+  "accountableRoot": "CUR0",
+  "externalFunctionRoot": "G0",
+  "pairs": [
+    {
+      "sealedOrdinal": 1,
+      "canonicalRootPair": "CUR0_A0",
+      "legacyPairLabel": "CLAUDE_CURSOR",
+      "parties": ["CUR0", "A0"],
+      "counterpartyRoot": "A0",
+      "canonicalVerifierRoot": "C0",
+      "recusedRoots": ["CUR0", "A0"]
+    },
+    {
+      "sealedOrdinal": 2,
+      "canonicalRootPair": "CUR0_C0",
+      "legacyPairLabel": "CURSOR_CODEX",
+      "parties": ["CUR0", "C0"],
+      "counterpartyRoot": "C0",
+      "canonicalVerifierRoot": "A0",
+      "recusedRoots": ["CUR0", "C0"]
+    },
+    {
+      "sealedOrdinal": 3,
+      "canonicalRootPair": "CUR0_G0",
+      "legacyPairLabel": "CURSOR_GROK",
+      "parties": ["CUR0", "G0"],
+      "counterpartyRoot": "G0",
+      "canonicalVerifierRoot": "A0",
+      "recusedRoots": ["CUR0", "G0"],
+      "g0RoleSeparation": {
+        "partyEndpoint": "MATERIALIZES_AND_READS_G0_PARTY_HANDSHAKE_AND_CUSTODY_STORE",
+        "boundedExternalExecutor": "EXECUTES_ONLY_EXACT_EXTERNAL_FUNCTION_ORDER",
+        "rolesInterchangeable": false,
+        "externalReceiptCanSatisfyPartyMaterialization": false
+      }
+    }
+  ],
+  "laws": {
+    "handshakeIncludesRootCustodyAllocation": true,
+    "peachCreatesSemanticOrCustodyEffect": false,
+    "partyMaterializationMustOccurAtBothEndpoints": true,
+    "endpointReadbackSchemaIdentical": "ROOT_PAIR_ENDPOINT_READBACK.v2",
+    "verifierVerdictPreSpecified": false,
+    "counterpartyMaterializationGlobalCounterDelta": 0,
+    "successorEpochReplacesRatherThanAddsRootPairs": true,
+    "completionGlobalCardinalities": [3, 3, 1],
+    "rootAllocationChangeIsTaskModulation": false
+  }
+}

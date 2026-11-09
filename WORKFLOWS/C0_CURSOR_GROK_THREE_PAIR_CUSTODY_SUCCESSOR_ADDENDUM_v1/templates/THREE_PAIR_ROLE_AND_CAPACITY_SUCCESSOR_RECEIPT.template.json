@@ -1,0 +1,218 @@
+{
+  "template": true,
+  "document_class": "NONAUTHORITATIVE_THREE_PAIR_ROLE_AND_CAPACITY_SUCCESSOR_RECEIPT_TEMPLATE",
+  "warning": "This template neither activates a principal nor grants a pen. A completed committed record admits only the exact inert program-scoped role and ceiling plan consumed by the later epoch-genesis transaction.",
+  "schema_version": "2.0.0",
+  "record_id": "FILL_UUID",
+  "program_id": "FILL_EXACT_NEW_THREE_PAIR_PROGRAM",
+  "program_epoch": "FILL_EXACT_NEW_THREE_PAIR_EPOCH",
+  "owner_three_pair_program_epoch_successor_intent_sha256": "FILL_FULL_SHA256",
+  "owner_intent_authenticated_envelope_sha256": "FILL_FULL_SHA256",
+  "owner_comprehensive_three_pair_ratification_receipt_sha256": "FILL_FULL_SHA256",
+  "owner_comprehensive_three_pair_ratification_authenticated_envelope_sha256": "FILL_FULL_SHA256",
+  "owner_comprehensive_historical_protocol_decision_map_sha256": "FILL_FULL_SHA256_MATCH_OWNER_INTENT",
+  "three_pair_schema_specialization_admission_receipt_sha256": "FILL_FULL_SHA256",
+  "schema_admission_authenticated_envelope_sha256": "FILL_FULL_SHA256",
+  "sealed_two_pair_base_package_manifest_sha256": "7a7d8197f9f6cbb477286ad2d7bf2a0d3c6e3184e4c4d81e4a893406e957bb20",
+  "role_scope": "EXACT_NEW_THREE_PAIR_PROGRAM_ONLY",
+  "exact_pair_set": [
+    "CLAUDE_CURSOR",
+    "CURSOR_CODEX",
+    "CURSOR_GROK"
+  ],
+  "later_or_fourth_pair_role_count": 0,
+  "cursor_role_and_capacity_row": "FILL_FULL_SHA256_MATCH_PRINCIPAL_ROLE_ROWS_CURSOR",
+  "grok_role_and_capacity_row": "FILL_FULL_SHA256_MATCH_PRINCIPAL_ROLE_ROWS_GROK",
+  "auditor_independence_readback_sha256": "FILL_FULL_SHA256",
+  "old_program_live_row_import_count": 0,
+  "principal_role_rows": {
+    "CLAUDE": {
+      "root_id": "FILL_EXACT_CLAUDE_MAIN_OPERATIVE_ROOT",
+      "program_role": "PAIR_PARTY_AND_BOUNDED_WORKFLOW_CUSTODIAN",
+      "pair_membership": [
+        "CLAUDE_CURSOR"
+      ],
+      "max_active_runtime_generations": 1,
+      "max_capacity_reserving_workflow_slots": 2,
+      "max_active_canonical_pair_writers": 1,
+      "current_runtime_required_before_program_activation": true
+    },
+    "CURSOR": {
+      "root_id": "CU0_CURSOR_HANDSHAKE_ROOT",
+      "program_role": "PAIR_PARTY_AND_BOUNDED_WORKFLOW_CUSTODIAN",
+      "pair_membership": [
+        "CLAUDE_CURSOR",
+        "CURSOR_CODEX",
+        "CURSOR_GROK"
+      ],
+      "max_concurrent_agent_sessions": 2,
+      "max_subagent_depth": 1,
+      "max_active_depth_zero_root_generations": 1,
+      "max_capacity_reserving_workflow_slots": 2,
+      "max_active_canonical_pair_writers": 1,
+      "auditor_session_is_read_only_nonparty_and_its_capacity_disposition_matches_owner_intent": true
+    },
+    "CODEX": {
+      "root_id": "C0_CODEX_MAIN_OPERATIVE_ROOT",
+      "program_role": "PAIR_PARTY_AND_BOUNDED_WORKFLOW_CUSTODIAN",
+      "pair_membership": [
+        "CURSOR_CODEX"
+      ],
+      "max_active_runtime_generations": 1,
+      "max_capacity_reserving_workflow_slots": 2,
+      "max_active_canonical_pair_writers": 1,
+      "current_runtime_required_before_program_activation": true
+    },
+    "GROK": {
+      "root_id": "G0_GROK_MAIN_OPERATIVE_ROOT",
+      "program_role": "CURSOR_GROK_PAIR_PARTY_AND_BOUNDED_WORKFLOW_CUSTODIAN",
+      "pair_membership": [
+        "CURSOR_GROK"
+      ],
+      "max_active_runtime_generations": 1,
+      "max_capacity_reserving_workflow_slots": 2,
+      "max_active_canonical_pair_writers": 1,
+      "prior_title_prior_handshake_or_unrelated_pen_is_not_current_runtime_identity_or_program_authority": true,
+      "fresh_native_runtime_generation_and_binding_required_before_program_activation": true,
+      "current_grok_execution_runtime_preflight_route_capacity_calibration_green_book_and_operational_authority_chain_required_before_program_activation": true,
+      "authority_outside_exact_cursor_grok_workflow_function_and_resource_scope": "NONE_UNDER_THIS_RECORD"
+    }
+  },
+  "unrelated_role_and_pen_preservation": {
+    "unrelated_grok_pen_capacity_authority_or_scheduling_row_read_or_modified_count": 0,
+    "unrelated_claude_codex_cursor_or_auditor_role_row_change_count": 0,
+    "program_scoped_capacity_rows_do_not_assert_zero_global_capacity": true,
+    "absence_of_a_current_program_runtime_is_not_encoded_as_a_global_zero_pen_or_retirement": true
+  },
+  "verifier_and_recusal_map": {
+    "CLAUDE_CURSOR": {
+      "pair_parties": [
+        "CLAUDE",
+        "CURSOR"
+      ],
+      "required_nonparty_verifier": "CODEX"
+    },
+    "CURSOR_CODEX": {
+      "pair_parties": [
+        "CURSOR",
+        "CODEX"
+      ],
+      "required_nonparty_verifier": "CLAUDE"
+    },
+    "CURSOR_GROK": {
+      "pair_parties": [
+        "CURSOR",
+        "GROK"
+      ],
+      "required_nonparty_verifier": "FILL_ONE_OF_CLAUDE_CODEX"
+    },
+    "cursor_grok_verifier_is_not_pair_party_authority_issuer_transition_broker_evidence_author_or_active_relevant_writer": true,
+    "unrelated_active_writer_verification_requires_current_same_snapshot_disjoint_scope_proof": true,
+    "verifier_unavailable_disposition": "FAIL_CLOSED"
+  },
+  "principal_ceiling_registry_plan": {
+    "registry_id": "FILL_EXACT_NEW_PROGRAM_PRINCIPAL_CAPACITY_REGISTRY",
+    "ceiling_key_derivation_schema_sha256": "FILL_FULL_SHA256",
+    "cursor_two_session_roster_and_two_slot_rows_are_global_within_this_program_not_per_pair": true,
+    "each_slot_or_pair_writer_acquire_renew_release_quarantine_or_retire_atomically_compares_and_updates_its_principal_row": true,
+    "capacity_reserving_states_include_active_quiescing_transfer_pending_reconciliation_reserved_and_unknown_quarantined": true,
+    "filled_record_may_raise_an_admitted_ceiling": false
+  },
+  "authority_guard_class_registry_plan": {
+    "canonical_authority_guard_classes": [
+      "DIRECT_OWNER_EPOCH_SUCCESSOR_AUTHORITY",
+      "ROOT_BOOTSTRAP_ACTIVATION_AUTHORITY",
+      "PROGRAM_RUNTIME_ACTIVATION_AUTHORITY",
+      "PREACTIVATION_ONBOARDING_AUTHORITY",
+      "OPERATIONAL_AUTHORITY",
+      "SAFETY_RECONCILIATION_AUTHORITY",
+      "RECOVERY_REATTESTATION_AUTHORITY",
+      "NONAUTHOR_EVIDENCE_VERIFIER_AUTHORITY",
+      "BROKER_EFFECT_AUTHORITY"
+    ],
+    "canonical_authority_guard_class_count": 9,
+    "authority_guard_class_alias_count": 0,
+    "every_row_has_exact_key_id_holder_or_issuer_scope_operation_allowlist_program_epoch_expiry_revocation_generation_revision_high_water_previous_event_and_initial_state": true,
+    "direct_owner_epoch_successor_row_is_current_before_transition_and_is_compared_not_recreated": true,
+    "all_other_successor_program_rows_are_inert_plans_until_the_epoch_transition_initializes_their_exact_registry_keys": true,
+    "broker_effect_authority_row_is_none_zero_effect_unless_a_separate_direct_owner_effect_program_is_admitted": true,
+    "plan_sha256": "FILL_FULL_SHA256_MATCH_OWNER_INTENT_SCHEMA_ADMISSION_AND_POLICY"
+  },
+  "runtime_generation_registry_plan": {
+    "registry_id": "FILL_EXACT_NEW_PROGRAM_RUNTIME_GENERATION_REGISTRY",
+    "single_active_generation_per_non_cursor_principal": true,
+    "single_active_depth_zero_cursor_root_generation": true,
+    "successor_generation_requires_prior_quarantine_or_authenticated_never_existed_nonmembership": true,
+    "material_runtime_rebind_requires_readiness_invalidation_and_frozen_gate_before_consumption": true,
+    "stop_quarantine_and_expiry_fence_every_held_resource_and_workflow_slot": true
+  },
+  "semantic_dependency_guard": {
+    "owner_intent_expected_status": "ACTIVE_UNREVOKED",
+    "owner_comprehensive_ratification_expected_registry_cas_result": "COMMITTED",
+    "owner_comprehensive_ratification_expected_registry_poststate": "OWNER_RATIFIED_CURRENT",
+    "owner_comprehensive_ratification_expected_verdict": "OWNER_RATIFIED_CURRENT",
+    "owner_comprehensive_ratification_expected_direct_owner_authority_state": "ACTIVE_UNREVOKED",
+    "owner_comprehensive_ratification_expected_registry_revision_high_water_previous_event_and_readback_sha256": "FILL_FULL_SHA256",
+    "owner_comprehensive_ratification_subject_envelope_semantic_tuple_and_expiry_match_owner_intent_exactly": true,
+    "schema_admission_expected_cas_result": "COMMITTED",
+    "schema_admission_expected_state": "ADMITTED_CURRENT",
+    "schema_admission_expected_bootstrap_schema_trust_anchor_poststate": "ABSORBED_BY_FINAL_68_CLASS_SCHEMA_ADMISSION",
+    "schema_admission_expected_pair_set": [
+      "CLAUDE_CURSOR",
+      "CURSOR_CODEX",
+      "CURSOR_GROK"
+    ],
+    "schema_admission_compiled_class_count_and_set": "68_EXACT_41_PLUS_14_PLUS_13_PAIRWISE_DISJOINT_UNION",
+    "owner_role_capacity_plan_every_principal_ceiling_and_historical_protocol_decision_map_match_exactly": true,
+    "historical_decision_map_exact_pair_count": 2,
+    "historical_decision_map_each_entry_is_import_with_exact_graph_and_recused_three_pair_nonauthor_verify_pass_or_rerun_required": true,
+    "historical_decision_does_not_change_any_principal_ceiling_or_create_a_runtime_slot_writer_or_live_role_row": true,
+    "schema_and_owner_receipts_authenticated_current_unwithdrawn_and_unexpired": true,
+    "dependency_status_value_identity_expiry_and_authority_map_sha256": "FILL_FULL_SHA256",
+    "compared_with_role_and_capacity_registry_cas_in_same_transaction": true,
+    "authoritative_dependency_readback_sha256": "FILL_FULL_SHA256"
+  },
+  "current_direct_owner_authority_guard": {
+    "guard_sha256": "FILL_FULL_SHA256",
+    "expected_owner_authority_state": "ACTIVE_UNREVOKED",
+    "expected_authority_registry_revision": "FILL_EXACT",
+    "expected_authority_registry_high_water": "FILL_EXACT",
+    "expected_authority_registry_previous_event_sha256": "FILL_FULL_SHA256",
+    "expected_revocation_set_sha256": "FILL_FULL_SHA256",
+    "trusted_time_source_and_clock_epoch_sha256": "FILL_FULL_SHA256",
+    "trusted_now_before_owner_intent_and_guard_expiry": true,
+    "same_transaction_authoritative_guard_readback_sha256": "FILL_FULL_SHA256"
+  },
+  "role_and_capacity_registry_cas": {
+    "registry_id": "FILL_EXACT_OWNER_CONTROLLED_ROLE_CAPACITY_PLAN_ADMISSION_REGISTRY_TARGETING_NEW_PROGRAM_NOT_V2_STATE_STORE",
+    "registry_key_sha256": "FILL_SHA256_OF_NEW_PROGRAM_EPOCH_AND_EXACT_ROLE_CAPACITY_MAP_NOT_THIS_RECEIPT",
+    "expected_state": "AUTHENTICATED_ABSENT_NEVER_USED",
+    "expected_nonmembership_proof_sha256": "FILL_FULL_SHA256",
+    "expected_revision": "FILL_EXACT",
+    "expected_high_water": "FILL_EXACT",
+    "expected_previous_event_sha256": "FILL_FULL_SHA256",
+    "operation": "INSTALL_EXACT_THREE_PAIR_ROLE_AND_CAPACITY_MAP",
+    "result": "FILL_ONE_OF_COMMITTED_NOT_COMMITTED_UNKNOWN_QUARANTINED",
+    "new_state_if_committed": "ADMITTED_PLAN_CURRENT_INERT",
+    "new_role_map_sha256_if_committed": "FILL_FULL_SHA256",
+    "new_capacity_map_sha256_if_committed": "FILL_FULL_SHA256",
+    "new_verifier_recusal_map_sha256_if_committed": "FILL_FULL_SHA256",
+    "new_control_event_id_if_committed": "FILL_EXACT_NOT_A_RECEIPT_OR_ENVELOPE_HASH",
+    "new_revision_if_committed": "FILL_EXACT_OR_NONE",
+    "new_high_water_if_committed": "FILL_EXACT_OR_NONE",
+    "observed_state_role_capacity_revision_high_water_and_event_or_unknown_sha256": "FILL_FULL_SHA256_OR_UNKNOWN",
+    "result_poststate_and_reservation_mapping": {
+      "COMMITTED": "ADMITTED_PLAN_CURRENT_INERT_EXACT_ROLE_CAPACITY_AND_VERIFIER_MAP_CONSUMABLE_BY_PROGRAM_GENESIS_ONLY_NO_LIVE_ROLE_OR_CAPACITY_ROW_EXISTS_YET",
+      "NOT_COMMITTED": "AUTHENTICATED_PREIMAGE_RETAINED_NO_ROLE_OR_CAPACITY_AUTHORITY_CREATED",
+      "UNKNOWN_QUARANTINED": "ROLE_CAPACITY_KEY_AND_INSTALL_NONCE_RESERVED_NO_RUNTIME_ACTIVATION_OR_RETRY_UNTIL_RECONCILIATION"
+    },
+    "owner_guard_schema_row_and_role_capacity_admission_plan_registry_update_share_one_transaction": true,
+    "authoritative_role_capacity_registry_readback_sha256": "FILL_FULL_SHA256"
+  },
+  "external_effect_count": 0,
+  "registry_cas_result": "FILL_ONE_OF_COMMITTED_NOT_COMMITTED_UNKNOWN_QUARANTINED_MATCH_ROLE_AND_CAPACITY_REGISTRY_CAS",
+  "authoritative_readback_sha256": "FILL_FULL_SHA256_MATCH_ROLE_AND_CAPACITY_REGISTRY_CAS",
+  "live_runtime_session_or_lease_created_count": 0,
+  "created_at_utc": "FILL_RFC3339",
+  "expires_at_utc": "FILL_RFC3339"
+}

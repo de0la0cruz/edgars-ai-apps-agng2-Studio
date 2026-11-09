@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "agng://sector12.5/complete-light-client-result/1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "status", "adapterNonce", "adapterInputSha256", "chain", "checkpoint", "targetHeight", "completeLightClient", "productInclusionProven", "gate4Pass", "green", "live", "trustingPeriodSeconds", "policySha256", "witnessResponseCount", "trustedHeight", "target", "witnesses", "providerDiagnostics", "errorCode"],
+  "properties": {
+    "schemaVersion": { "const": "1.0" },
+    "documentClass": { "const": "SECTOR12_5_COMPLETE_LIGHT_CLIENT_RESULT" },
+    "status": { "enum": ["COMPLETE_LIGHT_CLIENT_CRYPTOGRAPHICALLY_VERIFIED_EXECUTION", "COMPLETE_LIGHT_CLIENT_VERIFICATION_FAILED_CLOSED"] },
+    "adapterNonce": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "adapterInputSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "chain": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["chainId", "genesisSha256"],
+      "properties": {
+        "chainId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "genesisSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+      }
+    },
+    "checkpoint": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["height", "blockHash", "acceptedAtUtc", "ownerAcceptanceReceiptSha256"],
+      "properties": {
+        "height": { "type": "integer", "minimum": 1 },
+        "blockHash": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "acceptedAtUtc": { "type": "string", "format": "date-time" },
+        "ownerAcceptanceReceiptSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+      }
+    },
+    "targetHeight": { "type": "integer", "minimum": 2 },
+    "completeLightClient": { "type": "boolean" },
+    "productInclusionProven": { "const": false },
+    "gate4Pass": { "const": false },
+    "green": { "const": false },
+    "live": { "const": false },
+    "trustingPeriodSeconds": { "const": 86400 },
+    "policySha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "witnessResponseCount": { "type": "integer", "minimum": 0, "maximum": 2 },
+    "trustedHeight": { "type": "integer", "minimum": 0 },
+    "target": { "$ref": "#/$defs/headerEvidence" },
+    "witnesses": { "type": "array", "maxItems": 2, "items": { "$ref": "#/$defs/headerEvidence" } },
+    "providerDiagnostics": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/providerDiagnostic" }
+    },
+    "errorCode": { "type": ["string", "null"] }
+  },
+  "$defs": {
+    "headerEvidence": {
+      "type": ["object", "null"],
+      "properties": {
+        "domainId": { "enum": ["local", "air", "linode-chicago"] },
+        "role": { "enum": ["primary", "witness"] },
+        "height": { "type": "integer", "minimum": 1 },
+        "blockHash": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "appHash": { "type": "string", "pattern": "^[0-9a-f]*$" },
+        "validatorsHash": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "nextValidatorsHash": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+      },
+      "required": ["domainId", "role", "height", "blockHash", "appHash", "validatorsHash", "nextValidatorsHash"],
+      "additionalProperties": false
+    },
+    "providerDiagnostic": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["domainId", "height", "httpStatus", "attemptCount", "retryExhausted"],
+      "properties": {
+        "domainId": { "enum": ["local", "air", "linode-chicago"] },
+        "height": { "type": "integer", "minimum": 0 },
+        "httpStatus": { "enum": [429, 502, 504] },
+        "attemptCount": { "type": "integer", "minimum": 1, "maximum": 3 },
+        "retryExhausted": { "type": "boolean" }
+      }
+    }
+  }
+}

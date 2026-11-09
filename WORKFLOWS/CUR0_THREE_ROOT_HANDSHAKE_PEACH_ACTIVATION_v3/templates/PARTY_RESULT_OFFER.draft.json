@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "3.0.0",
+  "documentClass": "PARTY_TO_CUR0_RESULT_OFFER_DRAFT",
+  "resultOfferId": "FILL_CREATE_ONCE_RESULT_OFFER_ID",
+  "workOrderOfferId": "FILL_EXACT_PARENT_WORK_ORDER_OFFER_ID",
+  "actionId": "FILL_EXACT_ACTION_ID",
+  "senderRoot": "FILL_ONE_OF_A0_C0_G0",
+  "recipientRoot": "CUR0",
+  "senderEpoch": "FILL_AUTHENTICATED_SENDER_EPOCH",
+  "resultClass": "FILL_EXACT_RESULT_CLASS",
+  "resultPayloadSha256": "FILL_LOWERCASE_SHA256",
+  "authoritativeReadbackSha256": "FILL_LOWERCASE_SHA256",
+  "correlationId": "FILL_EXACT_CORRELATION_ID",
+  "semanticIdempotencyKey": "FILL_LOWERCASE_SHA256",
+  "issuedAtUtc": "FILL_RFC3339",
+  "expiresAtUtc": "FILL_RFC3339_AFTER_ISSUED_AT",
+  "acceptanceState": "PENDING_CUR0_RECEIVER",
+  "semanticOutcomeClaimedByTransport": false,
+  "secretMaterialIncluded": false
+}

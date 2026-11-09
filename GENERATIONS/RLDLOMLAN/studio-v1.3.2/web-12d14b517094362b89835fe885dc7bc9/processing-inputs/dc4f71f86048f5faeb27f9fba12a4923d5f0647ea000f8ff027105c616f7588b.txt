@@ -1,0 +1,232 @@
+Fill only these Owner decisions. Technical pins, provider alternation, source freezing, citations, admissions, and resource checks will be handled automatically.
+
+```text
+CERG-R(ASe)LDLOMLAN — AGNG2 OWNER QUESTIONNAIRE
+
+1. Run name
+AGNG2
+
+2. Primary question
+“What is __________________________________________?”
+
+3. Final deliverable
+Default: a structured series of:
+- aphorisms
+- aporias
+- metas
+- claims
+- protected voids
+- generated voids
+
+Changes/additions: __________________________________
+
+4. Semantic objective
+What must the result reveal, map, compare, or accomplish?
+
+____________________________________________________
+____________________________________________________
+
+Default: maximize corpus-supported rhizombic interconnection at the level of meanings—not merely words or lexical coincidence.
+
+5. Distinctions and disagreements
+Which tensions, disagreements, ambiguities, traditions, voices, or distinctions must remain separate?
+
+____________________________________________________
+____________________________________________________
+
+Default: preserve every corpus-supported disagreement; do not harmonize, resolve, or invent beyond the corpus.
+
+6. Source/body scope
+Choose one:
+
+[ ] Entire semantically relevant CERG-R(ASe)LDLOMLAN shared source archive
+[ ] Named subset: ___________________________________
+[ ] Exact documents only: ____________________________
+
+7. Externa
+
+CERG-R(ASe)LDLOMLAN — AGNG2 OWNER QUESTIONNAIRE
+
+1. Run name
+
+AGNG2
+
+⸻
+
+2. Primary question
+
+What are the unknown unknowns of the relationships among the para-real, the mixed, and the real, including all of their interconnections?
+
+More precisely: as the corpus presently stands, what remains unknown not merely as an acknowledged gap, but as an as-yet-unformulated problem, relation, contradiction, bridge, overlap, displacement, or possibility among the para-real, the mixed, and the real?
+
+The run should investigate not only each register in isolation but the relations among them: where they cross, blur, generate one another, resist one another, become mutually constitutive, falsely appear commensurable, or reveal distinctions not yet explicitly named. The object is therefore not simply to catalogue what the corpus already says about these three registers, but to discover what the corpus makes possible to ask once their semantic relations are treated as a system.
+
+⸻
+
+3. Final deliverable
+
+The final deliverable is Generations, produced as a structured series of:
+
+* aphorisms
+* aporias
+* metas
+* claims
+* protected voids
+* generated voids
+* short essays
+
+This is not to be written as a monograph.
+
+Nevertheless, the completed body should collectively attain the conceptual density, evidentiary sufficiency, internal architecture, and breadth of a monograph. It should contain enough arti
+
+culated structure that a full monograph could later be written from these materials alone without requiring the underlying conceptual investigation to be performed again.
+
+The individual forms should remain native to themselves rather than becoming disguised sections of a conventional book. Aphorisms should remain aphoristic; aporias should preserve genuine impasse or tension; claims should be explicit enough to test; metas should operate at the appropriate reflexive level; voids should retain their proper status; essays should develop a bounded point rather than absorb the entire argument.
+
+⸻
+
+4. Semantic objective
+
+The run must reveal, map, compare, generate, and test the semantic relationships among the para-real, the mixed, and the real, with special attention to relations not already explicitly formulated by the corpus.
+
+It must maximize corpus-supported rhizomic interconnection at the level of semantic meaning, not merely root words, terminology, lexical similarity, or coincidental verbal recurrence.
+
+The relevant unit is therefore not the word but the meaning-bearing relation: concepts, distinctions, implications, latent structures, phenomenological correspondences, modal relations, contradictions, echoes, inversions, dependencies, and productive discontinuities.
+
+The run should search especially for places where distant parts of the corpus illuminate one another without
+
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "C0_OWNER_REQUEST_CERG_RUN",
+  "createOnce": true,
+  "createdAtUtc": "2026-09-20T23:25:20Z",
+  "runName": "AGNG2",
+  "run_id": "agng2-para-real-mixed-real-20260920T232520Z",
+  "wave_set_id": "agng2-para-real-mixed-real-20260920T232520Z",
+  "question": "What are the unknown unknowns of the relationships among the para-real, the mixed, and the real, including all of their interconnections?",
+  "questionExpansion": [
+    "As the corpus presently stands, identify what remains unknown not merely as an acknowledged gap but as an as-yet-unformulated problem, relation, contradiction, bridge, overlap, displacement, or possibility among the para-real, the mixed, and the real.",
+    "Investigate each register and the relations among them: where they cross, blur, generate one another, resist one another, become mutually constitutive, falsely appear commensurable, or reveal distinctions not yet explicitly named.",
+    "Discover what the corpus makes possible to ask when the three registers are treated as a semantic system, including questions that have not previously become visible as absences."
+  ],
+  "deliverable": {
+    "kind": "GENERATIONS_RHIZOMIC_SEMANTIC_INQUIRY",
+    "notAMonograph": true,
+    "monographCapableConceptualFoundation": true,
+    "minimumSubstantiveEntries": 25,
+    "requiredForms": [
+      "APHORISM",
+      "APORIA",
+   
+
+const r = await tools.exec_command({
+  cmd: "jq -e '.runName == \"AGNG2\" and .deliverable.minimumSubstantiveEntries == 25 and .completionAuthority.stopAfterAuditedResultForOwnerReview == true and .completionAuthority.automaticExport == false and .authority.providerCall == false and .posture == \"PROPOSED_NOT_CANONICAL_NOT_APPROVED\"' .agng/state/c0/s13/agng2-para-real-mixed-real-20260920T232520Z/OWNER_REQUEST.AGNG2.v1.json && shasum -a 256 .agng/state/c0/s13/agng2-para-real-mixed-real-20260920T232520Z/OWNER_REQUEST.AGNG2.v1.json && wc -c < .agng/state/c0/s13/agng2-para-real-mixed-real-20260920T232520Z/OWNER_REQUEST.AGNG2.v1.json",
+  workdir: "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2",
+  yield_time_ms: 10000,
+  max_output_tokens: 2000
+});
+text(r.output);
+
+
+jq -e '.runName == "AGNG2" and .deliverable.minimumSubstantiveEntries == 25 and .completionAuthority.stopAfterAuditedResultForOwnerReview == true and .completionAuthority.automaticExport == false and .authority.providerCall == false and .posture == "PROPOSED_NOT_CANONICAL_NOT_APPROVED"' .agng/state/c0/s13/agng2-para-real-mixed-real-20260920T232520Z/OWNER_REQUEST.AGNG2.v1.json && shasum -a 256 .agng/state/c0/s13/agng2-para-real-mixed-real-20260920T232520Z/OWNER_REQUEST.AGNG2.v1.json && wc -c < .agng/state/c0/s13/agng2-para-real-mixed-real-20260920T232520Z/OWNER_REQUEST.AGNG2.v1.json
+
+OTHESIS_WITH_EXPLICIT_LIMIT","supports":["sse-3","spark-11","astsp:n-token","exchange-6"]
+    },
+    {
+      "id":"agng2-13","form":"APORIA","title":"The token and the living","text":"Without tokens, consequence cannot return; through tokens, the returned consequence may cease to be the event. How can a circuit learn without letting its memory replace what taught it?","status":"GENERATED_FROM_CORPUS_PRESSURE","supports":["spark-11","exchange-6"]
+    },
+    {
+      "id":"agng2-14","form":"CLAIM","title":"Charge is jurisdictionally strong and evidentially weak","text":"Para-real charge may power orientation while remaining prohibited from establishing facts about another person or the world. Its weakness as proof is not its weakness as motive.","status":"CORPUS_GROUNDED_SYNTHESIS","supports":["registry-6","exchange-1","sse-4","src-notgod6-49-69"]
+    },
+    {
+      "id":"agng2-15","form":"META","title":"Semantic authority is not a vote","text":"Repeated formulations do not automatically outweigh a single sentence whose support is stronger and whose distinction reorganizes the map. Rhizomic inquiry counts relations, not applause; it must also disclose when many labels occupy one evidentiary region.","status":"OWNER_BRACKET_AND_METHOD","supports":["owner-questionnaire-5","spark-8"]
+    },
+    {
+      "id":"agng2-16","form":"APHORISM","title":"Blur","text":"A boundary becomes produc
+
+
+ 
+  Ran 1 shell command 
+
+⏺ The edge exists: n-consequence → n-orientation · MAY_REVISE_FUTURE · GENERATED_RELATION. My resolver missed it only because ASTSP stores
+  source/target as separate fields — a notation mismatch, not invented attribution. Last checks.
+ 
+  Ran 1 shell command 
+
+⏺ The selection lists AntiGod v1.txt at 392974 B / a668f86a…, but the candidate cites a file at 220066 B / b6765fff…. Those are not the same
+  bytes. Checking whether the cited revision is admitted at all.
+ 
+  Ran 1 shell command 
+
+⏺ My concern dissolves — the selection admits 39 revisions, and the candidate's b6765fff… (220066 B) is among them; it's simply a different
+  file from AntiGod v1.txt (392974 B). I nearly filed a serious false finding by comparing against the first name-matching entry instead of
+  the full list. Final checks.
+
+  Ran 1 shell command  
+
+⏺ Two candidate findings. Checking both against the owner request before I call them.
+  
+  Final check on EDC identifiers and the questionnaire reference
+  ⎿  $ cd /Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2
+     D=".agng/state/c0/s13/agng2-para-real-mixed-real-20260920T232520Z"
+     echo "=== EDC-01..04 across the whole run dir + owner request ==="
+     grep -rlo "EDC-0[1-4]" "$D" GENERATIONS_WAREHOUSE/02_PRESENT/RLDLOMLAN_S13/LIVE/agng2-para-re…
+ 
+· Metamorphosing… (6m 36s · ↓ 22.5k tokens)
+                     
+
+{
+  "decision": null,
+  "missList": [
+    "EDC-01, EDC-03 and EDC-04 have no referent anywhere in the run evidence, so contract check 10 cannot be completed. Only EDC-02 appears, as a bare token in PROVIDER_ALTERNATION_RECONCILIATION.AGNG2.20260920T232722Z.v1.json with no accompanying definition.",
+    "Entry agng2-15 cites support reference 'owner-questionnaire-5', which resolves to nothing: no questionnaire artifact exists in the run directory, OWNER_REQUEST.AGNG2.v1.json contains no questionnaire, and its governingQuestions list has only THREE entries, so there is no item 5."
+  ],
+  "findings": null,
+  "revisionRequirements": null,
+  "nextExact": null,
+  "subject": null,
+  "candidate": null
+}
+a53e13f2610d9c56e63c4a035d31b72980a2718a7f450d0418f9692cbd03e551  .context/a0/M_A0_AGNG2_DESIGNATED_FINAL_AUDIT.20260921T004644Z.v1.json
+   17909 .context/a0/M_A0_AGNG2_DESIGNATED_FINAL_AUDIT.20260921T004644Z.v1.json
+
+
+0_VERDICT_IN_ONE_SENTENCE
+10_WHAT_THIS_VERDICT_DOES_NOT_DO
+1_AUTHORITY_AND_A_SEQUENCING_FACT_I_MUST_RECORD
+2_CURRENT_A0_ATTESTATION
+3_REHASH_BEFORE_AND_AFTER
+4_CHECK_3_FIVE_CLAIMS_AGAINST_EXACT_SOURCE_SLICES
+5_CHECKS_4_THROUGH_9_AND_11
+6_CHECK_10_PROVIDER_ALTERNATION_PASSES_AND_EDC_DOES_NOT
+7_NO_FORBIDDEN_CLAIM
+8_WHY_REVISE_AND_NOT_FAIL_OR_PASS
+9_AUDIT_LIMITS
+VERDICT
+auditTaskId
+auditedOnce
+createOnce
+documentClass
+exportAuthorized
+green
+holds
+injectedNotDone
+issuedAtUtc
+issuedAtUtcProvenance
+live
+missList
+noDuplicateAudit
+office
+path1Hold
+revisionLimit
+run_id
+schemaVersion
+{
+  "VERDICT": "REVISE",
+  "DECISION": null,
+  "missList": [
+    "EDC-01, EDC-03 and EDC-04 have no referent anywhere in the run evidence, so contract check 10 cannot be completed. Only EDC-02 appears, as a bare token in PROVIDER_ALTERNATION_RECONCILIATION.AGNG2.20260920T232722Z.v1.json with no accompanying definition.",
+    "Entry agng2-15 cites support reference 'owner-questionnaire-5', which resolves to nothing: no questionnaire artifact exists in the run directory, OWNER_REQUEST.AGNG2.v1.json contains no questionnaire, and its governingQuestions list has only THREE entries, so there is no item 5."
+  ],
+  "nextExact": null
+}

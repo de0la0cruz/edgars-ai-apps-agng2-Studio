@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "3.0.0",
+  "documentClass": "RECEIVER_PEACH_ACCEPTANCE_DRAFT",
+  "offerId": "FILL_EXACT_OFFER_ID",
+  "offerSha256": "FILL_LOWERCASE_SHA256",
+  "payloadSha256": "FILL_LOWERCASE_SHA256",
+  "correlationId": "FILL_EXACT_CORRELATION_ID",
+  "semanticIdempotencyKey": "FILL_LOWERCASE_SHA256",
+  "receiverRoot": "FILL_ONE_OF_CUR0_A0_C0_G0",
+  "receiverRole": "FILL_EXACT_RECEIVER_ROLE",
+  "receiverEpoch": "FILL_AUTHENTICATED_RECEIVER_EPOCH",
+  "verdict": "FILL_VERIFIED_ACCEPTED_ONLY_AFTER_ALL_GUARDS_PASS",
+  "exactBytesVerified": false,
+  "recipientAndEpochMatched": false,
+  "acceptedBeforeExpiry": false,
+  "authorityAndScopeMatched": false,
+  "transportEffectCount": 0,
+  "semanticOutcomeEstablished": false,
+  "emittedAtUtc": "FILL_RFC3339",
+  "secretMaterialIncluded": false
+}

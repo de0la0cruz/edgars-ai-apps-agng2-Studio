@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR10_RESOURCE_COMPATIBILITY_MATRIX",
+  "protocol": "AGNG-SECTOR10-COMPUTER-USE-CUSTODY/1.0.0",
+  "status": "CANDIDATE_NOT_ACTIVE",
+  "modes": ["SNAPSHOT_READ", "SHARED_READ", "EXCLUSIVE_WRITE", "EXCLUSIVE", "COUNTED"],
+  "rules": [
+    {"left": "SNAPSHOT_READ", "right": "SNAPSHOT_READ", "compatible": true},
+    {"left": "SNAPSHOT_READ", "right": "SHARED_READ", "compatible": true},
+    {"left": "SNAPSHOT_READ", "right": "EXCLUSIVE_WRITE", "compatible": true, "condition": "snapshot is immutable and revision-bound"},
+    {"left": "SNAPSHOT_READ", "right": "EXCLUSIVE", "compatible": true, "condition": "snapshot is immutable and cannot establish the concurrent mutation poststate"},
+    {"left": "SHARED_READ", "right": "SHARED_READ", "compatible": true},
+    {"left": "SHARED_READ", "right": "EXCLUSIVE_WRITE", "compatible": false},
+    {"left": "EXCLUSIVE_WRITE", "right": "EXCLUSIVE_WRITE", "compatible": false},
+    {"left": "EXCLUSIVE", "right": "ANY_NON_SNAPSHOT", "compatible": false},
+    {"left": "COUNTED", "right": "COUNTED", "compatible": true, "condition": "sum of units does not exceed resource capacity"}
+  ],
+  "resourceOverrides": [
+    {"kind": "GUI_SESSION", "mutationMode": "EXCLUSIVE", "observation": "snapshot only; never reused as poststate"},
+    {"kind": "PASTEBOARD", "mutationMode": "EXCLUSIVE", "v1Execution": "PARKED", "dependency": "future successor would also require GUI_SESSION"},
+    {"kind": "DISPLAY_CONFIGURATION", "mutationMode": "EXCLUSIVE"},
+    {"kind": "TERMINAL_INPUT", "mutationMode": "EXCLUSIVE_WRITE"},
+    {"kind": "DYNAMIC_TEMPLATE", "wildcardClaimAllowed": false, "exactRegistrationRequired": true}
+  ]
+}

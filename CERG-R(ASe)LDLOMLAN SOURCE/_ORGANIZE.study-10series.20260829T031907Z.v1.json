@@ -1,0 +1,54 @@
+{
+  "kind": "icloud-study-10series-funnel",
+  "ts": "20260829T031907Z",
+  "account": "iCloud",
+  "moved": 7703,
+  "by": {
+    "01 Courthouse": 58,
+    "02 Clinic": 2,
+    "03 Accounts": 89,
+    "07 Gallery": 1,
+    "08 Household": 28,
+    "10 Workshop": 43,
+    "Study Annex: NotGod\u2013AntiGod": 59,
+    "Study Annex: New Allocations": 308,
+    "Study Annex: Cadence": 105,
+    "Study Annex: Readings": 30,
+    "Study Annex: Para-Real": 14,
+    "Study Annex: Standalone Essays": 384,
+    "Study Annex: Dialogues": 273,
+    "Study Annex: Model Replies": 77,
+    "Study Annex: Spanish": 163,
+    "Study Annex: Lists": 66,
+    "Study Annex: Collected Notebooks": 172,
+    "Study Annex: Daily Entries": 825,
+    "Study Annex: Open Discourse": 2210,
+    "Study Annex: Format Scratch": 1792,
+    "Study Annex: Field Prose": 1004
+  },
+  "field_prose": 1069,
+  "study_left": 1,
+  "target": 2500,
+  "new_annexes": [
+    "Study Annex: Dialogues",
+    "Study Annex: Model Replies",
+    "Study Annex: Spanish",
+    "Study Annex: Lists",
+    "Study Annex: Open Discourse"
+  ],
+  "failures": [
+    {
+      "folder": "Study Annex: Format Scratch",
+      "error": "x-coredata://A95EB438-A18E-43C7-9012-72DA360D60B7/ICNote/p16343 :: Can\u2019t delete a locked note.\nx-coredata://A95EB438-A18E-43C7-9012-72DA360D60B7/ICNote/p16311 :: Can\u2019t delete a locked note."
+    },
+    {
+      "folder": "Study Annex: Format Scratch",
+      "error": "x-coredata://A95EB438-A18E-43C7-9012-72DA360D60B7/ICNote/p16378 :: Can\u2019t delete a locked note.\nx-coredata://A95EB438-A18E-43C7-9012-72DA360D60B7/ICNote/p16356 :: Can\u2019t delete a locked note."
+    },
+    {
+      "folder": "Study Annex: Field Prose",
+      "error": "x-coredata://A95EB438-A18E-43C7-9012-72DA360D60B7/ICNote/p16428 :: Can\u2019t delete a locked note.\nx-coredata://A95EB438-A18E-43C7-9012-72DA360D60B7/ICNote/p16441 :: Can\u2019t delete a locked note."
+    }
+  ],
+  "pages_moved": 0
+}

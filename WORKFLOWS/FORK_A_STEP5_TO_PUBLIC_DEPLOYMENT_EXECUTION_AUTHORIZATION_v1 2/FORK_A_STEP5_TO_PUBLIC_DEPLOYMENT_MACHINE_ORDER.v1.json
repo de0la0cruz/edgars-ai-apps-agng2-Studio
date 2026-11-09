@@ -1,0 +1,420 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "FORK_A_STEP5_TO_PUBLIC_DEPLOYMENT_MACHINE_ORDER",
+  "owner": "Edgar de la Cruz",
+  "activation": {
+    "mode": "AUTHENTICATED_OWNER_PASTE_OR_EXPLICIT_EXECUTE_INSTRUCTION",
+    "authorityClass": "DIRECT_OWNER_AUTHORIZED_STEP5_THROUGH_PUBLIC_PRODUCTION_DEPLOYMENT",
+    "ordinaryPhaseApprovalRequired": false,
+    "greenPhaseAutomaticallyAdvances": true,
+    "humanCeremonyDoesNotCreateNewDesignChoice": true
+  },
+  "fixedIdentity": {
+    "profile": "AGNG_AEN_VALUE_V1",
+    "chainId": "agng-aen-value-1",
+    "accountBech32Hrp": "agng",
+    "baseDenom": "aagng",
+    "displayDenom": "AGNG",
+    "displayExponent": 18,
+    "totalSupplyBaseUnits": "1000000000000000000000000",
+    "allocationCount": 7,
+    "d1aChainId": "agng-aen-devnet-1",
+    "d1aMustRemainDisjoint": true
+  },
+  "currentStatusIntegration": {
+    "observationDate": "2026-08-11",
+    "step1PublicBinding": "COMPLETE_REVERIFY_EXACT_LOCAL_BYTES",
+    "step2SourceProfile": "IMPLEMENTED_RUNTIME_UNWIRED_REVERIFY_EXACT_LOCAL_BYTES",
+    "step2StalePredicate": "step1_owner_hrp_and_seven_public_addresses_bound_FALSE_REQUIRES_CREATE_ONCE_SUCCESSOR_RECONCILIATION",
+    "step2OriginalRecordMustRemainImmutable": true,
+    "openProcessProbe": "processprobe.TestDarwinRealMachOProcessExecutableMatchesRetainedVnodeAndBytes",
+    "processProbeDisposition": "REPAIR_HERMETIC_FIXTURE_OR_HARNESS_NO_SKIP_NO_WEAKENING",
+    "hostGate": "V3_READY_DRAFT_NOT_ACTIVE_AWAITING_SUSTAINED_LOAD_BELOW_4_0",
+    "currentCustody": "OWNER_BOUND_ISOLATED_LOCAL_SIGNER_LOCAL_G1_ONLY",
+    "independentMultisigOrHardwareClaim": false,
+    "singleValidatorBftFaultTolerance": 0,
+    "publicMultiuserMutationGreen": false,
+    "realValueProductionGreen": false,
+    "netlifyCapability": "PROJECT_LOCAL_STUBBED_GLOBAL_BINARY_LIVE_MANAGED_DENY_ONLY_REQUIRES_EXACT_TEMPORARY_ACTIVATION",
+    "managedDenyBypassForbidden": true,
+    "eventA": "UNCONSUMED",
+    "eventB": "AVAILABLE_NOT_SELECTED",
+    "probeReceiptSha256": "5f0050641f1c3c3c8567e654678553dccad57219b2e89d8b91b655a18bfb08ee"
+  },
+  "requiredLineage": {
+    "step3Status": "STEP3_EXECUTABLE_FREEZE_GREEN",
+    "step4Status": "ACCEPT_EXACT_EXECUTABLE_VALUE_PROFILE_FREEZE_ONLY",
+    "step4CandidateDigestMustEqualDeploymentCandidate": true,
+    "step4NonEffectFieldsRemainHistoricallyTrue": true,
+    "thisOrderSuppliesSeparateDeploymentAuthority": true
+  },
+  "targetEndState": "FORK_A_PUBLIC_DEPLOYMENT_GREEN",
+  "productionTopology": {
+    "mode": "PUBLIC_READ_ONLY_PILOT_THEN_INDEPENDENT_VALIDATOR_PRODUCTION_WITH_OUTBOUND_BRIDGE",
+    "truthfulDescription": "READ_ONLY_UNTIL_PRODUCTION_CUSTODY_AND_VALIDATOR_INDEPENDENCE_ARE_PROVEN",
+    "netlifyRole": "PUBLIC_CLIENT_AND_OPTIONAL_NON_SIGNING_SERVER_FUNCTIONS",
+    "supabaseRole": "AUTH_APPLICATION_DATA_DURABLE_INTENT_QUEUE_AND_REPAIRABLE_LEDGER_PROJECTION",
+    "localApplicationRole": "OWNER_HOSTED_AI_APPLICATION_SERVICE_WITH_OUTBOUND_ONLY_PROVIDER_DATABASE_AND_LEDGER_CONNECTIONS",
+    "localHostRole": "INTEGRATION_NODE_AND_OUTBOUND_BRIDGE; PRODUCTION_VALIDATOR_ROLE_ONLY_IF_ADMITTED_AS_ONE_INDEPENDENT_FAILURE_DOMAIN",
+    "ledgerOfRecord": "AGNG_AEN_VALUE_V1_COMMITTED_CHAIN_STATE",
+    "validatorRpcPublic": false,
+    "unsafeRpcPublic": false,
+    "publicApplication": true,
+    "publicLedgerStatusViaBoundedGateway": true,
+    "interimTerminalState": "FORK_A_PUBLIC_READ_ONLY_PILOT_GREEN_AWAITING_PRODUCTION_CUSTODY",
+    "finalTerminalState": "FORK_A_PUBLIC_DEPLOYMENT_GREEN"
+  },
+  "autonomousDefaults": {
+    "providerResourceSelection": "REUSE_UNAMBIGUOUS_EXISTING_RESOURCE_ELSE_CREATE_IN_CURRENT_AUTHENTICATED_OWNER_ACCOUNT",
+    "spendPolicy": "FREE_OR_ALREADY_COVERED_PLAN_ONLY",
+    "customDomainRequiredForGreen": false,
+    "defaultPublicUrl": "NETLIFY_PRODUCTION_SUBDOMAIN",
+    "existingFrameworkPreserved": true,
+    "packageManagerAndLockfilePreserved": true,
+    "supabaseHostedPreferredUnless_EXISTING_ADMITTED_SELF_HOSTED": true,
+    "serviceManager": "DISCOVER_LAUNCHD_OR_SYSTEMD",
+    "secretsStore": "OS_KEYCHAIN_OR_PROVIDER_SECRET_STORE",
+    "productionDeployMethod": "COMPLY_WITH_LINKED_SITE_POLICY; GIT_ONLY_IF_ENFORCED_ELSE_EXPLICIT_NETLIFY_PRODUCTION_DEPLOY",
+    "rollbackOnCriticalFailure": true
+  },
+  "authorizedEffects": {
+    "sourceWritesInsideDeploymentCone": true,
+    "boundedLocalGitCommits": true,
+    "pushMergeOrTag": "ONLY_IF_REQUIRED_BY_EXISTING_NETLIFY_GIT_ONLY_PRODUCTION_WORKFLOW_AND_BOUND_TO_DEPLOYMENT_INTENT",
+    "dependencyInstall": true,
+    "localServiceInstall": true,
+    "localServiceStart": true,
+    "localServiceRestart": true,
+    "supabaseProjectCreateOrLink": true,
+    "supabaseMigrationApply": true,
+    "supabaseAuthRlsGrantConfiguration": true,
+    "netlifySiteCreateOrLink": true,
+    "netlifyPreviewDeploy": true,
+    "netlifyProductionDeploy": true,
+    "netlifyEnvironmentMutation": true,
+    "oneExactCanarySignAndBroadcast": "ONLY_AFTER_PRODUCTION_CUSTODY_GREEN_AND_VALIDATOR_INDEPENDENCE_GREEN",
+    "automaticRollback": true,
+    "publicValidatorRpc": false,
+    "postGenesisMint": false,
+    "burn": false,
+    "arbitraryLiveTransfers": false,
+    "paidPurchaseWithoutExactConfirmation": false,
+    "thirdPartyFundCustody": false,
+    "managedCapabilityFenceBypass": false,
+    "killUnrelatedOwnerWorkToMeetLoadGate": false
+  },
+  "exactCanary": {
+    "sourceAllocationClass": "DEVNET_LIQUIDITY_FIXTURE",
+    "destinationAllocationClass": "DEVELOPER_CONTRIBUTOR_ALLOCATION",
+    "denom": "aagng",
+    "amountBaseUnits": "1",
+    "maximumFeeBaseUnits": "1000000000000",
+    "feeMustAlsoEqualMinimumAdmittedPolicy": true,
+    "idempotencyKeyMode": "SHA256_DEPLOYMENT_ID_SOURCE_DESTINATION_AMOUNT_CHAIN_ID",
+    "requiredCommittedCount": 1,
+    "allowedDuplicateCommittedCount": 0,
+    "unknownOutcomeRetryForbiddenUntilReconciled": true,
+    "totalSupplyMustRemainExact": true
+  },
+  "secretBoundary": {
+    "browserAllowed": [
+      "SUPABASE_URL",
+      "SUPABASE_PUBLISHABLE_KEY_OR_LEGACY_ANON_KEY",
+      "PUBLIC_CHAIN_ID",
+      "PUBLIC_APPLICATION_VERSION"
+    ],
+    "browserForbidden": [
+      "SUPABASE_SECRET_KEY",
+      "SUPABASE_SERVICE_ROLE_KEY",
+      "DATABASE_PASSWORD_OR_CONNECTION_STRING",
+      "NETLIFY_AUTH_TOKEN",
+      "BRIDGE_SECRET",
+      "ACCOUNT_PRIVATE_KEY",
+      "VALIDATOR_PRIVATE_KEY",
+      "NODE_PRIVATE_KEY",
+      "MNEMONIC_SEED_KEYSTORE_OR_RECOVERY_PHRASE"
+    ],
+    "gitSecretCount": 0,
+    "publicEvidenceSecretCount": 0,
+    "transcriptSecretCount": 0
+  },
+  "supabaseLaw": {
+    "verifyCurrentChangelogAndCliHelp": true,
+    "supportedNodeRuntime": "PINNED_NODE_22_OR_LATER_IF_REQUIRED_BY_CURRENT_SUPABASE_JS",
+    "migrationHistoryRequired": true,
+    "everyExposedTableRlsEnabled": true,
+    "explicitDataApiGrantsRequired": true,
+    "authenticatedRoleAloneIsInsufficient": true,
+    "updatePoliciesRequireUsingAndWithCheck": true,
+    "twoPrincipalIsolationTestRequired": true,
+    "securityAdvisorNoUnresolvedCriticalOrError": true,
+    "serviceRoleInBrowser": false,
+    "chainEffectClaimWithoutChainReadback": false
+  },
+  "netlifyLaw": {
+    "verifyCurrentCliHelp": true,
+    "previewBeforeProduction": true,
+    "respectGitOnlyProductionEnforcement": true,
+    "contextAndScopeSpecificEnvironmentVariables": true,
+    "secretScanningEnabled": true,
+    "productionBuildMustEqualAdmittedHash": true,
+    "httpsPublicProbeRequired": true,
+    "previousGreenDeployRollbackTargetRequired": true
+  },
+  "blockchainLaw": {
+    "acceptedBinaryAndGenesisOnly": true,
+    "distinctProductionHome": true,
+    "validatorRpcLoopbackOrPrivate": true,
+    "unsafeRpcDisabled": true,
+    "validatorKeyAndLastSignStateSingleWriter": true,
+    "unsafeResetForbidden": true,
+    "genesisReplacementForbidden": true,
+    "d1aMixingForbidden": true,
+    "startOnBootAndRestartRequired": true,
+    "heightContinuityAndAppHashReadbackRequired": true,
+    "supplyAndSevenAllocationConservationRequired": true
+  },
+  "bridgeLaw": {
+    "networkDirection": "OUTBOUND_FROM_OWNER_HOST_ONLY",
+    "publicInboundRpcToLocalHost": false,
+    "intentStates": [
+      "PENDING",
+      "CLAIMED",
+      "BROADCAST",
+      "COMMITTED",
+      "REJECTED",
+      "RECONCILIATION_REQUIRED"
+    ],
+    "claimLeaseRequired": true,
+    "idempotencyRequired": true,
+    "sequenceAndPrebalanceCompareRequired": true,
+    "unknownOutcomeQuarantineRequired": true,
+    "authoritativeChainReadbackRequired": true,
+    "projectionRepairRequired": true,
+    "restartRecoveryRequired": true
+  },
+  "phases": [
+    {
+      "id": "S4_5_STATUS_HOST_AND_CAPABILITY_RECONCILIATION",
+      "precondition": "AUTHORIZATION_ACTIVATED",
+      "actions": [
+        "REVERIFY_STEP1_PUBLIC_BINDING_AND_STEP2_SOURCE_RESULT",
+        "CREATE_IMMUTABLE_STEP2_SUCCESSOR_STATUS_RECEIPT_WITHOUT_EDITING_ORIGINAL",
+        "REPAIR_PROCESSPROBE_WITH_HERMETIC_FIXTURE_OR_EXACT_SERVICE_HARNESS",
+        "RUN_FULL_REQUIRED_AEN_SUITE_AND_SEAL_INVENTORY",
+        "WAIT_FOR_AND_PROVE_V3_SUSTAINED_LOAD_BELOW_4_0_WITHOUT_KILLING_UNRELATED_OWNER_WORK",
+        "OBTAIN_EXACT_TIME_BOUNDED_NETLIFY_CAPABILITY_ACTIVATION_WITHOUT_USING_GLOBAL_BINARY_AS_BYPASS",
+        "PRESERVE_EVENT_A_AND_EVENT_B_UNLESS_EXACT_OPERATION_SELECTS_ONE"
+      ],
+      "output": "STEP4_5_STATUS_HOST_AND_CAPABILITY_EVIDENCE.v1.json",
+      "green": "STEP4_5_STATUS_HOST_AND_CAPABILITY_GREEN"
+    },
+    {
+      "id": "S5_0_VERIFY_AND_BIND_LINEAGE",
+      "precondition": "STEP4_5_STATUS_HOST_AND_CAPABILITY_GREEN",
+      "actions": [
+        "VERIFY_THIS_PACKAGE_AND_EMBEDDED_STEP3_STEP4_PACKAGE",
+        "DISCOVER_REAL_REPOSITORY_AND_APPLICABLE_LOCAL_INSTRUCTIONS",
+        "LOCATE_EXACT_STEP3_RESULT_AND_STEP4_ACCEPTANCE",
+        "VERIFY_ACCEPTED_DIGEST_SET_AGAINST_ACTUAL_BINARY_GENESIS_SOURCE_AND_EVIDENCE",
+        "CREATE_ISOLATED_DEPLOYMENT_WORKTREE_AND_DURABLE_RUN_JOURNAL"
+      ],
+      "output": "STEP5_ACCEPTED_LINEAGE_RECEIPT.v1.json"
+    },
+    {
+      "id": "S5_1_DISCOVER_AND_FREEZE_DEPLOYMENT_INTENT",
+      "precondition": "ACCEPTED_STEP3_STEP4_LINEAGE_VERIFIED",
+      "actions": [
+        "DISCOVER_OS_ARCH_SERVICE_MANAGER_POWER_AVAILABILITY_FIREWALL_AND_KEYCHAIN",
+        "DISCOVER_APP_FRAMEWORK_LOCKFILE_BUILD_TEST_AND_CURRENT_HOSTING_LINKS",
+        "DISCOVER_NETLIFY_AUTH_TEAM_SITE_DEPLOY_POLICY_AND_EXISTING_URL",
+        "DISCOVER_SUPABASE_AUTH_ORG_PROJECT_CLI_VERSION_DATA_API_SETTING_AND_MIGRATION_STATE",
+        "RECHECK_SUPABASE_CHANGELOG_AND_NETLIFY_SUPABASE_CLI_HELP",
+        "SELECT_AUTONOMOUS_DEFAULTS_OR_RECORD_TRUE_EXTERNAL_CEREMONY",
+        "CREATE_IMMUTABLE_DEPLOYMENT_INTENT_WITH_TOPOLOGY_TARGETS_HASHES_ROLLBACK_AND_EXPIRY"
+      ],
+      "output": "FORK_A_STEP5_DEPLOYMENT_INTENT.v1.json",
+      "green": "STEP5_DEPLOYMENT_INTENT_GREEN"
+    },
+    {
+      "id": "S5_5_PRODUCTION_CUSTODY_AND_VALIDATOR_INDEPENDENCE",
+      "precondition": "STEP5_DEPLOYMENT_INTENT_GREEN",
+      "actions": [
+        "ESTABLISH_HARDWARE_BACKED_OR_INDEPENDENT_MULTISIG_CUSTODY_FOR_ALL_KEY_BACKED_VALUE_ROLES",
+        "ESTABLISH_RECOVERY_QUORUM_SEPARATION_OF_DUTIES_AND_ZERO_SECRET_EXPORT",
+        "ADMIT_INDEPENDENT_VALIDATOR_IDENTITIES_FAILURE_DOMAINS_AND_ATTESTERS_UNDER_LOCAL_V2_SECTION_B9",
+        "PROVE_BFT_FAULT_TOLERANCE_AT_LEAST_ONE_AND_NO_DUPLICATE_VALIDATOR_KEY_OR_SIGN_STATE",
+        "IF_ANY_ADDRESS_IDENTITY_GENESIS_OR_DIGEST_CHANGED_REPEAT_STEP1_STEP3_STEP4",
+        "CREATE_REPLACEMENT_IMMUTABLE_DEPLOYMENT_INTENT_BINDING_EXACT_CUSTODY_AND_VALIDATOR_MANIFESTS",
+        "RUN_INDEPENDENT_CUSTODY_AND_VALIDATOR_AUDIT"
+      ],
+      "externalCeremonyBehavior": "INITIATE_EXACT_HARDWARE_PARTICIPANT_PROVIDER_OR_PAID_HOST_CEREMONY_COMPLETE_ALL_SAFE_WORK_AND_RESUME_AUTOMATICALLY",
+      "outputs": [
+        "FORK_A_PRODUCTION_CUSTODY_EVIDENCE.v1.json",
+        "FORK_A_VALIDATOR_INDEPENDENCE_EVIDENCE.v1.json"
+      ],
+      "green": "PRODUCTION_CUSTODY_AND_VALIDATOR_INDEPENDENCE_GREEN"
+    },
+    {
+      "id": "S6_PRODUCTION_BLOCKCHAIN",
+      "precondition": "STEP5_DEPLOYMENT_INTENT_GREEN_FOR_LOCAL_INTEGRATION; PRODUCTION_CUSTODY_AND_VALIDATOR_INDEPENDENCE_GREEN_FOR_VALUE_BEARING_PRODUCTION",
+      "actions": [
+        "CREATE_DISTINCT_PRODUCTION_HOME_AND_BACKUP",
+        "INSTALL_EXACT_ACCEPTED_BINARY_GENESIS_AND_CONFIG",
+        "INSTALL_SECURE_KEY_PERMISSIONS_OR_AVAILABLE_SECURE_SIGNER_WITHOUT_SECRET_EXPORT",
+        "CONFIGURE_LOOPBACK_RPC_UNSAFE_RPC_DISABLED_AND_EXACT_P2P",
+        "INSTALL_LAUNCHD_OR_SYSTEMD_SERVICE_HEALTH_LOG_ROTATION_AND_RESTART",
+        "START_AND_PROVE_FINALIZED_HEIGHT_APP_HASH_CHAIN_ID_VALIDATOR_SUPPLY_BALANCES_AND_SEQUENCES",
+        "STOP_RESTART_AND_PROVE_HEIGHT_AND_SIGN_STATE_CONTINUITY",
+        "RUN_BIDIRECTIONAL_D1A_VALUE_PROFILE_MISMATCH_TESTS"
+      ],
+      "output": "STEP6_PRODUCTION_BLOCKCHAIN_EVIDENCE.v1.json",
+      "green": "STEP6_PRODUCTION_BLOCKCHAIN_GREEN"
+    },
+    {
+      "id": "S7_SUPABASE_PRODUCTION",
+      "precondition": "STEP6_PRODUCTION_BLOCKCHAIN_GREEN",
+      "actions": [
+        "CREATE_OR_LINK_EXACT_SUPABASE_PROJECT_WITHOUT_NEW_PAID_COMMITMENT",
+        "CREATE_LOCAL_MIGRATIONS_USING_CURRENT_CLI_DISCOVERED_COMMANDS",
+        "IMPLEMENT_AUTH_APPLICATION_INTENT_RECEIPT_PROJECTION_PRIVATE_CLAIM_AND_AUDIT_DATA_MODEL",
+        "ENABLE_RLS_AND_EXPLICIT_LEAST_PRIVILEGE_GRANTS",
+        "IMPLEMENT_PRECISE_OWNERSHIP_BRIDGE_AND_ADMIN_POLICIES_WITH_USING_AND_WITH_CHECK",
+        "RUN_LOCAL_MIGRATION_ROLLFORWARD_TESTS_AND_TWO_PRINCIPAL_BOLA_IDOR_TESTS",
+        "APPLY_PRODUCTION_MIGRATIONS_AND_VERIFY_ACTUAL_DATA_API_BEHAVIOR",
+        "RUN_SECURITY_AND_PERFORMANCE_ADVISORS_AND_RESOLVE_CRITICAL_ERROR_FINDINGS",
+        "SEAL_SCHEMA_MIGRATION_PROJECT_AND_POLICY_HASHES"
+      ],
+      "output": "STEP7_SUPABASE_PRODUCTION_EVIDENCE.v1.json",
+      "green": "STEP7_SUPABASE_PRODUCTION_GREEN"
+    },
+    {
+      "id": "S8_LOCAL_LEDGER_BRIDGE",
+      "precondition": "STEP7_SUPABASE_PRODUCTION_GREEN",
+      "actions": [
+        "DISCOVER_AND_PRESERVE_EXISTING_LOCAL_AI_APPLICATION_RUNTIME_AND_MODEL_INTEGRATION",
+        "IMPLEMENT_OUTBOUND_APPLICATION_JOB_RESULT_AND_HEALTH_FLOW_WITHOUT_PUBLIC_INBOUND_LEDGER_RPC",
+        "IMPLEMENT_OUTBOUND_ONLY_BRIDGE_WITH_LEAST_PRIVILEGE_IDENTITY",
+        "IMPLEMENT_DURABLE_CLAIM_LEASE_IDEMPOTENCY_SEQUENCE_PREBALANCE_EXPIRY_AND_POLICY_CHECKS",
+        "INVOKE_LOCAL_SIGNER_WITHOUT_EXPORTING_SECRET_MATERIAL",
+        "IMPLEMENT_BROADCAST_UNKNOWN_QUARANTINE_CHAIN_READBACK_AND_PROJECTION_REPAIR",
+        "INSTALL_SERVICE_WITH_KEYCHAIN_LOGGING_HEALTH_RESTART_AND_MAINTENANCE_MODE",
+        "TEST_DUPLICATE_DELIVERY_CRASH_BEFORE_AND_AFTER_BROADCAST_RESTART_AND_RECONCILIATION",
+        "TEST_LOCAL_AI_APPLICATION_REQUEST_RESULT_RESTART_AUTHORIZATION_AND_ZERO_SECRET_PUBLICATION",
+        "PROVE_ZERO_PUBLIC_INBOUND_RPC"
+      ],
+      "output": "STEP8_LEDGER_BRIDGE_EVIDENCE.v1.json",
+      "green": "STEP8_LEDGER_BRIDGE_GREEN"
+    },
+    {
+      "id": "S9_NETLIFY_PREVIEW_AND_READ_ONLY_PILOT",
+      "precondition": "STEP8_LEDGER_BRIDGE_GREEN",
+      "actions": [
+        "IMPLEMENT_PUBLIC_APP_AUTH_INTENT_STATUS_CHAIN_STATUS_RECEIPT_AND_MAINTENANCE_STATES",
+        "BIND_ONLY_PUBLIC_SUPABASE_AND_CHAIN_CONFIGURATION_IN_BROWSER",
+        "RUN_LOCKFILE_INSTALL_BUILD_UNIT_BROWSER_RLS_AUTH_A11Y_RESPONSIVE_AND_SECURITY_HEADER_TESTS",
+        "SCAN_SOURCE_BUILD_AND_SOURCEMAPS_FOR_SECRETS",
+        "CREATE_OR_LINK_NETLIFY_SITE_AND_SET_EXACT_CONTEXT_SCOPED_VARIABLES",
+        "DEPLOY_PREVIEW_USING_LINKED_SITE_POLICY",
+        "RUN_PREVIEW_E2E_WITH_NO_LIVE_BROADCAST_AND_VERIFY_ROLLBACK_TARGET",
+        "IF_PRODUCTION_CUSTODY_OR_VALIDATOR_INDEPENDENCE_NOT_GREEN_PUBLISH_READ_ONLY_PILOT_WITH_ZERO_VALUE_INTENT_SIGN_BROADCAST_OR_FUNDING_CAPABILITY",
+        "VERIFY_READ_ONLY_PILOT_PUBLIC_HTTPS_AUTH_STATUS_AND_MUTATION_DENIAL"
+      ],
+      "output": "STEP9_NETLIFY_PREVIEW_EVIDENCE.v1.json",
+      "green": "STEP9_NETLIFY_PREVIEW_GREEN"
+    },
+    {
+      "id": "S10_PRODUCTION_CUTOVER_AND_CANARY",
+      "precondition": "STEP9_NETLIFY_PREVIEW_GREEN_AND_ROLLBACK_READY_AND_PRODUCTION_CUSTODY_GREEN_AND_VALIDATOR_INDEPENDENCE_GREEN",
+      "actions": [
+        "FENCE_BUILD_MIGRATIONS_SERVICE_CONFIG_PROVIDER_IDS_PRODUCTION_URL_AND_ROLLBACK",
+        "VERIFY_BLOCKCHAIN_SUPABASE_BRIDGE_AND_SIGNER_HEALTH",
+        "PUBLISH_EXACT_NETLIFY_PRODUCTION_DEPLOY_USING_SITE_POLICY",
+        "VERIFY_PUBLIC_HTTPS_AUTH_APPLICATION_STATUS_AND_LEDGER_STATUS",
+        "CREATE_EXACT_CANARY_INTENT_WITH_BOUND_STEP1_ADDRESSES_AND_IDEMPOTENCY_KEY",
+        "SIGN_BROADCAST_ONCE_AND_RECONCILE_UNKNOWN_BEFORE_ANY_RETRY",
+        "REQUIRE_ONE_COMMIT_HEIGHT_TX_HASH_RECEIPT_PRE_POST_BALANCES_SEQUENCE_UNCHANGED_SUPPLY_AND_PROJECTION",
+        "VERIFY_PUBLIC_UI_DISPLAYS_EXACT_COMMITTED_RECEIPT",
+        "AUTOMATICALLY_ROLLBACK_OR_ISOLATE_ON_ANY_CRITICAL_FAILURE"
+      ],
+      "output": "STEP10_PUBLIC_CUTOVER_AND_CANARY_EVIDENCE.v1.json",
+      "green": "STEP10_PUBLIC_CUTOVER_GREEN"
+    },
+    {
+      "id": "S11_STABILIZATION_AND_FINALIZATION",
+      "precondition": "STEP10_PUBLIC_CUTOVER_GREEN",
+      "actions": [
+        "RUN_BOUNDED_STABILIZATION_WINDOW_WITH_PUBLIC_CHAIN_QUEUE_BRIDGE_DATABASE_AND_SITE_PROBES",
+        "PROVE_HOST_REBOOT_OR_EQUIVALENT_SERVICE_RESTART_RECOVERY",
+        "PROVE_BACKUP_READABILITY_PROJECTION_REPAIR_MAINTENANCE_MODE_AND_PREVIOUS_DEPLOY_ROLLBACK",
+        "RUN_FINAL_PROVIDER_ADVISORS_SECRET_SCAN_AND_PUBLIC_BUNDLE_SCAN",
+        "CREATE_DEPLOYMENT_EVIDENCE_INDEX_AND_RUN_INDEPENDENT_FINALIZER",
+        "SEAL_PUBLIC_URLS_PROVIDER_IDS_SERVICE_IDS_HASHES_CANARY_RECOVERY_AND_MONITORING"
+      ],
+      "output": "FORK_A_PUBLIC_DEPLOYMENT_RESULT.v1.json",
+      "green": "FORK_A_PUBLIC_DEPLOYMENT_GREEN"
+    }
+  ],
+  "greenPredicates": {
+    "accepted_step3_step4_lineage_verified": true,
+    "step2_successor_status_reconciled": true,
+    "hermetic_host_processprobe_and_capability_green": true,
+    "production_custody_green": true,
+    "validator_independence_green": true,
+    "production_blockchain_service_green": true,
+    "supabase_migrations_rls_grants_auth_green": true,
+    "local_bridge_idempotency_and_restart_green": true,
+    "netlify_preview_and_production_green": true,
+    "exact_one_canary_committed_and_projected": true,
+    "public_https_application_and_ledger_readback_green": true,
+    "rollback_backup_monitoring_and_reboot_recovery_green": true,
+    "zero_secret_or_cross_profile_effect": true
+  },
+  "automaticRollbackTriggers": [
+    "PUBLIC_SITE_OR_AUTH_CRITICAL_HEALTH_FAILURE",
+    "CHAIN_HEIGHT_OR_APP_HASH_STALL",
+    "BRIDGE_DUPLICATE_OR_UNKNOWN_WITHOUT_QUARANTINE",
+    "SUPPLY_OR_CANARY_BALANCE_MISMATCH",
+    "RLS_CROSS_PRINCIPAL_ACCESS",
+    "SECRET_IN_SOURCE_BUILD_LOG_OR_PUBLIC_RESPONSE",
+    "DEPLOYED_HASH_DIFFERS_FROM_INTENT",
+    "D1A_VALUE_PROFILE_MIXING",
+    "VALIDATOR_RPC_OR_UNSAFE_RPC_PUBLICLY_REACHABLE"
+  ],
+  "trueExternalCeremonies": [
+    "PROVIDER_OAUTH_MFA_CAPTCHA_OR_ACCOUNT_RECOVERY",
+    "PROVIDER_TERMS_IDENTITY_TAX_OR_BILLING_CONFIRMATION",
+    "HARDWARE_SIGNER_SECURE_ENCLAVE_OR_OS_KEYCHAIN_PHYSICAL_CONFIRMATION",
+    "UNAPPROVED_PAID_PURCHASE",
+    "INDEPENDENT_MULTISIG_PARTICIPANT_ACCEPTANCE",
+    "INDEPENDENT_VALIDATOR_OPERATOR_ACCEPTANCE_OR_PAID_HOST_CONFIRMATION",
+    "MANAGED_NETLIFY_CAPABILITY_ACTIVATION"
+  ],
+  "terminalBlockers": [
+    "NO_EXACT_GREEN_STEP3_STEP4_FREEZE",
+    "REAL_REPOSITORY_OR_REQUIRED_LOCAL_STATE_INACCESSIBLE",
+    "UNRECOVERABLE_SOURCE_CHAIN_OR_SIGN_STATE_CORRUPTION",
+    "CONFIRMED_SECRET_OR_SECURITY_INCIDENT_REQUIRING_OWNER_RESPONSE",
+    "UNAVOIDABLE_PAID_RESOURCE_WITHOUT_EXACT_CONFIRMATION",
+    "REQUIRED_PROVIDER_OR_PHYSICAL_AUTHENTICATION_PENDING",
+    "PRODUCTION_CUSTODY_HARDWARE_OR_MULTISIG_CEREMONY_PENDING_AFTER_READ_ONLY_PILOT",
+    "INDEPENDENT_VALIDATOR_ENROLLMENT_OR_FAILURE_DOMAIN_PENDING_AFTER_READ_ONLY_PILOT",
+    "V3_HERMETIC_HOST_LOAD_GATE_NOT_SUSTAINABLY_GREEN",
+    "MANAGED_NETLIFY_CAPABILITY_ACTIVATION_NOT_GRANTED"
+  ],
+  "forbiddenShortcuts": [
+    "CLAIM_DEPLOYED_FROM_CONFIGURATION_ONLY",
+    "CLAIM_CHAIN_COMMIT_FROM_HTTP_OR_DATABASE_SUCCESS_ONLY",
+    "PUBLIC_VALIDATOR_OR_UNSAFE_RPC",
+    "DISABLE_RLS_SECRET_SCAN_OR_DEPLOYMENT_POLICY_TO_FORCE_GREEN",
+    "LOG_OR_EXPORT_SECRET_MATERIAL",
+    "RESET_CHAIN_REPLACE_GENESIS_OR_COPY_STALE_SIGN_STATE",
+    "REBROADCAST_UNKNOWN_TRANSACTION",
+    "MINT_OR_MOVE_VALUE_BEYOND_EXACT_CANARY",
+    "CALL_SINGLE_VALIDATOR_NETWORK_DECENTRALIZED",
+    "ENABLE_PUBLIC_MUTATION_OR_CANARY_WITH_CURRENT_LOCAL_SIGNER_OR_SINGLE_VALIDATOR",
+    "BYPASS_MANAGED_NETLIFY_DENY_USING_GLOBAL_RENAMED_OR_COPIED_CLI",
+    "SKIP_WEAKEN_OR_HIDE_PROCESSPROBE_FAILURE",
+    "STOP_AFTER_STEP5_READINESS_PACKET"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:peach:root-coread-decision-batch:v1.3",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "endpointId", "rootRuntimeInstanceId", "batchSha256", "checkpoint", "decisions", "decidedAtUtc", "secretMaterialIncluded"],
+  "properties": {
+    "schemaVersion": {"const": "1.3.0"},
+    "documentClass": {"const": "PEACH_ROOT_COREAD_DECISION_BATCH"},
+    "endpointId": {"type": "string"},
+    "rootRuntimeInstanceId": {"type": "string"},
+    "batchSha256": {"$ref": "#/$defs/sha"},
+    "checkpoint": {"$ref": "#/$defs/edge"},
+    "decisions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["messageSha256", "disposition", "rationale", "affectedSurfaces", "scheduledEdgeOrNull", "parallelGate"],
+        "properties": {
+          "messageSha256": {"$ref": "#/$defs/sha"},
+          "disposition": {"enum": ["BLOCK_BEFORE_NEXT_MUTATION", "RUN_PARALLEL_NOW", "EXECUTE_AT_NEXT_SAFE_EDGE", "DEFER_UNTIL_ATOMIC_COMMIT", "HOLD_PENDING_DEPENDENCY", "READ_AND_ASSIMILATE_NO_EXECUTION", "QUARANTINE_CONFLICT_OR_UNKNOWN"]},
+          "rationale": {"type": "string", "minLength": 3},
+          "affectedSurfaces": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+          "scheduledEdgeOrNull": {"type": ["string", "null"]},
+          "parallelGate": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["authorityCurrent", "dependenciesCurrent", "writeAndEffectSurfacesDisjoint", "executorCapacityAvailable", "sharedAtomicCasOrPlanHeadMutation"],
+            "properties": {
+              "authorityCurrent": {"type": "boolean"},
+              "dependenciesCurrent": {"type": "boolean"},
+              "writeAndEffectSurfacesDisjoint": {"type": "boolean"},
+              "executorCapacityAvailable": {"type": "boolean"},
+              "sharedAtomicCasOrPlanHeadMutation": {"type": "boolean"}
+            }
+          }
+        }
+      }
+    },
+    "decidedAtUtc": {"type": "string", "format": "date-time"},
+    "secretMaterialIncluded": {"const": false}
+  },
+  "$defs": {
+    "sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "edge": {"enum": ["AFTER_TOOL_RESULT", "BEFORE_MUTATION", "BEFORE_COMMIT", "AFTER_TEST", "ATOMIC_STEP_COMMITTED", "BEFORE_EXTERNAL_EFFECT", "IDLE_HEARTBEAT"]}
+  }
+}

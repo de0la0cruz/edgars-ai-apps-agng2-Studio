@@ -1,0 +1,55 @@
+{
+  "candidate": {
+    "bytes": 7866,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-g/candidate.final.json",
+    "sha256": "b6ded1ec06b640235cd576cd35aef7a2423034130dff60f892ef5aab626a28af"
+  },
+  "human_review": false,
+  "legacy_A0_claimed": false,
+  "raw": {
+    "bytes": 2031,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-g/audit.0.raw.json",
+    "sha256": "321140949415e25ca4dcba1e3b0e9b0d9d3e50459151e08ec81738a415dfba78"
+  },
+  "review": {
+    "avoids_truth_promotion": true,
+    "decision": "PASS",
+    "grounded": true,
+    "issues": [],
+    "per_claim": [
+      {
+        "claim_id": "summary",
+        "grounded": true,
+        "issues": [],
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.0",
+        "grounded": true,
+        "issues": [],
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.1",
+        "grounded": true,
+        "issues": [],
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "alternative",
+        "grounded": true,
+        "issues": [],
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "counterpressure",
+        "grounded": true,
+        "issues": [],
+        "source_attribution_correct": true
+      }
+    ],
+    "preserves_qualifications": true,
+    "rationale": "The evidence provided for each claim is directly sourced from the specified documents. The claims are grounded in the exact passages provided, and the qualifications, counterpoints, and alternative readings are preserved without inferring external truth. Each claim is supported by the cited evidence, and the source attributions are correct."
+  },
+  "reviewer": "SEPARATE_PROCESS_CONTEXT_SAME_LOCAL_MODEL"
+}

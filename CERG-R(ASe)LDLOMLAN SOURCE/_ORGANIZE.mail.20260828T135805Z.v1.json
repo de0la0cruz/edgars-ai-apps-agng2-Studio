@@ -1,0 +1,21 @@
+{
+  "kind": "icloud-mail-12-rooms",
+  "ts": "20260828T135805Z",
+  "account": "iCloud",
+  "source_mailbox": "INBOX",
+  "moved": 21259,
+  "failed": 0,
+  "by_folder": {
+    "01 Courthouse": 699,
+    "02 Clinic": 1158,
+    "08 Household": 3518,
+    "03 Accounts": 14929,
+    "07 Gallery": 777,
+    "09 Files": 71,
+    "11 Practice": 52,
+    "10 Workshop": 55
+  },
+  "counts": "01 Courthouse\t826\n02 Clinic\t1158\n03 Accounts\t14929\n04 Workbench\t0\n05 Study\t0\n06 Library\t0\n07 Gallery\t777\n08 Household\t3518\n09 Files\t71\n10 Workshop\t55\n11 Practice\t52\n12 Attic\t0\nINBOX\t1728",
+  "pages_moved": 0,
+  "failures": []
+}

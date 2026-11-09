@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0.0",
+  "document_class": "INBOX_SYMPHONY_ONE_SHOT_DELIVERY_PERMIT",
+  "intent_id": "isint_eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+  "target_lane": "MINI/A0",
+  "capsule_sha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+  "effect_class": "READ_ONLY",
+  "issued_at_utc": "2030-01-01T00:00:00.000Z",
+  "expires_at_utc": "2030-01-01T01:00:00.000Z",
+  "approval_receipt_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+  "activation_publication_sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+  "one_shot": true
+}

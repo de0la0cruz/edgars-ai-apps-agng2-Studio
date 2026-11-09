@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.agng.local/sector14/1.0.0/evidence-manifest.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "assurance_profile", "host", "roots", "measurements", "timer", "chain_finality", "verifier", "policy_digest", "boot_transition", "slot_binding"],
+  "properties": {
+    "schema": {"const": "agng.sector14.evidence-manifest.v1"},
+    "assurance_profile": {"const": "HOST_ASSISTED_HARDWARE_BACKED_ATTESTATION_NOT_CONFIDENTIAL_TEE"},
+    "host": {
+      "type": "object", "additionalProperties": false,
+      "required": ["host_id", "hardware_model", "architecture", "chip_family", "physical_memory_bytes", "os_build", "signer_provider", "signer_assurance", "system_integrity_protection", "secure_boot", "filevault", "third_party_kernel_extension_policy"],
+      "properties": {
+        "host_id": {"type": "string", "minLength": 1}, "hardware_model": {"type": "string", "minLength": 1}, "architecture": {"enum": ["arm64", "UNKNOWN"]}, "chip_family": {"type": "string", "minLength": 1}, "physical_memory_bytes": {"$ref": "#/$defs/decimal"}, "os_build": {"type": "string", "minLength": 1},
+        "signer_provider": {"enum": ["APPLE_SECURE_ENCLAVE", "MOCK_TEST_ONLY"]},
+        "signer_assurance": {"enum": ["NON_EXPORTABLE_P256_KEY_OPERATION", "TEST_SOFTWARE_KEY_ONLY"]},
+        "system_integrity_protection": {"enum": ["ENABLED", "DISABLED", "UNKNOWN"]},
+        "secure_boot": {"enum": ["FULL_SECURITY", "REDUCED_SECURITY", "PERMISSIVE_SECURITY", "UNKNOWN"]},
+        "filevault": {"enum": ["ENABLED", "DISABLED", "UNKNOWN"]},
+        "third_party_kernel_extension_policy": {"enum": ["NO_UNREVIEWED", "UNREVIEWED_PRESENT", "UNKNOWN"]}
+      }
+    },
+    "roots": {
+      "type": "array", "minItems": 3, "maxItems": 3,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["root_id", "endpoint_subject_digest", "session_binding_digest", "runner_executable_digest", "runner_config_digest", "process_start_continuous_ns", "last_loop_continuous_ns", "loop_state"],
+        "properties": {
+          "root_id": {"enum": ["A0", "C0", "G0"]},
+          "endpoint_subject_digest": {"$ref": "#/$defs/digest"}, "session_binding_digest": {"$ref": "#/$defs/digest"}, "runner_executable_digest": {"$ref": "#/$defs/digest"}, "runner_config_digest": {"$ref": "#/$defs/digest"},
+          "process_start_continuous_ns": {"$ref": "#/$defs/decimal"}, "last_loop_continuous_ns": {"$ref": "#/$defs/decimal"},
+          "loop_state": {"enum": ["GREEN", "DEGRADED", "RED"]}
+        }
+      }
+    },
+    "measurements": {
+      "type": "object", "additionalProperties": false,
+      "required": ["package_manifest_digest", "attested_component_tree_digest", "native_signer_executable_digest", "native_signer_code_requirement_digest", "node_runtime_executable_digest", "node_runtime_code_requirement_digest", "coordinator_executable_digest", "coordinator_code_requirement_digest", "watchdog_executable_digest", "watchdog_code_requirement_digest", "runtime_config_digest", "coordinator_adapter_module_digest", "watchdog_adapter_module_digest", "coordinator_launchd_plist_digest", "watchdog_launchd_plist_digest", "docker_build_context_digest", "verifier_policy_digest", "aen_schema_head_digest", "public_projection_schema_digest", "final_activation_schema_digest", "code_signature_state"],
+      "properties": {
+        "package_manifest_digest": {"$ref": "#/$defs/digest"}, "attested_component_tree_digest": {"$ref": "#/$defs/digest"}, "native_signer_executable_digest": {"$ref": "#/$defs/digest"}, "native_signer_code_requirement_digest": {"$ref": "#/$defs/digest"}, "node_runtime_executable_digest": {"$ref": "#/$defs/digest"}, "node_runtime_code_requirement_digest": {"$ref": "#/$defs/digest"}, "coordinator_executable_digest": {"$ref": "#/$defs/digest"}, "coordinator_code_requirement_digest": {"$ref": "#/$defs/digest"}, "watchdog_executable_digest": {"$ref": "#/$defs/digest"}, "watchdog_code_requirement_digest": {"$ref": "#/$defs/digest"}, "runtime_config_digest": {"$ref": "#/$defs/digest"}, "coordinator_adapter_module_digest": {"$ref": "#/$defs/digest"}, "watchdog_adapter_module_digest": {"$ref": "#/$defs/digest"}, "coordinator_launchd_plist_digest": {"$ref": "#/$defs/digest"}, "watchdog_launchd_plist_digest": {"$ref": "#/$defs/digest"}, "docker_build_context_digest": {"$ref": "#/$defs/digest"}, "verifier_policy_digest": {"$ref": "#/$defs/digest"}, "aen_schema_head_digest": {"$ref": "#/$defs/digest"}, "public_projection_schema_digest": {"$ref": "#/$defs/digest"}, "final_activation_schema_digest": {"$ref": "#/$defs/digest"},
+        "code_signature_state": {"enum": ["VALID", "INVALID", "UNVERIFIED"]}
+      }
+    },
+    "timer": {
+      "type": "object", "additionalProperties": false,
+      "required": ["source", "interval_ns", "allowed_lateness_ns", "gap_detected", "missed_intervals", "self_loop_state", "watchdog_state"],
+      "properties": {
+        "source": {"const": "MACH_CONTINUOUS_TIME_HOST"}, "interval_ns": {"$ref": "#/$defs/decimal"}, "allowed_lateness_ns": {"$ref": "#/$defs/decimal"}, "gap_detected": {"type": "boolean"}, "missed_intervals": {"type": "integer", "minimum": 0}, "self_loop_state": {"enum": ["GREEN", "DEGRADED", "RED"]}, "watchdog_state": {"enum": ["GREEN", "DEGRADED", "RED"]}
+      }
+    },
+    "chain_finality": {"$ref": "#/$defs/chain"},
+    "verifier": {
+      "type": "object", "additionalProperties": false,
+      "required": ["runtime", "image_digest", "network_mode", "read_only_rootfs", "capabilities_dropped", "no_new_privileges", "state"],
+      "properties": {
+        "runtime": {"enum": ["DOCKER_DESKTOP_ISOLATED_VERIFIER", "IN_PROCESS_TEST_ONLY"]}, "image_digest": {"type": "string", "pattern": "^sha256:[0-9a-f]{64}$"}, "network_mode": {"const": "none"}, "read_only_rootfs": {"type": "boolean"}, "capabilities_dropped": {"type": "boolean"}, "no_new_privileges": {"type": "boolean"}, "state": {"enum": ["GREEN", "RED"]}
+      }
+    },
+    "policy_digest": {"$ref": "#/$defs/digest"},
+    "slot_binding": {
+      "type": "object", "additionalProperties": false,
+      "required": ["slot_directive_digest", "slot_directive_admission_receipt_digest", "slot_execution_binding_receipt_digest", "slot_execution_provenance_evidence_digest", "finality_provenance_digest"],
+      "properties": {
+        "slot_directive_digest": {"$ref": "#/$defs/digest"},
+        "slot_directive_admission_receipt_digest": {"$ref": "#/$defs/digest"},
+        "slot_execution_binding_receipt_digest": {"$ref": "#/$defs/digest"},
+        "slot_execution_provenance_evidence_digest": {"$ref": "#/$defs/digest"},
+        "finality_provenance_digest": {"$ref": "#/$defs/digest"}
+      }
+    },
+    "boot_transition": {
+      "oneOf": [
+        {"type": "null"},
+        {"$ref": "boot-transition.schema.json"}
+      ]
+    }
+  },
+  "$defs": {
+    "digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "decimal": {"type": "string", "pattern": "^(0|[1-9][0-9]*)$"},
+    "chain": {
+      "type": "object", "additionalProperties": false,
+      "required": ["status", "chain_id", "height", "block_hash", "app_hash", "tx_hash", "committed_code", "application_readback_verified", "header_app_hash_verified", "sector12_5_observed_at_utc"],
+      "properties": {
+        "status": {"enum": ["CHAIN_FINAL_GREEN", "CHAIN_FINAL_RED", "CHAIN_PENDING"]}, "chain_id": {"type": "string"}, "height": {"$ref": "#/$defs/decimal"}, "block_hash": {"$ref": "#/$defs/digest"}, "app_hash": {"$ref": "#/$defs/digest"}, "tx_hash": {"$ref": "#/$defs/digest"}, "committed_code": {"type": "integer", "minimum": 0}, "application_readback_verified": {"type": "boolean"}, "header_app_hash_verified": {"type": "boolean"}, "sector12_5_observed_at_utc": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d{3})?Z$"}
+      }
+    }
+  }
+}

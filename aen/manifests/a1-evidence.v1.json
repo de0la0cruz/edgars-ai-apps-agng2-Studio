@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "agng-aen-a1-evidence-v1",
+  "stage": "A1_POLICY_PIN_EVIDENCE_NOT_RUNTIME",
+  "evidenceRoot": "aen/evidence/a1/policy-pin-v1",
+  "closedInventory": true,
+  "entries": [
+    {
+      "path": "aen/evidence/a1/policy-pin-v1/build-image.sbom.cdx.json.gz",
+      "kind": "BUILD_IMAGE_SBOM",
+      "mediaType": "application/vnd.cyclonedx+json+gzip",
+      "bytes": 7773,
+      "sha256": "34f98b538effe55dd162bf8dec8b722d1b135a568d64d1037782a4ead3f28c96",
+      "generator": {
+        "name": "docker-scout",
+        "version": "1.23.1"
+      },
+      "subject": {
+        "identity": "GO_BUILD_IMAGE_LINUX_ARM64_V8",
+        "digestAlgorithm": "SHA256",
+        "digest": "6779780b49fee40ea72c8f30bb17e6f35c410129940be57ca3cba0efb1c4c777"
+      }
+    },
+    {
+      "path": "aen/evidence/a1/policy-pin-v1/builder-security-summary.v1.json",
+      "kind": "BUILDER_SECURITY_SUMMARY",
+      "mediaType": "application/json",
+      "bytes": 5643,
+      "sha256": "7c8250ac641775e9e8a391fc477c0093dea1228bb2682592cce0dbc4d579f823",
+      "generator": {
+        "name": "docker-scout-projection",
+        "version": "1.23.1"
+      },
+      "subject": {
+        "identity": "GO_BUILD_IMAGE_LINUX_ARM64_V8",
+        "digestAlgorithm": "SHA256",
+        "digest": "6779780b49fee40ea72c8f30bb17e6f35c410129940be57ca3cba0efb1c4c777"
+      }
+    },
+    {
+      "path": "aen/evidence/a1/policy-pin-v1/evidence-manifest.v1.json",
+      "kind": "EVIDENCE_MANIFEST",
+      "mediaType": "application/json",
+      "bytes": 3191,
+      "sha256": "ab9660751ea3a1de15ec34d4e88d9b117135447652bdcaf9aa475b3327d6eaad",
+      "generator": {
+        "name": "a1-policy-evidence-workflow",
+        "version": "1"
+      },
+      "subject": {
+        "identity": "A1_POLICY_EVIDENCE_SET",
+        "digestAlgorithm": "SHA256",
+        "digest": "ab9660751ea3a1de15ec34d4e88d9b117135447652bdcaf9aa475b3327d6eaad"
+      }
+    },
+    {
+      "path": "aen/evidence/a1/policy-pin-v1/license-summary.v1.json",
+      "kind": "LICENSE_INVENTORY",
+      "mediaType": "application/json",
+      "bytes": 3191,
+      "sha256": "870c8ed70a8fa14a7c1783af1d34cfa502bad0c1753e2546ac8944514a5f4876",
+      "generator": {
+        "name": "a1-license-projection",
+        "version": "1"
+      },
+      "subject": {
+        "identity": "COSMOS_EVM_SOURCE_TREE",
+        "digestAlgorithm": "GIT_SHA1",
+        "digest": "b92397783999d67d210c7577498fa4cffce9fe5b"
+      }
+    },
+    {
+      "path": "aen/evidence/a1/policy-pin-v1/reproducibility-receipt.v1.json",
+      "kind": "REPRODUCIBILITY_RECEIPT",
+      "mediaType": "application/json",
+      "bytes": 3905,
+      "sha256": "a395f36f9f6a638b78abc857f25944259b6bc2b3ce3975477eaadfa89550fa00",
+      "generator": {
+        "name": "a1-policy-evidence-workflow",
+        "version": "1"
+      },
+      "subject": {
+        "identity": "COSMOS_EVM_DETERMINISTIC_SOURCE_ARCHIVE",
+        "digestAlgorithm": "SHA256",
+        "digest": "7b6d27609679749510546bdb637ea3ecfa9edf282e842ccb1bbb06c0d050d2d2"
+      }
+    },
+    {
+      "path": "aen/evidence/a1/policy-pin-v1/source-acquisition-receipt.v1.json",
+      "kind": "SOURCE_ACQUISITION_RECEIPT",
+      "mediaType": "application/json",
+      "bytes": 2736,
+      "sha256": "96ea44e8b1d13c3a863aff9e40bc371250a76bfebb8517c4ba8ee16b4de938b5",
+      "generator": {
+        "name": "git-archive-reconciliation",
+        "version": "2.50.1"
+      },
+      "subject": {
+        "identity": "COSMOS_EVM_SOURCE_TREE",
+        "digestAlgorithm": "GIT_SHA1",
+        "digest": "b92397783999d67d210c7577498fa4cffce9fe5b"
+      }
+    },
+    {
+      "path": "aen/evidence/a1/policy-pin-v1/source-security-summary.v1.json",
+      "kind": "SOURCE_SECURITY_SUMMARY",
+      "mediaType": "application/json",
+      "bytes": 7319,
+      "sha256": "9e3925bb89e3e8aba10b8285bc29079d1583f733328eda0a9238c90e16887592",
+      "generator": {
+        "name": "docker-scout-projection",
+        "version": "1.23.1"
+      },
+      "subject": {
+        "identity": "COSMOS_EVM_SOURCE_TREE",
+        "digestAlgorithm": "GIT_SHA1",
+        "digest": "b92397783999d67d210c7577498fa4cffce9fe5b"
+      }
+    },
+    {
+      "path": "aen/evidence/a1/policy-pin-v1/upstream-source.sbom.spdx.json.gz",
+      "kind": "UPSTREAM_SOURCE_SBOM",
+      "mediaType": "application/spdx+json+gzip",
+      "bytes": 191400,
+      "sha256": "c8d3063228497d493d53fd912f96855e5b66e2cc833406474be47e323a0e82e8",
+      "generator": {
+        "name": "docker-scout",
+        "version": "1.23.1"
+      },
+      "subject": {
+        "identity": "COSMOS_EVM_SOURCE_TREE",
+        "digestAlgorithm": "GIT_SHA1",
+        "digest": "b92397783999d67d210c7577498fa4cffce9fe5b"
+      }
+    }
+  ],
+  "claims": {
+    "sbomArtifactsGenerated": true,
+    "licenseInventoryGenerated": true,
+    "licenseReviewApproved": false,
+    "reproducibleSourceArchiveVerified": true,
+    "selectedBaseImageNoFindingsObserved": true,
+    "vulnerabilityDatabaseIdentityAvailable": false,
+    "sourceSecurityApproved": false,
+    "compiledReachabilityEstablished": false,
+    "buildImageSecurityApproved": false,
+    "reproducibleNodeBuildExecuted": false,
+    "nodeBinaryDigestAvailable": false,
+    "nodeImageDigestAvailable": false,
+    "runtimeActivationAllowed": false
+  }
+}

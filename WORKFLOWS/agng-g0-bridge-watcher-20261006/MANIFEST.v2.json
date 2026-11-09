@@ -1,0 +1,18 @@
+{
+  "schema": "agng.g0-ping-watcher.manifest.v2",
+  "predecessorManifestSha256": "912e8a1bd8a4194aee4bd9f94aed2a20ac428bb1cb8cb539a093df26910b84ea",
+  "change": "Parse one router JSON envelope followed by its diagnostic trailer; preserves immutable v1; no new authority.",
+  "files": {
+    "bridge-client.mjs": "765d8f7c5e574232d31df5b1116015490a12b7a9dd7b18527986fc396f752a28",
+    "watcher.mjs": "8415c681f174b993969fab19d3895abb2bf3c0dd58ba542f0e3fc68438eade76",
+    "notify-g0.v2.mjs": "7d3a5ea3cba3deca02444e7fef2aea41333896fe4c697e1fe2be48d931b1034e",
+    "cli.v2.mjs": "e567c606e18950c4236994d9b4ceb1816432307f17cf690a7733b67057a4eaaa",
+    "watcher.v2.test.mjs": "e899fd6e40a3f506b60b3fbacbc7b77e1d95e3827d4fb6dba501c5ecf55424eb"
+  },
+  "green": false,
+  "live": false,
+  "admitted": false,
+  "integrated": false,
+  "generationComplete": false,
+  "path1Hold": true
+}

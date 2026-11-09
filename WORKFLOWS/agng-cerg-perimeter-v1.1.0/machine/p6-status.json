@@ -1,0 +1,20 @@
+{
+  "schema": "cerg.perimeter.p6-status.v1",
+  "status": "IMPLEMENTED_AWAITING_EXACT_EXECUTION",
+  "packageVersion": "1.1.0",
+  "operations": {
+    "cerg_propose_run": "IMPLEMENTED_LOCAL_PROPOSAL_ONLY",
+    "EXPORT_OWNER_DRAFT": "IMPLEMENTED_CREATE_ONCE_QUARANTINE_ONLY"
+  },
+  "terminal": "OWNER_ADMISSION_WAIT",
+  "externalNetwork": false,
+  "sourceMutation": false,
+  "registryMutation": false,
+  "coreMutation": false,
+  "storeMutation": false,
+  "path1": false,
+  "audit": "P7_PENDING",
+  "registration": false,
+  "green": false,
+  "live": false
+}

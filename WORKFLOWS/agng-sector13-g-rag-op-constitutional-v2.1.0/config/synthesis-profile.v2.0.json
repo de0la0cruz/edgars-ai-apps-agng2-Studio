@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "2.0",
+  "documentClass": "SECTOR13_SYNTHESIS_PROFILE",
+  "graphRetrieval": {
+    "maxNodes": 240,
+    "maxDepth": 2,
+    "anchorLimit": 48,
+    "structureLimit": 64,
+    "resonanceLimit": 24,
+    "remainderLimit": 40,
+    "preservePerLensRank": true,
+    "rawScoresMayBeAddedAcrossLenses": false
+  },
+  "orchestration": {
+    "evidenceTasks": 5,
+    "resultBarrier": "EXACT",
+    "maximumTaskRetry": 1,
+    "revisionPasses": 1,
+    "checkpointEveryNode": true
+  },
+  "spark": {
+    "master": "local[2]",
+    "driverMemory": "2g",
+    "shufflePartitions": 8,
+    "oneJobPerSnapshot": true,
+    "alwaysParticipates": true,
+    "stopsAfterReceipt": true
+  },
+  "candidate": {
+    "status": "PROPOSED_NOT_CANONICAL_NOT_APPROVED",
+    "requiresPrimaryCitationPerSourceClaim": true,
+    "requiresCounterpressure": true,
+    "requiresRemainder": true,
+    "requiresA0Pass": true
+  }
+}

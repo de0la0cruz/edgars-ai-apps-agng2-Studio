@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.1.0",
+  "claim_id": "claim:arm:A:application-usable",
+  "human_claim": "The Regular Exchange application is live and usable.",
+  "subject": {
+    "arm_id": "A",
+    "subject_type": "ARM",
+    "subject_id": "A",
+    "resource_keys": [
+      "arm:A:netlify:production",
+      "arm:A:supabase:data",
+      "arm:A:model-provider:runtime"
+    ]
+  },
+  "predicate": {
+    "profile_id": "ARM_A_APPLICATION_USABLE",
+    "expression": "all_required_current_evidence AND zero_unknown_effects AND zero_unresolved_core_rows",
+    "required_predicate_ids": [
+      "joined-release-digest",
+      "production-digest-readback",
+      "supabase-rls-and-grants",
+      "browser-exchange-roundtrip",
+      "provider-secret-server-only",
+      "candidate-persistence-readback",
+      "accessibility-current",
+      "runtime-current"
+    ]
+  },
+  "negative_distinctions": [
+    "site-reachable-is-not-application-usable",
+    "draft-deploy-is-not-production",
+    "provider-response-is-not-admitted-parable",
+    "supabase-row-is-not-cosmos-commitment",
+    "triad-green-is-not-arm-a-green"
+  ],
+  "authority_required": [
+    "owner-ratified-product-policy",
+    "current-arm-a-release-custody",
+    "one-shot-provider-runtime-capability",
+    "one-shot-netlify-production-permit-for-changed-release"
+  ],
+  "factual_prerequisites": [
+    { "id": "runtime-topology", "description": "Source and provider state establish the actual supported runtime topology.", "state": "UNVERIFIED" },
+    { "id": "supabase-security", "description": "Publishable/secret key separation, explicit grants, and RLS are current.", "state": "UNVERIFIED" },
+    { "id": "netlify-target", "description": "Exact site, build, deploy context, and live release are identified.", "state": "UNVERIFIED" }
+  ],
+  "evidence_required": [
+    { "id": "browser-e2e", "description": "Independent browser roundtrip proves required user behavior.", "state": "REQUIRED" },
+    { "id": "artifact-match", "description": "The served release matches the joined immutable candidate digest.", "state": "REQUIRED" },
+    { "id": "database-readback", "description": "Authorized write and independent readback match expected row state.", "state": "REQUIRED" },
+    { "id": "unknown-zero", "description": "No provider, deploy, or data effect remains UNKNOWN.", "state": "REQUIRED" }
+  ],
+  "success_terminal": "ARM_A_APPLICATION_USABLE",
+  "non_success_terminals": ["ARM_A_BLOCKED", "ARM_A_RED", "ARM_A_UNKNOWN_QUARANTINED"],
+  "next_admissible_edge": "Complete the factual activation audit; do not deploy or mutate production under this claim candidate.",
+  "underspecified": false,
+  "underspecified_fields": []
+}

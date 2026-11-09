@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:fork-a:public-deployment-result:v1",
+  "title": "Fork A public deployment result",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "status", "owner", "deploymentId", "fixedIdentity", "lineage", "targets", "digests", "canary", "liveReadback", "stabilization", "security", "recovery"],
+  "properties": {
+    "schemaVersion": {"const": "1.0.0"}, "documentClass": {"const": "FORK_A_PUBLIC_DEPLOYMENT_RESULT"}, "status": {"const": "FORK_A_PUBLIC_DEPLOYMENT_GREEN"}, "owner": {"const": "Edgar de la Cruz"},
+    "deploymentId": {"type": "string", "pattern": "^fork-a-deploy-[0-9a-f]{32}$"}, "fixedIdentity": {"type": "object", "minProperties": 4},
+    "lineage": {"type": "object", "required": ["authorizationSha256", "step3ResultSha256", "step4AcceptanceSha256", "deploymentIntentSha256"]},
+    "targets": {"type": "object", "required": ["netlifyProductionUrl", "netlifySiteId", "supabaseProjectRef", "blockchainServiceId", "bridgeServiceId"]},
+    "digests": {"type": "object", "minProperties": 12}, "canary": {"type": "object", "minProperties": 10}, "liveReadback": {"type": "object", "minProperties": 5},
+    "stabilization": {"type": "object", "minProperties": 5}, "security": {"type": "object", "minProperties": 5}, "recovery": {"type": "object", "minProperties": 4}
+  }
+}

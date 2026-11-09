@@ -1,0 +1,3120 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Explicit source-attested rhizomic cross-links. Hyperedge membership supports retrieval expansion but does not assert synonymy, empirical causality, or literal identity across domains.",
+  "records": [
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 671,
+      "raw": "Rhizomic cross-link: the neighborhood becomes context; boundary becomes protected context; openness becomes accessibility; closure becomes archive; separation becomes ethical and causal distinction.",
+      "parsed_relations": [
+        {
+          "kind": "directed_cross_domain_translation",
+          "source": "the neighborhood",
+          "predicate": "becomes",
+          "target": "context"
+        },
+        {
+          "kind": "directed_cross_domain_translation",
+          "source": "boundary",
+          "predicate": "becomes",
+          "target": "protected context"
+        },
+        {
+          "kind": "directed_cross_domain_translation",
+          "source": "openness",
+          "predicate": "becomes",
+          "target": "accessibility"
+        },
+        {
+          "kind": "directed_cross_domain_translation",
+          "source": "closure",
+          "predicate": "becomes",
+          "target": "archive"
+        },
+        {
+          "kind": "directed_cross_domain_translation",
+          "source": "separation",
+          "predicate": "becomes",
+          "target": "ethical and causal distinction"
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 681,
+      "raw": "Rhizomic cross-link: homology becomes trace; cohomology becomes structured reading; fundamental group becomes topology of return; torsion becomes hidden finite constraint; obstruction becomes resistance.",
+      "parsed_relations": [
+        {
+          "kind": "directed_cross_domain_translation",
+          "source": "homology",
+          "predicate": "becomes",
+          "target": "trace"
+        },
+        {
+          "kind": "directed_cross_domain_translation",
+          "source": "cohomology",
+          "predicate": "becomes",
+          "target": "structured reading"
+        },
+        {
+          "kind": "directed_cross_domain_translation",
+          "source": "fundamental group",
+          "predicate": "becomes",
+          "target": "topology of return"
+        },
+        {
+          "kind": "directed_cross_domain_translation",
+          "source": "torsion",
+          "predicate": "becomes",
+          "target": "hidden finite constraint"
+        },
+        {
+          "kind": "directed_cross_domain_translation",
+          "source": "obstruction",
+          "predicate": "becomes",
+          "target": "resistance"
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 691,
+      "raw": "Rhizomic cross-link: smoothness becomes conduct; critical point becomes event; cobordism becomes history; transversality becomes disciplined encounter; smooth structure becomes differentiable possibility.",
+      "parsed_relations": [
+        {
+          "kind": "directed_cross_domain_translation",
+          "source": "smoothness",
+          "predicate": "becomes",
+          "target": "conduct"
+        },
+        {
+          "kind": "directed_cross_domain_translation",
+          "source": "critical point",
+          "predicate": "becomes",
+          "target": "event"
+        },
+        {
+          "kind": "directed_cross_domain_translation",
+          "source": "cobordism",
+          "predicate": "becomes",
+          "target": "history"
+        },
+        {
+          "kind": "directed_cross_domain_translation",
+          "source": "transversality",
+          "predicate": "becomes",
+          "target": "disciplined encounter"
+        },
+        {
+          "kind": "directed_cross_domain_translation",
+          "source": "smooth structure",
+          "predicate": "becomes",
+          "target": "differentiable possibility"
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 701,
+      "raw": "Rhizomic cross-link: surgery becomes social reconfiguration; knotting becomes entanglement without collapse; decomposition becomes analysis; gluing becomes recognition; geometric structure becomes lived form.",
+      "parsed_relations": [
+        {
+          "kind": "directed_cross_domain_translation",
+          "source": "surgery",
+          "predicate": "becomes",
+          "target": "social reconfiguration"
+        },
+        {
+          "kind": "directed_cross_domain_translation",
+          "source": "knotting",
+          "predicate": "becomes",
+          "target": "entanglement without collapse"
+        },
+        {
+          "kind": "directed_cross_domain_translation",
+          "source": "decomposition",
+          "predicate": "becomes",
+          "target": "analysis"
+        },
+        {
+          "kind": "directed_cross_domain_translation",
+          "source": "gluing",
+          "predicate": "becomes",
+          "target": "recognition"
+        },
+        {
+          "kind": "directed_cross_domain_translation",
+          "source": "geometric structure",
+          "predicate": "becomes",
+          "target": "lived form"
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 711,
+      "raw": "Rhizomic cross-link: low-dimensional exceptionalism connects to social exceptionalism, fatherhood topology, and protected contexts. A small change in dimension can alter an entire classification; a small change in recognition can alter a role.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "low-dimensional exceptionalism",
+          "predicate": "connects",
+          "members": [
+            "to social exceptionalism",
+            "fatherhood topology",
+            "and protected contexts"
+          ]
+        }
+      ],
+      "unparsed_clauses": [
+        "a small change in recognition can alter a role"
+      ]
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 721,
+      "raw": "Rhizomic cross-link: higher category becomes meta-archive; functor becomes decoding rule; operad becomes compositional grammar; spectrum becomes stabilized possibility; derived structure becomes hidden layer of apparent singularity.",
+      "parsed_relations": [
+        {
+          "kind": "directed_cross_domain_translation",
+          "source": "higher category",
+          "predicate": "becomes",
+          "target": "meta-archive"
+        },
+        {
+          "kind": "directed_cross_domain_translation",
+          "source": "functor",
+          "predicate": "becomes",
+          "target": "decoding rule"
+        },
+        {
+          "kind": "directed_cross_domain_translation",
+          "source": "operad",
+          "predicate": "becomes",
+          "target": "compositional grammar"
+        },
+        {
+          "kind": "directed_cross_domain_translation",
+          "source": "spectrum",
+          "predicate": "becomes",
+          "target": "stabilized possibility"
+        },
+        {
+          "kind": "directed_cross_domain_translation",
+          "source": "derived structure",
+          "predicate": "becomes",
+          "target": "hidden layer of apparent singularity"
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 735,
+      "raw": "Rhizomic cross-link: critical points become thresholds; handles become new pathways; index becomes event-type; sublevel history becomes development; handle attachment becomes role expansion.",
+      "parsed_relations": [
+        {
+          "kind": "directed_cross_domain_translation",
+          "source": "critical points",
+          "predicate": "become",
+          "target": "thresholds"
+        },
+        {
+          "kind": "directed_cross_domain_translation",
+          "source": "handles",
+          "predicate": "become",
+          "target": "new pathways"
+        },
+        {
+          "kind": "directed_cross_domain_translation",
+          "source": "index",
+          "predicate": "becomes",
+          "target": "event-type"
+        },
+        {
+          "kind": "directed_cross_domain_translation",
+          "source": "sublevel history",
+          "predicate": "becomes",
+          "target": "development"
+        },
+        {
+          "kind": "directed_cross_domain_translation",
+          "source": "handle attachment",
+          "predicate": "becomes",
+          "target": "role expansion"
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 745,
+      "raw": "Rhizomic cross-link: birth certificate and death certificate become social boundaries; fatherhood history becomes cobordism of roles; spin foam becomes quantum cobordism; therapy record becomes field-cobordism of self-states.",
+      "parsed_relations": [
+        {
+          "kind": "directed_cross_domain_translation",
+          "source": "birth certificate and death certificate",
+          "predicate": "become",
+          "target": "social boundaries"
+        },
+        {
+          "kind": "directed_cross_domain_translation",
+          "source": "fatherhood history",
+          "predicate": "becomes",
+          "target": "cobordism of roles"
+        },
+        {
+          "kind": "directed_cross_domain_translation",
+          "source": "spin foam",
+          "predicate": "becomes",
+          "target": "quantum cobordism"
+        },
+        {
+          "kind": "directed_cross_domain_translation",
+          "source": "therapy record",
+          "predicate": "becomes",
+          "target": "field-cobordism of self-states"
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 755,
+      "raw": "Rhizomic cross-link: legal reform performs social surgery; semantic redefinition performs linguistic surgery; protected context imposes interpretive surgery; trauma may require narrative surgery; cosmic topology may undergo speculative surgery in quantum regimes.",
+      "parsed_relations": [],
+      "unparsed_clauses": [
+        "legal reform performs social surgery",
+        "semantic redefinition performs linguistic surgery",
+        "protected context imposes interpretive surgery",
+        "trauma may require narrative surgery",
+        "cosmic topology may undergo speculative surgery in quantum regimes"
+      ]
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 765,
+      "raw": "Rhizomic cross-link: psychical rupture, legal crisis, cosmic collapse, semantic overload, and protected-context failure are all analogous only if the relevant regularity condition is specified.",
+      "parsed_relations": [],
+      "unparsed_clauses": [
+        "psychical rupture, legal crisis, cosmic collapse, semantic overload, and protected-context failure are all analogous only if the relevant regularity condition is specified"
+      ]
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 775,
+      "raw": "Rhizomic cross-link: crisis theory, fatherhood recognition, expectation topology, para-real noise, and market collapse all require this distinction between physical topology and possibility topology.",
+      "parsed_relations": [],
+      "unparsed_clauses": [
+        "crisis theory, fatherhood recognition, expectation topology, para-real noise, and market collapse all require this distinction between physical topology and possibility topology"
+      ]
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 785,
+      "raw": "Rhizomic cross-link: pressure reveals hidden role-structure; heat reveals protected-element risk; social stress reveals fatherhood topology; entropy reveals historical direction.",
+      "parsed_relations": [],
+      "unparsed_clauses": [
+        "pressure reveals hidden role-structure",
+        "heat reveals protected-element risk",
+        "social stress reveals fatherhood topology",
+        "entropy reveals historical direction"
+      ]
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 795,
+      "raw": "Rhizomic cross-link: protected contexts, protected elements, and protected social roles all share the structure of conditional preservation. Protection is not eternity; it is stability under specified conditions.",
+      "parsed_relations": [],
+      "unparsed_clauses": [
+        "protected contexts, protected elements, and protected social roles all share the structure of conditional preservation. Protection is not eternity",
+        "it is stability under specified conditions"
+      ]
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 805,
+      "raw": "Rhizomic cross-link: memory, fatherhood, social recognition, protected-element attention, and para-real motifs can all be analyzed by persistence: what repeats, what vanishes, what stabilizes, what over-signifies.",
+      "parsed_relations": [],
+      "unparsed_clauses": [
+        "memory, fatherhood, social recognition, protected-element attention, and para-real motifs can all be analyzed by persistence: what repeats, what vanishes, what stabilizes, what over-signifies"
+      ]
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1011,
+      "raw": "Rhizomic cross-link: the parameterized family binds mathematics to history. It is the formal bridge between continuous modulation and punctuated eventhood.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "the parameterized family",
+          "predicate": "binds",
+          "members": [
+            "mathematics to history"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1033,
+      "raw": "Rhizomic cross-link: the critical set connects Morse criticality, phase transitions, legal reforms, semantic openings, psychological rupture, horizon formation, and protected-context boundary events.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "the critical set",
+          "predicate": "connects",
+          "members": [
+            "Morse criticality",
+            "phase transitions",
+            "legal reforms",
+            "semantic openings",
+            "psychological rupture",
+            "horizon formation",
+            "and protected-context boundary events"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1053,
+      "raw": "Rhizomic cross-link: the invariant system is the epistemic organ of the syllabus. Every later part depends on asking which invariant system is active.",
+      "parsed_relations": [],
+      "unparsed_clauses": [
+        "the invariant system is the epistemic organ of the syllabus. Every later part depends on asking which invariant system is active"
+      ]
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1071,
+      "raw": "Rhizomic cross-link: equivalence relation in topology becomes legal recognition in fatherhood, code equivalence in TET, phase-preserving path in physics, and conduct boundary in protected contexts.",
+      "parsed_relations": [
+        {
+          "kind": "directed_cross_domain_translation",
+          "source": "equivalence relation in topology",
+          "predicate": "becomes",
+          "target": "legal recognition in fatherhood, code equivalence in TET, phase-preserving path in physics, and conduct boundary in protected contexts"
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1085,
+      "raw": "Rhizomic cross-link: charge connects mathematical invariants to affective, legal, semantic, and cosmological residue.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "charge",
+          "predicate": "connects",
+          "members": [
+            "mathematical invariants to affective",
+            "legal",
+            "semantic",
+            "and cosmological residue"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1099,
+      "raw": "Rhizomic cross-link: power links topology to ethics, law, energy, information, and governance.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "power",
+          "predicate": "links",
+          "members": [
+            "topology to ethics",
+            "law",
+            "energy",
+            "information",
+            "and governance"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1117,
+      "raw": "Rhizomic cross-link: cost connects entropy, law, labor, risk, fatigue, social recognition, and physical energy.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "cost",
+          "predicate": "connects",
+          "members": [
+            "entropy",
+            "law",
+            "labor",
+            "risk",
+            "fatigue",
+            "social recognition",
+            "and physical energy"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1129,
+      "raw": "Rhizomic cross-link: resistance connects stability, rigidity, protection, persistence, obstruction, and self-custody.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "resistance",
+          "predicate": "connects",
+          "members": [
+            "stability",
+            "rigidity",
+            "protection",
+            "persistence",
+            "obstruction",
+            "and self-custody"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1143,
+      "raw": "Rhizomic cross-link: efficiency connects calculus, entropy, legal reform, therapeutic intervention, engineering, and self-regulation.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "efficiency",
+          "predicate": "connects",
+          "members": [
+            "calculus",
+            "entropy",
+            "legal reform",
+            "therapeutic intervention",
+            "engineering",
+            "and self-regulation"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1168,
+      "raw": "Rhizomic cross-link: the topologicratic derivative connects Morse theory, phase transition, semantic shift, legal reform, crisis theory, and therapeutic breakthrough.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "the topologicratic derivative",
+          "predicate": "connects",
+          "members": [
+            "Morse theory",
+            "phase transition",
+            "semantic shift",
+            "legal reform",
+            "crisis theory",
+            "and therapeutic breakthrough"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1276,
+      "raw": "Rhizomic cross-link: elastic regime links to modulation, protected element handling, social connotation, geometric deformation, mood change, and ordinary semantic drift.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "elastic regime",
+          "predicate": "links",
+          "members": [
+            "to modulation",
+            "protected element handling",
+            "social connotation",
+            "geometric deformation",
+            "mood change",
+            "and ordinary semantic drift"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1295,
+      "raw": "Rhizomic cross-link: criticality connects threshold, risk, para-real intensification, legal transition, semantic crisis, quantum gap closure, and nervous-system overload.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "criticality",
+          "predicate": "connects",
+          "members": [
+            "threshold",
+            "risk",
+            "para-real intensification",
+            "legal transition",
+            "semantic crisis",
+            "quantum gap closure",
+            "and nervous-system overload"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1318,
+      "raw": "Rhizomic cross-link: event regime connects mathematical transition, social reform, crisis, trauma, insight, collapse, archive creation, and protected-context breach.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "event regime",
+          "predicate": "connects",
+          "members": [
+            "mathematical transition",
+            "social reform",
+            "crisis",
+            "trauma",
+            "insight",
+            "collapse",
+            "archive creation",
+            "and protected-context breach"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1336,
+      "raw": "Rhizomic cross-link: stabilization connects viriality, law, habit, archive, memory, TDA persistence, and post-critical identity.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "stabilization",
+          "predicate": "connects",
+          "members": [
+            "viriality",
+            "law",
+            "habit",
+            "archive",
+            "memory",
+            "TDA persistence",
+            "and post-critical identity"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1350,
+      "raw": "Rhizomic cross-link: aftermath connects trace, archive, memory, legal record, cosmic structure, virialization, trauma, and semantic ordinary usage.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "aftermath",
+          "predicate": "connects",
+          "members": [
+            "trace",
+            "archive",
+            "memory",
+            "legal record",
+            "cosmic structure",
+            "virialization",
+            "trauma",
+            "and semantic ordinary usage"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1362,
+      "raw": "Rhizomic cross-link: hysteresis connects catastrophe theory, trauma, memory, law, social reform, addiction, medication, and historical irreversibility.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "hysteresis",
+          "predicate": "connects",
+          "members": [
+            "catastrophe theory",
+            "trauma",
+            "memory",
+            "law",
+            "social reform",
+            "addiction",
+            "medication",
+            "and historical irreversibility"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1378,
+      "raw": "Rhizomic cross-link: thresholded transformation connects all event models: Morse criticality, cusp catastrophe, phase transition, legal reform, semantic opening, protected-context narrowing.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "thresholded transformation",
+          "predicate": "connects",
+          "members": [
+            "all event models: Morse criticality",
+            "cusp catastrophe",
+            "phase transition",
+            "legal reform",
+            "semantic opening",
+            "protected-context narrowing"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1475,
+      "raw": "Rhizomic cross-link: formal invariants link mathematics to legal status, memory, biological relation, archival recoverability, and field conduct.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "formal invariants",
+          "predicate": "link",
+          "members": [
+            "mathematics to legal status",
+            "memory",
+            "biological relation",
+            "archival recoverability",
+            "and field conduct"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1489,
+      "raw": "Rhizomic cross-link: named remainder connects topology, identity, archive, fatherhood, legal recognition, and TET encryption.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "named remainder",
+          "predicate": "connects",
+          "members": [
+            "topology",
+            "identity",
+            "archive",
+            "fatherhood",
+            "legal recognition",
+            "and TET encryption"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1503,
+      "raw": "Rhizomic cross-link: mark connects trace, archive, place, occurrence, fatherhood, law, body, and inscription.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "mark",
+          "predicate": "connects",
+          "members": [
+            "trace",
+            "archive",
+            "place",
+            "occurrence",
+            "fatherhood",
+            "law",
+            "body",
+            "and inscription"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1515,
+      "raw": "Rhizomic cross-link: physical mark connects protected element, legal bench, biological paternity, medication, cosmic trace, and forensic history.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "physical mark",
+          "predicate": "connects",
+          "members": [
+            "protected element",
+            "legal bench",
+            "biological paternity",
+            "medication",
+            "cosmic trace",
+            "and forensic history"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1531,
+      "raw": "Rhizomic cross-link: semiotic mark connects semantic topologicracy, denotation, connotation, TET, protected element naming, and legal identity.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "semiotic mark",
+          "predicate": "connects",
+          "members": [
+            "semantic topologicracy",
+            "denotation",
+            "connotation",
+            "TET",
+            "protected element naming",
+            "and legal identity"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1548,
+      "raw": "Rhizomic cross-link: topological mark connects place, boundary, protected context, horizon, archive, and event-capacity.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "topological mark",
+          "predicate": "connects",
+          "members": [
+            "place",
+            "boundary",
+            "protected context",
+            "horizon",
+            "archive",
+            "and event-capacity"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1562,
+      "raw": "Rhizomic cross-link: place connects topology to ethics, law, memory, protected context, and eventhood.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "place",
+          "predicate": "connects",
+          "members": [
+            "topology to ethics",
+            "law",
+            "memory",
+            "protected context",
+            "and eventhood"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1574,
+      "raw": "Rhizomic cross-link: occurrence connects eventhood, mark, place, trace, time, transcription, and memory.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "occurrence",
+          "predicate": "connects",
+          "members": [
+            "eventhood",
+            "mark",
+            "place",
+            "trace",
+            "time",
+            "transcription",
+            "and memory"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1590,
+      "raw": "Rhizomic cross-link: information quotient connects invariants, TET, fatherhood layers, protected elements, quantum reconstruction, and semantic recognition.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "information quotient",
+          "predicate": "connects",
+          "members": [
+            "invariants",
+            "TET",
+            "fatherhood layers",
+            "protected elements",
+            "quantum reconstruction",
+            "and semantic recognition"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1602,
+      "raw": "Rhizomic cross-link: remainder connects topology, identity, trace, entropy, archive, and fatherhood.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "remainder",
+          "predicate": "connects",
+          "members": [
+            "topology",
+            "identity",
+            "trace",
+            "entropy",
+            "archive",
+            "and fatherhood"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1614,
+      "raw": "Rhizomic cross-link: role-kernel connects Part V to Part X. It also connects invariance to law, care, memory, and denotation.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "role-kernel",
+          "predicate": "connects",
+          "members": [
+            "to Part X"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1793,
+      "raw": "Rhizomic cross-link: entropy links eventhood to cost, archive degradation, bodily fatigue, cosmic structure formation, field noise, historical irreversibility, and social aftermath.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "entropy",
+          "predicate": "links",
+          "members": [
+            "eventhood to cost",
+            "archive degradation",
+            "bodily fatigue",
+            "cosmic structure formation",
+            "field noise",
+            "historical irreversibility",
+            "and social aftermath"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1807,
+      "raw": "Rhizomic cross-link: coarse-graining links thermodynamics, social recognition, TDA filtration, memory, legal simplification, and protected-context judgment.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "coarse-graining",
+          "predicate": "links",
+          "members": [
+            "thermodynamics",
+            "social recognition",
+            "TDA filtration",
+            "memory",
+            "legal simplification",
+            "and protected-context judgment"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1827,
+      "raw": "Rhizomic cross-link: missing information links black-hole horizons, social memory, fatherhood uncertainty, transcription noise, trauma, legal record, and para-real overfilling.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "missing information",
+          "predicate": "links",
+          "members": [
+            "black-hole horizons",
+            "social memory",
+            "fatherhood uncertainty",
+            "transcription noise",
+            "trauma",
+            "legal record",
+            "and para-real overfilling"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1841,
+      "raw": "Rhizomic cross-link: information links invariants, entropy, trace, fatherhood layers, DNA, law, archive, holography, protected elements, and real-register conduct.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "information",
+          "predicate": "links",
+          "members": [
+            "invariants",
+            "entropy",
+            "trace",
+            "fatherhood layers",
+            "DNA",
+            "law",
+            "archive",
+            "holography",
+            "protected elements",
+            "and real-register conduct"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1855,
+      "raw": "Rhizomic cross-link: recoverability links TET, holography, memory, law, quantum error correction, trace, and information quotient.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "recoverability",
+          "predicate": "links",
+          "members": [
+            "TET",
+            "holography",
+            "memory",
+            "law",
+            "quantum error correction",
+            "trace",
+            "and information quotient"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1878,
+      "raw": "Rhizomic cross-link: trace links mark, archive, TET, eventhood, fatherhood, cosmology, and field-custody.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "trace",
+          "predicate": "links",
+          "members": [
+            "mark",
+            "archive",
+            "TET",
+            "eventhood",
+            "fatherhood",
+            "cosmology",
+            "and field-custody"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1892,
+      "raw": "Rhizomic cross-link: archive links Part V mark/remainder to Part VIII holography and Part X fatherhood.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "archive",
+          "predicate": "links",
+          "members": [
+            "mark/remainder to Part VIII holography",
+            "Part X fatherhood"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1906,
+      "raw": "Rhizomic cross-link: meta-archive links TET, quantum cosmology, fatherhood law, semantic recognition, and field-custody.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "meta-archive",
+          "predicate": "links",
+          "members": [
+            "TET",
+            "quantum cosmology",
+            "fatherhood law",
+            "semantic recognition",
+            "and field-custody"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1934,
+      "raw": "Rhizomic cross-link: TET links topology, information, archive, boundary, horizon, hidden relational structure, and para-real guardrail.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "TET",
+          "predicate": "links",
+          "members": [
+            "topology",
+            "information",
+            "archive",
+            "boundary",
+            "horizon",
+            "hidden relational structure",
+            "and para-real guardrail"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1953,
+      "raw": "Rhizomic cross-link: encryption connects TET, archive, boundary, information, protected elements, and semantic denotation.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "encryption",
+          "predicate": "connects",
+          "members": [
+            "TET",
+            "archive",
+            "boundary",
+            "information",
+            "protected elements",
+            "and semantic denotation"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1965,
+      "raw": "Rhizomic cross-link: boundary links point-set topology, protected context, horizon, archive, legal recognition, and AdS/CFT.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "boundary",
+          "predicate": "links",
+          "members": [
+            "point-set topology",
+            "protected context",
+            "horizon",
+            "archive",
+            "legal recognition",
+            "and AdS/CFT"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 1977,
+      "raw": "Rhizomic cross-link: horizon links dark energy, black holes, TET, entropy, missing information, and archive.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "horizon",
+          "predicate": "links",
+          "members": [
+            "dark energy",
+            "black holes",
+            "TET",
+            "entropy",
+            "missing information",
+            "and archive"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2071,
+      "raw": "Rhizomic cross-link: gravity links stress-energy, geometry, viriality, dark matter, cosmic web, gravitational entropy, and horizon formation.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "gravity",
+          "predicate": "links",
+          "members": [
+            "stress-energy",
+            "geometry",
+            "viriality",
+            "dark matter",
+            "cosmic web",
+            "gravitational entropy",
+            "and horizon formation"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2091,
+      "raw": "Rhizomic cross-link: geometry connects topology to gravity, stress-energy, causal structure, lensing, virialization, and emergent spacetime.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "geometry",
+          "predicate": "connects",
+          "members": [
+            "topology to gravity",
+            "stress-energy",
+            "causal structure",
+            "lensing",
+            "virialization",
+            "and emergent spacetime"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2107,
+      "raw": "Rhizomic cross-link: stress-energy connects gravity, dark energy, pressure, tension, exotic spacetime, horizons, and engineered stress-energy geometry.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "stress-energy",
+          "predicate": "connects",
+          "members": [
+            "gravity",
+            "dark energy",
+            "pressure",
+            "tension",
+            "exotic spacetime",
+            "horizons",
+            "and engineered stress-energy geometry"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2119,
+      "raw": "Rhizomic cross-link: dark matter connects hidden relational structure, gravitational scaffold, cosmic web, halo, filament, caustic, and information-by-effect.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "dark matter",
+          "predicate": "connects",
+          "members": [
+            "hidden relational structure",
+            "gravitational scaffold",
+            "cosmic web",
+            "halo",
+            "filament",
+            "caustic",
+            "and information-by-effect"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2131,
+      "raw": "Rhizomic cross-link: cosmic web connects dark matter, gravity, entropy, topology, mark, trace, and large-scale archive.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "cosmic web",
+          "predicate": "connects",
+          "members": [
+            "dark matter",
+            "gravity",
+            "entropy",
+            "topology",
+            "mark",
+            "trace",
+            "and large-scale archive"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2143,
+      "raw": "Rhizomic cross-link: halo connects virialization, gravitational scaffold, aftermath, resistance, and cosmic memory.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "halo",
+          "predicate": "connects",
+          "members": [
+            "virialization",
+            "gravitational scaffold",
+            "aftermath",
+            "resistance",
+            "and cosmic memory"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2155,
+      "raw": "Rhizomic cross-link: filament connects graph theory, cosmic web, fatherhood edge, information channel, and path topology.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "filament",
+          "predicate": "connects",
+          "members": [
+            "graph theory",
+            "cosmic web",
+            "fatherhood edge",
+            "information channel",
+            "and path topology"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2165,
+      "raw": "Rhizomic cross-link: sheet connects boundary, horizon analogy, surfaces, partitions, and demarcated place.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "sheet",
+          "predicate": "connects",
+          "members": [
+            "boundary",
+            "horizon analogy",
+            "surfaces",
+            "partitions",
+            "and demarcated place"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2177,
+      "raw": "Rhizomic cross-link: void connects absence, horizon, missing information, negative space, protected context, and para-real guardrail.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "void",
+          "predicate": "connects",
+          "members": [
+            "absence",
+            "horizon",
+            "missing information",
+            "negative space",
+            "protected context",
+            "and para-real guardrail"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2189,
+      "raw": "Rhizomic cross-link: caustic connects singularity, projection, hidden structure, lensing, and para-real caution.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "caustic",
+          "predicate": "connects",
+          "members": [
+            "singularity",
+            "projection",
+            "hidden structure",
+            "lensing",
+            "and para-real caution"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2201,
+      "raw": "Rhizomic cross-link: shell crossing connects singularity, caustic, criticality, collapse, and eventhood.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "shell crossing",
+          "predicate": "connects",
+          "members": [
+            "singularity",
+            "caustic",
+            "criticality",
+            "collapse",
+            "and eventhood"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2216,
+      "raw": "Rhizomic cross-link: virialization connects physical dynamics, social responsibility, self-custody, fatherhood, and stabilized aftermath.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "virialization",
+          "predicate": "connects",
+          "members": [
+            "physical dynamics",
+            "social responsibility",
+            "self-custody",
+            "fatherhood",
+            "and stabilized aftermath"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2228,
+      "raw": "Rhizomic cross-link: viriality links halo formation, fatherhood, protected elements, responsibility, and aftermath.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "viriality",
+          "predicate": "links",
+          "members": [
+            "halo formation",
+            "fatherhood",
+            "protected elements",
+            "responsibility",
+            "and aftermath"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2240,
+      "raw": "Rhizomic cross-link: dark energy links horizon, causal topology, stress-energy, negative pressure, expansion, information accessibility, and virial resistance.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "dark energy",
+          "predicate": "links",
+          "members": [
+            "horizon",
+            "causal topology",
+            "stress-energy",
+            "negative pressure",
+            "expansion",
+            "information accessibility",
+            "and virial resistance"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2258,
+      "raw": "Rhizomic cross-link: antigravity correction connects stress-energy, wormholes, warp drives, dark energy, physical guardrails, and speculative cosmology.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "antigravity correction",
+          "predicate": "connects",
+          "members": [
+            "stress-energy",
+            "wormholes",
+            "warp drives",
+            "dark energy",
+            "physical guardrails",
+            "and speculative cosmology"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2330,
+      "raw": "Rhizomic cross-link: classical GR links Part VII stress-energy to Part VIII substrate problem.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "classical GR",
+          "predicate": "links",
+          "members": [
+            "stress-energy to Part VIII substrate problem"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2350,
+      "raw": "Rhizomic cross-link: spacetime topology connects topology, causality, horizon, archive, quantum information, and meta-history.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "spacetime topology",
+          "predicate": "connects",
+          "members": [
+            "topology",
+            "causality",
+            "horizon",
+            "archive",
+            "quantum information",
+            "and meta-history"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2362,
+      "raw": "Rhizomic cross-link: spacetime foam connects entropy, coarse-graining, quantum history, meta-archive, and stabilized aftermath.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "spacetime foam",
+          "predicate": "connects",
+          "members": [
+            "entropy",
+            "coarse-graining",
+            "quantum history",
+            "meta-archive",
+            "and stabilized aftermath"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2374,
+      "raw": "Rhizomic cross-link: sum over topologies connects path integral, meta-archive, possible histories, eventhood, and topology as variable.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "sum over topologies",
+          "predicate": "connects",
+          "members": [
+            "path integral",
+            "meta-archive",
+            "possible histories",
+            "eventhood",
+            "and topology as variable"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2386,
+      "raw": "Rhizomic cross-link: CDT connects causality, admissible deformation class, meta-archive, and protected constraints.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "CDT",
+          "predicate": "connects",
+          "members": [
+            "causality",
+            "admissible deformation class",
+            "meta-archive",
+            "and protected constraints"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2398,
+      "raw": "Rhizomic cross-link: LQG connects pre-geometric topology, quantum information, spin networks, spin foams, and emergent geometry.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "LQG",
+          "predicate": "connects",
+          "members": [
+            "pre-geometric topology",
+            "quantum information",
+            "spin networks",
+            "spin foams",
+            "and emergent geometry"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2410,
+      "raw": "Rhizomic cross-link: spin network connects graph topology, archive, information, quantum geometry, and relational primacy.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "spin network",
+          "predicate": "connects",
+          "members": [
+            "graph topology",
+            "archive",
+            "information",
+            "quantum geometry",
+            "and relational primacy"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2425,
+      "raw": "Rhizomic cross-link: spin foam connects cobordism, trace, archive, meta-history, and quantum eventhood.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "spin foam",
+          "predicate": "connects",
+          "members": [
+            "cobordism",
+            "trace",
+            "archive",
+            "meta-history",
+            "and quantum eventhood"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2437,
+      "raw": "Rhizomic cross-link: GFT and tensor models connect phase transition, emergence, meta-archive, quantum many-body structure, and cosmology.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "GFT and tensor models",
+          "predicate": "connect",
+          "members": [
+            "phase transition",
+            "emergence",
+            "meta-archive",
+            "quantum many-body structure",
+            "and cosmology"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2455,
+      "raw": "Rhizomic cross-link: holography connects boundary, archive, TET, entropy, black holes, recoverability, and meta-archive.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "holography",
+          "predicate": "connects",
+          "members": [
+            "boundary",
+            "archive",
+            "TET",
+            "entropy",
+            "black holes",
+            "recoverability",
+            "and meta-archive"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2469,
+      "raw": "Rhizomic cross-link: AdS/CFT connects meta-archive, boundary, recoverability, quantum error correction, and emergent geometry.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "AdS/CFT",
+          "predicate": "connects",
+          "members": [
+            "meta-archive",
+            "boundary",
+            "recoverability",
+            "quantum error correction",
+            "and emergent geometry"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2481,
+      "raw": "Rhizomic cross-link: entanglement wedge connects entropy, information, boundary, recoverability, archive, and emergent topology.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "entanglement wedge",
+          "predicate": "connects",
+          "members": [
+            "entropy",
+            "information",
+            "boundary",
+            "recoverability",
+            "archive",
+            "and emergent topology"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2493,
+      "raw": "Rhizomic cross-link: quantum error correction connects archive, meta-archive, recoverability, protected element, and redundancy.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "quantum error correction",
+          "predicate": "connects",
+          "members": [
+            "archive",
+            "meta-archive",
+            "recoverability",
+            "protected element",
+            "and redundancy"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2505,
+      "raw": "Rhizomic cross-link: causal set theory connects order, history, causality, partial order, protected context, and meta-topology.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "causal set theory",
+          "predicate": "connects",
+          "members": [
+            "order",
+            "history",
+            "causality",
+            "partial order",
+            "protected context",
+            "and meta-topology"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2530,
+      "raw": "Rhizomic cross-link: substrate problem connects metaphysics, quantum gravity, TET, archive, and relational realism.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "substrate problem",
+          "predicate": "connects",
+          "members": [
+            "metaphysics",
+            "quantum gravity",
+            "TET",
+            "archive",
+            "and relational realism"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2614,
+      "raw": "Rhizomic cross-link: semantic topologicracy connects topology, TET, archive, law, fatherhood, protected elements, and crisis theory.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "semantic topologicracy",
+          "predicate": "connects",
+          "members": [
+            "topology",
+            "TET",
+            "archive",
+            "law",
+            "fatherhood",
+            "protected elements",
+            "and crisis theory"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2626,
+      "raw": "Rhizomic cross-link: denotation connects mark, named remainder, fatherhood, law, social recognition, and archive.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "denotation",
+          "predicate": "connects",
+          "members": [
+            "mark",
+            "named remainder",
+            "fatherhood",
+            "law",
+            "social recognition",
+            "and archive"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2638,
+      "raw": "Rhizomic cross-link: connotation connects para-real charge, semantic modulation, social history, and denotational opening.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "connotation",
+          "predicate": "connects",
+          "members": [
+            "para-real charge",
+            "semantic modulation",
+            "social history",
+            "and denotational opening"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2652,
+      "raw": "Rhizomic cross-link: intension connects invariant grammar, role-kernel, legal recognition, and admissible deformation class.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "intension",
+          "predicate": "connects",
+          "members": [
+            "invariant grammar",
+            "role-kernel",
+            "legal recognition",
+            "and admissible deformation class"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2664,
+      "raw": "Rhizomic cross-link: extension connects denotation, law, social construct, fatherhood layers, and archive.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "extension",
+          "predicate": "connects",
+          "members": [
+            "denotation",
+            "law",
+            "social construct",
+            "fatherhood layers",
+            "and archive"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2685,
+      "raw": "Rhizomic cross-link: connotation changing denotation connects semantic theory, fatherhood topology, law, social construct, and regime transition.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "connotation changing denotation",
+          "predicate": "connects",
+          "members": [
+            "semantic theory",
+            "fatherhood topology",
+            "law",
+            "social construct",
+            "and regime transition"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2704,
+      "raw": "Rhizomic cross-link: social construct connects law, archive, fatherhood, recognition, protected context, and virial-social relation.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "social construct",
+          "predicate": "connects",
+          "members": [
+            "law",
+            "archive",
+            "fatherhood",
+            "recognition",
+            "protected context",
+            "and virial-social relation"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2721,
+      "raw": "Rhizomic cross-link: relational realism connects ontology, social theory, fatherhood, law, viriality, and role-kernel.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "relational realism",
+          "predicate": "connects",
+          "members": [
+            "ontology",
+            "social theory",
+            "fatherhood",
+            "law",
+            "viriality",
+            "and role-kernel"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2733,
+      "raw": "Rhizomic cross-link: rule of recognition connects admissible deformation, intension, legal bench, fatherhood topology, social construct, and archive.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "rule of recognition",
+          "predicate": "connects",
+          "members": [
+            "admissible deformation",
+            "intension",
+            "legal bench",
+            "fatherhood topology",
+            "social construct",
+            "and archive"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2755,
+      "raw": "Rhizomic cross-link: anthropologic topologicratics connects kinship, law, memory, role, body, archive, fatherhood, and social reproduction.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "anthropologic topologicratics",
+          "predicate": "connects",
+          "members": [
+            "kinship",
+            "law",
+            "memory",
+            "role",
+            "body",
+            "archive",
+            "fatherhood",
+            "and social reproduction"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2767,
+      "raw": "Rhizomic cross-link: this guardrail links ethics, semantics, theology, metaphysics, and para-real interpretation.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "this guardrail",
+          "predicate": "links",
+          "members": [
+            "ethics",
+            "semantics",
+            "theology",
+            "metaphysics",
+            "and para-real interpretation"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2933,
+      "raw": "Rhizomic cross-link: fatherhood topology connects relational primacy, rule of recognition, role-kernel, social construct, archive, legal bench, protected context, and virial responsibility.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "fatherhood topology",
+          "predicate": "connects",
+          "members": [
+            "relational primacy",
+            "rule of recognition",
+            "role-kernel",
+            "social construct",
+            "archive",
+            "legal bench",
+            "protected context",
+            "and virial responsibility"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2947,
+      "raw": "Rhizomic cross-link: dadhood connects denotation, connotation, memory, affect, address, archive, and the second-person relation.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "dadhood",
+          "predicate": "connects",
+          "members": [
+            "denotation",
+            "connotation",
+            "memory",
+            "affect",
+            "address",
+            "archive",
+            "and the second-person relation"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2972,
+      "raw": "Rhizomic cross-link: role-kernel connects named remainder, invariant grammar, intension, admissible deformation class, and social recognition.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "role-kernel",
+          "predicate": "connects",
+          "members": [
+            "named remainder",
+            "invariant grammar",
+            "intension",
+            "admissible deformation class",
+            "and social recognition"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 2986,
+      "raw": "Rhizomic cross-link: historical modulation connects connotation, role-kernel, thresholded transformation, social construct, and legal reform.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "historical modulation",
+          "predicate": "connects",
+          "members": [
+            "connotation",
+            "role-kernel",
+            "thresholded transformation",
+            "social construct",
+            "and legal reform"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3009,
+      "raw": "Rhizomic cross-link: kernel plus modulation connects topology, semantic intension, social recognition, persistence, and eventhood.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "kernel plus modulation",
+          "predicate": "connects",
+          "members": [
+            "topology",
+            "semantic intension",
+            "social recognition",
+            "persistence",
+            "and eventhood"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3041,
+      "raw": "Rhizomic cross-link: fatherhood layers connect information quotient, archive, role-kernel, rule of recognition, and protected context.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "fatherhood layers",
+          "predicate": "connect",
+          "members": [
+            "information quotient",
+            "archive",
+            "role-kernel",
+            "rule of recognition",
+            "and protected context"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3055,
+      "raw": "Rhizomic cross-link: custodial fatherhood connects viriality, protected context, self-custody, law, care, and role-kernel.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "custodial fatherhood",
+          "predicate": "connects",
+          "members": [
+            "viriality",
+            "protected context",
+            "self-custody",
+            "law",
+            "care",
+            "and role-kernel"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3069,
+      "raw": "Rhizomic cross-link: best-interests kernel connects law, ethics, protected context, custody, viriality, and real-register governance.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "best-interests kernel",
+          "predicate": "connects",
+          "members": [
+            "law",
+            "ethics",
+            "protected context",
+            "custody",
+            "viriality",
+            "and real-register governance"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3081,
+      "raw": "Rhizomic cross-link: absent father connects missing information, trace, archive, memory, void, and horizon.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "absent father",
+          "predicate": "connects",
+          "members": [
+            "missing information",
+            "trace",
+            "archive",
+            "memory",
+            "void",
+            "and horizon"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3093,
+      "raw": "Rhizomic cross-link: stepfatherhood connects surgery, grafting, role substitution, legal recognition, and memory topology.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "stepfatherhood",
+          "predicate": "connects",
+          "members": [
+            "surgery",
+            "grafting",
+            "role substitution",
+            "legal recognition",
+            "and memory topology"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3105,
+      "raw": "Rhizomic cross-link: forgotten father connects missing information, archive, horizon, trace, and social memory.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "forgotten father",
+          "predicate": "connects",
+          "members": [
+            "missing information",
+            "archive",
+            "horizon",
+            "trace",
+            "and social memory"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3131,
+      "raw": "Rhizomic cross-link: Pythagorean shift connects mathematics, analogy, role-kernel, emergent relation, and social recognition.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "Pythagorean shift",
+          "predicate": "connects",
+          "members": [
+            "mathematics",
+            "analogy",
+            "role-kernel",
+            "emergent relation",
+            "and social recognition"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3147,
+      "raw": "Rhizomic cross-link: fatherhood hypotenuse connects role-kernel, social construct, Pythagorean shift, and topologicratic eventhood.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "fatherhood hypotenuse",
+          "predicate": "connects",
+          "members": [
+            "role-kernel",
+            "social construct",
+            "Pythagorean shift",
+            "and topologicratic eventhood"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3162,
+      "raw": "Rhizomic cross-link: in se/per se/ab se/pro se connects fatherhood to artifact, persona, tokenization, archive, legal self-representation, and final disavowal.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "in se/per se/ab se/pro se",
+          "predicate": "connects",
+          "members": [
+            "fatherhood to artifact",
+            "persona",
+            "tokenization",
+            "archive",
+            "legal self-representation",
+            "and final disavowal"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3246,
+      "raw": "Rhizomic cross-link: protected context connects boundary, ethics, law, real register, fatherhood, archive, and field-custody.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "protected context",
+          "predicate": "connects",
+          "members": [
+            "boundary",
+            "ethics",
+            "law",
+            "real register",
+            "fatherhood",
+            "archive",
+            "and field-custody"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3262,
+      "raw": "Rhizomic cross-link: protected element connects TET, boundary, archive, medication, law, body, dopamine, and self-custody.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "protected element",
+          "predicate": "connects",
+          "members": [
+            "TET",
+            "boundary",
+            "archive",
+            "medication",
+            "law",
+            "body",
+            "dopamine",
+            "and self-custody"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3274,
+      "raw": "Rhizomic cross-link: symbolic charge as accidental connects para-real register, real register, protected element, and disavowal.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "symbolic charge as accidental",
+          "predicate": "connects",
+          "members": [
+            "para-real register",
+            "real register",
+            "protected element",
+            "and disavowal"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3286,
+      "raw": "Rhizomic cross-link: biochemical integrity connects protected element, entropy, heat, body, agent/reagent relation, and field-custody.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "biochemical integrity",
+          "predicate": "connects",
+          "members": [
+            "protected element",
+            "entropy",
+            "heat",
+            "body",
+            "agent/reagent relation",
+            "and field-custody"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3298,
+      "raw": "Rhizomic cross-link: controlled substance register connects law, medicine, protected element, self-custody, and real-register governance.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "controlled substance register",
+          "predicate": "connects",
+          "members": [
+            "law",
+            "medicine",
+            "protected element",
+            "self-custody",
+            "and real-register governance"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3310,
+      "raw": "Rhizomic cross-link: protected element case connects boundary, TET, archive, encryption, protected context, and self-custody.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "protected element case",
+          "predicate": "connects",
+          "members": [
+            "boundary",
+            "TET",
+            "archive",
+            "encryption",
+            "protected context",
+            "and self-custody"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3329,
+      "raw": "Rhizomic cross-link: mixed register risk connects field-custody, para-real register, protected context, crisis theory, and disavowal.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "mixed register risk",
+          "predicate": "connects",
+          "members": [
+            "field-custody",
+            "para-real register",
+            "protected context",
+            "crisis theory",
+            "and disavowal"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3341,
+      "raw": "Rhizomic cross-link: public regard field connects persona, performance, protected context, para-real charge, and self-custody.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "public regard field",
+          "predicate": "connects",
+          "members": [
+            "persona",
+            "performance",
+            "protected context",
+            "para-real charge",
+            "and self-custody"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3353,
+      "raw": "Rhizomic cross-link: object-dopamine connects protected elements, entropy, desire, acquisition, persona, and para-real charge.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "object-dopamine",
+          "predicate": "connects",
+          "members": [
+            "protected elements",
+            "entropy",
+            "desire",
+            "acquisition",
+            "persona",
+            "and para-real charge"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3365,
+      "raw": "Rhizomic cross-link: package demotion connects protected element, dopamine, real register, TET, and disavowal.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "package demotion",
+          "predicate": "connects",
+          "members": [
+            "protected element",
+            "dopamine",
+            "real register",
+            "TET",
+            "and disavowal"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3377,
+      "raw": "Rhizomic cross-link: erotic firewall connects protected context, real register, fatherhood, self-custody, and guardrail.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "erotic firewall",
+          "predicate": "connects",
+          "members": [
+            "protected context",
+            "real register",
+            "fatherhood",
+            "self-custody",
+            "and guardrail"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3389,
+      "raw": "Rhizomic cross-link: propriety connects public regard, protected context, bearing/baring, role, and social recognition.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "propriety",
+          "predicate": "connects",
+          "members": [
+            "public regard",
+            "protected context",
+            "bearing/baring",
+            "role",
+            "and social recognition"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3407,
+      "raw": "Rhizomic cross-link: artifact distinction connects protected element, archive, music, persona, disavowal, and capstone.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "artifact distinction",
+          "predicate": "connects",
+          "members": [
+            "protected element",
+            "archive",
+            "music",
+            "persona",
+            "disavowal",
+            "and capstone"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3475,
+      "raw": "Rhizomic cross-link: cusp catastrophe connects criticality, threshold, bifurcation, hidden structural instability, and possibility topology.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "cusp catastrophe",
+          "predicate": "connects",
+          "members": [
+            "criticality",
+            "threshold",
+            "bifurcation",
+            "hidden structural instability",
+            "and possibility topology"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3487,
+      "raw": "Rhizomic cross-link: black swan connects archive failure, expectation topology, hidden exposure, and retrospective intelligibility.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "black swan",
+          "predicate": "connects",
+          "members": [
+            "archive failure",
+            "expectation topology",
+            "hidden exposure",
+            "and retrospective intelligibility"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3499,
+      "raw": "Rhizomic cross-link: power law connects crisis, fat tail, risk, scaling, and expectation failure.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "power law",
+          "predicate": "connects",
+          "members": [
+            "crisis",
+            "fat tail",
+            "risk",
+            "scaling",
+            "and expectation failure"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3511,
+      "raw": "Rhizomic cross-link: topology of possibility connects eventhood, modality, fatherhood, law, crisis, and bifurcation.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "topology of possibility",
+          "predicate": "connects",
+          "members": [
+            "eventhood",
+            "modality",
+            "fatherhood",
+            "law",
+            "crisis",
+            "and bifurcation"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3523,
+      "raw": "Rhizomic cross-link: topology of expectation connects black swan, para-real over-reading, archive, model failure, and crisis.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "topology of expectation",
+          "predicate": "connects",
+          "members": [
+            "black swan",
+            "para-real over-reading",
+            "archive",
+            "model failure",
+            "and crisis"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3533,
+      "raw": "Rhizomic cross-link: hidden structural instability connects critical regime, cusp, shell crossing, social crisis, and field-custody overload.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "hidden structural instability",
+          "predicate": "connects",
+          "members": [
+            "critical regime",
+            "cusp",
+            "shell crossing",
+            "social crisis",
+            "and field-custody overload"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3543,
+      "raw": "Rhizomic cross-link: hidden epistemic exposure connects black swan, archive failure, para-real inference, missing information, and model risk.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "hidden epistemic exposure",
+          "predicate": "connects",
+          "members": [
+            "black swan",
+            "archive failure",
+            "para-real inference",
+            "missing information",
+            "and model risk"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3555,
+      "raw": "Rhizomic cross-link: meta-topology missing from the archive connects crisis, TET, archive, eventhood, and expectation.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "meta-topology missing from the archive",
+          "predicate": "connects",
+          "members": [
+            "crisis",
+            "TET",
+            "archive",
+            "eventhood",
+            "and expectation"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3576,
+      "raw": "Rhizomic cross-link: composite crisis model connects all prior parts: event calculus, regime theory, archive, entropy, social recognition, and protected context.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "composite crisis model",
+          "predicate": "connects",
+          "members": [
+            "event calculus",
+            "regime theory",
+            "archive",
+            "entropy",
+            "social recognition",
+            "and protected context"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3588,
+      "raw": "Rhizomic cross-link: derivative sameness connects analogy; principled difference connects guardrail.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "derivative sameness",
+          "predicate": "connects",
+          "members": [
+            "analogy"
+          ]
+        },
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "principled difference",
+          "predicate": "connects",
+          "members": [
+            "guardrail"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3682,
+      "raw": "Rhizomic cross-link: the recursive rule links every part.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "the recursive rule",
+          "predicate": "links",
+          "members": [
+            "every part"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3709,
+      "raw": "Rhizomic cross-link: physical maxim condenses Parts VI–VIII.",
+      "parsed_relations": [],
+      "unparsed_clauses": [
+        "physical maxim condenses Parts VI–VIII"
+      ]
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3723,
+      "raw": "Rhizomic cross-link: social maxim connects Parts IX and X.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "social maxim",
+          "predicate": "connects",
+          "members": [
+            "and X"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3740,
+      "raw": "Rhizomic cross-link: protected-context maxim connects Part 0 and Part XI to the whole system.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "protected-context maxim",
+          "predicate": "connects",
+          "members": [
+            "and Part XI"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3755,
+      "raw": "Rhizomic cross-link: TET maxim connects Part VI to Part VIII and the final disavowal.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "TET maxim",
+          "predicate": "connects",
+          "members": [
+            "to Part VIII",
+            "the final disavowal"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3779,
+      "raw": "Rhizomic cross-link: artifact/person/persona distinction connects archive, TET, protected element, para-real guardrail, and final disavowal.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "artifact/person/persona distinction",
+          "predicate": "connects",
+          "members": [
+            "archive",
+            "TET",
+            "protected element",
+            "para-real guardrail",
+            "and final disavowal"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3798,
+      "raw": "Rhizomic cross-link: tokenization connects trace, archive, TET, music, writing, legal record, and para-clusion.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "tokenization",
+          "predicate": "connects",
+          "members": [
+            "trace",
+            "archive",
+            "TET",
+            "music",
+            "writing",
+            "legal record",
+            "and para-clusion"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3810,
+      "raw": "Rhizomic cross-link: nodalization/notalization connects archive, mark, place, reader, artifact, and disavowal.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "nodalization/notalization",
+          "predicate": "connects",
+          "members": [
+            "archive",
+            "mark",
+            "place",
+            "reader",
+            "artifact",
+            "and disavowal"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3831,
+      "raw": "Rhizomic cross-link: intuition/para-intuition connects field-custody, TET, protected context, artifact, and final para-clusion.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "intuition/para-intuition",
+          "predicate": "connects",
+          "members": [
+            "field-custody",
+            "TET",
+            "protected context",
+            "artifact",
+            "and final para-clusion"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3850,
+      "raw": "Rhizomic cross-link: subversis/parasubversis connects eventhood, disavowal, artifact, TET, and para-clusion.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "subversis/parasubversis",
+          "predicate": "connects",
+          "members": [
+            "eventhood",
+            "disavowal",
+            "artifact",
+            "TET",
+            "and para-clusion"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    },
+    {
+      "corpus_id": "C02",
+      "source": "AntiGod v2 6.txt",
+      "line": 3871,
+      "raw": "Rhizomic cross-link: avowal/disavowal connects TET, para-prolegomenon, artifact, protected context, and final occlusionary synthesis.",
+      "parsed_relations": [
+        {
+          "kind": "rhizomic_hyperedge",
+          "hub": "avowal/disavowal",
+          "predicate": "connects",
+          "members": [
+            "TET",
+            "para-prolegomenon",
+            "artifact",
+            "protected context",
+            "and final occlusionary synthesis"
+          ]
+        }
+      ],
+      "unparsed_clauses": []
+    }
+  ],
+  "counts": {
+    "source_crosslink_statements": 143,
+    "parsed_relations": 163,
+    "unparsed_clauses": 17,
+    "hyperedges": 128,
+    "directed_translations": 35
+  },
+  "guardrail": "Cross-domain adjacency licenses comparison and navigation only. It never licenses synonym collapse, fact transfer, or proof by analogy."
+}

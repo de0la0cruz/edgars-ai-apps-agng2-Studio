@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:sector9:agent-card:1.0",
+  "title": "Sector 9 A2A agent card",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["name", "description", "version", "supportedInterfaces", "capabilities", "defaultInputModes", "defaultOutputModes", "skills", "signatures"],
+  "properties": {
+    "name": {"type": "string", "minLength": 1, "maxLength": 100},
+    "description": {"type": "string", "minLength": 1, "maxLength": 500},
+    "version": {"const": "1.0.0"},
+    "supportedInterfaces": {
+      "type": "array", "minItems": 1, "maxItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["url", "protocolBinding", "protocolVersion"],
+        "properties": {
+          "url": {"type": "string", "pattern": "^http://127\\.0\\.0\\.1:879[0-2]/a2a$"},
+          "protocolBinding": {"const": "JSONRPC"},
+          "protocolVersion": {"const": "1.0"}
+        }
+      }
+    },
+    "capabilities": {
+      "type": "object", "additionalProperties": false,
+      "required": ["streaming", "pushNotifications", "extensions", "extendedAgentCard"],
+      "properties": {
+        "streaming": {"const": false},
+        "pushNotifications": {"const": false},
+        "extendedAgentCard": {"const": false},
+        "extensions": {
+          "type": "array", "minItems": 1, "maxItems": 1,
+          "items": {
+            "type": "object", "additionalProperties": false,
+            "required": ["uri", "description", "required", "params"],
+            "properties": {
+              "uri": {"const": "urn:agng:sector9:digest-reference:1.0"},
+              "description": {"type": "string", "minLength": 1},
+              "required": {"const": true},
+              "params": {
+                "type": "object", "additionalProperties": false,
+                "required": ["protocol", "rootId", "endpointSubject", "worktreeSha256", "aenAuthorityGranted"],
+                "properties": {
+                  "protocol": {"const": "AGNG-SECTOR9-PEER-FABRIC/1.0.0"},
+                  "rootId": {"enum": ["C0", "A0", "G0"]},
+                  "endpointSubject": {"type": "string", "minLength": 20, "maxLength": 512},
+                  "worktreeSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+                  "aenAuthorityGranted": {"const": false}
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "defaultInputModes": {"const": ["application/json"]},
+    "defaultOutputModes": {"const": ["application/json"]},
+    "skills": {"type": "array", "minItems": 1, "items": {"type": "object"}},
+    "signatures": {
+      "type": "array", "minItems": 1, "maxItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["protected", "signature"],
+        "properties": {
+          "protected": {"type": "string", "pattern": "^[A-Za-z0-9_-]{1,512}$"},
+          "signature": {"type": "string", "pattern": "^[A-Za-z0-9_-]{86}$"}
+        }
+      }
+    }
+  }
+}

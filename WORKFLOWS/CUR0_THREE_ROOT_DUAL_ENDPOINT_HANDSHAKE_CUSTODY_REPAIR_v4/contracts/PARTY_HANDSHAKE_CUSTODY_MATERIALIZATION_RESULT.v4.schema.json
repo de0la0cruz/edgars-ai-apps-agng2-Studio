@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:party-handshake-custody-materialization-result:v4",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "resultId", "intentFileSha256", "canonicalRootPair", "partyRoot", "partyRole", "result", "atomic", "handshakeSubjectSha256", "custodyAllocationSubjectSha256", "localHandshakeSubjectCount", "localCustodySubjectCount", "globalCounterDelta", "authoritativeReadbackSha256", "preimagesPreserved", "oldAndProposedKeysReserved", "retryable", "rawSecretCount", "emittedAtUtc"],
+  "properties": {
+    "schemaVersion": {"const": "4.0.0"},
+    "documentClass": {"const": "PARTY_HANDSHAKE_CUSTODY_MATERIALIZATION_RESULT"},
+    "resultId": {"type": "string", "minLength": 1},
+    "intentFileSha256": {"$ref": "#/$defs/sha"},
+    "canonicalRootPair": {"enum": ["CUR0_A0", "CUR0_C0", "CUR0_G0"]},
+    "partyRoot": {"enum": ["A0", "C0", "G0"]},
+    "partyRole": {"const": "PARTY_ENDPOINT"},
+    "result": {"enum": ["COMMITTED", "NOT_COMMITTED", "UNKNOWN"]},
+    "atomic": {"const": true},
+    "handshakeSubjectSha256": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"},
+    "custodyAllocationSubjectSha256": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"},
+    "localHandshakeSubjectCount": {"type": "integer", "minimum": 0, "maximum": 1},
+    "localCustodySubjectCount": {"type": "integer", "minimum": 0, "maximum": 1},
+    "globalCounterDelta": {"const": {"liveHandshakeCount": 0, "liveCustodyTransferCount": 0, "formalDagTransitionCommitCount": 0}},
+    "authoritativeReadbackSha256": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"},
+    "preimagesPreserved": {"type": "boolean"},
+    "oldAndProposedKeysReserved": {"type": "boolean"},
+    "retryable": {"type": "boolean"},
+    "rawSecretCount": {"const": 0},
+    "emittedAtUtc": {"type": "string", "format": "date-time"}
+  },
+  "allOf": [
+    {"if": {"properties": {"result": {"const": "COMMITTED"}}}, "then": {"properties": {"handshakeSubjectSha256": {"$ref": "#/$defs/sha"}, "custodyAllocationSubjectSha256": {"$ref": "#/$defs/sha"}, "localHandshakeSubjectCount": {"const": 1}, "localCustodySubjectCount": {"const": 1}, "authoritativeReadbackSha256": {"$ref": "#/$defs/sha"}, "preimagesPreserved": {"const": false}, "oldAndProposedKeysReserved": {"const": false}, "retryable": {"const": false}}}},
+    {"if": {"properties": {"result": {"const": "NOT_COMMITTED"}}}, "then": {"properties": {"handshakeSubjectSha256": {"const": null}, "custodyAllocationSubjectSha256": {"const": null}, "localHandshakeSubjectCount": {"const": 0}, "localCustodySubjectCount": {"const": 0}, "authoritativeReadbackSha256": {"const": null}, "preimagesPreserved": {"const": true}, "oldAndProposedKeysReserved": {"const": false}}}},
+    {"if": {"properties": {"result": {"const": "UNKNOWN"}}}, "then": {"properties": {"handshakeSubjectSha256": {"const": null}, "custodyAllocationSubjectSha256": {"const": null}, "localHandshakeSubjectCount": {"const": 0}, "localCustodySubjectCount": {"const": 0}, "authoritativeReadbackSha256": {"const": null}, "preimagesPreserved": {"const": false}, "oldAndProposedKeysReserved": {"const": true}, "retryable": {"const": false}}}}
+  ],
+  "$defs": {"sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

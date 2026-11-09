@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector12/activation-record.v1.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "protocol", "status", "packageManifestSha256", "sourceRegistrySha256", "regularExchangeProjectionSha256", "orderedOntologyComponents", "parserProfileSha256", "chunkerProfileSha256", "embeddingProfile", "databaseMigrationIdentity", "evaluationReceiptSha256", "backupReceiptSha256", "aen", "attestations"],
+  "properties": {
+    "schemaVersion": { "const": "1.0" },
+    "documentClass": { "const": "SECTOR12_ACTIVATION_RECORD" },
+    "protocol": { "const": "REGEX-ASTsp-SSE/1.0.0" },
+    "status": { "enum": ["DRAFT_NOT_AUTHORIZATION", "APPROVED_ACTIVE", "DISABLED"] },
+    "packageManifestSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "sourceRegistrySha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "regularExchangeProjectionSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "orderedOntologyComponents": { "type": "array", "items": { "type": "object" } },
+    "parserProfileSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "chunkerProfileSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "embeddingProfile": { "type": "object" },
+    "databaseMigrationIdentity": { "type": "object" },
+    "evaluationReceiptSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "backupReceiptSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "aen": { "type": "object" },
+    "attestations": { "type": "array", "minItems": 3, "items": { "type": "object" } }
+  }
+}

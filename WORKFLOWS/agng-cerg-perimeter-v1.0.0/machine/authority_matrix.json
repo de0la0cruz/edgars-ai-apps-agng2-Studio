@@ -1,0 +1,132 @@
+{
+  "schema": "cerg.perimeter.authority-matrix.draft.v1",
+  "status": "PROPOSED_NOT_BOUND",
+  "default": "DENY",
+  "offline_face": {
+    "network": false,
+    "filesystem_write": false,
+    "core_store_connection": false
+  },
+  "effects": {
+    "source_or_registry_mutation": {
+      "allowed": false
+    },
+    "core_store_write": {
+      "perimeter_allowed": false,
+      "authority": "CURRENT_MINI_G0_CAPABILITY_OUTSIDE_THIS_PACKAGE"
+    },
+    "core_run_result_export": {
+      "perimeter_allowed": false,
+      "authority": "EXISTING_CERG_EXACT_SEPARATE_CONTRACT"
+    },
+    "owner_admission": {
+      "perimeter_allowed": false,
+      "authority": "EXISTING_OWNER_ADMISSION"
+    },
+    "aen_attestation_signing_path1": {
+      "allowed": false
+    },
+    "green_live_self_stamp": {
+      "allowed": false
+    },
+    "public_acquisition": {
+      "allowed": "ONLY_EXACT_OWNER_BOUND_PLAN",
+      "integration": "APIFY",
+      "terminal": "CANDIDATE_UNTRUSTED"
+    },
+    "vault_projection": {
+      "allowed": "ONLY_EXACT_OWNER_BOUND_PATH_AND_RECEIPTS",
+      "integration": "OBSIDIAN",
+      "terminal": "REBUILDABLE_PROJECTION"
+    },
+    "proposal": {
+      "allowed": "ONLY_EXACT_OWNER_BOUND_PLAN",
+      "integrations": [
+        "OBSIDIAN",
+        "YC_QM"
+      ],
+      "terminal": "OWNER_ADMISSION_WAIT"
+    },
+    "engineering_observation": {
+      "allowed": "ONLY_EXACT_OWNER_BOUND_ACCOUNT_AND_SCOPE",
+      "integration": "QM_TASKS",
+      "terminal": "OBSERVATION_ONLY"
+    },
+    "external_status": {
+      "allowed": "ONLY_EXACT_OWNER_BOUND_PRINCIPAL_AND_FIELDS",
+      "integration": "YC_QM",
+      "terminal": "PROVIDER_AND_CERG_STATUS_SEPARATE"
+    },
+    "shadow_embeddings": {
+      "allowed": "ONLY_EXACT_OWNER_BOUND_PUBLIC_APPROVED_DATA_AND_BUDGET",
+      "integration": "VOYAGE",
+      "terminal": "EVALUATION_ONLY"
+    }
+  },
+  "operations": {
+    "APIFY": [
+      "DISCOVER_ACTOR",
+      "PLAN_ACQUISITION",
+      "RUN_ACQUISITION",
+      "FETCH_DATASET",
+      "FREEZE_CANDIDATE",
+      "SUBMIT_FOR_ADMISSION"
+    ],
+    "OBSIDIAN": [
+      "BUILD_PROJECTION",
+      "VERIFY_PROJECTION",
+      "EXPORT_OWNER_DRAFT",
+      "DIFF_PROJECTION",
+      "OPEN_NOTE"
+    ],
+    "YC_QM": [
+      "cerg_status",
+      "cerg_propose_run",
+      "cerg_get_receipt",
+      "cerg_get_result",
+      "cerg_propose_export"
+    ],
+    "QM_TASKS": [
+      "LINK_COMMIT",
+      "LINK_PULL_REQUEST",
+      "LINK_TASK",
+      "LINK_CERG_RECEIPT",
+      "READ_DELIVERY_VIEW"
+    ],
+    "VOYAGE": [
+      "PLAN_EGRESS_REVIEW",
+      "FREEZE_EVALUATION_SET",
+      "EMBED_SHADOW_DOCUMENTS",
+      "EMBED_SHADOW_QUERIES",
+      "BUILD_ISOLATED_INDEX",
+      "COMPARE_BASELINE",
+      "ISSUE_EVALUATION_REPORT"
+    ]
+  },
+  "type_gates": [
+    "CURRENT_PRINCIPAL",
+    "EXACT_SCOPE",
+    "EXACT_BYTES",
+    "UNEXPIRED_AUTH",
+    "KNOWN_BUDGET",
+    "DATA_CLASS_ALLOWED",
+    "TARGET_CONTAINMENT",
+    "PROVIDER_PIN",
+    "IDEMPOTENCY_CLEAR"
+  ],
+  "transport_gates": [
+    "LIVE_DESTINATION_AT_TYPE_TIME",
+    "ONE_CAPSULE_ONE_MESSAGE_ID",
+    "EXACT_TYPED_BODY_HASH",
+    "MINIMUM_WINDOW_IF_APPLICABLE"
+  ],
+  "claim_laws": [
+    "INJECTED_NE_DONE",
+    "RECEIVED_NE_DONE",
+    "PASTE_LANDED_NE_SIGNED",
+    "LIVE_NE_GREEN",
+    "MATCH_NE_PRODUCT_PASS",
+    "BIND_NE_CONSUMABLE_LEASE"
+  ]
+}
+

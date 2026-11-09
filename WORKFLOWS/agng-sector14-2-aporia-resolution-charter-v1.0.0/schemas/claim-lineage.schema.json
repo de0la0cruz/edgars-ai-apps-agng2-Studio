@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector14.2/claim-lineage.v1.json",
+  "title": "Claim-level evidence lineage",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "claim_id", "claim_text_sha256", "evidence_refs", "activities", "producer_endpoint", "counterevidence_refs", "remainder_refs", "claim_status", "canonical_authority", "g0_registration_state"],
+  "properties": {
+    "schema": {"const": "agng.sector14.2.claim-lineage.v1"},
+    "claim_id": {"type": "string", "pattern": "^clm_[A-Za-z0-9._-]{8,128}$"},
+    "claim_text_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "evidence_refs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["evidence_class", "locator", "content_sha256"],
+        "properties": {
+          "evidence_class": {"enum": ["SOURCE_EXPLICIT", "REGISTRY_LEXICAL", "EXCHANGE_OCCURRENCE", "ASTSP_STRUCTURAL", "SSE_RESONANCE_HYPOTHESIS", "RASE_SPARK_PROPOSAL", "SYNTHETIC_INFERENCE", "NEGATED_OR_COUNTERPOINT", "RELATION_UNKNOWN", "REJECTED"]},
+          "locator": {"type": "string", "minLength": 3},
+          "content_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+          "model_or_profile_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+        }
+      }
+    },
+    "activities": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["activity_id", "kind", "implementation_sha256"],
+        "properties": {
+          "activity_id": {"type": "string", "minLength": 3},
+          "kind": {"type": "string", "minLength": 3},
+          "implementation_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+        }
+      }
+    },
+    "producer_endpoint": {"type": "string", "pattern": "^(MINI|AIR)/[A-Za-z0-9._-]+$"},
+    "counterevidence_refs": {"type": "array", "items": {"type": "string", "minLength": 3}},
+    "remainder_refs": {"type": "array", "items": {"type": "string", "minLength": 3}},
+    "claim_status": {"enum": ["SYNTHETIC_INFERENCE", "PROPOSED_NOT_CANONICAL_NOT_APPROVED", "REJECTED", "OWNER_ADMITTED_WITH_EVIDENCE_CLASS_PRESERVED"]},
+    "canonical_authority": {"const": false},
+    "g0_registration_state": {"enum": ["NOT_REGISTERED", "REGISTERED_NONCANONICAL", "REJECTED"]}
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "3.0.0",
+  "documentClass": "CUR0_PEACH_WORK_ORDER_OFFER_DRAFT",
+  "offerId": "FILL_CREATE_ONCE_OFFER_ID",
+  "wave": 0,
+  "actionId": "FILL_EXACT_ACTION_ID",
+  "senderRoot": "CUR0",
+  "recipientRoot": "FILL_ONE_OF_A0_C0_G0",
+  "recipientRole": "FILL_EXACT_ROLE",
+  "recipientEpoch": "FILL_AUTHENTICATED_RECIPIENT_EPOCH",
+  "authoritySha256": "FILL_LOWERCASE_SHA256",
+  "payloadSha256": "FILL_LOWERCASE_SHA256",
+  "correlationId": "FILL_EXACT_CORRELATION_ID",
+  "semanticIdempotencyKey": "FILL_LOWERCASE_SHA256",
+  "effectClass": "FILL_EXACT_EFFECT_CLASS",
+  "scope": {"exactPathsOrResources": ["FILL_EXACT_SCOPE"]},
+  "issuedAtUtc": "FILL_RFC3339",
+  "expiresAtUtc": "FILL_RFC3339_AFTER_ISSUED_AT",
+  "acceptanceState": "PENDING_RECEIVER",
+  "secretMaterialIncluded": false
+}

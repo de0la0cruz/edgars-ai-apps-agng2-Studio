@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector14.2/lease-record.v1.json",
+  "title": "Typed work or effect lease",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "lease_id", "lease_class", "work_digest", "holder_endpoint", "aen_epoch", "custody_fence", "sequence", "issued_monotonic_ns", "expires_monotonic_ns", "status"],
+  "properties": {
+    "schema": {"const": "agng.sector14.2.lease-record.v1"},
+    "lease_id": {"type": "string", "pattern": "^lease_[A-Za-z0-9._-]{8,128}$"},
+    "lease_class": {"enum": ["LOCAL_REBUILDABLE", "LOCAL_CANDIDATE", "DURABLE_G0_WRITE", "EXTERNAL_EFFECT", "PUBLIC_CHAIN_EFFECT"]},
+    "work_digest": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "holder_endpoint": {"type": "string", "pattern": "^(MINI|AIR)/[A-Za-z0-9._-]+$"},
+    "aen_epoch": {"type": "integer", "minimum": 0},
+    "custody_fence": {"type": "integer", "minimum": 0},
+    "sequence": {"type": "integer", "minimum": 1},
+    "idempotency_key": {"type": "string", "minLength": 8},
+    "issued_monotonic_ns": {"type": "integer", "minimum": 0},
+    "expires_monotonic_ns": {"type": "integer", "minimum": 1},
+    "external_attempt_digest": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "outcome_readback_digest": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "status": {"enum": ["ACTIVE", "EXPIRED_RECLAIMABLE", "COMPLETED", "QUARANTINED_UNKNOWN_EFFECT", "RELEASED", "SUPERSEDED"]}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"lease_class": {"enum": ["EXTERNAL_EFFECT", "PUBLIC_CHAIN_EFFECT"]}}, "required": ["lease_class"]},
+      "then": {"required": ["external_attempt_digest"]}
+    },
+    {
+      "if": {"properties": {"status": {"const": "QUARANTINED_UNKNOWN_EFFECT"}}, "required": ["status"]},
+      "then": {"required": ["external_attempt_digest"]}
+    }
+  ]
+}

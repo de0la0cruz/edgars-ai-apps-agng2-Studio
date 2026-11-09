@@ -1,0 +1,5 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "urn:agng:peach:root-runtime-adapter-binding-evidence:v1.3", "type": "object", "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "endpointId", "adapterMode", "rootRuntimeDeliveryMechanism", "boundSafeEdges", "canaryPresentationAndAcknowledgmentPassed", "issuedAtUtc", "expiresAtUtc", "secretMaterialIncluded"],
+  "properties": {"schemaVersion": {"const": "1.3.0"}, "documentClass": {"const": "PEACH_ROOT_RUNTIME_ADAPTER_BINDING_EVIDENCE"}, "endpointId": {"type": "string"}, "adapterMode": {"enum": ["MANDATORY_LIFECYCLE_HOOK", "NATIVE_MESSAGE_BOUNDARY_EVENT", "FILE_DOORBELL_TEST_ONLY"]}, "rootRuntimeDeliveryMechanism": {"type": "string", "minLength": 1}, "boundSafeEdges": {"const": ["AFTER_TOOL_RESULT", "BEFORE_MUTATION", "BEFORE_COMMIT", "AFTER_TEST", "ATOMIC_STEP_COMMITTED", "BEFORE_EXTERNAL_EFFECT", "IDLE_HEARTBEAT"]}, "canaryPresentationAndAcknowledgmentPassed": {"type": "boolean"}, "issuedAtUtc": {"type": "string", "format": "date-time"}, "expiresAtUtc": {"type": "string", "format": "date-time"}, "secretMaterialIncluded": {"const": false}}
+}

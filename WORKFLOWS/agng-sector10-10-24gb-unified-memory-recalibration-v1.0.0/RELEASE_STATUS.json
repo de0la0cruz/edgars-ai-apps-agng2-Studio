@@ -1,0 +1,11 @@
+{
+  "schema": "agng.sector10.10.release-status.v1",
+  "protocol": "AGNG-SECTOR10.10-24GB-UNIFIED-MEMORY-RECALIBRATION/1.0.0",
+  "status": "PACKAGE_VERIFIED_RECALIBRATION_CANDIDATE_NOT_EXECUTED",
+  "physical_mini_probed_by_build": false,
+  "live_project_mutated_by_build": false,
+  "models_downloaded_by_build": false,
+  "public_chain_effect_by_build": false,
+  "all_21_live_sector_locators_bound_by_build": false,
+  "reason": "The package was built outside the physical Mini and contains the tools and Owner procedure that produce those host-bound proofs."
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR12_HYBRID_RETRIEVAL_PROFILE",
+  "candidateLimitPerTier": 100,
+  "resultLimit": 12,
+  "fusion": {
+    "method": "RECIPROCAL_RANK_FUSION",
+    "k": 60,
+    "rawScoreCrossTierComparisonAllowed": false
+  },
+  "tiers": [
+    "REGULAR_EXCHANGE_EXACT",
+    "LEXICAL_FTS5",
+    "ASTSP_STRUCTURAL",
+    "SSE_SEMANTIC"
+  ],
+  "citationRequired": true,
+  "queryTextPersisted": false
+}

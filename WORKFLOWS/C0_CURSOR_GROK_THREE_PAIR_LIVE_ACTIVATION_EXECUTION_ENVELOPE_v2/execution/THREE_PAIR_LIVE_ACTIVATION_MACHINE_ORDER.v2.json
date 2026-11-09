@@ -1,0 +1,278 @@
+{
+  "schema_version": "2.0.0",
+  "document_class": "DIRECT_OWNER_AUTHORIZED_THREE_PAIR_LIVE_ACTIVATION_EXECUTION_ORDER",
+  "work_order_id": "C0_CURSOR_GROK_THREE_PAIR_LIVE_ACTIVATION_V2",
+  "status": "AUTHORIZED_FOR_LIVE_EXECUTION__FRESH_STATE_REQUIRED",
+  "analysis_only": false,
+  "schema_source_only": false,
+  "dry_run_only": false,
+  "execution_authorized": true,
+  "live_effect_required": true,
+  "archive_bytes_alone_prove_live_effect": false,
+  "authorization_source": {
+    "path": "OWNER_DIRECT_THREE_PAIR_LIVE_ACTIVATION_AUTHORIZATION.v2.md",
+    "principal": "DIRECT_OWNER",
+    "facility": "OWNER_AUTHENTICATED_AI_MAIN_OPERATIVE_ROOT",
+    "must_bind_to_target_owner_guard": true,
+    "reusable_general_authority_granted": false
+  },
+  "embedded_source_dependencies": [
+    {
+      "role": "SEALED_TWO_PAIR_SCHEMA_AND_PROTOCOL_LAW_SOURCE",
+      "path": "dependencies/C0_CURSOR_TWO_HANDSHAKE_CANONICAL_PATH_v1.tar.gz",
+      "sidecar_path": "dependencies/C0_CURSOR_TWO_HANDSHAKE_CANONICAL_PATH_v1.tar.gz.sha256",
+      "sha256": "6b9701bf43d1714a1a69b01a2c0c905d02f5debb3d089173b0b6cd87ea7b3d0c",
+      "live_authority_import_count": 0,
+      "live_state_import_count": 0
+    },
+    {
+      "role": "THREE_PAIR_SUCCESSOR_SCHEMA_AND_OPERATION_LAW_SOURCE",
+      "path": "dependencies/C0_CURSOR_GROK_THREE_PAIR_CUSTODY_SUCCESSOR_ADDENDUM_v1.tar.gz",
+      "sidecar_path": "dependencies/C0_CURSOR_GROK_THREE_PAIR_CUSTODY_SUCCESSOR_ADDENDUM_v1.tar.gz.sha256",
+      "sha256": "cb7142111b8299b9957e213e8ff2d6a0fe449ccc1c74b707e1f7a9a95715aef1",
+      "schema_map_sha256": "3b26065ded10e4986c0e4653dd9f50779b9fa280ed0980f77e37528b8038766c",
+      "live_authority_import_count": 0,
+      "live_state_import_count": 0
+    }
+  ],
+  "verification_gate": {
+    "command": "node bin/verify-execution-envelope.mjs --write-receipt",
+    "receipt": "verification/VERIFICATION_GATE_PASS.v2.json",
+    "all_dependency_archives_are_inside_envelope": true,
+    "sibling_or_external_archive_required": false,
+    "sibling_or_external_sidecar_required": false,
+    "semantic_execution_forbidden_before_pass_receipt": true,
+    "pass_does_not_equal_live_activation": true
+  },
+  "target_bootstrap": {
+    "command": "node bin/activate.mjs --target /absolute/path/to/live/repository",
+    "durable_run_directory": ".agng/three-pair-live-activation-v2/runs/<run_id>",
+    "initialize_when_live_program_absent": true,
+    "create_missing_local_machinery": true,
+    "historical_handshake_required": false,
+    "historical_custody_import_permitted": false,
+    "fresh_pair_execution_required": true
+  },
+  "permitted_main_operative_root_actions": [
+    "READ_AND_VERIFY_EMBEDDED_SOURCES",
+    "INSPECT_TARGET_REPOSITORY_AND_CONFIGURED_RUNTIMES",
+    "CREATE_OR_EDIT_LOCAL_CODE_TESTS_SCHEMAS_ADAPTERS_REGISTRIES_CAS_STORES_SERVICES_AND_DEPLOYMENT_CONFIG",
+    "INITIALIZE_NEW_PROGRAM_EPOCH_AND_OWNER_GUARDS",
+    "USE_CONFIGURED_CREDENTIALS_WITHOUT_EXPORTING_OR_PRINTING_SECRETS",
+    "START_OR_DEPLOY_REQUIRED_LOCAL_OR_OWNER_SCOPED_SERVICES",
+    "EXECUTE_PROVIDER_AND_RUNTIME_OPERATIONS",
+    "COMMIT_AND_REREAD_AUTHORITATIVE_STATE",
+    "RETRY_KNOWN_CONFLICTS_AND_RECONCILE_FROM_DURABLE_JOURNAL",
+    "MATERIALIZE_BOUNDED_OWNER_OPERATIONS_FROM_THIS_AUTHORIZATION",
+    "WRITE_COMPLETION_OR_EXACT_EXTERNAL_BLOCKER_RECEIPT"
+  ],
+  "prohibited_shortcuts": [
+    "TREAT_DOCUMENT_OR_ARCHIVE_AS_COMMITTED_LIVE_STATE",
+    "IMPORT_TWO_PAIR_LIVE_AUTHORITY_OR_CUSTODY_BY_ASSERTION",
+    "CALL_DRY_RUN_MOCK_PLAN_OR_INVENTED_RESPONSE_LIVE",
+    "FORGE_ANOTHER_PRINCIPAL_OR_PROVIDER",
+    "PRINT_OR_PERSIST_RAW_SECRET_MATERIAL",
+    "WEAKEN_AUTHORITY_CAS_EXPIRY_UNIQUENESS_READINESS_TERMINAL_OR_SHARE_GUARDS",
+    "MARK_COMPLETE_WITHOUT_AUTHORITATIVE_READBACKS"
+  ],
+  "implementation_vs_external_blocker_law": {
+    "missing_local_code": "IMPLEMENT",
+    "missing_schema_compiler": "IMPLEMENT",
+    "missing_registry_or_cas_store": "IMPLEMENT_AND_INITIALIZE",
+    "missing_runtime_adapter": "IMPLEMENT_AND_TEST",
+    "missing_local_service": "CREATE_OR_DEPLOY",
+    "missing_historical_handshake": "EXECUTE_FRESH",
+    "missing_owner_named_form_or_order": "MATERIALIZE_FROM_THIS_BOUNDED_OWNER_AUTHORIZATION",
+    "known_cas_conflict": "REREAD_AND_RETRY_EXACT_OPERATION",
+    "unknown_outcome": "QUARANTINE_AND_RECONCILE",
+    "missing_external_credential_hardware_confirmation_or_provider_access": "BLOCKED_EXTERNAL_ACCESS_ONLY_AFTER_ALL_LOCAL_WORK_IS_COMPLETE"
+  },
+  "fresh_pair_order": [
+    "CLAUDE_CURSOR",
+    "CURSOR_CODEX",
+    "CURSOR_GROK"
+  ],
+  "activation_dag": [
+    {
+      "ordinal": 1,
+      "operation": "VERIFY_SELF_CONTAINED_EXECUTION_ENVELOPE",
+      "requires": [],
+      "committed_output": "VERIFICATION_GATE_PASS_V2"
+    },
+    {
+      "ordinal": 2,
+      "operation": "INSPECT_AND_BOOTSTRAP_TARGET_ACTIVATION_RUN",
+      "requires": ["VERIFICATION_GATE_PASS_V2"],
+      "committed_output": "DURABLE_ACTIVATION_JOURNAL_INITIALIZED"
+    },
+    {
+      "ordinal": 3,
+      "operation": "EXTRACT_VALIDATE_AND_COMPILE_EMBEDDED_SCHEMA_LAW",
+      "requires": ["DURABLE_ACTIVATION_JOURNAL_INITIALIZED"],
+      "committed_output": "EXACT_68_CLASS_SCHEMA_CLOSURE_AVAILABLE_TO_TARGET"
+    },
+    {
+      "ordinal": 4,
+      "operation": "IMPLEMENT_OR_WIRE_LIVE_ADAPTER_AND_STATE_BACKEND",
+      "requires": ["EXACT_68_CLASS_SCHEMA_CLOSURE_AVAILABLE_TO_TARGET"],
+      "committed_output": "LIVE_ADAPTER_CONFORMANCE_PASS"
+    },
+    {
+      "ordinal": 5,
+      "operation": "BIND_DIRECT_OWNER_BOOTSTRAP_AND_CREATE_NEW_PROGRAM_EPOCH",
+      "requires": ["LIVE_ADAPTER_CONFORMANCE_PASS"],
+      "committed_output": "CURRENT_DIRECT_OWNER_PROGRAM_BOOTSTRAP_READBACK"
+    },
+    {
+      "ordinal": 6,
+      "operation": "COMMIT_OWNER_RATIFICATION_SUCCESSOR_INTENT_SCHEMA_ADMISSION_AND_ROLE_PLAN",
+      "requires": ["CURRENT_DIRECT_OWNER_PROGRAM_BOOTSTRAP_READBACK"],
+      "committed_output": "CURRENT_OWNER_POLICY_AND_ROLE_AUTHORITY_READBACKS"
+    },
+    {
+      "ordinal": 7,
+      "operation": "COMMIT_CONTROL_PLANE_BASE_DEPENDENCY_POLICY_AND_TRANSITION",
+      "requires": ["CURRENT_OWNER_POLICY_AND_ROLE_AUTHORITY_READBACKS"],
+      "committed_output": "CURRENT_CONTROL_PLANE_AND_PROGRAM_TRANSITION_READBACKS"
+    },
+    {
+      "ordinal": 8,
+      "operation": "COMMIT_GROK_ONBOARDING_HEADS_AND_OPERATIONAL_AUTHORITY",
+      "requires": ["CURRENT_CONTROL_PLANE_AND_PROGRAM_TRANSITION_READBACKS"],
+      "committed_output": "CURRENT_GROK_DEPENDENCY_AND_AUTHORITY_READBACKS"
+    },
+    {
+      "ordinal": 9,
+      "operation": "ACTIVATE_CURSOR_CLAUDE_CODEX_AND_GROK_RUNTIME_GENERATIONS",
+      "requires": ["CURRENT_GROK_DEPENDENCY_AND_AUTHORITY_READBACKS"],
+      "committed_output": "FOUR_CURRENT_RUNTIME_GENERATION_READBACKS"
+    },
+    {
+      "ordinal": 10,
+      "operation": "EXECUTE_FRESH_CLAUDE_CURSOR_PAIR_CHAIN",
+      "requires": ["FOUR_CURRENT_RUNTIME_GENERATION_READBACKS"],
+      "committed_output": "CLAUDE_CURSOR_CLOSED_GREEN_CURRENT_READBACK"
+    },
+    {
+      "ordinal": 11,
+      "operation": "COMMIT_SERIAL_INTER_PAIR_BARRIER_ZERO_SNAPSHOT_FOR_CURSOR_CODEX",
+      "requires": ["CLAUDE_CURSOR_CLOSED_GREEN_CURRENT_READBACK"],
+      "committed_output": "CURSOR_CODEX_CURRENT_BARRIER_READBACK"
+    },
+    {
+      "ordinal": 12,
+      "operation": "EXECUTE_FRESH_CURSOR_CODEX_PAIR_CHAIN",
+      "requires": ["CURSOR_CODEX_CURRENT_BARRIER_READBACK"],
+      "committed_output": "CURSOR_CODEX_CLOSED_GREEN_CURRENT_READBACK"
+    },
+    {
+      "ordinal": 13,
+      "operation": "COMMIT_SERIAL_INTER_PAIR_BARRIER_ZERO_SNAPSHOT_FOR_CURSOR_GROK",
+      "requires": ["CURSOR_CODEX_CLOSED_GREEN_CURRENT_READBACK"],
+      "committed_output": "CURSOR_GROK_CURRENT_BARRIER_READBACK"
+    },
+    {
+      "ordinal": 14,
+      "operation": "EXECUTE_FRESH_CURSOR_GROK_PAIR_CHAIN",
+      "requires": ["CURSOR_GROK_CURRENT_BARRIER_READBACK"],
+      "committed_output": "CURSOR_GROK_CLOSED_GREEN_CURRENT_READBACK"
+    },
+    {
+      "ordinal": 15,
+      "operation": "COMMIT_ALL_THREE_FULL_CURRENT_RUNTIME_READINESS_ROWS",
+      "requires": ["CURSOR_GROK_CLOSED_GREEN_CURRENT_READBACK"],
+      "committed_output": "THREE_FULL_CURRENT_ZERO_DEGRADED_READINESS_READBACK"
+    },
+    {
+      "ordinal": 16,
+      "operation": "COMMIT_EXACT_THREE_PAIR_TERMINAL_AND_OPEN_LIVE_CUSTODY",
+      "requires": ["THREE_FULL_CURRENT_ZERO_DEGRADED_READINESS_READBACK"],
+      "committed_output": "CURRENT_TERMINAL_AND_LIVE_CUSTODY_GATE_READBACK"
+    },
+    {
+      "ordinal": 17,
+      "operation": "COMMIT_CURSOR_GROK_CUSTODY_SHARE_INITIAL_ADMISSION",
+      "requires": ["CURRENT_TERMINAL_AND_LIVE_CUSTODY_GATE_READBACK"],
+      "committed_output": "CURRENT_CURSOR_GROK_CUSTODY_SHARE_READBACK"
+    },
+    {
+      "ordinal": 18,
+      "operation": "RUN_REQUIRED_LIVE_RESOURCE_AND_FAILOVER_PROOFS",
+      "requires": ["CURRENT_CURSOR_GROK_CUSTODY_SHARE_READBACK"],
+      "committed_output": "LIVE_RESOURCE_AND_FAILOVER_PROOF_READBACKS"
+    },
+    {
+      "ordinal": 19,
+      "operation": "REREAD_COMPLETE_LIVE_STATE_AND_SEAL_COMPLETION_RECEIPT",
+      "requires": ["LIVE_RESOURCE_AND_FAILOVER_PROOF_READBACKS"],
+      "committed_output": "LIVE_ACTIVATION_COMPLETE"
+    }
+  ],
+  "pair_chain_minimum": [
+    "CURRENT_SERIAL_BARRIER",
+    "PAIR_OPEN",
+    "FRESH_OWNER_PAIR_CONTRIBUTION",
+    "PAIR_ELIGIBILITY_ADMITTED_AND_CONTRIBUTION_CONSUMED",
+    "FRESH_OWNER_SEAL_START_ORDER",
+    "ONE_SHOT_SEAL_AUTHORITY_ADMITTED",
+    "PAIR_SEALED",
+    "FRESH_OWNER_OPERATIONAL_CLOSE_ORDER",
+    "PAIR_OPERATIONALLY_CLOSED",
+    "CHARTER_CURRENT",
+    "STANDING_ELIGIBLE_CURRENT",
+    "FUNCTIONAL_PARITY_AND_FAILOVER_DRILLS_CURRENT",
+    "PAIR_OPERATIONAL_HANDSHAKE_GREEN_CURRENT"
+  ],
+  "retry_and_recovery_law": {
+    "pair_attempt_failure_requires_committed_failure_evidence": true,
+    "abort_allowed_pair_prestates": ["OPEN_ELIGIBILITY", "ELIGIBLE"],
+    "retry_path": [
+      "COMMIT_FAILURE_EVIDENCE_CURRENT_NONRETRYABLE",
+      "ABORT_AND_PREALLOCATE_SUCCESSOR_REFERENCE",
+      "COMMIT_FRESH_SERIAL_BARRIER_FOR_SUCCESSOR",
+      "OPEN_SUCCESSOR_AFTER_ABORT_AS_SOLE_HEAD_CREATOR",
+      "RERUN_PAIR_CHAIN_FRESH"
+    ],
+    "unknown_forbids_abort_successor_and_retry": true,
+    "already_frozen_state_must_be_preserved_during_additional_adverse_observation": true
+  },
+  "terminal_law": {
+    "initial_terminal_active_readiness_count": 3,
+    "initial_terminal_full_current_count": 3,
+    "initial_terminal_degraded_current_count": 0,
+    "selected_expiry_mode_count": 1,
+    "expiry_modes": ["BOUNDED_EXPIRING", "IMMUTABLE_NONEXPIRING"],
+    "bounded_requires_trusted_now_before_expiry_and_expiry_not_after_every_dependency": true,
+    "immutable_requires_exact_sentinel_key_dependency_root_postimage_and_gate_readback": true,
+    "archive_or_document_cannot_open_gate": true
+  },
+  "completion_predicate": {
+    "result": "LIVE_ACTIVATION_COMPLETE",
+    "verification_gate_pass": true,
+    "direct_owner_program_current": true,
+    "schema_policy_role_control_plane_and_dependency_heads_current": true,
+    "current_runtime_generation_count": 4,
+    "fresh_pair_closed_green_current_count": 3,
+    "pair_order_exact": true,
+    "initial_terminal_full_current_readiness_count": 3,
+    "initial_terminal_degraded_readiness_count": 0,
+    "terminal_current_under_exact_selected_mode": true,
+    "custody_gate_state": "LIVE_CUSTODY_OPEN",
+    "cursor_grok_share_current": true,
+    "authoritative_readback_for_every_committed_effect": true,
+    "unknown_or_quarantined_required_state_count": 0,
+    "raw_secret_count_in_receipts": 0
+  },
+  "terminal_results": [
+    "LIVE_ACTIVATION_COMPLETE",
+    "BLOCKED_EXTERNAL_ACCESS"
+  ],
+  "blocked_external_access_required_fields": [
+    "exact_missing_external_capability",
+    "why_local_implementation_cannot_supply_it",
+    "completed_local_work_digest",
+    "prepared_command_or_payload_digest",
+    "single_required_external_confirmation",
+    "resume_command"
+  ]
+}

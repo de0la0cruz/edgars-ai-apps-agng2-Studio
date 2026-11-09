@@ -1,0 +1,59 @@
+{
+  "candidate": {
+    "bytes": 11329,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.0/web-0c560b70aa21bd21458b4bf6194aab3d/candidate.json",
+    "sha256": "1aa15ebefdf731615be23daae35b296d47537356eb69ff9e14c779375c5fb61e"
+  },
+  "legacy_A0_claimed": false,
+  "raw": {
+    "bytes": 10671,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.0/web-0c560b70aa21bd21458b4bf6194aab3d/critique.0.raw.json",
+    "sha256": "4772790915e827cce9bc05d2db8349722302f29576a70ae8445e5e67e5be4945"
+  },
+  "review": {
+    "avoids_truth_promotion": true,
+    "decision": "PASS",
+    "grounded": true,
+    "issues": [],
+    "per_claim": [
+      {
+        "claim_id": "summary",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q001 supports the statement that record 81433 is an 'AGNG2 OWNER QUESTIONNAIRE'. D1Q009 and D1Q029 show nodes from READ_ONLY_PILOT_EVIDENCE_INDEX.schema.json with \"_origin\":\"ast\" at locator /payload/item/stdout, record 96887, so 'command stdout listing AST-derived nodes' is a bounded inference that the limitations qualify by saying the issuer is unknown. I scanned all selected windows and found none of the queried terms (e.g. apprestakingliquid, vaultbuilder, intermediaries). The conclusion about the premise is limited to 'these excerpts'. Both records have the same D1 source_relative_path.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.0",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q001 gives the AGNG2 owner questionnaire title and the primary question about 'unknown unknowns of the relationships among the para-real, the mixed, and the real'. D1Q007 names the deliverable as 'Generations', lists aphorisms, aporias, metas, claims, protected/generated voids and short essays, and says 'This is not to be written as a monograph.' Shortening 'protected voids' and 'generated voids' to 'voids' keeps the meaning. The record and pointer attribution is correct.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.1",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q009 shows label commitOid and \"_origin\":\"ast\". D1Q028 shows netlifyEvidence with source_file .agng/fork-a-step5-deployment-v1-payload-exact/schemas/READ_ONLY_PILOT_EVIDENCE_INDEX.schema.json. D1Q031 shows publicBundleSecretScan with the same source_file and _origin ast, and D1Q032 shows independentAudit. Each label named in the claim has its own quoted node, and the file path is quoted in full. The stdout pointer for record 96887 matches the locators.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "alternative",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q028, D1Q029, D1Q031 and D1Q032 show these labels as node IDs of the form '..._schema_json_ref_<name>', with file_type 'concept' and _origin 'ast'. That supports reading them as $ref/schema-structure names extracted by an AST pass. The claim offers the 'pilot required this evidence' reading only as something the labels 'could be read as'. Its denial that any scan, audit or Netlify deployment was carried out or passed is correctly bounded, because the quotes contain only names. Describing them as schema property names is a plausible bounded inference from a JSON schema file, and the claim does not add any execution or outcome facts.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "counterpressure",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q007 states 'This is not to be written as a monograph.' D1Q008 begins 'Nevertheless, the completed body should collectively attain the conceptual density, evidentiary sufficiency, internal architecture, and breadth of a monograph' and ends 'enough arti'. The claim keeps the contrast between the two sentences, lists all four qualities correctly, and accurately notes that the passage is cut off without guessing what the missing requirements are.",
+        "source_attribution_correct": true
+      }
+    ],
+    "preserves_qualifications": true,
+    "rationale": "I checked all five claims against their admissible quotes and against all eight selected windows, which come from a single D1 file. The draft credits the content to records 81433 and 96887 with the right pointers (/payload/content/0/text and /payload/item/stdout), and those match each span's native locator and source_relative_path. None of the queried staking or website terms appear in any selected window, and the summary limits that absence claim to these excerpts. The paraphrases of the questionnaire and of the schema-node listing keep the subjects and relations the quotes give. The two INFERENCE claims are marked as inferences and stay within bounds: one gives an alternative reading of the evidence labels and denies that they show any execution, and the other reports the 'not a monograph' instruction together with its 'Nevertheless' qualification and notes that the passage is cut off. No claim invents a causal link, names the wrong source, or presents something as more certain than the quotes allow. The candidate limitations also note that the passages are truncated, that no session commentary is included, and that the counter-context search was only lexical."
+  },
+  "reviewer": "SEPARATE_PROCESS_CONTEXT_ANTHROPIC_CLOUD_REVIEW"
+}

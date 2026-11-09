@@ -1,0 +1,63 @@
+{
+  "candidate": {
+    "bytes": 11329,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.0/web-0c560b70aa21bd21458b4bf6194aab3d/candidate.final.json",
+    "sha256": "1aa15ebefdf731615be23daae35b296d47537356eb69ff9e14c779375c5fb61e"
+  },
+  "raw": {
+    "bytes": 12466,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.0/web-0c560b70aa21bd21458b4bf6194aab3d/audit.0.raw.json",
+    "sha256": "f86227df9a5022ed094c0f7e65a13c497203c238d37512a5940af5230172f790"
+  },
+  "review": {
+    "avoids_truth_promotion": true,
+    "decision": "REVISE",
+    "grounded": false,
+    "issues": [
+      "alternative: the clause saying these labels are 'names of schema properties' has no support in this claim's admissible quotes (D1Q028, D1Q029, D1Q031, D1Q032). Those quotes show only ids of the form '..._schema_json_ref_<name>' with \"file_type\":\"concept\". Property nodes ('..._properties_netlifyevidence', '..._properties_readonlypilotevidence') appear only in span S9c5ca15c42f744e62fe30426, which this claim does not cite. No selected span shows property nodes for publicBundleSecretScan or independentAudit at all.",
+      "alternative: to fix this, either describe the labels only as json_ref concept nodes (file_type 'concept', _origin 'ast'), or cite the properties_* quotes from S9c5ca15c42f744e62fe30426. Even with that citation, limit the 'property' wording to netlifyEvidence and readOnlyPilotEvidence."
+    ],
+    "per_claim": [
+      {
+        "claim_id": "summary",
+        "grounded": true,
+        "issues": [],
+        "rationale": "All selected passages come from the same D1 path. D1Q001 shows 'AGNG2 OWNER QUESTIONNAIRE' at record 81433. D1Q009 and D1Q029 show nodes with \"_origin\":\"ast\" taken from READ_ONLY_PILOT_EVIDENCE_INDEX.schema.json at record 96887, under the /payload/item/stdout pointer. No selected span contains apprestakingliquid, vaultbuilder, intermediaries or the other queried terms. The absence claim and the 'not borne out by these excerpts' conclusion are both explicitly limited to the selected passages. 'Command stdout' is a light, bounded inference from the stdout pointer and is marked as INFERENCE.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.0",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q001 states the title 'AGNG2 OWNER QUESTIONNAIRE' and the primary question about 'the unknown unknowns of the relationships among the para-real, the mixed, and the real'. D1Q007 states 'The final deliverable is Generations, produced as a structured series of' aphorisms, aporias, metas, claims, protected voids, generated voids and short essays, and 'This is not to be written as a monograph.' The paraphrase keeps the subjects and the negation. Shortening 'protected voids' and 'generated voids' to 'voids' is acceptable. The record and pointer match the locator.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.1",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q009 contains label 'commitOid' next to a schema.json node with \"_origin\":\"ast\". D1Q028 contains 'netlifyEvidence' with source_file '.agng/fork-a-step5-deployment-v1-payload-exact/schemas/READ_ONLY_PILOT_EVIDENCE_INDEX.schema.json'. D1Q031 contains 'publicBundleSecretScan' with the same source_file and \"_origin\":\"ast\". D1Q032 contains 'independentAudit'. The claim correctly reports these as node labels listed in the stdout of record 96887. It does not overstate their meaning.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "alternative",
+        "grounded": false,
+        "issues": [
+          "'Names of schema properties' is not supported by this claim's admissible quotes. D1Q028, D1Q029, D1Q031 and D1Q032 show only '..._json_ref_<name>' ids with file_type 'concept'.",
+          "The properties_* nodes appear only in the non-admissible span S9c5ca15c, and none exist there for publicBundleSecretScan or independentAudit."
+        ],
+        "rationale": "The quoted relationship is that each label is the label of a node whose id ends in 'json_ref_<name>', with \"file_type\":\"concept\", a schema.json source_file, and \"_origin\":\"ast\" (D1Q029, D1Q031). Calling them '$ref concepts extracted by an AST pass' fits that relationship. The final sentence (no evidence that any scan, audit or Netlify deployment was carried out or passed) is a bounded, well-qualified inference. However, the claim also says the excerpt shows these labels to be 'names of schema properties'. None of its admissible quotes shows a properties node for these labels, so that clause lacks its own support.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "counterpressure",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q007 says 'This is not to be written as a monograph.' D1Q008 continues 'Nevertheless, the completed body should collectively attain the conceptual density, evidentiary sufficiency, internal architecture, and breadth of a monograph.' The claim keeps both the contrast and the four listed attributes. D1Q008 ends with 'It should contain enough arti', which supports the statement that the passage breaks off and that any further requirements are not in the selection.",
+        "source_attribution_correct": true
+      }
+    ],
+    "preserves_qualifications": true,
+    "rationale": "I checked all five claims against their admissible quotes. Four of them pass.\n\n- **claims.0:** It accurately restates the questionnaire header, the primary question and the 'not a monograph' deliverable instruction from D1Q001, D1Q002, D1Q003 and D1Q007.\n- **claims.1:** Each label it names (commitOid, netlifyEvidence, publicBundleSecretScan, independentAudit) appears in its cited quotes. The full schema path and _origin \"ast\" also appear (D1Q028, D1Q031).\n- **counterpressure:** It keeps the 'Nevertheless' qualification from D1Q008 and correctly notes that the passage is cut off at 'enough arti'.\n- **summary:** Its absence claim covers only the selected passages, and none of the queried staking terms appear in any of the eight selected spans. The record numbers and the stdout pointer come from the locators, which is acceptable for metadata assertions. The content description (an AGNG2 questionnaire; AST-derived nodes from a .schema.json file) is supported by D1Q001 and D1Q009. Calling the output 'command' stdout is a mild, bounded inference, and the limitations already say who issued the command is unknown.\n\n**alternative** fails. Its limiting reading (no evidence that any scan, audit or deployment actually took place) is a valid, bounded inference. But it also states, as something shown 'in the excerpt', that the labels are 'names of schema properties'. The admissible quotes show only json_ref concept nodes. Support from another span does not count under the review rules, and that span does not cover two of the three labels anyway. Because one clause lacks its own quoted support, the overall decision is REVISE."
+  }
+}

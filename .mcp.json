@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "studio-rhizome": {
+      "type": "stdio",
+      "command": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/studio/rhizome/run-mcp",
+      "args": ["--seat", "S-A0"]
+    }
+  }
+}

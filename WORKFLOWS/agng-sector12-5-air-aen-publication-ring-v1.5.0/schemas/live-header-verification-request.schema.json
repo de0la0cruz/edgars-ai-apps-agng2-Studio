@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "agng://sector12.5/live-header-verification-request/1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "chain", "checkpoint", "targetHeight", "expectedStateHeight", "gateways"],
+  "properties": {
+    "schemaVersion": { "const": "1.0" },
+    "documentClass": { "const": "SECTOR12_5_LIVE_HEADER_VERIFICATION_REQUEST" },
+    "chain": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["chainId", "genesisSha256"],
+      "properties": {
+        "chainId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "genesisSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+      }
+    },
+    "checkpoint": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["height", "blockHash", "acceptedAtUtc", "ownerAcceptanceReceiptSha256"],
+      "properties": {
+        "height": { "type": "integer", "minimum": 1 },
+        "blockHash": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "acceptedAtUtc": { "type": "string", "format": "date-time" },
+        "ownerAcceptanceReceiptSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+      }
+    },
+    "targetHeight": { "type": "integer", "minimum": 2 },
+    "expectedStateHeight": { "type": "integer", "minimum": 1 },
+    "gateways": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["domainId", "role", "baseUrl", "public", "readOnly", "broadcastAllowed"],
+        "properties": {
+          "domainId": { "enum": ["local", "air", "linode-chicago"] },
+          "role": { "enum": ["primary", "witness"] },
+          "baseUrl": { "type": "string", "format": "uri", "pattern": "^https://" },
+          "public": { "const": true },
+          "readOnly": { "const": true },
+          "broadcastAllowed": { "const": false }
+        }
+      }
+    }
+  }
+}

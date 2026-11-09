@@ -1,0 +1,693 @@
+{
+  "workflow": {
+    "title": "Install, prove, and conditionally adopt AGNG Sector 10 computer-use custody",
+    "intent": "Coordinate shared-host C0/A0/G0 terminal, process, worktree, GUI, pasteboard and exact effect-request resources while preserving AEN as sole authority and Sector 9 as transport only"
+  },
+  "work_orders": [
+    {
+      "key": "sector10-w0-independent-audit",
+      "title": "W0 immutable package and factual host inventory",
+      "allocation_mode": "AUTO_SAFE",
+      "receipt_quorum": 2,
+      "waves": [
+        {
+          "ordinal": 1,
+          "title": "Three disjoint read-only audits",
+          "lanes": [
+            {"key": "c0-source", "title": "C0 source and AEN integration"},
+            {"key": "a0-audit", "title": "A0 adversarial authority and conflict audit"},
+            {"key": "g0-host", "title": "G0 macOS and Agentastic inventory"}
+          ],
+          "tasks": [
+            {
+              "key": "sector10-c0-source-audit",
+              "lane": "c0-source",
+              "title": "Verify package, active AEN source, Sector 9 bindings and all mutation call sites",
+              "description": "Read-only. Verify exact bytes/tests, current worktree, AEN authority boundaries, WRITE_FORWARD contract, task/resource compilation, Sector 9 transport semantics and whole-worktree fallback.",
+              "preferred_root": "C0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": [],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.1-macos-path-permission-successor", "mode": "READ"},
+                {"resource": "service:aen-triad-mcp-installed-source", "mode": "READ"},
+                {"resource": "service:sector9-installed-source", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2", "mode": "READ"}
+              ]
+            },
+            {
+              "key": "sector10-a0-security-audit",
+              "lane": "a0-audit",
+              "title": "Adversarially verify authority, compatibility, privacy and recovery",
+              "description": "Read-only. Verify signed-command boundaries, same-UID limitations, no partial grants, unpredictable fencing, fairness, TCC separation, focus/clipboard rules, journal recovery, external-effect parking and truthful enforcement labels.",
+              "preferred_root": "A0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": [],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.1-macos-path-permission-successor", "mode": "READ"}
+              ]
+            },
+            {
+              "key": "sector10-g0-host-audit",
+              "lane": "g0-host",
+              "title": "Resolve exact macOS, launchd, Agentastic, TCC and conflict surfaces",
+              "description": "Read-only. Use supported Agentastic JSON discovery and macOS readback. Record console session, terminal UUIDs, worktrees, current processes, launchd/socket/path collisions, TCC capability probes, GUI/clipboard tools and direct bypasses. Do not install or change TCC.",
+              "preferred_root": "G0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": [],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.1-macos-path-permission-successor", "mode": "READ"},
+                {"resource": "process:sector10-doctor", "mode": "EXECUTE"},
+                {"resource": "process:agentastic-dev-read-only", "mode": "EXECUTE"},
+                {"resource": "service:macos-tcc-read-only-probes", "mode": "READ"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sector10-w1-w2-broker",
+      "title": "W1 shadow then W2 cooperative broker integration",
+      "allocation_mode": "OWNER_ONLY",
+      "receipt_quorum": 2,
+      "waves": [
+        {
+          "ordinal": 1,
+          "title": "Materialize, independently verify, start, and compare the shadow runtime",
+          "lanes": [
+            {"key": "g0-install", "title": "G0 operations"},
+            {"key": "c0-shadow-verify", "title": "C0 source and receipt verification"},
+            {"key": "a0-shadow-verify", "title": "A0 independent shadow verification"},
+            {"key": "triad-shadow-compare", "title": "Three-root shadow comparison"}
+          ],
+          "tasks": [
+            {
+              "key": "sector10-g0-shadow-install",
+              "lane": "g0-install",
+              "title": "Materialize sealed current-user shadow bytes without starting",
+              "description": "After W0 mismatch-zero, authenticated G0 rereads live AEN approval/custody for exact task sector10-g0-shadow-install, writes closed SECTOR10_SHADOW_INSTALL_ADMISSION_INTENT, then runs `node src/cli.mjs prepare-shadow-install-admission --candidate-config /absolute/package/config/host-bound.v1.0.json --manifest /absolute/package/MANIFEST.sha256 --intent /abs/intent.json --output /abs/task-scoped-admission.json` no-clobber. The package shape/hash/time-validates claimed context only and records CLAIMED_AEN_CONTEXT_OWNER_PROMPT_BOUND_NOT_CRYPTOGRAPHICALLY_VERIFIED; identical Owner prompt plus live AEN readback are authority. Then run `materialize-shadow` / MATERIALIZE_SHADOW_RUNTIME only. Stop at SECTOR10_SHADOW_MATERIALIZED_NOT_STARTED for C0/A0 verification; do not start, grant a lease or collect sibling keys.",
+              "preferred_root": "G0",
+              "risk": "LOCAL_HIGH",
+              "receipt_quorum": 2,
+              "depends_on": ["sector10-c0-source-audit", "sector10-a0-security-audit", "sector10-g0-host-audit"],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.1-macos-path-permission-successor", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/admissions", "mode": "WRITE"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10", "mode": "WRITE"},
+                {"resource": "fs:/Users/edgardelacruz/.agng-sector10/run", "mode": "WRITE"},
+                {"resource": "fs:/Users/edgardelacruz/Library/LaunchAgents/local.agng.sector10.custodyd.plist", "mode": "WRITE"},
+                {"resource": "process:sector10-prepare-shadow-install-admission", "mode": "EXECUTE"}
+              ]
+            },
+            {
+              "key": "sector10-c0-shadow-materialization-verify",
+              "lane": "c0-shadow-verify",
+              "title": "Source-verify shadow materialization bytes and receipt",
+              "description": "Read-only. Recompute package/config/source/versioned runtime/LaunchAgent and materialization receipt digests; verify the versioned copy retains the exact admitted MANIFEST.sha256 bytes; prove the generated config is CANDIDATE, allowActivation=false, keyless, non-executable, exact current host/epoch/endpoints and short AF_UNIX socket. Publish C0 evidence; do not start the service.",
+              "preferred_root": "C0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": ["sector10-g0-shadow-install"],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Library/LaunchAgents/local.agng.sector10.custodyd.plist", "mode": "READ"}
+              ]
+            },
+            {
+              "key": "sector10-a0-shadow-materialization-audit",
+              "lane": "a0-shadow-verify",
+              "title": "Independently audit shadow materialization and non-executability",
+              "description": "Read-only. Independently reproduce C0's digest checks including exact admitted MANIFEST.sha256 retention, validate the closed receipt/config, prove no root keys or executable activation are present, and test collision/no-clobber assumptions. Publish mismatch-zero or a typed blocker; do not start the service.",
+              "preferred_root": "A0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": ["sector10-g0-shadow-install"],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Library/LaunchAgents/local.agng.sector10.custodyd.plist", "mode": "READ"}
+              ]
+            },
+            {
+              "key": "sector10-g0-shadow-start-readback",
+              "lane": "g0-install",
+              "title": "Start only the independently verified shadow and prove broker health",
+              "description": "After matching C0/A0 receipts, reread exact current sector10-g0-shadow-install AEN custody, create a fresh SECTOR10_SHADOW_INSTALL_ADMISSION_INTENT including START_SHADOW_RUNTIME, and rerun `prepare-shadow-install-admission` against the verified runtime shadow config. The package does not authenticate AEN; assurance remains CLAIMED_AEN_CONTEXT_OWNER_PROMPT_BOUND_NOT_CRYPTOGRAPHICALLY_VERIFIED. If live custody is not current, stop. Run `start-shadow --config <shadow> --admission <fresh capsule>`, then prove launchd/socket/config identity and zero executable leases.",
+              "preferred_root": "G0",
+              "risk": "LOCAL_HIGH",
+              "receipt_quorum": 2,
+              "depends_on": ["sector10-c0-shadow-materialization-verify", "sector10-a0-shadow-materialization-audit"],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.1-macos-path-permission-successor", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10", "mode": "WRITE"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/admissions", "mode": "WRITE"},
+                {"resource": "fs:/Users/edgardelacruz/.agng-sector10/run", "mode": "WRITE"},
+                {"resource": "process:launchctl-sector10-custodyd", "mode": "EXECUTE"},
+                {"resource": "service:sector10-shadow-runtime", "mode": "CONTROL"},
+                {"resource": "process:sector10-prepare-shadow-install-admission", "mode": "EXECUTE"}
+              ]
+            },
+            {
+              "key": "sector10-three-root-shadow-compare",
+              "lane": "triad-shadow-compare",
+              "title": "Join representative C0/A0/G0 shadow traces",
+              "description": "Read-only comparison. Collect at least one representative would-claim/would-conflict trace from each live root against the same config/journal head, require no executable lease/effect and no unexplained classification mismatch, and publish the three-root SECTOR10_SHADOW_GREEN candidate receipt. A transport ACK or one root's trace is insufficient.",
+              "preferred_root": "A0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": ["sector10-g0-shadow-start-readback"],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10", "mode": "READ"},
+                {"resource": "service:sector10-shadow-runtime", "mode": "READ"}
+              ]
+            }
+          ]
+        },
+        {
+          "ordinal": 2,
+          "title": "Integrate cooperative clients and prove concurrency",
+          "lanes": [
+            {"key": "c0-client", "title": "C0 source/client integration"},
+            {"key": "g0-runtime", "title": "G0 terminal/process operations"},
+            {"key": "a0-verify", "title": "A0 independent adversarial verification"}
+          ],
+          "tasks": [
+            {
+              "key": "sector10-c0-cooperative-integration",
+              "lane": "c0-client",
+              "title": "Integrate signed claims and exact fileset compilation",
+              "description": "Add only reviewed call sites, candidate/shadow exact dynamic registration and conservative whole-worktree fallback. Model that ACTIVE v1 can consume only exact FILESET entries compiled from a fresh Owner-signed authorizedDynamicResources set; ambient ACTIVE registration is denied and PROCESS_GROUP/EXTERNAL_EFFECT remain parked. Preserve prior workflow on broker unavailable; mediated resources fail closed rather than bypass.",
+              "preferred_root": "C0",
+              "risk": "LOCAL_HIGH",
+              "receipt_quorum": 2,
+              "depends_on": ["sector10-three-root-shadow-compare"],
+              "scopes": [{"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2", "mode": "WRITE"}]
+            },
+            {
+              "key": "sector10-g0-terminal-process-integration",
+              "lane": "g0-runtime",
+              "title": "Integrate exact terminal claims and shadow process-group classification",
+              "description": "Bind supported Agentastic dev sends to exact static TERMINAL resources. Shadow-model controlled child processes as exact candidate PROCESS_GROUP resources, but do not claim ACTIVE v1 process-group mediation because those resources remain parked. Never write raw sockets or signal by broad name.",
+              "preferred_root": "G0",
+              "risk": "LOCAL_HIGH",
+              "receipt_quorum": 2,
+              "depends_on": ["sector10-three-root-shadow-compare"],
+              "scopes": [
+                {"resource": "service:agentastic-supported-dev-interface", "mode": "CONTROL"},
+                {"resource": "service:sector10-runtime", "mode": "CONTROL"}
+              ]
+            },
+            {
+              "key": "sector10-c0-root-key-attestation",
+              "lane": "c0-client",
+              "title": "Generate and self-attest only C0's local signing key",
+              "description": "C0 alone runs `node src/cli.mjs generate-root-attestation --candidate-config /abs/shadow.<sha256>.json --root C0 --key-id sector10-C0-v1 --attestation-evidence-sha256 <sha256> --private-key-output /Users/edgardelacruz/.agng-sector10/keys/C0/private.sector10-C0-v1.pem --public-key-output /Users/edgardelacruz/.agng-sector10/public-attestations/C0/C0.public.sector10-C0-v1.pem --attestation-output /Users/edgardelacruz/.agng-sector10/public-attestations/C0/C0.attestation.sector10-C0-v1.json`. First execution creates a fresh no-clobber Ed25519 key plus fixed private ceremony intent; interrupted retry may resume only the exact intent/key and source-derived identical outputs. Divergent/general reuse stays parked. C0 keeps private bytes out of Git/prompts/transport and publishes only public evidence. This does not add a key to shadow or grant execution; same-UID access remains declared.",
+              "preferred_root": "C0",
+              "risk": "LOCAL_HIGH",
+              "receipt_quorum": 2,
+              "depends_on": ["sector10-three-root-shadow-compare"],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.1-macos-path-permission-successor", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/config", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/.agng-sector10/keys/C0", "mode": "WRITE"},
+                {"resource": "fs:/Users/edgardelacruz/.agng-sector10/public-attestations/C0", "mode": "WRITE"},
+                {"resource": "process:sector10-generate-root-attestation-c0", "mode": "EXECUTE"},
+                {"resource": "service:sector10-root-key-attestation-c0", "mode": "CONTROL"}
+              ]
+            },
+            {
+              "key": "sector10-a0-root-key-attestation",
+              "lane": "a0-verify",
+              "title": "Generate and self-attest only A0's local signing key",
+              "description": "A0 alone runs `node src/cli.mjs generate-root-attestation --candidate-config /abs/shadow.<sha256>.json --root A0 --key-id sector10-A0-v1 --attestation-evidence-sha256 <sha256> --private-key-output /Users/edgardelacruz/.agng-sector10/keys/A0/private.sector10-A0-v1.pem --public-key-output /Users/edgardelacruz/.agng-sector10/public-attestations/A0/A0.public.sector10-A0-v1.pem --attestation-output /Users/edgardelacruz/.agng-sector10/public-attestations/A0/A0.attestation.sector10-A0-v1.json`. First execution creates a fresh no-clobber Ed25519 key plus fixed private ceremony intent; interrupted retry may resume only the exact intent/key and source-derived identical outputs. Divergent/general reuse stays parked. A0 keeps private bytes out of Git/prompts/transport and publishes only public evidence. This does not add a key to shadow or grant execution; same-UID access remains declared.",
+              "preferred_root": "A0",
+              "risk": "LOCAL_HIGH",
+              "receipt_quorum": 2,
+              "depends_on": ["sector10-three-root-shadow-compare"],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.1-macos-path-permission-successor", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/config", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/.agng-sector10/keys/A0", "mode": "WRITE"},
+                {"resource": "fs:/Users/edgardelacruz/.agng-sector10/public-attestations/A0", "mode": "WRITE"},
+                {"resource": "process:sector10-generate-root-attestation-a0", "mode": "EXECUTE"},
+                {"resource": "service:sector10-root-key-attestation-a0", "mode": "CONTROL"}
+              ]
+            },
+            {
+              "key": "sector10-g0-root-key-attestation",
+              "lane": "g0-runtime",
+              "title": "Generate and self-attest only G0's local signing key",
+              "description": "G0 alone runs `node src/cli.mjs generate-root-attestation --candidate-config /abs/shadow.<sha256>.json --root G0 --key-id sector10-G0-v1 --attestation-evidence-sha256 <sha256> --private-key-output /Users/edgardelacruz/.agng-sector10/keys/G0/private.sector10-G0-v1.pem --public-key-output /Users/edgardelacruz/.agng-sector10/public-attestations/G0/G0.public.sector10-G0-v1.pem --attestation-output /Users/edgardelacruz/.agng-sector10/public-attestations/G0/G0.attestation.sector10-G0-v1.json`. First execution creates a fresh no-clobber Ed25519 key plus fixed private ceremony intent; interrupted retry may resume only the exact intent/key and source-derived identical outputs. Divergent/general reuse stays parked. G0 must not generate or read C0/A0 private keys. This does not add a key to shadow or grant execution; same-UID access remains declared.",
+              "preferred_root": "G0",
+              "risk": "LOCAL_HIGH",
+              "receipt_quorum": 2,
+              "depends_on": ["sector10-three-root-shadow-compare"],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.1-macos-path-permission-successor", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/config", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/.agng-sector10/keys/G0", "mode": "WRITE"},
+                {"resource": "fs:/Users/edgardelacruz/.agng-sector10/public-attestations/G0", "mode": "WRITE"},
+                {"resource": "process:sector10-generate-root-attestation-g0", "mode": "EXECUTE"},
+                {"resource": "service:sector10-root-key-attestation-g0", "mode": "CONTROL"}
+              ]
+            },
+            {
+              "key": "sector10-a0-cooperative-proof",
+              "lane": "a0-verify",
+              "title": "Prove serialization, safe concurrency, replay, fairness and restart",
+              "description": "Independently test every mode/resource pair, complete-set atomicity, stale fences, same-terminal overlap, disjoint filesets, queue aging, deadlines, signature rejection, journal replay and external parking.",
+              "preferred_root": "A0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": ["sector10-c0-cooperative-integration", "sector10-g0-terminal-process-integration"],
+              "scopes": [{"resource": "service:sector10-test-fixtures", "mode": "CONTROL"}]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sector10-w3-w4-actuator",
+      "title": "W3 stable GUI actuator and W4 clipboard non-use proof",
+      "allocation_mode": "OWNER_ONLY",
+      "receipt_quorum": 2,
+      "waves": [
+        {
+          "ordinal": 1,
+          "title": "Build, verify and manually permission stable actuator",
+          "lanes": [{"key": "gui", "title": "GUI fixture lane"}],
+          "tasks": [
+            {
+              "key": "sector10-g0-actuator-materialize",
+              "lane": "gui",
+              "title": "Materialize the stable native actuator without activating it",
+              "description": "Authenticated G0 rereads live AEN approval/custody for exact task sector10-g0-actuator-materialize, writes closed SECTOR10_ACTUATOR_MATERIALIZATION_ADMISSION_INTENT, then runs `node src/cli.mjs prepare-actuator-materialization-admission --candidate-config /abs/shadow.<sha256>.json --intent /abs/intent.json --output /abs/task-scoped-admission.json` no-clobber. Claimed same-UID assurance is CLAIMED_AEN_CONTEXT_OWNER_PROMPT_BOUND_NOT_CRYPTOGRAPHICALLY_VERIFIED; prompt plus live readback are conjunctive. G0 then runs only `materialize-actuator --config <shadow> --admission <capsule>`. The materializer inventories source/toolchain/architecture, builds and ad-hoc signs in a fresh attempt, writes SECTOR10_ACTUATOR_BUILD_ARTIFACT plus content-addressed bytes before either fixed install path, then installs only those sealed bytes and proves codesign/lipo readback. An exact retry resumes from the seal and never rebuilds different Mach-O bytes. No actuator execution, live event, TCC, production/application or clipboard effect is authorized.",
+              "preferred_root": "G0",
+              "risk": "LOCAL_HIGH",
+              "receipt_quorum": 2,
+              "depends_on": ["sector10-a0-cooperative-proof"],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.1-macos-path-permission-successor", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/config", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/admissions", "mode": "WRITE"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/actuator", "mode": "WRITE"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/receipts", "mode": "WRITE"},
+                {"resource": "process:xcrun-swift-sector10-actuator", "mode": "EXECUTE"},
+                {"resource": "process:codesign-sector10-actuator", "mode": "EXECUTE"},
+                {"resource": "process:lipo-sector10-actuator", "mode": "EXECUTE"},
+                {"resource": "process:uname-sector10-actuator", "mode": "EXECUTE"},
+                {"resource": "service:sector10-actuator-materialization", "mode": "CONTROL"},
+                {"resource": "process:sector10-prepare-actuator-materialization-admission", "mode": "EXECUTE"}
+              ]
+            }
+          ]
+        },
+        {
+          "ordinal": 2,
+          "title": "Verify bytes, admit only the Owner's manual TCC predicate, and prove no-event GUI/clipboard behavior",
+          "lanes": [
+            {"key": "c0-gui-source", "title": "C0 actuator source/receipt verification"},
+            {"key": "g0-gui-ops", "title": "G0 manual-predicate readback and no-event probes"},
+            {"key": "a0-gui-audit", "title": "A0 independent GUI and clipboard audit"}
+          ],
+          "tasks": [
+            {
+              "key": "sector10-c0-actuator-source-receipt-verify",
+              "lane": "c0-gui-source",
+              "title": "Verify materialized actuator source, toolchain and receipt",
+              "description": "Read-only. Recompute package/source/config/admission identities; verify the closed SECTOR10_ACTUATOR_BUILD_ARTIFACT, its command receipts and content-addressed executable were sealed before either fixed path; confirm both fixed paths contain those exact bytes, host architecture occurs in lipo readback, codesign identity closes, and the exact SECTOR10_ACTUATOR_MATERIALIZED_NOT_ACTIVATED receipt binds the artifact record/path/digest. Confirm execution, TCC, live-event and external-effect booleans are false.",
+              "preferred_root": "C0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": ["sector10-g0-actuator-materialize"],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.1-macos-path-permission-successor", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/actuator", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/receipts", "mode": "READ"}
+              ]
+            },
+            {
+              "key": "sector10-g0-owner-tcc-predicate-readback",
+              "lane": "g0-gui-ops",
+              "title": "Record the Owner's manual per-capability TCC predicate without changing TCC",
+              "description": "HUMAN PREREQUISITE: only the Owner may grant or decline one named macOS privacy capability in System Settings for the exact reviewed stable actuator. G0 does not click, automate, reset or edit TCC; after the Owner acts, G0 performs only a read-only capability/identity probe and records the Owner-provided predicate. If no Owner predicate is present, close BLOCKED and leave the capability parked.",
+              "preferred_root": "G0",
+              "risk": "LOCAL_HIGH",
+              "receipt_quorum": 2,
+              "depends_on": ["sector10-c0-actuator-source-receipt-verify"],
+              "scopes": [
+                {"resource": "service:macos-tcc-owner-manual-predicate", "mode": "READ"},
+                {"resource": "service:macos-tcc-read-only-probes", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/receipts", "mode": "WRITE"}
+              ]
+            },
+            {
+              "key": "sector10-g0-actuator-dry-run-fixture",
+              "lane": "g0-gui-ops",
+              "title": "Run exact no-event actuator capability and focus fixtures",
+              "description": "Execute the exact no-effect sequence: stable `agng-sector10-actuator --probe-focus` to a private absolute canonical AGNG_COMPUTER_USE_FOCUS_PROBE path; `node scripts/build-focus-dry-run-fixture.mjs --probe /abs/probe.json` to a private absolute action path; then the same stable actuator `--input /abs/action.json` with no --live and no broker socket. Require FOCUS_PROBE_OBSERVED_NO_EFFECT, Accessibility trusted, no raw title/screenshot/event/broker/clipboard/TCC effect; builder freshness <=1 minute; and final DRY_RUN_VALIDATED/effectiveMode DRY_RUN/zero events. On unavailable/stale/focus-change/error, discard derived bytes and take a fresh probe rather than editing or reusing them. Candidate/shadow cannot authorize LIVE, obtain an ACTIVE lease, touch clipboard, or establish Owner-input mediation.",
+              "preferred_root": "G0",
+              "risk": "LOCAL_HIGH",
+              "receipt_quorum": 2,
+              "depends_on": ["sector10-g0-owner-tcc-predicate-readback"],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/actuator/bin/agng-sector10-actuator", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.1-macos-path-permission-successor/scripts/build-focus-dry-run-fixture.mjs", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/receipts", "mode": "WRITE"},
+                {"resource": "process:agng-sector10-actuator-dry-run", "mode": "EXECUTE"},
+                {"resource": "process:sector10-focus-dry-run-builder", "mode": "EXECUTE"},
+                {"resource": "service:sector10-disposable-no-event-gui-fixture", "mode": "CONTROL"}
+              ]
+            },
+            {
+              "key": "sector10-a0-gui-clipboard-nonuse-audit",
+              "lane": "a0-gui-audit",
+              "title": "Independently audit GUI focus, human-input limits and clipboard non-use",
+              "description": "Verify materialization and DRY_RUN receipts; source-prove that v1 exposes no pasteboard/paste primitive; test focus/title/frame mismatch and receipt failure paths; verify dry run posts zero events; and run only the pure future clipboard nonce/change-count overwrite simulation. Record that Owner-input abort and live GUI mediation remain unproved until an ACTIVE holder-authorized W7 fixture.",
+              "preferred_root": "A0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": ["sector10-g0-actuator-dry-run-fixture"],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.1-macos-path-permission-successor", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/receipts", "mode": "READ"},
+                {"resource": "process:sector10-gui-clipboard-simulation-audit", "mode": "EXECUTE"},
+                {"resource": "service:macos-tcc-read-only-probes", "mode": "READ"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sector10-w5-w7-cutover",
+      "title": "Resource-specific mediation, recovery and conditional cutover",
+      "allocation_mode": "OWNER_ONLY",
+      "receipt_quorum": 2,
+      "waves": [
+        {
+          "ordinal": 1,
+          "title": "Prepare resource-specific cutover candidate and evidence",
+          "lanes": [
+            {"key": "c0-callsite", "title": "C0 call-site source proof"},
+            {"key": "g0-cutover", "title": "G0 operational cutover"},
+            {"key": "a0-bypass", "title": "A0 bypass audit"}
+          ],
+          "tasks": [
+            {
+              "key": "sector10-c0-callsite-inventory",
+              "lane": "c0-callsite",
+              "title": "Prove the complete mutation-call-site and resource map",
+              "description": "Inventory every current terminal, worktree/ref/database, process, GUI, pasteboard and exact effect execution call site; bind each to a mediated path or explicitly retain its weaker status. Do not remove paths in this task.",
+              "preferred_root": "C0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": ["sector10-a0-gui-clipboard-nonuse-audit"],
+              "scopes": [{"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2", "mode": "READ"}]
+            },
+            {
+              "key": "sector10-a0-bypass-audit",
+              "lane": "a0-bypass",
+              "title": "Adversarially close or retain every declared direct bypass",
+              "description": "Using C0's call-site inventory, attempt alternate clients, shell paths, raw Agentastic socket, stale config, direct accessibility/clipboard utilities, broad signals and unmediated writes. Publish per-resource bypassCount and weakest truthful level.",
+              "preferred_root": "A0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": ["sector10-c0-callsite-inventory"],
+              "scopes": [{"resource": "service:sector10-bypass-fixtures", "mode": "CONTROL"}]
+            },
+            {
+              "key": "sector10-mediation-candidate",
+              "lane": "g0-cutover",
+              "title": "Compile exact unsigned activation-request candidate and evidence",
+              "description": "After C0 call-site inventory and A0 bypass evidence for each named resource, compile only the unsigned activation-request candidate. It may propose exact static resource IDs plus a closed authorizedDynamicResources set of canonical FILESET entries, each bound to configured root/endpoint, work order, task, current epoch, AEN evidence and a matching enforcement row. Do not propose PROCESS_GROUP or EXTERNAL_EFFECT for ACTIVE v1, emit runtimeMode ACTIVE, or set allowActivation=true. Unproved resources retain weaker status or remain parked; signed compile/start waits for fresh W7 Owner cutover.",
+              "preferred_root": "G0",
+              "risk": "LOCAL_HIGH",
+              "receipt_quorum": 2,
+              "depends_on": ["sector10-a0-bypass-audit", "sector10-c0-root-key-attestation", "sector10-a0-root-key-attestation", "sector10-g0-root-key-attestation"],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.1-macos-path-permission-successor", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/config", "mode": "WRITE"},
+                {"resource": "fs:/Users/edgardelacruz/.agng-sector10/public-attestations", "mode": "READ"}
+              ]
+            }
+          ]
+        },
+        {
+          "ordinal": 2,
+          "title": "Bounded non-effectful host proof and three-root close",
+          "lanes": [
+            {"key": "recovery", "title": "Closed disposable-state proof"},
+            {"key": "benchmark", "title": "Exact 43-case source verification"},
+            {"key": "audit", "title": "Bounded mismatch-zero close"}
+          ],
+          "tasks": [
+            {
+              "key": "sector10-g0-w6-host-proof",
+              "lane": "recovery",
+              "title": "Run the closed non-effectful W6 host proof",
+              "description": "Run exactly `node scripts/run-w6-host-proof.mjs --config /absolute/path/to/runtime-shadow-config.json --output /absolute/private/path/w6-host-proof.receipt.json` against the latest verified shadow config. Output must be absolute, private and outside the immutable package. Require AGNG_SECTOR10_W6_HOST_PROOF_RECEIPT, the exact sealed 43-case catalog, passedCount=43, failedCount=0, temporaryStateRemoved=true, terminal SECTOR10_W6_HOST_PROOF_GREEN_NON_EFFECTFUL, disposable mkdtemp state, and zero GUI/TCC/network/provider/production/clipboard/external effects. This proves only the cases enumerated in the sealed receipt. Native LIVE GUI, Agentastic/session, sleep/lock, actual service-crash, provider, external-effect and production-recovery rows remain LIVE_HOST_RECOVERY_ROWS_PARKED and cannot support MEDIATED. This local proof cannot activate W7.",
+              "preferred_root": "G0",
+              "risk": "LOCAL_HIGH",
+              "receipt_quorum": 2,
+              "depends_on": ["sector10-mediation-candidate"],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.1-macos-path-permission-successor", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/config", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/receipts", "mode": "WRITE"},
+                {"resource": "process:sector10-w6-host-proof", "mode": "EXECUTE"}
+              ]
+            },
+            {
+              "key": "sector10-c0-w6-source-receipt-verify",
+              "lane": "benchmark",
+              "title": "Source-verify the W6 runner, case model and receipt",
+              "description": "Read-only. Verify runner/package/config/receipt digests, schema and source semantics; confirm the exact 43-case catalog and its digest, all-pass counts, disposable-state removal, zero external/GUI/TCC/clipboard effects, bounded content-addressed engine-state checkpoints, atomic oversize failure, and only the readback/replay/handoff/dynamic-resource cases actually enumerated in the receipt. Confirm omitted native LIVE, Agentastic/session, actual service-crash, provider/external and production-recovery rows remain parked. Publish C0 source evidence without rerunning effects.",
+              "preferred_root": "C0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": ["sector10-g0-w6-host-proof"],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.1-macos-path-permission-successor", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/receipts", "mode": "READ"}
+              ]
+            },
+            {
+              "key": "sector10-recovery-benchmark-close",
+              "lane": "audit",
+              "title": "Close only the bounded W6 host-proof evidence",
+              "description": "Independently verify the closed AGNG_SECTOR10_W6_HOST_PROOF_RECEIPT, exact 43-case catalog and all-pass/cleanup terminal, the failure/readback/replay/dual-consent behavior explicitly present in that catalog, zero semantic mismatch/duplicate mutation/unresolved leak for its closed cases, and truthful latency/resource measurements. Bind C0 source, G0 operations and A0 independent receipts to the same digests. Emit only SECTOR10_W6_HOST_PROOF_GREEN_NON_EFFECTFUL; preserve LIVE_HOST_RECOVERY_ROWS_PARKED and stop for a fresh Owner resource-specific cutover decision. Never infer a global recovery green or live mediation from disposable/local proof.",
+              "preferred_root": "A0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": ["sector10-g0-w6-host-proof", "sector10-c0-w6-source-receipt-verify"],
+              "scopes": [{"resource": "service:sector10-proof-fixtures", "mode": "CONTROL"}]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sector10-w7-fresh-owner-cutover-successor",
+      "title": "W7 fresh Owner-signed resource-specific active successor",
+      "allocation_mode": "OWNER_ONLY",
+      "receipt_quorum": 2,
+      "waves": [
+        {
+          "ordinal": 1,
+          "title": "Compile, materialize and start only the fresh Owner-signed active successor",
+          "lanes": [
+            {"key": "g0-active", "title": "G0 active successor operations"},
+            {"key": "a0-active-audit", "title": "A0 active successor verification"},
+            {"key": "c0-active-close", "title": "C0 source and integration close"}
+          ],
+          "tasks": [
+            {
+              "key": "sector10-c0-assemble-w7-authorization-candidate",
+              "lane": "c0-active-close",
+              "title": "Assemble root attestations and prepare the unsigned W7 authorization",
+              "description": "FRESH W7 OWNER DECISION REQUIRED; W0-W6 prompt approval is insufficient. C0 reads only the three separately published public attestations and latest verified shadow config, runs `assemble-root-attestations`, validates the Owner-provided SECTOR10_ACTIVE_RUNTIME_AUTHORIZATION_INTENT, and runs `prepare-active-authorization`. Owner-only human prerequisite: in an Owner-controlled TTY, the Owner runs `generate-owner-key --candidate-config ...` with private output under /Users/edgardelacruz/.agng-sector10/owner and public output under public-attestations, independently confirms its fingerprint/AEN receipt, then runs `sign-active-authorization` over C0's exact unsigned record. Roots are procedurally forbidden to read/use the Owner key, but same-UID mode-0600 files are not hostile isolation; signatures prove configured-key possession and require separate AEN/Owner identity readback. This task emits only unsigned/public candidate evidence and cannot compile/start ACTIVE.",
+              "preferred_root": "C0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": ["sector10-recovery-benchmark-close"],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.1-macos-path-permission-successor", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/config", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/.agng-sector10/public-attestations", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/activation-candidate", "mode": "WRITE"},
+                {"resource": "process:sector10-assemble-root-attestations", "mode": "EXECUTE"},
+                {"resource": "process:sector10-prepare-active-authorization", "mode": "EXECUTE"}
+              ]
+            },
+            {
+              "key": "sector10-a0-verify-owner-w7-authorization",
+              "lane": "a0-active-audit",
+              "title": "Independently verify the Owner-produced W7 authorization before G0 custody",
+              "description": "After the Owner-channel ceremony produces the signed record, A0 verifies the exact shadow/manifest/intent/root-set bindings, four distinct Ed25519 SPKI fingerprints, ownerKeyId/ownerPublicKeySpkiSha256 against an Owner-confirmed/AEN-source readback, signature, time window, exact per-resource matrix and cited AEN approval rather than trusting its opaque digest. A0 has no admitted Owner/G0 private-key scope, but same-UID access is technically possible; the signature proves configured-key possession, not hostile office isolation. Missing or mismatched identity/readback keeps G0 cutover unclaimable and any unremoved key-read bypass caps that resource at COOPERATIVE_FENCED.",
+              "preferred_root": "A0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": ["sector10-c0-assemble-w7-authorization-candidate"],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.1-macos-path-permission-successor", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/config", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/activation-candidate", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/.agng-sector10/public-attestations", "mode": "READ"},
+                {"resource": "service:aen-owner-authorization-readback", "mode": "READ"}
+              ]
+            },
+            {
+              "key": "sector10-g0-active-cutover",
+              "lane": "g0-active",
+              "title": "Compile, sign G0 admission, and materialize exact ACTIVE successor without starting",
+              "description": "After A0 verifies the fresh Owner-signed authorization, G0 claims exact task sector10-g0-active-cutover. G0 runs `compile-active` from the latest verified shadow; prepares `SECTOR10_ACTIVE_CUTOVER_ADMISSION_INTENT`; runs `prepare-active-cutover-admission`; and runs `sign-active-cutover-admission --g0-private-key /Users/edgardelacruz/.agng-sector10/keys/G0/private.sector10-G0-v1.pem` under this exact file scope. It verifies the five-minute record and runs `materialize-active --config <active> --candidate-config <shadow> --owner-public-key <public> --authorization <signed> --admission <g0-signed>`. Materialization writes active inputs, proof paths and the ACTIVE plist only under private state; it records the one canonical LaunchAgent destination but does not replace or load it. Stop at SECTOR10_ACTIVE_RUNTIME_MATERIALIZED_NOT_STARTED for separate C0/A0 receipt verification. Never start, read Owner/C0/A0 private keys, compile from packaged config or reuse W1 admission.",
+              "preferred_root": "G0",
+              "risk": "LOCAL_HIGH",
+              "receipt_quorum": 2,
+              "depends_on": ["sector10-a0-verify-owner-w7-authorization"],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.1-macos-path-permission-successor", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/config", "mode": "WRITE"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/receipts", "mode": "WRITE"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/logs", "mode": "WRITE"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/journal-active", "mode": "WRITE"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/versions", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/.agng-sector10/public-attestations", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/.agng-sector10/run", "mode": "WRITE"},
+                {"resource": "fs:/Users/edgardelacruz/Library/LaunchAgents", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/.agng-sector10/keys/G0/private.sector10-G0-v1.pem", "mode": "READ"},
+                {"resource": "process:sector10-sign-active-cutover-admission", "mode": "EXECUTE"},
+                {"resource": "process:sector10-active-ceremony", "mode": "EXECUTE"}
+              ]
+            },
+            {
+              "key": "sector10-c0-active-materialization-verify",
+              "lane": "c0-active-close",
+              "title": "Source-verify ACTIVE materialization bytes and durable provenance paths",
+              "description": "Read-only. Recompile from the exact shadow/manifest/Owner authorization/public key, compare ACTIVE bytes, verify state-owned active-input paths, versioned runtime, the private staged ACTIVE plist and its canonical destination `/Users/edgardelacruz/Library/LaunchAgents/local.agng.sector10.custodyd.plist`, materialization/start-admission/start-permit/cutover proof paths and content-addressed SECTOR10_ACTIVE_MATERIALIZATION_RECEIPT. Confirm the canonical plist was not replaced and no executable lease/start occurred.",
+              "preferred_root": "C0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": ["sector10-g0-active-cutover"],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.1-macos-path-permission-successor", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Library/LaunchAgents", "mode": "READ"}
+              ]
+            },
+            {
+              "key": "sector10-a0-active-materialization-audit",
+              "lane": "a0-active-audit",
+              "title": "Independently audit ACTIVE materialization before cutover",
+              "description": "Read-only. Independently verify the same config/authorization/key/admission/manifest, staged ACTIVE plist, canonical destination, materialization receipt and proof paths, five-minute G0 signature, four distinct configured SPKIs, zero executable leases and no canonical-plist replacement or launchd cutover. The signature proves key possession and bytes; AEN root identity and verifier independence remain separate procedural readbacks under the shared UID. Any mismatch blocks the distinct fresh start task.",
+              "preferred_root": "A0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": ["sector10-g0-active-cutover"],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.1-macos-path-permission-successor", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Library/LaunchAgents", "mode": "READ"}
+              ]
+            },
+            {
+              "key": "sector10-g0-active-start",
+              "lane": "g0-active",
+              "title": "Prepare a fresh signed start admission and cut over only the verified successor",
+              "description": "After both materialization audits, G0 obtains fresh live AEN custody for exact task sector10-g0-active-start; materialization custody is not reused. G0 writes SECTOR10_ACTIVE_START_ADMISSION_INTENT, runs `prepare-active-start-admission --config <active> --manifest <MANIFEST.sha256> --authorization <signed-owner-record> --materialization-receipt <content-addressed receipt> --materialization-proof <proof> --intent <fresh-intent> --output <unsigned-start-admission>`, then `sign-active-start-admission` with the same exact lineage plus `--g0-private-key /Users/edgardelacruz/.agng-sector10/keys/G0/private.sector10-G0-v1.pem --unsigned-admission <unsigned> --output <signed-start-admission>`. Only then run `start-active --config <worktree>/.agng/state/sector10/config/active.<sha256>.json --receipt <content-addressed active-materialization receipt> --start-admission <fresh-signed-start-admission>`. The source re-verifies lineage, creates the singleton, proves the exact shadow predecessor and drain, atomically replaces the one canonical LaunchAgent plist with the staged ACTIVE bytes while privately backing up/readback-sealing the exact shadow bytes, writes the start-admission proof and post-drain start permit before bootstrap, and verifies ACTIVE launchd/broker readback. The durable post-drain permit is restart authority only after that seam. Post-bootout unknown, recovery-publication failure or lock-cleanup failure retains typed state and stops; stale lock retirement is parked for fresh Owner/AEN reconciliation. No blind retry and no external effect.",
+              "preferred_root": "G0",
+              "risk": "LOCAL_HIGH",
+              "receipt_quorum": 2,
+              "depends_on": ["sector10-c0-active-materialization-verify", "sector10-a0-active-materialization-audit"],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.1-macos-path-permission-successor", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/config", "mode": "WRITE"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/receipts", "mode": "WRITE"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/logs", "mode": "WRITE"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/journal-active", "mode": "WRITE"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/versions", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/.agng-sector10/run", "mode": "WRITE"},
+                {"resource": "fs:/Users/edgardelacruz/Library/LaunchAgents", "mode": "WRITE"},
+                {"resource": "fs:/Users/edgardelacruz/.agng-sector10/keys/G0/private.sector10-G0-v1.pem", "mode": "READ"},
+                {"resource": "service:sector10-launchagent-cutover", "mode": "CONTROL"},
+                {"resource": "process:sector10-prepare-active-start-admission", "mode": "EXECUTE"},
+                {"resource": "process:sector10-sign-active-start-admission", "mode": "EXECUTE"},
+                {"resource": "process:launchctl-sector10-active-successor", "mode": "EXECUTE"}
+              ]
+            },
+            {
+              "key": "sector10-g0-active-live-fixture",
+              "lane": "g0-active",
+              "title": "Execute one admitted non-destructive holder-authorized GUI fixture",
+              "description": "FRESH W7 OWNER/TASK ADMISSION REQUIRED. After exact ACTIVE cutover, use the disposable non-secret local fixture named in that admission. Claim only exact static or Owner-compiled FILESET GUI/target resources, receive OFFERED actual fences, sign ACCEPT, then have the exact ACTIVE holder sign AUTHORIZE_ACTUATION over the complete operation-intent/action/focus/batch vector. Execute only the stable actuator and submit its broker report. If events were posted, stop at READING_BACK and publish the lease, intent, expected-poststate, complete integer-fence vector and factual target needed by A0; G0 must not self-readback or close yet. This closes only the exact live path exercised. All unrun native GUI, Agentastic/session, sleep/lock, service-crash and other host-recovery rows remain parked, and an affected resource stays below MEDIATED. No production/provider/clipboard effect is allowed; any partial or unknown outcome is marked UNKNOWN and retains custody/quarantine.",
+              "preferred_root": "G0",
+              "risk": "LOCAL_HIGH",
+              "receipt_quorum": 2,
+              "depends_on": ["sector10-g0-active-start"],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/actuator/bin/agng-sector10-actuator", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/receipts", "mode": "WRITE"},
+                {"resource": "service:sector10-active-runtime", "mode": "CONTROL"},
+                {"resource": "fs:/Users/edgardelacruz/.agng-sector10/keys/G0/private.sector10-G0-v1.pem", "mode": "READ"},
+                {"resource": "process:sector10-sign-command-g0", "mode": "EXECUTE"},
+                {"resource": "service:sector10-disposable-live-gui-fixture", "mode": "CONTROL"},
+                {"resource": "process:agng-sector10-actuator-live-fixture", "mode": "EXECUTE"}
+              ]
+            },
+            {
+              "key": "sector10-a0-active-successor-audit",
+              "lane": "a0-active-audit",
+              "title": "Independently verify active bytes, resource subset and live mediation",
+              "description": "Verify the procedural Owner/root signatures, four distinct Owner/A0/C0/G0 canonical Ed25519 SPKI fingerprints and unique root key IDs; independently compare ownerKeyId/ownerPublicKeySpkiSha256 with an Owner-confirmed/AEN-source readback and authenticate the cited AEN receipt rather than trusting its opaque digest. Also verify candidate/manifest bindings, exact static subset, canonical/root-endpoint/task-epoch/AEN bindings for every compiled FILESET, absence of templates/PROCESS_GROUP/EXTERNAL_EFFECT and rejection of ambient ACTIVE registration, each enforcementByResource evidence digest and bypassCount, derived weakestEnforcementLevel, active config digest, launchd/broker readback, signed command rejection, no stale shadow executable lease and one non-destructive live fixture. Treat any post-bootout failure as unknown, require the exact active-cutover recovery receipt and fresh Owner/AEN reconciliation before retry. After independently observing G0's reported fixture, A0 signs SUBMIT_READBACK from its exact endpoint, binding current epoch, intent/expected poststate, typed outcome, complete resource/integer-fence vector, factual/independence evidence, current AEN binding and a window no longer than five minutes; return the exact current-boot readback ID/receipt for G0 to consume. Record exactly which one live path was exercised; every other applicable live/host recovery row remains parked and prevents the affected resource from being labeled MEDIATED. Require bypassCount=0 only for rows labeled MEDIATED. Do not self-execute or close G0 operations.",
+              "preferred_root": "A0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": ["sector10-g0-active-live-fixture"],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10", "mode": "READ"},
+                {"resource": "service:sector10-active-runtime-readback", "mode": "CONTROL"},
+                {"resource": "fs:/Users/edgardelacruz/.agng-sector10/keys/A0/private.sector10-A0-v1.pem", "mode": "READ"},
+                {"resource": "process:sector10-sign-command-a0", "mode": "EXECUTE"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/receipts", "mode": "WRITE"}
+              ]
+            },
+            {
+              "key": "sector10-g0-consume-independent-readback-close",
+              "lane": "g0-active",
+              "title": "Consume A0 independent readback and close or quarantine the live fixture",
+              "description": "As the exact fixture lease holder, verify A0's signed SUBMIT_READBACK precommit is current-boot, unexpired, unconsumed and matches the lease, current epoch, typed outcome, operation intent, expected poststate, every resource/integer fence and factual receipt. Then sign CLOSE with only that exact readbackId/readbackReceiptSha256. If any fact mismatches, the precommit expired/restarted, or outcome remains unresolved, do not close or retry; mark/preserve UNKNOWN quarantine and publish the typed result.",
+              "preferred_root": "G0",
+              "risk": "LOCAL_HIGH",
+              "receipt_quorum": 2,
+              "depends_on": ["sector10-a0-active-successor-audit"],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/receipts", "mode": "WRITE"},
+                {"resource": "service:sector10-active-runtime", "mode": "CONTROL"},
+                {"resource": "fs:/Users/edgardelacruz/.agng-sector10/keys/G0/private.sector10-G0-v1.pem", "mode": "READ"},
+                {"resource": "process:sector10-sign-command-g0", "mode": "EXECUTE"}
+              ]
+            },
+            {
+              "key": "sector10-c0-active-final-close",
+              "lane": "c0-active-close",
+              "title": "Seal source/integration match and resource-specific terminal",
+              "description": "Verify active runtime corresponds to reviewed source/call sites and that only Owner-named resources changed status. Join C0, G0 and A0 receipts and report the explicit per-resource enforcement matrix under terminal SECTOR10_ACTIVE_RUNTIME_STARTED_LOCAL_CUSTODY_ONLY; never collapse a mixed matrix into global mediated green. Preserve all external effects false.",
+              "preferred_root": "C0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": ["sector10-g0-consume-independent-readback-close"],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2", "mode": "READ"},
+                {"resource": "service:sector10-active-runtime-readback", "mode": "READ"}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "externalSurfaceEffectsAuthorized": false
+}

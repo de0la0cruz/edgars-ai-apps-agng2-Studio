@@ -1,0 +1,83 @@
+{
+  "workflow": {
+    "title": "Sector 9 v1.0.2 short-socket write-forward successor",
+    "intent": "Replace the failed inactive v1.0.1 runtime with an immutable short-socket successor while preserving exact predecessor receipt and LaunchAgent lineage; do not open runtime leases or perform external effects"
+  },
+  "work_orders": [
+    {
+      "key": "sector9-v102-short-socket-successor",
+      "title": "Build, independently verify, then guarded-install v1.0.2",
+      "allocation_mode": "OWNER_ONLY",
+      "receipt_quorum": 2,
+      "waves": [
+        {
+          "ordinal": 1,
+          "title": "C0 immutable successor build",
+          "lanes": [{"key": "c0-source", "title": "C0 source writer"}],
+          "tasks": [
+            {
+              "key": "sector9-v102-c0-build",
+              "lane": "c0-source",
+              "title": "Build and test v1.0.2 short-runtime-root successor",
+              "description": "Create a new immutable package at the exact v1.0.2 path. Bind /Users/edgardelacruz/.agng/s9, enforce the Darwin Unix-socket byte limit, hard-bind the inactive v1.0.1 receipt and plist digests, preserve rollback lineage, and run deterministic tests. Do not mutate v1.0.1 or any live host surface.",
+              "preferred_root": "C0",
+              "risk": "LOCAL_HIGH",
+              "receipt_quorum": 2,
+              "depends_on": [],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.2", "mode": "WRITE"},
+                {"resource": "process:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.2/tests", "mode": "EXECUTE"},
+                {"resource": "artifact:sector9-v102-source-result", "mode": "WRITE"}
+              ]
+            }
+          ]
+        },
+        {
+          "ordinal": 2,
+          "title": "A0 independent source and migration audit",
+          "lanes": [{"key": "a0-security", "title": "A0 successor verifier"}],
+          "tasks": [
+            {
+              "key": "sector9-v102-a0-verify",
+              "lane": "a0-security",
+              "title": "Verify short-socket and guarded predecessor replacement",
+              "description": "Independently verify exact package bytes, manifest, tests, short socket length, predecessor digest bindings, inactive-label proof requirement, no-clobber replacement behavior, lineage preservation, and absence of leases or external effects.",
+              "preferred_root": "A0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": ["sector9-v102-c0-build"],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.2", "mode": "READ"},
+                {"resource": "artifact:sector9-v102-source-result", "mode": "READ"}
+              ]
+            }
+          ]
+        },
+        {
+          "ordinal": 3,
+          "title": "G0 guarded install and activation",
+          "lanes": [{"key": "g0-install", "title": "G0 short-root installer"}],
+          "tasks": [
+            {
+              "key": "sector9-v102-g0-install",
+              "lane": "g0-install",
+              "title": "Guarded-install v1.0.2 and activate local peers",
+              "description": "After A0 verification, prove all four predecessor labels inactive, preserve the exact predecessor runtime and plist bytes, atomically install at /Users/edgardelacruz/.agng/s9, replace only exact predecessor plists, activate Redis and three loopback peers, and publish health readback. Do not open leases or send provider wakes.",
+              "preferred_root": "G0",
+              "risk": "LOCAL_HIGH",
+              "receipt_quorum": 2,
+              "depends_on": ["sector9-v102-a0-verify"],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.2", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/.agng/s9", "mode": "WRITE"},
+                {"resource": "fs:/Users/edgardelacruz/Library/LaunchAgents/local.agng.sector9.*.plist", "mode": "WRITE"},
+                {"resource": "process:launchctl-sector9-v102", "mode": "EXECUTE"},
+                {"resource": "service:sector9-local-runtime", "mode": "CONTROL"}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

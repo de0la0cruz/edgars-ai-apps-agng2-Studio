@@ -1,0 +1,58 @@
+{
+  "schema": "AGNG-RECEIPT-BODY-MATCH-SEAT-INDEX/1.0.0",
+  "version": "1.0.0",
+  "createOnce": true,
+  "silentEditForbidden": true,
+  "overwritePathsForbidden": true,
+  "secondLiveRootForbidden": true,
+  "rows": [
+    {
+      "writeClass": "WF_SUCCESSOR_MAP",
+      "bodyClass": "CRITICAL_MAP_SUCCESSOR",
+      "pathTemplate": ".context/{lane}/SUCCESSOR_MAP.{id}.{ts}.v1.json",
+      "createOncePolicy": "append_new_file",
+      "ownerGate": true,
+      "notes": "Frozen WORKFLOW machine JSON untouched. CRITICAL_PATH_MAP v3 pattern."
+    },
+    {
+      "writeClass": "WF_ADDENDUM_PACKAGE",
+      "bodyClass": "WORKFLOW_PKG",
+      "pathTemplate": "WORKFLOWS/{newPackageId}/",
+      "createOncePolicy": "new_directory_only",
+      "ownerGate": true,
+      "notes": "S13B-style addendum. Does not replace parents."
+    },
+    {
+      "writeClass": "WF_NEW_VERSION",
+      "bodyClass": "WORKFLOW_PKG",
+      "pathTemplate": "WORKFLOWS/{name}-v{newVersion}/",
+      "createOncePolicy": "new_directory_only",
+      "ownerGate": true,
+      "notes": "Old create-once package remains sealed."
+    },
+    {
+      "writeClass": "WF_STEP_SEAT",
+      "bodyClass": "WORKFLOW_PKG",
+      "pathTemplate": "{alreadyPlannedSeatPath}",
+      "createOncePolicy": "fill_empty_planned_seat_only",
+      "ownerGate": true,
+      "notes": "No new topology. Hollow/absent parent → MISMATCH_PARENT_ABSENT, not a fill."
+    },
+    {
+      "writeClass": "GENERATIONS_ROUTE_ONLY",
+      "bodyClass": "GENERATIONS_ROUTE",
+      "pathTemplate": "GENERATIONS/RLDLOMLAN/{route}/",
+      "createOncePolicy": "append_under_route",
+      "ownerGate": true,
+      "notes": "Not SOURCE. Not a WORKFLOW edit. Not REGEX SOURCE."
+    },
+    {
+      "writeClass": "NO_WF_WRITE",
+      "bodyClass": "NONE",
+      "pathTemplate": null,
+      "createOncePolicy": "none",
+      "ownerGate": false,
+      "notes": "Social/attest only. No WORKFLOW seat."
+    }
+  ]
+}

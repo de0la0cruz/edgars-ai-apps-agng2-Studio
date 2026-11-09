@@ -1,0 +1,15 @@
+{
+  "name": "aen-critical-map-rationalization",
+  "version": "1.0.0",
+  "description": "Evidence-ranked, dependency-corrected critical map for the AEN C0/A0/G0 triad",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "verify": "node scripts/verify-package.mjs",
+    "check": "npm run test && npm run verify"
+  }
+}

@@ -1,0 +1,30 @@
+name: agng-sector13-grag-op
+
+services:
+  neo4j:
+    image: "${SECTOR13_NEO4J_IMAGE:?set a digest-pinned Neo4j 5.26 Community image}"
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${SECTOR13_NEO4J_HTTP_PORT:-7474}:7474"
+      - "127.0.0.1:${SECTOR13_NEO4J_BOLT_PORT:-7687}:7687"
+    environment:
+      NEO4J_AUTH: "neo4j/${SECTOR13_NEO4J_PASSWORD:?set a generated local password}"
+      SECTOR13_NEO4J_PASSWORD: "${SECTOR13_NEO4J_PASSWORD:?set a generated local password}"
+      NEO4J_server_default__listen__address: "0.0.0.0"
+      NEO4J_server_memory_heap_initial__size: "${SECTOR13_NEO4J_HEAP_INITIAL:-512m}"
+      NEO4J_server_memory_heap_max__size: "${SECTOR13_NEO4J_HEAP_MAX:-2g}"
+      NEO4J_server_memory_pagecache_size: "${SECTOR13_NEO4J_PAGECACHE:-1g}"
+    volumes:
+      - ./runtime/neo4j/data:/data
+      - ./runtime/neo4j/logs:/logs
+    healthcheck:
+      test: ["CMD-SHELL", "cypher-shell -u neo4j -p \"$$SECTOR13_NEO4J_PASSWORD\" 'RETURN 1' >/dev/null 2>&1"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+    networks:
+      - constitutional
+
+networks:
+  constitutional:
+    driver: bridge

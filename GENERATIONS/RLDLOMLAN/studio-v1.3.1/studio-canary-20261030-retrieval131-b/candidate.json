@@ -1,0 +1,200 @@
+{
+  "allowed_span_ids": [
+    "Sacc9226241b1c28e3a446e4b",
+    "S6af8306cf1ddb57c04e2dae6",
+    "Sa7323510522383984089dfc0",
+    "S678d39bb1e0c7a9bb07c6fb5",
+    "S08ca56bda064b6973954cbbd",
+    "S4ebc648b329015dc1dfa95fe",
+    "S88d67011862216ae82ea6736",
+    "S50af52c7c97bd54ee58206bf",
+    "S384eefdd921a4f10576cc319",
+    "Sefb53a523f09af825dde5135",
+    "Sf582b13885ba962e5c71965c",
+    "S0351ce9d083e3d0eb76aa4e1",
+    "S46fa22939e5ad31d92ea385b",
+    "S292f85fef7cd0ec1b1a29c5d",
+    "S3f90a7d116c9ff3fdec4e2f8",
+    "Sd7cc6f05f08a5e1e9259bd24",
+    "S346a41b111061581f9294de7",
+    "S35faa7c4e7e104184aa29543",
+    "S5655ea8a062168201bf7b8c0",
+    "Scf60349ecfab38a92f16b681",
+    "S034369494abbadffdd38aaf9",
+    "S49c9bb2d6b6cf6eae012c8a2",
+    "S56f2ceeb5396c71827b6092b",
+    "S6890e7141b4a92e6decd6dc9",
+    "Sc3cd0d658079bf6ac6ca5935",
+    "Sedcafdb3536f8369a1ab3458",
+    "S8870530bbe03ed66e7c7f996",
+    "Sbfe8cfcbe72eee19c8d417c4",
+    "S0cbd6b1ec47af92f51e50e46",
+    "S2e1c0a6a9e07cc1e367ff56c",
+    "Sd4216c04496faab575a260fc",
+    "S72025a6b42fe85cb5ce60f7d",
+    "Sc93c1b84ceabbb6b617abda6",
+    "S04001b80dd42faeb167a300f",
+    "Sa4986db0fb9162acdcbeddb1",
+    "S09752272cd76177cb8935c3f",
+    "Sdee062fa009316cd982a5fe6",
+    "S3fd7cfdf55d37ebf3d7d729b",
+    "S68c7cfa666e082d4c51cd785",
+    "S3c6bc27a9b6f073f4e5fd87e",
+    "See6a4f00ccdd9aaeb9f4b58c",
+    "Sceb46c267229dcf34727cb79",
+    "S19347504b4e6ca34be1d679f",
+    "S89ea5b826b18817728958e6e",
+    "S2c4f1b21321794d44995c780",
+    "Sf7888615db05af2cad9eb703",
+    "S31d70c04c4ec0f63875b7ccc",
+    "Sb21a8450b09a7feb71ba16ca"
+  ],
+  "candidate": {
+    "alternative": {
+      "evidence": [
+        {
+          "quote": "**Status:** Generated semantic reconstruction. No mathematical topology, proven independence of axes, Graphify export, institutional admission, or newly executed source-recovery claim.",
+          "quote_id": "D1Q007",
+          "span_id": "Sa7323510522383984089dfc0"
+        },
+        {
+          "quote": "Protected voids, generated questions, access gaps and non-exhaustion remain distinct. Tree(3) is an edition title, not a mathematical result. This diagram reports no engine, audit or publication status.",
+          "quote_id": "D3Q004",
+          "span_id": "Sc93c1b84ceabbb6b617abda6"
+        },
+        {
+          "quote": "Within the frozen source boundary, topologicratics names change in the structure of possible relations, stable states, and future paths rather than movement inside a fixed topology.",
+          "quote_id": "D2Q002",
+          "span_id": "S88d67011862216ae82ea6736"
+        }
+      ],
+      "kind": "INFERENCE",
+      "span_ids": [
+        "Sa7323510522383984089dfc0",
+        "Sc93c1b84ceabbb6b617abda6",
+        "S88d67011862216ae82ea6736"
+      ],
+      "text": "The shared word 'topology' may link these sources only by vocabulary. D1 calls its diagram a generated semantic reconstruction with no mathematical-topology claim. D3 says Tree(3) is an edition title, not a mathematical result. D2, by contrast, uses topologicratics for change in the structure of possible relations. On this reading, the diagrams would not apply D2's concept."
+    },
+    "claims": [
+      {
+        "evidence": [
+          {
+            "quote": "Panel A shows possibility and discernment revising one another, discernment and act/consequence revising one another, act/consequence leaving a trace, trace returning into possibility and judgment, and other-person response entering that",
+            "quote_id": "D1Q003",
+            "span_id": "S6af8306cf1ddb57c04e2dae6"
+          },
+          {
+            "quote": "return. Situated body, environment, capacity, and timing form a context strip. Return can distort, and release remains possible. Panel B shows scoped source support becoming an interpretive relation and then a record;",
+            "quote_id": "D1Q004",
+            "span_id": "S6af8306cf1ddb57c04e2dae6"
+          }
+        ],
+        "kind": "PARAPHRASE",
+        "span_ids": [
+          "S6af8306cf1ddb57c04e2dae6"
+        ],
+        "text": "D1's alt text describes Panel A as a trace returning into possibility and judgment, with another person's response entering that return. It adds that return can distort and that release remains possible."
+      },
+      {
+        "evidence": [
+          {
+            "quote": "Within the frozen source boundary, topologicratics names change in the structure of possible relations, stable states, and future paths rather than movement inside a fixed topology.",
+            "quote_id": "D2Q002",
+            "span_id": "S88d67011862216ae82ea6736"
+          }
+        ],
+        "kind": "PARAPHRASE",
+        "span_ids": [
+          "S88d67011862216ae82ea6736"
+        ],
+        "text": "D2 states that, within the frozen source boundary, topologicratics names change in the structure of possible relations, stable states and future paths, rather than movement inside a fixed topology."
+      }
+    ],
+    "counterpressure": {
+      "evidence": [
+        {
+          "quote": "return. Situated body, environment, capacity, and timing form a context strip. Return can distort, and release remains possible. Panel B shows scoped source support becoming an interpretive relation and then a record;",
+          "quote_id": "D1Q004",
+          "span_id": "S6af8306cf1ddb57c04e2dae6"
+        },
+        {
+          "quote": "The corpus figures that change as a temporal seam, while preserving an unresolved aporia: one passage says time need not rupture and another says that, in a truly topologicratic event, time is also ruptured.",
+          "quote_id": "D2Q003",
+          "span_id": "S88d67011862216ae82ea6736"
+        },
+        {
+          "quote": "The meaning-map therefore keeps source-explicit claims and aphorisms separate from aporias, metas, protected absences, and visibly declined generated links; no disagreement is harmonized and no hypothesis is promoted to truth.",
+          "quote_id": "D2Q005",
+          "span_id": "S88d67011862216ae82ea6736"
+        },
+        {
+          "quote": "- SOURCE_EXPLICIT means source-backed inside the frozen run boundary; it does not mean universally true.",
+          "quote_id": "D2Q001",
+          "span_id": "S4ebc648b329015dc1dfa95fe"
+        }
+      ],
+      "kind": "INFERENCE",
+      "span_ids": [
+        "S6af8306cf1ddb57c04e2dae6",
+        "S88d67011862216ae82ea6736",
+        "S4ebc648b329015dc1dfa95fe"
+      ],
+      "text": "Reading return as smooth, corrective feedback is limited by the sources' own caveats. D1 says return can distort. D2 keeps an unresolved aporia about whether time ruptures and states that no disagreement is harmonized. D2 also says SOURCE_EXPLICIT means source-backed only inside the frozen run boundary, not universally true."
+    },
+    "limitations": [
+      "None of the selected passages uses the phrase 'common life', so this comparison can't say how any source treats it. The closest wording is D1's mention of other-person response, and treating that as common life would be an interpretation.",
+      "D4 is lossy OCR of an image. Its wording may be wrong, and no visual relationships, such as arrows, panel layout or adjacency, were taken from it.",
+      "The D2 extraction is incomplete. The selected windows show SPARK card labels and link notes (for example REPLACES and CONTRADICTS) but not the text of most cards, so what those cards claim is unknown.",
+      "D1 says historical source checks reported within A3 were not repeated. The underlying frozen source and A3 entries were not checked here.",
+      "It isn't confirmed whether the SVG and PNG analyzed as D3 and D4 are the files D1 describes. D1 names AGNG_TREE3_TOPOLOGY.svg, with differently capitalized file names, and describes three panels named A–C. D3 describes three branches named Relations, Claims, and Transformations and limits."
+    ],
+    "summary": {
+      "evidence": [
+        {
+          "quote": "Panel A shows possibility and discernment revising one another, discernment and act/consequence revising one another, act/consequence leaving a trace, trace returning into possibility and judgment, and other-person response entering that",
+          "quote_id": "D1Q003",
+          "span_id": "S6af8306cf1ddb57c04e2dae6"
+        },
+        {
+          "quote": "The Relations panel preserves the attached source diagram’s five-node cyclic feedback graph, with possibility and discernment reciprocal, discernment and action reciprocal, action returning through trace to possibility and discernment, and",
+          "quote_id": "D3Q002",
+          "span_id": "Sc93c1b84ceabbb6b617abda6"
+        },
+        {
+          "quote": "Within the frozen source boundary, topologicratics names change in the structure of possible relations, stable states, and future paths rather than movement inside a fixed topology.",
+          "quote_id": "D2Q002",
+          "span_id": "S88d67011862216ae82ea6736"
+        },
+        {
+          "quote": "New reading map; source graph is cyclic; Tree(3) is the edition title.",
+          "quote_id": "D4Q005",
+          "span_id": "S2c4f1b21321794d44995c780"
+        }
+      ],
+      "kind": "INFERENCE",
+      "span_ids": [
+        "S6af8306cf1ddb57c04e2dae6",
+        "Sc93c1b84ceabbb6b617abda6",
+        "S88d67011862216ae82ea6736",
+        "S2c4f1b21321794d44995c780"
+      ],
+      "text": "In these selected passages, return appears as a relation in a diagram, not as a defined concept. D1's alt text has a trace returning into possibility and judgment. D3's SVG text has action returning through trace. D2 frames topologicratics as change in the structure of possible relations rather than movement inside a fixed topology. D4's machine-extracted OCR text, which may be wrong, reads that the source graph is cyclic."
+    }
+  },
+  "canonical_derivation": false,
+  "provider": "anthropic_claude_cli",
+  "raw_generation": {
+    "bytes": 11128,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-b/generation.0.raw.json",
+    "sha256": "4bcce6827d979457a0afdc1aaede168dec5855d3cbc04938d2a33b3eeb81fcea"
+  },
+  "run_id": "studio-canary-20261030-retrieval131-b",
+  "schema": "cerg-studio-candidate-v1",
+  "selection": {
+    "bytes": 82265,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-b/selection.json",
+    "sha256": "dcd1bee0ca0651e9f2282bc584277a25fac746a064458fe047caddcb4e681166"
+  },
+  "status": "PROPOSED_NOT_CANONICAL_NOT_APPROVED"
+}

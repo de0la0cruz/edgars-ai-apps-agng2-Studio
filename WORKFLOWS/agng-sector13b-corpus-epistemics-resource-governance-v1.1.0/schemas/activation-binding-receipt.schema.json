@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector13b/activation-binding-receipt.v1.json",
+  "title": "Sector13BActivationBindingReceipt",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "protocol", "package_digest", "mode", "parent_digests", "invariant_register_digest", "source_snapshot_digest", "host_profile_digest", "probe_set_digest", "aen_epoch", "aen_fence", "g0_writer_lease_id", "a0_audit_digest", "g0_registration_digest", "source_immutability", "status", "created_at", "record_digest"],
+  "properties": {
+    "schema": {"const": "agng.sector13b.activation-binding-receipt.v1"},
+    "protocol": {"const": "AGNG-SECTOR13B-CORPUS-EPISTEMICS-RESOURCE-GOVERNANCE/1.0.0"},
+    "package_digest": {"$ref": "#/$defs/sha256"},
+    "mode": {"enum": ["PRELIVE_STEERING_BIND", "POSTLIVE_WRITE_FORWARD_SUCCESSOR"]},
+    "parent_digests": {"type": "array", "minItems": 2, "items": {"$ref": "#/$defs/sha256"}, "uniqueItems": true},
+    "invariant_register_digest": {"$ref": "#/$defs/sha256"},
+    "source_snapshot_digest": {"$ref": "#/$defs/sha256"},
+    "host_profile_digest": {"$ref": "#/$defs/sha256"},
+    "probe_set_digest": {"$ref": "#/$defs/sha256"},
+    "aen_epoch": {"type": "string", "minLength": 1},
+    "aen_fence": {"type": "string", "minLength": 1},
+    "g0_writer_lease_id": {"type": "string", "minLength": 1},
+    "a0_audit_digest": {"$ref": "#/$defs/sha256"},
+    "g0_registration_digest": {"$ref": "#/$defs/sha256"},
+    "source_immutability": {"const": "BEFORE_AFTER_DIGESTS_EQUAL"},
+    "status": {"enum": ["SECTOR13B_PRELIVE_STEERING_BOUND_NOT_YET_LIVE", "LIVE_SECTOR13B_CORPUS_EPISTEMICS_RESOURCE_GOVERNANCE", "BLOCKED"]},
+    "created_at": {"type": "string", "format": "date-time"},
+    "record_digest": {"$ref": "#/$defs/sha256"}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+  }
+}

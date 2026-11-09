@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "agng.cerg-rase-harness-membrane.ArgumentCandidate.v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["argument_id", "witness_id", "unit_type", "relation_type", "relation_status", "producer_class", "producer_office", "span_ids", "deterministic_cues", "qualification_span_ids", "counterevidence_span_ids", "provenance_sha256", "citation_terminal"],
+  "properties": {
+    "argument_id": {"type": "string", "minLength": 1},
+    "witness_id": {"type": "string", "minLength": 1},
+    "unit_type": {"enum": ["CLAIM", "PREMISE_CANDIDATE", "CONCLUSION_CANDIDATE", "OBJECTION", "REPLY", "DEFINITION", "DISTINCTION", "QUESTION", "OTHER"]},
+    "relation_type": {"enum": ["SUPPORTS", "ATTACKS", "QUALIFIES", "REPLIES_TO", "DEFINES", "DISTINGUISHES", "SEQUENCES", "UNKNOWN"]},
+    "relation_status": {"enum": ["SOURCE_EXPLICIT_ARGUMENT_RELATION", "EDITORIAL_ARGUMENT_ANNOTATION", "ARGUMENT_RELATION_CANDIDATE", "RELATION_UNKNOWN"]},
+    "producer_class": {"enum": ["MODEL", "DETERMINISTIC", "EDITORIAL", "SOURCE_RECONSTRUCTION"]},
+    "producer_office": {"type": "string", "minLength": 1},
+    "span_ids": {"$ref": "#/$defs/spans"},
+    "deterministic_cues": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "qualification_span_ids": {"$ref": "#/$defs/spans"},
+    "counterevidence_span_ids": {"$ref": "#/$defs/spans"},
+    "provenance_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "citation_terminal": {"enum": ["UNVERIFIED", "EXACT"]}
+  },
+  "$defs": {"spans": {"type": "array", "items": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}}
+}

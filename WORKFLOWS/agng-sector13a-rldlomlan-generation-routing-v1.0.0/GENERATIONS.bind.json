@@ -1,0 +1,17 @@
+{
+  "schema": "agng.sector13a.generations.bind/1.0",
+  "protocol": "AGNG-SECTOR13A-RLDLOMLAN-GENERATION-ROUTING/1.0.0",
+  "admitted": false,
+  "notLive": true,
+  "lawful_root_pattern": "<PROJECT_ROOT>/GENERATIONS/RLDLOMLAN/<wave-set-id>/<run-id>/",
+  "present_root": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/GENERATIONS_WAREHOUSE/02_PRESENT/RLDLOMLAN_S13/LIVE",
+  "alias": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/GENERATIONS/RLDLOMLAN",
+  "superseded_stub": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/RLDLOMLAN GENERATIONS",
+  "forbidden_dests": [
+    "/Users/edgardelacruz/Library/Mobile Documents/com~apple~CloudDocs",
+    "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/sector-13a-rldlomlan-generation-routing",
+    "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/runtime/sector13-g-rag-op-constitutional-v2"
+  ],
+  "missing": ["SWAP_FENCE_HOLDS"],
+  "note": "One root. Snapshot ≠ live. Restore ≠ runtime."
+}

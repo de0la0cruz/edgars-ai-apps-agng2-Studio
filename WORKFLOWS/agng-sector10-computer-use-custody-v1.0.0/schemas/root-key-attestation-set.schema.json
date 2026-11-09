@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/root-key-attestation-set.v1.json",
+  "title": "Sector 10 exact triad public-key attestation set",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "protocol", "epochId", "candidateConfigSha256", "attestations"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR10_ROOT_KEY_ATTESTATION_SET"},
+    "protocol": {"const": "AGNG-SECTOR10-COMPUTER-USE-CUSTODY/1.0.0"},
+    "epochId": {"type": "string", "minLength": 1, "maxLength": 256},
+    "candidateConfigSha256": {"$ref": "#/$defs/sha256"},
+    "attestations": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "uniqueItems": true,
+      "items": {"$ref": "root-key-attestation.schema.json"},
+      "allOf": [
+        {"contains": {"properties": {"rootId": {"const": "A0"}}, "required": ["rootId"]}},
+        {"contains": {"properties": {"rootId": {"const": "C0"}}, "required": ["rootId"]}},
+        {"contains": {"properties": {"rootId": {"const": "G0"}}, "required": ["rootId"]}}
+      ]
+    }
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  }
+}

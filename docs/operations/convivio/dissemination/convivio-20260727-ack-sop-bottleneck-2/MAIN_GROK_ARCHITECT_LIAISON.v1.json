@@ -1,0 +1,44 @@
+{
+  "kind": "agng.convivio.dissemination-packet.v1",
+  "meetingId": "convivio-20260727-ack-sop-bottleneck-2",
+  "recipient": "MAIN_GROK_ARCHITECT_LIAISON",
+  "issuedAt": "2026-07-27T00:52:47Z",
+  "minutes": {
+    "path": "docs/operations/convivio/minutes/20260727T003002Z-FULL_CONVIVIO-convivio-20260727-ack-sop-bottleneck-2.md",
+    "sha256": "d6f1aa191d84026f1ccf038f0925a1dc01014ce04dda1c2b39484051428f021f",
+    "previousMinutesSha256": "1aa14f7575cf0a2f55e360b0caf25ec4b104ea7e8e13ba76e887388bf11bf517",
+    "recordState": "FINAL"
+  },
+  "topic": "Resolve the Grok-facing ACK and SOP-delivery bottlenecks through disjoint Codex, Claude, and Grok allocations.",
+  "chairDecisions": [
+    "Sequence-101 transport acknowledgement is closed and has zero formal handshake effect.",
+    "The future Codex executor acknowledgement is downstream in the formal Grok-Codex production-seal pipeline and is not an immediate SOP blocker.",
+    "The immediate SOP blocker is serialized source integration, production composition, and exact source freeze.",
+    "No provider action or Owner gate is open before exact source freeze."
+  ],
+  "recipientAllocation": [
+    "Remain read-only until a separately bounded, nonoverlapping write set is explicitly transferred.",
+    "Formalize transport ACK, generation-13 recognition ACK, and formal pairwise-seal classes without conflating them.",
+    "Prepare the generation-13 G1 consumer schema and refresh PREPARE/recovery specifications.",
+    "Independently recognize the future durable generation-13 evidence only after its exact frozen-source package exists."
+  ],
+  "deliveryRoute": "existing Grok Build TUI through Owner paste",
+  "acknowledgementRequired": {
+    "kind": "agng.convivio.minutes-ack.v1",
+    "mustBind": [
+      "meetingId",
+      "recipient",
+      "minutes.sha256",
+      "detached SHA-256 of this packet",
+      "actor tuple",
+      "RECEIVED_AND_INCORPORATED"
+    ],
+    "doesNotMintAuthorityOrMilestone": true
+  },
+  "claims": {
+    "greenConvivio2": false,
+    "ship": false,
+    "lock": false,
+    "handshake": false
+  }
+}

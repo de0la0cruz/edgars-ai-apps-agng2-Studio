@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR12_5_LIVE_HEADER_VERIFIER_BINDING",
+  "status": "OWNER_BOUND_LIVE_HEADER_VERIFIER",
+  "enabled": true,
+  "packageVersion": "1.5.0",
+  "predecessor": {
+    "root": "../agng-sector12-5-air-aen-publication-ring-v1.4.0",
+    "manifestSha256": "6ffd6b115b45c749d358d8412c695736b1537911ea1534491f2ae02d952c0ab1",
+    "manifestEntries": 43
+  },
+  "executable": {
+    "path": "bin/agng-complete-light-client-darwin-arm64",
+    "sha256": "feaeeabcd472f71b185ee0f0dae45a89a3224da253ddfeb590dee9131eeb8b21",
+    "platform": "darwin-arm64",
+    "regularFileRequired": true,
+    "executableRequired": true,
+    "symlinkForbidden": true
+  },
+  "policy": {
+    "path": "config/light-client-policy.v1.json",
+    "sha256": "5c5ffeca3355d5a72996e05f7dda7671f139f4488eb238de01726f39a9a959aa"
+  },
+  "sources": {
+    "cmd/agng-complete-light-client/main.go": "61c6c5e1148213a057149796c1f648120f59a27f63ccd484c0230748f18b34d5",
+    "internal/lightclient/config.go": "f6cc0cb1717d9446630aebb2c3be4c49919345909ad4dd2d8b33b77cd521924a",
+    "internal/lightclient/provider.go": "15175ec9090461d0dd8f1ab444852773a05df476c24f1bfb3c18bd7f79663b7b",
+    "internal/lightclient/result.go": "b0d0f9c38a3e5c4ba6f95d122d724865fc735808b988ff631927198d726db7b6",
+    "internal/lightclient/store.go": "f426a15ecfc5da1a75f17e5e955432f5266567ead77fce443149610a2dcf56f9",
+    "internal/lightclient/preflight.go": "7c3932a01ceebf366fdf99a46b27db2ffe83c87df64513dba92f8db30c3fc38b",
+    "internal/lightclient/verifier.go": "cff75caf87a98792bfb965a430996ad3feed7689b5caf25e649cb9a6a4d2f634",
+    "src/cli.mjs": "66603ca8859d09f7fbe9633683ac97d1ade7dd38458049ea2f7434d32a908e20",
+    "src/live-header-verifier.mjs": "e7301262a3eb60999f74d6d0d02ae6a17e7df62cc7085046c5c656517995b964",
+    "src/native-product-transaction.mjs": "11f6a4411620bc146e2bd8e23fb571313352bfae23ce37111ed21858d7d3fa44",
+    "src/security.mjs": "96066adb6dafbb67c0df170f3b421b9d56af969f25cddfb0c7c00f455f4d2191"
+  },
+  "process": {
+    "timeoutMs": 60000,
+    "maxOutputBytes": 1048576,
+    "stderrAllowed": false,
+    "shell": false,
+    "minimalEnvironment": true,
+    "storeRoot": "/private/tmp/agng-sector12-5-light-client-v15-nearby-checkpoint-store"
+  },
+  "chain": {
+    "chainId": "agng-aen-value-1",
+    "genesisSha256": "adbe58b6ff77dc9be4c1074d48ac0364071eb4e84b2f7166325c0ea8fd7a2849"
+  },
+  "gateways": [
+    {
+      "domainId": "local",
+      "role": "primary",
+      "baseUrl": "https://edgars-mac-mini.tail9ff217.ts.net:8443",
+      "public": true,
+      "readOnly": true,
+      "broadcastAllowed": false
+    },
+    {
+      "domainId": "air",
+      "role": "witness",
+      "baseUrl": "https://agng-aen-rpc.tail9ff217.ts.net:8443",
+      "public": true,
+      "readOnly": true,
+      "broadcastAllowed": false
+    },
+    {
+      "domainId": "linode-chicago",
+      "role": "witness",
+      "baseUrl": "https://localhost-0.tail9ff217.ts.net:8443",
+      "public": true,
+      "readOnly": true,
+      "broadcastAllowed": false
+    }
+  ],
+  "providerTransport": {
+    "maxRequestsPerSecond": 8,
+    "maxInFlight": 1,
+    "transientHttpStatuses": [
+      429,
+      502,
+      504
+    ],
+    "maxAttempts": 3,
+    "backoffMilliseconds": [
+      125,
+      250
+    ]
+  },
+  "trust": {
+    "trustingPeriodSeconds": 86400,
+    "primaryRequired": 1,
+    "witnessesRequired": 2
+  },
+  "proof": {
+    "completeLightClient": false,
+    "cryptographicHeaderVerificationPerformed": false,
+    "productInclusionProven": false,
+    "gate4Pass": false,
+    "green": false,
+    "live": false
+  }
+}

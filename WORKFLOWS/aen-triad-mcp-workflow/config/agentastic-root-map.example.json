@@ -1,0 +1,15 @@
+{
+  "protocol": "AEN-TRIAD/1.0.0",
+  "host": "Agentastic",
+  "owner_surface": "aenmesh tui",
+  "roots": [
+    { "root_id": "C0", "provider": "codex", "prompt": "prompts/UNIVERSAL_ROOT_PROMPT.md" },
+    { "root_id": "A0", "provider": "claude", "prompt": "prompts/UNIVERSAL_ROOT_PROMPT.md" },
+    { "root_id": "G0", "provider": "grok", "prompt": "prompts/UNIVERSAL_ROOT_PROMPT.md" }
+  ],
+  "notes": [
+    "Use Agentastic provider discovery and native terminals; do not proxy provider credentials.",
+    "Open the owner TUI in a separate owner-only pane.",
+    "Each root must independently complete a live MCP challenge after launch."
+  ]
+}

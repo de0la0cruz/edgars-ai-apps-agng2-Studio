@@ -1,0 +1,144 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "FORK_A_STEP3_STEP4_EXECUTION_PACKAGE_MANIFEST",
+  "packageName": "FORK_A_STEP3_STEP4_EXECUTABLE_FREEZE_AND_OWNER_ACCEPTANCE_v1",
+  "packageStatus": "OWNER_AUTHORIZED_EXECUTION_ORDER_READY_NO_LIVE_EFFECT",
+  "generatedAtUtc": "2026-08-11T11:56:01Z",
+  "payloadCount": 19,
+  "payloadBytes": 135355,
+  "payloadAggregateSha256": "ea065b6a91da1f82996c20c7784d2f33faa024bc4ceee40b4b59e1af7d8d1027",
+  "payloadAggregateLineFormat": "<sha256><two-spaces><decimal-byte-count><two-spaces><package-relative-path><LF>; bytewise lexical path order",
+  "payloadFiles": [
+    {
+      "path": "FORK_A_STEP3_STEP4_MACHINE_ORDER.v1.json",
+      "sha256": "256050046676055c636b88228b121cb66b2606ab16cc641172e15a19177e6413",
+      "bytes": 19198
+    },
+    {
+      "path": "OWNER_DIRECT_EXECUTION_AUTHORIZATION_FORK_A_STEPS3_4.v1.md",
+      "sha256": "e20134f08cf556e4040202038bb0b1bb4219b53d355b9c0a9b12f1246adcd88c",
+      "bytes": 10709
+    },
+    {
+      "path": "PASTE_THIS_TO_LOCAL_AI.v1.md",
+      "sha256": "ee9301f0b618a6a3d6d12eb284ef9e2b00459662d208c847a1c4a738cc097e75",
+      "bytes": 3067
+    },
+    {
+      "path": "README.md",
+      "sha256": "0ed00a53c02721fab1254f5fab5b59ccec2e7dad36c6f8625de828eeac62c47f",
+      "bytes": 4268
+    },
+    {
+      "path": "bin/bootstrap-local-run.mjs",
+      "sha256": "25c6e39a9d08dbc6a16def8bfea255c00fef02d9accce0776ff584ff8db4fec0",
+      "bytes": 7456
+    },
+    {
+      "path": "bin/build-package-manifest.mjs",
+      "sha256": "0311e9a783c6fecfd9b0473ae56881a8526923755a40e497848581a2757551a1",
+      "bytes": 4643
+    },
+    {
+      "path": "bin/finalize-step3-step4.mjs",
+      "sha256": "71e915d8b5905c2415b384ff7104a70ff184d031a60f744c811813165ddf98f7",
+      "bytes": 33656
+    },
+    {
+      "path": "bin/verify-package.mjs",
+      "sha256": "2bd527149b28106ec64aa9bfea766645131381302f5748c3be28220cadedaee0",
+      "bytes": 9837
+    },
+    {
+      "path": "dependencies/FORK_A_STEP1_DIRECT_EXECUTION_AUTHORIZATION_v2.tar.gz",
+      "sha256": "b913a6bd9ffaa84cff9517733f72edb7dae041d433a360ea0a3cd47d389b71f8",
+      "bytes": 11143
+    },
+    {
+      "path": "dependencies/FORK_A_STEP1_DIRECT_EXECUTION_AUTHORIZATION_v2.tar.gz.sha256",
+      "sha256": "66b1e9da50d1cac137e3c9394d00eb4b52736829b091faa065f41070327846d2",
+      "bytes": 120
+    },
+    {
+      "path": "research/RESEARCH_BASIS_AND_ARCHITECTURE.v1.md",
+      "sha256": "93503ce9cc4509a3170fe38e2fbe41504a5e02f15155a5d275805a7612c15d93",
+      "bytes": 5248
+    },
+    {
+      "path": "schemas/STEP3_EVIDENCE_INDEX.schema.json",
+      "sha256": "081c055bc63ca24fe36ff7e002965b203c102d67d7978bab359bc1e2ac3d6ee1",
+      "bytes": 6675
+    },
+    {
+      "path": "schemas/STEP3_EXECUTABLE_FREEZE_RESULT.schema.json",
+      "sha256": "66f848f36096c578355026f914620f325c8f06ea9f0dff6f7fa91c73d2a533e8",
+      "bytes": 2842
+    },
+    {
+      "path": "schemas/STEP3_SUPPORTING_EVIDENCE.schema.json",
+      "sha256": "2a069362664b6233da510477a482e3ee587c1676d63e300c86f7901869e12f37",
+      "bytes": 8700
+    },
+    {
+      "path": "schemas/STEP4_OWNER_ACCEPTANCE.schema.json",
+      "sha256": "47c96fb4e0d6eb97b409175d1021e6c554c30ac1a8b6d1ed97864f6f84522394",
+      "bytes": 2476
+    },
+    {
+      "path": "schemas/STEP5_HANDOFF.schema.json",
+      "sha256": "d17b2ef47505e06efa72d6cecfc9109bdd769e7ba9e38ff9b0895ce7360dc858",
+      "bytes": 1283
+    },
+    {
+      "path": "templates/STEP3_EVIDENCE_INDEX.draft.json",
+      "sha256": "efbb707194fdeb2d04ce485681ded1b0a5463583adc1c44c5afdc17783b15e72",
+      "bytes": 2229
+    },
+    {
+      "path": "templates/STEP5_OWNER_GO.draft.json",
+      "sha256": "fd5c235c4853c9707c10235b21dd001fcff82e0aeb5d0382aea359af81a8088d",
+      "bytes": 592
+    },
+    {
+      "path": "verification/DETERMINISTIC_PACKAGING_RECIPE.v1.md",
+      "sha256": "598df433cc380282a7b530173759a018ea585bea50f6082510fda8d4f17c4c70",
+      "bytes": 1213
+    }
+  ],
+  "manifestExclusionLaw": {
+    "payloadExcludesManifest": true,
+    "payloadExcludesManifestSidecar": true,
+    "manifestDoesNotContainOwnDigestOrArchiveDigest": true
+  },
+  "embeddedDependencies": {
+    "step1AuthorizationV2": {
+      "path": "dependencies/FORK_A_STEP1_DIRECT_EXECUTION_AUTHORIZATION_v2.tar.gz",
+      "sha256": "b913a6bd9ffaa84cff9517733f72edb7dae041d433a360ea0a3cd47d389b71f8",
+      "sidecarPath": "dependencies/FORK_A_STEP1_DIRECT_EXECUTION_AUTHORIZATION_v2.tar.gz.sha256",
+      "purpose": "OWNER_AUTHORIZATION_AND_MACHINE_ORDER_FOR_REAL_STEP1_PUBLIC_BINDINGS"
+    }
+  },
+  "executionEntrypoints": {
+    "verify": "node bin/verify-package.mjs",
+    "bootstrap": "node bin/bootstrap-local-run.mjs --target /absolute/path/to/real/agng/repository",
+    "finalizer": "node bin/finalize-step3-step4.mjs --target <repo> --evidence <green-index> --output <output>"
+  },
+  "archiveContract": {
+    "externalArchivePath": "../FORK_A_STEP3_STEP4_EXECUTABLE_FREEZE_AND_OWNER_ACCEPTANCE_v1.tar.gz",
+    "externalArchiveSidecarPath": "../FORK_A_STEP3_STEP4_EXECUTABLE_FREEZE_AND_OWNER_ACCEPTANCE_v1.tar.gz.sha256",
+    "recipePath": "verification/DETERMINISTIC_PACKAGING_RECIPE.v1.md",
+    "archiveDigestIntentionallyExternalToAvoidCycle": true
+  },
+  "effectBoundary": {
+    "step3SourceBuildTestLoopbackEffectsAuthorized": true,
+    "step4DetachedAcceptanceAuthorizedOnlyAfterGreenFinalizer": true,
+    "step5LiveEffectAuthorized": false,
+    "install": false,
+    "start": false,
+    "sign": false,
+    "broadcast": false,
+    "cutover": false,
+    "publicRpc": false,
+    "funding": false
+  }
+}

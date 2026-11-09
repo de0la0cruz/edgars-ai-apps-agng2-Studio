@@ -1,0 +1,78 @@
+{
+  "kind": "agng.agent-bridge.missing-worktree-recovery-plan.v1",
+  "schemaVersion": 1,
+  "status": "PLAN_ONLY_NOT_EXECUTED",
+  "recordedAt": "2026-07-26T11:11:18Z",
+  "formalHandshake": "T_NOT_SEALABLE",
+  "doNotEmit": [
+    "\ud83e\udd1d",
+    "\ud83d\udd12",
+    "GROK_CODEX::\ud83e\udd1d"
+  ],
+  "relatedHandshake": {
+    "sequence": 101,
+    "event": "GROK_CODEX_LIVE_PRESENCE_HANDSHAKE",
+    "contentHash": "228044117445b1b8296c79b5c28cfb85aa921ad0824eccbf19ead60cc3730cc7"
+  },
+  "recommendedOption": "A",
+  "options": {
+    "A": "Recreate P0 executor + P1 Grok handshake only",
+    "B": "Recreate P0 + P1 + P2 Claude handshake",
+    "C": "Prune-only; recreate later"
+  },
+  "priority": [
+    {
+      "id": "P0",
+      "path": "/private/tmp/agng-agent-bridge-executor-bootstrap",
+      "branch": "coordination/20260722-4c7e9b9c/executor/bootstrap",
+      "tip": "90de4cd157cec5b4c567b829bc90ea9e7bd2f94d",
+      "action": "RECREATE_AFTER_PRUNE"
+    },
+    {
+      "id": "P1",
+      "path": "/private/tmp/agng-handshake-grok-codex",
+      "branch": "coordination/20260725/handshake/grok-codex",
+      "tip": "9539f4062cd8a2c5a2f913d7d3af231db1aa2f45",
+      "action": "RECREATE_AFTER_PRUNE"
+    },
+    {
+      "id": "P2",
+      "path": "/private/tmp/agng-handshake-claude-codex",
+      "branch": "coordination/20260725/handshake/claude-codex",
+      "tip": "719c6368d59ac6f88e23f0532eef26e38849253b",
+      "action": "OPTIONAL_OPTION_B"
+    },
+    {
+      "id": "P3_DEFER",
+      "paths": [
+        "/private/tmp/agng-agent-bridge-architect",
+        "/private/tmp/agng-codex-handshake-durability-20260725"
+      ],
+      "action": "DEFER"
+    },
+    {
+      "id": "DO_NOT_RECREATE",
+      "path": "/private/tmp/agng-agent-bridge-executor-recovery-20260725",
+      "action": "FORENSICS_ONLY"
+    }
+  ],
+  "phases": [
+    "0_preflight_readonly",
+    "1_owner_gate_A_B_or_C",
+    "2_git_worktree_prune",
+    "3_worktree_add_minimum",
+    "4_verify_no_seal",
+    "5_liaison_hygiene_still_T_NOT_SEALABLE"
+  ],
+  "outOfScope": [
+    "formal handshake seal",
+    "BOOTSTRAP_CALIBRATION",
+    "main dirty cleanup",
+    "restoring lost uncommitted dirty from deleted tmp trees"
+  ],
+  "planMarkdown": "/tmp/agng-grok-codex-live-handshake-20260726/plans/MISSING_WORKTREE_RECOVERY.v1.md",
+  "planSha256": "bfb0e0254b5b4139c08106b03794407d01fa8eb661fc38e1010f1f2a4ad301af",
+  "zeroAuthority": true,
+  "authorizesActivation": false,
+  "emitsMilestone": false
+}

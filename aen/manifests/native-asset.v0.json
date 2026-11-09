@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "agng-aen-native-asset-v0",
+  "assetClass": "NativeAGNG",
+  "identity": {
+    "domain": "AEN",
+    "cosmosChainId": "agng-aen-devnet-1",
+    "baseDenom": "aagng",
+    "displayDenom": "AGNG",
+    "exponent": 18,
+    "version": 1,
+    "canonicalId": "aen:agng-aen-devnet-1:native:aagng:v1",
+    "canonicalIdDerivation": "aen:<cosmos_chain_id>:native:<base_denom>:v<version>"
+  },
+  "denominationBindings": {
+    "gasDenom": "aagng",
+    "bondDenom": "aagng",
+    "governanceDepositDenom": "aagng",
+    "mintDenom": "aagng"
+  },
+  "activationBindings": {
+    "walletDerivationScheme": "BIP44_60_ETH_SECP256K1_V1",
+    "executionAllowlistSha256": "7d4f17a89c620a8e0824df4fceeaa18c5d7ef082a509473b753f6c5107009e65",
+    "governanceVoteCalculator": null,
+    "feeHandler": null,
+    "distributionHandler": null,
+    "mintHandler": null,
+    "state": "UNWIRED_BLOCKED_A1"
+  },
+  "soleProtocolAuthorityFor": [
+    "gas",
+    "bond",
+    "delegation",
+    "slashing",
+    "rewards",
+    "issuance",
+    "protocol_governance"
+  ],
+  "nonnativeAuthority": "NONE",
+  "evmRepresentation": {
+    "mode": "UNSELECTED_BLOCKED",
+    "enabled": false,
+    "selectionRequiredBeforeNodeActivation": true
+  },
+  "feeOnTransfer": false,
+  "activationAllowed": false
+}

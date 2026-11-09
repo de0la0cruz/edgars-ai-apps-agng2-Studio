@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector10.10/canary-receipt.v1.json",
+  "title": "Sector 10.10 phase or model canary receipt",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "canary_id", "phase", "host_profile_sha256", "input_sha256", "component_bindings", "changed_dimension", "elapsed_ms", "peak_bytes", "pressure", "swap", "output_sha256", "quality", "source_immutability", "decision"],
+  "properties": {
+    "schema": {"const": "agng.sector10.10.canary-receipt.v1"},
+    "canary_id": {"type": "string", "minLength": 1},
+    "phase": {"enum": ["CONTROL_ONLY", "STEADY_GRAPH_QUERY", "OLLAMA_EMBED_BATCH", "LOCAL_MODEL_GENERATION", "MLX_DENSE", "SPARK_CATALYSIS", "STORE_COMPACTION", "COEXISTENCE"]},
+    "host_profile_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "input_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "component_bindings": {"type": "array", "minItems": 1, "items": {"type": "object"}},
+    "changed_dimension": {"type": "string", "minLength": 1},
+    "elapsed_ms": {"type": "integer", "minimum": 0},
+    "peak_bytes": {"type": "integer", "minimum": 0},
+    "pressure": {"type": "object"},
+    "swap": {"type": "object"},
+    "output_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "quality": {"type": "object"},
+    "source_immutability": {"type": "object"},
+    "decision": {"enum": ["ADMIT_CANDIDATE", "REJECT_PRESERVE_EVIDENCE", "INCONCLUSIVE_BLOCK"]}
+  }
+}

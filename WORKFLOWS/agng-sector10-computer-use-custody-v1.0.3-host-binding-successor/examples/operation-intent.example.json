@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR10_OPERATION_INTENT",
+  "protocol": "AGNG-SECTOR10-COMPUTER-USE-CUSTODY/1.0.0",
+  "operationId": "op_00000000000000000000000000000001",
+  "worktreeAbsPath": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2",
+  "effectClass": "LOCAL_LOW",
+  "primitive": "FILESET_MUTATION",
+  "summary": "Non-executable example: edit one disposable fixture file",
+  "subjectSha256": "0000000000000000000000000000000000000000000000000000000000000001",
+  "preconditions": [
+    {
+      "predicateId": "FIXTURE_BASE_MATCHES",
+      "statement": "The disposable fixture has the example base digest.",
+      "evidenceSha256": "0000000000000000000000000000000000000000000000000000000000000002"
+    }
+  ],
+  "expectedPoststate": [
+    {
+      "predicateId": "FIXTURE_RESULT_MATCHES",
+      "statement": "The disposable fixture has the expected example result digest.",
+      "evidenceSha256": "0000000000000000000000000000000000000000000000000000000000000003"
+    }
+  ],
+  "readback": {
+    "observerRootId": "A0",
+    "method": "FILE_DIGEST",
+    "freshnessMs": 5000,
+    "independentFromEffectPath": true
+  },
+  "recovery": {
+    "lastSafePoint": "before atomic fixture rename",
+    "firstEffectPoint": "successful fixture rename",
+    "unknownTerminal": "UNKNOWN_QUARANTINED",
+    "retryAllowedWhenUnknown": false
+  },
+  "secretBearing": false,
+  "externalEffectsAuthorizedBySector10": false
+}

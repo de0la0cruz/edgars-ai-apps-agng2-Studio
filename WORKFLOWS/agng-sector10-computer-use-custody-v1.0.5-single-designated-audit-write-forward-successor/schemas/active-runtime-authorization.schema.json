@@ -1,0 +1,129 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/active-runtime-authorization.v1.json",
+  "title": "Sector 10 active runtime authorization",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "protocol", "ownerDecisionId", "candidateConfigSha256", "packageManifestSha256", "aenApprovalReceiptSha256", "ownerKeyId", "ownerPublicKeySpkiSha256", "issuedAtUtc", "expiresAtUtc", "authorizedResourceIds", "authorizedDynamicResources", "rootKeys", "enforcementByResource", "ownerSignatureBase64Url"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR10_ACTIVE_RUNTIME_AUTHORIZATION"},
+    "protocol": {"const": "AGNG-SECTOR10-COMPUTER-USE-CUSTODY/1.0.0"},
+    "ownerDecisionId": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._:@+-]{0,191}$"},
+    "candidateConfigSha256": {
+      "allOf": [{"$ref": "#/$defs/sha256"}],
+      "description": "Digest of the latest independently verified W1/W6 runtime shadow config, never the packaged authoring template."
+    },
+    "packageManifestSha256": {"$ref": "#/$defs/sha256"},
+    "aenApprovalReceiptSha256": {"$ref": "#/$defs/sha256"},
+    "ownerKeyId": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:@+-]{2,127}$",
+      "description": "Procedural key identifier reviewed independently at cutover; it is not by itself an AEN Owner-identity attestation."
+    },
+    "ownerPublicKeySpkiSha256": {
+      "$ref": "#/$defs/sha256",
+      "description": "SHA-256 of the canonical DER SubjectPublicKeyInfo produced from the exact supplied Owner public-key PEM."
+    },
+    "issuedAtUtc": {"type": "string", "format": "date-time"},
+    "expiresAtUtc": {"type": "string", "format": "date-time"},
+    "authorizedResourceIds": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 256,
+        "not": {"anyOf": [{"pattern": ":\\*$"}, {"pattern": "^(FILESET|PROCESS_GROUP|EXTERNAL_EFFECT):"}]}
+      }
+    },
+    "authorizedDynamicResources": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"$ref": "#/$defs/authorizedDynamicResource"},
+      "description": "Closed Owner-signed set of exact FILESET instances compiled into ACTIVE. PROCESS_GROUP and EXTERNAL_EFFECT remain parked in v1."
+    },
+    "rootKeys": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["rootId", "endpointId", "keyId", "publicKeyPem", "selfSignatureBase64Url", "attestationEvidenceSha256"],
+        "properties": {
+          "rootId": {"enum": ["A0", "C0", "G0"]},
+          "endpointId": {"type": "string", "minLength": 2, "maxLength": 1024},
+          "keyId": {"type": "string", "pattern": "^[A-Za-z0-9._:-]{3,128}$"},
+          "publicKeyPem": {"type": "string", "pattern": "BEGIN PUBLIC KEY", "maxLength": 16384},
+          "selfSignatureBase64Url": {"type": "string", "pattern": "^[A-Za-z0-9_-]{86}$"},
+          "attestationEvidenceSha256": {"$ref": "#/$defs/sha256"}
+        }
+      }
+    },
+    "enforcementByResource": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {"$ref": "#/$defs/resourceEnforcement"}
+    },
+    "ownerSignatureBase64Url": {"type": "string", "pattern": "^[A-Za-z0-9_-]{86}$"}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "authorizedDynamicResource": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["resourceId", "templateId", "capacity", "allowedModes", "metadata", "registrationEvidenceSha256", "registrationRootId", "registrationEndpointId", "workOrderId", "taskId", "protocolEpoch", "aenBindingSha256"],
+      "properties": {
+        "resourceId": {"type": "string", "pattern": "^FILESET:[0-9a-f]{64}$"},
+        "templateId": {"const": "FILESET:*"},
+        "capacity": {"const": 1},
+        "allowedModes": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {"enum": ["SNAPSHOT_READ", "SHARED_READ", "EXCLUSIVE_WRITE"]}
+        },
+        "metadata": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["paths", "renameBoundary", "caseSensitive", "worktreeRealpathSha256"],
+          "properties": {
+            "paths": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {"type": "string", "minLength": 1, "maxLength": 4096, "not": {"pattern": "(^/|(^|/)\\.\\.(/|$))"}}
+            },
+            "renameBoundary": {"type": ["string", "null"], "maxLength": 4096},
+            "caseSensitive": {"type": "boolean"},
+            "worktreeRealpathSha256": {"$ref": "#/$defs/sha256"}
+          }
+        },
+        "registrationEvidenceSha256": {"$ref": "#/$defs/sha256"},
+        "registrationRootId": {"enum": ["A0", "C0", "G0"]},
+        "registrationEndpointId": {"type": "string", "pattern": "^[A-Za-z][A-Za-z0-9:/.?&=_+-]{1,1023}$"},
+        "workOrderId": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._:@+-]{0,191}$"},
+        "taskId": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._:@+-]{0,191}$"},
+        "protocolEpoch": {"type": "string", "minLength": 1, "maxLength": 256},
+        "aenBindingSha256": {"$ref": "#/$defs/sha256"}
+      }
+    },
+    "resourceEnforcement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["resourceId", "level", "bypassCount", "evidenceSha256"],
+      "properties": {
+        "resourceId": {"type": "string", "minLength": 1, "maxLength": 256, "not": {"pattern": ":\\*$"}},
+        "level": {"enum": ["COOPERATIVE_FENCED", "MEDIATED"]},
+        "bypassCount": {"type": "integer", "minimum": 0},
+        "evidenceSha256": {"$ref": "#/$defs/sha256"}
+      },
+      "allOf": [
+        {"if": {"properties": {"level": {"const": "MEDIATED"}}, "required": ["level"]}, "then": {"properties": {"bypassCount": {"const": 0}}}}
+      ]
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.agng.local/sector14/1.0.0/hardware-attestation-envelope.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "assurance_profile", "signed_request", "evidence_manifest", "precheck_receipt", "signer", "signature"],
+  "properties": {
+    "schema": {"const": "agng.sector14.hardware-attestation-envelope.v1"},
+    "assurance_profile": {"const": "HOST_ASSISTED_HARDWARE_BACKED_ATTESTATION_NOT_CONFIDENTIAL_TEE"},
+    "signed_request": {
+      "type": "object", "additionalProperties": false,
+      "required": ["protocol", "purpose", "host_role", "host_binding_digest", "runtime_binding_digest", "root_id", "slot_id", "challenge_nonce", "sequence", "previous_attestation_digest", "boot_session_id", "monotonic_continuous_ns", "deadline_monotonic_ns", "observed_utc", "aen_epoch_id", "aen_fence", "aen_event_head_sequence", "aen_event_head_digest", "chain_id", "finalized_height", "finalized_block_hash", "evidence_manifest_digest", "policy_digest", "verifier_receipt_digest", "state"],
+      "properties": {
+        "protocol": {"const": "AGNG-SECTOR14-HARDWARE-BOUND-ATTESTATION/1.0"}, "purpose": {"const": "AEN_HOURLY_ROOT_ATTESTATION"}, "host_role": {"const": "MINI_CANONICAL"}, "host_binding_digest": {"$ref": "#/$defs/digest"}, "runtime_binding_digest": {"$ref": "#/$defs/digest"}, "root_id": {"enum": ["A0", "C0", "G0"]}, "slot_id": {"type": "string"}, "challenge_nonce": {"$ref": "#/$defs/digest"}, "sequence": {"$ref": "#/$defs/decimal"}, "previous_attestation_digest": {"oneOf": [{"const": "GENESIS"}, {"$ref": "#/$defs/digest"}]}, "boot_session_id": {"type": "string"}, "monotonic_continuous_ns": {"$ref": "#/$defs/decimal"}, "deadline_monotonic_ns": {"$ref": "#/$defs/decimal"}, "observed_utc": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d{3})?Z$"}, "aen_epoch_id": {"type": "string"}, "aen_fence": {"$ref": "#/$defs/decimal"}, "aen_event_head_sequence": {"$ref": "#/$defs/decimal"}, "aen_event_head_digest": {"$ref": "#/$defs/digest"}, "chain_id": {"type": "string"}, "finalized_height": {"$ref": "#/$defs/decimal"}, "finalized_block_hash": {"$ref": "#/$defs/digest"}, "evidence_manifest_digest": {"$ref": "#/$defs/digest"}, "policy_digest": {"$ref": "#/$defs/digest"}, "verifier_receipt_digest": {"$ref": "#/$defs/digest"}, "state": {"enum": ["PRECHECK_GREEN", "PRECHECK_DEGRADED", "PRECHECK_RED"]}
+      }
+    },
+    "evidence_manifest": {"$ref": "evidence-manifest.schema.json"},
+    "precheck_receipt": {"$ref": "precheck-receipt.schema.json"},
+    "signer": {
+      "type": "object", "additionalProperties": false,
+      "required": ["provider", "assurance", "algorithm", "key_id", "public_key_spki_der_base64", "public_key_spki_sha256", "test_only"],
+      "properties": {
+        "provider": {"enum": ["APPLE_SECURE_ENCLAVE", "MOCK_TEST_ONLY"]}, "assurance": {"enum": ["NON_EXPORTABLE_P256_KEY_OPERATION", "TEST_SOFTWARE_KEY_ONLY"]}, "algorithm": {"const": "ECDSA_P256_SHA256_DER"}, "key_id": {"type": "string"}, "public_key_spki_der_base64": {"type": "string"}, "public_key_spki_sha256": {"$ref": "#/$defs/digest"}, "test_only": {"type": "boolean"}
+      }
+    },
+    "signature": {
+      "type": "object", "additionalProperties": false,
+      "required": ["state", "encoding", "canonicalization", "signed_request_digest", "value_base64"],
+      "properties": {"state": {"const": "SIGNED"}, "encoding": {"const": "DER_BASE64"}, "canonicalization": {"const": "AGNG_SORTED_JSON_UTF8_LF_V1"}, "signed_request_digest": {"$ref": "#/$defs/digest"}, "value_base64": {"type": "string"}}
+    }
+  },
+  "$defs": {
+    "digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "decimal": {"type": "string", "pattern": "^(0|[1-9][0-9]*)$"}
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "2.0",
+  "documentClass": "SECTOR13_ACTIVATION_RECORD",
+  "protocol": "AGNG-SECTOR13-G-RAG-OP-CONSTITUTIONAL/2.0.0",
+  "status": "NOT_RUN",
+  "ownerAcceptedPackageDigest": "",
+  "supersededV1Digest": "",
+  "sourceBeforeDigest": "",
+  "sourceAfterDigest": "",
+  "registryBeforeDigest": "",
+  "registryAfterDigest": "",
+  "componentLockDigest": "",
+  "linkmlSchemaDigest": "",
+  "neo4jImageDigest": "",
+  "ollamaModelDigests": [],
+  "tests": [],
+  "greenToken": ""
+}

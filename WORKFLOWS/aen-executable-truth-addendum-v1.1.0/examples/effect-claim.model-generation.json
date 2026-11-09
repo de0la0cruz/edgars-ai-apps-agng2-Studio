@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.1.0",
+  "claim_id": "arm:A:effect:model-generation-001",
+  "predecessor_claim_id": null,
+  "arm_id": "A",
+  "surface": "MODEL_PROVIDER",
+  "effect_class": "MODEL_GENERATION_CANDIDATE_ONLY",
+  "target_resource": "arm:A:model-provider:invocation:parable-001",
+  "pen_id": "pen_model_generation_001",
+  "provider_id": "CLAUDE",
+  "runtime_policy_id": "runtime-policy:A:parable-generation:v1",
+  "candidate_digest": "93ffe46f42fb49ec9888e01bc8f6b003a96f9833186ee9a46b11f4d30063aad3",
+  "expected_poststate_digest": "a6e71d97deb3b0f6753c372d2d87064cb1836c42d687c3fccd820e0b2264b464",
+  "resource_epoch": 1,
+  "expected_revision": 0,
+  "idempotency_key": "arm-A-parable-generation-001",
+  "claim_status": "CANDIDATE_SEALED",
+  "attempt_state": "NOT_ATTEMPTED",
+  "one_shot": true,
+  "owner_authorization_id": "auth_runtime_generation_policy_candidate",
+  "executor_root": "C0",
+  "independent_verifier_root": "A0",
+  "terminal_profile": "PARABLE_CANDIDATE_SEALED",
+  "quarantine": {
+    "required": false,
+    "reservation_id": null
+  }
+}

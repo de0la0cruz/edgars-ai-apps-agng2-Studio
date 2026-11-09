@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "1.1",
+  "documentClass": "C0_OWNER_MOBILE_TAILNET_GRANT_EVIDENCE",
+  "sourceDevice": "OWNER_IPHONE",
+  "sourceTailscaleIpv4": "100.85.12.106",
+  "destinationDevice": "Edgars-Air",
+  "destinationTailscaleIpv4": "100.85.12.105",
+  "protocol": "tcp",
+  "port": 22,
+  "denyByDefault": true,
+  "reviewedAtUtc": "2026-08-14T12:20:00.000Z",
+  "containsSecrets": false
+}

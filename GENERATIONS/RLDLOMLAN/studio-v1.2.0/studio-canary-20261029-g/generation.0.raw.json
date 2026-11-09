@@ -1,0 +1,28 @@
+{
+  "elapsed_seconds": 6.08,
+  "finish_reason": "stop",
+  "max_tokens": 4096,
+  "memory": {
+    "active_after_bytes": 54,
+    "active_before_bytes": 8,
+    "cache_after_bytes": 0,
+    "peak_bytes": 6379546688
+  },
+  "model": {
+    "license": "apache-2.0",
+    "local_only": true,
+    "manifest_sha256": "a0371822dd347ff3cf0c957cf6aa3642d209db9675e9c9e0d5c6347de721582d",
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/runtime/studio-models/qwen3-8b-mlx-4bit",
+    "quantization": "4bit",
+    "repo_id": "Qwen/Qwen3-8B-MLX-4bit",
+    "revision": "383413e909f3bc5303ce195ebbdf0339c5a1a2a3"
+  },
+  "seed": 0,
+  "text": "{\n  \"summary\": {\n    \"evidence_ids\": [\"D1Q001\", \"D2Q001\"],\n    \"kind\": \"INFERENCE\",\n    \"text\": \"Both sources explore structural evidence and interpretation, emphasizing the distinction between parser and document, and the role of precision versus content.\"\n  },\n  \"claims\": [\n    {\n      \"evidence_ids\": [\"D1Q001\", \"D1Q002\", \"D1Q003\", \"D1Q004\", \"D1Q005\", \"D1Q006\"],\n      \"kind\": \"PARAPHRASE\",\n      \"text\": \"D1 discusses how the parser's census reveals what it can see, and how headings and structure reflect the writer's patience and decisions.\"\n    },\n    {\n      \"evidence_ids\": [\"D2Q001\", \"D2Q002\", \"D2Q003\", \"D2Q004\", \"D2Q005\", \"D2Q006\"],\n      \"kind\": \"PARAPHRASE\",\n      \"text\": \"D2 describes fusion as a process involving multiple surfaces, and the importance of retaining the remainder to avoid misinterpretation.\"\n    }\n  ],\n  \"alternative\": {\n    \"evidence_ids\": [\"D1Q001\"],\n    \"kind\": \"INFERENCE\",\n    \"text\": \"A plausible alternative reading\"\n  },\n  \"counterpressure\": {\n    \"evidence_ids\": [\"D1Q001\"],\n    \"kind\": \"PARAPHRASE\",\n    \"text\": \"A qualification or limit in the supplied evidence\"\n  },\n  \"limitations\": [\n    \"What this selected evidence cannot establish\",\n    \"The sources do not provide external validation of their claims\",\n    \"The evidence may not cover all aspects of the claims\"\n  ]\n}",
+  "token_usage": {
+    "completion_tokens": 400,
+    "prompt_tokens": 9300,
+    "total_tokens": 9700
+  },
+  "unloaded": true
+}

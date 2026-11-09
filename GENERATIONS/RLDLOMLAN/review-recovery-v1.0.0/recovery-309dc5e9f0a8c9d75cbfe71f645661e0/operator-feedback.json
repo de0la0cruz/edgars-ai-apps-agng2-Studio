@@ -1,0 +1,115 @@
+{
+  "allowed_revision_ids": [
+    "summary"
+  ],
+  "candidate": {
+    "bytes": 10305,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-0b78ffd806cf8c7cdc16b8a5b292951a/candidate.final.json",
+    "sha256": "d4e5c3b3b6004400b34fcc61b81315b3d82f74e56619d4a7f70f856520174977"
+  },
+  "native_raw_hold": {
+    "bytes": 5078,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-0b78ffd806cf8c7cdc16b8a5b292951a/audit.0.raw.json",
+    "sha256": "8a7f0b5e72de6ab2f484a7e6c95d3493df43b2066589678a97c2f1dceb608f25"
+  },
+  "not_an_accepted_review": true,
+  "raw_trace": {
+    "bytes": 55557,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-0b78ffd806cf8c7cdc16b8a5b292951a/audit.0.claude-transport.stdout.jsonl",
+    "sha256": "e6b630b6d54d7bbba5fb29a64c2ca5b60242ec06989f6d72a0485cbaa985d80a"
+  },
+  "review": {
+    "avoids_truth_promotion": true,
+    "decision": "REVISE",
+    "grounded": false,
+    "issues": [
+      "summary: describes 'This is not to be written as a monograph' as something the section 'states as fact'. The 'is not to be' construction is a prohibition (a requirement), so calling it a fact changes the source's modality and fails the question's request to separate requirements from recommendations.",
+      "summary: its 'fact' framing contradicts the counterpressure claim, which correctly calls the same sentence a 'rule' and a 'ban'."
+    ],
+    "per_claim": [
+      {
+        "claim_id": "summary",
+        "grounded": false,
+        "issues": [
+          "Calls 'This is not to be written as a monograph' a statement of fact; the 'is not to be' construction is a prohibition (requirement), so the modality is changed."
+        ],
+        "rationale": "D1Q051 supports Generations and the seven named forms. D1Q052 supports the 'should' expectation of monograph-level density and breadth, and D1Q054 supports 'should remain native to themselves'. However, the summary says the section 'states as fact' what the deliverable is not. The quoted 'This is not to be written as a monograph' is an instruction equivalent to 'must not be written', so treating it as fact changes the source's modality. The final hedge about the selected windows is acceptable.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.0",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q051 states that the final deliverable is Generations, produced as a structured series of aphorisms, aporias, metas, claims, protected voids, generated voids and short essays, followed by 'This is not to be written as a monograph.' The claim reports both points accurately and quotes the prohibition word for word, so its modality is preserved. Attribution to the filled questionnaire is correct.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.1",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q052 says the completed body 'should collectively attain' a monograph's conceptual density, evidentiary sufficiency, internal architecture and breadth. D1Q053 continues with structure from which 'a full monograph could later be written from these materials alone'. D1Q054 and D1Q055 say the individual forms should remain native, that aporias should preserve impasse or tension, and that claims should be explicit enough to test. The claim keeps 'should' and attaches each modifier to its correct subject. Joining 'arti' and 'culated' across consecutive segments of the same record is a reasonable reading.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "alternative",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q052 and D1Q054 use 'should', while D1Q056 (under the 'Semantic objective' heading) and D1Q057 use 'must' with 'the run' as subject. The claim quotes these accurately and keeps 'must' attached to the run. It hedges with 'need not', 'may' and 'could', so it is a bounded interpretation that does not misstate what the source says.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "counterpressure",
+        "grounded": true,
+        "issues": [],
+        "rationale": "In D1Q051-D1Q052, 'Nevertheless' directly follows 'not to be written as a monograph', followed by the requirement to attain a monograph's density and breadth. Reading the ban as applying to form rather than scope is a plausible, clearly marked inference. D1Q039 shows the blank template ('What is ____?') with a default list of six forms that does not include short essays, so the claim's contrast between the template and the filled version holds.",
+        "source_attribution_correct": true
+      }
+    ],
+    "per_limitation": [
+      {
+        "issues": [],
+        "limitation_id": "limitations.0",
+        "rationale": "No selected passage defines whether 'should' is binding or preferential, or how strong it is compared with 'must'. The template's 'Fill only these Owner decisions' sets no modal strength. The absence claim is limited to the selected text.",
+        "scope_correct": true,
+        "supported": true
+      },
+      {
+        "issues": [],
+        "limitation_id": "limitations.1",
+        "rationale": "Window S70c6adcca04d0a5c6af83baf ends 'enough arti' and window S55c9c548b1dc5b01dc72ee50 begins 'culated structure'. The extraction scope says separate blocks do not prove native adjacency, so the limitation matches the coverage.",
+        "scope_correct": true,
+        "supported": true
+      },
+      {
+        "issues": [],
+        "limitation_id": "limitations.2",
+        "rationale": "S55c9c548b1dc5b01dc72ee50 ends partway through section 4 with 'without'. The only other questionnaire window (record 81425) is the blank template, not the filled questionnaire. The claim is correctly limited to selected windows.",
+        "scope_correct": true,
+        "supported": true
+      },
+      {
+        "issues": [],
+        "limitation_id": "limitations.3",
+        "rationale": "None of the eight selected passages (precedence rules, the Q-07x register, the v10 adoption steps, the B4 prompt-budget text, and the two questionnaires) reports that a Generations deliverable was produced or checked. The claim is limited to selected passages.",
+        "scope_correct": true,
+        "supported": true
+      },
+      {
+        "issues": [],
+        "limitation_id": "limitations.4",
+        "rationale": "The template has a blank 'Changes/additions' field, which shows where forms could be added but gives no reason why short essays were added. No other selected passage explains it. The absence claim is correctly limited to selected passages.",
+        "scope_correct": true,
+        "supported": true
+      }
+    ],
+    "preserves_qualifications": false,
+    "rationale": "All cited quotes come from the correct source path, and the five limitations are supported and correctly scoped. claims.0 and claims.1 accurately report D1Q051-D1Q055 and keep 'should' and each modifier on its own item. The alternative claim quotes 'must' accurately and hedges its reading. The counterpressure claim is a plausible bounded inference from the 'Nevertheless' that follows the ban and from the six-item template default (D1Q039). The summary claim, however, says the section 'states as fact' what the deliverable is not. The quoted sentence 'This is not to be written as a monograph' is a prohibition, not a factual statement, so the summary changes the source's modality. The question asks for requirements to be kept separate from recommendations, so this defect requires REVISE."
+  },
+  "schema": "cerg-recovery-operator-feedback-v1",
+  "status": "UNADMITTED_OPERATOR_REVISION_FEEDBACK",
+  "transport_analysis": {
+    "bytes": 8960,
+    "path": "/Users/edgardelacruz/Documents/Codex/2026-10-29/dow/work/large-browser-0b78-transport-contract-analysis.json",
+    "sha256": "d791f00ca90c3951f41070c5301be5c92c3bc379b4da2c7e437e62b84fc0f558"
+  }
+}

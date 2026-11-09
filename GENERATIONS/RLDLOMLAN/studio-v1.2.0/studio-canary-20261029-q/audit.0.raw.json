@@ -1,0 +1,156 @@
+{
+  "cleanup_verified": true,
+  "duration_api_ms": 38681,
+  "elapsed_seconds": 38.834,
+  "error_codes": [],
+  "finish_reason": "stop",
+  "format_repair_performed": false,
+  "formatter_schema_errors": 0,
+  "invocation": {
+    "bytes": 6216,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-q/audit.0.claude-transport.invocation.json",
+    "sha256": "87848ccbdffae3b41015e18f66a5b5f53cae7834aae5fff2246d5c6e1746d26f"
+  },
+  "leader_reaped": true,
+  "model_id": "claude-opus-5-5",
+  "model_messages": 1,
+  "provider": "anthropic_claude_cli",
+  "reported_cli_turns": 2,
+  "review_profile": {
+    "api_provider": "firstParty",
+    "auth_method": "claude.ai",
+    "budget_usd_list": 2,
+    "builtin_plugins": [
+      "cc-plugin-agents-md",
+      "cc-plugin-plugin-authoring"
+    ],
+    "cli": {
+      "bytes": 275988512,
+      "path": "/Users/edgardelacruz/Library/Application Support/agng2 Studio/runtime/npm/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe",
+      "sha256": "6b5ec691195e551b02c41df9f7d723f4ea61eaa03c2df90acefe3736f1aeb620",
+      "version": "2.1.312"
+    },
+    "disable_slash_commands": true,
+    "effort": "high",
+    "environment_controls": {
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "8192",
+      "CLAUDE_CODE_MAX_RETRIES": "0",
+      "DISABLE_AUTOUPDATER": "1"
+    },
+    "environment_keys": [
+      "PATH",
+      "HOME",
+      "USER",
+      "LOGNAME",
+      "SHELL",
+      "TMPDIR",
+      "LANG"
+    ],
+    "input_limit_bytes": 131072,
+    "managed_policy_guard": {
+      "contents_read": false,
+      "paths": [
+        "/Library/Application Support/ClaudeCode/managed-settings.json",
+        "/Library/Application Support/ClaudeCode/managed-settings.d",
+        "/Library/Application Support/ClaudeCode/managed-mcp.json",
+        "/Library/Managed Preferences/edgardelacruz/com.anthropic.claudecode.plist",
+        "/Library/Managed Preferences/com.anthropic.claudecode.plist",
+        "/Users/edgardelacruz/.claude/remote-settings.json"
+      ],
+      "policy_overrides": false,
+      "present": false,
+      "rule": "all-known-pinned-macos-policy-paths-absent-v1"
+    },
+    "max_format_repairs": 1,
+    "max_model_messages": 2,
+    "max_output_tokens": 8192,
+    "max_total_output_tokens": 16384,
+    "max_turns": 2,
+    "mcp_servers": [],
+    "model_id": "claude-opus-5-5",
+    "no_chrome": true,
+    "no_session_persistence": true,
+    "output_format": "stream-json",
+    "output_limit_bytes": 1048576,
+    "permission_mode": "dontAsk",
+    "permission_prompts": "none",
+    "provider": "anthropic_claude_cli",
+    "remote_identity_scope": "Hosted service model identifier, not a pinned weight snapshot.",
+    "reported_cli_turns": [
+      2,
+      3
+    ],
+    "retries": 0,
+    "review_schema_sha256": "13f981f22801b004447e646d328b3445c276096630455ac44b93e5788b19c8ed",
+    "safe_mode": true,
+    "schema": "cerg-studio-claude-review-profile-v2",
+    "setting_sources": [],
+    "subscription_type": "max",
+    "system_prompt_sha256": "34b57459ba1a3224902f118ced5ab07c204280acc054688184081555776dcc89",
+    "timeout_seconds": 540,
+    "tools": [
+      "StructuredOutput"
+    ],
+    "verbose": true
+  },
+  "same_process_group": true,
+  "stderr_eof": true,
+  "stdout_eof": true,
+  "text": "{\n  \"avoids_truth_promotion\": true,\n  \"decision\": \"PASS\",\n  \"grounded\": true,\n  \"issues\": [],\n  \"per_claim\": [\n    {\n      \"claim_id\": \"summary\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"rationale\": \"D1Q002 says the census is the parser theory's 'only public form — read as counts, believed as structure'. The claim restates this in the same direction. D2Q002 says 'four instruments, not four witnesses' and 'instruments that share their input is one instrument with four dials'. D2Q008 ('They read the same bytes') ties that shared input to the converging surfaces, so calling them not independent witnesses fits. D1Q004 ('everything after that is inference the instrument did not make') supports the shared caution against over-reading instrument output. The claim says outright that the shared theme is an interpretation, not something either source states. It takes material from both sources and enlarges neither.\",\n      \"source_attribution_correct\": true\n    },\n    {\n      \"claim_id\": \"claims.0\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"rationale\": \"D1Q002 supports each clause in order: the census tells you what the parser can see; a parser is a theory of a document with no way to state its own theory; the census is that theory's only public form, read as counts and believed as structure. D1Q004 supports the last clause: when the parser types no statement, it has told you which syntax it required and not what the passage asserted. The claim drops the quote's 'in a range', which is a small simplification and does not change the relationship. Cycle4 is correctly attributed.\",\n      \"source_attribution_correct\": true\n    },\n    {\n      \"claim_id\": \"claims.1\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"rationale\": \"D2Q002 supports 'four instruments, not four witnesses' and 'instruments that share their input' being 'one instrument with four dials'. D2Q007 supplies the counterfactual condition word for word ('would multiply confidence if the surfaces were independent'). D2Q008 supplies 'They read the same bytes' and 'What multiplies is not confidence but the number of places the same reading is written down'. The claim links these with 'so', which matches how the two adjacent sentences connect. The condition is kept, not flattened. Cycle6 is correctly attributed.\",\n      \"source_attribution_correct\": true\n    },\n    {\n      \"claim_id\": \"alternative\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"rationale\": \"D1Q010 says the parser's tree is one 'it was built to find', made of 'decisions taken before the file was opened', none made by the writer. D1Q006 says a census that files items apart 'made an editorial ruling and then printed it as arithmetic'. Together they support the reading that Cycle4 is about one instrument's built-in assumptions being mistaken for the document's structure. D2Q001's note line ('fusion≠corroboration') is metadata, but D2Q007's content ('would multiply confidence if the surfaces were independent') independently implies the surfaces are not independent. So the reading that Cycle6 is about non-independent instruments being mistaken for corroboration has substantive support. The claim is hedged ('may', 'Read this way') and offers a real alternative to the summary.\",\n      \"source_attribution_correct\": true\n    },\n    {\n      \"claim_id\": \"counterpressure\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"rationale\": \"D2Q007 contains the quoted condition exactly, so it supports 'conditional on dependence'. D1Q004 supports 'an instrument reports its own conditions first'. D1Q007 supports 'a stated conformance limit is the finding' ('Where a lane states what it does not claim, that sentence is the finding'). The statement that Cycle4 gives no comparable condition can be checked against the fully selected Cycle4 text, and Cycle4 never says when census output would justify more confidence. 'Neither source rejects instrument output outright' is a bounded inference: Cycle4 calls the numbers 'the material the sentence is about', and Cycle6 allows confidence under independence. Attribution to each document is correct.\",\n      \"source_attribution_correct\": true\n    }\n  ],\n  \"preserves_qualifications\": true,\n  \"rationale\": \"All five claims match their admissible quotations in subject, predicate, direction and scope. Source titles match the cited paths: Cycle4 is 'RASe Aphorisms — Cycle4 ASTsp Structure.txt' and Cycle6 is 'RASe Aphorisms — Cycle6 Spark Fusion.txt'. The two paraphrase claims (claims.0, claims.1) are faithful attributed reports. They keep Cycle6's counterfactual 'would multiply confidence if the surfaces were independent' and Cycle4's distinction between 'counts' and 'structure'. The three inference claims (summary, alternative, counterpressure) are hedged with wording like 'is an interpretation', 'may be' and 'Read this way'. They stay within the quoted clues. Counterpressure says Cycle4 'states no comparable condition'. That is a claim about something missing, but it can be checked because both documents were selected in full (omitted_bytes 0). The rest of Cycle4 contains no condition saying when census output would justify more confidence. The limitations section is substantive: it says neither document mentions the other, the documents are non-canonical and give no empirical evidence, the surfaces are not named, and neither source explains how to test independence. No claim treats the sources' assertions as established fact.\"\n}\n",
+  "token_usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 11472,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 11472,
+    "cache_read_input_tokens": 1174,
+    "fallback_credit": null,
+    "inference_geo": "global",
+    "input_tokens": 2,
+    "iterations": [],
+    "output_tokens": 4344,
+    "output_tokens_details": {
+      "thinking_tokens": 2451
+    },
+    "server_tool_use": {
+      "web_fetch_requests": 0,
+      "web_search_requests": 0
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  },
+  "total_cost_usd_list": 0.17889879999999997,
+  "transport_artifacts": [
+    {
+      "bytes": 36245,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-q/audit.0.claude-transport.request.json",
+      "sha256": "2f58c42ca3d7d123ef1850efb094d258136143ddf9bd1633b654578a04fa7088"
+    },
+    {
+      "bytes": 6216,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-q/audit.0.claude-transport.invocation.json",
+      "sha256": "87848ccbdffae3b41015e18f66a5b5f53cae7834aae5fff2246d5c6e1746d26f"
+    },
+    {
+      "bytes": 409,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-q/audit.0.claude-transport.transport.json",
+      "sha256": "46aa135a4127bc2400970868b254924f4104ba367ae49b40d0ad9d42b6302c83"
+    },
+    {
+      "bytes": 36583,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-q/audit.0.claude-transport.stdout.jsonl",
+      "sha256": "c590a6b6672579f37be63598115a3062a1a933b836ace668e62fc4bbc5b5337a"
+    },
+    {
+      "bytes": 0,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-q/audit.0.claude-transport.stderr.raw",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 72,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-q/audit.0.claude-transport.started.json",
+      "sha256": "b785af3be768022bfc3c0d980bc24022d366e342141219c25cd6cbdc4cc30e94"
+    }
+  ]
+}

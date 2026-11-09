@@ -1,0 +1,6 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "urn:agng:peach:admitted-dependency-receipt:v1", "type": "object", "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "endpointId", "receiptSha256", "status", "messageSha256", "admittedAtUtc", "secretMaterialIncluded"],
+  "properties": {"schemaVersion": {"const": "1.0.0"}, "documentClass": {"const": "PEACH_ADMITTED_DEPENDENCY_RECEIPT"}, "endpointId": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]{1,31}$"}, "issuingEndpoint": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]{1,31}$"}, "receiptSha256": {"$ref": "#/$defs/sha"}, "status": {"enum": ["COMMITTED_TERMINAL", "NOT_COMMITTED"]}, "messageSha256": {"$ref": "#/$defs/sha"}, "admissionExecutionId": {"type": "string", "minLength": 8}, "admittedAtUtc": {"type": "string", "format": "date-time"}, "secretMaterialIncluded": {"const": false}},
+  "$defs": {"sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

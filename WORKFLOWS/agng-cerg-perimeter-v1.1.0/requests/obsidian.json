@@ -1,0 +1,32 @@
+{
+  "schema": "cerg.perimeter-envelope.v1",
+  "integration": "OBSIDIAN",
+  "operation": "BUILD_PROJECTION",
+  "request_id": "fixture-obsidian",
+  "message_id": null,
+  "issued_at": "2026-09-17T00:00:00Z",
+  "issued_by": "fixture:operator",
+  "authority_class": "PROJECTION",
+  "source_refs": [],
+  "owner_decision_ref": null,
+  "data_class": "PUBLIC_APPROVED",
+  "policy": {
+    "owner_admission_required": true,
+    "external_effect": false,
+    "source_mutation_allowed": false,
+    "registry_mutation_allowed": false,
+    "green_live_claim_allowed": false,
+    "g0_write_allowed": false
+  },
+  "payload": {
+    "fixture_ref": {
+      "path": "fixtures/obsidian.json",
+      "sha256": "e385c9ed3c826c3f05cf708cdca30398306168c6d12f8fcf30dc364179d570a8",
+      "bytes": 588
+    }
+  },
+  "payload_sha256": "41feab40ee52fd333f66893d96a20f488b85a834b884a17b34e9db536afc54a2",
+  "expires_at": "2099-01-01T00:00:00Z",
+  "next_exact": "FIXTURE_ONLY",
+  "status": "DRY_RUN_VERIFIED"
+}

@@ -1,0 +1,17 @@
+{
+  "tags": [
+    "BODY_MATCH_REQUIRED",
+    "LOOK_ONLY"
+  ],
+  "pins": {
+    "bodyClass": "WORKFLOW_PKG",
+    "workflowPackageId": "agng-sector13-hollow",
+    "workflowManifestSha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "bodyPath": "WORKFLOWS/agng-sector13-does-not-exist/machine/installation-plan.json",
+    "successorClaim": {
+      "kind": "P9",
+      "id": "P9"
+    },
+    "writeClass": "WF_STEP_SEAT"
+  }
+}

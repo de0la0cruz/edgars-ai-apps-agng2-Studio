@@ -1,0 +1,10 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR11_TRUST_REGISTRY",
+  "protocol": "AGNG-SECTOR11-DUAL-HOST-MIRROR/1.0.0",
+  "status": "DRAFT_NOT_ACTIVE",
+  "topologySha256": "REPLACE_WITH_BOUND_TOPOLOGY_SHA256",
+  "aenAdmissionPublicationId": null,
+  "aenAdmissionPublicationSha256": null,
+  "keys": {}
+}

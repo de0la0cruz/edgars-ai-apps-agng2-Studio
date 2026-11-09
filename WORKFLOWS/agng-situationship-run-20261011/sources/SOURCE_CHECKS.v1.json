@@ -1,0 +1,43 @@
+{
+  "schema": "agng.situationship.source-self-check/1.0",
+  "at": "2026-10-11T14:55:53.159Z",
+  "status": "MECHANICAL_CHECKS_SATISFIED_NOT_INDEPENDENT_AUDIT",
+  "checks": 233,
+  "failures": [],
+  "localWitnessCount": 4,
+  "windowCount": 10,
+  "admittedRecordCount": 16,
+  "externalRecordCount": 11,
+  "unadmittedRecordCount": 8,
+  "archiveMetadataCount": 328,
+  "selectedSourceBytesUnchanged": true,
+  "unselectedSourceBodiesHashed": false,
+  "archiveMetadataChangesSinceInventory": [],
+  "currentSourceReadbacks": [
+    {
+      "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-owner-survey-20261011/execution-request-20261011/OWNER_SCOPE_TRANSCRIPTION.txt",
+      "bytes": 16261,
+      "sha256": "f9f57dc8f52fde027340f3821c61940100018dcb29b62718972fd9eaac36179e"
+    },
+    {
+      "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE/A Sextych in Grief v.1 Delacruz poetry 25Apr2025.txt",
+      "bytes": 9242,
+      "sha256": "d1feafb6aebe692f1fb54272b7e00c60e438fc50ab8f1b70b90e3d633b658d22"
+    },
+    {
+      "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE/•  AntiGod_ - ⁻⁻NotGod  •, v10.txt",
+      "bytes": 253558,
+      "sha256": "b9036e63c8fd25f4a33c86871ebc129423dbec1bfcc99a9b5c5cf2543f9484da"
+    },
+    {
+      "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE/Heir to Nothing, Sum of All.txt",
+      "bytes": 6245,
+      "sha256": "1505f288fdfb9c8a61057d813a063a3fd408f6f384a84d251adb0375078cedc5"
+    }
+  ],
+  "researchStarted": false,
+  "generationStarted": false,
+  "independentAuditPerformed": false,
+  "productGreen": false,
+  "productLive": false
+}

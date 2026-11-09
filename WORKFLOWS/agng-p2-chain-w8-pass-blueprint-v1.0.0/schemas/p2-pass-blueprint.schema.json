@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "agng.p2-chain-w8-pass-blueprint.v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "protocol",
+    "status",
+    "objective",
+    "recommendedTopology",
+    "preservedStops",
+    "gates",
+    "operatorEvidenceRequired",
+    "failClosedConditions",
+    "nonClaims",
+    "nextOwnerAction"
+  ],
+  "properties": {
+    "schemaVersion": { "const": "1.0.0" },
+    "protocol": { "const": "AGNG-P2-CHAIN-W8-PASS-BLUEPRINT/1.0.0" },
+    "status": { "const": "PLANNING_ONLY_NO_EXTERNAL_EFFECT" },
+    "objective": { "const": "CHAIN_W8_VALIDATOR_DOMAIN_INDEPENDENCE_GREEN" },
+    "recommendedTopology": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "commissioningOwners",
+        "validatorDomains",
+        "ownerOperatedMaximum",
+        "independentExternalOperatorsMinimum",
+        "sameOperatorMulticloudQualifies",
+        "sameOperatorMultiregionQualifies"
+      ],
+      "properties": {
+        "commissioningOwners": { "const": 1 },
+        "validatorDomains": { "const": 4 },
+        "ownerOperatedMaximum": { "const": 1 },
+        "independentExternalOperatorsMinimum": { "const": 3 },
+        "sameOperatorMulticloudQualifies": { "const": false },
+        "sameOperatorMultiregionQualifies": { "const": false }
+      }
+    },
+    "preservedStops": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "action", "state", "next"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "action": { "enum": ["lane-send", "triad-fire"] },
+          "state": { "const": "HOLD" },
+          "next": { "const": "STOP" }
+        }
+      }
+    },
+    "gates": {
+      "type": "array",
+      "minItems": 9,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "actor", "effectClass", "dependsOn", "terminal"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "actor": { "type": "string", "minLength": 1 },
+          "effectClass": { "type": "string", "minLength": 1 },
+          "dependsOn": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+          "terminal": { "type": "string", "minLength": 1 },
+          "authorizedByThisPackage": { "type": "boolean" }
+        }
+      }
+    },
+    "operatorEvidenceRequired": {
+      "type": "array",
+      "minItems": 15,
+      "items": { "type": "string", "minLength": 1 },
+      "uniqueItems": true
+    },
+    "failClosedConditions": {
+      "type": "array",
+      "minItems": 12,
+      "items": { "type": "string", "minLength": 1 },
+      "uniqueItems": true
+    },
+    "nonClaims": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "p2Pass",
+        "p3Authorized",
+        "chainStartAuthorized",
+        "productGreen",
+        "productLive",
+        "path1Lifted",
+        "a0LaneSendAuthorized",
+        "triadFireAuthorized"
+      ],
+      "properties": {
+        "p2Pass": { "const": false },
+        "p3Authorized": { "const": false },
+        "chainStartAuthorized": { "const": false },
+        "productGreen": { "const": false },
+        "productLive": { "const": false },
+        "path1Lifted": { "const": false },
+        "a0LaneSendAuthorized": { "const": false },
+        "triadFireAuthorized": { "const": false }
+      }
+    },
+    "nextOwnerAction": { "const": "OWNER_AUTHORIZE_P2_FOUR_OPERATOR_RFI_ONLY_NO_PURCHASE_NO_DEPLOY" }
+  }
+}
+

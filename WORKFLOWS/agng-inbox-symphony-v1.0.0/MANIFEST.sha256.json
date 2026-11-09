@@ -1,0 +1,218 @@
+{
+  "schema_version": "1.0.0",
+  "package": "AGNG_Inbox_Symphony",
+  "version": "1.0.0",
+  "status": "PACKAGE_VERIFIED_CANDIDATE_NOT_ACTIVE",
+  "entries": [
+    {
+      "path": "README.md",
+      "bytes": 4633,
+      "sha256": "bf491a11cb89dbf88745bb99ec9df629258ecbf18cd2a9b57fe94dffb87394f3"
+    },
+    {
+      "path": "config/host-bound.template.json",
+      "bytes": 1819,
+      "sha256": "ea89a54a60f23c0257fcc64019a4cab96ef5769766010f1eac4c2f6e12bfd798"
+    },
+    {
+      "path": "config/policy.v1.json",
+      "bytes": 2160,
+      "sha256": "db271ccfb30faf4da75e86f100197effec1637bba7b244e69d230bee4ff2ccb0"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "bytes": 4638,
+      "sha256": "b6260376a42fb80d7aea45f3abce14b7fa6215c3e77062782649e626714e1c4a"
+    },
+    {
+      "path": "docs/CLAIM_SOURCE_LEDGER.md",
+      "bytes": 3560,
+      "sha256": "99d54da6d906ddf6940410eeafcea278fc3a1095129516e225e511c688de4b0d"
+    },
+    {
+      "path": "docs/INSTALL_AND_ACTIVATE.md",
+      "bytes": 2121,
+      "sha256": "44ff510feaaac4f25326754c1e1d2a52ec7ea08bba7f7cdff4e7af229421db8e"
+    },
+    {
+      "path": "docs/OPERATIONS.md",
+      "bytes": 1852,
+      "sha256": "3405478edb9a45e6e82e964cc3f7c65982fde6d95b2da444da132af7bff71553"
+    },
+    {
+      "path": "docs/PROTOCOL.md",
+      "bytes": 4193,
+      "sha256": "c8c9663486f875a92f016c15c59ad32a8d5f6f2302a316f920d4240c79c353ef"
+    },
+    {
+      "path": "docs/SECURITY_AND_FAILURE_MODEL.md",
+      "bytes": 3866,
+      "sha256": "fe1f39c5fa4043e7bbb20a6d31eb7ea3038dd987e3893e51dac747c788693084"
+    },
+    {
+      "path": "docs/TRANSPORT_INTEGRATION.md",
+      "bytes": 2583,
+      "sha256": "eaf928ddb2d7e4c55cd13f072122103d737910bad1e2f5da8a6f8e0a73456e3f"
+    },
+    {
+      "path": "examples/delivery-permit.example.json",
+      "bytes": 614,
+      "sha256": "aef7e0a31a695fc17c425e4f23d5d964d6f52be44f6bf6bcba77a97e8b27e8ff"
+    },
+    {
+      "path": "examples/message.draft.example.json",
+      "bytes": 1485,
+      "sha256": "5614eddabbdb3a56f3e9e32e524c5e45348815acc1032f759d1cc609210a9d3e"
+    },
+    {
+      "path": "examples/node-state.example.json",
+      "bytes": 501,
+      "sha256": "bf694c4a1504455fc5a26bef2f0f8e438db6ace296bb02bb96c0198c9e134588"
+    },
+    {
+      "path": "examples/result.example.json",
+      "bytes": 379,
+      "sha256": "07ac4e391ded3df874887008657b00b5422b44b410104ae4f6c8f78e5b8221a9"
+    },
+    {
+      "path": "package.json",
+      "bytes": 449,
+      "sha256": "9df715304ae5fee8b4ba8cdd4633b5e84f8463407fcba9aa73b5d2b71923d1ee"
+    },
+    {
+      "path": "prompts/IDENTICAL_OWNER_INSTALL_AND_ACTIVATE_PROMPT.md",
+      "bytes": 12633,
+      "sha256": "eb2ded7f4b921d7e81d6514dbc3dc43d44a4bf64ef26e378bc37842fb0141310"
+    },
+    {
+      "path": "prompts/UNIVERSAL_LANE_ADOPTION_PROMPT.md",
+      "bytes": 3575,
+      "sha256": "cdd9fe911e209c4e7f7756e7ae72dc751608da955ee6dbbd5a956e2be8794c8e"
+    },
+    {
+      "path": "report-source.md",
+      "bytes": 9242,
+      "sha256": "dba1bd6346aaceca122fa28972c4bca1b4f2ffff55ca870fba57700b5961d41d"
+    },
+    {
+      "path": "schemas/capsule-intent.schema.json",
+      "bytes": 1289,
+      "sha256": "a0c8a3da1c25d7b89ab9181f549b0fb412215e8f4b735f131da53f07e124614d"
+    },
+    {
+      "path": "schemas/delivery-permit.schema.json",
+      "bytes": 1137,
+      "sha256": "6e2b062686c3e4496f0d2428295328e67fc20a20fe65d953d6f925abc2045dae"
+    },
+    {
+      "path": "schemas/journal-event.schema.json",
+      "bytes": 1015,
+      "sha256": "2b19a121fd946a832c52a4f412f2ab633ad941e1a0b51b658242da3d2191819b"
+    },
+    {
+      "path": "schemas/message.schema.json",
+      "bytes": 4056,
+      "sha256": "d19aa89e4e457400027808ad466b04d3488a743edb80d9c4d398af12de2c474c"
+    },
+    {
+      "path": "schemas/node-state-import.schema.json",
+      "bytes": 1120,
+      "sha256": "9b334a527f67bf7c15edabc27c24c68b21805c7213a508c8d4ab7ce7bb3c884b"
+    },
+    {
+      "path": "scripts/build-manifest.mjs",
+      "bytes": 1285,
+      "sha256": "48c5ebba1d9c62efcc79dd4aa591ea3fe4239a035025524af42cb01ce81335cd"
+    },
+    {
+      "path": "scripts/verify-package.mjs",
+      "bytes": 3221,
+      "sha256": "62300362c26e8113e6e97455a368535ae3bf5c40ec228c9de8023d3f379b281b"
+    },
+    {
+      "path": "src/canonical.mjs",
+      "bytes": 2624,
+      "sha256": "950da40734d741398b3dd6a6e1e2fd8fee0ed4335238d75e43298f2dfbc1911f"
+    },
+    {
+      "path": "src/cli.mjs",
+      "bytes": 6668,
+      "sha256": "31ebb10afcf78f709abb29260a79f476a745fa4262d91abbd0bd266e9439c14f"
+    },
+    {
+      "path": "src/client.mjs",
+      "bytes": 933,
+      "sha256": "79698030d1431703d46dcb335f0eec3e0060e0989d3d84811823620ed5b82dc5"
+    },
+    {
+      "path": "src/delivery.mjs",
+      "bytes": 7205,
+      "sha256": "7d461c7d45abbdde3d8ae813d7f138cdef4bb77c51ac3e29e2f09b9248a9d2bb"
+    },
+    {
+      "path": "src/engine.mjs",
+      "bytes": 16249,
+      "sha256": "d5e9c249a22dfeb17053aa31b253351b496621799eeb3a4650b301031b80b550"
+    },
+    {
+      "path": "src/io.mjs",
+      "bytes": 904,
+      "sha256": "f5d8a21b7d57e85f7c4c71120a11a5f700663a141d7725c9dfb7238edaf9ed47"
+    },
+    {
+      "path": "src/model.mjs",
+      "bytes": 13413,
+      "sha256": "8cd5588114f07f8e0fa47c6a1c13ac75716c6981f108d817ae7792a8a817b263"
+    },
+    {
+      "path": "src/security.mjs",
+      "bytes": 5667,
+      "sha256": "1f3a00c4798dae61aff57fd1351ddcb0ebf28b17f32b9e591138e9b12e312507"
+    },
+    {
+      "path": "src/server.mjs",
+      "bytes": 7288,
+      "sha256": "15b5c9c2794388a7c3221ad5ff353adfdd2148c124d34acc77b300c9a63c04ae"
+    },
+    {
+      "path": "src/store.mjs",
+      "bytes": 3446,
+      "sha256": "1978be313a2bd0bec0d96f13f08a52ac24f6f406bf178861cd135ada4d7fdaef"
+    },
+    {
+      "path": "symphony/ADAPTER_PROFILE.md",
+      "bytes": 2120,
+      "sha256": "9871ba87e0f9b6cd0d5b175d3f74372761be8a67f17ab6da051ced875327a02b"
+    },
+    {
+      "path": "symphony/WORKFLOW.md",
+      "bytes": 2046,
+      "sha256": "dacdd3fc63eafc58057a2d72e0e196343f121255e844e0a9851ff9a16faa276f"
+    },
+    {
+      "path": "templates/launchd/local.agng.inbox-symphony.plist.template",
+      "bytes": 986,
+      "sha256": "19b37b483fa0c1cd60045c3d7d0cee2451d97bbfa4a4c311af14a9190efa591d"
+    },
+    {
+      "path": "tests/contracts.test.mjs",
+      "bytes": 17258,
+      "sha256": "1a71e23c7bf08ef98377b48055b9620dd8b834ce480b5265a55167c56afd59dd"
+    },
+    {
+      "path": "ui/app.js",
+      "bytes": 4334,
+      "sha256": "b47a701a5a73af0854fa29f217c3485e6008e73b3672d3e319b8d310f8234df3"
+    },
+    {
+      "path": "ui/index.html",
+      "bytes": 1078,
+      "sha256": "62cd29f86496a9c0f517fd9b0cfcc138891fd787b50e15b6e5fc5563823d4d63"
+    },
+    {
+      "path": "ui/style.css",
+      "bytes": 2129,
+      "sha256": "6f8f88f4d9ca015b2ff33d1ab9efcf356d2b50d4ce4a48c90a00333cd1b71993"
+    }
+  ]
+}

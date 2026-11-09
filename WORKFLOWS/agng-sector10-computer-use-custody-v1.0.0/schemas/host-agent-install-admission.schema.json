@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/host-agent-install-admission.v1.json",
+  "title": "Sector 10 G0 host-agent installation admission",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "protocol", "status", "rootId", "endpointId", "taskId", "epochId", "aenFence", "packageManifestSha256", "aenStatusSha256", "acceptedCustodySha256", "issuedAtUtc", "expiresAtUtc", "authorizedOperations", "externalEffectsAuthorized"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR10_HOST_AGENT_INSTALL_ADMISSION"},
+    "protocol": {"const": "AGNG-SECTOR10-COMPUTER-USE-CUSTODY/1.0.0"},
+    "status": {"const": "AEN_TASK_CUSTODY_ACCEPTED_AND_STARTED"},
+    "rootId": {"const": "G0"},
+    "endpointId": {"const": "agentastic://98C04EC8-C271-4A5E-8179-FCA33F789026/D94C140A-FE85-4DB5-BDE0-BDD41115AC12/G0"},
+    "taskId": {"const": "sector10-g0-shadow-install"},
+    "epochId": {"type": "string", "minLength": 1, "maxLength": 256},
+    "aenFence": {"type": "integer", "minimum": 1},
+    "packageManifestSha256": {"$ref": "#/$defs/sha256"},
+    "aenStatusSha256": {"$ref": "#/$defs/sha256"},
+    "acceptedCustodySha256": {"$ref": "#/$defs/sha256"},
+    "issuedAtUtc": {"type": "string", "format": "date-time"},
+    "expiresAtUtc": {"type": "string", "format": "date-time"},
+    "authorizedOperations": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {"enum": ["MATERIALIZE_SHADOW_RUNTIME", "START_SHADOW_RUNTIME"]},
+      "contains": {"const": "MATERIALIZE_SHADOW_RUNTIME"}
+    },
+    "externalEffectsAuthorized": {"const": false}
+  },
+  "$defs": {"sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

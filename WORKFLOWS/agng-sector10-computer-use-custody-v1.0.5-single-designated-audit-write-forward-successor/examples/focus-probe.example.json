@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "AGNG_COMPUTER_USE_FOCUS_PROBE",
+  "probeMode": "READ_ONLY",
+  "terminal": "FOCUS_PROBE_OBSERVED_NO_EFFECT",
+  "observation": {
+    "consoleUser": "edgardelacruz",
+    "consoleUid": 501,
+    "frontmostBundleId": "com.example.non-authoritative-fixture",
+    "frontmostPid": 4242,
+    "focusedWindow": {
+      "role": "AXWindow",
+      "subrole": "AXStandardWindow",
+      "titleSha256": "1111111111111111111111111111111111111111111111111111111111111111",
+      "frameRoundedPoints": {
+        "x": 100,
+        "y": 80,
+        "width": 1200,
+        "height": 800
+      }
+    }
+  },
+  "displayTopologyDigestSha256": "2222222222222222222222222222222222222222222222222222222222222222",
+  "tccAccessibilityTrusted": true,
+  "eventListenAccessTrusted": false,
+  "eventPostAccessTrusted": false,
+  "rawWindowTitlePresent": false,
+  "screenshotsCaptured": false,
+  "eventsPosted": 0,
+  "brokerContacted": false,
+  "clipboardAccessed": false,
+  "tccMutationAttempted": false,
+  "secretValuesPresent": false,
+  "observedAtUtc": "2026-08-15T12:00:00.000Z"
+}

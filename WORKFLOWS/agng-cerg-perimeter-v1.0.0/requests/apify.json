@@ -1,0 +1,32 @@
+{
+  "schema": "cerg.perimeter-envelope.v1",
+  "integration": "APIFY",
+  "operation": "FREEZE_CANDIDATE",
+  "request_id": "fixture-apify",
+  "message_id": null,
+  "issued_at": "2026-09-17T00:00:00Z",
+  "issued_by": "fixture:operator",
+  "authority_class": "CANDIDATE",
+  "source_refs": [],
+  "owner_decision_ref": null,
+  "data_class": "PUBLIC_APPROVED",
+  "policy": {
+    "owner_admission_required": true,
+    "external_effect": false,
+    "source_mutation_allowed": false,
+    "registry_mutation_allowed": false,
+    "green_live_claim_allowed": false,
+    "g0_write_allowed": false
+  },
+  "payload": {
+    "fixture_ref": {
+      "path": "fixtures/apify.json",
+      "sha256": "3dba5ccfefa6f75420488048e3299cc1a579593f7c356c52c6eb75ce38d1b990",
+      "bytes": 642
+    }
+  },
+  "payload_sha256": "bd557fc50e1794aef103548ba92bd51ba9b51ef04771612ad506d141d9911249",
+  "expires_at": "2099-01-01T00:00:00Z",
+  "next_exact": "FIXTURE_ONLY",
+  "status": "DRY_RUN_VERIFIED"
+}

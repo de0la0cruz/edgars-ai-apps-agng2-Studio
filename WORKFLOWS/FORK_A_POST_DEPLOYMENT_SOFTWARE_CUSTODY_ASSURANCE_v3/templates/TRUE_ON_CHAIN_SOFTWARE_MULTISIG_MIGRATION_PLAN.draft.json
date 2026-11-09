@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "3.0.0",
+  "documentClass": "FORK_A_TRUE_ON_CHAIN_SOFTWARE_MULTISIG_MIGRATION_PLAN",
+  "status": "TRUE_MULTISIG_MIGRATION_PLAN_READY_NOT_EXECUTED",
+  "ownerModeSelection": {
+    "decision": "SELECT_TRUE_ON_CHAIN_SOFTWARE_MULTISIG_MIGRATION",
+    "recordSha256": "REPLACE_WITH_64_LOWERCASE_HEX",
+    "current": true
+  },
+  "compatibility": {
+    "status": "AVAILABLE",
+    "actualAgngBinarySha256": "REPLACE_WITH_64_LOWERCASE_HEX",
+    "receiptSha256": "REPLACE_WITH_64_LOWERCASE_HEX",
+    "registeredMemberKeyType": "REPLACE_WITH_EXACT_REGISTERED_TYPE_URL",
+    "multisigPublicKeyCodecPassed": true,
+    "deterministicAddressPassed": true,
+    "signModePassed": true,
+    "orderedPartialSignaturesPassed": true,
+    "anteVerificationPassed": true,
+    "nonBroadcastFixturePassed": true,
+    "effectCount": 0
+  },
+  "successorLineage": {
+    "successorStep1BindingSha256": "REPLACE_WITH_64_LOWERCASE_HEX",
+    "successorStep3ExecutableFreezeSha256": "REPLACE_WITH_64_LOWERCASE_HEX",
+    "successorStep4AcceptanceSha256": "REPLACE_WITH_64_LOWERCASE_HEX",
+    "allCurrentAndExact": true
+  },
+  "migrationMode": "REPLACE_WITH_BOUNDED_ONCHAIN_ACCOUNT_MIGRATION_OR_SUCCESSOR_CHAIN_STATE_CUTOVER",
+  "roles": [
+    {
+      "allocationClass": "FOUNDER_ORIGINATOR_ALLOCATION",
+      "oldAddress": "REPLACE_WITH_CURRENT_AGNG_ADDRESS",
+      "newMultisigAddress": "REPLACE_WITH_NEW_AGNG_MULTISIG_ADDRESS",
+      "memberCount": 3,
+      "threshold": 2,
+      "orderedMemberPublicKeysSha256": "REPLACE_WITH_64_LOWERCASE_HEX",
+      "oldAddressDiffersFromNew": true,
+      "liquidBalanceBaseUnits": "REPLACE_WITH_CURRENT_DECIMAL_BALANCE",
+      "stakeDisposition": "NONE",
+      "vestingDisposition": "NONE",
+      "sequenceDisposition": "NEW_ACCOUNT_SEQUENCE_ZERO"
+    }
+  ],
+  "moduleAccountsUnchanged": true,
+  "supplyConservationProved": true,
+  "rollback": {
+    "planSha256": "REPLACE_WITH_64_LOWERCASE_HEX",
+    "oldKeysRemainFrozenOnlyAfterCommittedReadback": true,
+    "unknownFreezesOldAndNewSigning": true,
+    "partialMigrationForbidden": true
+  },
+  "effectCount": 0,
+  "createdAtUtc": "REPLACE_WITH_RFC3339_UTC"
+}

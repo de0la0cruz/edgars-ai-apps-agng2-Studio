@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aen.local/schemas/c0-owner-mobile-restricted-ssh-probe-evidence-v1.1.json",
+  "title": "Gateway-signed restricted SSH bootstrap probe evidence",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["payload", "signatureAlgorithm", "signerPublicKeySha256", "signatureBase64url"],
+  "properties": {
+    "payload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion", "documentClass", "protocol", "terminal", "probeNonce", "probedAtUtc", "stageReceiptSha256",
+        "packageManifestSha256", "hostConfigSha256", "policySha256", "gatewayUid", "installedSourceRoot",
+        "externalEffectsAuthorized", "e4Established", "custodyTransferred", "operationalGatewayEnabled"
+      ],
+      "properties": {
+        "schemaVersion": { "const": "1.1" },
+        "documentClass": { "const": "C0_OWNER_MOBILE_RESTRICTED_SSH_PROBE_PAYLOAD" },
+        "protocol": { "const": "AGNG-C0-OWNER-MOBILE-AUTH-BRIDGE/1.1.0" },
+        "terminal": { "const": "RESTRICTED_SSH_GATEWAY_PROBE_GREEN_NOT_OPERATIONAL" },
+        "probeNonce": { "$ref": "#/$defs/sha256" },
+        "probedAtUtc": { "type": "string", "format": "date-time" },
+        "stageReceiptSha256": { "$ref": "#/$defs/sha256" },
+        "packageManifestSha256": { "$ref": "#/$defs/sha256" },
+        "hostConfigSha256": { "$ref": "#/$defs/sha256" },
+        "policySha256": { "$ref": "#/$defs/sha256" },
+        "gatewayUid": { "type": "integer", "minimum": 1 },
+        "installedSourceRoot": { "const": "/usr/local/libexec/agng-owner-mobile-auth-bridge-v1.1.0" },
+        "externalEffectsAuthorized": { "const": false },
+        "e4Established": { "const": false },
+        "custodyTransferred": { "const": false },
+        "operationalGatewayEnabled": { "const": false }
+      }
+    },
+    "signatureAlgorithm": { "const": "Ed25519" },
+    "signerPublicKeySha256": { "$ref": "#/$defs/sha256" },
+    "signatureBase64url": { "type": "string", "pattern": "^[A-Za-z0-9_-]{86}$" }
+  },
+  "$defs": { "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" } }
+}

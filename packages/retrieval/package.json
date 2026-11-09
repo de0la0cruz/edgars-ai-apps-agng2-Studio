@@ -1,0 +1,16 @@
+{
+  "name": "@agng/retrieval",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./contextual-status": "./src/contextual-status.ts",
+    "./types": "./src/types.ts"
+  },
+  "dependencies": {
+    "@agng/regex-ontology": "workspace:*",
+    "@agng/shared": "workspace:*",
+    "zod": "4.4.3"
+  }
+}

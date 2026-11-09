@@ -1,0 +1,9 @@
+{
+  "schema": "agng.sector14.2.portal-state-machine.v1",
+  "states": ["QUEUED", "LEASED", "AWAITING_LOCAL", "RETRYABLE", "EXPIRED", "UNKNOWN", "COMPLETED", "REJECTED", "QUARANTINED"],
+  "offline_allowed": ["QUEUED", "LEASED", "AWAITING_LOCAL", "RETRYABLE", "EXPIRED", "UNKNOWN"],
+  "completion_requires": ["LOCAL_G0_RECEIPT", "APPLICABLE_EFFECT_READBACK", "APPLICABLE_FINALITY"],
+  "portal_capabilities": ["ORDER", "LEASE_PRESENTATION", "QUOTA", "STATE_VISIBILITY", "APPROVAL_PRESENTATION", "RECEIPT_PROJECTION"],
+  "portal_forbidden_capabilities": ["CORPUS_COMPUTE", "CANONICAL_WRITE", "APPROVE", "SIGN", "DECLARE_FINALITY", "SOURCE_EDIT"],
+  "reachability_is_completion": false
+}

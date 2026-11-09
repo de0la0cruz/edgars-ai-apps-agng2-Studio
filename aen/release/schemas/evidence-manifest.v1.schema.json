@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/aen/d1a/evidence-manifest.v1.schema.json",
+  "title": "AG:NG AEN D1A release evidence closed inventory",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "kind",
+    "status",
+    "releaseId",
+    "sourceCommit",
+    "sourceTree",
+    "sourceSetSha256",
+    "files",
+    "activationAuthority"
+  ],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "kind": { "const": "agng.aen.d1a.evidence-manifest.v1" },
+    "status": { "const": "CLOSED_DIRECTORY_INVENTORY_EXCLUDING_SELF" },
+    "releaseId": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{0,127}$" },
+    "sourceCommit": { "type": "string", "pattern": "^[a-f0-9]{40}$" },
+    "sourceTree": { "type": "string", "pattern": "^[a-f0-9]{40}$" },
+    "sourceSetSha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "files": {
+      "type": "array",
+      "minItems": 77,
+      "maxItems": 77,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["path", "bytes", "sha256", "kind"],
+        "properties": {
+          "path": {
+            "type": "string",
+            "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))(?!evidence-manifest\\.v1\\.json$)[A-Za-z0-9._/-]+$"
+          },
+          "bytes": { "type": "integer", "minimum": 0 },
+          "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+          "kind": { "type": "string", "pattern": "^[A-Z][A-Z0-9_]+$" }
+        }
+      }
+    },
+    "activationAuthority": { "const": "NONE_UNTIL_HIGHER_LEVEL_ATTESTATION" }
+  }
+}

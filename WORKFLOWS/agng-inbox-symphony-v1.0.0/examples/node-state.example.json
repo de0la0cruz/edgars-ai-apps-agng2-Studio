@@ -1,0 +1,13 @@
+{
+  "node_id": "NODE.CANDIDATE.VERIFY",
+  "lifecycle": "QUEUED",
+  "source_current": true,
+  "custody_available": true,
+  "capacity_available": true,
+  "permit_current": true,
+  "quarantined": false,
+  "finalized": false,
+  "authority_receipt_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "worktree_revision": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+  "source_revision": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+}

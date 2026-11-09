@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/actuation-request.v1.json",
+  "title": "Sector 10 broker actuation-validation request",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["protocolVersion", "operation", "actionAuthorizationId", "actionId", "leaseId", "epochId", "fence", "scopeDigestSha256", "operationIntentSha256", "actionEnvelopeSha256", "actionPayloadDigestSha256", "expectedFocusDigestSha256", "actionType", "requestedMode", "batchIndex", "batchCount", "eventCount", "challengeNonce"],
+  "properties": {
+    "protocolVersion": {"const": "AGNG-SECTOR10-CUSTODY/1"},
+    "operation": {"const": "VALIDATE_ACTUATION"},
+    "actionAuthorizationId": {"type": "string", "pattern": "^actauth_[0-9a-f]{32}$"},
+    "actionId": {"type": "string", "pattern": "^act_[0-9a-f]{32}$"},
+    "leaseId": {"type": "string", "pattern": "^lease_[0-9a-f]{32}$"},
+    "epochId": {"type": "string", "minLength": 1, "maxLength": 256},
+    "fence": {"type": "integer", "minimum": 1},
+    "scopeDigestSha256": {"$ref": "#/$defs/sha256"},
+    "operationIntentSha256": {"$ref": "#/$defs/sha256"},
+    "actionEnvelopeSha256": {"$ref": "#/$defs/sha256"},
+    "actionPayloadDigestSha256": {"$ref": "#/$defs/sha256"},
+    "expectedFocusDigestSha256": {"$ref": "#/$defs/sha256"},
+    "actionType": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]{1,63}$"},
+    "requestedMode": {"const": "LIVE"},
+    "batchIndex": {"type": "integer", "minimum": 0, "maximum": 63},
+    "batchCount": {"type": "integer", "minimum": 1, "maximum": 64},
+    "eventCount": {"type": "integer", "minimum": 1, "maximum": 1024},
+    "challengeNonce": {"type": "string", "pattern": "^[0-9a-f]{32}$"}
+  },
+  "$defs": {"sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

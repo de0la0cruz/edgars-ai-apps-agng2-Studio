@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.agng.local/sector14/1.0.0/authorization-status-receipt.schema.json",
+  "type": "object", "additionalProperties": false, "required": ["schema", "payload", "signer", "signature"],
+  "properties": {
+    "schema": {"const": "agng.sector14.authorization-status-receipt.v1"},
+    "payload": {
+      "type": "object", "additionalProperties": false,
+      "required": ["protocol", "purpose", "state", "binding_id", "host_binding_digest", "policy_digest", "runtime_binding_digest", "enforcement_admission_record_digest", "effect_subject_type", "effect_subject_digest", "checked_at_utc", "checked_boot_session_id", "checked_monotonic_ns", "max_age_ns", "current_aen_event_head_sequence", "current_aen_event_head_digest", "g0_writer_binding_digest", "activation", "standing"],
+      "properties": {
+        "protocol": {"const": "AGNG-SECTOR14-AUTHORIZATION-STATUS/1.0"}, "purpose": {"enum": ["SLOT_START", "SLOT_COMMIT", "PUBLICATION_RELEASE", "FINAL_ACTIVATION", "CURRENT_LIVE_QUERY"]}, "state": {"enum": ["AUTHORIZATIONS_ACTIVE", "AUTHORIZATIONS_INACTIVE"]},
+        "binding_id": {"$ref": "#/$defs/nonempty"}, "host_binding_digest": {"$ref": "#/$defs/digest"}, "policy_digest": {"$ref": "#/$defs/digest"}, "runtime_binding_digest": {"$ref": "#/$defs/digest"}, "enforcement_admission_record_digest": {"$ref": "#/$defs/digest"},
+        "effect_subject_type": {"$ref": "#/$defs/nonempty"}, "effect_subject_digest": {"$ref": "#/$defs/digest"},
+        "checked_at_utc": {"$ref": "#/$defs/utc"}, "checked_boot_session_id": {"$ref": "#/$defs/nonempty"}, "checked_monotonic_ns": {"$ref": "#/$defs/decimal"}, "max_age_ns": {"const": "300000000000"},
+        "current_aen_event_head_sequence": {"$ref": "#/$defs/decimal"}, "current_aen_event_head_digest": {"$ref": "#/$defs/digest"}, "g0_writer_binding_digest": {"$ref": "#/$defs/digest"},
+        "activation": {"allOf": [{"$ref": "#/$defs/authorizationProjection"}, {"type": "object", "properties": {"scope": {"const": "SECTOR14_LOCAL_TEE_ACTIVATION"}}}]},
+        "standing": {"allOf": [{"$ref": "#/$defs/authorizationProjection"}, {"type": "object", "properties": {"scope": {"const": "AEN_ATTESTATION_COMMITMENT_V1"}}}]}
+      },
+      "allOf": [
+        {"if": {"type": "object", "required": ["purpose"], "properties": {"purpose": {"const": "SLOT_START"}}}, "then": {"type": "object", "properties": {"effect_subject_type": {"const": "DURABLE_SLOT_DIRECTIVE"}}}},
+        {"if": {"type": "object", "required": ["purpose"], "properties": {"purpose": {"const": "SLOT_COMMIT"}}}, "then": {"type": "object", "properties": {"effect_subject_type": {"const": "LOCAL_TRIAD"}}}},
+        {"if": {"type": "object", "required": ["purpose"], "properties": {"purpose": {"const": "PUBLICATION_RELEASE"}}}, "then": {"type": "object", "properties": {"effect_subject_type": {"const": "SECTOR12_5_PUBLICATION_RELEASE"}}}},
+        {"if": {"type": "object", "required": ["purpose"], "properties": {"purpose": {"const": "FINAL_ACTIVATION"}}}, "then": {"type": "object", "properties": {"effect_subject_type": {"const": "FINAL_ACTIVATION_RECORD"}}}},
+        {"if": {"type": "object", "required": ["purpose"], "properties": {"purpose": {"const": "CURRENT_LIVE_QUERY"}}}, "then": {"type": "object", "properties": {"effect_subject_type": {"const": "CURRENT_LIVE_STATE_SNAPSHOT"}}}},
+        {"if": {"type": "object", "required": ["state"], "properties": {"state": {"const": "AUTHORIZATIONS_INACTIVE"}}}, "then": {"type": "object", "required": ["purpose"], "properties": {"purpose": {"const": "CURRENT_LIVE_QUERY"}}, "oneOf": [{"type": "object", "properties": {"activation": {"$ref": "#/$defs/inactiveAuthorization"}, "standing": {"$ref": "#/$defs/activeAuthorization"}}}, {"type": "object", "properties": {"activation": {"$ref": "#/$defs/activeAuthorization"}, "standing": {"$ref": "#/$defs/inactiveAuthorization"}}}, {"type": "object", "properties": {"activation": {"$ref": "#/$defs/inactiveAuthorization"}, "standing": {"$ref": "#/$defs/inactiveAuthorization"}}}]}},
+        {"if": {"type": "object", "required": ["state"], "properties": {"state": {"const": "AUTHORIZATIONS_ACTIVE"}}}, "then": {"type": "object", "properties": {"activation": {"$ref": "#/$defs/activeAuthorization"}, "standing": {"$ref": "#/$defs/activeAuthorization"}}}}
+      ]
+    },
+    "signer": {"$ref": "#/$defs/signer"}, "signature": {"$ref": "#/$defs/signature"}
+  },
+  "$defs": {
+    "digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "decimal": {"type": "string", "pattern": "^(0|[1-9][0-9]*)$"}, "positiveDecimal": {"type": "string", "pattern": "^[1-9][0-9]*$"}, "nonempty": {"type": "string", "minLength": 1}, "utc": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d{3})?Z$"},
+    "authorizationProjection": {"type": "object", "additionalProperties": false, "required": ["authorization_id", "authorization_digest", "scope", "expires_at_utc", "state_event_sequence", "state_event_digest", "state_event_state", "revocation_directive_digest", "status"], "properties": {"authorization_id": {"$ref": "#/$defs/nonempty"}, "authorization_digest": {"$ref": "#/$defs/digest"}, "scope": {"enum": ["SECTOR14_LOCAL_TEE_ACTIVATION", "AEN_ATTESTATION_COMMITMENT_V1"]}, "expires_at_utc": {"$ref": "#/$defs/utc"}, "state_event_sequence": {"$ref": "#/$defs/positiveDecimal"}, "state_event_digest": {"$ref": "#/$defs/digest"}, "state_event_state": {"enum": ["ACTIVE", "REVOKED"]}, "revocation_directive_digest": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"}, "status": {"enum": ["ACTIVE", "REVOKED", "EXPIRED"]}}, "oneOf": [{"type": "object", "properties": {"state_event_state": {"const": "ACTIVE"}, "revocation_directive_digest": {"type": "null"}, "status": {"const": "ACTIVE"}}}, {"type": "object", "properties": {"state_event_state": {"const": "ACTIVE"}, "revocation_directive_digest": {"type": "null"}, "status": {"const": "EXPIRED"}}}, {"type": "object", "properties": {"state_event_state": {"const": "REVOKED"}, "revocation_directive_digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "status": {"const": "REVOKED"}}}]},
+    "activeAuthorization": {"allOf": [{"$ref": "#/$defs/authorizationProjection"}, {"type": "object", "properties": {"state_event_state": {"const": "ACTIVE"}, "revocation_directive_digest": {"type": "null"}, "status": {"const": "ACTIVE"}}}]},
+    "inactiveAuthorization": {"allOf": [{"$ref": "#/$defs/authorizationProjection"}, {"type": "object", "oneOf": [{"type": "object", "properties": {"status": {"const": "EXPIRED"}}}, {"type": "object", "properties": {"status": {"const": "REVOKED"}}}]}]},
+    "signer": {"type": "object", "additionalProperties": false, "required": ["algorithm", "public_key_pem_base64", "public_key_fingerprint_sha256"], "properties": {"algorithm": {"const": "ED25519"}, "public_key_pem_base64": {"type": "string", "minLength": 1}, "public_key_fingerprint_sha256": {"$ref": "#/$defs/digest"}}},
+    "signature": {"type": "object", "additionalProperties": false, "required": ["state", "canonicalization", "signed_payload_digest", "value_base64"], "properties": {"state": {"const": "SIGNED"}, "canonicalization": {"const": "AGNG_SORTED_JSON_UTF8_LF_V1"}, "signed_payload_digest": {"$ref": "#/$defs/digest"}, "value_base64": {"type": "string", "minLength": 1}}}
+  }
+}

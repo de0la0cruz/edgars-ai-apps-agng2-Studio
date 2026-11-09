@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "PEACH_REFERENTIAL_CANARY_PACKAGE_MANIFEST",
+  "packageId": "AGNG_PEACH_REFERENTIAL_CANARY_V1",
+  "workflowClass": "PEACH_REFERENTIAL_CANARY",
+  "requestedTerminal": "REFERENTIAL_CANARY_TERMINAL_GREEN",
+  "entrypoint": {
+    "path": "REFERENTIAL_CANARY_WORK_ORDER.v1.md",
+    "sha256": "954348eb2f8c017beb1a958d6dba94d6ef20ee9b68ea67e3b5d13a2408cb2157"
+  },
+  "authority": {
+    "path": "OWNER_NO_EFFECT_REFERENTIAL_CANARY_AUTHORITY.v1.md",
+    "sha256": "67c99a8e0e3d7d877a12345df94389659a3f2b5dad34d6b0ed95d1dbfeff29a3"
+  },
+  "messageEffectClass": "AUTHORIZED_WORKFLOW_PACKAGE",
+  "requestedWorkflowEffectClass": "READ_ONLY_AUDIT",
+  "maximumExternalEffectCount": 0,
+  "secretMaterialIncluded": false
+}

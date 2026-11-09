@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector10.10/sector-scan-manifest.v1.json",
+  "title": "Sector 10.10 complete scan manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "protocol", "captured_at", "scan_root", "scope_sha256", "sectors", "files_scanned", "files_with_hits", "hits", "unknown_hits", "sector_receipts", "file_receipts", "status"],
+  "properties": {
+    "schema": {"const": "agng.sector10.10.sector-scan-manifest.v1"},
+    "protocol": {"const": "AGNG-SECTOR10.10-24GB-UNIFIED-MEMORY-RECALIBRATION/1.0.0"},
+    "captured_at": {"type": "string", "format": "date-time"},
+    "scan_root": {"type": "string", "minLength": 1},
+    "scope_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "sectors": {"type": "array", "minItems": 21, "maxItems": 21, "items": {"type": "string"}, "uniqueItems": true},
+    "files_scanned": {"type": "integer", "minimum": 0},
+    "files_with_hits": {"type": "integer", "minimum": 0},
+    "hits": {"type": "integer", "minimum": 0},
+    "unknown_hits": {"type": "integer", "minimum": 0},
+    "sector_receipts": {
+      "type": "array", "minItems": 21, "maxItems": 21,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["seat_id", "locators", "files_scanned", "files_with_hits", "hits", "locator_status"],
+        "properties": {
+          "seat_id": {"type": "string"},
+          "locators": {"type": "array", "items": {"type": "string"}},
+          "files_scanned": {"type": "integer", "minimum": 0},
+          "files_with_hits": {"type": "integer", "minimum": 0},
+          "hits": {"type": "integer", "minimum": 0},
+          "locator_status": {"enum": ["LOCATED", "MISSING_LOCATOR"]}
+        }
+      }
+    },
+    "file_receipts": {"type": "array", "items": {"$ref": "scan-receipt.schema.json"}},
+    "status": {"enum": ["SCAN_COMPLETE_REVIEW_REQUIRED", "SCAN_COMPLETE_ZERO_UNKNOWN", "BLOCKED_INCOMPLETE_21_SECTOR_SCOPE"]}
+  }
+}

@@ -1,0 +1,1338 @@
+{
+  "adjacency": "NO_NATIVE_ADJACENCY_CLAIM",
+  "mapping": [
+    {
+      "derivative_end_byte": 135,
+      "derivative_start_byte": 0,
+      "extraction_sha256": "9baf764cf0eda8a7ee4d3590a11ab4528dc685f1e126d383dd866dcec9e7e4d8",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":1,\"line_start\":1,\"segment\":1}",
+      "original_sha256": "467c6579afaf0f43b784a9ff1a6a9f0b475987e23e69383672a2699fb5cb6371",
+      "processing_end_byte": 135,
+      "processing_file": {
+        "bytes": 4082,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "sha256": "ef2769b4b06d8f4156642ad3bcfefcbcda37d21fe94f7292c98b1d93914d95bb"
+      },
+      "processing_start_byte": 0,
+      "source_id": "5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73",
+      "span_id": "Sbc165640690b83414f83c1ac",
+      "text_sha256": "9624c1a9001b20635ad1b9564ba4e543914efc86539b9012d52e46aa51de9cbb"
+    },
+    {
+      "derivative_end_byte": 218,
+      "derivative_start_byte": 136,
+      "extraction_sha256": "9baf764cf0eda8a7ee4d3590a11ab4528dc685f1e126d383dd866dcec9e7e4d8",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":2,\"line_start\":2,\"segment\":1}",
+      "original_sha256": "467c6579afaf0f43b784a9ff1a6a9f0b475987e23e69383672a2699fb5cb6371",
+      "processing_end_byte": 219,
+      "processing_file": {
+        "bytes": 4082,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "sha256": "ef2769b4b06d8f4156642ad3bcfefcbcda37d21fe94f7292c98b1d93914d95bb"
+      },
+      "processing_start_byte": 137,
+      "source_id": "5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73",
+      "span_id": "Se5c831a39f91941ea666bf25",
+      "text_sha256": "9624c1a9001b20635ad1b9564ba4e543914efc86539b9012d52e46aa51de9cbb"
+    },
+    {
+      "derivative_end_byte": 290,
+      "derivative_start_byte": 219,
+      "extraction_sha256": "9baf764cf0eda8a7ee4d3590a11ab4528dc685f1e126d383dd866dcec9e7e4d8",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":3,\"line_start\":3,\"segment\":1}",
+      "original_sha256": "467c6579afaf0f43b784a9ff1a6a9f0b475987e23e69383672a2699fb5cb6371",
+      "processing_end_byte": 292,
+      "processing_file": {
+        "bytes": 4082,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "sha256": "ef2769b4b06d8f4156642ad3bcfefcbcda37d21fe94f7292c98b1d93914d95bb"
+      },
+      "processing_start_byte": 221,
+      "source_id": "5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73",
+      "span_id": "Sf81a87d855a88bd145faddca",
+      "text_sha256": "9624c1a9001b20635ad1b9564ba4e543914efc86539b9012d52e46aa51de9cbb"
+    },
+    {
+      "derivative_end_byte": 370,
+      "derivative_start_byte": 291,
+      "extraction_sha256": "9baf764cf0eda8a7ee4d3590a11ab4528dc685f1e126d383dd866dcec9e7e4d8",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":4,\"line_start\":4,\"segment\":1}",
+      "original_sha256": "467c6579afaf0f43b784a9ff1a6a9f0b475987e23e69383672a2699fb5cb6371",
+      "processing_end_byte": 373,
+      "processing_file": {
+        "bytes": 4082,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "sha256": "ef2769b4b06d8f4156642ad3bcfefcbcda37d21fe94f7292c98b1d93914d95bb"
+      },
+      "processing_start_byte": 294,
+      "source_id": "5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73",
+      "span_id": "Sda62503335aa9f47e4c49e36",
+      "text_sha256": "9624c1a9001b20635ad1b9564ba4e543914efc86539b9012d52e46aa51de9cbb"
+    },
+    {
+      "derivative_end_byte": 447,
+      "derivative_start_byte": 371,
+      "extraction_sha256": "9baf764cf0eda8a7ee4d3590a11ab4528dc685f1e126d383dd866dcec9e7e4d8",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":5,\"line_start\":5,\"segment\":1}",
+      "original_sha256": "467c6579afaf0f43b784a9ff1a6a9f0b475987e23e69383672a2699fb5cb6371",
+      "processing_end_byte": 451,
+      "processing_file": {
+        "bytes": 4082,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "sha256": "ef2769b4b06d8f4156642ad3bcfefcbcda37d21fe94f7292c98b1d93914d95bb"
+      },
+      "processing_start_byte": 375,
+      "source_id": "5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73",
+      "span_id": "S601fc85a7e5cc0f78b09316b",
+      "text_sha256": "9624c1a9001b20635ad1b9564ba4e543914efc86539b9012d52e46aa51de9cbb"
+    },
+    {
+      "derivative_end_byte": 525,
+      "derivative_start_byte": 448,
+      "extraction_sha256": "9baf764cf0eda8a7ee4d3590a11ab4528dc685f1e126d383dd866dcec9e7e4d8",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":6,\"line_start\":6,\"segment\":1}",
+      "original_sha256": "467c6579afaf0f43b784a9ff1a6a9f0b475987e23e69383672a2699fb5cb6371",
+      "processing_end_byte": 530,
+      "processing_file": {
+        "bytes": 4082,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "sha256": "ef2769b4b06d8f4156642ad3bcfefcbcda37d21fe94f7292c98b1d93914d95bb"
+      },
+      "processing_start_byte": 453,
+      "source_id": "5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73",
+      "span_id": "S26517f041d1975d80ab99db2",
+      "text_sha256": "9624c1a9001b20635ad1b9564ba4e543914efc86539b9012d52e46aa51de9cbb"
+    },
+    {
+      "derivative_end_byte": 604,
+      "derivative_start_byte": 526,
+      "extraction_sha256": "9baf764cf0eda8a7ee4d3590a11ab4528dc685f1e126d383dd866dcec9e7e4d8",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":7,\"line_start\":7,\"segment\":1}",
+      "original_sha256": "467c6579afaf0f43b784a9ff1a6a9f0b475987e23e69383672a2699fb5cb6371",
+      "processing_end_byte": 610,
+      "processing_file": {
+        "bytes": 4082,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "sha256": "ef2769b4b06d8f4156642ad3bcfefcbcda37d21fe94f7292c98b1d93914d95bb"
+      },
+      "processing_start_byte": 532,
+      "source_id": "5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73",
+      "span_id": "S40d0e31cac508186a7b7fe8c",
+      "text_sha256": "9624c1a9001b20635ad1b9564ba4e543914efc86539b9012d52e46aa51de9cbb"
+    },
+    {
+      "derivative_end_byte": 679,
+      "derivative_start_byte": 605,
+      "extraction_sha256": "9baf764cf0eda8a7ee4d3590a11ab4528dc685f1e126d383dd866dcec9e7e4d8",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":8,\"line_start\":8,\"segment\":1}",
+      "original_sha256": "467c6579afaf0f43b784a9ff1a6a9f0b475987e23e69383672a2699fb5cb6371",
+      "processing_end_byte": 686,
+      "processing_file": {
+        "bytes": 4082,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "sha256": "ef2769b4b06d8f4156642ad3bcfefcbcda37d21fe94f7292c98b1d93914d95bb"
+      },
+      "processing_start_byte": 612,
+      "source_id": "5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73",
+      "span_id": "S7518cc7b7a6c3c6f9d045bd0",
+      "text_sha256": "9624c1a9001b20635ad1b9564ba4e543914efc86539b9012d52e46aa51de9cbb"
+    },
+    {
+      "derivative_end_byte": 761,
+      "derivative_start_byte": 680,
+      "extraction_sha256": "9baf764cf0eda8a7ee4d3590a11ab4528dc685f1e126d383dd866dcec9e7e4d8",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":9,\"line_start\":9,\"segment\":1}",
+      "original_sha256": "467c6579afaf0f43b784a9ff1a6a9f0b475987e23e69383672a2699fb5cb6371",
+      "processing_end_byte": 769,
+      "processing_file": {
+        "bytes": 4082,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "sha256": "ef2769b4b06d8f4156642ad3bcfefcbcda37d21fe94f7292c98b1d93914d95bb"
+      },
+      "processing_start_byte": 688,
+      "source_id": "5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73",
+      "span_id": "S93a7c7f0b1fc6b43cb901885",
+      "text_sha256": "9624c1a9001b20635ad1b9564ba4e543914efc86539b9012d52e46aa51de9cbb"
+    },
+    {
+      "derivative_end_byte": 843,
+      "derivative_start_byte": 762,
+      "extraction_sha256": "9baf764cf0eda8a7ee4d3590a11ab4528dc685f1e126d383dd866dcec9e7e4d8",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":10,\"line_start\":10,\"segment\":1}",
+      "original_sha256": "467c6579afaf0f43b784a9ff1a6a9f0b475987e23e69383672a2699fb5cb6371",
+      "processing_end_byte": 852,
+      "processing_file": {
+        "bytes": 4082,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "sha256": "ef2769b4b06d8f4156642ad3bcfefcbcda37d21fe94f7292c98b1d93914d95bb"
+      },
+      "processing_start_byte": 771,
+      "source_id": "5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73",
+      "span_id": "S145b1b8cc5e4294a6236b0ed",
+      "text_sha256": "9624c1a9001b20635ad1b9564ba4e543914efc86539b9012d52e46aa51de9cbb"
+    },
+    {
+      "derivative_end_byte": 921,
+      "derivative_start_byte": 844,
+      "extraction_sha256": "9baf764cf0eda8a7ee4d3590a11ab4528dc685f1e126d383dd866dcec9e7e4d8",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":11,\"line_start\":11,\"segment\":1}",
+      "original_sha256": "467c6579afaf0f43b784a9ff1a6a9f0b475987e23e69383672a2699fb5cb6371",
+      "processing_end_byte": 931,
+      "processing_file": {
+        "bytes": 4082,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "sha256": "ef2769b4b06d8f4156642ad3bcfefcbcda37d21fe94f7292c98b1d93914d95bb"
+      },
+      "processing_start_byte": 854,
+      "source_id": "5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73",
+      "span_id": "S4d8ca0595fbf2c4a89b0dc7a",
+      "text_sha256": "9624c1a9001b20635ad1b9564ba4e543914efc86539b9012d52e46aa51de9cbb"
+    },
+    {
+      "derivative_end_byte": 1004,
+      "derivative_start_byte": 922,
+      "extraction_sha256": "9baf764cf0eda8a7ee4d3590a11ab4528dc685f1e126d383dd866dcec9e7e4d8",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":12,\"line_start\":12,\"segment\":1}",
+      "original_sha256": "467c6579afaf0f43b784a9ff1a6a9f0b475987e23e69383672a2699fb5cb6371",
+      "processing_end_byte": 1015,
+      "processing_file": {
+        "bytes": 4082,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "sha256": "ef2769b4b06d8f4156642ad3bcfefcbcda37d21fe94f7292c98b1d93914d95bb"
+      },
+      "processing_start_byte": 933,
+      "source_id": "5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73",
+      "span_id": "Sf7e6bff683b719e4e11ddfb8",
+      "text_sha256": "9624c1a9001b20635ad1b9564ba4e543914efc86539b9012d52e46aa51de9cbb"
+    },
+    {
+      "derivative_end_byte": 2791,
+      "derivative_start_byte": 1005,
+      "extraction_sha256": "9baf764cf0eda8a7ee4d3590a11ab4528dc685f1e126d383dd866dcec9e7e4d8",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":13,\"line_start\":13,\"segment\":1}",
+      "original_sha256": "467c6579afaf0f43b784a9ff1a6a9f0b475987e23e69383672a2699fb5cb6371",
+      "processing_end_byte": 2803,
+      "processing_file": {
+        "bytes": 4082,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "sha256": "ef2769b4b06d8f4156642ad3bcfefcbcda37d21fe94f7292c98b1d93914d95bb"
+      },
+      "processing_start_byte": 1017,
+      "source_id": "5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73",
+      "span_id": "S0695855fe158b0a9c2b165ad",
+      "text_sha256": "9624c1a9001b20635ad1b9564ba4e543914efc86539b9012d52e46aa51de9cbb"
+    },
+    {
+      "derivative_end_byte": 2880,
+      "derivative_start_byte": 2792,
+      "extraction_sha256": "9baf764cf0eda8a7ee4d3590a11ab4528dc685f1e126d383dd866dcec9e7e4d8",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":14,\"line_start\":14,\"segment\":1}",
+      "original_sha256": "467c6579afaf0f43b784a9ff1a6a9f0b475987e23e69383672a2699fb5cb6371",
+      "processing_end_byte": 2893,
+      "processing_file": {
+        "bytes": 4082,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "sha256": "ef2769b4b06d8f4156642ad3bcfefcbcda37d21fe94f7292c98b1d93914d95bb"
+      },
+      "processing_start_byte": 2805,
+      "source_id": "5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73",
+      "span_id": "S1b940dfff2a8292c1854100f",
+      "text_sha256": "9624c1a9001b20635ad1b9564ba4e543914efc86539b9012d52e46aa51de9cbb"
+    },
+    {
+      "derivative_end_byte": 4068,
+      "derivative_start_byte": 2881,
+      "extraction_sha256": "9baf764cf0eda8a7ee4d3590a11ab4528dc685f1e126d383dd866dcec9e7e4d8",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":15,\"line_start\":15,\"segment\":1}",
+      "original_sha256": "467c6579afaf0f43b784a9ff1a6a9f0b475987e23e69383672a2699fb5cb6371",
+      "processing_end_byte": 4082,
+      "processing_file": {
+        "bytes": 4082,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "sha256": "ef2769b4b06d8f4156642ad3bcfefcbcda37d21fe94f7292c98b1d93914d95bb"
+      },
+      "processing_start_byte": 2895,
+      "source_id": "5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73",
+      "span_id": "S9779fa39c55dafd607004e24",
+      "text_sha256": "9624c1a9001b20635ad1b9564ba4e543914efc86539b9012d52e46aa51de9cbb"
+    },
+    {
+      "derivative_end_byte": 142,
+      "derivative_start_byte": 0,
+      "extraction_sha256": "c868191658d55fcad7d10f9e35e1917f0f2ef52447a5682ccff69c7e15a10bd5",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":1,\"line_start\":1,\"segment\":1}",
+      "original_sha256": "4eb71ea4f6644626f95592c8203fc8de307f8b65f9bcf8ad197ac34d5cd110eb",
+      "processing_end_byte": 142,
+      "processing_file": {
+        "bytes": 1784,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/a2159b22739d59ba25e2b44f9b36dd22a8c6fe69f2a0e81a63a00f6506eb7f93.txt",
+        "sha256": "99a3436a7efac5975198e8c2f67aa32aa320b679c391b121cfeb8c9a924db57b"
+      },
+      "processing_start_byte": 0,
+      "source_id": "a2159b22739d59ba25e2b44f9b36dd22a8c6fe69f2a0e81a63a00f6506eb7f93",
+      "span_id": "S3e91785f2cda992f5096be1e",
+      "text_sha256": "a51fefa3df511858d7533d2e50b9c4de384618323104aedce92f6cfcb0eb9b66"
+    },
+    {
+      "derivative_end_byte": 225,
+      "derivative_start_byte": 143,
+      "extraction_sha256": "c868191658d55fcad7d10f9e35e1917f0f2ef52447a5682ccff69c7e15a10bd5",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":2,\"line_start\":2,\"segment\":1}",
+      "original_sha256": "4eb71ea4f6644626f95592c8203fc8de307f8b65f9bcf8ad197ac34d5cd110eb",
+      "processing_end_byte": 226,
+      "processing_file": {
+        "bytes": 1784,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/a2159b22739d59ba25e2b44f9b36dd22a8c6fe69f2a0e81a63a00f6506eb7f93.txt",
+        "sha256": "99a3436a7efac5975198e8c2f67aa32aa320b679c391b121cfeb8c9a924db57b"
+      },
+      "processing_start_byte": 144,
+      "source_id": "a2159b22739d59ba25e2b44f9b36dd22a8c6fe69f2a0e81a63a00f6506eb7f93",
+      "span_id": "S282157b721dc155cc43e9b3d",
+      "text_sha256": "a51fefa3df511858d7533d2e50b9c4de384618323104aedce92f6cfcb0eb9b66"
+    },
+    {
+      "derivative_end_byte": 1059,
+      "derivative_start_byte": 226,
+      "extraction_sha256": "c868191658d55fcad7d10f9e35e1917f0f2ef52447a5682ccff69c7e15a10bd5",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":3,\"line_start\":3,\"segment\":1}",
+      "original_sha256": "4eb71ea4f6644626f95592c8203fc8de307f8b65f9bcf8ad197ac34d5cd110eb",
+      "processing_end_byte": 1061,
+      "processing_file": {
+        "bytes": 1784,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/a2159b22739d59ba25e2b44f9b36dd22a8c6fe69f2a0e81a63a00f6506eb7f93.txt",
+        "sha256": "99a3436a7efac5975198e8c2f67aa32aa320b679c391b121cfeb8c9a924db57b"
+      },
+      "processing_start_byte": 228,
+      "source_id": "a2159b22739d59ba25e2b44f9b36dd22a8c6fe69f2a0e81a63a00f6506eb7f93",
+      "span_id": "S0e068e57487e8be9d476f7bd",
+      "text_sha256": "a51fefa3df511858d7533d2e50b9c4de384618323104aedce92f6cfcb0eb9b66"
+    },
+    {
+      "derivative_end_byte": 1159,
+      "derivative_start_byte": 1060,
+      "extraction_sha256": "c868191658d55fcad7d10f9e35e1917f0f2ef52447a5682ccff69c7e15a10bd5",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":4,\"line_start\":4,\"segment\":1}",
+      "original_sha256": "4eb71ea4f6644626f95592c8203fc8de307f8b65f9bcf8ad197ac34d5cd110eb",
+      "processing_end_byte": 1162,
+      "processing_file": {
+        "bytes": 1784,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/a2159b22739d59ba25e2b44f9b36dd22a8c6fe69f2a0e81a63a00f6506eb7f93.txt",
+        "sha256": "99a3436a7efac5975198e8c2f67aa32aa320b679c391b121cfeb8c9a924db57b"
+      },
+      "processing_start_byte": 1063,
+      "source_id": "a2159b22739d59ba25e2b44f9b36dd22a8c6fe69f2a0e81a63a00f6506eb7f93",
+      "span_id": "S279b1095e22d4d34e90676e1",
+      "text_sha256": "a51fefa3df511858d7533d2e50b9c4de384618323104aedce92f6cfcb0eb9b66"
+    },
+    {
+      "derivative_end_byte": 1780,
+      "derivative_start_byte": 1160,
+      "extraction_sha256": "c868191658d55fcad7d10f9e35e1917f0f2ef52447a5682ccff69c7e15a10bd5",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":5,\"line_start\":5,\"segment\":1}",
+      "original_sha256": "4eb71ea4f6644626f95592c8203fc8de307f8b65f9bcf8ad197ac34d5cd110eb",
+      "processing_end_byte": 1784,
+      "processing_file": {
+        "bytes": 1784,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/a2159b22739d59ba25e2b44f9b36dd22a8c6fe69f2a0e81a63a00f6506eb7f93.txt",
+        "sha256": "99a3436a7efac5975198e8c2f67aa32aa320b679c391b121cfeb8c9a924db57b"
+      },
+      "processing_start_byte": 1164,
+      "source_id": "a2159b22739d59ba25e2b44f9b36dd22a8c6fe69f2a0e81a63a00f6506eb7f93",
+      "span_id": "S1ce2279f7719a1916e607d54",
+      "text_sha256": "a51fefa3df511858d7533d2e50b9c4de384618323104aedce92f6cfcb0eb9b66"
+    },
+    {
+      "derivative_end_byte": 151,
+      "derivative_start_byte": 0,
+      "extraction_sha256": "c1b6443f1a313acc0f7a1007572b17cd6f51579d2271a1ec7cdb4b8dba536e6e",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":1,\"line_start\":1,\"segment\":1}",
+      "original_sha256": "33bd769360d85931a6c421eb3b981d5917de83beec83d6e0d25b2b7229655303",
+      "processing_end_byte": 151,
+      "processing_file": {
+        "bytes": 3790,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "sha256": "7b3113bc057fa3d822f3ce28ffe2d1f93bfbdb046d5dab1f06aee549f0d7a6c7"
+      },
+      "processing_start_byte": 0,
+      "source_id": "c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16",
+      "span_id": "Seed5789eb4a3a44c7cb6b807",
+      "text_sha256": "2b4d88a155af55a1343b45709e1391bea18ac24b3da5dc1fb795bcb88f9da721"
+    },
+    {
+      "derivative_end_byte": 231,
+      "derivative_start_byte": 152,
+      "extraction_sha256": "c1b6443f1a313acc0f7a1007572b17cd6f51579d2271a1ec7cdb4b8dba536e6e",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":2,\"line_start\":2,\"segment\":1}",
+      "original_sha256": "33bd769360d85931a6c421eb3b981d5917de83beec83d6e0d25b2b7229655303",
+      "processing_end_byte": 232,
+      "processing_file": {
+        "bytes": 3790,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "sha256": "7b3113bc057fa3d822f3ce28ffe2d1f93bfbdb046d5dab1f06aee549f0d7a6c7"
+      },
+      "processing_start_byte": 153,
+      "source_id": "c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16",
+      "span_id": "Se63f8666f417273691e5d982",
+      "text_sha256": "2b4d88a155af55a1343b45709e1391bea18ac24b3da5dc1fb795bcb88f9da721"
+    },
+    {
+      "derivative_end_byte": 901,
+      "derivative_start_byte": 232,
+      "extraction_sha256": "c1b6443f1a313acc0f7a1007572b17cd6f51579d2271a1ec7cdb4b8dba536e6e",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":3,\"line_start\":3,\"segment\":1}",
+      "original_sha256": "33bd769360d85931a6c421eb3b981d5917de83beec83d6e0d25b2b7229655303",
+      "processing_end_byte": 903,
+      "processing_file": {
+        "bytes": 3790,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "sha256": "7b3113bc057fa3d822f3ce28ffe2d1f93bfbdb046d5dab1f06aee549f0d7a6c7"
+      },
+      "processing_start_byte": 234,
+      "source_id": "c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16",
+      "span_id": "S9a1ac178db017381d8cb50ea",
+      "text_sha256": "2b4d88a155af55a1343b45709e1391bea18ac24b3da5dc1fb795bcb88f9da721"
+    },
+    {
+      "derivative_end_byte": 994,
+      "derivative_start_byte": 902,
+      "extraction_sha256": "c1b6443f1a313acc0f7a1007572b17cd6f51579d2271a1ec7cdb4b8dba536e6e",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":4,\"line_start\":4,\"segment\":1}",
+      "original_sha256": "33bd769360d85931a6c421eb3b981d5917de83beec83d6e0d25b2b7229655303",
+      "processing_end_byte": 997,
+      "processing_file": {
+        "bytes": 3790,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "sha256": "7b3113bc057fa3d822f3ce28ffe2d1f93bfbdb046d5dab1f06aee549f0d7a6c7"
+      },
+      "processing_start_byte": 905,
+      "source_id": "c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16",
+      "span_id": "S86bef80604f164c93924414d",
+      "text_sha256": "2b4d88a155af55a1343b45709e1391bea18ac24b3da5dc1fb795bcb88f9da721"
+    },
+    {
+      "derivative_end_byte": 1235,
+      "derivative_start_byte": 995,
+      "extraction_sha256": "c1b6443f1a313acc0f7a1007572b17cd6f51579d2271a1ec7cdb4b8dba536e6e",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":5,\"line_start\":5,\"segment\":1}",
+      "original_sha256": "33bd769360d85931a6c421eb3b981d5917de83beec83d6e0d25b2b7229655303",
+      "processing_end_byte": 1239,
+      "processing_file": {
+        "bytes": 3790,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "sha256": "7b3113bc057fa3d822f3ce28ffe2d1f93bfbdb046d5dab1f06aee549f0d7a6c7"
+      },
+      "processing_start_byte": 999,
+      "source_id": "c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16",
+      "span_id": "Scae20d269fcb9ee1a03cb203",
+      "text_sha256": "2b4d88a155af55a1343b45709e1391bea18ac24b3da5dc1fb795bcb88f9da721"
+    },
+    {
+      "derivative_end_byte": 1327,
+      "derivative_start_byte": 1236,
+      "extraction_sha256": "c1b6443f1a313acc0f7a1007572b17cd6f51579d2271a1ec7cdb4b8dba536e6e",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":6,\"line_start\":6,\"segment\":1}",
+      "original_sha256": "33bd769360d85931a6c421eb3b981d5917de83beec83d6e0d25b2b7229655303",
+      "processing_end_byte": 1332,
+      "processing_file": {
+        "bytes": 3790,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "sha256": "7b3113bc057fa3d822f3ce28ffe2d1f93bfbdb046d5dab1f06aee549f0d7a6c7"
+      },
+      "processing_start_byte": 1241,
+      "source_id": "c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16",
+      "span_id": "Sc57212f17512e479d36a3da1",
+      "text_sha256": "2b4d88a155af55a1343b45709e1391bea18ac24b3da5dc1fb795bcb88f9da721"
+    },
+    {
+      "derivative_end_byte": 1529,
+      "derivative_start_byte": 1328,
+      "extraction_sha256": "c1b6443f1a313acc0f7a1007572b17cd6f51579d2271a1ec7cdb4b8dba536e6e",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":7,\"line_start\":7,\"segment\":1}",
+      "original_sha256": "33bd769360d85931a6c421eb3b981d5917de83beec83d6e0d25b2b7229655303",
+      "processing_end_byte": 1535,
+      "processing_file": {
+        "bytes": 3790,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "sha256": "7b3113bc057fa3d822f3ce28ffe2d1f93bfbdb046d5dab1f06aee549f0d7a6c7"
+      },
+      "processing_start_byte": 1334,
+      "source_id": "c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16",
+      "span_id": "S673d9d10ac553ca511fed8c0",
+      "text_sha256": "2b4d88a155af55a1343b45709e1391bea18ac24b3da5dc1fb795bcb88f9da721"
+    },
+    {
+      "derivative_end_byte": 1621,
+      "derivative_start_byte": 1530,
+      "extraction_sha256": "c1b6443f1a313acc0f7a1007572b17cd6f51579d2271a1ec7cdb4b8dba536e6e",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":8,\"line_start\":8,\"segment\":1}",
+      "original_sha256": "33bd769360d85931a6c421eb3b981d5917de83beec83d6e0d25b2b7229655303",
+      "processing_end_byte": 1628,
+      "processing_file": {
+        "bytes": 3790,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "sha256": "7b3113bc057fa3d822f3ce28ffe2d1f93bfbdb046d5dab1f06aee549f0d7a6c7"
+      },
+      "processing_start_byte": 1537,
+      "source_id": "c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16",
+      "span_id": "S3c15cbf0ff5a363f083a9f9a",
+      "text_sha256": "2b4d88a155af55a1343b45709e1391bea18ac24b3da5dc1fb795bcb88f9da721"
+    },
+    {
+      "derivative_end_byte": 1798,
+      "derivative_start_byte": 1622,
+      "extraction_sha256": "c1b6443f1a313acc0f7a1007572b17cd6f51579d2271a1ec7cdb4b8dba536e6e",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":9,\"line_start\":9,\"segment\":1}",
+      "original_sha256": "33bd769360d85931a6c421eb3b981d5917de83beec83d6e0d25b2b7229655303",
+      "processing_end_byte": 1806,
+      "processing_file": {
+        "bytes": 3790,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "sha256": "7b3113bc057fa3d822f3ce28ffe2d1f93bfbdb046d5dab1f06aee549f0d7a6c7"
+      },
+      "processing_start_byte": 1630,
+      "source_id": "c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16",
+      "span_id": "Sfda87871251fd129da522602",
+      "text_sha256": "2b4d88a155af55a1343b45709e1391bea18ac24b3da5dc1fb795bcb88f9da721"
+    },
+    {
+      "derivative_end_byte": 1890,
+      "derivative_start_byte": 1799,
+      "extraction_sha256": "c1b6443f1a313acc0f7a1007572b17cd6f51579d2271a1ec7cdb4b8dba536e6e",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":10,\"line_start\":10,\"segment\":1}",
+      "original_sha256": "33bd769360d85931a6c421eb3b981d5917de83beec83d6e0d25b2b7229655303",
+      "processing_end_byte": 1899,
+      "processing_file": {
+        "bytes": 3790,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "sha256": "7b3113bc057fa3d822f3ce28ffe2d1f93bfbdb046d5dab1f06aee549f0d7a6c7"
+      },
+      "processing_start_byte": 1808,
+      "source_id": "c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16",
+      "span_id": "Sc932ef31e8ac6a5f5c4f9e8c",
+      "text_sha256": "2b4d88a155af55a1343b45709e1391bea18ac24b3da5dc1fb795bcb88f9da721"
+    },
+    {
+      "derivative_end_byte": 2233,
+      "derivative_start_byte": 1891,
+      "extraction_sha256": "c1b6443f1a313acc0f7a1007572b17cd6f51579d2271a1ec7cdb4b8dba536e6e",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":11,\"line_start\":11,\"segment\":1}",
+      "original_sha256": "33bd769360d85931a6c421eb3b981d5917de83beec83d6e0d25b2b7229655303",
+      "processing_end_byte": 2243,
+      "processing_file": {
+        "bytes": 3790,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "sha256": "7b3113bc057fa3d822f3ce28ffe2d1f93bfbdb046d5dab1f06aee549f0d7a6c7"
+      },
+      "processing_start_byte": 1901,
+      "source_id": "c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16",
+      "span_id": "Sa3477f5d6e862fbba63da676",
+      "text_sha256": "2b4d88a155af55a1343b45709e1391bea18ac24b3da5dc1fb795bcb88f9da721"
+    },
+    {
+      "derivative_end_byte": 2320,
+      "derivative_start_byte": 2234,
+      "extraction_sha256": "c1b6443f1a313acc0f7a1007572b17cd6f51579d2271a1ec7cdb4b8dba536e6e",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":12,\"line_start\":12,\"segment\":1}",
+      "original_sha256": "33bd769360d85931a6c421eb3b981d5917de83beec83d6e0d25b2b7229655303",
+      "processing_end_byte": 2331,
+      "processing_file": {
+        "bytes": 3790,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "sha256": "7b3113bc057fa3d822f3ce28ffe2d1f93bfbdb046d5dab1f06aee549f0d7a6c7"
+      },
+      "processing_start_byte": 2245,
+      "source_id": "c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16",
+      "span_id": "S746c39436e5d528d0973dccb",
+      "text_sha256": "2b4d88a155af55a1343b45709e1391bea18ac24b3da5dc1fb795bcb88f9da721"
+    },
+    {
+      "derivative_end_byte": 3208,
+      "derivative_start_byte": 2321,
+      "extraction_sha256": "c1b6443f1a313acc0f7a1007572b17cd6f51579d2271a1ec7cdb4b8dba536e6e",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":13,\"line_start\":13,\"segment\":1}",
+      "original_sha256": "33bd769360d85931a6c421eb3b981d5917de83beec83d6e0d25b2b7229655303",
+      "processing_end_byte": 3220,
+      "processing_file": {
+        "bytes": 3790,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "sha256": "7b3113bc057fa3d822f3ce28ffe2d1f93bfbdb046d5dab1f06aee549f0d7a6c7"
+      },
+      "processing_start_byte": 2333,
+      "source_id": "c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16",
+      "span_id": "S3d8bc4dfa0537c627e09fc10",
+      "text_sha256": "2b4d88a155af55a1343b45709e1391bea18ac24b3da5dc1fb795bcb88f9da721"
+    },
+    {
+      "derivative_end_byte": 3301,
+      "derivative_start_byte": 3209,
+      "extraction_sha256": "c1b6443f1a313acc0f7a1007572b17cd6f51579d2271a1ec7cdb4b8dba536e6e",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":14,\"line_start\":14,\"segment\":1}",
+      "original_sha256": "33bd769360d85931a6c421eb3b981d5917de83beec83d6e0d25b2b7229655303",
+      "processing_end_byte": 3314,
+      "processing_file": {
+        "bytes": 3790,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "sha256": "7b3113bc057fa3d822f3ce28ffe2d1f93bfbdb046d5dab1f06aee549f0d7a6c7"
+      },
+      "processing_start_byte": 3222,
+      "source_id": "c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16",
+      "span_id": "S8b4f36279bad69c12f5f3a30",
+      "text_sha256": "2b4d88a155af55a1343b45709e1391bea18ac24b3da5dc1fb795bcb88f9da721"
+    },
+    {
+      "derivative_end_byte": 3528,
+      "derivative_start_byte": 3302,
+      "extraction_sha256": "c1b6443f1a313acc0f7a1007572b17cd6f51579d2271a1ec7cdb4b8dba536e6e",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":15,\"line_start\":15,\"segment\":1}",
+      "original_sha256": "33bd769360d85931a6c421eb3b981d5917de83beec83d6e0d25b2b7229655303",
+      "processing_end_byte": 3542,
+      "processing_file": {
+        "bytes": 3790,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "sha256": "7b3113bc057fa3d822f3ce28ffe2d1f93bfbdb046d5dab1f06aee549f0d7a6c7"
+      },
+      "processing_start_byte": 3316,
+      "source_id": "c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16",
+      "span_id": "S79b83268b6e74206fbc35e29",
+      "text_sha256": "2b4d88a155af55a1343b45709e1391bea18ac24b3da5dc1fb795bcb88f9da721"
+    },
+    {
+      "derivative_end_byte": 3624,
+      "derivative_start_byte": 3529,
+      "extraction_sha256": "c1b6443f1a313acc0f7a1007572b17cd6f51579d2271a1ec7cdb4b8dba536e6e",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":16,\"line_start\":16,\"segment\":1}",
+      "original_sha256": "33bd769360d85931a6c421eb3b981d5917de83beec83d6e0d25b2b7229655303",
+      "processing_end_byte": 3639,
+      "processing_file": {
+        "bytes": 3790,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "sha256": "7b3113bc057fa3d822f3ce28ffe2d1f93bfbdb046d5dab1f06aee549f0d7a6c7"
+      },
+      "processing_start_byte": 3544,
+      "source_id": "c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16",
+      "span_id": "S3b6b657a40069066570dd13a",
+      "text_sha256": "2b4d88a155af55a1343b45709e1391bea18ac24b3da5dc1fb795bcb88f9da721"
+    },
+    {
+      "derivative_end_byte": 3774,
+      "derivative_start_byte": 3625,
+      "extraction_sha256": "c1b6443f1a313acc0f7a1007572b17cd6f51579d2271a1ec7cdb4b8dba536e6e",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":17,\"line_start\":17,\"segment\":1}",
+      "original_sha256": "33bd769360d85931a6c421eb3b981d5917de83beec83d6e0d25b2b7229655303",
+      "processing_end_byte": 3790,
+      "processing_file": {
+        "bytes": 3790,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "sha256": "7b3113bc057fa3d822f3ce28ffe2d1f93bfbdb046d5dab1f06aee549f0d7a6c7"
+      },
+      "processing_start_byte": 3641,
+      "source_id": "c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16",
+      "span_id": "S097a421b28c2911f2cbc4ba4",
+      "text_sha256": "2b4d88a155af55a1343b45709e1391bea18ac24b3da5dc1fb795bcb88f9da721"
+    },
+    {
+      "derivative_end_byte": 147,
+      "derivative_start_byte": 0,
+      "extraction_sha256": "db2a96535dedd8e061f5550114e92f423a52528df640c11ce6874ad6653dc1a5",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":1,\"line_start\":1,\"segment\":1}",
+      "original_sha256": "75e88aa314700fb6adf422d5a53552ac2efddb6622b577b96bfe029346fd75bd",
+      "processing_end_byte": 147,
+      "processing_file": {
+        "bytes": 2511,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f.txt",
+        "sha256": "f1685764d1b6c0f27efbdd07628d7b651c58e82723fc93285f02e92d9082724d"
+      },
+      "processing_start_byte": 0,
+      "source_id": "defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f",
+      "span_id": "S359c37bc52982f7bdf0022d4",
+      "text_sha256": "128761e27524adda4c4666230dfb6d3032d0e478892704d5e0722accb2156b1d"
+    },
+    {
+      "derivative_end_byte": 257,
+      "derivative_start_byte": 148,
+      "extraction_sha256": "db2a96535dedd8e061f5550114e92f423a52528df640c11ce6874ad6653dc1a5",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":2,\"line_start\":2,\"segment\":1}",
+      "original_sha256": "75e88aa314700fb6adf422d5a53552ac2efddb6622b577b96bfe029346fd75bd",
+      "processing_end_byte": 258,
+      "processing_file": {
+        "bytes": 2511,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f.txt",
+        "sha256": "f1685764d1b6c0f27efbdd07628d7b651c58e82723fc93285f02e92d9082724d"
+      },
+      "processing_start_byte": 149,
+      "source_id": "defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f",
+      "span_id": "S2922461b84d385c8af789a82",
+      "text_sha256": "128761e27524adda4c4666230dfb6d3032d0e478892704d5e0722accb2156b1d"
+    },
+    {
+      "derivative_end_byte": 523,
+      "derivative_start_byte": 258,
+      "extraction_sha256": "db2a96535dedd8e061f5550114e92f423a52528df640c11ce6874ad6653dc1a5",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":3,\"line_start\":3,\"segment\":1}",
+      "original_sha256": "75e88aa314700fb6adf422d5a53552ac2efddb6622b577b96bfe029346fd75bd",
+      "processing_end_byte": 525,
+      "processing_file": {
+        "bytes": 2511,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f.txt",
+        "sha256": "f1685764d1b6c0f27efbdd07628d7b651c58e82723fc93285f02e92d9082724d"
+      },
+      "processing_start_byte": 260,
+      "source_id": "defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f",
+      "span_id": "S4f8515bd5970b2b3d45d1f73",
+      "text_sha256": "128761e27524adda4c4666230dfb6d3032d0e478892704d5e0722accb2156b1d"
+    },
+    {
+      "derivative_end_byte": 619,
+      "derivative_start_byte": 524,
+      "extraction_sha256": "db2a96535dedd8e061f5550114e92f423a52528df640c11ce6874ad6653dc1a5",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":4,\"line_start\":4,\"segment\":1}",
+      "original_sha256": "75e88aa314700fb6adf422d5a53552ac2efddb6622b577b96bfe029346fd75bd",
+      "processing_end_byte": 622,
+      "processing_file": {
+        "bytes": 2511,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f.txt",
+        "sha256": "f1685764d1b6c0f27efbdd07628d7b651c58e82723fc93285f02e92d9082724d"
+      },
+      "processing_start_byte": 527,
+      "source_id": "defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f",
+      "span_id": "S5f17e0ec6cc32d464efbb2eb",
+      "text_sha256": "128761e27524adda4c4666230dfb6d3032d0e478892704d5e0722accb2156b1d"
+    },
+    {
+      "derivative_end_byte": 1002,
+      "derivative_start_byte": 620,
+      "extraction_sha256": "db2a96535dedd8e061f5550114e92f423a52528df640c11ce6874ad6653dc1a5",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":5,\"line_start\":5,\"segment\":1}",
+      "original_sha256": "75e88aa314700fb6adf422d5a53552ac2efddb6622b577b96bfe029346fd75bd",
+      "processing_end_byte": 1006,
+      "processing_file": {
+        "bytes": 2511,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f.txt",
+        "sha256": "f1685764d1b6c0f27efbdd07628d7b651c58e82723fc93285f02e92d9082724d"
+      },
+      "processing_start_byte": 624,
+      "source_id": "defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f",
+      "span_id": "S92c4433726d2d07fc488c7c9",
+      "text_sha256": "128761e27524adda4c4666230dfb6d3032d0e478892704d5e0722accb2156b1d"
+    },
+    {
+      "derivative_end_byte": 1131,
+      "derivative_start_byte": 1003,
+      "extraction_sha256": "db2a96535dedd8e061f5550114e92f423a52528df640c11ce6874ad6653dc1a5",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":6,\"line_start\":6,\"segment\":1}",
+      "original_sha256": "75e88aa314700fb6adf422d5a53552ac2efddb6622b577b96bfe029346fd75bd",
+      "processing_end_byte": 1136,
+      "processing_file": {
+        "bytes": 2511,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f.txt",
+        "sha256": "f1685764d1b6c0f27efbdd07628d7b651c58e82723fc93285f02e92d9082724d"
+      },
+      "processing_start_byte": 1008,
+      "source_id": "defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f",
+      "span_id": "S4f60ffd63b9ac12cd7fc8eee",
+      "text_sha256": "128761e27524adda4c4666230dfb6d3032d0e478892704d5e0722accb2156b1d"
+    },
+    {
+      "derivative_end_byte": 1934,
+      "derivative_start_byte": 1132,
+      "extraction_sha256": "db2a96535dedd8e061f5550114e92f423a52528df640c11ce6874ad6653dc1a5",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":7,\"line_start\":7,\"segment\":1}",
+      "original_sha256": "75e88aa314700fb6adf422d5a53552ac2efddb6622b577b96bfe029346fd75bd",
+      "processing_end_byte": 1940,
+      "processing_file": {
+        "bytes": 2511,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f.txt",
+        "sha256": "f1685764d1b6c0f27efbdd07628d7b651c58e82723fc93285f02e92d9082724d"
+      },
+      "processing_start_byte": 1138,
+      "source_id": "defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f",
+      "span_id": "S026ebb12398f2ecf56b5b66f",
+      "text_sha256": "128761e27524adda4c4666230dfb6d3032d0e478892704d5e0722accb2156b1d"
+    },
+    {
+      "derivative_end_byte": 2015,
+      "derivative_start_byte": 1935,
+      "extraction_sha256": "db2a96535dedd8e061f5550114e92f423a52528df640c11ce6874ad6653dc1a5",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":8,\"line_start\":8,\"segment\":1}",
+      "original_sha256": "75e88aa314700fb6adf422d5a53552ac2efddb6622b577b96bfe029346fd75bd",
+      "processing_end_byte": 2022,
+      "processing_file": {
+        "bytes": 2511,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f.txt",
+        "sha256": "f1685764d1b6c0f27efbdd07628d7b651c58e82723fc93285f02e92d9082724d"
+      },
+      "processing_start_byte": 1942,
+      "source_id": "defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f",
+      "span_id": "Se6afa9c3ae35a41223be5599",
+      "text_sha256": "128761e27524adda4c4666230dfb6d3032d0e478892704d5e0722accb2156b1d"
+    },
+    {
+      "derivative_end_byte": 2503,
+      "derivative_start_byte": 2016,
+      "extraction_sha256": "db2a96535dedd8e061f5550114e92f423a52528df640c11ce6874ad6653dc1a5",
+      "native_locator_json": "{\"character_start\":1,\"kind\":\"source_lines\",\"line_end\":9,\"line_start\":9,\"segment\":1}",
+      "original_sha256": "75e88aa314700fb6adf422d5a53552ac2efddb6622b577b96bfe029346fd75bd",
+      "processing_end_byte": 2511,
+      "processing_file": {
+        "bytes": 2511,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f.txt",
+        "sha256": "f1685764d1b6c0f27efbdd07628d7b651c58e82723fc93285f02e92d9082724d"
+      },
+      "processing_start_byte": 2024,
+      "source_id": "defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f",
+      "span_id": "Se29984500d3263f3a507c842",
+      "text_sha256": "128761e27524adda4c4666230dfb6d3032d0e478892704d5e0722accb2156b1d"
+    }
+  ],
+  "processing_selection": {
+    "registry": {
+      "id": "agng-comprehensive-edgar-regex-registry",
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/knowledge/regex/library/AGNG_COMPREHENSIVE_EDGAR_REGEX_REGISTRY.v2.json",
+      "sha256": "e333601177d87bb2755c4c61dd6f4582430abd6730b6bb4cbc3763cc9cde7027",
+      "version": "2.0.0"
+    },
+    "run_id": "web-4612c6b5762f2f92f4ff6581482a3a91",
+    "snapshot_sha256": "4bd1115e7c85bfbebbd59cfb82affbfb2cbf3d0aaae3501206ebb60370d43f25",
+    "sources": [
+      {
+        "bytes": 4082,
+        "relative_path": "5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "sha256": "ef2769b4b06d8f4156642ad3bcfefcbcda37d21fe94f7292c98b1d93914d95bb",
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt"
+      },
+      {
+        "bytes": 1784,
+        "relative_path": "a2159b22739d59ba25e2b44f9b36dd22a8c6fe69f2a0e81a63a00f6506eb7f93.txt",
+        "sha256": "99a3436a7efac5975198e8c2f67aa32aa320b679c391b121cfeb8c9a924db57b",
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/a2159b22739d59ba25e2b44f9b36dd22a8c6fe69f2a0e81a63a00f6506eb7f93.txt"
+      },
+      {
+        "bytes": 3790,
+        "relative_path": "c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "sha256": "7b3113bc057fa3d822f3ce28ffe2d1f93bfbdb046d5dab1f06aee549f0d7a6c7",
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt"
+      },
+      {
+        "bytes": 2511,
+        "relative_path": "defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f.txt",
+        "sha256": "f1685764d1b6c0f27efbdd07628d7b651c58e82723fc93285f02e92d9082724d",
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f.txt"
+      }
+    ],
+    "spans": [
+      {
+        "end_byte": 135,
+        "line_end": 1,
+        "line_start": 1,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "source_relative_path": "5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "source_sha256": "ef2769b4b06d8f4156642ad3bcfefcbcda37d21fe94f7292c98b1d93914d95bb",
+        "span_id": "Sbc165640690b83414f83c1ac",
+        "start_byte": 0,
+        "text": "# Magi and Greek LSJ entries | Excerpts, not full pages. […] = omission. Labels/capture12 are metadata; full lineage: manifest.json.\n"
+      },
+      {
+        "end_byte": 219,
+        "line_end": 4,
+        "line_start": 4,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "source_relative_path": "5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "source_sha256": "ef2769b4b06d8f4156642ad3bcfefcbcda37d21fe94f7292c98b1d93914d95bb",
+        "span_id": "Se5c831a39f91941ea666bf25",
+        "start_byte": 137,
+        "text": "S10|https://www.iranicaonline.org/articles/magi/|PRINT-PDF|capture12=611e9ea22b96\n"
+      },
+      {
+        "end_byte": 292,
+        "line_end": 7,
+        "line_start": 7,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "source_relative_path": "5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "source_sha256": "ef2769b4b06d8f4156642ad3bcfefcbcda37d21fe94f7292c98b1d93914d95bb",
+        "span_id": "Sf81a87d855a88bd145faddca",
+        "start_byte": 221,
+        "text": "According to Herodotus (1.101), Magi were one of six Median tribes and\n"
+      },
+      {
+        "end_byte": 373,
+        "line_end": 10,
+        "line_start": 10,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "source_relative_path": "5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "source_sha256": "ef2769b4b06d8f4156642ad3bcfefcbcda37d21fe94f7292c98b1d93914d95bb",
+        "span_id": "Sda62503335aa9f47e4c49e36",
+        "start_byte": 294,
+        "text": "formed the hereditary priestly clan. He adds that they occupied an influential\n"
+      },
+      {
+        "end_byte": 451,
+        "line_end": 13,
+        "line_start": 13,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "source_relative_path": "5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "source_sha256": "ef2769b4b06d8f4156642ad3bcfefcbcda37d21fe94f7292c98b1d93914d95bb",
+        "span_id": "S601fc85a7e5cc0f78b09316b",
+        "start_byte": 375,
+        "text": "position at the Median court as dream interpreters and soothsayers (1.107).\n"
+      },
+      {
+        "end_byte": 530,
+        "line_end": 16,
+        "line_start": 16,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "source_relative_path": "5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "source_sha256": "ef2769b4b06d8f4156642ad3bcfefcbcda37d21fe94f7292c98b1d93914d95bb",
+        "span_id": "S26517f041d1975d80ab99db2",
+        "start_byte": 453,
+        "text": "Following Herodotus, many classical authors also considered the Magi to be a\n"
+      },
+      {
+        "end_byte": 610,
+        "line_end": 19,
+        "line_start": 19,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "source_relative_path": "5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "source_sha256": "ef2769b4b06d8f4156642ad3bcfefcbcda37d21fe94f7292c98b1d93914d95bb",
+        "span_id": "S40d0e31cac508186a7b7fe8c",
+        "start_byte": 532,
+        "text": "Median tribe, but no satisfactory Indo-European etymology of the word magu–\n"
+      },
+      {
+        "end_byte": 686,
+        "line_end": 22,
+        "line_start": 22,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "source_relative_path": "5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "source_sha256": "ef2769b4b06d8f4156642ad3bcfefcbcda37d21fe94f7292c98b1d93914d95bb",
+        "span_id": "S7518cc7b7a6c3c6f9d045bd0",
+        "start_byte": 612,
+        "text": "has been suggested, and therefore some scholars suppose that it was “an\n"
+      },
+      {
+        "end_byte": 769,
+        "line_end": 25,
+        "line_start": 25,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "source_relative_path": "5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "source_sha256": "ef2769b4b06d8f4156642ad3bcfefcbcda37d21fe94f7292c98b1d93914d95bb",
+        "span_id": "S93a7c7f0b1fc6b43cb901885",
+        "start_byte": 688,
+        "text": "aboriginal addition to Median society” (Frye, 1972, p. 87). However, according\n"
+      },
+      {
+        "end_byte": 852,
+        "line_end": 28,
+        "line_start": 28,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "source_relative_path": "5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "source_sha256": "ef2769b4b06d8f4156642ad3bcfefcbcda37d21fe94f7292c98b1d93914d95bb",
+        "span_id": "S145b1b8cc5e4294a6236b0ed",
+        "start_byte": 771,
+        "text": "to Émile Benveniste, the term magu– signified a member of a particular social\n"
+      },
+      {
+        "end_byte": 931,
+        "line_end": 31,
+        "line_start": 31,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "source_relative_path": "5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "source_sha256": "ef2769b4b06d8f4156642ad3bcfefcbcda37d21fe94f7292c98b1d93914d95bb",
+        "span_id": "S4d8ca0595fbf2c4a89b0dc7a",
+        "start_byte": 854,
+        "text": "class in the proto-Iranian language and preserved such a meaning also in the\n"
+      },
+      {
+        "end_byte": 1015,
+        "line_end": 34,
+        "line_start": 34,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "source_relative_path": "5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "source_sha256": "ef2769b4b06d8f4156642ad3bcfefcbcda37d21fe94f7292c98b1d93914d95bb",
+        "span_id": "Sf7e6bff683b719e4e11ddfb8",
+        "start_byte": 933,
+        "text": "S11|https://logeion.uchicago.edu/ψυχή|OFFICIAL-API/LSJ|capture12=d609858787c2\n"
+      },
+      {
+        "end_byte": 2803,
+        "line_end": 37,
+        "line_start": 37,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "source_relative_path": "5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "source_sha256": "ef2769b4b06d8f4156642ad3bcfefcbcda37d21fe94f7292c98b1d93914d95bb",
+        "span_id": "S0695855fe158b0a9c2b165ad",
+        "start_byte": 1017,
+        "text": "III the immaterial and immortal soul, first in Pindar, ἐς τὸν ὕπερθεν ἅλιον κείνων . . ἀνδιδοῖ [Φερσεφόνα] ψυχὰς πάλιν Fr. 133, cf. Pl. Men. 81b; εἰπόντες ὡς ἀνθρώπου ψ. ἀθάνατός ἐστι Hdt. 2.123; ἀγένητόν τε καὶ ἀθάνατον ψ. Pl. Phdr. 246a, cf. Phd. 70c, al.; ἀθάνατος ἡμῶν ἡ ψ. καὶ οὐδέποτε ἀπόλλυται Id. R. 608d; ἁ ψ. τῷ σώματι συνέζευκται καὶ καθάπερ ἐν σάματι τέθαπται Philol. 14, cf. Pl. Cra. 400c: hence freq. opp. σῶμα, ψ. καὶ σῶμα X. Mem. 1.3.5, cf. An. 3.2.20; ψ. ἢ σῶμα ἢ συναμφότερον, τὸ ὅλον τοῦτο Pl. Alc. 1.130a; εἰς θηρίου βίον ἀνθρωπίνη ψ. ἀφικνεῖται καὶ ἐκ θηρίου . . πάλιν εἰς ἄνθρωπον Id. Phdr. 249b; κατὰ τοὺς Πυθαγορικοὺς μύθους τὴν τυχοῦσαν ψ. εἰς τὸ τυχὸν ἐνδύεσθαι σῶμα Arist. de An. 407b22; οὐδὲ τοῦτο ἐπείσθην, ὡς ἡ ψ., ἕως μὲν ἂν ἐν θνητῷ σώματι ᾖ, ζῇ, ὅταν δὲ τούτου ἀπαλλαγῇ, τέθνηκεν X. Cyr. 8.7.19; ἀνθρώπου γε ψ., ἣ τοῦ θείου μετέχει, . . ὁρᾶται δʼ οὐδʼ αὐτή Id. Mem. 4.3.14, cf. Cyr. 8.7.17; αἰθὴρ μὲμ ψυχὰς ὑπεδέξατο, σώ[ματα δὲ χθών] IG 1(2).945 (v B. C.); ὁπόταμ ψ. προλίπῃ φάος ἀελίοιο Orph. Fr. 32f.1 (20 D-K); ἡμεῖς ἐσμεν ψ., ζῷον ἀθάνατον ἐν θνητῷ καθειργμένον φρουρίῳ Pl. Ax. 365e.\n"
+      },
+      {
+        "end_byte": 2893,
+        "line_end": 40,
+        "line_start": 40,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "source_relative_path": "5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "source_sha256": "ef2769b4b06d8f4156642ad3bcfefcbcda37d21fe94f7292c98b1d93914d95bb",
+        "span_id": "S1b940dfff2a8292c1854100f",
+        "start_byte": 2805,
+        "text": "S12|https://logeion.uchicago.edu/δαίμων|OFFICIAL-API/LSJ|capture12=df8117fe6903\n"
+      },
+      {
+        "end_byte": 4082,
+        "line_end": 43,
+        "line_start": 43,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "source_relative_path": "5a08289f4820e29b4868c7bfe97761224ab13a0d4502c1af7761aa1f61bfcf73.txt",
+        "source_sha256": "ef2769b4b06d8f4156642ad3bcfefcbcda37d21fe94f7292c98b1d93914d95bb",
+        "span_id": "S9779fa39c55dafd607004e24",
+        "start_byte": 2895,
+        "text": "god, goddess, of individual gods or goddesses, Il. 1.222, 3.420, etc.; δαίμονι ἶσος 5.438; ἐμίσγετο δαίμονι δαίμων, of Φιλίη and Νεῖκος, Emp. 59.1:—but more freq. of the Divine power (while θεός denotes a God in person), the Deity, cf. Od. 3.27; πρὸς δαίμονα against the Divine power, Il. 17.98; σὺν δαίμονι by its grace, 11.792; κατὰ δαίμονα, almost, = τύχῃ, by chance, Hdt. 1.111; τύχᾳ δαίμονος Pi. O. 8.67; ἄμαχος δ., i. e. Destiny, B. 15.23: in pl., ὅτι δαίμονες θέλωσιν, what the Gods ordain, Id. 16.117; ταῦτα δʼ ἐν τῷ δ. S. OC 1443; ἡ τύχη καὶ ὁ δ. Lys. 13.63, cf. Aeschin. 3.111; κατὰ δαίμονα καὶ συντυχίαν Ar. Av. 544. […] 2 generally, spiritual or semi-divine being inferior to the Gods, Plu. Def.orac. 2.415a, al., Sallust. 12, Dam. Pr. 183, etc.; esp. evil spirit, demon, Ev.Matt. 8.31, J. AJ 8.2.5; φαῦλοι δ. Alex.Aphr. Pr. 2.46; δαίμονος ἔσοδος εἰς τὸν ἄνθρωπον, Aret. SD 1.4; πρᾶξις ἐκβάλλουσα δαίμονας PMag.Par. 1227.\n"
+      },
+      {
+        "end_byte": 142,
+        "line_end": 1,
+        "line_start": 1,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/a2159b22739d59ba25e2b44f9b36dd22a8c6fe69f2a0e81a63a00f6506eb7f93.txt",
+        "source_relative_path": "a2159b22739d59ba25e2b44f9b36dd22a8c6fe69f2a0e81a63a00f6506eb7f93.txt",
+        "source_sha256": "99a3436a7efac5975198e8c2f67aa32aa320b679c391b121cfeb8c9a924db57b",
+        "span_id": "S3e91785f2cda992f5096be1e",
+        "start_byte": 0,
+        "text": "# Plato and modern clinical context | Excerpts, not full pages. […] = omission. Labels/capture12 are metadata; full lineage: manifest.json.\n"
+      },
+      {
+        "end_byte": 226,
+        "line_end": 4,
+        "line_start": 4,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/a2159b22739d59ba25e2b44f9b36dd22a8c6fe69f2a0e81a63a00f6506eb7f93.txt",
+        "source_relative_path": "a2159b22739d59ba25e2b44f9b36dd22a8c6fe69f2a0e81a63a00f6506eb7f93.txt",
+        "source_sha256": "99a3436a7efac5975198e8c2f67aa32aa320b679c391b121cfeb8c9a924db57b",
+        "span_id": "S282157b721dc155cc43e9b3d",
+        "start_byte": 144,
+        "text": "S13|https://classics.mit.edu/Plato/phaedrus.html|HTTP-HTML|capture12=f1d72c3fce0d\n"
+      },
+      {
+        "end_byte": 1061,
+        "line_end": 7,
+        "line_start": 7,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/a2159b22739d59ba25e2b44f9b36dd22a8c6fe69f2a0e81a63a00f6506eb7f93.txt",
+        "source_relative_path": "a2159b22739d59ba25e2b44f9b36dd22a8c6fe69f2a0e81a63a00f6506eb7f93.txt",
+        "source_sha256": "99a3436a7efac5975198e8c2f67aa32aa320b679c391b121cfeb8c9a924db57b",
+        "span_id": "S0e068e57487e8be9d476f7bd",
+        "start_byte": 228,
+        "text": "Soc. And of madness there were two kinds; one produced by human infirmity, the other was a divine release of the soul from the yoke of custom nd convention. […] Soc. The divine madness was subdivided into four kinds, prophetic, initiatory, poetic, erotic, having four gods presiding over them; the first was the inspiration of Apollo, the second that of Dionysus, the third that of the Muses, the fourth that of Aphrodite and Eros. In the description of the last kind of madness, which was also said to be the best, we spoke of the affection of love in a figure, into which we introduced a tolerably credible and possibly true though partly erring myth, which was also a hymn in honour of Love, who is your lord and also mine, Phaedrus, and the guardian of fair children, and to him we sung the hymn in measured and solemn strain.\n"
+      },
+      {
+        "end_byte": 1162,
+        "line_end": 10,
+        "line_start": 10,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/a2159b22739d59ba25e2b44f9b36dd22a8c6fe69f2a0e81a63a00f6506eb7f93.txt",
+        "source_relative_path": "a2159b22739d59ba25e2b44f9b36dd22a8c6fe69f2a0e81a63a00f6506eb7f93.txt",
+        "source_sha256": "99a3436a7efac5975198e8c2f67aa32aa320b679c391b121cfeb8c9a924db57b",
+        "span_id": "S279b1095e22d4d34e90676e1",
+        "start_byte": 1063,
+        "text": "S14|https://www.nimh.nih.gov/health/publications/bipolar-disorder|HTTP-HTML|capture12=fcebcfb8ae6a\n"
+      },
+      {
+        "end_byte": 1784,
+        "line_end": 13,
+        "line_start": 13,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/a2159b22739d59ba25e2b44f9b36dd22a8c6fe69f2a0e81a63a00f6506eb7f93.txt",
+        "source_relative_path": "a2159b22739d59ba25e2b44f9b36dd22a8c6fe69f2a0e81a63a00f6506eb7f93.txt",
+        "source_sha256": "99a3436a7efac5975198e8c2f67aa32aa320b679c391b121cfeb8c9a924db57b",
+        "span_id": "S1ce2279f7719a1916e607d54",
+        "start_byte": 1164,
+        "text": "Everyone experiences ups and downs, but with bipolar disorder, the range of mood changes can be extreme. People with the disorder have manic episodes or unusually elevated moods in which the person might feel excessively happy, irritable, or “up,” with a marked increase in activity level compared to their usual self. They might also have depressive episodes, in which they feel sad, indifferent, or hopeless, combined with a very low activity level and an inability to function. Some people have hypomanic episodes, which are like manic episodes but are less severe, and don’t interfere as much with daily life.\n"
+      },
+      {
+        "end_byte": 151,
+        "line_end": 1,
+        "line_start": 1,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "source_relative_path": "c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "source_sha256": "7b3113bc057fa3d822f3ce28ffe2d1f93bfbdb046d5dab1f06aee549f0d7a6c7",
+        "span_id": "Seed5789eb4a3a44c7cb6b807",
+        "start_byte": 0,
+        "text": "# PIE methodology and English word histories | Excerpts, not full pages. […] = omission. Labels/capture12 are metadata; full lineage: manifest.json.\n"
+      },
+      {
+        "end_byte": 232,
+        "line_end": 4,
+        "line_start": 4,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "source_relative_path": "c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "source_sha256": "7b3113bc057fa3d822f3ce28ffe2d1f93bfbdb046d5dab1f06aee549f0d7a6c7",
+        "span_id": "Se63f8666f417273691e5d982",
+        "start_byte": 153,
+        "text": "S01|https://lrc.la.utexas.edu/guides/lex_user|HTTP-HTML|capture12=7d740e8560db\n"
+      },
+      {
+        "end_byte": 903,
+        "line_end": 7,
+        "line_start": 7,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "source_relative_path": "c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "source_sha256": "7b3113bc057fa3d822f3ce28ffe2d1f93bfbdb046d5dab1f06aee549f0d7a6c7",
+        "span_id": "S9a1ac178db017381d8cb50ea",
+        "start_byte": 234,
+        "text": "The discipline of historical linguistics has created a methodology of extrapolation from the data provided by the oldest Indo-European languages in order to reconstruct features of Proto-Indo-European (PIE), including many of the basic meaning-carrying elements of its vocabulary, or lexicon. The table above, with the last column filled in according to historical linguistic reconstruction, would look as follows. (The preceding asterisk denotes that a form has been reconstructed.) […] The IELEX thus collects all the reconstructed roots of PIE and lists under each all the reflexes of that particular root, grouped according to the languages in which they appear.\n"
+      },
+      {
+        "end_byte": 997,
+        "line_end": 10,
+        "line_start": 10,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "source_relative_path": "c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "source_sha256": "7b3113bc057fa3d822f3ce28ffe2d1f93bfbdb046d5dab1f06aee549f0d7a6c7",
+        "span_id": "S86bef80604f164c93924414d",
+        "start_byte": 905,
+        "text": "S02|https://www.ahdictionary.com/word/search.html?q=spirit|HTTP-HTML|capture12=ec6ed6d5743a\n"
+      },
+      {
+        "end_byte": 1239,
+        "line_end": 13,
+        "line_start": 13,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "source_relative_path": "c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "source_sha256": "7b3113bc057fa3d822f3ce28ffe2d1f93bfbdb046d5dab1f06aee549f0d7a6c7",
+        "span_id": "Scae20d269fcb9ee1a03cb203",
+        "start_byte": 999,
+        "text": "b. A force or principle believed to animate humans and often to endure after departing from the body of a person at death; the soul. […] [Middle English, from Old French espirit, from Latin spīritus, breath, from spīrāre, to breathe.]\n"
+      },
+      {
+        "end_byte": 1332,
+        "line_end": 16,
+        "line_start": 16,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "source_relative_path": "c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "source_sha256": "7b3113bc057fa3d822f3ce28ffe2d1f93bfbdb046d5dab1f06aee549f0d7a6c7",
+        "span_id": "Sc57212f17512e479d36a3da1",
+        "start_byte": 1241,
+        "text": "S03|https://www.ahdictionary.com/word/search.html?q=magic|HTTP-HTML|capture12=161fe9bb9b99\n"
+      },
+      {
+        "end_byte": 1535,
+        "line_end": 19,
+        "line_start": 19,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "source_relative_path": "c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "source_sha256": "7b3113bc057fa3d822f3ce28ffe2d1f93bfbdb046d5dab1f06aee549f0d7a6c7",
+        "span_id": "S673d9d10ac553ca511fed8c0",
+        "start_byte": 1334,
+        "text": "[Middle English magik, from Old French magique, from Late Latin magica, from Latin magicē, from Greek magikē, from feminine of magikos, of the Magi, magical, from magos, magician, magus; see MAGUS.]\n"
+      },
+      {
+        "end_byte": 1628,
+        "line_end": 22,
+        "line_start": 22,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "source_relative_path": "c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "source_sha256": "7b3113bc057fa3d822f3ce28ffe2d1f93bfbdb046d5dab1f06aee549f0d7a6c7",
+        "span_id": "S3c15cbf0ff5a363f083a9f9a",
+        "start_byte": 1537,
+        "text": "S04|https://www.ahdictionary.com/word/search.html?q=magus|HTTP-HTML|capture12=5c56bff7343d\n"
+      },
+      {
+        "end_byte": 1806,
+        "line_end": 25,
+        "line_start": 25,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "source_relative_path": "c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "source_sha256": "7b3113bc057fa3d822f3ce28ffe2d1f93bfbdb046d5dab1f06aee549f0d7a6c7",
+        "span_id": "Sfda87871251fd129da522602",
+        "start_byte": 1630,
+        "text": "[From Middle English magi, magi, from Latin magī, pl. of magus, sorcerer, magus, from Greek magos, from Old Persian maguš; see magh- in the Appendix of Indo-European roots.]\n"
+      },
+      {
+        "end_byte": 1899,
+        "line_end": 28,
+        "line_start": 28,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "source_relative_path": "c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "source_sha256": "7b3113bc057fa3d822f3ce28ffe2d1f93bfbdb046d5dab1f06aee549f0d7a6c7",
+        "span_id": "Sc932ef31e8ac6a5f5c4f9e8c",
+        "start_byte": 1808,
+        "text": "S05|https://www.ahdictionary.com/word/search.html?q=mania|HTTP-HTML|capture12=12fdbd1bc81a\n"
+      },
+      {
+        "end_byte": 2243,
+        "line_end": 31,
+        "line_start": 31,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "source_relative_path": "c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "source_sha256": "7b3113bc057fa3d822f3ce28ffe2d1f93bfbdb046d5dab1f06aee549f0d7a6c7",
+        "span_id": "Sa3477f5d6e862fbba63da676",
+        "start_byte": 1901,
+        "text": "2. Psychiatry An abnormal psychological state characterized by symptoms such as elation, high energy and activity level, racing thoughts, irritability, and rapid speech, typically occurring in people with bipolar disorder. […] [Middle English, madness, from Late Latin, from Greek maniā; see men-1 in the Appendix of Indo-European roots.]\n"
+      },
+      {
+        "end_byte": 2331,
+        "line_end": 34,
+        "line_start": 34,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "source_relative_path": "c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "source_sha256": "7b3113bc057fa3d822f3ce28ffe2d1f93bfbdb046d5dab1f06aee549f0d7a6c7",
+        "span_id": "S746c39436e5d528d0973dccb",
+        "start_byte": 2245,
+        "text": "S06|https://www.ahdictionary.com/word/indoeurop.html|HTTP-HTML|capture12=585cf6a3c6c4\n"
+      },
+      {
+        "end_byte": 3220,
+        "line_end": 37,
+        "line_start": 37,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "source_relative_path": "c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "source_sha256": "7b3113bc057fa3d822f3ce28ffe2d1f93bfbdb046d5dab1f06aee549f0d7a6c7",
+        "span_id": "S3d8bc4dfa0537c627e09fc10",
+        "start_byte": 2333,
+        "text": "‌‌genə- Also gen-. To give birth, beget; with derivatives referring to aspects and results of procreation and to familial and tribal groups. Oldest form *g̑enh1‑, becoming *genh1‑ in centum languages. Derivatives include kin, king, jaunty, genius, pregnant1, gingerly, and nature. […] ‌‌magh- To be able, have power. Derivatives include dismay, might1, machine, and magic. […] Possibly suffixed form *magh-u‑. magic, magus, from Old Persian maguš, member of a priestly caste (< \"mighty one\"). […] ‌‌men-1 To think; with derivatives referring to various qualities and states of mind and thought. Derivatives include mind, mention, automatic, mania, money, monster, mosaic, music, and amnesia. […] ‌‌pneu- To breathe. Imitative root. […] Suffixed form *pneu-mn̥. pneuma, pneumatic, pneumato-, pneumo-; amphiuma, from Greek pneuma, breath, wind, spirit.\n"
+      },
+      {
+        "end_byte": 3314,
+        "line_end": 40,
+        "line_start": 40,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "source_relative_path": "c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "source_sha256": "7b3113bc057fa3d822f3ce28ffe2d1f93bfbdb046d5dab1f06aee549f0d7a6c7",
+        "span_id": "S8b4f36279bad69c12f5f3a30",
+        "start_byte": 3222,
+        "text": "S07|https://www.ahdictionary.com/word/search.html?q=genius|HTTP-HTML|capture12=5d9c6560bfb3\n"
+      },
+      {
+        "end_byte": 3542,
+        "line_end": 43,
+        "line_start": 43,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "source_relative_path": "c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "source_sha256": "7b3113bc057fa3d822f3ce28ffe2d1f93bfbdb046d5dab1f06aee549f0d7a6c7",
+        "span_id": "S79b83268b6e74206fbc35e29",
+        "start_byte": 3316,
+        "text": "3. The prevailing spirit or distinctive character, as of a place, a person, or an era: the genius of Elizabethan England. […] [Middle English, guardian spirit, from Latin; see genə- in the Appendix of Indo-European roots.]\n"
+      },
+      {
+        "end_byte": 3639,
+        "line_end": 46,
+        "line_start": 46,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "source_relative_path": "c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "source_sha256": "7b3113bc057fa3d822f3ce28ffe2d1f93bfbdb046d5dab1f06aee549f0d7a6c7",
+        "span_id": "S3b6b657a40069066570dd13a",
+        "start_byte": 3544,
+        "text": "S08|https://www.ahdictionary.com/word/search.html?q=ingenious|HTTP-HTML|capture12=024e5bd0055b\n"
+      },
+      {
+        "end_byte": 3790,
+        "line_end": 49,
+        "line_start": 49,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "source_relative_path": "c2683cdcb0c3651df5f7396a8be99e38ca8572884d0ad339e338137a6c79eb16.txt",
+        "source_sha256": "7b3113bc057fa3d822f3ce28ffe2d1f93bfbdb046d5dab1f06aee549f0d7a6c7",
+        "span_id": "S097a421b28c2911f2cbc4ba4",
+        "start_byte": 3641,
+        "text": "[Middle English, from Old French ingenios, from Latin ingeniōsus, from ingenium, inborn talent; see genə- in the Appendix of Indo-European roots.]\n"
+      },
+      {
+        "end_byte": 147,
+        "line_end": 1,
+        "line_start": 1,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f.txt",
+        "source_relative_path": "defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f.txt",
+        "source_sha256": "f1685764d1b6c0f27efbdd07628d7b651c58e82723fc93285f02e92d9082724d",
+        "span_id": "S359c37bc52982f7bdf0022d4",
+        "start_byte": 0,
+        "text": "# Sphinx word origin and museum contexts | Excerpts, not full pages. […] = omission. Labels/capture12 are metadata; full lineage: manifest.json.\n"
+      },
+      {
+        "end_byte": 258,
+        "line_end": 4,
+        "line_start": 4,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f.txt",
+        "source_relative_path": "defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f.txt",
+        "source_sha256": "f1685764d1b6c0f27efbdd07628d7b651c58e82723fc93285f02e92d9082724d",
+        "span_id": "S2922461b84d385c8af789a82",
+        "start_byte": 149,
+        "text": "S09|https://www.oxfordlearnersdictionaries.com/us/definition/english/sphinx|HTTP-HTML|capture12=a31318e8f33f\n"
+      },
+      {
+        "end_byte": 525,
+        "line_end": 7,
+        "line_start": 7,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f.txt",
+        "source_relative_path": "defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f.txt",
+        "source_sha256": "f1685764d1b6c0f27efbdd07628d7b651c58e82723fc93285f02e92d9082724d",
+        "span_id": "S4f8515bd5970b2b3d45d1f73",
+        "start_byte": 260,
+        "text": "an ancient Egyptian stone statue of a creature with a human head and the body of a lion lying down. In ancient Greek stories the Sphinx spoke in riddles. […] Word Originlate Middle English: via Latin from Greek Sphinx, apparently from sphingein ‘draw tight’.\n"
+      },
+      {
+        "end_byte": 622,
+        "line_end": 10,
+        "line_start": 10,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f.txt",
+        "source_relative_path": "defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f.txt",
+        "source_sha256": "f1685764d1b6c0f27efbdd07628d7b651c58e82723fc93285f02e92d9082724d",
+        "span_id": "S5f17e0ec6cc32d464efbb2eb",
+        "start_byte": 527,
+        "text": "S15|https://www.metmuseum.org/art/collection/search/544442|WEB-RENDERED|capture12=b95ea6d0c6b3\n"
+      },
+      {
+        "end_byte": 1006,
+        "line_end": 13,
+        "line_start": 13,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f.txt",
+        "source_relative_path": "defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f.txt",
+        "source_sha256": "f1685764d1b6c0f27efbdd07628d7b651c58e82723fc93285f02e92d9082724d",
+        "span_id": "S92c4433726d2d07fc488c7c9",
+        "start_byte": 624,
+        "text": "This colossal sphinx portrays the female pharaoh Hatshepsut with the body of a lion and a human head wearing a nemes–headcloth and false beard. The sculptor has carefully observed the powerful muscles of the lion as contrasted to the handsome, idealized face of the pharaoh. It was one of at least six granite sphinxes that stood in Hatshepsut's mortuary temple at Deir el-Bahri.\n"
+      },
+      {
+        "end_byte": 1136,
+        "line_end": 16,
+        "line_start": 16,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f.txt",
+        "source_relative_path": "defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f.txt",
+        "source_sha256": "f1685764d1b6c0f27efbdd07628d7b651c58e82723fc93285f02e92d9082724d",
+        "span_id": "S4f60ffd63b9ac12cd7fc8eee",
+        "start_byte": 1008,
+        "text": "S16|https://www.metmuseum.org/exhibitions/listings/2018/dangerous-beauty/exhibition-gallery|WEB-RENDERED|capture12=819304e6a990\n"
+      },
+      {
+        "end_byte": 1940,
+        "line_end": 19,
+        "line_start": 19,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f.txt",
+        "source_relative_path": "defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f.txt",
+        "source_sha256": "f1685764d1b6c0f27efbdd07628d7b651c58e82723fc93285f02e92d9082724d",
+        "span_id": "S026ebb12398f2ecf56b5b66f",
+        "start_byte": 1138,
+        "text": "The sphinx, a mythological creature with a lion's body and a human head, originated in Egypt and has been known throughout the eastern Mediterranean since the Bronze Age. The Greeks represented the sphinx as a winged lioness with a woman's head. Statues of sphinxes flanked the entrance of tombs or crowned grave markers, guarding against and punishing those who would disturb the dead. […] The most famous sphinx plagued the city of Thebes, devouring anyone who gave the wrong answer to her riddle: what is that which has one voice and yet becomes four-footed, two-footed, and three-footed? Oedipus confronted the sphinx and gave the correct answer—it is man, who crawls as a baby, walks as an adult, and uses a cane in old age. Thus Oedipus forced the sphinx to commit suicide, and saved Thebes.\n"
+      },
+      {
+        "end_byte": 2022,
+        "line_end": 22,
+        "line_start": 22,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f.txt",
+        "source_relative_path": "defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f.txt",
+        "source_sha256": "f1685764d1b6c0f27efbdd07628d7b651c58e82723fc93285f02e92d9082724d",
+        "span_id": "Se6afa9c3ae35a41223be5599",
+        "start_byte": 1942,
+        "text": "S17|https://art.thewalters.org/object/54.1194/|HTTP-HTML|capture12=b8e996e6b25e\n"
+      },
+      {
+        "end_byte": 2511,
+        "line_end": 25,
+        "line_start": 25,
+        "source_path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/processing-inputs/defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f.txt",
+        "source_relative_path": "defc9fc6ff7a20d418ee0ef9c2ae2fea021591f95d15853601e4f8d5334c852f.txt",
+        "source_sha256": "f1685764d1b6c0f27efbdd07628d7b651c58e82723fc93285f02e92d9082724d",
+        "span_id": "Se29984500d3263f3a507c842",
+        "start_byte": 2024,
+        "text": "In Greek art, the sphinx was represented as a winged monster with a lion's body and a woman's head. According to the legend of Oedipus, the sphinx devoured men who failed to solve her riddle. Associated with the underworld, she was also a tomb guardian and a protector. During the 7th and 6th centuries BC, statues and statuettes of sphinxes were common dedications in sanctuaries or tombs and were also used as decorative elements on furniture or vessels, like the figurine shown here.\n"
+      }
+    ]
+  },
+  "schema": "cerg-selected-block-processing-v1",
+  "scope": "SELECTED_EXTRACTED_TEXT_ONLY",
+  "selection": {
+    "bytes": 87025,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/selection.json",
+    "sha256": "c075d7c87170b3d580406bc55f5217bab5486b2adbf8f628a8604c09fe78702a"
+  }
+}

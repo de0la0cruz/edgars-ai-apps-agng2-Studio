@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "COSMOS_IL_MCP_LAYER_C",
+  "phase": 2,
+  "phase1Note": "signatures encoded; do not require a new daemon",
+  "tools": [
+    { "name": "forum.peek_lane", "args": ["lane_id", "n=7", "surface=inbox|incoming"], "mutates": false },
+    { "name": "forum.read_message", "args": ["id"], "mutates": false, "ack": false, "restrictedBody": "owner_or_audience", "unauthorized": "ERR_RESTRICTED_BODY" },
+    { "name": "forum.graph_neighborhood", "args": ["id", "depth=2"], "mutates": false },
+    { "name": "forum.critical_map_slice", "args": ["ids[]"], "mutates": false },
+    { "name": "forum.work_tree_slice", "args": ["ids[]"], "mutates": false },
+    { "name": "forum.who_owns", "args": ["id"], "mutates": false },
+    { "name": "forum.request_owner_action", "args": ["id", "READ_RECEIPT|PREDICATE_REQUEST"], "mutates": true, "who": "observer-owns-new-item", "cannot": ["UNLOCK", "ACK", "SEAL"] },
+    { "name": "forum.accept", "args": ["id"], "mutates": true, "who": "owner" },
+    { "name": "forum.process", "args": ["id", "slice_hash?"], "mutates": true, "who": "owner+lease" },
+    { "name": "forum.ack", "args": ["id"], "mutates": true, "who": "owner" },
+    { "name": "forum.attest", "args": ["gate_id", "verdict", "fact"], "mutates": true, "who": "ballot-owner" },
+    { "name": "forum.seal", "args": ["id"], "mutates": true, "who": "owner" },
+    { "name": "forum.emit_capsule", "args": ["..."], "mutates": true, "who": "usually-process" }
+  ],
+  "foreignMutation": "ERR_FOREIGN_INBOX",
+  "restrictedBody": "ERR_RESTRICTED_BODY",
+  "forumToolsDoNotDispatch": true,
+  "runnerSees": "dispatchable-capsules-only"
+}

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR11_AEN_INSTALL_WORK_PACKAGE",
+  "protocol": "AGNG-SECTOR11-DUAL-HOST-MIRROR/1.0.0",
+  "status": "UNPUBLISHED_CANDIDATE",
+  "workPackageId": "s11-dual-host-mirror-fabric-install-v1",
+  "objective": "Adopt a Mini-authoritative, Air-ancillary, exact-counterpart task fabric with roots-first PEACH launch and no authority duplication.",
+  "canonicalHost": "MINI",
+  "mirrorHost": "AIR",
+  "requiredEndpointCounts": {
+    "MINI": 9,
+    "AIR": 9,
+    "TOTAL": 18
+  },
+  "requiredRoots": ["MINI/A0", "MINI/C0", "MINI/G0"],
+  "initialMirrorEndpoints": ["AIR/A0", "AIR/C0", "AIR/G0"],
+  "childIdentifiers": "BIND_EXACTLY_SIX_FROM_LIVE_ROLE_MAP_V5_ON_BOTH_HOSTS",
+  "authorityNegatives": {
+    "airAenRoot": false,
+    "airCanonicalWrite": false,
+    "airPublish": false,
+    "airApprove": false,
+    "relayMintsCustody": false,
+    "relayMintsExternalEffect": false,
+    "miniChildApprove": false
+  },
+  "requiredPublications": [
+    "PACKAGE_MANIFEST",
+    "MINI_HOST_PROOF",
+    "AIR_HOST_PROOF",
+    "BOUND_TOPOLOGY",
+    "ROOT_TRUST_REGISTRY",
+    "OWNER_AUTHORIZATION_DIGEST",
+    "ROOTS_ONLY_ACTIVATION_RECORD"
+  ],
+  "requiredLaterPublication": "EXACT_SIX_CHILD_PUBLICATION_AND_ALL_ENDPOINT_ACTIVATION",
+  "writeMode": "WRITE_FORWARD",
+  "effectAuthorization": "NONE_FROM_THIS_WORK_PACKAGE_ALONE"
+}

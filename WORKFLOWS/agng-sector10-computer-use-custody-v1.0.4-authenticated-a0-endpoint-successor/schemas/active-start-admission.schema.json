@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/active-start-admission.v1.json",
+  "title": "Sector 10 G0-signed post-verification ACTIVE start admission",
+  "description": "Closed G0 Ed25519-signed W7 record binding the separately reviewed materialization receipt and proof. Runtime also enforces a window no longer than five minutes and exact equality with the compiled ACTIVE lineage.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "status", "rootId", "endpointId", "taskId", "packageManifestSha256", "activeConfigSha256", "authorizationRecordSha256", "aenApprovalReceiptSha256", "materializationReceiptSha256", "materializationProofSha256", "aenStatusSha256", "acceptedCustodySha256", "aenFence", "epochId", "issuedAtUtc", "expiresAtUtc", "authorizedOperations", "externalEffectsAuthorized", "signatureBase64Url"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR10_HOST_AGENT_ACTIVE_START_ADMISSION"},
+    "status": {"const": "AEN_TASK_CUSTODY_ACCEPTED_AND_STARTED"},
+    "rootId": {"const": "G0"},
+    "endpointId": {"const": "agentastic://98C04EC8-C271-4A5E-8179-FCA33F789026/D94C140A-FE85-4DB5-BDE0-BDD41115AC12/G0"},
+    "taskId": {"const": "sector10-g0-active-start"},
+    "packageManifestSha256": {"$ref": "#/$defs/sha256"},
+    "activeConfigSha256": {"$ref": "#/$defs/sha256"},
+    "authorizationRecordSha256": {"$ref": "#/$defs/sha256"},
+    "aenApprovalReceiptSha256": {"$ref": "#/$defs/sha256"},
+    "materializationReceiptSha256": {"$ref": "#/$defs/sha256"},
+    "materializationProofSha256": {"$ref": "#/$defs/sha256"},
+    "aenStatusSha256": {"$ref": "#/$defs/sha256"},
+    "acceptedCustodySha256": {"$ref": "#/$defs/sha256"},
+    "aenFence": {"type": "integer", "minimum": 1},
+    "epochId": {"type": "string", "minLength": 1, "maxLength": 256},
+    "issuedAtUtc": {"type": "string", "format": "date-time"},
+    "expiresAtUtc": {"type": "string", "format": "date-time"},
+    "authorizedOperations": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 1,
+      "uniqueItems": true,
+      "items": {"const": "CUTOVER_ACTIVE_RUNTIME"}
+    },
+    "externalEffectsAuthorized": {"const": false},
+    "signatureBase64Url": {"type": "string", "pattern": "^[A-Za-z0-9_-]{86}$"}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  }
+}

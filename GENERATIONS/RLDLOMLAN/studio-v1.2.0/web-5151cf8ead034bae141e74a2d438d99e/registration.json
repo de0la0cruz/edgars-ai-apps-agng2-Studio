@@ -1,0 +1,24 @@
+{
+  "audit": {
+    "bytes": 6869,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/web-5151cf8ead034bae141e74a2d438d99e/audit.json",
+    "sha256": "268ec4864f30f6b1c964960b6cb284b89db311b7af44438fc17a7732f1a6d87a"
+  },
+  "candidate": {
+    "bytes": 10231,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/web-5151cf8ead034bae141e74a2d438d99e/candidate.final.json",
+    "sha256": "0ab00f6f5bc9eeb6c91449b25f24c088d053ecb8d45261c5b621ec73d778f74a"
+  },
+  "effective_uid": 501,
+  "historical_G0_or_AEN_admission": false,
+  "publication_approved": false,
+  "registered_at": "2026-10-30T10:58:51.554740+00:00",
+  "run_id": "web-5151cf8ead034bae141e74a2d438d99e",
+  "schema": "cerg-studio-local-registration-v1",
+  "scope": "LOCAL_NONCANONICAL_RUN_ONLY",
+  "validation": {
+    "bytes": 801,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/web-5151cf8ead034bae141e74a2d438d99e/validation.json",
+    "sha256": "6a5ef682164424b3b5342ef955d321eaffd76c9d1b629ca683781632f0e51403"
+  }
+}

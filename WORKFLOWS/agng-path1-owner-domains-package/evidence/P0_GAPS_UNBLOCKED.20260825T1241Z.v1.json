@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "P0_GAPS_UNBLOCKED_POINTER",
+  "task_id": "task_82be49a2d4e04bd78e3bcdb9d37928c9",
+  "issuedAtUtc": "2026-08-25T12:41:30Z",
+  "workedBy": "G1",
+  "parentRoot": "G0",
+  "staleC0TokenConsumedByReceipt": "ct_b9f8409a8a8a487c8fc1315de987a992",
+  "result": "WORKFLOWS/agng-path1-owner-domains-package/evidence/P0_GAPS_TASK_82be49a2.20260825T1224Z.v1.json",
+  "resultSha256": "c01b4aca11873c52e6f7ad4cd9ab4608d5d3e3cfb26d6d89b4279eb6778ba80c",
+  "narrative": "WORKFLOWS/agng-path1-owner-domains-package/evidence/P0_GAPS_TYPED.20260825T1221Z.md",
+  "narrativeSha256": "a7e9399b445f9140af0b2ee9e7f2e716511f966c2b7d73aca6a39cc1008db4c8",
+  "cost": "EMPTY_ALL_FOUR",
+  "availability": "EMPTY_ALL_FOUR",
+  "typedGapCount": 9
+}

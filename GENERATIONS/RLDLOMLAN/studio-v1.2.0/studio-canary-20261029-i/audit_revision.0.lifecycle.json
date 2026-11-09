@@ -1,0 +1,18 @@
+{
+  "attempt": 0,
+  "elapsed_seconds": 30.265,
+  "exit_code": 0,
+  "host_measurement": {
+    "boot_sha256": "2749a7a7428972742826d4a87f316ce9938eec428b08a7aff4938616c217b4d0",
+    "disk_free_bytes": 1818704113664,
+    "free_inactive_speculative_bytes": 58824196096,
+    "measured_at": "2026-10-30T01:23:27.686261+00:00",
+    "physical_memory_bytes": 103079215104,
+    "source": "sysctl+vm_stat+disk_usage"
+  },
+  "pid": 47006,
+  "process_group": 47006,
+  "process_group_observed_gone": true,
+  "stage": "audit_revision",
+  "timeout": false
+}

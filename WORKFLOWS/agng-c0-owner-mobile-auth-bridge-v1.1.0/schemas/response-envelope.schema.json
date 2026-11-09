@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aen.local/schemas/c0-owner-mobile-response-v1.1.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "requestId", "requestSha256", "requestNonce", "status", "route", "body"],
+  "properties": {
+    "schemaVersion": { "const": "1.1" },
+    "documentClass": { "const": "C0_OWNER_MOBILE_RESPONSE" },
+    "requestId": { "type": "string", "pattern": "^C0-[0-9]{8}T[0-9]{6}Z-[0-9a-f]{32}$" },
+    "requestSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "requestNonce": { "type": "string", "pattern": "^[0-9a-f]{32}$" },
+    "status": { "enum": ["APPROVED", "DENIED", "MODIFIED", "NEED_INFO"] },
+    "route": { "enum": ["", "ROUTE:C0", "ROUTE:A0", "ROUTE:G0", "ROUTE:A1", "ROUTE:TRIAD", "ROUTE:A0,G0", "ROUTE:A0,A1"] },
+    "body": { "type": "string", "maxLength": 4096 },
+    "ownerDeviceTimeUtc": { "type": "string", "format": "date-time" }
+  }
+}

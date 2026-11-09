@@ -1,0 +1,76 @@
+{
+  "candidate": {
+    "bytes": 11424,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.0/web-0c560b70aa21bd21458b4bf6194aab3d/candidate.audit-revision.json",
+    "sha256": "fc16f765d0e6a4d8932ddd777969ae70129c424d0218c7746c2a6ad098f3aac6"
+  },
+  "human_review": false,
+  "legacy_A0_claimed": false,
+  "maximum_total_revisions": 1,
+  "mechanical_validation": {
+    "bytes": 810,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.0/web-0c560b70aa21bd21458b4bf6194aab3d/validation.audit-revision.json",
+    "sha256": "1933cc6b1657d18b1a5364b95e156a7ce68824b44553b027a67fc25fb9428bbd"
+  },
+  "raw": {
+    "bytes": 12428,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.0/web-0c560b70aa21bd21458b4bf6194aab3d/audit.1.raw.json",
+    "sha256": "dcc984714ab7444c0551c78c47c90d057bb16ce14173729f6ad95f314604c264"
+  },
+  "review": {
+    "avoids_truth_promotion": true,
+    "decision": "REVISE",
+    "grounded": false,
+    "issues": [
+      "alternative: the clause saying the labels appear 'only' as json_ref_<name> nodes with file_type \"concept\" is contradicted by another selected passage from the same record 96887 (S9c5ca15c42f744e62fe30426, value_segment 331). There, netlifyEvidence and readOnlyPilotEvidence also appear as labels of nodes whose ids end in properties_<name>, with file_type \"code\", each with a sibling '$ref' node.",
+      "alternative: the admissible quote D1Q031 shows only '_ref_publicbundlesecretscan', not 'json_ref_'. The admissible quote D1Q032 cuts off independentAudit's source_file at '.agng/fork-'. Neither admissible quote fully shows the 'json_ref_<name>' id ending or the 'source_file pointing to the schema' clause that the claim asserts for all three labels.",
+      "summary (minor): 'Both passages' describes 8 selected windows as two passages. They come from two records (81433 and 96887), so the wording should say records or windows."
+    ],
+    "per_claim": [
+      {
+        "claim_id": "summary",
+        "grounded": true,
+        "issues": [
+          "Minor: 'Both passages' should say 'both records' or 'the selected windows'; there are 8 windows from 2 records."
+        ],
+        "rationale": "D1Q001 shows the 'AGNG2 OWNER QUESTIONNAIRE' heading in record 81433. D1Q009 and D1Q029 show nodes with '_origin':'ast' and READ_ONLY_PILOT_EVIDENCE_INDEX.schema.json in record 96887, and the locator pointer /payload/item/stdout supports calling this command stdout. All quotes share one source_relative_path (D1). None of the 8 selected passages contains apprestakingliquid, vaultbuilder, intermediaries or the other queried terms, so the absence claim holds within the selected text. The conclusion that the navigation-text premise is not borne out 'by these excerpts' is a bounded inference that stays in scope.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.0",
+        "grounded": true,
+        "issues": [],
+        "rationale": "The locator for record 81433 at /payload/content/0/text matches. D1Q001 supports 'AGNG2 owner questionnaire' and the primary question about the unknown unknowns of the relationships among the para-real, the mixed and the real. D1Q002 and D1Q003 continue that question. D1Q007 names the deliverable 'Generations' and lists aphorisms, aporias, metas, claims, protected and generated voids, and short essays, adding 'This is not to be written as a monograph.' Shortening the two void types to 'voids' is a faithful summary. Subject, predicate and negation are all preserved.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.1",
+        "grounded": true,
+        "issues": [],
+        "rationale": "The record 96887 locator at /payload/item/stdout matches. D1Q028 and D1Q031 show nodes whose source_file is '.agng/fork-a-step5-deployment-v1-payload-exact/schemas/READ_ONLY_PILOT_EVIDENCE_INDEX.schema.json', and D1Q009 and D1Q031 show '_origin':'ast'. The labels commitOid (D1Q009), netlifyEvidence (D1Q028), publicBundleSecretScan (D1Q031) and independentAudit (D1Q032) each appear in an admissible quote, and their ids encode the same schema path. The claim only reports what the listing contains and attributes it correctly.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "alternative",
+        "grounded": false,
+        "issues": [
+          "The 'only' as json_ref concept nodes claim is contradicted by segment 331 (S9c5ca15c42f744e62fe30426), where netlifyEvidence and readOnlyPilotEvidence are properties_<name> nodes with file_type \"code\".",
+          "D1Q031 shows only '_ref_publicbundlesecretscan', not 'json_ref_'; D1Q032 shows independentAudit's source_file only as '.agng/fork-', so these clauses lack full support in their own quotes."
+        ],
+        "rationale": "The core point, that labels such as netlifyEvidence or independentAudit do not show that any scan, audit or deployment was carried out or passed, is a bounded, well-marked inference that fits D1Q028–D1Q032: these are labels of nodes with file_type 'concept'. But the claim says the labels appear 'only' in that form. The qualification passage at value_segment 331 of the same record shows netlifyEvidence and readOnlyPilotEvidence also as properties_<name> nodes with file_type 'code', so the claim overstates its scope. In addition, the admissible quotes do not fully show the json_ref_ id ending for publicBundleSecretScan or the schema source_file for independentAudit. The claim should be limited to segment 327, or should acknowledge the properties/$ref nodes.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "counterpressure",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q007 states 'This is not to be written as a monograph.' D1Q008 states 'Nevertheless, the completed body should collectively attain the conceptual density, evidentiary sufficiency, internal architecture, and breadth of a monograph.' The claim keeps the four listed attributes and the contrast marked by 'Nevertheless'. D1Q008 ends at 'enough arti', which confirms the mid-word truncation. Both quotes come from record 81433 in D1, so the attribution is correct.",
+        "source_attribution_correct": true
+      }
+    ],
+    "preserves_qualifications": false,
+    "rationale": "The summary, claims.0, claims.1 and counterpressure claims are supported by their admissible quotes, and their record and pointer attributions match the native locators of the single D1 session file. I checked all 8 selected passages, and none contains any of the queried staking or website terms. That backs the absence finding and its scoped conclusion that the question's premise is not borne out within the selected text. The 'alternative' claim has a sound core: node labels alone do not show that a scan, audit or Netlify deployment actually took place. But it says the labels appear 'only' as json_ref concept nodes. The segment-331 passage of the same record contradicts that, because it shows netlifyEvidence and readOnlyPilotEvidence as properties_<name> nodes with file_type \"code\". Parts of that clause also lack full support in the claim's own admissible quotes. Because of this scope overstatement, the draft needs one revision. The fix is to limit the claim to value_segment 327, or to acknowledge the properties/$ref nodes and drop 'only'. No claim treats source content as externally verified fact."
+  },
+  "reviewer": "SEPARATE_PROCESS_CONTEXT_ANTHROPIC_CLOUD_REVIEW",
+  "revision_after_audit": true
+}

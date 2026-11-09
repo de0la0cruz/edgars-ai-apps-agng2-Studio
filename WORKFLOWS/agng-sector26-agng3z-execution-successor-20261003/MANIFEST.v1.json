@@ -1,0 +1,109 @@
+{
+  "schema": "agng.s26.agng3z-successor-manifest.v2",
+  "run_id": "agng3z-gothic-20261001T170600Z",
+  "status": "PARTIAL_OFFLINE_IMPLEMENTATION_WITH_EXACT_GAPS",
+  "parent_manifest_sha256": "3861367f3f6e8a05db8ecc3c806f8ff8ee90a66b7baf63e0bafeecef72c2e8f8",
+  "files": [
+    {
+      "path": "AUDIT_CONTRACT.v2.json",
+      "sha256": "bf54bec18f1b152cd6a3d77305bf24ad883e7214cc67e1f1073a5c03ec71683b",
+      "bytes": 3044
+    },
+    {
+      "path": "HISTORICAL_REFERENCES.v1.json",
+      "sha256": "6e1eac1f4c11820be32048e1d72e7f64709a6d8792dd559466ced7037ee9a885",
+      "bytes": 10941
+    },
+    {
+      "path": "README.md",
+      "sha256": "189ba5c8fe366ec4524cb8f5bc22e4321490d40efa49f2c6a4f9f98788f5f930",
+      "bytes": 6577
+    },
+    {
+      "path": "RESULT_CONTRACT.v2.json",
+      "sha256": "b4322c8e77a6a517ae17aac01266f8659649f347e7387a12e612578a8fff1734",
+      "bytes": 1745
+    },
+    {
+      "path": "bootstrap.py",
+      "sha256": "63570b19d822be4140cbba6f3cda24ec1bd62cc1e5c45eed82755e0333716378",
+      "bytes": 1700
+    },
+    {
+      "path": "cerg-agng3z.py",
+      "sha256": "31386fe78bdf968319e661c50a0d2d0d8652173a9373d2195c2e316d508ed909",
+      "bytes": 2186
+    },
+    {
+      "path": "contract.py",
+      "sha256": "67d09706f834f6f2d2e09b996ceaff7b9562e7351814ccb1f27b63a46908853d",
+      "bytes": 8023
+    },
+    {
+      "path": "control.py",
+      "sha256": "f657fb503c64245c80a7c403e02336a5d00d0b06a7ff0877285e4030c31949fe",
+      "bytes": 3357
+    },
+    {
+      "path": "generation.py",
+      "sha256": "b378eac7af41c5471bf3be2840c0ff3adce114c31488f81694d4746e4f3f343a",
+      "bytes": 16654
+    },
+    {
+      "path": "inputs.py",
+      "sha256": "78b1d9e48b780da253aef9fb5cf4273d6e95d6356b3f0c7b33f8248aa405b878",
+      "bytes": 5808
+    },
+    {
+      "path": "journal.py",
+      "sha256": "2b69db1204a43073eae69d29c49cfb9ed97ba5d1ddeff28215cbb92b825dfe21",
+      "bytes": 2162
+    },
+    {
+      "path": "operator_v2.py",
+      "sha256": "5b4cb46f9c97ecd540e86654a8832a5698f8c9bf4b11025a177daa357e575ef5",
+      "bytes": 19596
+    },
+    {
+      "path": "paths.py",
+      "sha256": "037831399c79a506dab8590eed9cc96db19a74c9aecb5eda33acf8d10abf4888",
+      "bytes": 3371
+    },
+    {
+      "path": "product_v2.py",
+      "sha256": "9e3c00711d799d9a4c3d52d822e4306a8064496f6899e7a6d338079fb7495425",
+      "bytes": 12006
+    },
+    {
+      "path": "resources.py",
+      "sha256": "9aec93f3ea70003f516f212ad609c689754d0c577e64850e5b235ea467835586",
+      "bytes": 2991
+    },
+    {
+      "path": "spark_execution.py",
+      "sha256": "164b794d858828f9a1866a4f82aa8e202a7c6a81d08d5b59491c14386776cb05",
+      "bytes": 5482
+    },
+    {
+      "path": "spark_process.py",
+      "sha256": "acad33317b6dd500bb8c7ec823f23a448cf44ffb9d3e694841bab6c1ff3a2124",
+      "bytes": 4530
+    },
+    {
+      "path": "spark_worker.py",
+      "sha256": "e9d37ced5d0303b8edcbe7721e06354bb42bd320958a626db2a0eba33f42e200",
+      "bytes": 2190
+    },
+    {
+      "path": "tests.py",
+      "sha256": "4303c92b3c00472caf1d858803cf40f5b3b41cc7f3c31553e5fa5c6c9060fef5",
+      "bytes": 15327
+    }
+  ],
+  "green": false,
+  "live": false,
+  "admitted": false,
+  "integrated": false,
+  "passClaimed": false,
+  "path1Hold": true
+}

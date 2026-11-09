@@ -1,0 +1,10 @@
+{
+  "schema": "AGNG_GBOTAR0_AIDE_COMPACT_INTENT_V1",
+  "green": false,
+  "actuator": false,
+  "thisFileDoesNotPatchEngine": true,
+  "diskTruth": "lib/loop/kinds.py COMPACT still (orient, complete, attest)",
+  "propose": ["gap", "complete", "attest"],
+  "ownerMustFlip": "kinds.py",
+  "aideMustNotEdit": true
+}

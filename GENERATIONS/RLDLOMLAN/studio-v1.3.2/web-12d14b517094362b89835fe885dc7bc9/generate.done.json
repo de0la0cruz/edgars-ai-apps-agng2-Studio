@@ -1,0 +1,192 @@
+{
+  "artifacts": [
+    {
+      "bytes": 394,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-12d14b517094362b89835fe885dc7bc9/generate.started.json",
+      "sha256": "ea2e6dc04b7a8cabbe684e95af99dd74baf79d82a4de78a7fd6edac80c44a39e"
+    },
+    {
+      "bytes": 105445,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-12d14b517094362b89835fe885dc7bc9/generation.0.request.json",
+      "sha256": "c9f4fd0e629ac21b54d085a38f3b942b83d12a240ed118c8665e832b083d55e9"
+    },
+    {
+      "bytes": 721,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-12d14b517094362b89835fe885dc7bc9/generation.0.lifecycle.json",
+      "sha256": "d960042866ffcf93d50405849f349188d19e181b51a4f0344aca14cdf7640cb3"
+    },
+    {
+      "bytes": 11428,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-12d14b517094362b89835fe885dc7bc9/generation.0.raw.json",
+      "sha256": "9d9d4535149ac6d74f1144af39b6e928f612a6b5b1c2e00e48ae4cb94e25a7fa"
+    },
+    {
+      "bytes": 105742,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-12d14b517094362b89835fe885dc7bc9/generation.0.claude-generation.request.json",
+      "sha256": "d9d00354ded28c612bd417eee533311f005f8c49c66b3b2d29d69c49341a8e12"
+    },
+    {
+      "bytes": 9015,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-12d14b517094362b89835fe885dc7bc9/generation.0.claude-generation.invocation.json",
+      "sha256": "ad3e8b277be03e49aa88d14e3cb0f785cafd4293eb3d751535c13b2c2c0328e2"
+    },
+    {
+      "bytes": 411,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-12d14b517094362b89835fe885dc7bc9/generation.0.claude-generation.transport.json",
+      "sha256": "046cdaba64d5ebd512674bf304e259994841f022e3ed90c14752a06c76915b0e"
+    },
+    {
+      "bytes": 23138,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-12d14b517094362b89835fe885dc7bc9/generation.0.claude-generation.stdout.jsonl",
+      "sha256": "05070b6daeb81e3cfbc47caf4ff2c6feede136c592edb20a7a2571fb44ed5ea6"
+    },
+    {
+      "bytes": 336,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-12d14b517094362b89835fe885dc7bc9/generation.0.claude-generation.stderr.raw",
+      "sha256": "993096d26345f24e2b52e7760e0c83294e1ce77634ed725b6940461c69def1ee"
+    },
+    {
+      "bytes": 72,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-12d14b517094362b89835fe885dc7bc9/generation.0.claude-generation.started.json",
+      "sha256": "22d055c2359b9fc5e5c41003b6d61e3e837a698d35a9616856670aefaa06e970"
+    },
+    {
+      "bytes": 9242,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-12d14b517094362b89835fe885dc7bc9/candidate.json",
+      "sha256": "fa5d949994f3219befa851de3de3c20e699b5a623ad88e76cc384a523ee082d0"
+    }
+  ],
+  "completed_at": "2026-10-30T21:15:48.979742+00:00",
+  "elapsed_seconds": 205.361,
+  "plan": {
+    "bytes": 25804,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-12d14b517094362b89835fe885dc7bc9/plan.json",
+    "sha256": "9cb6a062a420b73f586d4d5a4fa0256f28f38411ef7e6625c28d2e427f2c47bf"
+  },
+  "predecessors": [
+    {
+      "bytes": 1438,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-12d14b517094362b89835fe885dc7bc9/freeze.done.json",
+      "sha256": "7815a04c150978831cebce9c1757f27a3e37c989b8f65745941d01e8f8ffa2c4"
+    },
+    {
+      "bytes": 12339,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-12d14b517094362b89835fe885dc7bc9/lenses.done.json",
+      "sha256": "50946eacd98bc1719c59e5222506adde807dcd7406a71d6fde2ab290f6c1a55d"
+    }
+  ],
+  "result": {
+    "attempts": 1,
+    "generation_profile": {
+      "api_provider": "firstParty",
+      "auth_method": "claude.ai",
+      "budget_usd_list": 2,
+      "builtin_plugins": [
+        "cc-plugin-agents-md",
+        "cc-plugin-plugin-authoring"
+      ],
+      "cli": {
+        "bytes": 275988512,
+        "path": "/Users/edgardelacruz/Library/Application Support/agng2 Studio/runtime/npm/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe",
+        "sha256": "6b5ec691195e551b02c41df9f7d723f4ea61eaa03c2df90acefe3736f1aeb620",
+        "version": "2.1.312"
+      },
+      "disable_slash_commands": true,
+      "dynamic_schema_rule": "Exact GeneratedCandidate template plus host quote-ID enum at $defs.GeneratedClaim.properties.evidence_ids.items.enum.",
+      "effort": "high",
+      "environment_controls": {
+        "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+        "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "8192",
+        "CLAUDE_CODE_MAX_RETRIES": "0",
+        "DISABLE_AUTOUPDATER": "1"
+      },
+      "environment_keys": [
+        "PATH",
+        "HOME",
+        "USER",
+        "LOGNAME",
+        "SHELL",
+        "TMPDIR",
+        "LANG"
+      ],
+      "generation_schema_template_sha256": "416ece7a89c27f81b4170fb1310c63861add97f8b06231642d8249b3ad037bc7",
+      "input_limit_bytes": 131072,
+      "managed_policy_guard": {
+        "contents_read": false,
+        "paths": [
+          "/Library/Application Support/ClaudeCode/managed-settings.json",
+          "/Library/Application Support/ClaudeCode/managed-settings.d",
+          "/Library/Application Support/ClaudeCode/managed-mcp.json",
+          "/Library/Managed Preferences/edgardelacruz/com.anthropic.claudecode.plist",
+          "/Library/Managed Preferences/com.anthropic.claudecode.plist",
+          "/Users/edgardelacruz/.claude/remote-settings.json"
+        ],
+        "policy_overrides": false,
+        "present": false,
+        "rule": "all-known-pinned-macos-policy-paths-absent-v1"
+      },
+      "max_format_repairs": 1,
+      "max_model_messages": 2,
+      "max_output_tokens": 8192,
+      "max_total_output_tokens": 16384,
+      "max_turns": 2,
+      "mcp_servers": [],
+      "model_id": "claude-opus-5-5",
+      "no_chrome": true,
+      "no_session_persistence": true,
+      "output_format": "stream-json",
+      "output_limit_bytes": 1048576,
+      "permission_mode": "dontAsk",
+      "permission_prompts": "none",
+      "provider": "anthropic_claude_cli",
+      "remote_identity_scope": "Hosted service model identifier, not a pinned weight snapshot.",
+      "reported_cli_turns": [
+        2,
+        3
+      ],
+      "retries": 0,
+      "role": "generation_and_revision",
+      "safe_mode": true,
+      "schema": "cerg-studio-claude-generation-profile-v1",
+      "schema_repair_rule": "One evidenced formatter schema correction; preserve schema-valid text, kind, evidence IDs, claim positions and limitations.",
+      "setting_sources": [],
+      "shared_transport": {
+        "bytes": 27889,
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/WORKFLOWS/agng-sector26-cerg-studio-runtime-v1.3.2/src/cerg_studio/claude_review.py",
+        "sha256": "b58a2cdb37e4cac4faa168f44eeee4609fc9b0f7b4da73ef3ff5787ea391df8a"
+      },
+      "subscription_type": "max",
+      "system_prompt_sha256": "12695c162fe5418eaa3327669a8e7db299cf79dfe41e30078c835b60d826440b",
+      "timeout_seconds": 540,
+      "tools": [
+        "StructuredOutput"
+      ],
+      "verbose": true
+    },
+    "model_id": "claude-opus-5-5",
+    "token_usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 48297,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 48297,
+      "cache_read_input_tokens": 0,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [],
+      "output_tokens": 2367,
+      "output_tokens_details": {
+        "thinking_tokens": 1131
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "run_id": "web-12d14b517094362b89835fe885dc7bc9",
+  "stage": "generate"
+}

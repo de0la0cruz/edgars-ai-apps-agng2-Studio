@@ -1,0 +1,83 @@
+{
+  "candidate": {
+    "bytes": 7239,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-i/candidate.audit-revision.json",
+    "sha256": "23ce890ddc7bc4c37e4e48b37b6b3c05020b374ab17750e29343ce56813ff342"
+  },
+  "human_review": false,
+  "legacy_A0_claimed": false,
+  "maximum_total_revisions": 1,
+  "mechanical_validation": {
+    "bytes": 724,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-i/validation.audit-revision.json",
+    "sha256": "26c2f163cb4096c4273ab83684ca2fc3b833c4c16defe8a6f9b90c630eb4eb7b"
+  },
+  "raw": {
+    "bytes": 6628,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-i/audit.1.raw.json",
+    "sha256": "cdedb8954ffc7b412471c6f779a54536aeaaebc717be762bfa91e36a77263d70"
+  },
+  "review": {
+    "avoids_truth_promotion": true,
+    "decision": "REVISE",
+    "grounded": false,
+    "issues": [
+      "Claim 'summary' cites metadata and introductory notes but does not support the claim's central assertion that the documents 'discuss' or 'emphasize' specific topics. Metadata and section headers cannot substantiate substantive content claims.",
+      "Claim 'claims.0' improperly infers structure and function from partial quotes that mention the census and parser as instruments. The selected evidence lacks the full context needed to support the inferred claim about the parser as a 'theory' and census as its 'public form.'",
+      "Claim 'claims.1' cites quotes that describe fusion and disjointness but does not properly support the assertion that 'four surfaces were fused because four were available.' The cited evidence includes the assertion but does not uniquely support it without further context.",
+      "Claim 'alternative' cites quotes about precision and rank but does not properly support the assertion that the aphorisms 'could be interpreted as highlighting the limitations of automated parsing.' The cited evidence is general and does not uniquely support the inferred interpretation.",
+      "Claim 'counterpressure' cites quotes about precision and rank but does not properly support the assertion that the documents 'caution against assuming that precision in position or rank equates to truth or accuracy.' The cited evidence lacks sufficient context and does not uniquely support the inferred caution."
+    ],
+    "per_claim": [
+      {
+        "claim_id": "summary",
+        "grounded": false,
+        "issues": [
+          "The selected evidence includes only metadata and a heading note, which do not support the claim's central assertion that the documents 'discuss' or 'emphasize' specific topics. Metadata and section headers cannot substantiate substantive content claims."
+        ],
+        "rationale": "The claim cites metadata and introductory notes, but the actual content of the documents is not referenced or supported by the selected evidence. Metadata and section headers cannot substantiate substantive content claims.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.0",
+        "grounded": false,
+        "issues": [
+          "The selected evidence includes partial quotes that mention the census and parser as instruments but do not uniquely support the claim's central assertion. The cited evidence lacks the full context needed to support the inferred claim about the parser as a 'theory' and census as its 'public form.'"
+        ],
+        "rationale": "The claim infers structure and function from partial quotes that mention the census and parser as instruments. The cited evidence includes the assertion but does not uniquely support it without further context.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.1",
+        "grounded": false,
+        "issues": [
+          "The selected evidence includes quotes that describe fusion and disjointness but does not uniquely support the assertion that 'four surfaces were fused because four were available.' The cited evidence includes the assertion but does not uniquely support it without further context."
+        ],
+        "rationale": "The claim cites quotes that describe fusion and disjointness but does not properly support the assertion that 'four surfaces were fused because four were available.' The cited evidence includes the assertion but does not uniquely support it without further context.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "alternative",
+        "grounded": false,
+        "issues": [
+          "The selected evidence cites quotes about precision and rank but does not properly support the assertion that the aphorisms 'could be interpreted as highlighting the limitations of automated parsing.' The cited evidence is general and does not uniquely support the inferred interpretation."
+        ],
+        "rationale": "The claim cites quotes about precision and rank but does not properly support the assertion that the aphorisms 'could be interpreted as highlighting the limitations of automated parsing.' The cited evidence is general and does not uniquely support the inferred interpretation.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "counterpressure",
+        "grounded": false,
+        "issues": [
+          "The selected evidence cites quotes about precision and rank but does not properly support the assertion that the documents 'caution against assuming that precision in position or rank equates to truth or accuracy.' The cited evidence lacks sufficient context and does not uniquely support the inferred caution."
+        ],
+        "rationale": "The claim cites quotes about precision and rank but does not properly support the assertion that the documents 'caution against assuming that precision in position or rank equates to truth or accuracy.' The cited evidence lacks sufficient context and does not uniquely support the inferred caution.",
+        "source_attribution_correct": true
+      }
+    ],
+    "preserves_qualifications": true,
+    "rationale": "The requested review failed because several claims rely on partial or contextualized quotes and do not demonstrate sufficient support for their assertions. Metadata and introductory notes were cited for substantive content, which is insufficient. Additionally, inferred interpretations were made without sufficient contextual support from the cited quotes. The review must be revised to ensure that each claim is fully supported by its cited evidence and that no truth is inferred from lexical or structural similarity."
+  },
+  "reviewer": "SEPARATE_PROCESS_CONTEXT_SAME_LOCAL_MODEL",
+  "revision_after_audit": true
+}

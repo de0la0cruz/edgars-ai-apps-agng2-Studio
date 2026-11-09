@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aen.local/schemas/c0-owner-mobile-host-doctor-v2.0.json",
+  "title": "Read-only host preflight result",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "documentClass",
+    "mode",
+    "checkedAtUtc",
+    "state",
+    "checks",
+    "requiredFailureIds",
+    "noAenDatabaseReadPerformed",
+    "noExternalEffectPerformed"
+  ],
+  "properties": {
+    "schemaVersion": { "const": "2.0" },
+    "documentClass": { "const": "C0_OWNER_MOBILE_HOST_DOCTOR" },
+    "mode": { "const": "READ_ONLY" },
+    "checkedAtUtc": { "type": "string", "format": "date-time" },
+    "state": { "enum": ["HOST_PREFLIGHT_GREEN", "HOST_PREFLIGHT_BLOCKED"] },
+    "checks": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/check" }
+    },
+    "requiredFailureIds": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "type": "string", "pattern": "^[A-Z][A-Z0-9_]{0,127}$" }
+    },
+    "noAenDatabaseReadPerformed": { "const": true },
+    "noExternalEffectPerformed": { "const": true }
+  },
+  "$defs": {
+    "check": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "pass", "required", "observed"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[A-Z][A-Z0-9_]{0,127}$" },
+        "pass": { "type": "boolean" },
+        "required": { "type": "boolean" },
+        "observed": {}
+      }
+    }
+  }
+}

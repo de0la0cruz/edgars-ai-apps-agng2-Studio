@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:peach:root-handshake-custody-proof-bundle:v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "rootId", "rootEpoch", "currentFenceSha256", "issuedAtUtc", "expiresAtUtc", "currentPairs", "secretMaterialIncluded"],
+  "properties": {
+    "schemaVersion": {"const": "1.0.0"},
+    "documentClass": {"const": "PEACH_ROOT_HANDSHAKE_CUSTODY_PROOF_BUNDLE"},
+    "rootId": {"$ref": "#/$defs/root"},
+    "rootEpoch": {"$ref": "#/$defs/sha"},
+    "currentFenceSha256": {"$ref": "#/$defs/sha"},
+    "issuedAtUtc": {"type": "string", "format": "date-time"},
+    "expiresAtUtc": {"type": "string", "format": "date-time"},
+    "currentPairs": {"type": "array", "minItems": 1, "maxItems": 3, "items": {"type": "object", "additionalProperties": false, "required": ["pairId", "counterpartyRoot", "rootHandshakeSubjectSha256", "rootCustodyAllocationSubjectSha256", "localEndpointReadbackSha256", "counterpartyEndpointReadbackSha256", "endpointEquality", "currentAtProofTime", "handshakeIncludesCustodyAllocation", "independentVerifierRoot", "independentVerifierAttestationPath", "independentVerifierAttestationSha256", "selfVerified"], "properties": {"pairId": {"type": "string", "pattern": "^[A-Z0-9_]+$"}, "counterpartyRoot": {"$ref": "#/$defs/root"}, "rootHandshakeSubjectSha256": {"$ref": "#/$defs/sha"}, "rootCustodyAllocationSubjectSha256": {"$ref": "#/$defs/sha"}, "localEndpointReadbackSha256": {"$ref": "#/$defs/sha"}, "counterpartyEndpointReadbackSha256": {"$ref": "#/$defs/sha"}, "endpointEquality": {"const": true}, "currentAtProofTime": {"const": true}, "handshakeIncludesCustodyAllocation": {"const": true}, "independentVerifierRoot": {"$ref": "#/$defs/root"}, "independentVerifierAttestationPath": {"type": "string", "minLength": 1}, "independentVerifierAttestationSha256": {"$ref": "#/$defs/sha"}, "selfVerified": {"const": false}}}},
+    "secretMaterialIncluded": {"const": false}
+  },
+  "$defs": {"root": {"enum": ["A0", "C0", "CUR0", "G0"]}, "sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

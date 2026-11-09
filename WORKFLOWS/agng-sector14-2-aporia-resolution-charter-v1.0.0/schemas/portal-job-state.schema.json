@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector14.2/portal-job-state.v1.json",
+  "title": "Honest portal job projection",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "job_id", "state", "projection_observed_at_utc", "mini_reachable", "local_authority_receipt", "effect_readback", "finality_receipt"],
+  "properties": {
+    "schema": {"const": "agng.sector14.2.portal-job-state.v1"},
+    "job_id": {"type": "string", "minLength": 8},
+    "state": {"enum": ["QUEUED", "LEASED", "AWAITING_LOCAL", "RETRYABLE", "EXPIRED", "UNKNOWN", "COMPLETED", "REJECTED", "QUARANTINED"]},
+    "projection_observed_at_utc": {"type": "string", "format": "date-time"},
+    "mini_reachable": {"type": "boolean"},
+    "local_authority_receipt": {"type": ["string", "null"], "pattern": "^[a-f0-9]{64}$"},
+    "effect_readback": {"type": ["string", "null"], "pattern": "^[a-f0-9]{64}$"},
+    "finality_receipt": {"type": ["string", "null"], "pattern": "^[a-f0-9]{64}$"}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"state": {"const": "COMPLETED"}}, "required": ["state"]},
+      "then": {"properties": {"local_authority_receipt": {"type": "string", "pattern": "^[a-f0-9]{64}$"}}}
+    },
+    {
+      "if": {"properties": {"mini_reachable": {"const": false}}, "required": ["mini_reachable"]},
+      "then": {"properties": {"state": {"not": {"const": "COMPLETED"}}}}
+    }
+  ]
+}

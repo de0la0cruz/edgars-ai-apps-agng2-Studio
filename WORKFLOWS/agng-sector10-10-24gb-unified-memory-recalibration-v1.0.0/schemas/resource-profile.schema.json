@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector10.10/resource-profile.v1.json",
+  "title": "Sector 10.10 measured resource profile",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "profile_id", "host_profile_sha256", "boot_id", "physical_bytes", "host_plus_control_idle", "reserves", "admitted_working_set_bytes", "phase_profiles", "rollback_profile_id", "status"],
+  "properties": {
+    "schema": {"const": "agng.sector10.10.resource-profile.v1"},
+    "profile_id": {"type": "string", "minLength": 1},
+    "host_profile_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "boot_id": {"type": "string", "minLength": 1},
+    "physical_bytes": {"const": 25769803776},
+    "host_plus_control_idle": {
+      "type": "object", "additionalProperties": false,
+      "required": ["sample_count", "interval_ms", "p50_bytes", "p95_bytes", "p99_bytes"],
+      "properties": {
+        "sample_count": {"type": "integer", "minimum": 2},
+        "interval_ms": {"type": "integer", "minimum": 1},
+        "p50_bytes": {"type": "integer", "minimum": 0},
+        "p95_bytes": {"type": "integer", "minimum": 0},
+        "p99_bytes": {"type": "integer", "minimum": 0}
+      }
+    },
+    "reserves": {
+      "type": "object", "additionalProperties": false,
+      "required": ["minimum_system_bytes", "safety_margin_bytes", "in_flight_effect_bytes"],
+      "properties": {
+        "minimum_system_bytes": {"type": "integer", "minimum": 0},
+        "safety_margin_bytes": {"type": "integer", "minimum": 0},
+        "in_flight_effect_bytes": {"type": "integer", "minimum": 0}
+      }
+    },
+    "admitted_working_set_bytes": {"type": "integer", "minimum": 1, "exclusiveMaximum": 25769803776},
+    "phase_profiles": {"type": "array", "items": {"type": "object"}},
+    "rollback_profile_id": {"type": "string", "minLength": 1},
+    "status": {"enum": ["MEASURED_NOT_ADMITTED", "OWNER_APPROVED_PROFILE_ADMISSION", "ACTIVE", "REJECTED_PRESERVE_EVIDENCE"]}
+  }
+}

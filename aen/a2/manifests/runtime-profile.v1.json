@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "agng-aen-runtime-profile-v1",
+  "selector": "AGNG_AEN_PROFILE",
+  "contract": "A2_D1A_COMET_ONLY_BOOTSTRAP",
+  "defaultProfile": "disabled",
+  "allowedProfiles": ["disabled", "local_devnet"],
+  "environmentLabel": "DEVNET / NO EXTERNAL VALUE INTENDED",
+  "networkClaim": "AGNG_SINGLE_OPERATOR_NON_BFT_DEVNET",
+  "displayLabel": "Single-operator development network — not decentralized",
+  "localDevnetActivation": {
+    "state": "BLOCKED_A2_EVIDENCE",
+    "candidate": null,
+    "postRun": null,
+    "missingPrelaunchEvidence": [
+      "EXACT_COMMITTED_SOURCE",
+      "ACTUAL_DEPENDENCY_CLOSURE",
+      "TWO_BUILD_BINARY_IDENTITY",
+      "BUILDER_AND_BINARY_SBOM",
+      "LICENSE_AND_ADVISORY_CLOSURE",
+      "RESOLVED_GENESIS",
+      "COMPILED_SURFACE_ALLOWLIST",
+      "COMPATIBLE_OPERATOR_SUPERVISOR",
+      "OWNER_ONLY_RUNTIME_ROOT_POLICY",
+      "PRELAUNCH_SECRET_SCAN_RECEIPT",
+      "CLOSED_PRELAUNCH_ATTESTATION_INVENTORY"
+    ],
+    "pendingPostRunEvidence": [
+      "POINT_OF_USE_FRESH_CHALLENGE_AFTER_EXCLUSIVE_CLAIM",
+      "CONSUMED_ONCE_NONCE_JOURNAL_RECEIPT",
+      "LAUNCHED_BINARY_IDENTITY_RECEIPT",
+      "LOOPBACK_SOCKET_INVENTORY",
+      "TRANSACTION_REJECTION_RECEIPT",
+      "FINALIZED_BLOCK_RECEIPT",
+      "RESTART_RECEIPT",
+      "BACKUP_RESTORE_RECEIPTS",
+      "SIGNER_FENCING_RECEIPT",
+      "RUNTIME_SECRET_SCAN_RECEIPT",
+      "CLOSED_POST_RUN_ATTESTATION_INVENTORY"
+    ]
+  },
+  "disabledCapabilities": {
+    "node": false,
+    "readOnlyCometRpc": false,
+    "userTransactions": false,
+    "wallet": false,
+    "signingClient": false,
+    "cosmosSdk": false,
+    "cosmosEvm": false,
+    "geth": false,
+    "ibc": false,
+    "precompiles": false,
+    "stakingActions": false,
+    "governanceActions": false,
+    "bridge": false
+  },
+  "externalAuthorities": {
+    "publicRpc": false,
+    "publicP2p": false,
+    "publicTestnet": false,
+    "mainnet": false,
+    "realValue": false,
+    "cloudToAen": false,
+    "phase6bBridge": false,
+    "custody": false,
+    "sale": false,
+    "airdrop": false
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "agng-sector13-g-rag-op-constitutional-core",
+  "version": "2.4.2",
+  "private": true,
+  "description": "Constitutional Graph-RAG orchestration pipeline over the green RASe engine",
+  "protocol": "AGNG-SECTOR13-G-RAG-OP-CONSTITUTIONAL/2.0.0",
+  "status": "B6_SAVED_RESULT_HARDENING_CANDIDATE_NOT_SELECTED",
+  "successorOf": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.4.1",
+  "integrationSlice": "B6_SAVED_RESULT_VALIDATION_ONLY_NO_TRANSPORT",
+  "supersedesBeforeAcceptance": "AGNG-SECTOR13-G-RAG-OP/1.0.0",
+  "scripts": {
+    "test": "python3 -m unittest discover -s tests -v",
+    "verify": "python3 scripts/verify_package.py",
+    "manifest": "python3 scripts/generate_manifest.py"
+  }
+}

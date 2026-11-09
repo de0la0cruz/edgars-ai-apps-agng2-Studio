@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR10_SHADOW_INSTALL_RECEIPT",
+  "terminal": "SECTOR10_SHADOW_MATERIALIZED_NOT_STARTED",
+  "packageManifestSha256": "0000000000000000000000000000000000000000000000000000000000000001",
+  "packageVerificationSha256": "0000000000000000000000000000000000000000000000000000000000000002",
+  "runtimeVersionPath": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/versions/example-not-authority",
+  "runtimeConfigPath": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/config/shadow.example.json",
+  "runtimeConfigSha256": "0000000000000000000000000000000000000000000000000000000000000003",
+  "socketPath": "/Users/edgardelacruz/.agng-sector10/run/custodyd.sock",
+  "journalDirectory": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/journal",
+  "launchAgentLabel": "local.agng.sector10.custodyd",
+  "launchAgentPlistPath": "/Users/edgardelacruz/Library/LaunchAgents/local.agng.sector10.custodyd.plist",
+  "launchAgentPlistSha256": "0000000000000000000000000000000000000000000000000000000000000004",
+  "nodePath": "/usr/local/bin/node",
+  "nodeVersion": "v22.13.0",
+  "aenAdmissionSha256": "0000000000000000000000000000000000000000000000000000000000000005",
+  "aenAdmissionAssurance": "CLAIMED_AEN_CONTEXT_OWNER_PROMPT_BOUND_NOT_CRYPTOGRAPHICALLY_VERIFIED",
+  "aenAdmissionCryptographicallyVerifiedByThisPackage": false,
+  "executableLeasesIssued": false,
+  "externalEffectsAuthorized": false,
+  "installedAtUtc": "2000-01-01T00:00:00Z"
+}

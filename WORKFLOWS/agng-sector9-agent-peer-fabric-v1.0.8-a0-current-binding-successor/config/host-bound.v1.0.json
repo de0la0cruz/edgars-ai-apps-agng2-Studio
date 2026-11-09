@@ -1,0 +1,93 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR9_HOST_CONFIGURATION",
+  "status": "INSTALL_CANDIDATE_NOT_ACTIVE",
+  "protocol": "AGNG-SECTOR9-PEER-FABRIC/1.0.0",
+  "a2aProtocolVersion": "1.0",
+  "baseProtocol": "AEN-TRIAD/1.0.0",
+  "host": {
+    "computerName": "Edgars-Air",
+    "osUser": "edgardelacruz",
+    "minimumMacosMajor": 14,
+    "minimumNode": "22.13.0",
+    "worktreeAbsPath": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2",
+    "packageRelativePath": "WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.8-a0-current-binding-successor",
+    "runtimeRootAbsPath": "/Users/edgardelacruz/.agng/s9",
+    "launchAgentsAbsPath": "/Users/edgardelacruz/Library/LaunchAgents"
+  },
+  "successor": {
+    "predecessorPackageVersion": "1.0.2",
+    "predecessorRuntimeRootAbsPath": "/Users/edgardelacruz/.agng/s9",
+    "predecessorPackageManifestSha256": "2b23470ddb207eb589a0ad7596cad92e44e4a89fa771a3d04a6b8171526297f8",
+    "predecessorInstallReceiptSha256": "1de882d0dbe9515771124e22d181ba6c7f4a63ac9c724723968dd5b7ca1af9b6",
+    "predecessorLaunchAgentDigests": {
+      "local.agng.sector9.redis": "1d0df6fdf2e12cb348995323e191236db83a708d51d140de8287109e2a397738",
+      "local.agng.sector9.c0": "ba7b24473c536e4c3efc1fe6a5a666585288466357faccf5198f18781158cd11",
+      "local.agng.sector9.a0": "39d8330b91708d00f23fa9ba61c89a939adb48152eac6f24da2da18f47f7f8a0",
+      "local.agng.sector9.g0": "12ac1bbc7fd65784c77647d31ee281cf8b3bff3d8d771a3fef71bcc0596b382f"
+    },
+    "mustProveAllLaunchAgentsInactive": true,
+    "preservePredecessorRuntime": true
+  },
+  "expectedAen": {
+    "epochIdAtAuthoring": "epoch_local_20260813_9cb592af",
+    "fenceAtAuthoring": 1,
+    "mustRereadCurrentStatus": true,
+    "directSqliteWritesAllowed": false,
+    "authorityPlane": "EXISTING_AEN_MCP_ONLY"
+  },
+  "agentastic": {
+    "appInstanceSubject": "98C04EC8-C271-4A5E-8179-FCA33F789026",
+    "observedProcessInstanceHint": 38185,
+    "resolveLiveInstanceEveryStart": true,
+    "devCliCandidates": [
+      "/usr/local/bin/dev",
+      "/opt/homebrew/bin/dev",
+      "/Users/edgardelacruz/.local/bin/dev",
+      "/Users/edgardelacruz/.agentastic/bin/dev"
+    ],
+    "roots": {
+      "C0": {
+        "terminalId": "1BAB5740-A4A2-41E8-B91D-2C60BADD55CC",
+        "endpointSubject": "agentastic://98C04EC8-C271-4A5E-8179-FCA33F789026/1BAB5740-A4A2-41E8-B91D-2C60BADD55CC/C0",
+        "providerLabelNonAuthoritative": "codex",
+        "peerPort": 8790
+      },
+      "A0": {
+        "terminalId": "B0FD05BA-A5BF-4AEC-9A23-4FA13A513DB1",
+        "endpointSubject": "agentastic://98C04EC8-C271-4A5E-8179-FCA33F789026/B0FD05BA-A5BF-4AEC-9A23-4FA13A513DB1/A0",
+        "providerLabelNonAuthoritative": "claude",
+        "peerPort": 8791
+      },
+      "G0": {
+        "terminalId": "D94C140A-FE85-4DB5-BDE0-BDD41115AC12",
+        "endpointSubject": "agentastic://98C04EC8-C271-4A5E-8179-FCA33F789026/D94C140A-FE85-4DB5-BDE0-BDD41115AC12/G0",
+        "providerLabelNonAuthoritative": "grok",
+        "peerPort": 8792
+      }
+    },
+    "a1": {
+      "terminalId": "612102C2-CF69-4FF1-9047-79B3168E6129",
+      "status": "EXTRA_TRIAD_NONROOT_NOT_A_SECTOR9_PEER_V1"
+    }
+  },
+  "redis": {
+    "serverCandidates": [
+      "/opt/homebrew/bin/redis-server",
+      "/usr/local/bin/redis-server"
+    ],
+    "cliCandidates": [
+      "/opt/homebrew/bin/redis-cli",
+      "/usr/local/bin/redis-cli"
+    ],
+    "unixSocketRelativePath": "redis/sector9.sock",
+    "dataRelativePath": "redis/data",
+    "configRelativePath": "generated/redis.conf",
+    "tcpPort": 0
+  },
+  "telemetry": {
+    "localJsonlRelativePath": "telemetry/sector9-spans.jsonl",
+    "otlpHttpEndpoint": "http://127.0.0.1:4318",
+    "collectorRequiredForActivation": false
+  }
+}

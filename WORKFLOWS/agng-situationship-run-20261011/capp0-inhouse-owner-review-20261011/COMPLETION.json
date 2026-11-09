@@ -1,0 +1,68 @@
+{
+  "schema": "capp0.situationship.inhouse-completion.v1",
+  "recordedAtUtc": "2026-10-11T17:51:57.642Z",
+  "status": "DIRECT_OWNER_REVIEW_DRAFT_COMPLETE",
+  "ownerInstruction": "no do  it in house yourself",
+  "author": "Capp0, current OpenAI Codex session",
+  "research": "RESEARCH.md",
+  "generations": "GENERATIONS.md",
+  "researchClaimCount": 20,
+  "generationEntryCount": 33,
+  "forms": {
+    "APHORISM": 16,
+    "APORIA": 4,
+    "META": 3,
+    "CLAIM": 3,
+    "PROTECTED_VOID": 2,
+    "GENERATED_VOID": 2,
+    "SHORT_ESSAY": 3
+  },
+  "outputs": [
+    {
+      "path": "RESEARCH.md",
+      "bytes": 26399,
+      "sha256": "919851792abca386342afe168e84e8e53e11f789312124752690cb55ec42734d"
+    },
+    {
+      "path": "GENERATIONS.md",
+      "bytes": 19976,
+      "sha256": "4a535e558d3d0be50d2fd90b27a66b07bc7eab2c8833ce88e823dff57e8a61ff"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2207,
+      "sha256": "e1cc3575e9065fb5f4714dbaeb4116e77b0bdfaf90332a0a234aa9c2b1868642"
+    },
+    {
+      "path": "PROVENANCE.json",
+      "bytes": 8408,
+      "sha256": "227e074245aead5ad7d4da4fe054fc2ea84904a99d067a5d8ab0cf0c9b836220"
+    },
+    {
+      "path": "VERIFY.mjs",
+      "bytes": 7200,
+      "sha256": "2f7eeab43a5719297a71623207d7cc290f638fc9a78485db2be04ebb5e4596d0"
+    }
+  ],
+  "proof": {
+    "command": "node WORKFLOWS/agng-situationship-run-20261011/capp0-inhouse-owner-review-20261011/VERIFY.mjs --candidate",
+    "exitCode": 0,
+    "checks": 318,
+    "failures": [],
+    "sourceChecks": 233,
+    "sourceFailures": [],
+    "output": "SELF_CHECK.json"
+  },
+  "meaning": "Direct analytical and literary writing is finished for Owner review. Mechanical checks are not semantic audit or runtime certification.",
+  "priorAenWorkflowCompleted": false,
+  "priorAenReceiptsRewritten": false,
+  "independentAuditPerformed": false,
+  "sourceEdited": false,
+  "canonEdited": false,
+  "permissionChanged": false,
+  "laneMessageSent": false,
+  "green": false,
+  "live": false,
+  "canonical": false,
+  "ownerReviewPending": true
+}

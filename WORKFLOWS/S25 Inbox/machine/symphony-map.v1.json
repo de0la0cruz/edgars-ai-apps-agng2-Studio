@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "COSMOS_IL_SYMPHONY_MAP",
+  "symphonyIs": "minimal-scheduler-runner",
+  "symphonyIsNot": ["social-network", "general-workflow-database"],
+  "map": {
+    "blocked_by": ["predicate", "barrier", "gate"],
+    "unblocks": ["successor", "unlocks"],
+    "parent_child": ["dependent"],
+    "needed_by_n": ["gate"],
+    "issue_done": "incoming-event-assigned-lane-regex-tagged-owner-processes"
+  },
+  "active_states": ["unseen", "peeked", "processing", "attesting"],
+  "handoff_states": ["capsules_emitted", "acked"],
+  "terminal_states": ["sealed"],
+  "pollSourceForRunner": "dispatchable-capsules-only",
+  "pollSourceForObservability": "inbox+incoming-frontiers",
+  "openingMailIsDispatch": false,
+  "workspace": "existing-agentastic-worktree",
+  "doubleIsolate": false
+}

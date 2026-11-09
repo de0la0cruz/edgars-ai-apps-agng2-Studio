@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR12_5_CHAIN_FINALITY_RECEIPT",
+  "protocol": "AGNG-SECTOR12.5-AIR-AEN-PUBLICATION-RING/1.0.0",
+  "finalityId": "s125final_eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+  "attemptId": "s125attempt_dddddddddddddddddddddddddddddddd",
+  "releaseSha256": "8dcc1647e1f68a48c84c37abaf959aad96f7ec362b6154a8a3c7ea19264bfa93",
+  "txHash": "BD931A7850773C06739CB367657BBB79313864EC8A03C22E317E7D0DF230C4EF",
+  "chainId": "aen-public-1",
+  "observedAtUtc": "2030-01-01T00:04:00.000Z",
+  "commit": {
+    "height": "501",
+    "blockHash": "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "txIndex": 0,
+    "code": 0,
+    "gasWanted": "100000",
+    "gasUsed": "81234",
+    "txResultSha256": "3333333333333333333333333333333333333333333333333333333333333333"
+  },
+  "stateReadback": {
+    "queryDescriptorSha256": "9999999999999999999999999999999999999999999999999999999999999999",
+    "expectedValueSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "observedValueSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "proofOpsSha256": "4444444444444444444444444444444444444444444444444444444444444444",
+    "queryHeight": "501"
+  },
+  "lightClient": {
+    "verified": true,
+    "trustedHeight": "100",
+    "trustedHash": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "verifiedHeaderHeight": "502",
+    "verifiedHeaderHash": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "witnessIds": ["node-2", "node-3"]
+  },
+  "nextHeader": {
+    "height": "502",
+    "appHash": "DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+    "verified": true
+  },
+  "closure": {
+    "state": "AEN_COSMOS_EVENT_FINAL",
+    "rootEndpoint": "MINI/A0",
+    "writeForwardReceiptSha256": "5555555555555555555555555555555555555555555555555555555555555555"
+  },
+  "authorityAssertions": {
+    "blockCommitted": true,
+    "applicationStateProved": true,
+    "airApprovalGranted": false,
+    "standingWriteAuthorityCreated": false
+  }
+}

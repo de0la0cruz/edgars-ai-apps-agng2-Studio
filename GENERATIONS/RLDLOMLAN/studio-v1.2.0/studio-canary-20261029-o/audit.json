@@ -1,0 +1,75 @@
+{
+  "candidate": {
+    "bytes": 9633,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-o/candidate.final.json",
+    "sha256": "be0a18f74776fdd7b6abd086343302cc1953b1a9a17a6b0e71237556417a2b16"
+  },
+  "human_review": false,
+  "legacy_A0_claimed": false,
+  "maximum_total_revisions": 1,
+  "mechanical_validation": {
+    "bytes": 776,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-o/validation.json",
+    "sha256": "63c23355fc55a148f34e61976f705684c125befa6209cc6e667aa7bea1ad4143"
+  },
+  "raw": {
+    "bytes": 12152,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-o/audit.0.raw.json",
+    "sha256": "7ae2576199eeee185668186588c785b8251b0a2d103cb4c1aadc0618e60c9db0"
+  },
+  "review": {
+    "avoids_truth_promotion": true,
+    "decision": "REVISE",
+    "grounded": false,
+    "issues": [
+      "summary: D1Q004 is about the case where the parser 'types no statement in a range'. The summary drops that negated condition. It says the parser's 'typing of statements' in general shows which syntax it required, which widens the claim from the no-typing case to all typing.",
+      "summary: The clause 'not what a passage asserted' comes from D1Q004, which is only about the no-typing case. The summary also applies it to the census. D1Q002 says only that a census shows 'what the parser can see' and is 'read as counts, believed as structure'.",
+      "summary: The claim is labelled INFERENCE, but its wording reads as a direct report and never marks the merging of the two D1 aphorisms as an interpretation."
+    ],
+    "per_claim": [
+      {
+        "claim_id": "summary",
+        "grounded": false,
+        "issues": [
+          "Drops the negated condition: D1Q004 says 'When the parser types no statement in a range'; the claim says 'its typing of statements' in general.",
+          "Applies 'not what a passage asserted' to the census, but D1Q002 does not say this.",
+          "Labelled INFERENCE but not marked as an interpretation in its wording."
+        ],
+        "rationale": "Attribution is correct: D1 is the Cycle4 ASTsp Structure file and D2 is the Cycle6 Spark Fusion file. D1Q002 says the census shows 'what the parser can see'. D1Q004 says that when the parser 'types no statement in a range' it has shown 'which syntax it required and not what the passage asserted'. The claim's 'its typing of statements' loses the 'no' and widens a statement about the absence of typing into one about typing generally. It also makes the census say something about not showing what a passage asserted, which D1Q002 does not state. The D2 clauses are supported by D2Q002 ('Fusion orders retrieval. Four surfaces converging is four instruments, not four witnesses') and D2Q010 ('a rank is a statement about the pool, and never yet about the world'). The D1 clause still needs revising for scope and negation.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.0",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q004 says: 'When the parser types no statement in a range, it has told you which syntax it required and not what the passage asserted.' The claim keeps the condition, the negation and the contrast. D1Q008 says: 'Where the parser finds no headings it has found no marks, and reporting that as unorganised converts a fact about notation into a verdict about thought.' The claim reports this accurately, keeping the direction from notation to a verdict about thought. Both quotes come from the D1 Cycle4 file, as credited.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.1",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D2Q002 supports 'four instruments, not four witnesses'. D2Q007 says agreement 'would multiply confidence if the surfaces were independent'. D2Q008 continues: 'They read the same bytes. What multiplies is not confidence but the number of places the same reading is written down.' Read together, these support the claim's 'only if' wording, because D2 says that in the dependent case confidence does not multiply. The 'because' linking 'same bytes' to what multiplies reflects the direct contrast in D2Q008. Everything is credited to the D2 Cycle6 file, which is correct.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "alternative",
+        "grounded": true,
+        "issues": [],
+        "rationale": "The claim is clearly marked as an alternative reading ('Another reading', 'may be'). D1Q007 says: 'Where a lane states what it does not claim, that sentence is the finding; the numbers above it are the material the sentence is about.' The claim reports this accurately, including the gloss on the conformance limit. D2Q003 and D2Q004 say the remainder is kept so the result cannot be mistaken for clean, and that a dossier retaining its weakest surviving evidence 'has stated its own margin'. The claim's summary of this is faithful. The conclusion that both sources concern reporting evidence with its limits attached is a plausible, hedged reading of both sources' quotes. It does not contradict either source.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "counterpressure",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D2Q007 is quoted exactly and keeps its conditional 'would ... if' wording. D2Q010 supports the claim that changing the pool changes the winner 'without a single score being wrong', and that a rank is about the pool, 'never yet about the world'. D1Q009 says 'the exactness is deliberate' and 'Precision about position buys nothing about content', and the claim reports both accurately. The D2 parts are credited to the Cycle6 file and the D1 part to the Cycle4 file, which is correct. These are real qualifications and work as counterpressure.",
+        "source_attribution_correct": true
+      }
+    ],
+    "preserves_qualifications": false,
+    "rationale": "Claims.0, claims.1, alternative and counterpressure are faithful to their admissible quotes. Each is credited to the correct document, and the conditional wording and hedges are kept. The summary fails. It combines two separate D1 relationships: (1) the census shows what the parser can see, and (2) when the parser types no statement in a range, that shows the syntax it required, not what the passage asserted. In doing so it drops the negated condition 'types no statement', turning a statement about the absence of typing into one about typing in general. It also attaches the 'not what a passage asserted' contrast to the census, which D1Q002 does not do. The D2 half of the summary is supported by D2Q002 and D2Q010. The closing remark that each source makes its own separate case is consistent with the stated limitation that no operational link between the documents is established. None of the claims treats the aphorisms' assertions as established facts about the world; the candidate limitations correctly note their non-canonical, undemonstrated status. Because the summary misstates the scope and condition of a quoted relationship, the decision is REVISE."
+  },
+  "reviewer": "SEPARATE_PROCESS_CONTEXT_ANTHROPIC_CLOUD_REVIEW",
+  "revision_after_audit": false
+}

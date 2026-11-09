@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/sector11/activation-record.schema.json",
+  "title": "Sector 11 triad-signed activation record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "protocol", "status", "topologySha256", "phase", "issuedAtUtc", "expiresAtUtc", "aenActivationPublicationId", "aenActivationPublicationSha256", "ownerAuthorizationSha256", "permittedKinds", "maximumConcurrentWakePerEndpoint", "modelKeepalivePromptsAllowed", "signatures"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR11_ACTIVATION_RECORD"},
+    "protocol": {"const": "AGNG-SECTOR11-DUAL-HOST-MIRROR/1.0.0"},
+    "status": {"const": "AEN_ADMITTED_ACTIVE"},
+    "topologySha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "phase": {"enum": ["ROOTS_ONLY", "ALL_ENDPOINTS"]},
+    "issuedAtUtc": {"type": "string", "format": "date-time"},
+    "expiresAtUtc": {"type": "string", "format": "date-time"},
+    "aenActivationPublicationId": {"type": "string", "minLength": 1, "maxLength": 256},
+    "aenActivationPublicationSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "ownerAuthorizationSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "permittedKinds": {"const": ["TASK_PROPOSAL", "RESULT_PROPOSAL", "PEACH_EXACT_BYTES_PROPOSAL", "PEACH_LOCAL_RECEIPT"]},
+    "maximumConcurrentWakePerEndpoint": {"const": 1},
+    "modelKeepalivePromptsAllowed": {"const": false},
+    "signatures": {"type": "array", "minItems": 3, "maxItems": 3}
+  }
+}

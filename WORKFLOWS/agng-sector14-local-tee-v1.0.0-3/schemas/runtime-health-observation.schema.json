@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.agng.local/sector14/1.0.0/runtime-health-observation.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema", "state", "health_sequence", "previous_observation_digest",
+    "binding_id", "host_binding_digest", "runtime_binding_digest",
+    "cutover_preparation_digest", "observed_runtime_config_file_sha256",
+    "observed_coordinator_program_arguments_sha256",
+    "observed_watchdog_program_arguments_sha256", "observed_g0_writer_binding_digest",
+    "mismatch_fields", "observed_boot_session_id", "observed_monotonic_ns",
+    "observed_utc", "health_validator_digest"
+  ],
+  "properties": {
+    "schema": {"const": "agng.sector14.runtime-health-observation.v1"},
+    "state": {"enum": ["DRIFTED", "RECOVERED"]},
+    "health_sequence": {"$ref": "#/$defs/positiveDecimal"},
+    "previous_observation_digest": {"oneOf": [{"const": "GENESIS"}, {"$ref": "#/$defs/digest"}]},
+    "binding_id": {"$ref": "#/$defs/nonempty"},
+    "host_binding_digest": {"$ref": "#/$defs/digest"},
+    "runtime_binding_digest": {"$ref": "#/$defs/digest"},
+    "cutover_preparation_digest": {"$ref": "#/$defs/digest"},
+    "observed_runtime_config_file_sha256": {"$ref": "#/$defs/digest"},
+    "observed_coordinator_program_arguments_sha256": {"$ref": "#/$defs/digest"},
+    "observed_watchdog_program_arguments_sha256": {"$ref": "#/$defs/digest"},
+    "observed_g0_writer_binding_digest": {"$ref": "#/$defs/digest"},
+    "mismatch_fields": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"enum": [
+        "runtime_config_file_sha256", "coordinator_program_arguments_sha256",
+        "watchdog_program_arguments_sha256", "g0_writer_binding_digest"
+      ]}
+    },
+    "observed_boot_session_id": {"$ref": "#/$defs/nonempty"},
+    "observed_monotonic_ns": {"$ref": "#/$defs/decimal"},
+    "observed_utc": {"$ref": "#/$defs/utc"},
+    "health_validator_digest": {"$ref": "#/$defs/digest"}
+  },
+  "allOf": [
+    {
+      "if": {"type": "object", "required": ["state"], "properties": {"state": {"const": "RECOVERED"}}},
+      "then": {"type": "object", "properties": {"mismatch_fields": {"type": "array", "maxItems": 0}}},
+      "else": {"type": "object", "properties": {"mismatch_fields": {"type": "array", "minItems": 1}}}
+    },
+    {
+      "if": {"type": "object", "required": ["health_sequence"], "properties": {"health_sequence": {"const": "1"}}},
+      "then": {
+        "type": "object",
+        "properties": {
+          "previous_observation_digest": {"const": "GENESIS"},
+          "state": {"const": "RECOVERED"}
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "decimal": {"type": "string", "pattern": "^(0|[1-9][0-9]*)$"},
+    "positiveDecimal": {"type": "string", "pattern": "^[1-9][0-9]*$"},
+    "nonempty": {"type": "string", "minLength": 1},
+    "utc": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d{3})?Z$"}
+  }
+}

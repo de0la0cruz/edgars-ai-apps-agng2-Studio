@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.agng.local/sector14/1.0.0/boot-transition-reanchor-admission-receipt.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema", "protocol", "state", "bundle_digest", "stale_slot_directive_digest",
+    "stale_slot_directive_admission_receipt_digest", "successor_slot_directive_digest",
+    "successor_slot_directive_admission_receipt_digest",
+    "predecessor_aen_event_head_sequence", "predecessor_aen_event_head_digest",
+    "admission_event_id", "admission_event_sequence", "admission_event_hash",
+    "post_admission_aen_event_head_sequence", "post_admission_aen_event_head_digest",
+    "g0_writer_binding_digest", "transaction_mode", "pending_directive_cas",
+    "no_public_commitment"
+  ],
+  "properties": {
+    "schema": {"const": "agng.sector14.boot-transition-reanchor-admission-receipt.v1"},
+    "protocol": {"const": "AGNG-SECTOR14-BOOT-TRANSITION-REANCHOR-ADMISSION/1.0"},
+    "state": {"const": "BOOT_TRANSITION_REANCHOR_BUNDLE_ADMITTED_CURRENT"},
+    "bundle_digest": {"$ref": "#/$defs/digest"},
+    "stale_slot_directive_digest": {"$ref": "#/$defs/digest"},
+    "stale_slot_directive_admission_receipt_digest": {"$ref": "#/$defs/digest"},
+    "successor_slot_directive_digest": {"$ref": "#/$defs/digest"},
+    "successor_slot_directive_admission_receipt_digest": {"$ref": "#/$defs/digest"},
+    "predecessor_aen_event_head_sequence": {"$ref": "#/$defs/decimal"},
+    "predecessor_aen_event_head_digest": {"$ref": "#/$defs/digest"},
+    "admission_event_id": {"$ref": "#/$defs/nonempty"},
+    "admission_event_sequence": {"$ref": "#/$defs/positiveDecimal"},
+    "admission_event_hash": {"$ref": "#/$defs/digest"},
+    "post_admission_aen_event_head_sequence": {"$ref": "#/$defs/positiveDecimal"},
+    "post_admission_aen_event_head_digest": {"$ref": "#/$defs/digest"},
+    "g0_writer_binding_digest": {"$ref": "#/$defs/digest"},
+    "transaction_mode": {"const": "BEGIN_IMMEDIATE"},
+    "pending_directive_cas": {"const": "EXACT_PENDING_TO_CONSUMED"},
+    "no_public_commitment": {"const": true}
+  },
+  "$defs": {
+    "digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "decimal": {"type": "string", "pattern": "^(0|[1-9][0-9]*)$"},
+    "positiveDecimal": {"type": "string", "pattern": "^[1-9][0-9]*$"},
+    "nonempty": {"type": "string", "minLength": 1}
+  }
+}

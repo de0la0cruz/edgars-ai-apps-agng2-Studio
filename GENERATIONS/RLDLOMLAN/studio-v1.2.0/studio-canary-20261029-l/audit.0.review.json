@@ -1,0 +1,77 @@
+{
+  "candidate": {
+    "bytes": 7794,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-l/candidate.final.json",
+    "sha256": "ca7c53583d38e1d7d84dbebeec92f6680f9c29ed5646ae2366f7c912726549e7"
+  },
+  "raw": {
+    "bytes": 13084,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-l/audit.0.raw.json",
+    "sha256": "9816edd35a3372d816d935311ddd23acee3cdde0ae5b36dcfc3185d21c896b94"
+  },
+  "review": {
+    "avoids_truth_promotion": false,
+    "decision": "REVISE",
+    "grounded": false,
+    "issues": [
+      "alternative: the claim that D2 could be read as 'proposing fusion as a necessary method for corroboration' contradicts its own cited quote D2Q001 ('fusion≠corroboration').",
+      "alternative: saying 'both texts ... do not confirm or reject such interpretations' is false. D2's note rejects fusion-as-corroboration outright, and D1's note 'parser≠document; ... unmarked≠unordered' works against 'parsing is essential for structure'.",
+      "claims.1: drops the condition 'that share their input'. The source applies 'one instrument with four dials' only to instruments that share their input, and the claim moves that description onto 'fusion of four surfaces' in general.",
+      "summary: the closing clause 'Both warn against conflating technical outputs with truth' goes beyond the cited quotes. They say the census is 'believed as structure' and that agreement multiplies copies of a reading, not confidence. Neither cited quote mentions 'truth'.",
+      "summary: 'a public form' weakens the source's 'only public form', and 'not the document itself' rests only loosely on D1Q010 ('none of them were made by the writer').",
+      "limitations: most entries are generic statements that something is missing ('do not address', 'do not provide guidance', 'real-world contexts'). They point to no specific source qualification.",
+      "The draft leaves out substantive qualifications the sources state themselves, for example D1's 'the disclaimer is part of the finding' / 'unmarked≠unordered' and D2's 'seed≠result' / 'rank orders a pool'. It also gives no real alternative reading of either source."
+    ],
+    "per_claim": [
+      {
+        "claim_id": "summary",
+        "grounded": false,
+        "issues": [
+          "'Both warn against conflating technical outputs with truth' is not in the cited quotes; 'truth' expands their scope",
+          "'a public form' weakens 'only public form'",
+          "'not the document itself' rests only loosely on D1Q010"
+        ],
+        "rationale": "The D1 part matches D1Q002 ('the census is that theory's only public form — read as counts, believed as structure'), though it weakens 'only' to 'a'. The D2 part matches D2Q002 and keeps the shared-input condition ('instruments that share their input is one instrument with four dials'). The final clause claims both sources warn against conflating outputs with 'truth'. D1Q002 says the census is believed as structure, and D2Q008 says agreement multiplies copies of a reading, not confidence. Neither says anything about 'truth', so this PARAPHRASE goes beyond what the quotes say. Paths and titles match D1 and D2.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.0",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q002 says 'A parser is a theory of a document ... so the census is that theory's only public form — read as counts, believed as structure.' The claim keeps the subject (parser/census), the relationship (census as the theory's only public form) and the qualifier 'read as counts, believed as structure'. Leaving out 'with no way to state its own theory' does not change the meaning. The attribution to the D1 Cycle4 ASTsp Structure file is correct. D1Q003 is not needed.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.1",
+        "grounded": false,
+        "issues": [
+          "Drops the condition 'that share their input' from the 'one instrument with four dials' description",
+          "Moves the description from shared-input instruments onto 'fusion of four surfaces' in general"
+        ],
+        "rationale": "D2Q002 says 'Four surfaces converging is four instruments, not four witnesses — and the word for instruments that share their input is one instrument with four dials.' The single-instrument description depends on the shared-input condition. The claim drops that condition and applies the description to fusion of four surfaces directly. That changes the scope, and none of the claim's own quotes shows the four surfaces share input (that point is in D2Q008, which this claim cannot use). The second clause is properly supported by D2Q003 ('The remainder is kept so the result cannot be mistaken for clean'). Attribution to the D2 Cycle6 Spark Fusion file is correct.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "alternative",
+        "grounded": false,
+        "issues": [
+          "'D2 as proposing fusion as a necessary method for corroboration' contradicts D2Q001 'fusion≠corroboration'",
+          "'do not confirm or reject such interpretations' is false; D2's note explicitly rejects it",
+          "'parsing is essential for structure' runs against D1Q001 'parser≠document; unmarked≠unordered'",
+          "Calls the notes 'metadata', which wrongly makes the sources' explicit qualifications sound like neutral labels"
+        ],
+        "rationale": "An INFERENCE must not contradict the source roles it cites. D2Q001 says directly that 'fusion≠corroboration', so presenting fusion-for-corroboration as a possible reading of D2, and then saying the texts neither confirm nor reject it, contradicts the quote. D1Q001's 'parser≠document' and 'unmarked≠unordered' separate parser output from document organisation, which works against reading D1 as saying parsing is essential for structure. Paths match, but the claim reverses the relationship the quotes state.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "counterpressure",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D2Q007 says 'Agreement across surfaces would multiply confidence if the surfaces were independent', and D2Q008 says 'They read the same bytes. What multiplies is not confidence but the number of places the same reading is written down.' The claim keeps the conditional 'would ... if', the factual premise (same bytes) and the contrast ('not confidence but' copies of the reading). It is a faithful attributed paraphrase of the D2 Cycle6 Spark Fusion file.",
+        "source_attribution_correct": true
+      }
+    ],
+    "preserves_qualifications": false,
+    "rationale": "I checked each claim only against the quotes it was allowed to use. claims.0 and counterpressure are faithful attributed paraphrases. The other three claims fail. The 'alternative' INFERENCE contradicts its own cited notes: D2Q001 says 'fusion≠corroboration', yet the claim offers 'fusion as a necessary method for corroboration' as a possible reading, then says the texts 'do not confirm or reject' it. That is wrong for D2, and D1Q001 ('parser≠document; unmarked≠unordered') works against the D1 half too. claims.1 removes the shared-input condition that the 'one instrument with four dials' line depends on. The summary's last sentence turns the sources' narrower points about counts, structure and confidence into a general warning about 'truth' that the cited quotes do not state. The limitations section is mostly generic and misses qualifications the sources actually make. Source titles and paths match the D1/D2 labels in every claim, so the problems are about what is claimed, not about attribution."
+  }
+}

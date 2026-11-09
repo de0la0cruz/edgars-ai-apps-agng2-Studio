@@ -1,0 +1,33 @@
+GRAPHIFY ADOPTION FOR THIS CODEX SESSION — no restart, keep all context.
+
+G0 (Grok) already operated host install for this repo. You are a CONSUMER, not the installer.
+Do not fight mid-session self-auth for global installs; G0 handled that.
+
+1) Read repo-root notice:
+   GRAPHIFY_ADOPT_NOTICE.md
+   If missing, ask Owner for G0's reported path.
+
+2) Confirm:
+   test -f graphify-out/GRAPH_REPORT.md
+   head -n 50 graphify-out/GRAPH_REPORT.md
+
+3) Invoke convention for Codex is DOLLAR not slash:
+   $graphify .
+   Never use /graphify inside Codex.
+
+4) Search law for THIS session from now:
+   - Read GRAPH_REPORT.md before raw file search
+   - Prefer: graphify query "…" ; graphify path "A" "B" ; graphify explain "node"
+   - Open only named files
+   - Grep only after graph miss or Owner bypass
+
+5) If extraction misbehaves, note multi_agent may be required in ~/.codex/config.toml —
+   do not edit host config yourself if policy blocks it; report to Owner/G0.
+
+6) Do NOT restart. Do NOT wipe context. Do NOT install graphifyy unless CLI absent + Owner confirms.
+   Do NOT expand into domains/validators/contacts.
+
+7) Ack one line:
+   "Codex: Graphify adopted in-session. $graphify convention noted. Graph-first law on. Resuming prior work."
+
+Then continue previous task under graph-first search.

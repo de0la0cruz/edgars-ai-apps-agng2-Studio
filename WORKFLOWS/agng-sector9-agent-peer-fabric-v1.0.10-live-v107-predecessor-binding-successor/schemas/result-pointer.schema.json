@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:sector9:result-pointer:1.0",
+  "title": "Verified result-return pointer",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "receivedAtUtc", "recipientRoot", "producerRoot", "taskId", "resultEnvelopeSha256", "resultPath", "originalTaskEnvelopeSha256", "invocationPermitId", "semanticOutcomeEstablished", "custodyTransferred"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR9_RESULT_POINTER"},
+    "receivedAtUtc": {"type": "string", "format": "date-time"},
+    "recipientRoot": {"enum": ["C0", "A0", "G0"]},
+    "producerRoot": {"enum": ["C0", "A0", "G0"]},
+    "taskId": {"type": "string", "pattern": "^s9task_[0-9a-f]{32}$"},
+    "resultEnvelopeSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "resultPath": {"type": "string", "minLength": 1, "maxLength": 2048},
+    "originalTaskEnvelopeSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "invocationPermitId": {"type": "string", "pattern": "^s9permit_[0-9a-f]{32}$"},
+    "semanticOutcomeEstablished": {"const": false},
+    "custodyTransferred": {"const": false}
+  }
+}

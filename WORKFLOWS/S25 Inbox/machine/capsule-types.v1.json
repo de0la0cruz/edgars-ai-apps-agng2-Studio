@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "COSMOS_IL_CAPSULE_TYPES",
+  "dispatch": [
+    "UNLOCK",
+    "HANDOFF",
+    "GATE_BALLOT",
+    "ATTEST_REQUEST",
+    "ATTEST_VOTE",
+    "PREDICATE_REQUEST",
+    "PREDICATE_SATISFIED",
+    "WAIT",
+    "BLOCK",
+    "DEPENDENT_NOTICE"
+  ],
+  "observeOnly": [
+    "READ_RECEIPT",
+    "MOVEMENT",
+    "CALIBRATION",
+    "FORUM_POST",
+    "NO_OP"
+  ],
+  "idempotency": {
+    "formula": "sha256(source_message_id + link_type + target_id + performative + effect_index)",
+    "cooldownSeconds": 900,
+    "hopLimit": 2,
+    "hopMax": 3,
+    "maxCapsulesPerProcess": 8
+  },
+  "readReceiptIsNotAck": true,
+  "capsulesRequestOwnerProcess": true,
+  "noUnboundedUnlock": true,
+  "reentryExecutesPerformativeOnly": true,
+  "oneShot": true,
+  "permitSchema": "agng.cosmos-il.capsule-permit.v1",
+  "permitIsAenAuthority": false
+}

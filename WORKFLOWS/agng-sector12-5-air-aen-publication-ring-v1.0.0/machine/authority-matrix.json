@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR12_5_MACHINE_AUTHORITY_MATRIX",
+  "protocol": "AGNG-SECTOR12.5-AIR-AEN-PUBLICATION-RING/1.0.0",
+  "roles": {
+    "AIR_LANE": {"authorAllowlistedProposal": true, "approve": false, "holdSignerKey": false, "sign": false, "broadcastExactReleasedTxRawOnce": true, "modifyTxRaw": false, "writeMiniWorktree": false, "writeMiniAenDatabase": false},
+    "MINI_COUNTERPART": {"verifyExactAirProposal": true, "rerouteCrossRole": false, "approveIfRootAndDomainAccountable": true},
+    "MINI_DOMAIN_ROOT": {"approveOwnDomain": true, "approveOtherDomainWithoutHandoff": false, "materializeSignAndOneShotBroadcastAdmission": true, "closeFinality": true},
+    "MINI_SIGNER_ADAPTER": {"chooseTransaction": false, "approve": false, "holdSignerKey": true, "signExactApprovedSignDoc": true, "issueExactTxRawRelease": true, "broadcast": false},
+    "SECTOR11_RELAY": {"durableTransport": true, "mintApproval": false, "mintPublicationAuthority": false, "holdSignerKey": false},
+    "COMETBFT_VALIDATORS": {"consensusCommit": true, "agngRootApproval": false}
+  },
+  "domainApprovers": {"A": "MINI/A0", "C": "MINI/C0", "G": "MINI/G0"}
+}

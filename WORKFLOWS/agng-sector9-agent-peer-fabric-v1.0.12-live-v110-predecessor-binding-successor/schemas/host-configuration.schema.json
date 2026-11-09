@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:sector9:host-configuration:1.0",
+  "title": "Sector 9 host-bound configuration",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "status", "protocol", "a2aProtocolVersion", "baseProtocol", "host", "successor", "expectedAen", "agentastic", "redis", "telemetry"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR9_HOST_CONFIGURATION"},
+    "status": {"const": "INSTALL_CANDIDATE_NOT_ACTIVE"},
+    "protocol": {"const": "AGNG-SECTOR9-PEER-FABRIC/1.0.0"},
+    "a2aProtocolVersion": {"const": "1.0"},
+    "baseProtocol": {"const": "AEN-TRIAD/1.0.0"},
+    "host": {
+      "type": "object", "additionalProperties": false,
+      "required": ["computerName", "osUser", "minimumMacosMajor", "minimumNode", "worktreeAbsPath", "packageRelativePath", "runtimeRootAbsPath", "launchAgentsAbsPath"],
+      "properties": {
+        "computerName": {"const": "Edgars-Air"},
+        "osUser": {"const": "edgardelacruz"},
+        "minimumMacosMajor": {"const": 14},
+        "minimumNode": {"const": "22.13.0"},
+        "worktreeAbsPath": {"const": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2"},
+        "packageRelativePath": {"const": "WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.12-live-v110-predecessor-binding-successor"},
+        "runtimeRootAbsPath": {"const": "/Users/edgardelacruz/.agng/s9"},
+        "launchAgentsAbsPath": {"const": "/Users/edgardelacruz/Library/LaunchAgents"}
+      }
+    },
+    "successor": {
+      "const": {
+        "predecessorPackageVersion": "1.0.10",
+        "predecessorRuntimeRootAbsPath": "/Users/edgardelacruz/.agng/s9",
+        "predecessorPackageManifestSha256": "3b09021f786ec5da2f4448f7df683826d9051328209a90490474a284d8cb66c3",
+        "predecessorInstallReceiptSha256": "5758b0aae812c621cbc2491f6bfe8dd40457b7e1281fdb84f32b47b2aabe8a93",
+        "predecessorLaunchAgentDigests": {
+          "local.agng.sector9.redis": "1d0df6fdf2e12cb348995323e191236db83a708d51d140de8287109e2a397738",
+          "local.agng.sector9.c0": "ed465b864c78cc5259de942c70a5502f649c57e9e0d97ebfeb8a97d85af34679",
+          "local.agng.sector9.a0": "bebcc7598d65e442bfb93e3b61ab57fbe716d98c9f57918da04a2a177f4ce549",
+          "local.agng.sector9.g0": "71e503727a6beb46e7a7fb15cf45e7c252736377956a92ae395cb4d09e26679f"
+        },
+        "mustProveAllLaunchAgentsInactive": true,
+        "preservePredecessorRuntime": true
+      }
+    },
+    "expectedAen": {
+      "type": "object", "additionalProperties": false,
+      "required": ["epochIdAtAuthoring", "fenceAtAuthoring", "mustRereadCurrentStatus", "directSqliteWritesAllowed", "authorityPlane"],
+      "properties": {
+        "epochIdAtAuthoring": {"type": "string", "minLength": 1},
+        "fenceAtAuthoring": {"type": "integer", "minimum": 1},
+        "mustRereadCurrentStatus": {"const": true},
+        "directSqliteWritesAllowed": {"const": false},
+        "authorityPlane": {"const": "EXISTING_AEN_MCP_ONLY"}
+      }
+    },
+    "agentastic": {
+      "type": "object", "additionalProperties": false,
+      "required": ["appInstanceSubject", "observedProcessInstanceHint", "resolveLiveInstanceEveryStart", "devCliCandidates", "roots", "a1"],
+      "properties": {
+        "appInstanceSubject": {"const": "98C04EC8-C271-4A5E-8179-FCA33F789026"},
+        "observedProcessInstanceHint": {"type": "integer", "minimum": 1},
+        "resolveLiveInstanceEveryStart": {"const": true},
+        "devCliCandidates": {"const": ["/usr/local/bin/dev", "/opt/homebrew/bin/dev", "/Users/edgardelacruz/.local/bin/dev", "/Users/edgardelacruz/.agentastic/bin/dev"]},
+        "roots": {
+          "type": "object", "additionalProperties": false,
+          "required": ["C0", "A0", "G0"],
+          "properties": {
+            "C0": {"$ref": "#/$defs/c0"},
+            "A0": {"$ref": "#/$defs/a0"},
+            "G0": {"$ref": "#/$defs/g0"}
+          }
+        },
+        "a1": {"const": {"terminalId": "612102C2-CF69-4FF1-9047-79B3168E6129", "status": "EXTRA_TRIAD_NONROOT_NOT_A_SECTOR9_PEER_V1"}}
+      }
+    },
+    "redis": {
+      "const": {
+        "serverCandidates": ["/opt/homebrew/bin/redis-server", "/usr/local/bin/redis-server"],
+        "cliCandidates": ["/opt/homebrew/bin/redis-cli", "/usr/local/bin/redis-cli"],
+        "unixSocketRelativePath": "redis/sector9.sock",
+        "dataRelativePath": "redis/data",
+        "configRelativePath": "generated/redis.conf",
+        "tcpPort": 0
+      }
+    },
+    "telemetry": {"const": {"localJsonlRelativePath": "telemetry/sector9-spans.jsonl", "otlpHttpEndpoint": "http://127.0.0.1:4318", "collectorRequiredForActivation": false}}
+  },
+  "$defs": {
+    "c0": {"const": {"terminalId": "1BAB5740-A4A2-41E8-B91D-2C60BADD55CC", "endpointSubject": "agentastic://98C04EC8-C271-4A5E-8179-FCA33F789026/1BAB5740-A4A2-41E8-B91D-2C60BADD55CC/C0", "providerLabelNonAuthoritative": "codex", "peerPort": 8790}},
+    "a0": {"const": {"terminalId": "B0FD05BA-A5BF-4AEC-9A23-4FA13A513DB1", "endpointSubject": "agentastic://98C04EC8-C271-4A5E-8179-FCA33F789026/B0FD05BA-A5BF-4AEC-9A23-4FA13A513DB1/A0", "providerLabelNonAuthoritative": "claude", "peerPort": 8791}},
+    "g0": {"const": {"terminalId": "D94C140A-FE85-4DB5-BDE0-BDD41115AC12", "endpointSubject": "agentastic://98C04EC8-C271-4A5E-8179-FCA33F789026/D94C140A-FE85-4DB5-BDE0-BDD41115AC12/G0", "providerLabelNonAuthoritative": "grok", "peerPort": 8792}}
+  }
+}

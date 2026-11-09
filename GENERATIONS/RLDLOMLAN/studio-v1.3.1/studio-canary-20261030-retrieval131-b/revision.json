@@ -1,0 +1,19 @@
+{
+  "critique": {
+    "bytes": 5730,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-b/critique.json",
+    "sha256": "12fa1f0fa1f72d23fcad722f524f10ad090a76fa526c084ad5397c283b0b2e02"
+  },
+  "final": {
+    "bytes": 10610,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-b/candidate.final.json",
+    "sha256": "a5460b331cc85b3b61d17f4bf4a54e95fcb43bc1a73d5477b27440938d88cfef"
+  },
+  "initial": {
+    "bytes": 10610,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-b/candidate.json",
+    "sha256": "a5460b331cc85b3b61d17f4bf4a54e95fcb43bc1a73d5477b27440938d88cfef"
+  },
+  "maximum_revisions": 1,
+  "revision_performed": false
+}

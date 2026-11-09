@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/custody-event.v1.json",
+  "title": "Sector 10 WRITE_FORWARD journal event",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "sequence", "previousEventHash", "eventClass", "bootId", "observedAtUtc", "payload", "eventHash"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR10_CUSTODY_EVENT"},
+    "sequence": {"type": "integer", "minimum": 1},
+    "previousEventHash": {"$ref": "#/$defs/sha256"},
+    "eventClass": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]{1,95}$"},
+    "bootId": {"type": "string", "pattern": "^[A-Za-z0-9._:-]{8,128}$"},
+    "observedAtUtc": {"type": "string", "format": "date-time"},
+    "payload": {"type": "object"},
+    "eventHash": {"$ref": "#/$defs/sha256"}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"eventClass": {"const": "STATE_TRANSITION_COMMITTED"}}, "required": ["eventClass"]},
+      "then": {
+        "properties": {
+          "payload": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["operation", "resultSha256", "engineStateCheckpoint"],
+            "properties": {
+              "operation": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]{1,127}$"},
+              "resultSha256": {"$ref": "#/$defs/sha256"},
+              "commandReceipt": {"type": "object"},
+              "engineStateCheckpoint": {"$ref": "engine-state-checkpoint-ref.schema.json"}
+            }
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {"sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

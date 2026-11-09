@@ -1,0 +1,9 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "https://schemas.agng.local/sector14/1.0.0/aggregate-chain-finality-receipt.schema.json",
+  "type": "object", "additionalProperties": false,
+  "required": ["schema", "aggregate_commitment_digest", "status", "chain_id", "height", "block_hash", "app_hash", "tx_hash", "committed_code", "application_readback_verified", "header_app_hash_verified", "sector12_5_observed_at_utc", "sector12_5_binding_digest", "sector12_5_full_finality_receipt_digest", "sector12_5_validation_bundle_digest", "sector12_5_release_digest", "sector12_5_attempt_digest"],
+  "properties": {
+    "schema": {"const": "agng.sector14.aggregate-chain-finality-receipt.v1"}, "aggregate_commitment_digest": {"$ref": "#/$defs/digest"}, "status": {"const": "CHAIN_FINAL_GREEN"}, "chain_id": {"type": "string"}, "height": {"$ref": "#/$defs/decimal"}, "block_hash": {"$ref": "#/$defs/digest"}, "app_hash": {"$ref": "#/$defs/digest"}, "tx_hash": {"$ref": "#/$defs/digest"}, "committed_code": {"const": 0}, "application_readback_verified": {"const": true}, "header_app_hash_verified": {"const": true}, "sector12_5_observed_at_utc": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d{3})?Z$"}, "sector12_5_binding_digest": {"$ref": "#/$defs/digest"}, "sector12_5_full_finality_receipt_digest": {"$ref": "#/$defs/digest"}, "sector12_5_validation_bundle_digest": {"$ref": "#/$defs/digest"}, "sector12_5_release_digest": {"$ref": "#/$defs/digest"}, "sector12_5_attempt_digest": {"$ref": "#/$defs/digest"}
+  },
+  "$defs": {"digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "decimal": {"type": "string", "pattern": "^(0|[1-9][0-9]*)$"}}
+}

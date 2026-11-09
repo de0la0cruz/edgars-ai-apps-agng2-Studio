@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR12_5_COMPLETE_LIGHT_CLIENT_SOURCE_SUCCESSOR_POLICY",
+  "protocol": "AGNG-SECTOR12.5-AIR-AEN-PUBLICATION-RING/1.2.0",
+  "status": "SOURCE_SUCCESSOR_CANDIDATE_NOT_BOUND",
+  "enabled": false,
+  "predecessor": {
+    "path": "../agng-sector12-5-air-aen-publication-ring-v1.1.0",
+    "manifestSha256": "342304cced4e271bec27bb666e7337a1898886567f23590cc029a91117d851bf",
+    "mustRemainByteIntact": true
+  },
+  "runtimeSource": {
+    "sourceReferenceRoot": "var/agng-checkout-quarantine-20260828/var/desktop-intake/AIR-TO-MINI/unpack/aen/path1-node",
+    "sourceReferenceLockFileSha256": "0d5a1b0f5875f413043905c9415220c3fc185041b06b54440bafdc4392bda772",
+    "consensusApplicationSha256": "38eed41bfa134c4288b23e287425f88fd64ab612a8a508c0b0dbbf56216b738e",
+    "applicationModelSha256": "7043548b30f571021958e1770182c3dadd3d3427e358b1c9db095875d7b9b81e",
+    "transactionPolicySha256": "700024e6a28d6aaceed48dbab851a050d3c6c062f3b39a91512f5faa25a8b382",
+    "sourceReferenceIsNotLegacyAenNode": true
+  },
+  "lightClient": {
+    "implementation": "CometBFT/v1.0.1",
+    "verificationMode": "SEQUENTIAL",
+    "trustingPeriodSeconds": 86400,
+    "primaryRequired": 1,
+    "witnessesRequired": 2,
+    "httpsOnly": true,
+    "distinctNormalizedEndpoints": true,
+    "reportEvidenceDisabled": true,
+    "failClosed": true,
+    "completeLightClient": false
+  },
+  "publicationRing": {
+    "offlineCheckpointAgeSeconds": 1209600,
+    "checkpointRefreshMaxSeconds": 86400,
+    "constantIsNotLightClientTrustingPeriod": true
+  },
+  "authority": {
+    "packageMayMintPermit": false,
+    "packageMaySign": false,
+    "packageMayBroadcast": false,
+    "publicGatewayMayBroadcast": false,
+    "packageMayRestartValidator": false
+  },
+  "privacy": {
+    "commitmentDigestsOnly": true,
+    "corpusBodyAllowed": false,
+    "promptAllowed": false,
+    "credentialAllowed": false,
+    "principalIdentityAllowed": false,
+    "arbitraryCommandAllowed": false
+  },
+  "proofBoundary": {
+    "sourceImplemented": true,
+    "ownerAcceptedCheckpointBound": false,
+    "liveVerificationPerformed": false,
+    "productInclusionProven": false,
+    "gate4Pass": false,
+    "green": false,
+    "live": false
+  }
+}

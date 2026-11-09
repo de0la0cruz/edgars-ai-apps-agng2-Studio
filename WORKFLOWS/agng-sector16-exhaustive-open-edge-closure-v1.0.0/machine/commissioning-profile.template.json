@@ -1,0 +1,31 @@
+{
+  "schema": "agng.sector16.commissioning-profile.v1",
+  "status": "TEMPLATE_NOT_LIVE_EVIDENCE",
+  "operation_id": "UNRESOLVED",
+  "package_sha256": "UNRESOLVED",
+  "prompt_sha256": "UNRESOLVED",
+  "project_root": "UNRESOLVED",
+  "run_root": "UNRESOLVED",
+  "source_snapshot_id": "UNRESOLVED",
+  "source_manifest_sha256": "UNRESOLVED",
+  "registry_sha256": "UNRESOLVED",
+  "role_map_sha256": "UNRESOLVED",
+  "owner_decision_profile_sha256": "UNRESOLVED",
+  "current_epoch": "UNRESOLVED",
+  "current_fence": "UNRESOLVED",
+  "chain_id": "UNRESOLVED",
+  "current_writer_bindings": [],
+  "parent_sector_statuses": [],
+  "active_session_ids": [],
+  "mgx": {
+    "identity": "UNRESOLVED",
+    "expires_at": "UNRESOLVED",
+    "retirement_receipt_sha256": "UNRESOLVED"
+  },
+  "attestation_assurance_profile": "HOST_ASSISTED_HARDWARE_BACKED_ATTESTATION_NOT_CONFIDENTIAL_TEE",
+  "rules": [
+    "Replace UNRESOLVED only with current host evidence.",
+    "A filled profile is a successor receipt; never edit this package template in place.",
+    "Package or directory presence is not a live-state proof."
+  ]
+}

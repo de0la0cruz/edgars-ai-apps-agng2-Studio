@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "1.2.0",
+  "documentClass": "AGNG_PEACH_WATCHER_BUILD_AND_TEST_EVIDENCE",
+  "packageId": "AGNG_ROOT_DESCENDANT_PEACH_INBOX_WATCHER_V1_2",
+  "executedAtUtc": "2026-08-12T08:48:14Z",
+  "toolchain": {
+    "node": "v24.14.0",
+    "platform": "linux-x86_64",
+    "jsonSchemaDraft": "2020-12",
+    "independentSchemaCompiler": "ajv-cli-5.0.0_with_ajv-formats-3.0.1"
+  },
+  "staticVerification": {
+    "nodeSyntaxCheckedScriptCount": 12,
+    "nodeSyntaxMismatchCount": 0,
+    "strictJsonParsedFileCount": 36,
+    "strictJsonMismatchCount": 0,
+    "draft202012CompiledSchemaCount": 25,
+    "schemaCompileMismatchCount": 0
+  },
+  "runtimeFixtureVerification": {
+    "selfTestTerminal": "PEACH_WATCHER_V1_2_SELF_TEST_GREEN",
+    "tests": {
+      "rootGateCurrent": true,
+      "childDelegationGateCurrent": true,
+      "knownBindingsA1G3CUR1": true,
+      "childToChildIncomingRoute": true,
+      "rootToChildIncomingRoute": true,
+      "childToRootIncomingRoute": true,
+      "sameRootInheritanceRoute": true,
+      "cursorChildIncomingRoute": true,
+      "flatChildInboxBridge": true,
+      "unregisteredChildRejected": true,
+      "childScopeExpansionRejected": true,
+      "noChildHandshakeOrCustodyMint": true,
+      "oneWatcherPerEndpointModel": true
+    },
+    "externalEffectCount": 0,
+    "secretMaterialIncluded": false
+  },
+  "hostSpecificTestsStillRequiredPerInstallingEndpoint": [
+    "actual accountable-root dual-end handshake/custody proof and independent verifier currentness",
+    "actual child registry and delegation receipt when endpointClass is CHILD",
+    "actual trust-root and concrete peer-endpoint route permissions",
+    "actual endpoint flat-inbox baseline and zero historical replay",
+    "actual resident endpoint-agent execution bridge",
+    "actual non-TTY root-child route canaries",
+    "actual crash/restart and unknown-effect reconciliation",
+    "actual idle CPU and filesystem-I/O measurement",
+    "actual per-endpoint supervisor install/restart and service-context path access",
+    "actual current unexpired ACTIVE heartbeat from each supervised PID",
+    "distinct independent installation audit"
+  ],
+  "installed": false,
+  "started": false,
+  "semanticEffectCount": 0,
+  "externalEffectCount": 0,
+  "secretMaterialIncluded": false
+}

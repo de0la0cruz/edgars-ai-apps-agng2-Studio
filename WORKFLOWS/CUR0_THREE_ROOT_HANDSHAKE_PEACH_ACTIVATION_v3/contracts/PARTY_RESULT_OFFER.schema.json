@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:cur0:party-result-offer:v3",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "resultOfferId", "workOrderOfferId", "actionId", "senderRoot", "recipientRoot", "senderEpoch", "resultClass", "resultPayloadSha256", "authoritativeReadbackSha256", "correlationId", "semanticIdempotencyKey", "issuedAtUtc", "expiresAtUtc", "acceptanceState", "semanticOutcomeClaimedByTransport", "secretMaterialIncluded"],
+  "properties": {
+    "schemaVersion": {"const": "3.0.0"},
+    "documentClass": {"const": "PARTY_TO_CUR0_RESULT_OFFER"},
+    "resultOfferId": {"type": "string", "minLength": 1},
+    "workOrderOfferId": {"type": "string", "minLength": 1},
+    "actionId": {"type": "string", "pattern": "^[A-Z0-9_]+$"},
+    "senderRoot": {"enum": ["A0", "C0", "G0"]},
+    "recipientRoot": {"const": "CUR0"},
+    "senderEpoch": {"type": ["string", "integer"]},
+    "resultClass": {"type": "string", "minLength": 1},
+    "resultPayloadSha256": {"$ref": "#/$defs/sha"},
+    "authoritativeReadbackSha256": {"$ref": "#/$defs/sha"},
+    "correlationId": {"type": "string", "minLength": 1},
+    "semanticIdempotencyKey": {"$ref": "#/$defs/sha"},
+    "issuedAtUtc": {"type": "string", "format": "date-time"},
+    "expiresAtUtc": {"type": "string", "format": "date-time"},
+    "acceptanceState": {"const": "PENDING_CUR0_RECEIVER"},
+    "semanticOutcomeClaimedByTransport": {"const": false},
+    "secretMaterialIncluded": {"const": false}
+  },
+  "$defs": {"sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

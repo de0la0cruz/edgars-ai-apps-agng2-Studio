@@ -1,0 +1,97 @@
+{
+  "schema": "agng.situationship.execution-receipt/1.0",
+  "created_at": "2026-10-11T18:03:31.271Z",
+  "legal_root": "C0",
+  "endpoint_subject": "agentastic://44AFE989-590C-49C5-91FC-2662076DA6FD/5EEDAC42-9329-4519-9F89-38E3A21134BD/C0",
+  "epoch_id": "epoch_local_20260813_9cb592af",
+  "epoch_fence": 1,
+  "run": "agng-situationship",
+  "workflow_id": "wf_fc3f2762f57d4d1e81f1de60a7256773",
+  "task_id": "task_a406e2574c9b4ac8ba57de1ec4352837",
+  "owner_approval_seq": 7750,
+  "custody_acceptance_seq": 7768,
+  "execution_start_seq": 7769,
+  "write_fence": 4458,
+  "decision": "DIRECT_UNAUDITED_DRAFTS_WRITTEN_AND_AUTHOR_CHECKED",
+  "terminal": "C0_DIRECT_UNAUDITED_RESEARCH_AND_GENERATIONS_WRITTEN_OWNER_REVIEW",
+  "manifest": {
+    "path": "DRAFT_MANIFEST.v1.json",
+    "sha256": "19b98a36e84785b5a8a83aec687833a0a02fd17f3032fb491cc0f6fc64c1238f"
+  },
+  "primary_outputs": [
+    {
+      "path": "CLAIM_LEDGER.v1.json",
+      "bytes": 35932,
+      "sha256": "160e5cfaa219c8a2ea45b773902214062141ebb7e540f67158c485d74247f912"
+    },
+    {
+      "path": "GENERATIONS.txt",
+      "bytes": 24949,
+      "sha256": "72004e98115750f84d9ea15bef276f8ef5c7b91a9084f06e98dd77973413a3e6"
+    },
+    {
+      "path": "RESEARCH.txt",
+      "bytes": 28287,
+      "sha256": "dcbb39fcc8a036de99cb9fbae5b3bb9af80e94954c3e41d86ea12fd8edbdae37"
+    }
+  ],
+  "generation_count": 36,
+  "research_claim_count": 32,
+  "validation": {
+    "draft_mechanical_checks": 498,
+    "draft_failures": 0,
+    "source_mechanical_checks": 233,
+    "source_failures": 0,
+    "selected_source_bytes_unchanged": true,
+    "unselected_source_bodies_hashed": false,
+    "archive_metadata_changes": []
+  },
+  "input_source_publication": {
+    "publication_id": "pub_6700bf56a3f747c4879f471af40b9cf6",
+    "payload_sha256": "331cd8dcf0c235a64bbc3e582c391e66706785a0042900793fb42b845bbfe312",
+    "a0_verified_seq": 7760,
+    "g0_verified_seq": 7766,
+    "transport_only": true
+  },
+  "status_boundaries": {
+    "provenance": [
+      "DIRECT_CODEX_OWNER_REVIEW_DRAFT",
+      "UNAUDITED",
+      "NOT_S26_AUDITED",
+      "NOT_CANONICAL",
+      "NOT_GRAPH_ADMITTED"
+    ],
+    "independent_research_audit": "DEFERRED_NOT_PERFORMED",
+    "independent_generation_audit": "DEFERRED_NOT_PERFORMED",
+    "original_audited_workflow_complete": false,
+    "g0_boundary_task_complete": false,
+    "configured_task_transport_quorum": 2,
+    "transport_quorum_for_this_result": "NOT_YET_REQUESTED_AT_RECEIPT_CREATION",
+    "ledger_task_state_at_receipt_creation": "RUNNING",
+    "semanticOutcomeEstablished": false,
+    "custodyTransferred": false,
+    "passClaimed": false,
+    "admitted": false,
+    "integrated": false,
+    "green": false,
+    "live": false,
+    "productGreen": false,
+    "productLive": false,
+    "path1Hold": true,
+    "runtime_stop": "STOP_THIS_AUDIT_BOUND_RUNTIME_SELECTION_NOT_DEFINED"
+  },
+  "effects": {
+    "source_writes": 0,
+    "registry_writes": 0,
+    "graph_rebuilds": 0,
+    "graph_exports": 0,
+    "engine_starts": 0,
+    "external_provider_calls": 0,
+    "external_provider_spend": 0,
+    "tty_injections": 0,
+    "icloud_copies": 0,
+    "public_postings": 0
+  },
+  "nextExact": "PUBLISH_DIRECT_DRAFT_RESULT_FOR_CONFIGURED_TRANSPORT_QUORUM_THEN_OWNER_REVIEW_NOT_AUDIT"
+}
+

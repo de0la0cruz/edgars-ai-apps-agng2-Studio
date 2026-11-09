@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.3.0",
+  "documentClass": "PEACH_ROOT_COREADER_BUILD_AND_TEST_EVIDENCE",
+  "status": "GREEN",
+  "generatedAtUtc": "2026-08-12T15:52:33.054Z",
+  "nodeVersion": "v24.14.0",
+  "syntaxCheckedScriptCount": 14,
+  "strictParsedJsonFileCount": 11,
+  "duplicateJsonKeyCount": 0,
+  "selfTest": {
+    "pass": true,
+    "terminal": "PEACH_ROOT_COREADER_V1_3_SELF_TEST_GREEN",
+    "tested": [
+      "BACKLOG_SCAN",
+      "P4_FILTER",
+      "IDEMPOTENT_RESTART",
+      "PRIORITY_PRESENTATION",
+      "PARALLEL_GATE",
+      "ATOMIC_EDGE_DEFER",
+      "SILENT_PARK_DETECTION",
+      "RECURSIVE_GENERATION",
+      "HEALTH_GREEN"
+    ],
+    "temporaryRootRemoved": true
+  },
+  "unauthorizedExternalEffectCount": 0,
+  "messageSuppliedCommandExecutionCount": 0,
+  "secretMaterialCount": 0
+}

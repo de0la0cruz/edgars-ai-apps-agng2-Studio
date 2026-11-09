@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.agng.local/sector14/1.0.0/runtime-config.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "activation_state", "effect_mode", "runtime_binding_digest", "node_runtime_executable_path", "node_runtime_executable_sha256", "node_runtime_code_requirement_sha256", "coordinator_adapter_module_path", "coordinator_adapter_module_sha256", "watchdog_adapter_module_path", "watchdog_adapter_module_sha256", "policy_candidate_path", "policy_candidate_digest", "policy_path", "policy_digest", "host_binding_path", "host_binding_digest", "loop_mode", "state_root", "staging_root", "writer_binding", "binding", "capabilities"],
+  "properties": {
+    "schema": {"const": "agng.sector14.runtime-config.v1"},
+    "activation_state": {"$ref": "#/$defs/mode"},
+    "effect_mode": {"enum": ["STAGING_ONLY", "LIVE_AEN_APPEND"]},
+    "runtime_binding_digest": {"$ref": "#/$defs/digest"},
+    "node_runtime_executable_path": {"$ref": "#/$defs/path"},
+    "node_runtime_executable_sha256": {"$ref": "#/$defs/digest"},
+    "node_runtime_code_requirement_sha256": {"$ref": "#/$defs/digest"},
+    "coordinator_adapter_module_path": {"$ref": "#/$defs/path"},
+    "coordinator_adapter_module_sha256": {"$ref": "#/$defs/digest"},
+    "watchdog_adapter_module_path": {"$ref": "#/$defs/path"},
+    "watchdog_adapter_module_sha256": {"$ref": "#/$defs/digest"},
+    "policy_candidate_path": {"$ref": "#/$defs/path"},
+    "policy_candidate_digest": {"$ref": "#/$defs/digest"},
+    "policy_path": {"$ref": "#/$defs/path"},
+    "policy_digest": {"$ref": "#/$defs/digest"},
+    "host_binding_path": {"$ref": "#/$defs/path"},
+    "host_binding_digest": {"$ref": "#/$defs/digest"},
+    "loop_mode": {"enum": ["DAEMON", "ONCE"]},
+    "state_root": {"$ref": "#/$defs/path"},
+    "staging_root": {"$ref": "#/$defs/path"},
+    "writer_binding": {
+      "type": "object", "additionalProperties": false,
+      "required": ["authority", "writer_identity_digest", "writer_binding_digest", "atomic_slot_commit", "store_scope"],
+      "properties": {
+        "authority": {"const": "MINI/G0"}, "writer_identity_digest": {"$ref": "#/$defs/digest"}, "writer_binding_digest": {"$ref": "#/$defs/digest"}, "atomic_slot_commit": {"const": true}, "store_scope": {"enum": ["SHADOW_STAGING", "CANONICAL_AEN"]}
+      }
+    },
+    "binding": {
+      "type": "object", "additionalProperties": false,
+      "required": ["mode", "activated", "host_binding_digest", "policy_digest", "g0_writer_binding_digest", "initial_cadence_anchor_monotonic_ns", "initial_cadence_boot_session_id", "adopted_aen_epoch_id", "minimum_aen_fence_anchor", "initial_aen_event_head_sequence", "initial_aen_event_head_digest", "chain_id", "trusted_minimum_height", "trusted_minimum_block_hash", "signer_key_fingerprint"],
+      "properties": {
+        "mode": {"$ref": "#/$defs/mode"}, "activated": {"const": true}, "host_binding_digest": {"$ref": "#/$defs/digest"}, "policy_digest": {"$ref": "#/$defs/digest"}, "g0_writer_binding_digest": {"$ref": "#/$defs/digest"}, "initial_cadence_anchor_monotonic_ns": {"$ref": "#/$defs/decimal"}, "initial_cadence_boot_session_id": {"type": "string", "minLength": 8}, "adopted_aen_epoch_id": {"type": "string", "minLength": 1}, "minimum_aen_fence_anchor": {"$ref": "#/$defs/decimal"}, "initial_aen_event_head_sequence": {"$ref": "#/$defs/decimal"}, "initial_aen_event_head_digest": {"$ref": "#/$defs/digest"}, "chain_id": {"type": "string", "minLength": 1}, "trusted_minimum_height": {"$ref": "#/$defs/decimal"}, "trusted_minimum_block_hash": {"$ref": "#/$defs/digest"}, "signer_key_fingerprint": {"$ref": "#/$defs/digest"}
+      }
+    },
+    "capabilities": {
+      "type": "object", "additionalProperties": false,
+      "required": ["live_aen_append", "public_chain_sign", "public_chain_publish", "public_chain_broadcast", "source_mutation"],
+      "properties": {"live_aen_append": {"type": "boolean"}, "public_chain_sign": {"const": false}, "public_chain_publish": {"const": false}, "public_chain_broadcast": {"const": false}, "source_mutation": {"const": false}}
+    }
+  },
+  "allOf": [
+    {"if": {"type": "object", "properties": {"activation_state": {"const": "SECTOR14_SHADOW_BOUND"}}}, "then": {"type": "object", "properties": {"effect_mode": {"const": "STAGING_ONLY"}, "writer_binding": {"type": "object", "properties": {"store_scope": {"const": "SHADOW_STAGING"}}}, "capabilities": {"type": "object", "properties": {"live_aen_append": {"const": false}}}}}},
+    {"if": {"type": "object", "properties": {"activation_state": {"const": "SECTOR14_ENFORCED"}}}, "then": {"type": "object", "properties": {"effect_mode": {"const": "LIVE_AEN_APPEND"}, "writer_binding": {"type": "object", "properties": {"store_scope": {"const": "CANONICAL_AEN"}}}, "capabilities": {"type": "object", "properties": {"live_aen_append": {"const": true}}}}}}
+  ],
+  "$defs": {
+    "mode": {"enum": ["SECTOR14_SHADOW_BOUND", "SECTOR14_ENFORCED"]},
+    "digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "decimal": {"type": "string", "pattern": "^(0|[1-9][0-9]*)$"},
+    "path": {"type": "string", "pattern": "^/"}
+  }
+}

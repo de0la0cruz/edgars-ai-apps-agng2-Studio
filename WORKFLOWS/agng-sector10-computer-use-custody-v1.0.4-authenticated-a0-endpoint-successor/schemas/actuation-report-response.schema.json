@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/actuation-report-response.v1.json",
+  "title": "Sector 10 broker actuation-report response",
+  "description": "Exact successful report response. reportReceiptSha256 is SHA-256 over every other response field.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["protocolVersion", "operation", "decision", "actionAuthorizationId", "actionId", "leaseId", "reservationId", "operationIntentSha256", "actionEnvelopeSha256", "expectedFocusDigestSha256", "fence", "batchIndex", "batchCount", "eventCount", "eventsPosted", "challengeNonce", "terminal", "leaseState", "nextBatchIndex", "reportReceiptSha256"],
+  "properties": {
+    "protocolVersion": {"const": "AGNG-SECTOR10-CUSTODY/1"},
+    "operation": {"const": "REPORT_ACTUATION_RESULT"},
+    "decision": {"const": "RECORDED"},
+    "actionAuthorizationId": {"type": "string", "pattern": "^actauth_[0-9a-f]{32}$"},
+    "actionId": {"type": "string", "pattern": "^act_[0-9a-f]{32}$"},
+    "leaseId": {"type": "string", "pattern": "^lease_[0-9a-f]{32}$"},
+    "reservationId": {"type": "string", "pattern": "^actres_[0-9a-f]{32}$"},
+    "operationIntentSha256": {"$ref": "#/$defs/sha256"},
+    "actionEnvelopeSha256": {"$ref": "#/$defs/sha256"},
+    "expectedFocusDigestSha256": {"$ref": "#/$defs/sha256"},
+    "fence": {"type": "integer", "minimum": 1, "maximum": 9007199254740991},
+    "batchIndex": {"type": "integer", "minimum": 0, "maximum": 63},
+    "batchCount": {"type": "integer", "minimum": 1, "maximum": 64},
+    "eventCount": {"type": "integer", "minimum": 1, "maximum": 1024},
+    "eventsPosted": {"type": "integer", "minimum": 0, "maximum": 1024},
+    "challengeNonce": {"type": "string", "pattern": "^[0-9a-f]{32}$"},
+    "terminal": {"enum": ["ACTUATION_BATCH_POSTED_AWAITING_READBACK", "ACTUATION_PARTIAL_OR_UNKNOWN_QUARANTINED"]},
+    "leaseState": {"enum": ["ACTIVE", "READING_BACK", "UNKNOWN_QUARANTINED"]},
+    "nextBatchIndex": {"type": "integer", "minimum": 0, "maximum": 64},
+    "reportReceiptSha256": {"$ref": "#/$defs/sha256"}
+  },
+  "$defs": {"sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

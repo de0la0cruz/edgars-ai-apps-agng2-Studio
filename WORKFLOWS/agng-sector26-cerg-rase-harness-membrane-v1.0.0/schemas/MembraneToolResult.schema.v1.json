@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector26/membrane-tool-result.v1.json",
+  "title": "MembraneToolResult",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "terminal", "request_sha256", "tool"],
+  "properties": {
+    "schema": {"const": "agng.sector26.membrane-tool-result.v1"},
+    "terminal": {
+      "enum": [
+        "EXACT_RESULT", "INSUFFICIENT_EVIDENCE", "BACKEND_UNBOUND",
+        "UNSUPPORTED_FORMAT", "LOCATOR_CANDIDATE_ONLY", "CITATION_MISMATCH",
+        "BOUNDARY_RISK", "RESOURCE_HOLD", "STALE_SNAPSHOT", "CUSTODY_HOLD",
+        "UNKNOWN_EFFECT", "CONFLICT"
+      ]
+    },
+    "request_sha256": {"$ref": "#/$defs/sha256"},
+    "tool": {"type": "string", "minLength": 1},
+    "payload": {"type": "object"},
+    "output_sha256": {"$ref": "#/$defs/sha256"},
+    "error": {"type": "string", "minLength": 1},
+    "resource_admission_sha256": {"$ref": "#/$defs/sha256"}
+  },
+  "oneOf": [
+    {
+      "properties": {"terminal": {"const": "EXACT_RESULT"}},
+      "required": ["payload", "output_sha256"],
+      "not": {"required": ["error"]}
+    },
+    {
+      "properties": {"terminal": {"not": {"const": "EXACT_RESULT"}}},
+      "required": ["error"],
+      "not": {"anyOf": [{"required": ["payload"]}, {"required": ["output_sha256"]}]}
+    }
+  ],
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+  }
+}

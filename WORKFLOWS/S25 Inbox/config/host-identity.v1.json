@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "COSMOS_IL_HOST_IDENTITY",
+  "role": "MINI",
+  "product": "AG:NG-2",
+  "hostname": "unknown3249AD9DABCF",
+  "worktreeAbsPath": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2",
+  "arch": "arm64",
+  "lastMeasured": {
+    "hw.memsize": "25769803776",
+    "hw.ncpu": "12",
+    "remeasureEverySession": true
+  },
+  "swapFence": "HOLDING_WHEN_USED_GE_8GIB",
+  "inferencePin": "qwen2.5:7b-instruct",
+  "doNotPull": ["qwen2.5:14b-instruct", "32B"]
+}

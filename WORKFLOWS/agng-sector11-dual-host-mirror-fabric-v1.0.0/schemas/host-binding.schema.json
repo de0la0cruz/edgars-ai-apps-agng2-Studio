@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/sector11/host-binding.schema.json",
+  "title": "Sector 11 host binding",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "protocol", "status", "hostRole", "computerName", "osUser", "worktreeAbsPath", "worktreeMode", "roleMapRelativePath", "roleMapSha256", "agentasticInstanceSubject", "transport", "sessions"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR11_HOST_BINDING"},
+    "protocol": {"const": "AGNG-SECTOR11-DUAL-HOST-MIRROR/1.0.0"},
+    "status": {"enum": ["BINDING_DRAFT_NOT_ACTIVE", "HOST_PROVED_NOT_ACTIVE"]},
+    "hostRole": {"enum": ["MINI", "AIR"]},
+    "computerName": {"type": "string", "minLength": 1, "maxLength": 255},
+    "osUser": {"type": "string", "pattern": "^[A-Za-z_][A-Za-z0-9._-]{0,63}$"},
+    "worktreeAbsPath": {"type": "string", "pattern": "^/"},
+    "worktreeMode": {"enum": ["CANONICAL", "DISPOSABLE_REPLICA"]},
+    "roleMapRelativePath": {"const": ".agentastic/role-map.v5-triad.json"},
+    "roleMapSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "agentasticInstanceSubject": {"type": "string", "minLength": 1, "maxLength": 512},
+    "transport": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["sshTarget", "sshPort", "preferredLink", "fallbackLink"],
+      "properties": {
+        "sshTarget": {"type": "string", "pattern": "^[A-Za-z0-9._-]+@[A-Za-z0-9._:-]+$"},
+        "sshPort": {"type": "integer", "minimum": 1, "maximum": 65535},
+        "preferredLink": {"const": "THUNDERBOLT_IP_OR_PRIVATE_WIRED_LAN"},
+        "fallbackLink": {"const": "TAILSCALE_DIRECT"}
+      }
+    },
+    "sessions": {
+      "type": "array",
+      "minItems": 9,
+      "maxItems": 9,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["logicalId", "terminalId", "endpointSubject", "providerLabelNonAuthoritative", "expectedAenRootId"],
+        "properties": {
+          "logicalId": {"type": "string", "pattern": "^[ACG][0-9]+$"},
+          "terminalId": {"type": "string", "format": "uuid"},
+          "endpointSubject": {"type": "string", "minLength": 1, "maxLength": 1024},
+          "providerLabelNonAuthoritative": {"type": "string", "minLength": 1, "maxLength": 64},
+          "expectedAenRootId": {"type": ["string", "null"], "enum": ["A0", "C0", "G0", null]}
+        }
+      }
+    }
+  }
+}

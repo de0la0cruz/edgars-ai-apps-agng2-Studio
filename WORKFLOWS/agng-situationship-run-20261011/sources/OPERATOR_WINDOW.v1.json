@@ -1,0 +1,21 @@
+{
+  "schema": "agng.situationship.source-windows/1.0",
+  "not_s26_h4_span": true,
+  "windows": [
+    {
+      "window_id": "C01-W2",
+      "witness_id": "C01",
+      "original_path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-owner-survey-20261011/execution-request-20261011/OWNER_SCOPE_TRANSCRIPTION.txt",
+      "source_sha256": "f9f57dc8f52fde027340f3821c61940100018dcb29b62718972fd9eaac36179e",
+      "offset_unit": "UTF8_BYTE",
+      "start_inclusive": 5462,
+      "end_exclusive": 7428,
+      "lf_line_start": 88,
+      "lf_line_end": 137,
+      "locator_kind": "SURVEY_SECTION_4_OPERATOR_AS_QUESTION_NOT_METAPHYSICAL_FACT",
+      "text": "4. Central operator — “fucking God into non-being”\nRetain the phrase:\n“fuck God into non-being”\nand its nominal form:\n“fucking God into non-being.”\nDo not sanitize away the conceptual problem.\nTreat the phrase as philosophical, literary, metaphorical, erotic-metaphysical, and non-literal.\nInvestigate whether the category God can be:\n* conceptually exhausted;\n* inverted;\n* stripped;\n* negated;\n* desacralized;\n* emptied;\n* passed through;\n* deprived of metaphysical sovereignty;\n* transformed into absence;\n* transformed into nothingness;\n* or reconstituted beyond its inherited name.\nThe following distinctions are required and must remain separate unless the research warrants connection:\n* God as being;\n* God as name;\n* God as metaphysical sovereign;\n* God as condition;\n* God as desire;\n* God as prohibition;\n* God as projection;\n* God as absence;\n* God as nothingness;\n* the Good beyond God.\nAlso preserve the distinction among:\n* removing a name;\n* denying a predicate;\n* dissolving an image;\n* rejecting a theological concept;\n* disproving an entity;\n* suspending judgment;\n* describing absence;\n* generating an apophatic remainder.\nA claim about one must not silently establish another.\nThe phrase “preceded the name” must not become an unmarked factual claim about cosmic chronology.\n“The Good beyond God” remains a philosophical proposal to investigate, not an established conclusion.\nThe governing question is:\nCan God be negated so completely that what remains is not simply atheism, but an encounter with the condition that preceded the name God?\nSecondary questions:\nIf God survives, what survives?\nIf God does not survive, what remains?\nIf the remainder is still called divine, what exactly was destroyed?\nThe purpose is not cheap blasphemy. It is to test whether divinity remains philosophically intelligible after reverence, distance, obedience, metaphysical privilege, and representational protection have been suspended.\n\n",
+      "text_sha256": "da4720910c577feac9ea257aac5b005b3e3c813bea5a1ab206b651e180b94234",
+      "span_id": "d393746a47ed9b681c150e061181faf3b6111d77f6eb51444de163e1c782932c"
+    }
+  ]
+}

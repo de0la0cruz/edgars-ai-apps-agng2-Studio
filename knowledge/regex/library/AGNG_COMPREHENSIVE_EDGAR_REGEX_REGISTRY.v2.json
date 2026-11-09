@@ -1,0 +1,3779 @@
+{
+  "schema_version": "agng-comprehensive-edgar-regex-registry-v2",
+  "registry_id": "agng-comprehensive-edgar-regex-registry",
+  "registry_version": "2.0.0",
+  "created": "2026-08-19",
+  "title": "COMPREHENSIVE EDGAR REGEX Registry",
+  "authorization": {
+    "basis": "owner_direct_instruction",
+    "authorized_on": "2026-08-19",
+    "instruction": "Archive the current live REGEX registry, then form the COMPREHENSIVE EDGAR REGEX from the 291 files in REGEX SOURCE. Use the two previous registries as input: the current live Suite/Registry, and the archived C01-C18 / prior corpus registry. Make it the most comprehensive thorough REGEX REGISTRY to date."
+  },
+  "register_discipline": {
+    "category_regex_or_anchored_cooccurrence": true,
+    "anchor_families": [
+      "AG:NG",
+      "para-real",
+      "monad",
+      "archive"
+    ],
+    "corpus_names_are_lexical_correspondences_not_truth_verdicts": true,
+    "no_fifteenth_category": true,
+    "no_generic_article_noun_promotion": true
+  },
+  "live_foundation": {
+    "kind": "regex_source_291",
+    "source_folder": "REGEX SOURCE",
+    "file_count": 291,
+    "path": "REGEX SOURCE",
+    "overlay_id": "regex-source-291-calibration",
+    "overlay_version": "2.0.0",
+    "overlay_sha256": "639f0204d6c9019d9536a553fa7f3ff383f660b2253f1d085bcbc0bfd31c47fa",
+    "overlay_bytes": 181206,
+    "overlay_path": "knowledge/regex/source-folder/regex-source-291-calibration.v1.json",
+    "corpus_bytes": 50494193,
+    "corpus_words": 8117256,
+    "corpus_unicode_logical_lines": 787499,
+    "carried_forward_from_28_file_foundation": 28,
+    "new_in_291_file_foundation": 263,
+    "sources": [
+      {
+        "filename": " DQ IV - VI - Existence Rendered in Questions 06Feb2025.txt",
+        "sha256": "d1229ba4ba1cf1226bfce4a95a1b025c57bf142dc0b5427aee809c02448db5bf",
+        "bytes": 197393,
+        "unicode_logical_line_count": 2867,
+        "word_count": 34764,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/ DQ IV - VI - Existence Rendered in Questions 06Feb2025.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "# Topology, Recursion, and the Problem of Speech Under Capture.txt",
+        "sha256": "a2761a93584fab5bc8cad5141f851fe32a49582bb34765020a86bf56a28a2a73",
+        "bytes": 18815,
+        "unicode_logical_line_count": 121,
+        "word_count": 2405,
+        "family": "philosophical_volume",
+        "path": "REGEX SOURCE/# Topology, Recursion, and the Problem of Speech Under Capture.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "1. Thunder from the Mountain 2. Chiles Rellenos 3. Triple Œdipus 4. Post-nut 5. SHIT SHE GOT ME HARD AGAIN, (wh)or(e) Annunciation of the Matrix Mother 6. I COME FOR RUTH, (wh)or(e) the Radiance of Unfollows 7. Stake of Ontogenic Truth.txt",
+        "sha256": "68cd0a830a651e543a866c9fda2f2e04747fa89becb41d006da50875a9baf3a6",
+        "bytes": 43540,
+        "unicode_logical_line_count": 1598,
+        "word_count": 7098,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/1. Thunder from the Mountain 2. Chiles Rellenos 3. Triple Œdipus 4. Post-nut 5. SHIT SHE GOT ME HARD AGAIN, (wh)or(e) Annunciation of the Matrix Mother 6. I COME FOR RUTH, (wh)or(e) the Radiance of Unfollows 7. Stake of Ontogenic Truth.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "19 Pages of Verse Tokenized Semantic Warfare and Deferred Truth.txt",
+        "sha256": "fd47fa48b10cd3a08f74888f22bc2f4210c5c9a8ff2e461654a0cdefe24f2c4a",
+        "bytes": 3495,
+        "unicode_logical_line_count": 119,
+        "word_count": 560,
+        "family": "poetry_volume",
+        "path": "REGEX SOURCE/19 Pages of Verse Tokenized Semantic Warfare and Deferred Truth.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "25 Cognitive Biases - Munger's List.txt",
+        "sha256": "75a11da44c802486bc6f65640aa48a730f0f684c5c07a42ba3cd1735eb3fb070",
+        "bytes": 2,
+        "unicode_logical_line_count": 2,
+        "word_count": 0,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/25 Cognitive Biases - Munger's List.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "27 prompts on energy. 2.txt",
+        "sha256": "cae6ceb8b708eb14103bb12bfe36b1db357c20e7e45692b15e59a59c80375d15",
+        "bytes": 121336,
+        "unicode_logical_line_count": 614,
+        "word_count": 20437,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/27 prompts on energy. 2.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "611 AM (Motion for Presence)  The Quantum Message.txt",
+        "sha256": "dc59da5698cbe5d9273af7c2f92e95478d3bbb723a04deb012a0c6e9aff58da1",
+        "bytes": 11257,
+        "unicode_logical_line_count": 279,
+        "word_count": 1968,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/611 AM (Motion for Presence)  The Quantum Message.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "8:15-8:16 Trauerfreude - Hölderlin’s Dialectic of Ecstasy and Abyss.txt",
+        "sha256": "5c182397ef9aeb99af8b0023da2c8320f048811621403a2820878b38fe51745e",
+        "bytes": 141678,
+        "unicode_logical_line_count": 3496,
+        "word_count": 23863,
+        "family": "philosophical_volume",
+        "path": "REGEX SOURCE/8:15-8:16 Trauerfreude - Hölderlin’s Dialectic of Ecstasy and Abyss.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "A Facebook Story in the Moonlit Abyss.txt",
+        "sha256": "1a6a4579ded292d64e63366c2790e2eb2e7cc51f8532814b814bba1533b792a5",
+        "bytes": 73829,
+        "unicode_logical_line_count": 1962,
+        "word_count": 12479,
+        "family": "book_segment_volume",
+        "path": "REGEX SOURCE/A Facebook Story in the Moonlit Abyss.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "A Log of Rume by NotGod. I would be hard-pressed, given only — & merely… 2.txt",
+        "sha256": "df64a0987fcfbc3f57a37ff921afc89463d8ad7b75711c9160f98bdb1867ee19",
+        "bytes": 13568,
+        "unicode_logical_line_count": 1,
+        "word_count": 2273,
+        "family": "notes_volume",
+        "path": "REGEX SOURCE/A Log of Rume by NotGod. I would be hard-pressed, given only — & merely… 2.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "A Manic Gospel of Aztec Blood and Cosmic Defiance Edgar’s Rant on….txt",
+        "sha256": "9e17acfc000594774f8db2686ae208b5f939252e32a79a5e60784bf2bb278bef",
+        "bytes": 130504,
+        "unicode_logical_line_count": 2262,
+        "word_count": 21598,
+        "family": "rant_volume",
+        "path": "REGEX SOURCE/A Manic Gospel of Aztec Blood and Cosmic Defiance Edgar’s Rant on….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "A Mirthful Energy, or a Phenomenology of Philosophizing .txt",
+        "sha256": "4bbf75f53cd74876100653a7c598912db0379a9a8e5d01bb8023e20549545680",
+        "bytes": 315062,
+        "unicode_logical_line_count": 742,
+        "word_count": 52361,
+        "family": "philosophical_volume",
+        "path": "REGEX SOURCE/A Mirthful Energy, or a Phenomenology of Philosophizing .txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "A Phenomenology of Philosophizing  4:2:2026 @ 11am to 4:23:2026 @ 5pm.txt",
+        "sha256": "490ecfcc8d655dc60b46fbae6f09e2435f43a901368abc4eed0aca2630232781",
+        "bytes": 1166155,
+        "unicode_logical_line_count": 7700,
+        "word_count": 192543,
+        "family": "philosophical_volume",
+        "path": "REGEX SOURCE/A Phenomenology of Philosophizing  4:2:2026 @ 11am to 4:23:2026 @ 5pm.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "A Picture of a Male Machine vol 1 Delacruz poetry 2May2025.txt",
+        "sha256": "06c2df45f5baa9bf805904d6f69c0279ea35906ee4cd3c87635bab93e4b40bba",
+        "bytes": 251511,
+        "unicode_logical_line_count": 13854,
+        "word_count": 40260,
+        "family": "poetry_volume",
+        "path": "REGEX SOURCE/A Picture of a Male Machine vol 1 Delacruz poetry 2May2025.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "A Plea for Mercy in the Scales of Justice.txt",
+        "sha256": "3a220d3af256cfae4e121c16e8fb52cc7d2d30cf2af9f572b383f39bfd7f2aea",
+        "bytes": 36942,
+        "unicode_logical_line_count": 914,
+        "word_count": 6212,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/A Plea for Mercy in the Scales of Justice.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "A Poetic Exegesis of Diamond Divinity and Suburban Haunts.txt",
+        "sha256": "f6f221774f696b4aeb90c76649efd2d8662a650c34fde11cff117b5fac528350",
+        "bytes": 35000,
+        "unicode_logical_line_count": 692,
+        "word_count": 6086,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/A Poetic Exegesis of Diamond Divinity and Suburban Haunts.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "A Radiant Crucible of Chaos and Cosmos Or, The Quantum Apotheosis….txt",
+        "sha256": "57871a6b460c402bd4f7f093d90e46d832eb7700f35b0d164332fb1c226976b2",
+        "bytes": 83590,
+        "unicode_logical_line_count": 1210,
+        "word_count": 13676,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/A Radiant Crucible of Chaos and Cosmos Or, The Quantum Apotheosis….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "A Radiant Crucifixion of Aristotle - A Mytho-Philosophical Rebellion Against the Logos.txt",
+        "sha256": "2b80b4f1e14436d23c162ab5f638d93fb3c7cdb6794d8899685284e73f730bad",
+        "bytes": 20408,
+        "unicode_logical_line_count": 203,
+        "word_count": 3366,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/A Radiant Crucifixion of Aristotle - A Mytho-Philosophical Rebellion Against the Logos.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "A Radiant Eruption of EDalígar’s Chaos.txt",
+        "sha256": "b97415b4295105c79c060fbd190f487eace6bba38780e86b292794e79fe836c2",
+        "bytes": 65841,
+        "unicode_logical_line_count": 1719,
+        "word_count": 10826,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/A Radiant Eruption of EDalígar’s Chaos.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "A Recursive Haunting Snail’s Smudge, Shrinking Horizons, and the… 2.txt",
+        "sha256": "c0d97a5339b0650d9b658c3f4c302ccb149f023cd9c3ca9451c92a297ba0ac8c",
+        "bytes": 29956,
+        "unicode_logical_line_count": 54,
+        "word_count": 5301,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/A Recursive Haunting Snail’s Smudge, Shrinking Horizons, and the… 2.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "A Sextych in Grief v.1 Delacruz poetry 25Apr2025.txt",
+        "sha256": "d1feafb6aebe692f1fb54272b7e00c60e438fc50ab8f1b70b90e3d633b658d22",
+        "bytes": 9242,
+        "unicode_logical_line_count": 599,
+        "word_count": 1655,
+        "family": "poetry_volume",
+        "path": "REGEX SOURCE/A Sextych in Grief v.1 Delacruz poetry 25Apr2025.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "A Sombre Crucible.txt",
+        "sha256": "ef050f330f42091a2e1d9bdcd8bccd42a1e5adf2545a3d108855896919f9bc45",
+        "bytes": 49696,
+        "unicode_logical_line_count": 1190,
+        "word_count": 8086,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/A Sombre Crucible.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "A Soul in Uncanny Tune. A keeper of cauldron flowing immortal tapestries….txt",
+        "sha256": "8bd2d42a63e2ec8eefeeab1aaa0406ee49e93f47cc5ee7293f494f8c63c23e93",
+        "bytes": 3297,
+        "unicode_logical_line_count": 162,
+        "word_count": 514,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/A Soul in Uncanny Tune. A keeper of cauldron flowing immortal tapestries….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "A Verbatim Verse on the Existential Ethics and Aesthetics of Grocery Bags, Woven with Cultural Critique and Personal Reflection .txt",
+        "sha256": "45d7d09843876ddd02f88f63e51354631a2b3e3fb8195552443b7b5608c5b938",
+        "bytes": 46057,
+        "unicode_logical_line_count": 1237,
+        "word_count": 7640,
+        "family": "poetry_volume",
+        "path": "REGEX SOURCE/A Verbatim Verse on the Existential Ethics and Aesthetics of Grocery Bags, Woven with Cultural Critique and Personal Reflection .txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "A Walk Beneath the Halo - Moonlit Musings on a Tuesday Night.txt",
+        "sha256": "4366ba27b4cde34950ccdbeda9384c557f2b1cb380db800d5fa18fdf92d64580",
+        "bytes": 6533,
+        "unicode_logical_line_count": 195,
+        "word_count": 1053,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/A Walk Beneath the Halo - Moonlit Musings on a Tuesday Night.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "A preamble to nothing in particular.txt",
+        "sha256": "770b8e63b34852e57a133c98b9ed85d7792a1c6f0d7dd30ad3b014b52ae9b257",
+        "bytes": 6368,
+        "unicode_logical_line_count": 6,
+        "word_count": 1049,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/A preamble to nothing in particular.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "ADVOCATUS DEI 4 poem detritus.txt",
+        "sha256": "9f3bad6b7f1b64d671cdd4136455440b38620cfda53ed409487189c300115802",
+        "bytes": 1125756,
+        "unicode_logical_line_count": 1252,
+        "word_count": 203261,
+        "family": "poetry_volume",
+        "path": "REGEX SOURCE/ADVOCATUS DEI 4 poem detritus.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Afterward Ghost-Maker’s Gospel – Neon Illuminations on Hamlet, Ulysses….txt",
+        "sha256": "17f54a529ff8e170a67f1eaf918c08fd3288f62f4496318e2e72e168e77e4df0",
+        "bytes": 36768,
+        "unicode_logical_line_count": 1202,
+        "word_count": 6022,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Afterward Ghost-Maker’s Gospel – Neon Illuminations on Hamlet, Ulysses….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Afterward Yeezy Wardrobe Codex – PU MaxiCoats, Slides, and Pendant….txt",
+        "sha256": "fe3045baba33161d95a594153e0704d3a4adc53ab66b507c68b5b5bfbb76f0e5",
+        "bytes": 58533,
+        "unicode_logical_line_count": 1938,
+        "word_count": 10434,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Afterward Yeezy Wardrobe Codex – PU MaxiCoats, Slides, and Pendant….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Against Calm and Conformity.txt",
+        "sha256": "9e6c7779f7ea8a3ed3a29ee361fafc6ae029b3b40f8fef0e00dbca8ba60c7935",
+        "bytes": 7444,
+        "unicode_logical_line_count": 194,
+        "word_count": 1155,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Against Calm and Conformity.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "An Ode to a Transgender Holiness - On the Limp Dick and Power in Cosmic Indifference .txt",
+        "sha256": "886d247109a1ee10688ec69c19beeabfec80fcce0730b7eaf7061cd5d312af4a",
+        "bytes": 142360,
+        "unicode_logical_line_count": 3663,
+        "word_count": 24657,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/An Ode to a Transgender Holiness - On the Limp Dick and Power in Cosmic Indifference .txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "AntiGod v1.txt",
+        "sha256": "a668f86a9f666b520f43f25823b65239e419d5f3bd3ca9c573b46088d392599a",
+        "bytes": 392974,
+        "unicode_logical_line_count": 6215,
+        "word_count": 54612,
+        "family": "antigod_volume",
+        "path": "REGEX SOURCE/AntiGod v1.txt",
+        "relation_to_archived_foundation": "carried_forward_from_28_file_foundation"
+      },
+      {
+        "filename": "AntiGod v2.txt",
+        "sha256": "a9004c349c0181c9c3158a2610787c78c56403490f2fa157aa546db2d076f837",
+        "bytes": 314432,
+        "unicode_logical_line_count": 4464,
+        "word_count": 46473,
+        "family": "antigod_volume",
+        "path": "REGEX SOURCE/AntiGod v2.txt",
+        "relation_to_archived_foundation": "carried_forward_from_28_file_foundation"
+      },
+      {
+        "filename": "AntiGod v3.txt",
+        "sha256": "8eb60023c19ae3b4795231d6dcf9619113bab67d60b5962cd3521fb595d90537",
+        "bytes": 172222,
+        "unicode_logical_line_count": 5634,
+        "word_count": 25759,
+        "family": "antigod_volume",
+        "path": "REGEX SOURCE/AntiGod v3.txt",
+        "relation_to_archived_foundation": "carried_forward_from_28_file_foundation"
+      },
+      {
+        "filename": "AntiGod v4.txt",
+        "sha256": "1e6a8c1f75d47eeae902fa6600c8258c1a92761deaf365931d5a482a35441677",
+        "bytes": 148540,
+        "unicode_logical_line_count": 6025,
+        "word_count": 22895,
+        "family": "antigod_volume",
+        "path": "REGEX SOURCE/AntiGod v4.txt",
+        "relation_to_archived_foundation": "carried_forward_from_28_file_foundation"
+      },
+      {
+        "filename": "AntiGod v5.txt",
+        "sha256": "ca3038e9a18fbaae13c87ce529cab707eccff7318bc48a0b135fc1d017ab34ec",
+        "bytes": 149761,
+        "unicode_logical_line_count": 5155,
+        "word_count": 22380,
+        "family": "antigod_volume",
+        "path": "REGEX SOURCE/AntiGod v5.txt",
+        "relation_to_archived_foundation": "carried_forward_from_28_file_foundation"
+      },
+      {
+        "filename": "Appendix A The Beholder’s Gospel.txt",
+        "sha256": "ed7e3c3aef3d4febcb6948c40b060341035052973b508dffe75043abc3fde620",
+        "bytes": 10380,
+        "unicode_logical_line_count": 300,
+        "word_count": 1769,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Appendix A The Beholder’s Gospel.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "As ‘tis of difficultance dense-immense.txt",
+        "sha256": "948cef9d3cee6ffd95e103ef5142241f01ffa80400b11adbd42f6b06c2f7c2fb",
+        "bytes": 5781,
+        "unicode_logical_line_count": 221,
+        "word_count": 938,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/As ‘tis of difficultance dense-immense.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Augenblick Transistor — The Ruby Refraction of a Lived Interface.txt",
+        "sha256": "561c4022dbbe9464102ae61d49f848c3bd83bb0a435ae48da38eae4dee8ab73b",
+        "bytes": 17916,
+        "unicode_logical_line_count": 49,
+        "word_count": 3176,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Augenblick Transistor — The Ruby Refraction of a Lived Interface.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "August 13.txt",
+        "sha256": "26ec36ff785c28e03eeebc1ed92a546f0b6d4b8a40239407d1cb3b4810db5895",
+        "bytes": 95966,
+        "unicode_logical_line_count": 639,
+        "word_count": 16497,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/August 13.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "August 14.txt",
+        "sha256": "f65312f567264bae274bc89aa7081fec0aa6160f309c9b523fcdc3b099662e3e",
+        "bytes": 116061,
+        "unicode_logical_line_count": 212,
+        "word_count": 20263,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/August 14.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "August 15.txt",
+        "sha256": "7c4b6caec14a6d97f28a404c802fb07f92f04b1689be7f207d704e0aa3ee5b84",
+        "bytes": 133131,
+        "unicode_logical_line_count": 270,
+        "word_count": 23103,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/August 15.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "August 16.txt",
+        "sha256": "251df0bf6ede49be4da2f75b7da7e142511f9941e6236376187cc0745bb867e4",
+        "bytes": 96791,
+        "unicode_logical_line_count": 98,
+        "word_count": 16935,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/August 16.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "August 17 - Ubiquintus’ Quantum Pornotheology - Rimbaud’s Ethereal Odyssey Through Galactic Weather and Manic Transcriptions.txt",
+        "sha256": "8ca9585f9419f424b7a874038c9e964a60765602b2943a922bfe4adca149183c",
+        "bytes": 143677,
+        "unicode_logical_line_count": 29,
+        "word_count": 25358,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/August 17 - Ubiquintus’ Quantum Pornotheology - Rimbaud’s Ethereal Odyssey Through Galactic Weather and Manic Transcriptions.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "August 18.txt",
+        "sha256": "b7c5b335bf9fbe6af322199b065ca0000c09978105095d9810dc47a715fd5ee3",
+        "bytes": 96460,
+        "unicode_logical_line_count": 56,
+        "word_count": 18166,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/August 18.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "August 19.txt",
+        "sha256": "760c41546f2513f0035a656bc8f5ce472606f65572c7811733f7f86e6a207df3",
+        "bytes": 161079,
+        "unicode_logical_line_count": 41,
+        "word_count": 27128,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/August 19.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "August 2.txt",
+        "sha256": "21ea04a8690a99fa92e49b365fe5f2caf2a369d607e7d5b1a82d658cb25111cb",
+        "bytes": 12228,
+        "unicode_logical_line_count": 1,
+        "word_count": 2248,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/August 2.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "August 20.txt",
+        "sha256": "8d08dc92161cdaeb8a9d54bbf3214e78210fe720734c6c349f0ad0430f704e97",
+        "bytes": 204393,
+        "unicode_logical_line_count": 659,
+        "word_count": 35540,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/August 20.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "August 21.txt",
+        "sha256": "ec346db9f2b9ffb587e0484c098d40191085ff46a66da6d2e97facb649d84092",
+        "bytes": 14896,
+        "unicode_logical_line_count": 10,
+        "word_count": 2460,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/August 21.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Author seed.txt",
+        "sha256": "29564437fc28925295b7bf5efcbf627272118f1e8133a39c0298f15742e81d18",
+        "bytes": 236577,
+        "unicode_logical_line_count": 3750,
+        "word_count": 35906,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Author seed.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Aztec Glossaliaic Pornotheological Ontophysics.txt",
+        "sha256": "0c2c88d0995561caa2f4e66b2529801b40fd83c6d7837d269ced652890192035",
+        "bytes": 5267,
+        "unicode_logical_line_count": 310,
+        "word_count": 781,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Aztec Glossaliaic Pornotheological Ontophysics.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Aztec PornoTheological Ontophysics Apr 16 2025 .txt",
+        "sha256": "9ff6afdfd06db4a44c43a174884d909575ce00e7b039f5bc5e6f34af7a6f138a",
+        "bytes": 106499,
+        "unicode_logical_line_count": 3727,
+        "word_count": 14952,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Aztec PornoTheological Ontophysics Apr 16 2025 .txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Blinged-Out Blue Dots - A Manic Uiological Odyssey from Subtle Flexes to Suburban Sidewalk Theologies 8:30:25 .txt",
+        "sha256": "817d2214c7a73c48afb7adf8726ebcd1ba59d10343b270a3e4c6409f3b2054fc",
+        "bytes": 151974,
+        "unicode_logical_line_count": 332,
+        "word_count": 25978,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Blinged-Out Blue Dots - A Manic Uiological Odyssey from Subtle Flexes to Suburban Sidewalk Theologies 8:30:25 .txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Book 1 - Notes - Scattered Light 9Feb25 ENG.txt",
+        "sha256": "f4c2e69096f2cf4e25a0914ed6d1d8a6a894d923bb9a5bcfda42beade35a54bd",
+        "bytes": 201533,
+        "unicode_logical_line_count": 4573,
+        "word_count": 35391,
+        "family": "notes_volume",
+        "path": "REGEX SOURCE/Book 1 - Notes - Scattered Light 9Feb25 ENG.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Book 2 - Margins of Thought - Notes and Other Recent Writings 10Feb25  ENG rev..txt",
+        "sha256": "2147eaf3fc64d17055d4bc4d97d27ae08143324f9fbdbf3a54292d9b55dc8505",
+        "bytes": 106721,
+        "unicode_logical_line_count": 2172,
+        "word_count": 18420,
+        "family": "notes_volume",
+        "path": "REGEX SOURCE/Book 2 - Margins of Thought - Notes and Other Recent Writings 10Feb25  ENG rev..txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Book 2 Handwritten Notes 03Feb2025 bilingual  .txt",
+        "sha256": "db1a2577a50257abec5f5ab56e124d28d642372256c37e041f19373b3a29790c",
+        "bytes": 115863,
+        "unicode_logical_line_count": 2495,
+        "word_count": 19385,
+        "family": "notes_volume",
+        "path": "REGEX SOURCE/Book 2 Handwritten Notes 03Feb2025 bilingual  .txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Book 2 Handwritten Notes 03Feb2025 bilingual ESP base.txt",
+        "sha256": "9a5b7cf360305774e5acba13e107e56949c47e4024acbb1006464dc68b5fcdde",
+        "bytes": 118434,
+        "unicode_logical_line_count": 2516,
+        "word_count": 19789,
+        "family": "notes_volume",
+        "path": "REGEX SOURCE/Book 2 Handwritten Notes 03Feb2025 bilingual ESP base.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Book 3 - Notes Toward the Unwritten - Notes and Other Recent Writings 12Feb25.txt",
+        "sha256": "a99561986360da092550f569dd8ae260c15dab3822785c1849dcef5d3e79d43c",
+        "bytes": 99116,
+        "unicode_logical_line_count": 2743,
+        "word_count": 16570,
+        "family": "notes_volume",
+        "path": "REGEX SOURCE/Book 3 - Notes Toward the Unwritten - Notes and Other Recent Writings 12Feb25.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Book 3 Handwritten Notes Vestiges of a Shifting Mind 05Feb2025   Eng.txt",
+        "sha256": "c9f5147602f75ea97c03d2b133e3f2cfe4685533c61f90a99fe873ceb924b011",
+        "bytes": 86127,
+        "unicode_logical_line_count": 974,
+        "word_count": 13086,
+        "family": "notes_volume",
+        "path": "REGEX SOURCE/Book 3 Handwritten Notes Vestiges of a Shifting Mind 05Feb2025   Eng.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Book 4 - The Infinite Note - Notes and Other Recent Writings 12Feb25.txt",
+        "sha256": "63f3071d53a36170f8f2cad1810a8a92fb3e79240c706de3765eaecad9808a02",
+        "bytes": 115863,
+        "unicode_logical_line_count": 2583,
+        "word_count": 19764,
+        "family": "notes_volume",
+        "path": "REGEX SOURCE/Book 4 - The Infinite Note - Notes and Other Recent Writings 12Feb25.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Book 4 Handwritten Notes  Unfinished Currents 05Feb2025 Eng.txt",
+        "sha256": "f981aa2a2ddafb0ed143a75b20374b0586a11ab950d160a7c16b4159ce0f75e0",
+        "bytes": 133089,
+        "unicode_logical_line_count": 1919,
+        "word_count": 23110,
+        "family": "notes_volume",
+        "path": "REGEX SOURCE/Book 4 Handwritten Notes  Unfinished Currents 05Feb2025 Eng.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Book 5 Handwritten Notes 05Feb2025   .txt",
+        "sha256": "a7c311a3f4392709a3c3798908ffd94a4a5960e44a1875519423117c4a30f032",
+        "bytes": 106761,
+        "unicode_logical_line_count": 2261,
+        "word_count": 18607,
+        "family": "notes_volume",
+        "path": "REGEX SOURCE/Book 5 Handwritten Notes 05Feb2025   .txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Book 5 Handwritten Notes The Weight of Unspoken Words 05Feb2025    Eng.txt",
+        "sha256": "e49685dca36696ae5ef9578895d329e1e1f87e9ac6277c560e7394f98b0a66fa",
+        "bytes": 103340,
+        "unicode_logical_line_count": 2214,
+        "word_count": 18032,
+        "family": "notes_volume",
+        "path": "REGEX SOURCE/Book 5 Handwritten Notes The Weight of Unspoken Words 05Feb2025    Eng.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Book 6 Handwritten Notes 05Feb2025   .txt",
+        "sha256": "9cdd6d7b533a274909ff5cd7b97306d9b7b0d9d7572e8e8a87407d29698b3d7d",
+        "bytes": 122374,
+        "unicode_logical_line_count": 2361,
+        "word_count": 21016,
+        "family": "notes_volume",
+        "path": "REGEX SOURCE/Book 6 Handwritten Notes 05Feb2025   .txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Book 7 Handwritten Notes Errant Lines 05Feb2025   .txt",
+        "sha256": "40182143fb8d70a3d43bb80149cebd2019e9726d95be01aff54f30ab3867b887",
+        "bytes": 131230,
+        "unicode_logical_line_count": 2064,
+        "word_count": 23359,
+        "family": "rant_volume",
+        "path": "REGEX SOURCE/Book 7 Handwritten Notes Errant Lines 05Feb2025   .txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Book 8 Handwritten Notes The Last Traces of Vanishing Thought?05Feb2025  .txt",
+        "sha256": "3836b123108248526517dfb2224ea9acefca77e586982f29de3da0b33634a83e",
+        "bytes": 149640,
+        "unicode_logical_line_count": 3655,
+        "word_count": 26059,
+        "family": "notes_volume",
+        "path": "REGEX SOURCE/Book 8 Handwritten Notes The Last Traces of Vanishing Thought?05Feb2025  .txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Boreal Jest, Almost; or, The Walk.txt",
+        "sha256": "4eabdc37e7b4d1c6a04d21f1272bc5b2ef87e73c106c90706c0dbfc304735358",
+        "bytes": 17862,
+        "unicode_logical_line_count": 66,
+        "word_count": 3093,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Boreal Jest, Almost; or, The Walk.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Call with 9-8-8 Crisis Angel.txt",
+        "sha256": "96d228cb5aaa83cc17845bb254a7bbfd1a294f2773f8a3790580000910cb012c",
+        "bytes": 25973,
+        "unicode_logical_line_count": 606,
+        "word_count": 4508,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Call with 9-8-8 Crisis Angel.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Chiles Rellenos and Reconciliation.txt",
+        "sha256": "42a07944fa7013a2bae30b7104c8db0ab1fd590433ef626b4d89118e04a46d6e",
+        "bytes": 2384,
+        "unicode_logical_line_count": 76,
+        "word_count": 412,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Chiles Rellenos and Reconciliation.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Chora Obscura — The Substituted Ethic and the Spectacle of Male Undoing.txt",
+        "sha256": "f90ff8c40b3ba39358af76f1ea140dfeee185dc13b9d07375dd9752e9a53e37d",
+        "bytes": 2233,
+        "unicode_logical_line_count": 79,
+        "word_count": 338,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Chora Obscura — The Substituted Ethic and the Spectacle of Male Undoing.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Clearing the Cache From Zeros and Ones to the Chiral Deferral of….txt",
+        "sha256": "41e1243e4176b96eaa247411b56a277c56921fefd7cd835cf529289c89f351f4",
+        "bytes": 37944,
+        "unicode_logical_line_count": 91,
+        "word_count": 6726,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Clearing the Cache From Zeros and Ones to the Chiral Deferral of….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Comprehensive Symptom List 5-Nov.txt",
+        "sha256": "c3eef3a9a0bc45cd2a946cc6d69a48160963fbfeaf3c8fd871a2f93291dc20f5",
+        "bytes": 4002,
+        "unicode_logical_line_count": 56,
+        "word_count": 600,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Comprehensive Symptom List 5-Nov.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Conquérants masqués de lumière – Philosophes du dangereux Peut-être….txt",
+        "sha256": "46be3a4aadc398dfc08f124749eaa337f4d4686819e58b8cd6f1f1673c9b1663",
+        "bytes": 2410,
+        "unicode_logical_line_count": 55,
+        "word_count": 386,
+        "family": "rant_volume",
+        "path": "REGEX SOURCE/Conquérants masqués de lumière – Philosophes du dangereux Peut-être….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Conversation with yenice (Lyft) (final).txt",
+        "sha256": "baee13fb0aadc8bf279171b4db95f44998b12da384f1643be2dbee5e03cf5c36",
+        "bytes": 32507,
+        "unicode_logical_line_count": 326,
+        "word_count": 6209,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Conversation with yenice (Lyft) (final).txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Cosmic Glossolalia - Radiant Wounds of Starlit Speech.txt",
+        "sha256": "bec57ec426bbd13f0b7389bf13d569f4ae4eb214514844bbb9fcc9f95221358d",
+        "bytes": 141905,
+        "unicode_logical_line_count": 3470,
+        "word_count": 22468,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Cosmic Glossolalia - Radiant Wounds of Starlit Speech.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Cosmos of a Wandering Mind.txt",
+        "sha256": "3de363472cd543c4314b26b0fe9d48c51a217e5e61d7e9725e8bf84e33ac16a2",
+        "bytes": 15915,
+        "unicode_logical_line_count": 676,
+        "word_count": 2585,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Cosmos of a Wandering Mind.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Court Case notes .txt",
+        "sha256": "2f2debce08f33cb7843b1eb0a528ff164f7d40ca49e8f3a1d81f1f6280c1ec7d",
+        "bytes": 9117,
+        "unicode_logical_line_count": 87,
+        "word_count": 1694,
+        "family": "notes_volume",
+        "path": "REGEX SOURCE/Court Case notes .txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "DBT Journal April 2025.txt",
+        "sha256": "b65f42126b08fb9eb81097b185bd8bf8a0ff6bcc93582795424315a7d5e22a75",
+        "bytes": 45183,
+        "unicode_logical_line_count": 1934,
+        "word_count": 7982,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/DBT Journal April 2025.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "DQ I - Frenetic Heart 29Jan25.txt",
+        "sha256": "78e73124f30ddc2e39264ce621c15a4407b84c490b0a43a4c248a14c8056e56e",
+        "bytes": 222681,
+        "unicode_logical_line_count": 6829,
+        "word_count": 38753,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/DQ I - Frenetic Heart 29Jan25.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "DQ II - III - Litigating Sanity 04Feb25.txt",
+        "sha256": "4c786b67e9487edabc112bf661b5e02261ad526ff58b22c0028adb8e703ebdbf",
+        "bytes": 120129,
+        "unicode_logical_line_count": 2122,
+        "word_count": 20138,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/DQ II - III - Litigating Sanity 04Feb25.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "DQ II et ali prompts Nov 24 9Jan25.txt",
+        "sha256": "bf9694f89ee3f3a733e345e7cf78cfa0ecc0d9dd6a38e883c6a4d69c09a34384",
+        "bytes": 55030,
+        "unicode_logical_line_count": 571,
+        "word_count": 9439,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/DQ II et ali prompts Nov 24 9Jan25.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "DQ VI et ali Prompts Nov - Dec 24 8Jan25.txt",
+        "sha256": "9e31616094f878d82838783ea17e2af9b4af953c1c3e28d07af5f2ae3e832df6",
+        "bytes": 51349,
+        "unicode_logical_line_count": 346,
+        "word_count": 9228,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/DQ VI et ali Prompts Nov - Dec 24 8Jan25.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "DQ VII Prompts Dec 2025 8Jan225.txt",
+        "sha256": "ac74ad1f7cbc5821a157c6fc3b33f0430965331bc12bcf94b1aac40d1693bd5c",
+        "bytes": 176676,
+        "unicode_logical_line_count": 1173,
+        "word_count": 30242,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/DQ VII Prompts Dec 2025 8Jan225.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "DQ X Book 1 - 4 ANALYSIS 05Apr2025.txt",
+        "sha256": "22436da40d1f316f2c6d4da77721813aa7971c63dd6d1162be4db076f758436d",
+        "bytes": 331705,
+        "unicode_logical_line_count": 9956,
+        "word_count": 47829,
+        "family": "book_segment_volume",
+        "path": "REGEX SOURCE/DQ X Book 1 - 4 ANALYSIS 05Apr2025.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "DQ X Book 1 Dialogue Elucidations 31Mar2025 of..txt",
+        "sha256": "653671a4d9f31069822dd1446c9d29173994f9403de9f5b824d44baefb418e4c",
+        "bytes": 432363,
+        "unicode_logical_line_count": 2502,
+        "word_count": 70231,
+        "family": "book_segment_volume",
+        "path": "REGEX SOURCE/DQ X Book 1 Dialogue Elucidations 31Mar2025 of..txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "DQ X Book 1 Dialogue Elucidations 31Mar2025.txt",
+        "sha256": "2584284aabd70d16d06783beb3239a23a52d7ef2e579dc993829b48253e55448",
+        "bytes": 346818,
+        "unicode_logical_line_count": 1669,
+        "word_count": 57032,
+        "family": "book_segment_volume",
+        "path": "REGEX SOURCE/DQ X Book 1 Dialogue Elucidations 31Mar2025.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "DQ X Book 1 Loci 1 7 Articles 06Apr2025.txt",
+        "sha256": "5dfe738873b127b105d71a23b66adf19862a8cda900926a130a355d1289d998d",
+        "bytes": 37567,
+        "unicode_logical_line_count": 1638,
+        "word_count": 6185,
+        "family": "book_segment_volume",
+        "path": "REGEX SOURCE/DQ X Book 1 Loci 1 7 Articles 06Apr2025.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "DQ X Book 2 Dialogue Elucidations 31Mar2025.txt",
+        "sha256": "7c955c1de1a76565b53502f067c19affc4f2487341c6f2d0bbfc7f26be7e064c",
+        "bytes": 355433,
+        "unicode_logical_line_count": 3125,
+        "word_count": 56760,
+        "family": "book_segment_volume",
+        "path": "REGEX SOURCE/DQ X Book 2 Dialogue Elucidations 31Mar2025.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "DQ X Book 3 Dialogue Elucidations 04Apr2025.txt",
+        "sha256": "8ca1a6b83861217a59b26a35b835a823825e3f7cef63e507b48f2fd53c91431d",
+        "bytes": 381983,
+        "unicode_logical_line_count": 2962,
+        "word_count": 61723,
+        "family": "book_segment_volume",
+        "path": "REGEX SOURCE/DQ X Book 3 Dialogue Elucidations 04Apr2025.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "DQ X Book 4 Dialogue Elucidations 04Apr2025.txt",
+        "sha256": "88b76e3ccbb371c854e133683b193baf3c2bb62b6104ea7207dc257c70e38423",
+        "bytes": 324386,
+        "unicode_logical_line_count": 3102,
+        "word_count": 53545,
+        "family": "book_segment_volume",
+        "path": "REGEX SOURCE/DQ X Book 4 Dialogue Elucidations 04Apr2025.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "DQ X Voice Memos 30Mar2025 of..txt",
+        "sha256": "0f9e219fd589f588fbe36323a2b4c83b13b05bba74370587d48994befc562f13",
+        "bytes": 1147174,
+        "unicode_logical_line_count": 3080,
+        "word_count": 204524,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/DQ X Voice Memos 30Mar2025 of..txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "DQIXa - Fracture and Fire 18Mar2025.txt",
+        "sha256": "1c35946eaecb9afc17d5cfc5830eca2fb19d6992b52df8a0a3378f1ecd41367a",
+        "bytes": 298076,
+        "unicode_logical_line_count": 2976,
+        "word_count": 51287,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/DQIXa - Fracture and Fire 18Mar2025.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "DQIXb - Name 18Mar2025.txt",
+        "sha256": "1495d21ce7068d49c171697c981fc333aee12cd3413be975ba60fd1cd92b017b",
+        "bytes": 456777,
+        "unicode_logical_line_count": 4170,
+        "word_count": 76018,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/DQIXb - Name 18Mar2025.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "DQIXc - The Book of Heights 18Mar2025.txt",
+        "sha256": "6de9892eafa4228d0801a79128f6b14408b9fea94345cfa74d420a953e03ad69",
+        "bytes": 310336,
+        "unicode_logical_line_count": 2003,
+        "word_count": 49665,
+        "family": "book_segment_volume",
+        "path": "REGEX SOURCE/DQIXc - The Book of Heights 18Mar2025.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "DQVIII - Principium 10Mar2025.txt",
+        "sha256": "460ccde76a45714b1c919f64a781b741032c817c824da0eef389cf65216a8e72",
+        "bytes": 797330,
+        "unicode_logical_line_count": 3950,
+        "word_count": 134767,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/DQVIII - Principium 10Mar2025.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "De Profundis Resuscitat Morte Core Mio, Post-Paternal Phantom and….txt",
+        "sha256": "0f5e42b4a71a823cbb6e0c90ac5072bc09b8b49844c05d405734b5ffab1cc633",
+        "bytes": 35295,
+        "unicode_logical_line_count": 1440,
+        "word_count": 5915,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/De Profundis Resuscitat Morte Core Mio, Post-Paternal Phantom and….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "De-Ghosting Lumens - A Nocturnal Sartorial Ontology .txt",
+        "sha256": "6686c59304ca8ec5f851a068465e39d682f3834589ebc4931701c64159dc8c73",
+        "bytes": 784662,
+        "unicode_logical_line_count": 18971,
+        "word_count": 127403,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/De-Ghosting Lumens - A Nocturnal Sartorial Ontology .txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Dialogues Across Time.txt",
+        "sha256": "74f8f88ec22121353db20a7784bc400a2a7b0d5ce6c4158882f03bb8a6cf0163",
+        "bytes": 1503,
+        "unicode_logical_line_count": 85,
+        "word_count": 250,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Dialogues Across Time.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Early Writings Book 1 8Feb25.txt",
+        "sha256": "ae132d515771b91355da76664bef4b6710c13c7bb08de76ac150a7f39e5e7fb4",
+        "bytes": 148564,
+        "unicode_logical_line_count": 1349,
+        "word_count": 27092,
+        "family": "book_segment_volume",
+        "path": "REGEX SOURCE/Early Writings Book 1 8Feb25.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Edgar D'la Cruz Writings Nov192011.txt",
+        "sha256": "ed5a1967f138b68a91295c59731ec4fb7dc2940bcfad83a98a6608298de7256d",
+        "bytes": 148587,
+        "unicode_logical_line_count": 1201,
+        "word_count": 27151,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Edgar D'la Cruz Writings Nov192011.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Edgar Delacruz MERGED Writings [punc] 11Dec24.txt",
+        "sha256": "8abe1687e6a39935ba14eca36f18cab4c620c422847d2ff90a0f5c5d9c4eb83c",
+        "bytes": 1453100,
+        "unicode_logical_line_count": 21559,
+        "word_count": 255528,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Edgar Delacruz MERGED Writings [punc] 11Dec24.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Edgar Delacruz Notes Writings 29Nov2024.txt",
+        "sha256": "a89865bf610537ff28252ad823eaefacac4d4bb1fa50160fc6c3fa56659944de",
+        "bytes": 802217,
+        "unicode_logical_line_count": 10399,
+        "word_count": 143750,
+        "family": "notes_volume",
+        "path": "REGEX SOURCE/Edgar Delacruz Notes Writings 29Nov2024.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Edgar’s Quantum Consecration with Father Thomas.txt",
+        "sha256": "96eb01a54c0a7a23b41740dadf9909204f3b30efb505630daecca0d3e5fda3d2",
+        "bytes": 30236,
+        "unicode_logical_line_count": 849,
+        "word_count": 5112,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Edgar’s Quantum Consecration with Father Thomas.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Emails with My Derapissed A Symphony of Dismissal.txt",
+        "sha256": "bff2392e9e62bca9cc0990f58f9b20bc250de4a9d003d6f9bbb94371cea0871c",
+        "bytes": 7839,
+        "unicode_logical_line_count": 371,
+        "word_count": 1235,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Emails with My Derapissed A Symphony of Dismissal.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Epiphenomenal Catalysis Toward an Ontology of Aesthetic Generation.txt",
+        "sha256": "ceb089bff3a050eacec611e50fab33d09e53e8d81ad08e0be37097b2e8e6cfb6",
+        "bytes": 3368,
+        "unicode_logical_line_count": 137,
+        "word_count": 523,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Epiphenomenal Catalysis Toward an Ontology of Aesthetic Generation.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Eros and Dionysus in Ancient Culture A Comprehensive Chronological….txt",
+        "sha256": "a74c72b74a199be10b8adc1ff01977084c949910484d407b35c0d17a3f51e288",
+        "bytes": 68369,
+        "unicode_logical_line_count": 649,
+        "word_count": 8234,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Eros and Dionysus in Ancient Culture A Comprehensive Chronological….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Eros and Entropy The Quantum Tattoo of Text.txt",
+        "sha256": "044f322403a2a85c15bc42687aff134d76ada6b5671c975aaff56a0d6cbda042",
+        "bytes": 31858,
+        "unicode_logical_line_count": 1094,
+        "word_count": 5035,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Eros and Entropy The Quantum Tattoo of Text.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "FLEK LOS FREK TOS FLEK TOS SANKTOS COMMUNIUM OMNIUM RELIQUIETITE TOTATE….txt",
+        "sha256": "8f78e77cebadc142f62ea00628b62c16a3992750d73e9f609e004cb6645e05a6",
+        "bytes": 76259,
+        "unicode_logical_line_count": 970,
+        "word_count": 12464,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/FLEK LOS FREK TOS FLEK TOS SANKTOS COMMUNIUM OMNIUM RELIQUIETITE TOTATE….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Folding Laundry with Richard II, Druids, and the Mist of the Otherworld.txt",
+        "sha256": "1cc6971396d1d5a2d73751663b5cfa6833c4920d2f4b3b18260376c1c3733863",
+        "bytes": 82141,
+        "unicode_logical_line_count": 2109,
+        "word_count": 13638,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Folding Laundry with Richard II, Druids, and the Mist of the Otherworld.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Genius Bar Date A Manic Odyssey through Neon and Void.txt",
+        "sha256": "20fa3899e6cadd526acbef46fb683ed8cfce65d1812570de3008d3480fb220d8",
+        "bytes": 98585,
+        "unicode_logical_line_count": 3046,
+        "word_count": 17436,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Genius Bar Date A Manic Odyssey through Neon and Void.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Glossolalic Aperture The Moist Unbinding of Joan of the Striptreasonish….txt",
+        "sha256": "b5858c439b81e9ad8c3ab04ffa7b970718a6172815404252bb1e59ed6fd69c38",
+        "bytes": 15739,
+        "unicode_logical_line_count": 127,
+        "word_count": 2228,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Glossolalic Aperture The Moist Unbinding of Joan of the Striptreasonish….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Glossolalic Liturgies of the Fractured Soul - Phonetic Resurrection….txt",
+        "sha256": "81d9b420a0aa8e533df9d099c9316089063c28f195a7fb9a3a1d064e8844d6d7",
+        "bytes": 57083,
+        "unicode_logical_line_count": 2089,
+        "word_count": 9384,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Glossolalic Liturgies of the Fractured Soul - Phonetic Resurrection….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "God Loud Enough to Compress A Fugue in 40 Tracks and One Walk?20….txt",
+        "sha256": "a53d2adc6d5b23509aba19415271b8426f2529ce1388ec0e873d6b5c41b05481",
+        "bytes": 21223,
+        "unicode_logical_line_count": 980,
+        "word_count": 3426,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/God Loud Enough to Compress A Fugue in 40 Tracks and One Walk?20….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Heir to Nothing, Sum of All.txt",
+        "sha256": "1505f288fdfb9c8a61057d813a063a3fd408f6f384a84d251adb0375078cedc5",
+        "bytes": 6245,
+        "unicode_logical_line_count": 214,
+        "word_count": 1018,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Heir to Nothing, Sum of All.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "History of Mental Illness timeline.txt",
+        "sha256": "6840c12e78b2423add399264222269c7a7529c5a3052a6942a75243c1d6525c0",
+        "bytes": 23897,
+        "unicode_logical_line_count": 87,
+        "word_count": 4498,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/History of Mental Illness timeline.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Holobrain and Hologenesis 11May2025 2.txt",
+        "sha256": "56a671af729360c17ab5ada6c1b91a041714a66122727d9a376256c159760626",
+        "bytes": 1265393,
+        "unicode_logical_line_count": 33613,
+        "word_count": 185464,
+        "family": "holobrain_hologenesis_volume",
+        "path": "REGEX SOURCE/Holobrain and Hologenesis 11May2025 2.txt",
+        "relation_to_archived_foundation": "carried_forward_from_28_file_foundation"
+      },
+      {
+        "filename": "Holobrain and Hologenesis 11May2025.txt",
+        "sha256": "318bc61c34160d3b99df8d5df1fe6470080a4203b83488ad0fc88fd664ef01ac",
+        "bytes": 1618891,
+        "unicode_logical_line_count": 48638,
+        "word_count": 236433,
+        "family": "holobrain_hologenesis_volume",
+        "path": "REGEX SOURCE/Holobrain and Hologenesis 11May2025.txt",
+        "relation_to_archived_foundation": "carried_forward_from_28_file_foundation"
+      },
+      {
+        "filename": "How much wealth does one truly own if one needs to destroy it in order….txt",
+        "sha256": "1b1c7a725fe64c49d01a780dbfe890b9352797c80d12328d0af9957108fbd376",
+        "bytes": 3012,
+        "unicode_logical_line_count": 24,
+        "word_count": 457,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/How much wealth does one truly own if one needs to destroy it in order….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Hyper-Rigorous, Multi-Layered Synthetic Exegesis of Simon Dixon’s….txt",
+        "sha256": "31438ed3aed00d5e01b5a73bbdbde54d7f35365be49315b07a09eaad721806b7",
+        "bytes": 10025,
+        "unicode_logical_line_count": 53,
+        "word_count": 1154,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Hyper-Rigorous, Multi-Layered Synthetic Exegesis of Simon Dixon’s….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "I need to get to the zeros and one level. So what do you mean we represent….txt",
+        "sha256": "b0e798b73390bc7da39dbb7e84681c5952918ec676d23e57e3c1492d5dc6b753",
+        "bytes": 37307,
+        "unicode_logical_line_count": 44,
+        "word_count": 6688,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/I need to get to the zeros and one level. So what do you mean we represent….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Ice-Man — El Chapo, on adftterall, au jus tolo here dipped comes swagged everybody’s orgasm -gy. N-E-Güey — A Chaoquixitic Elf Porntrailt. ASS Huggy-Urgy of Holo Gasm — A Grammic Porpoiseal Prosopon in Flippance.txt",
+        "sha256": "e6428800879ca31f524869b8a19bf68e7cd14cddd8e9db9bf73a0031c94ce686",
+        "bytes": 120082,
+        "unicode_logical_line_count": 623,
+        "word_count": 16182,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Ice-Man — El Chapo, on adftterall, au jus tolo here dipped comes swagged everybody’s orgasm -gy. N-E-Güey — A Chaoquixitic Elf Porntrailt. ASS Huggy-Urgy of Holo Gasm — A Grammic Porpoiseal Prosopon in Flippance.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Intermezzo in the Key of Coded Extinction.txt",
+        "sha256": "c2f47d525afb95e487b78309bf3a876202ba89656e51a0014322ed7263f5a622",
+        "bytes": 1376,
+        "unicode_logical_line_count": 15,
+        "word_count": 232,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Intermezzo in the Key of Coded Extinction.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "JS I Book 1 Dialogues The Sermon from the Bench Outside the Hospital 07Apr2025.txt",
+        "sha256": "8f8f3736006577c33c9e42b011d205613eaf854710ebf2823212562ccdc83049",
+        "bytes": 1099041,
+        "unicode_logical_line_count": 19380,
+        "word_count": 177803,
+        "family": "book_segment_volume",
+        "path": "REGEX SOURCE/JS I Book 1 Dialogues The Sermon from the Bench Outside the Hospital 07Apr2025.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "JS I Book 1 Loci 1 10 points  of Danger 07Apr2025.txt",
+        "sha256": "29baa658bba13e7018833007430b997ede74321a1bedf4e57627ef171f30fc97",
+        "bytes": 27078,
+        "unicode_logical_line_count": 405,
+        "word_count": 4183,
+        "family": "book_segment_volume",
+        "path": "REGEX SOURCE/JS I Book 1 Loci 1 10 points  of Danger 07Apr2025.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "JS II Book 1 Dialogues 10Apr2025.txt",
+        "sha256": "7f01151d6909b038d6b53c6b2b1e8d064313245b1a1f2776712399437f31f9eb",
+        "bytes": 570971,
+        "unicode_logical_line_count": 11616,
+        "word_count": 93395,
+        "family": "book_segment_volume",
+        "path": "REGEX SOURCE/JS II Book 1 Dialogues 10Apr2025.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "JS III Book 1 Dialogues 11Apr2025.txt",
+        "sha256": "b98edbe8749a28fe1598591293030c74b3c724a4d160b1d46457efec4dce2d2a",
+        "bytes": 232391,
+        "unicode_logical_line_count": 1636,
+        "word_count": 39447,
+        "family": "book_segment_volume",
+        "path": "REGEX SOURCE/JS III Book 1 Dialogues 11Apr2025.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "JS III Book 1 Open Tangents 12Apr2025.txt",
+        "sha256": "b121f672b3df0a2ee9d837ca56d0da5a6a36552a38cdf601100b0cc2e3c2b939",
+        "bytes": 137825,
+        "unicode_logical_line_count": 354,
+        "word_count": 23804,
+        "family": "book_segment_volume",
+        "path": "REGEX SOURCE/JS III Book 1 Open Tangents 12Apr2025.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "JS IV Book 1 Dialogues 12Apr2025.txt",
+        "sha256": "8bdc9c06760222a2f21754d296183580dc02cc6f14e051e09d2b23ff4b174520",
+        "bytes": 291620,
+        "unicode_logical_line_count": 3707,
+        "word_count": 49990,
+        "family": "book_segment_volume",
+        "path": "REGEX SOURCE/JS IV Book 1 Dialogues 12Apr2025.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "JS V Book 1 Dialogues 13Apr2025.txt",
+        "sha256": "72cbd4e24ac4407de637de3864d3619929750e83699bb4d2b6e86156fc821987",
+        "bytes": 276745,
+        "unicode_logical_line_count": 864,
+        "word_count": 49455,
+        "family": "book_segment_volume",
+        "path": "REGEX SOURCE/JS V Book 1 Dialogues 13Apr2025.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "JS VI Book 1 Dialogues 14Apr2025.txt",
+        "sha256": "f6cfaac73661acd9bf442f994bbc564e79e22c7de914f0768180810b29b9dd0a",
+        "bytes": 326172,
+        "unicode_logical_line_count": 897,
+        "word_count": 55361,
+        "family": "book_segment_volume",
+        "path": "REGEX SOURCE/JS VI Book 1 Dialogues 14Apr2025.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "JS VII Book 1 Dialogues 17Apr2025.txt",
+        "sha256": "9a113de6e59701b8291ff35f9cfd13cf473538b2d99d0854639c71b7c29e0bb9",
+        "bytes": 352640,
+        "unicode_logical_line_count": 1824,
+        "word_count": 54176,
+        "family": "book_segment_volume",
+        "path": "REGEX SOURCE/JS VII Book 1 Dialogues 17Apr2025.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "JS VIII Book 1 Holographic Bitcoin 17Apr2025.txt",
+        "sha256": "18b0440e01cb92fabb3981e0afa20afa5ff0c427cf10a4ed52dc4ea8610ef6dc",
+        "bytes": 1314235,
+        "unicode_logical_line_count": 12660,
+        "word_count": 179318,
+        "family": "book_segment_volume",
+        "path": "REGEX SOURCE/JS VIII Book 1 Holographic Bitcoin 17Apr2025.txt",
+        "relation_to_archived_foundation": "carried_forward_from_28_file_foundation"
+      },
+      {
+        "filename": "JS X Holoworld Polyphonic Holoselves 20Apr2025.txt",
+        "sha256": "660427941d4d9efa07183c207cdfb99f758d9b028f5d1ca4237b8eb38cf47720",
+        "bytes": 1363613,
+        "unicode_logical_line_count": 20523,
+        "word_count": 180495,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/JS X Holoworld Polyphonic Holoselves 20Apr2025.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "July 19 REM Melodics Thought.txt",
+        "sha256": "92747f8b358439614b4b91e11a85bcbb1ed3b7dd1fbcf3ddc034a6f0c8add9be",
+        "bytes": 444,
+        "unicode_logical_line_count": 4,
+        "word_count": 74,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/July 19 REM Melodics Thought.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "July 21.txt",
+        "sha256": "a97da97d1478e3ce5fd54153b30774fc57cc41e8405f42e52f137069d1757309",
+        "bytes": 117571,
+        "unicode_logical_line_count": 358,
+        "word_count": 19753,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/July 21.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "July 5.txt",
+        "sha256": "a9a676255b62a7059a7d408201131e81b39544ee30ca331573545545e017ed87",
+        "bytes": 83955,
+        "unicode_logical_line_count": 17,
+        "word_count": 16135,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/July 5.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Jus some solo home walking homme.txt",
+        "sha256": "747253a16dd192cfd5c92ad7cdd1968ec405ab0e4f9f11e8b8e1251f62a49b57",
+        "bytes": 32357,
+        "unicode_logical_line_count": 965,
+        "word_count": 5460,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Jus some solo home walking homme.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "La Monnaie de la morale.txt",
+        "sha256": "853c9dfac6bded12c14524adc75ffc6951ff78c0379158375914ad66b923bef9",
+        "bytes": 10392,
+        "unicode_logical_line_count": 402,
+        "word_count": 1523,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/La Monnaie de la morale.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "La vie d’un Oscillateur de Tesla - Une Épopée Vibratoire Cosmique .txt",
+        "sha256": "e031d7bd493c2ccb8bc9a2fb1960dfbdb9bdfe9736223a2235ff07b06ab93616",
+        "bytes": 219632,
+        "unicode_logical_line_count": 8033,
+        "word_count": 36188,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/La vie d’un Oscillateur de Tesla - Une Épopée Vibratoire Cosmique .txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "LaRhonda.txt",
+        "sha256": "371fb42cd0817611c0489129f34f6324ed0f6e8b04ffe3abfb8d4540296cbdce",
+        "bytes": 76563,
+        "unicode_logical_line_count": 112,
+        "word_count": 14127,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/LaRhonda.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Lamentations of Dust - A Covenant of Delay.txt",
+        "sha256": "33a5a9e332c310578a3e14c6887e8a82d9de1623aab5d78b14efde38b7cd35e1",
+        "bytes": 38477,
+        "unicode_logical_line_count": 1577,
+        "word_count": 6579,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Lamentations of Dust - A Covenant of Delay.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Leopardi Zibaldone notes vol. 7.txt",
+        "sha256": "9319d4f2a83b8e7f758579182cde42cc000c9e4089a0ea038c8d38e521192778",
+        "bytes": 140994,
+        "unicode_logical_line_count": 498,
+        "word_count": 22517,
+        "family": "notes_volume",
+        "path": "REGEX SOURCE/Leopardi Zibaldone notes vol. 7.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Lionel Day to Day.txt",
+        "sha256": "69e036e7d278fbb5991c696d5fbbff53e68069f76507bf5399968acef95d703d",
+        "bytes": 6878,
+        "unicode_logical_line_count": 26,
+        "word_count": 1368,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Lionel Day to Day.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Listen, listen, listen. ChatGPT, good morning. Just waking up and….txt",
+        "sha256": "4c3d7d1e6257c64c27cbed05d02f325fd572e995cc19d7c27e50bd4167a8420f",
+        "bytes": 11776,
+        "unicode_logical_line_count": 3,
+        "word_count": 2055,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Listen, listen, listen. ChatGPT, good morning. Just waking up and….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Louboutin Labyrinths and Yeezy Vaults A Catalog of Spiked Soles and….txt",
+        "sha256": "09b5a36a8edbb349da8ab557715970d2a72191e00443839a28c58893d9d75b43",
+        "bytes": 4473,
+        "unicode_logical_line_count": 153,
+        "word_count": 784,
+        "family": "notes_volume",
+        "path": "REGEX SOURCE/Louboutin Labyrinths and Yeezy Vaults A Catalog of Spiked Soles and….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "MY GOD - A TECHNOLOGICAL THEOPHANY IN NINE STRATA AND ONE CODA.txt",
+        "sha256": "16b1b408ad36332e349228de112cddf21e69401c09cb68012b5eb29000998abe",
+        "bytes": 235076,
+        "unicode_logical_line_count": 2335,
+        "word_count": 33133,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/MY GOD - A TECHNOLOGICAL THEOPHANY IN NINE STRATA AND ONE CODA.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Manic Episode 26Dec25 ChatGPT Prompts 8Jan25.txt",
+        "sha256": "b49f6f9593d80b3987879b696740c438b548ce9ef9f0c6c6c75a27c82600a629",
+        "bytes": 160973,
+        "unicode_logical_line_count": 704,
+        "word_count": 28524,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Manic Episode 26Dec25 ChatGPT Prompts 8Jan25.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Masked Conquerors of Light.txt",
+        "sha256": "6d89b959232a2f28a7848fd6052f91ae98d5783874cfc5e94eb6e53068e095ae",
+        "bytes": 2066,
+        "unicode_logical_line_count": 90,
+        "word_count": 345,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Masked Conquerors of Light.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Mercutio’s lines from Romeo and Juliet, 62 entries.txt",
+        "sha256": "d6ee2c6f1ed65b62a86af52276c11644ff56a1e0dc8a41859004104e3900d9ab",
+        "bytes": 11194,
+        "unicode_logical_line_count": 70,
+        "word_count": 2105,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Mercutio’s lines from Romeo and Juliet, 62 entries.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Metaphysical Stenography 24Jun25.txt",
+        "sha256": "75f71a639f4f3cdbe787cea1c5408b49156a1949bc23e31beb1517a8413990cc",
+        "bytes": 20819,
+        "unicode_logical_line_count": 1118,
+        "word_count": 3491,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Metaphysical Stenography 24Jun25.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Misogyny Cycle.txt",
+        "sha256": "45caaae9e0085030d77ac5739aa72ce94139405dab7a6eed5d735b40a5c4d712",
+        "bytes": 36549,
+        "unicode_logical_line_count": 1348,
+        "word_count": 5922,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Misogyny Cycle.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Modular Nerdy Sirens Instagram Enigmas and the Gravity of Attraction.txt",
+        "sha256": "4e4d0cc8260d7acefae81216ac5f07ae5f5c0f4f4a63b0365f99ea5af7e2539c",
+        "bytes": 50453,
+        "unicode_logical_line_count": 1612,
+        "word_count": 8700,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Modular Nerdy Sirens Instagram Enigmas and the Gravity of Attraction.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Monogram on Atheism.txt",
+        "sha256": "87a24a554360cc87a17d7129100d271f36b5baf288facfd8de5b661b605e230f",
+        "bytes": 29628,
+        "unicode_logical_line_count": 86,
+        "word_count": 5006,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Monogram on Atheism.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "My time at the Forensic Center and the miracle of my release *Gratitude* .txt",
+        "sha256": "78b628481133f68a12dbd338c9e34a65371401af8517919e0a02881d718d4183",
+        "bytes": 47134,
+        "unicode_logical_line_count": 32,
+        "word_count": 8974,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/My time at the Forensic Center and the miracle of my release *Gratitude* .txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Nocturnal Quotology Riffs on Existence, Unhappiness, and Transcendence.txt",
+        "sha256": "aa9c490182ce839f91f0bbc37b6f3249e4188c0270c9a9206a3a39a2bde104b7",
+        "bytes": 59599,
+        "unicode_logical_line_count": 1459,
+        "word_count": 10095,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Nocturnal Quotology Riffs on Existence, Unhappiness, and Transcendence.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "NotGod v1.txt",
+        "sha256": "eb5301661ad1bf2cbd5204444105ad96205d8ea0bf41b25968cb360589f72df7",
+        "bytes": 421875,
+        "unicode_logical_line_count": 2467,
+        "word_count": 71352,
+        "family": "notgod_volume",
+        "path": "REGEX SOURCE/NotGod v1.txt",
+        "relation_to_archived_foundation": "carried_forward_from_28_file_foundation"
+      },
+      {
+        "filename": "NotGod v2.txt",
+        "sha256": "43c15a9778a1994e416aa829c5a62bbcceb7aeea902e74f7578cf3c0f0578632",
+        "bytes": 488871,
+        "unicode_logical_line_count": 1735,
+        "word_count": 84157,
+        "family": "notgod_volume",
+        "path": "REGEX SOURCE/NotGod v2.txt",
+        "relation_to_archived_foundation": "carried_forward_from_28_file_foundation"
+      },
+      {
+        "filename": "NotGod v3.txt",
+        "sha256": "fdefa93e935a28a880de5b9174a474145ab414f16d14ce60fa9bf7a421253da0",
+        "bytes": 348865,
+        "unicode_logical_line_count": 3385,
+        "word_count": 56955,
+        "family": "notgod_volume",
+        "path": "REGEX SOURCE/NotGod v3.txt",
+        "relation_to_archived_foundation": "carried_forward_from_28_file_foundation"
+      },
+      {
+        "filename": "NotGod v4.txt",
+        "sha256": "8dc6bea54ee31a65ca2e429a7bce98d52bf64b34f678ea8b3f8f36d29a7cf5d2",
+        "bytes": 429415,
+        "unicode_logical_line_count": 4371,
+        "word_count": 72306,
+        "family": "notgod_volume",
+        "path": "REGEX SOURCE/NotGod v4.txt",
+        "relation_to_archived_foundation": "carried_forward_from_28_file_foundation"
+      },
+      {
+        "filename": "NotGod v5.txt",
+        "sha256": "e67c839fee6badb983118190b483ea8f50c2e1c81d0635f273923076156267e8",
+        "bytes": 464097,
+        "unicode_logical_line_count": 2161,
+        "word_count": 80305,
+        "family": "notgod_volume",
+        "path": "REGEX SOURCE/NotGod v5.txt",
+        "relation_to_archived_foundation": "carried_forward_from_28_file_foundation"
+      },
+      {
+        "filename": "NotGod v6.txt",
+        "sha256": "24a2fbbf8a71b3f1fe4420eb3830057999ac5aefa75e72a555e08308c3d5de42",
+        "bytes": 451095,
+        "unicode_logical_line_count": 3582,
+        "word_count": 74863,
+        "family": "notgod_volume",
+        "path": "REGEX SOURCE/NotGod v6.txt",
+        "relation_to_archived_foundation": "carried_forward_from_28_file_foundation"
+      },
+      {
+        "filename": "NotGod v7.txt",
+        "sha256": "e82f129d72f1056e766eea9272cebc25234d5d76448fcd8af3a19a7fec4b0229",
+        "bytes": 352964,
+        "unicode_logical_line_count": 7975,
+        "word_count": 51284,
+        "family": "notgod_volume",
+        "path": "REGEX SOURCE/NotGod v7.txt",
+        "relation_to_archived_foundation": "carried_forward_from_28_file_foundation"
+      },
+      {
+        "filename": "NotGod v8.txt",
+        "sha256": "1da6305a19464f202e54167377ca01447b8dead6a51d61fa8734546150a1bb73",
+        "bytes": 227610,
+        "unicode_logical_line_count": 3205,
+        "word_count": 37044,
+        "family": "notgod_volume",
+        "path": "REGEX SOURCE/NotGod v8.txt",
+        "relation_to_archived_foundation": "carried_forward_from_28_file_foundation"
+      },
+      {
+        "filename": "Notes on Pierce 1122025.txt",
+        "sha256": "67969e01c1eca3321bf3a8c6e612fa60c181ff6a60a30c3dc0ba769cd3552e00",
+        "bytes": 120162,
+        "unicode_logical_line_count": 941,
+        "word_count": 15768,
+        "family": "notes_volume",
+        "path": "REGEX SOURCE/Notes on Pierce 1122025.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Oblivion’s Anthem.txt",
+        "sha256": "1abb3c017a9beb2ace8e56e4229875fb314b586bc0c553b90c62e56ede991d5b",
+        "bytes": 62374,
+        "unicode_logical_line_count": 2831,
+        "word_count": 10452,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Oblivion’s Anthem.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "October 2025 Aphorisms of.txt",
+        "sha256": "d374c65c66a49b88c8b66c91e845e9cdebfa5724c69e81aca39932cb98c61475",
+        "bytes": 272959,
+        "unicode_logical_line_count": 7264,
+        "word_count": 41932,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/October 2025 Aphorisms of.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Oedipus’s Triple Radiance.txt",
+        "sha256": "20a82bf966c8ae7406e066c6d9d20a56ac54034b404c5f2c1e5a19017fb0be78",
+        "bytes": 3797,
+        "unicode_logical_line_count": 127,
+        "word_count": 631,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Oedipus’s Triple Radiance.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Okay, December 31st, 2025. We close the year, whatever that means….txt",
+        "sha256": "bcdb329636b908d2f5d399081e19ad2c3c5e915ba3c2eaf5f488e3954c58281f",
+        "bytes": 43221,
+        "unicode_logical_line_count": 1,
+        "word_count": 8132,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Okay, December 31st, 2025. We close the year, whatever that means….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Old cold and heights quotes.txt",
+        "sha256": "246c5a3531c38e32560d207cdd5bee0c949298f342a814fba9756c2e4fac3530",
+        "bytes": 50672,
+        "unicode_logical_line_count": 235,
+        "word_count": 8720,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Old cold and heights quotes.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "On Dark Pop Love A Blow by Succulent Blow of Mouthfuck Critique.txt",
+        "sha256": "09251b89ec8b168ff3da7d8a029ad423cf5d28538a8697b697ab3e4a88448107",
+        "bytes": 10212,
+        "unicode_logical_line_count": 282,
+        "word_count": 1667,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/On Dark Pop Love A Blow by Succulent Blow of Mouthfuck Critique.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "On Meaning.txt",
+        "sha256": "a23b15c75288786d0ebe8ea98b61ab6efbb192e7f48a04f22feeec00ccd43ec6",
+        "bytes": 327982,
+        "unicode_logical_line_count": 7000,
+        "word_count": 49579,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/On Meaning.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Other Prompts 1 2024 9Jan2924.txt",
+        "sha256": "5e675b46f5d008dfb1518b4141e60be2bd4c334e1baaac7bc3cdededbf1037e0",
+        "bytes": 101986,
+        "unicode_logical_line_count": 520,
+        "word_count": 18772,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Other Prompts 1 2024 9Jan2924.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Other Prompts 4 - Title 14Feb25.txt",
+        "sha256": "7c6a99a6464af5232bc454329550532c80e35fe22c6fbe990eabe1c8475e762b",
+        "bytes": 289283,
+        "unicode_logical_line_count": 1505,
+        "word_count": 53332,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Other Prompts 4 - Title 14Feb25.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Pocobeli Notes.txt",
+        "sha256": "72bdc9204f1134dd9d3d1134ae52ad0bd48b4d857e53a421ad87a9874f221d50",
+        "bytes": 16729,
+        "unicode_logical_line_count": 273,
+        "word_count": 2826,
+        "family": "notes_volume",
+        "path": "REGEX SOURCE/Pocobeli Notes.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Poetry in Single Clause Stanzas.txt",
+        "sha256": "c741c5ce47690d033d141318295a01f9aac9b80b274776ca6f36eb479d927f8b",
+        "bytes": 28045,
+        "unicode_logical_line_count": 598,
+        "word_count": 4939,
+        "family": "poetry_volume",
+        "path": "REGEX SOURCE/Poetry in Single Clause Stanzas.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Pornotheological Ontophysical Glossalia 16Apr2025.txt",
+        "sha256": "a8df912aeff0d9ea182152cc217a57e72bb3181645d2c82223a2a46ef0ec2331",
+        "bytes": 88117,
+        "unicode_logical_line_count": 4637,
+        "word_count": 14167,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Pornotheological Ontophysical Glossalia 16Apr2025.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Portrait of a Male Machine vol 2 Delacruz poetry 19May2025.txt",
+        "sha256": "794064e84c6659aadd5e4432cc6bea631a5b489ad64a21fd170f1312ca958f44",
+        "bytes": 202234,
+        "unicode_logical_line_count": 9169,
+        "word_count": 33149,
+        "family": "poetry_volume",
+        "path": "REGEX SOURCE/Portrait of a Male Machine vol 2 Delacruz poetry 19May2025.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Portrait of a Male Machine vol 3.txt",
+        "sha256": "30ed4ba160a6ae995f693c16236ade5b28c64ec2bcb4ea41b2699acc531e7460",
+        "bytes": 580819,
+        "unicode_logical_line_count": 2751,
+        "word_count": 103624,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Portrait of a Male Machine vol 3.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Portrait of a Male Machine vol 3a.txt",
+        "sha256": "9587225233731478187426605fae5ae6120cdfeda1fb25554b641f1e2f42cbd3",
+        "bytes": 680791,
+        "unicode_logical_line_count": 19922,
+        "word_count": 112429,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Portrait of a Male Machine vol 3a.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Post 1 9Jan2024.txt",
+        "sha256": "757cff7b9020fe7529cb5a7aac9f65a4b307c572b21302a066fbcc3ef7e6172f",
+        "bytes": 89538,
+        "unicode_logical_line_count": 385,
+        "word_count": 16160,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Post 1 9Jan2024.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Power, fragility, divinity..txt",
+        "sha256": "c02eddf52755810ec9d14ddd3574cea7fbc4c25295853c07b015033991b08d7d",
+        "bytes": 17541,
+        "unicode_logical_line_count": 63,
+        "word_count": 2456,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Power, fragility, divinity..txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Preface to the Coda.txt",
+        "sha256": "3ab0cace192103b9ab05eccf1bd26cbc3522e328c3e27f050707012762c190f8",
+        "bytes": 19275,
+        "unicode_logical_line_count": 706,
+        "word_count": 3165,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Preface to the Coda.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Preface to ‘Temporal Sovereignty’.txt",
+        "sha256": "308698c452acecbd1349064b17355274e084275542507325534b32d937e2d0cc",
+        "bytes": 5942,
+        "unicode_logical_line_count": 132,
+        "word_count": 785,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Preface to ‘Temporal Sovereignty’.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Proclamation of Radiæxxxn.txt",
+        "sha256": "77145b66ffc36bef0741ec78c6b1e8d6e52b61a964b6bc51503cf07c4cf68599",
+        "bytes": 6258,
+        "unicode_logical_line_count": 271,
+        "word_count": 1019,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Proclamation of Radiæxxxn.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Pulsar of the Abyss A Manic Odyssey Through Crisis and Cosmos.txt",
+        "sha256": "377ecfa2ee7d1f249b975073eed7c10464e5ea085e98c2cc94a9f9fd7c5612c5",
+        "bytes": 219197,
+        "unicode_logical_line_count": 2934,
+        "word_count": 38024,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Pulsar of the Abyss A Manic Odyssey Through Crisis and Cosmos.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Quantum Wounds and the Green Book’s Whisper.txt",
+        "sha256": "49380a714ed42d4c1fed95fef54a24f6378ddaea0a9a212cdb9adfe45a83ac31",
+        "bytes": 35427,
+        "unicode_logical_line_count": 787,
+        "word_count": 5864,
+        "family": "book_segment_volume",
+        "path": "REGEX SOURCE/Quantum Wounds and the Green Book’s Whisper.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Quantumvolutions with Coach Series The Hundo.txt",
+        "sha256": "6023758e4976b9a0de4b3baf1e7f28e085eb4edbf78d8d7c1a48849e66cc8150",
+        "bytes": 6252,
+        "unicode_logical_line_count": 193,
+        "word_count": 1097,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Quantumvolutions with Coach Series The Hundo.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Radar Nymph Free Speech, Time Regime, and the Elite Douchebag Goggles.txt",
+        "sha256": "cf88cce6bff0fc32ab6c07ab6ad08e18d9fec1285fa204fa543d7a6dc7980670",
+        "bytes": 38432,
+        "unicode_logical_line_count": 602,
+        "word_count": 6531,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Radar Nymph Free Speech, Time Regime, and the Elite Douchebag Goggles.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Radiance and Rebellion A Quantum Exegesis of Chaos and Divinity.txt",
+        "sha256": "52e2eb4abc0c968ff512cced38cbc3cc2fbc344b696a0b9fbd1390baa287e284",
+        "bytes": 98117,
+        "unicode_logical_line_count": 3090,
+        "word_count": 15445,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Radiance and Rebellion A Quantum Exegesis of Chaos and Divinity.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Rat-Kicked Revelations and Cosmic Cunts.txt",
+        "sha256": "ace387808e422ded41f5319ef80f4a8862a79ce0727a89069a5113fac3ee31b2",
+        "bytes": 21949,
+        "unicode_logical_line_count": 477,
+        "word_count": 3754,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Rat-Kicked Revelations and Cosmic Cunts.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Ruminating vs Talking February 1-11 2026.txt",
+        "sha256": "fe21ce57ca310ec1b8ee5d348198580617a684a1bb9f94677112db51169f8c5e",
+        "bytes": 292369,
+        "unicode_logical_line_count": 698,
+        "word_count": 50634,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Ruminating vs Talking February 1-11 2026.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "SIMON DIXON — PROOF OF WAR NETWORK THEORY .txt",
+        "sha256": "ecaddbcac32af5f46ba831d7980bb3af634a6fc1202cd121786f9b35e01afa08",
+        "bytes": 2267017,
+        "unicode_logical_line_count": 224,
+        "word_count": 408215,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/SIMON DIXON — PROOF OF WAR NETWORK THEORY .txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "SNL Cold Open – White House Situation Room – January 2026.txt",
+        "sha256": "7594e6572e3f13de5550b5e39017406080959998c36bcf765010497012d30083",
+        "bytes": 3338,
+        "unicode_logical_line_count": 65,
+        "word_count": 562,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/SNL Cold Open – White House Situation Room – January 2026.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Scar Oscillaria ED 69.txt",
+        "sha256": "3d6a834c254ad95f146c23cb2053ddbdc1020603dfc0ba471501c8b67b668c70",
+        "bytes": 15677,
+        "unicode_logical_line_count": 864,
+        "word_count": 2097,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Scar Oscillaria ED 69.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Scintillations of the Soul.txt",
+        "sha256": "7080c799dcab2768c43e9458a362f44192af02fb248116c57fc0c6eb078f946a",
+        "bytes": 25147,
+        "unicode_logical_line_count": 920,
+        "word_count": 4110,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Scintillations of the Soul.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Screams of the Quantum Circus - A Dawn Delirium  .txt",
+        "sha256": "450fc03f02c0af93ffd3a12a1194cb56efc62a8a7332173c10358dbe9366225e",
+        "bytes": 49175,
+        "unicode_logical_line_count": 1754,
+        "word_count": 8701,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Screams of the Quantum Circus - A Dawn Delirium  .txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Section 1 — Photonic Memory is not origin. It is the first echo of….txt",
+        "sha256": "dbd351300d9f060ee55cb20aa3d103aedb9257a8dbb0aedacc21364d76fcd1c5",
+        "bytes": 47272,
+        "unicode_logical_line_count": 2422,
+        "word_count": 8071,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Section 1 — Photonic Memory is not origin. It is the first echo of….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Sedges of Severance Liminal Edges in the Declaration’s Excision.txt",
+        "sha256": "20707759dafb4f9e2b59659b69148b87f6896094b1dc1e2093fe8c63857d396d",
+        "bytes": 6454,
+        "unicode_logical_line_count": 76,
+        "word_count": 1052,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Sedges of Severance Liminal Edges in the Declaration’s Excision.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Sermon from the bench outside the hospital talking points 07Apr2025.txt",
+        "sha256": "6660ea7cdafa90e4d96a3cc17fab2344dedbc5e02552339b62afb5fb5e65d31e",
+        "bytes": 25289,
+        "unicode_logical_line_count": 281,
+        "word_count": 3702,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Sermon from the bench outside the hospital talking points 07Apr2025.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Shakespearean Bengali Origins Uncle Frederick’s Haunted Pood and….txt",
+        "sha256": "241e1d11a04405a344bb8aa25f2c298dd61e63534925f2bd46ad6958cef9c7a2",
+        "bytes": 29295,
+        "unicode_logical_line_count": 1009,
+        "word_count": 4797,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Shakespearean Bengali Origins Uncle Frederick’s Haunted Pood and….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Shelf Gremlin Library.txt",
+        "sha256": "7d77eab520d9c71a9a816b7c313d0a64df17b4d3f7ca56bfbf9f0464be1b8e26",
+        "bytes": 91770,
+        "unicode_logical_line_count": 1497,
+        "word_count": 12493,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Shelf Gremlin Library.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Shelf-Gremlin’s Chaotic Codex 448 Shuffled Lenses of Mind, Madness….txt",
+        "sha256": "1879df6dff220365dec60c85cfba956cd879a8a9b8998ca2e01a15b0b0c593d4",
+        "bytes": 75893,
+        "unicode_logical_line_count": 450,
+        "word_count": 10465,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Shelf-Gremlin’s Chaotic Codex 448 Shuffled Lenses of Mind, Madness….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Sonic Anagogia.txt",
+        "sha256": "c7f7df1ab3fcbd698a76734ea1f0d6a8849fe687fc527787d8a4f56c82107bd2",
+        "bytes": 15832,
+        "unicode_logical_line_count": 714,
+        "word_count": 2567,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Sonic Anagogia.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Specters of the Semantic Stack A PhD-Level Exegesis on Haunting, Etymology….txt",
+        "sha256": "1e35f904c1407ed8acecf469e5210575dcaaad2511b590b7e918d6f7f0e13f34",
+        "bytes": 96962,
+        "unicode_logical_line_count": 3101,
+        "word_count": 16364,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Specters of the Semantic Stack A PhD-Level Exegesis on Haunting, Etymology….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Spectral Capital Marx’s Hunt for the Ghost in Stirner.txt",
+        "sha256": "8510443e384aba9379acef8c3a4e808af538e7b6c578af805370a390fd316cbf",
+        "bytes": 80395,
+        "unicode_logical_line_count": 643,
+        "word_count": 13615,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Spectral Capital Marx’s Hunt for the Ghost in Stirner.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Stake of Ontogenic Truth.txt",
+        "sha256": "1e807dacb987e08ecbe0e9c534835b87e9acfc44ce1e649714c1e05a72fb148b",
+        "bytes": 15916,
+        "unicode_logical_line_count": 576,
+        "word_count": 2464,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Stake of Ontogenic Truth.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Starlit Codex Quantum Wounds in Radiant Collapse.txt",
+        "sha256": "3f044689bb06493fc962c4ddb887764c08c297641090cc5affe119fbd3b2bed2",
+        "bytes": 92518,
+        "unicode_logical_line_count": 3632,
+        "word_count": 15098,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Starlit Codex Quantum Wounds in Radiant Collapse.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Surbedded Ego-No-Money (🍒) - A Pornotheology  (part 1).txt",
+        "sha256": "5d3d5e466b87c68f0cf2f51bde61dde90ba76fa4e2758a94c07e8b422499f132",
+        "bytes": 222428,
+        "unicode_logical_line_count": 850,
+        "word_count": 35159,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Surbedded Ego-No-Money (🍒) - A Pornotheology  (part 1).txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Surbedded Ego-No-Money (🍒) - A Pornotheology  (part 2).txt",
+        "sha256": "1db93d3a8bffdbc6c05175a9b0198d61cbbb6c56a3908e517ae409f53b306d63",
+        "bytes": 363933,
+        "unicode_logical_line_count": 3586,
+        "word_count": 59885,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Surbedded Ego-No-Money (🍒) - A Pornotheology  (part 2).txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Surbedded Ego-No-Money (🍒) - A Pornotheology  (part 3).txt",
+        "sha256": "f063cf86f4decd159944f4c8bd6978d6c1c7d875902f4e5972b12ee38527654a",
+        "bytes": 79155,
+        "unicode_logical_line_count": 1245,
+        "word_count": 12731,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Surbedded Ego-No-Money (🍒) - A Pornotheology  (part 3).txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Surbedded Ego-No-Money (🍒) - A Pornotheology  (part 4).txt",
+        "sha256": "cff3331b1cae6cd6ea4b12c6f0025bb1c935d40bc7f139ffcff29b2720978998",
+        "bytes": 147233,
+        "unicode_logical_line_count": 2254,
+        "word_count": 24075,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Surbedded Ego-No-Money (🍒) - A Pornotheology  (part 4).txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Swapology at 350 a.m. Chronicling the Unspoken Calendar.txt",
+        "sha256": "7785a3479282f381b5e3f4222b70a56ecf7b0aa06d180d805dffc7cbf7b82c2d",
+        "bytes": 63713,
+        "unicode_logical_line_count": 75,
+        "word_count": 11544,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Swapology at 350 a.m. Chronicling the Unspoken Calendar.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "TET and Holobrain 1May2025 4.txt",
+        "sha256": "e88fb523bd87f34642923e048c8936d6389d213fa90c1bed766afecf8b4175ce",
+        "bytes": 3525258,
+        "unicode_logical_line_count": 99805,
+        "word_count": 486965,
+        "family": "holobrain_hologenesis_volume",
+        "path": "REGEX SOURCE/TET and Holobrain 1May2025 4.txt",
+        "relation_to_archived_foundation": "carried_forward_from_28_file_foundation"
+      },
+      {
+        "filename": "THE APPROACH 6-17-25.txt",
+        "sha256": "29e85fa9cf4c2eaa5ea5cd18a69bd3d79d152e8a820c0bd7a650f2d2a9fdb841",
+        "bytes": 75660,
+        "unicode_logical_line_count": 252,
+        "word_count": 13922,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/THE APPROACH 6-17-25.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Taco of the Damned - An Oratorio in Grease and God + Aphorisms.txt",
+        "sha256": "d29166b3e3289bb46363ec64b4bb06f6ce3719fba0f7254fae3f767389593b25",
+        "bytes": 36521,
+        "unicode_logical_line_count": 954,
+        "word_count": 6269,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Taco of the Damned - An Oratorio in Grease and God + Aphorisms.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Temporal Sovereignty - A Vectorial Ontology of Money as Coercive Duration.txt",
+        "sha256": "d08605abb9bb397852779804705dee4b5a361d246d4d731834f483bcea91d6ee",
+        "bytes": 815720,
+        "unicode_logical_line_count": 13287,
+        "word_count": 120222,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Temporal Sovereignty - A Vectorial Ontology of Money as Coercive Duration.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Testament of Solitude.txt",
+        "sha256": "642c7d268e49f54a982f3c766d9812a18939262fcc1849fd55c1451eb48abf61",
+        "bytes": 75789,
+        "unicode_logical_line_count": 1596,
+        "word_count": 12843,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Testament of Solitude.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "The Alpha’s Gambit - A Manifesto of Truth.txt",
+        "sha256": "77be801bc31f711ae06104787cf90bfcac0a2de6df77c3068695f369b4b09c70",
+        "bytes": 50844,
+        "unicode_logical_line_count": 1720,
+        "word_count": 8089,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/The Alpha’s Gambit - A Manifesto of Truth.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "The Best of All Possible Worlds (in a Wind-Dried Night).txt",
+        "sha256": "a709087aac89d479fee61409d63f80ca3ce1432d1fd6a2db69c7a99a59f202e4",
+        "bytes": 41979,
+        "unicode_logical_line_count": 1460,
+        "word_count": 6966,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/The Best of All Possible Worlds (in a Wind-Dried Night).txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "The Code of Society - A Treatise on Sovereignty, Value, and the Fiat of Fear.txt",
+        "sha256": "540ad97a4ade6da2a5f0e805ee4480daeab0f8a7fdd19dcf91abe32d34faf477",
+        "bytes": 557972,
+        "unicode_logical_line_count": 11164,
+        "word_count": 87636,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/The Code of Society - A Treatise on Sovereignty, Value, and the Fiat of Fear.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "The Complex Evolution of Dionysus Semantic, Philosophical, Cultural….txt",
+        "sha256": "253b708394eb06f9b8d2d8defb3fb2ff5171e8cd37d45f408973e5cad0becbb2",
+        "bytes": 18847,
+        "unicode_logical_line_count": 160,
+        "word_count": 2200,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/The Complex Evolution of Dionysus Semantic, Philosophical, Cultural….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "The Ecstatic Descent A Tapestry of Trazodone Haze and Sacred Garments.txt",
+        "sha256": "4a914fee4491b5bc0353823bd6f016f622c05a358a62e2ee1a7841605f8d8189",
+        "bytes": 42772,
+        "unicode_logical_line_count": 1064,
+        "word_count": 7002,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/The Ecstatic Descent A Tapestry of Trazodone Haze and Sacred Garments.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "The Etymological Rant - Sanctions of the Soul, Parking Lot Proportionalities, Hölderlin’s Absent Light, and the Jailhouse Echoes of Drake.txt",
+        "sha256": "e89144ceabffb5e9e6ea4a8e9c1e8694d8086c46a2784e668a6aaf9690f6fd64",
+        "bytes": 208642,
+        "unicode_logical_line_count": 5974,
+        "word_count": 32758,
+        "family": "rant_volume",
+        "path": "REGEX SOURCE/The Etymological Rant - Sanctions of the Soul, Parking Lot Proportionalities, Hölderlin’s Absent Light, and the Jailhouse Echoes of Drake.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "The Etymological Rant Truth, Aliens, and the Profane Performance….txt",
+        "sha256": "521da2fb1d211b77b99202d23aa2adeb0378edaff2c62c79bf11abd565f76212",
+        "bytes": 127068,
+        "unicode_logical_line_count": 2267,
+        "word_count": 21192,
+        "family": "rant_volume",
+        "path": "REGEX SOURCE/The Etymological Rant Truth, Aliens, and the Profane Performance….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "The Existential Ethics and Aesthetics of Grocery Bags, Woven with….txt",
+        "sha256": "297e96adc7c083e45edca0aee22b557da4679f71ab186a263b70bfaeb456730c",
+        "bytes": 49457,
+        "unicode_logical_line_count": 1461,
+        "word_count": 8127,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/The Existential Ethics and Aesthetics of Grocery Bags, Woven with….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "The Gentle Chiding Why I Am So Wise.txt",
+        "sha256": "1efd0638df48241d028e93e432a57d2c09c902f462362321c92d0432e17510df",
+        "bytes": 17855,
+        "unicode_logical_line_count": 850,
+        "word_count": 3067,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/The Gentle Chiding Why I Am So Wise.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "The Grand Riskassio - A Poetic Delay on Hold with the IRS 24Jun25.txt",
+        "sha256": "498068862191a649baa9ccdc2733d1011d6363284dbcf96e7873b26c281ceadf",
+        "bytes": 2731,
+        "unicode_logical_line_count": 148,
+        "word_count": 463,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/The Grand Riskassio - A Poetic Delay on Hold with the IRS 24Jun25.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "The Hologlyph Testament 16Apr2016.txt",
+        "sha256": "4ceecbbde8e738a08c4dc1c845321fdfa20e3dd8a9df3265cf1657834f47aa05",
+        "bytes": 88019,
+        "unicode_logical_line_count": 3954,
+        "word_count": 13512,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/The Hologlyph Testament 16Apr2016.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "The Humid Core A Rhizombic Parable in Thirteen Movements.txt",
+        "sha256": "b6f555685659dd869d0de245fe0484b6e9080a4d8cedce45dda2e0f3b5e4ce32",
+        "bytes": 9932,
+        "unicode_logical_line_count": 437,
+        "word_count": 1689,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/The Humid Core A Rhizombic Parable in Thirteen Movements.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "The Mind on Trial - Mental Hx and LSD 13Feb25.txt",
+        "sha256": "5a89923a605b27f8bef90729ca311394f61f78a27048902109785f489e006ccd",
+        "bytes": 199581,
+        "unicode_logical_line_count": 481,
+        "word_count": 37586,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/The Mind on Trial - Mental Hx and LSD 13Feb25.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "The Needle and the Organon - Epiphenomenal Catalysis Toward an Ontology….txt",
+        "sha256": "8ff15864eefa631d1c5556e9c9812b214f114100eb36ffa51ac20c758851f0ad",
+        "bytes": 3447,
+        "unicode_logical_line_count": 142,
+        "word_count": 522,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/The Needle and the Organon - Epiphenomenal Catalysis Toward an Ontology….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "The One Who Dared the Thunderer.txt",
+        "sha256": "2768278e37ea9f3e0cc5404ae74bcae4bc5bea32977fa7d73453258b5acb67fe",
+        "bytes": 5613,
+        "unicode_logical_line_count": 187,
+        "word_count": 993,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/The One Who Dared the Thunderer.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "The Quantum Apotheosis of Edgar’s Defiant Exodus  .txt",
+        "sha256": "fd385b9daa34d1e96feb7643b6ac88ffc792f0ca35851a9a9a920f03ea9b5693",
+        "bytes": 58724,
+        "unicode_logical_line_count": 1377,
+        "word_count": 9792,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/The Quantum Apotheosis of Edgar’s Defiant Exodus  .txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "The Reckoning 16Jun2025.txt",
+        "sha256": "b952d65c730687eae91ef65c26c5f220e60f88f44381f39ce148ebb35c9fb33a",
+        "bytes": 61040,
+        "unicode_logical_line_count": 3760,
+        "word_count": 9831,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/The Reckoning 16Jun2025.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "The Rhetoric of the Self in Digital Performance.txt",
+        "sha256": "a045db35d0bfdda5264812001ba88f034c1fe559cb50ff9b2f24c59ab0b10ea9",
+        "bytes": 4892,
+        "unicode_logical_line_count": 221,
+        "word_count": 832,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/The Rhetoric of the Self in Digital Performance.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "The Scarcity That Outweighs All Phones.txt",
+        "sha256": "3d76e3f04e5acdc2e8df58a053ac0e0cef9641daba67bb00142a8e4fe4655526",
+        "bytes": 10229,
+        "unicode_logical_line_count": 46,
+        "word_count": 1783,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/The Scarcity That Outweighs All Phones.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "The Shrug I keep feeding..txt",
+        "sha256": "551df9b1fca1a5484e872b17afd67172063e86e4e34cbf0ac4173b31203d7fd7",
+        "bytes": 1515,
+        "unicode_logical_line_count": 14,
+        "word_count": 268,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/The Shrug I keep feeding..txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "The Silence After the Last No Became Yes.txt",
+        "sha256": "5a767dd7ec4c7e1f866636b9b9ba33ef66a0f6dd4bc246b8f0d6c9608bf525fd",
+        "bytes": 45747,
+        "unicode_logical_line_count": 658,
+        "word_count": 7017,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/The Silence After the Last No Became Yes.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "The Suffering of Light 🍒.txt",
+        "sha256": "f4df3953eb08a3089787c4d0d448a385e8033e717d98294346f830c0b0522115",
+        "bytes": 10500,
+        "unicode_logical_line_count": 646,
+        "word_count": 1721,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/The Suffering of Light 🍒.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "The Sword, the General, and the Erotic Logic of Peace  13Apr2025.txt",
+        "sha256": "da787e58e3c3017529c3e34c747766cb483bdc2833e568e3f707adb0e63bd6e3",
+        "bytes": 9744,
+        "unicode_logical_line_count": 330,
+        "word_count": 1664,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/The Sword, the General, and the Erotic Logic of Peace  13Apr2025.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "The Vaginal Folds of Relativity 15Apr2025.txt",
+        "sha256": "1a2f6205ef8d0ac2b90768656e9a82f2d510fd637c29b8d9c4936249545cc891",
+        "bytes": 25757,
+        "unicode_logical_line_count": 1338,
+        "word_count": 4478,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/The Vaginal Folds of Relativity 15Apr2025.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "The Vita Nuova of Mental Healthcare.com.txt",
+        "sha256": "42be482e908c072e338124daf223c17a492031fd1106c1e5d1a947ab53d6b730",
+        "bytes": 7845,
+        "unicode_logical_line_count": 264,
+        "word_count": 1289,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/The Vita Nuova of Mental Healthcare.com.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "The Whispers of a Restless Soul.txt",
+        "sha256": "d9791b3ee8d61f50cfd6c12e46a61ed2982e4d432cbf9788e0f47ee74d24d78d",
+        "bytes": 17115,
+        "unicode_logical_line_count": 688,
+        "word_count": 2845,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/The Whispers of a Restless Soul.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "The World Split Open Like a Mouth 👄.txt",
+        "sha256": "58ff7c07daef0fe44e330731607bba4d02c033347d226dadd39bcb29dea0a7eb",
+        "bytes": 2227,
+        "unicode_logical_line_count": 118,
+        "word_count": 377,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/The World Split Open Like a Mouth 👄.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "The Yield’s Quiet Gamble - Confession in Pressure’s Unknotting.txt",
+        "sha256": "5799a9b24fe2e10924b52123104587bce7a59fb1e523328be60efce90a8f284a",
+        "bytes": 7571,
+        "unicode_logical_line_count": 21,
+        "word_count": 1085,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/The Yield’s Quiet Gamble - Confession in Pressure’s Unknotting.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Therapy appointment with Jeremy October 30, 2025 4 PM.txt",
+        "sha256": "05fc8159247d27efdffbd3bf6ed8e88ac10de70ac50f9508b05561d2840e8c0e",
+        "bytes": 48808,
+        "unicode_logical_line_count": 817,
+        "word_count": 8701,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Therapy appointment with Jeremy October 30, 2025 4 PM.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Things change, and indeed as spiritgeist, so subsequently, too, I….txt",
+        "sha256": "0b7e26338fc4fe7889755e43fff1c77b4d54616fb34875723c60979cff767bec",
+        "bytes": 82683,
+        "unicode_logical_line_count": 1,
+        "word_count": 14017,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Things change, and indeed as spiritgeist, so subsequently, too, I….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Thoughts on ‘The Etymological Rant Truth, Aliens, and the Profane….txt",
+        "sha256": "0b5f937fd2bbd08e300d8af95af3e2bcb4299a0845b346d8b39c06cbe35119b2",
+        "bytes": 206713,
+        "unicode_logical_line_count": 1568,
+        "word_count": 34019,
+        "family": "rant_volume",
+        "path": "REGEX SOURCE/Thoughts on ‘The Etymological Rant Truth, Aliens, and the Profane….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Thunder from the Mountain.txt",
+        "sha256": "505fc59a2fbd6183a5fdb0399b1c83837cc116c6ed0ff17b4ece17eadfc7bd75",
+        "bytes": 15050,
+        "unicode_logical_line_count": 538,
+        "word_count": 2509,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Thunder from the Mountain.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Titration - A Document of the Living Soul .txt",
+        "sha256": "c0eb295441c26f18f584a12e16eebe4bdb8afc39f8e4ac21a7f650ae112a3aee",
+        "bytes": 14826,
+        "unicode_logical_line_count": 535,
+        "word_count": 2343,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Titration - A Document of the Living Soul .txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Tombs of Thought Birth of Paint.txt",
+        "sha256": "ea5f2582887e9b6af96cc9f1000f18d2dd346ff92a46b48aef59fa4d1c703027",
+        "bytes": 3690,
+        "unicode_logical_line_count": 148,
+        "word_count": 548,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Tombs of Thought Birth of Paint.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Transcendent Encryption Theory Summary in many Parts EDelacruz 29Apr2025.txt",
+        "sha256": "1674b43dbe84b0b679d9294cf71d6c95e73a71516b1cf7c87eed7b415477bfa6",
+        "bytes": 195257,
+        "unicode_logical_line_count": 4102,
+        "word_count": 24083,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Transcendent Encryption Theory Summary in many Parts EDelacruz 29Apr2025.txt",
+        "relation_to_archived_foundation": "carried_forward_from_28_file_foundation"
+      },
+      {
+        "filename": "Transgressions of Suburbia and Sacred Texts.txt",
+        "sha256": "9117de7fac58cb4339aa8abf82a1ff708955bf92c81b809312a333bd2cb70999",
+        "bytes": 90735,
+        "unicode_logical_line_count": 2472,
+        "word_count": 14832,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Transgressions of Suburbia and Sacred Texts.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Trow-ems.txt",
+        "sha256": "7b26ecdd89bb8b2bde2adfae96a60c5ce15a357e9e514ea5c8515b8fdd0a20cd",
+        "bytes": 21599,
+        "unicode_logical_line_count": 916,
+        "word_count": 3498,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Trow-ems.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Turned, returned, re-given, re-done, re-forgotten, every repetition….txt",
+        "sha256": "d1fac4f2680c636d55931245e4a584a5fbea0e72e92687215265103b9e209141",
+        "bytes": 120447,
+        "unicode_logical_line_count": 32,
+        "word_count": 21236,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Turned, returned, re-given, re-done, re-forgotten, every repetition….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Última Luz Himno al Uleli.txt",
+        "sha256": "586f31d03a6467730ffeef16bf1af52da6caea0b44d2106f78bca4f12452c782",
+        "bytes": 5990,
+        "unicode_logical_line_count": 434,
+        "word_count": 1000,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Última Luz Himno al Uleli.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Velas que desafían la física, tabernáculos que pasaron al LED, fortunas que terminan en prisión y la gracia de vivir sin esconderse - crónica de una charla con mi mamá sagrada y terrenal 16:1:26 (en dos partes) .txt",
+        "sha256": "30e38f2d74020d095db9f7a9fdcae5aa8c8c190ed3d3aaddb6285b61bd91b357",
+        "bytes": 24794,
+        "unicode_logical_line_count": 449,
+        "word_count": 4525,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Velas que desafían la física, tabernáculos que pasaron al LED, fortunas que terminan en prisión y la gracia de vivir sin esconderse - crónica de una charla con mi mamá sagrada y terrenal 16:1:26 (en dos partes) .txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Velocities of Abrasion - A Nocturnal Ontology.txt",
+        "sha256": "d45f18afc9dda5a2e7c4dfcac96f798568e06e5768dde6528baa1203cbd6b9d2",
+        "bytes": 102119,
+        "unicode_logical_line_count": 2864,
+        "word_count": 16533,
+        "family": "book_segment_volume",
+        "path": "REGEX SOURCE/Velocities of Abrasion - A Nocturnal Ontology.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Walk & Talk 2-12-26.txt",
+        "sha256": "97604c2d59162bc19eb15af9b4fab826a0c711ed7ba9f1487b9479fe4da5909b",
+        "bytes": 68684,
+        "unicode_logical_line_count": 100,
+        "word_count": 11708,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Walk & Talk 2-12-26.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Weird A Hymenological (cf. Derrida) Etymology?A Constellation of….txt",
+        "sha256": "8d80a4f7e183b1df13b39c48216261a8f98a4c9219eb360020ba08d947dd80d8",
+        "bytes": 21822,
+        "unicode_logical_line_count": 152,
+        "word_count": 3510,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Weird A Hymenological (cf. Derrida) Etymology?A Constellation of….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "What is it to be a phenomenological lived presence, in other words….txt",
+        "sha256": "97e85c42d636fde00bbff76e8c8089f260e7d81f98dddbc1296b281f3c712730",
+        "bytes": 15730,
+        "unicode_logical_line_count": 11,
+        "word_count": 2825,
+        "family": "philosophical_volume",
+        "path": "REGEX SOURCE/What is it to be a phenomenological lived presence, in other words….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Why am I sharing this What do I need from the below Nothing. You….txt",
+        "sha256": "0f3fb62007ab7d72c62bf5fb844acdb10f61f51cdded069e55a18f666e3b1d1b",
+        "bytes": 46139,
+        "unicode_logical_line_count": 859,
+        "word_count": 8240,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Why am I sharing this What do I need from the below Nothing. You….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "Zigzag Zealot’s Boreal Ballet Hops, Gusts, and the Sublime Squall….txt",
+        "sha256": "b4804968091d7077a2c30c0d8a68e81281f8aa3dd73019738accc294d604300b",
+        "bytes": 27539,
+        "unicode_logical_line_count": 961,
+        "word_count": 4560,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/Zigzag Zealot’s Boreal Ballet Hops, Gusts, and the Sublime Squall….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "“Haunting” in Derrida A Detailed Explanation.txt",
+        "sha256": "54295c2f66fc9123a3da601f654fa6cbb45e6aaa97256e73006333a0e45330ab",
+        "bytes": 6885,
+        "unicode_logical_line_count": 91,
+        "word_count": 1056,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/“Haunting” in Derrida A Detailed Explanation.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "•  AntiGod_ - ⁻⁻NotGod  •, v1.txt",
+        "sha256": "b6765fff3cc8c4b6cf3472546d814295a3d936fb963701991e93bab1a3a0651b",
+        "bytes": 220066,
+        "unicode_logical_line_count": 6488,
+        "word_count": 35590,
+        "family": "joined_name_volume",
+        "path": "REGEX SOURCE/•  AntiGod_ - ⁻⁻NotGod  •, v1.txt",
+        "relation_to_archived_foundation": "carried_forward_from_28_file_foundation"
+      },
+      {
+        "filename": "•  AntiGod_ - ⁻⁻NotGod  •, v10.txt",
+        "sha256": "2a9034145e880ad5e341ff176cd64f750f95b4fded43fdbfd93a713088032679",
+        "bytes": 202911,
+        "unicode_logical_line_count": 4263,
+        "word_count": 27234,
+        "family": "joined_name_volume",
+        "path": "REGEX SOURCE/•  AntiGod_ - ⁻⁻NotGod  •, v10.txt",
+        "relation_to_archived_foundation": "carried_forward_from_28_file_foundation"
+      },
+      {
+        "filename": "•  AntiGod_ - ⁻⁻NotGod  •, v2.txt",
+        "sha256": "c5cbb08667133739888b9f49c15e7a45b139620a591172e4b2d3ab30268db133",
+        "bytes": 392510,
+        "unicode_logical_line_count": 3278,
+        "word_count": 57123,
+        "family": "joined_name_volume",
+        "path": "REGEX SOURCE/•  AntiGod_ - ⁻⁻NotGod  •, v2.txt",
+        "relation_to_archived_foundation": "carried_forward_from_28_file_foundation"
+      },
+      {
+        "filename": "•  AntiGod_ - ⁻⁻NotGod  •, v3.txt",
+        "sha256": "a450d4f0222ce64324108c07379c1ff7ea6fe34db5637ec66684fa077760f2f6",
+        "bytes": 579632,
+        "unicode_logical_line_count": 2717,
+        "word_count": 82347,
+        "family": "joined_name_volume",
+        "path": "REGEX SOURCE/•  AntiGod_ - ⁻⁻NotGod  •, v3.txt",
+        "relation_to_archived_foundation": "carried_forward_from_28_file_foundation"
+      },
+      {
+        "filename": "•  AntiGod_ - ⁻⁻NotGod  •, v4.txt",
+        "sha256": "bb4f02026a05341926dc0d13045300eede8f3947981a8059925624fa00057b36",
+        "bytes": 301160,
+        "unicode_logical_line_count": 4935,
+        "word_count": 43611,
+        "family": "joined_name_volume",
+        "path": "REGEX SOURCE/•  AntiGod_ - ⁻⁻NotGod  •, v4.txt",
+        "relation_to_archived_foundation": "carried_forward_from_28_file_foundation"
+      },
+      {
+        "filename": "•  AntiGod_ - ⁻⁻NotGod  •, v5.txt",
+        "sha256": "e71968e9e97507a81c7a3e9b1eea6f9b7f0759aa997acd23042d7e79b92948cf",
+        "bytes": 243718,
+        "unicode_logical_line_count": 5252,
+        "word_count": 34652,
+        "family": "joined_name_volume",
+        "path": "REGEX SOURCE/•  AntiGod_ - ⁻⁻NotGod  •, v5.txt",
+        "relation_to_archived_foundation": "carried_forward_from_28_file_foundation"
+      },
+      {
+        "filename": "•  AntiGod_ - ⁻⁻NotGod  •, v6.txt",
+        "sha256": "596949c3b01206b9c945855fec0d6afb0a21e4d7049c2a82475696a6e4614fb7",
+        "bytes": 219565,
+        "unicode_logical_line_count": 5659,
+        "word_count": 30665,
+        "family": "joined_name_volume",
+        "path": "REGEX SOURCE/•  AntiGod_ - ⁻⁻NotGod  •, v6.txt",
+        "relation_to_archived_foundation": "carried_forward_from_28_file_foundation"
+      },
+      {
+        "filename": "•  AntiGod_ - ⁻⁻NotGod  •, v7.txt",
+        "sha256": "cfc440d870c9fe6417f80c2cbaded13242a040ab8b683a7e33b53604421df4d0",
+        "bytes": 201151,
+        "unicode_logical_line_count": 6874,
+        "word_count": 27076,
+        "family": "joined_name_volume",
+        "path": "REGEX SOURCE/•  AntiGod_ - ⁻⁻NotGod  •, v7.txt",
+        "relation_to_archived_foundation": "carried_forward_from_28_file_foundation"
+      },
+      {
+        "filename": "•  AntiGod_ - ⁻⁻NotGod  •, v8.txt",
+        "sha256": "7ac631404c2848588e59251a5881653b0213d9b9678d1c7b79ad5f10253a27aa",
+        "bytes": 252630,
+        "unicode_logical_line_count": 7428,
+        "word_count": 34565,
+        "family": "joined_name_volume",
+        "path": "REGEX SOURCE/•  AntiGod_ - ⁻⁻NotGod  •, v8.txt",
+        "relation_to_archived_foundation": "carried_forward_from_28_file_foundation"
+      },
+      {
+        "filename": "•  AntiGod_ - ⁻⁻NotGod  •, v9.txt",
+        "sha256": "1216883838b8f6ac0433f4e9db625fc9d6f5801dfd764c46a9d4c292a3e03789",
+        "bytes": 249904,
+        "unicode_logical_line_count": 5850,
+        "word_count": 35212,
+        "family": "joined_name_volume",
+        "path": "REGEX SOURCE/•  AntiGod_ - ⁻⁻NotGod  •, v9.txt",
+        "relation_to_archived_foundation": "carried_forward_from_28_file_foundation"
+      },
+      {
+        "filename": "✦ THE RECURSIVE ALCHEMY OF THE BACKWARD WALKER ✦.txt",
+        "sha256": "e314a6e2389ebc46a20181b7d1c1af964b66cffde415b631a00ae4a16a46468a",
+        "bytes": 6223,
+        "unicode_logical_line_count": 124,
+        "word_count": 715,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/✦ THE RECURSIVE ALCHEMY OF THE BACKWARD WALKER ✦.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "✨ A Body in Schizo Cadence..txt",
+        "sha256": "875fe1f2932cf1a23e4fc100d63a7017ac4c226453370bbcd3ad517bf1e34b21",
+        "bytes": 7739,
+        "unicode_logical_line_count": 74,
+        "word_count": 1146,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/✨ A Body in Schizo Cadence..txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "✨💜 I would be hard-pressed, given only — & merely, — & this denotes….txt",
+        "sha256": "5c62a9eb36045b66da98b7de73bf41ba014de95ce9414fc2f625f3c19ec52773",
+        "bytes": 13618,
+        "unicode_logical_line_count": 98,
+        "word_count": 2269,
+        "family": "notes_volume",
+        "path": "REGEX SOURCE/✨💜 I would be hard-pressed, given only — & merely, — & this denotes….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "✳️ Tractatus Wetness A Liturgy in Three Veils.txt",
+        "sha256": "00e88cd72788b4ff8495945986f17d6f4cb7c5d0578f0ad6ae7602eb7f4dfd7a",
+        "bytes": 3678,
+        "unicode_logical_line_count": 239,
+        "word_count": 544,
+        "family": "philosophical_volume",
+        "path": "REGEX SOURCE/✳️ Tractatus Wetness A Liturgy in Three Veils.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "🍒 Aullido en Última Luz Himno Constellaconsolatriz (brío F#).txt",
+        "sha256": "49a3be0b9c12f046e9d3d35c2c9bf5ae8f1c16ebcefe7b758184770491cbe952",
+        "bytes": 6598,
+        "unicode_logical_line_count": 388,
+        "word_count": 1091,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/🍒 Aullido en Última Luz Himno Constellaconsolatriz (brío F#).txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "🍒 Organs in Cadence(censored). Envoy of the rhizo-node, hazard-forged….txt",
+        "sha256": "0d4fd5d6525955af46f07bb51d1131ce275b7b4635a0e806af7a4c027c5de81e",
+        "bytes": 11072,
+        "unicode_logical_line_count": 1,
+        "word_count": 1851,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/🍒 Organs in Cadence(censored). Envoy of the rhizo-node, hazard-forged….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "🍒 Organs in Cadence.txt",
+        "sha256": "19d51ecfb219f1dfdd52187779a0ebf5812bf34e79a37a4fc8567cf6f6c78f65",
+        "bytes": 11094,
+        "unicode_logical_line_count": 102,
+        "word_count": 1850,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/🍒 Organs in Cadence.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "🍒The Verge’s Irrevocable Glossolalia (a Hymen-Illogical — a Shaqade….txt",
+        "sha256": "5d7ee75d2b6dd7c117c5d766e3faa2cbccc10b5ec5ed5269f6ee68551ba4dcce",
+        "bytes": 5776,
+        "unicode_logical_line_count": 331,
+        "word_count": 916,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/🍒The Verge’s Irrevocable Glossolalia (a Hymen-Illogical — a Shaqade….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "💜🤍🩷🖤🩵💛💙💜 Jouissance in Theory Flesh, Transgression, and the….txt",
+        "sha256": "b76a6043d6a97251b07040ab3d9c350fe509a8e514fc9bf701613e27b4b78242",
+        "bytes": 6127,
+        "unicode_logical_line_count": 107,
+        "word_count": 924,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/💜🤍🩷🖤🩵💛💙💜 Jouissance in Theory Flesh, Transgression, and the….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "📜 The Last Trainer on Earth.txt",
+        "sha256": "fbd34a9c02a3ef6dfcfa98ed259be57ff6d04c77bb675ca8b39bc116e7528a4e",
+        "bytes": 1030,
+        "unicode_logical_line_count": 45,
+        "word_count": 175,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/📜 The Last Trainer on Earth.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "📳 Modular Nerdy Sirens Instagram Enigmas and the Gravity of Attraction with Afterward.txt",
+        "sha256": "2185ce00e7af739059b2a6876ecaa10b82d44f14cb4b822824c0bb098d2b4566",
+        "bytes": 115608,
+        "unicode_logical_line_count": 3777,
+        "word_count": 19589,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/📳 Modular Nerdy Sirens Instagram Enigmas and the Gravity of Attraction with Afterward.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "📹 Suburban Gravitas A Legal Rant in Three Dimensions.txt",
+        "sha256": "039b5a25615193bd22e23c0a3ba9e690c950fee61de18e2cd38f61bf1bf28cd8",
+        "bytes": 21665,
+        "unicode_logical_line_count": 332,
+        "word_count": 3814,
+        "family": "rant_volume",
+        "path": "REGEX SOURCE/📹 Suburban Gravitas A Legal Rant in Three Dimensions.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "🖤 THE GLORIOUS REVELATION OF BELIEF, DEBT, EROSION, AND THE DOLPHIN….txt",
+        "sha256": "046a53e11f3d895a236f84886f10384f7964f4a00756920e9393920fd9072b47",
+        "bytes": 26883,
+        "unicode_logical_line_count": 165,
+        "word_count": 4660,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/🖤 THE GLORIOUS REVELATION OF BELIEF, DEBT, EROSION, AND THE DOLPHIN….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "🧧I'm getting the backup on so I don't have to fucking dread every….txt",
+        "sha256": "06b42597e07c36e1b2bdbebb7cb56320331c3dca2c1246d20392f4080d9977dd",
+        "bytes": 56421,
+        "unicode_logical_line_count": 45,
+        "word_count": 10658,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/🧧I'm getting the backup on so I don't have to fucking dread every….txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "🩷🤍🖤.txt",
+        "sha256": "9c94ec4d8391d212ff45cdc046f4e67f825965d6e8c12c9ff2bf840dd55c0bcb",
+        "bytes": 2455,
+        "unicode_logical_line_count": 92,
+        "word_count": 381,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/🩷🤍🖤.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "🩸 CHAPTER I  IX — THE BREACH.txt",
+        "sha256": "c8f1ab8f41531f0215c5580b97111af16df2d95a4e2ae653e9323eb4c99081f5",
+        "bytes": 6315,
+        "unicode_logical_line_count": 163,
+        "word_count": 981,
+        "family": "book_segment_volume",
+        "path": "REGEX SOURCE/🩸 CHAPTER I  IX — THE BREACH.txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      },
+      {
+        "filename": "🪦Tangled Tongues in the Midnight Spiral🧧  by E.D 7:5:25 .txt",
+        "sha256": "72a847171f673ad32a7f30bfd8fa50bfc96909fdc42b1397a813bf0506cc5f93",
+        "bytes": 109167,
+        "unicode_logical_line_count": 3191,
+        "word_count": 19694,
+        "family": "corpus_volume",
+        "path": "REGEX SOURCE/🪦Tangled Tongues in the Midnight Spiral🧧  by E.D 7:5:25 .txt",
+        "relation_to_archived_foundation": "new_in_291_file_foundation"
+      }
+    ]
+  },
+  "archived_history": {
+    "archive_id": "c01-c18-pinned-contract",
+    "archive_version": "1.0.0",
+    "status": "archived_not_live_pin",
+    "path": "knowledge/regex/archive/c01-c18",
+    "catalog": "knowledge/regex/archive/c01-c18/C01_C18_ARCHIVED_PINNED_CONTRACT.v1.json",
+    "catalog_sha256": "3c12d1bfb1b7702d3b5658324d0373a2340b157e2c56f30f836256cae723b4ad",
+    "catalog_bytes": 10467,
+    "former_contract_id": "audited-corpus18-v1",
+    "source_count": 18,
+    "includes_c18_notgod_v5": true,
+    "c18_filename": "NotGod v5.docx",
+    "c18_source_sha256": "9c012801d5717227c639c310f822bb494a946be68a05d779813a3dfa414c0618",
+    "sources": [
+      {
+        "corpus_id": "C01",
+        "phase": "seed",
+        "filename": "AntiGod v1 8.txt",
+        "source_format": "txt",
+        "word_count": 55056,
+        "unicode_logical_line_count": 6215,
+        "source_sha256": "854d33d785ce23d985599aa9978e0d3a138837eb248a87f3d7a5c92985961b6f",
+        "analysis_sha256": "854d33d785ce23d985599aa9978e0d3a138837eb248a87f3d7a5c92985961b6f"
+      },
+      {
+        "corpus_id": "C02",
+        "phase": "seed",
+        "filename": "AntiGod v2 6.txt",
+        "source_format": "txt",
+        "word_count": 46522,
+        "unicode_logical_line_count": 4464,
+        "source_sha256": "6b767ce3883da17333eedd927558b0c409920e4953db86bb62947fc0de86ce73",
+        "analysis_sha256": "6b767ce3883da17333eedd927558b0c409920e4953db86bb62947fc0de86ce73"
+      },
+      {
+        "corpus_id": "C03",
+        "phase": "seed",
+        "filename": "NotGod v1 3(1).docx",
+        "source_format": "docx",
+        "word_count": 70879,
+        "unicode_logical_line_count": 1837,
+        "source_sha256": "d152c2dfee5ca4df51c9e7d5ee87f2f385f8d7532afe48ecb62012368fc608b6",
+        "analysis_sha256": "221ffde5958a8f276dd189ac5e284d96415803f44d00631ff5520a9cf4ee651d"
+      },
+      {
+        "corpus_id": "C04",
+        "phase": "seed",
+        "filename": "NotGod v2 3(1).docx",
+        "source_format": "docx",
+        "word_count": 83936,
+        "unicode_logical_line_count": 1220,
+        "source_sha256": "dec510f4a83fcef2e8687072fdb88842feed631d2f74ecccefb409be5d8e0e8c",
+        "analysis_sha256": "d1227709c76fac3430eb80f5f43f7fcdfe0d3e751cc74f3e51cb372335448e8f"
+      },
+      {
+        "corpus_id": "C05",
+        "phase": "seed",
+        "filename": "NotGod v3 4(1).docx",
+        "source_format": "docx",
+        "word_count": 56895,
+        "unicode_logical_line_count": 2300,
+        "source_sha256": "0c19f64b439d2cabb16d025c1b7937850e508b63fae3b8741b1400063a845e6f",
+        "analysis_sha256": "9f82783499db490d89e2667db20b28b513fd39090dda6d8c33169f82fb23f730"
+      },
+      {
+        "corpus_id": "C06",
+        "phase": "seed",
+        "filename": "NotGod v4(2).docx",
+        "source_format": "docx",
+        "word_count": 72279,
+        "unicode_logical_line_count": 2821,
+        "source_sha256": "15a81ae63ebd8ab9e4793ce136da898a95dc70806675691d4373028847d632f5",
+        "analysis_sha256": "9d05730e03f1d9eb436776828c9933dce5eb04f233f4ed88d0db3a7ed7215882"
+      },
+      {
+        "corpus_id": "C07",
+        "phase": "seed",
+        "filename": "NotGod v6(1).docx",
+        "source_format": "docx",
+        "word_count": 74683,
+        "unicode_logical_line_count": 2762,
+        "source_sha256": "b7b5fbc44ee855d43fcb76b7f2a36c04f933c319971642785d281a7180a8cc39",
+        "analysis_sha256": "3422a011137ecb85c423895dd034c4643418ed6882ec761a212a59c4a4b144e2"
+      },
+      {
+        "corpus_id": "C08",
+        "phase": "seed",
+        "filename": "NotGod v7.docx",
+        "source_format": "docx",
+        "word_count": 51069,
+        "unicode_logical_line_count": 4963,
+        "source_sha256": "68dfd827c494136192729b26fda72911d2978f53c7b34e7959599fbae3f24f07",
+        "analysis_sha256": "623157a246de2d5c7448c1c1076aeca23acbe767b8ade5a4c1b01e9a33d2962c"
+      },
+      {
+        "corpus_id": "C09",
+        "phase": "seed",
+        "filename": "NotGod v8.docx",
+        "source_format": "docx",
+        "word_count": 37212,
+        "unicode_logical_line_count": 2724,
+        "source_sha256": "159f1a5f5fc97eb5d8481dabc410aad8de705622ab2fe8e1cf96e84d27bf2fdf",
+        "analysis_sha256": "fb2690cf7b2edbdc92e56e088945f3a9b0818f6363bb8e9da3869bae91d98b7b"
+      },
+      {
+        "corpus_id": "C10",
+        "phase": "later",
+        "filename": "•AntiGod__NotGod• v1.txt",
+        "source_format": "txt",
+        "word_count": 35586,
+        "unicode_logical_line_count": 6488,
+        "source_sha256": "0177e7eae427b87aa8cee6e6cff1d4cd82f92533ae186e507d5302ad085630f6",
+        "analysis_sha256": "0177e7eae427b87aa8cee6e6cff1d4cd82f92533ae186e507d5302ad085630f6"
+      },
+      {
+        "corpus_id": "C11",
+        "phase": "later",
+        "filename": "•AntiGod__NotGod•, v2 3.txt",
+        "source_format": "txt",
+        "word_count": 57260,
+        "unicode_logical_line_count": 3278,
+        "source_sha256": "115dce5379c0754e95b8a906967f0bf9e8f9626806c5e49807ddce32c14bb0e1",
+        "analysis_sha256": "115dce5379c0754e95b8a906967f0bf9e8f9626806c5e49807ddce32c14bb0e1"
+      },
+      {
+        "corpus_id": "C12",
+        "phase": "later",
+        "filename": "AntiGod v3 3.txt",
+        "source_format": "txt",
+        "word_count": 25755,
+        "unicode_logical_line_count": 5634,
+        "source_sha256": "820defa2b04b277a81e0a848e4fa0f4662744e868bd2e569a9cdceb028f652b9",
+        "analysis_sha256": "820defa2b04b277a81e0a848e4fa0f4662744e868bd2e569a9cdceb028f652b9"
+      },
+      {
+        "corpus_id": "C13",
+        "phase": "later",
+        "filename": "AntiGod v3 4.txt",
+        "source_format": "txt",
+        "word_count": 25755,
+        "unicode_logical_line_count": 5634,
+        "source_sha256": "820defa2b04b277a81e0a848e4fa0f4662744e868bd2e569a9cdceb028f652b9",
+        "analysis_sha256": "820defa2b04b277a81e0a848e4fa0f4662744e868bd2e569a9cdceb028f652b9"
+      },
+      {
+        "corpus_id": "C14",
+        "phase": "later",
+        "filename": "•AntiGod__NotGod•, v3 6(1).txt",
+        "source_format": "txt",
+        "word_count": 82399,
+        "unicode_logical_line_count": 2717,
+        "source_sha256": "692f9249d69890c4efba6948ff8fc64e2d7ccecaaa8f6c867c5206b4db9b0170",
+        "analysis_sha256": "692f9249d69890c4efba6948ff8fc64e2d7ccecaaa8f6c867c5206b4db9b0170"
+      },
+      {
+        "corpus_id": "C15",
+        "phase": "later",
+        "filename": "AntiGod v4 5.txt",
+        "source_format": "txt",
+        "word_count": 22847,
+        "unicode_logical_line_count": 6025,
+        "source_sha256": "acb35c325a6a4fa28727fab6f8193ff8887d9b4648ac52e7d68bb5f890f925d5",
+        "analysis_sha256": "acb35c325a6a4fa28727fab6f8193ff8887d9b4648ac52e7d68bb5f890f925d5"
+      },
+      {
+        "corpus_id": "C16",
+        "phase": "later",
+        "filename": "•AntiGod__NotGod•, v4 2(1).txt",
+        "source_format": "txt",
+        "word_count": 21769,
+        "unicode_logical_line_count": 744,
+        "source_sha256": "e75456e23ef6167f2ab25f9475abb66687cefc575b66ef36fc4231c9148cc116",
+        "analysis_sha256": "e75456e23ef6167f2ab25f9475abb66687cefc575b66ef36fc4231c9148cc116"
+      },
+      {
+        "corpus_id": "C17",
+        "phase": "later",
+        "filename": "AntiGod v5.txt",
+        "source_format": "txt",
+        "word_count": 22262,
+        "unicode_logical_line_count": 5155,
+        "source_sha256": "d663cba90b9ac8be1755612f166c8d4c56fd3ba014a68597226a17041415eeef",
+        "analysis_sha256": "d663cba90b9ac8be1755612f166c8d4c56fd3ba014a68597226a17041415eeef"
+      },
+      {
+        "corpus_id": "C18",
+        "phase": "seed",
+        "filename": "NotGod v5.docx",
+        "source_format": "docx",
+        "word_count": 80211,
+        "unicode_logical_line_count": 1014,
+        "source_sha256": "9c012801d5717227c639c310f822bb494a946be68a05d779813a3dfa414c0618",
+        "analysis_sha256": "7aee688de3f15fe4dbb9a29df41c31576c19a952f4199a411f61652ff12db4a9"
+      }
+    ]
+  },
+  "archived_predecessors": [
+    {
+      "archive_id": "suite-registry-v1-regex-source-28",
+      "archive_version": "1.0.0",
+      "status": "archived_not_live_pin",
+      "path": "knowledge/regex/archive/suite-registry-v1-regex-source-28",
+      "catalog": "knowledge/regex/archive/suite-registry-v1-regex-source-28/SUITE_REGISTRY_V1_ARCHIVED_CONTRACT.v1.json",
+      "catalog_sha256": "a2cc53d6eeabdb74178f299d061bae8e661417923ab22c5d508e315eeb3dafb7",
+      "catalog_bytes": 12571,
+      "former_registry_id": "agng-regex-library-suite-registry",
+      "former_registry_version": "1.0.0",
+      "former_registry_sha256": "8d241e4d55979c637bf336f2d90659825b29ec731a9d209250b973e5f02eced7",
+      "former_registry_bytes": 21887,
+      "former_foundation_kind": "regex_source_28",
+      "former_foundation_file_count": 28,
+      "former_overlay_id": "regex-source-28-calibration",
+      "former_overlay_sha256": "8f82577a8e95c9cb46e88dadb5717d0c59c1d86026991d2d0302b1a7e2106408",
+      "reason": "REGEX SOURCE grew from 28 to 291 owner-supplied files; the live pin moved to the full corpus and v1.0.0 became input and history."
+    }
+  ],
+  "coverage": {
+    "measured_on": "2026-08-19",
+    "corpus": {
+      "files": 291,
+      "bytes": 50494193,
+      "words": 8117256,
+      "unicode_logical_lines": 787499
+    },
+    "prior_registry_inputs": [
+      {
+        "input": "live Library / Suite / Registry v1.0.0",
+        "surfaces_contributed": 29,
+        "path": "knowledge/regex/archive/suite-registry-v1-regex-source-28/AGNG_REGEX_LIBRARY_SUITE_REGISTRY.v1.json"
+      },
+      {
+        "input": "archived C01-C18 pinned contract and its compiled vocabulary",
+        "surfaces_contributed": 1249,
+        "path": "knowledge/regex/archive/c01-c18/C01_C18_ARCHIVED_PINNED_CONTRACT.v1.json"
+      },
+      {
+        "input": "immutable 2026-07-13 base database",
+        "surfaces_contributed": 1923,
+        "path": "knowledge/regex/Phenomenological_Differential_Topologics_Regex_Database.json"
+      }
+    ],
+    "composed_prior_surfaces": 3201,
+    "normalized_prior_terms": 2890,
+    "prior_terms_attested_in_corpus": 2838,
+    "high_specificity_terms_attested": 2710,
+    "total_prior_term_occurrences": 498859,
+    "high_specificity_occurrences": 171919,
+    "unattested_prior_terms": 52,
+    "terms_carried_forward_from_28_file_overlay": 21,
+    "method": "Per-line Unicode-normalized n-gram membership over every one of the 291 files. Normalization folds non-alphanumeric runs to a single space and lowercases, matching the declared surface-variant policy. No sampling, no truncation.",
+    "top_attested_terms": [
+      {
+        "term": "it is",
+        "occurrences": 26126,
+        "document_count": 255,
+        "evidence": [
+          " DQ IV - VI - Existence Rendered in Questions 06Feb2025.txt:L31"
+        ]
+      },
+      {
+        "term": "recursive",
+        "occurrences": 7591,
+        "document_count": 119,
+        "evidence": [
+          "# Topology, Recursion, and the Problem of Speech Under Capture.txt:L86"
+        ]
+      },
+      {
+        "term": "structure",
+        "occurrences": 4605,
+        "document_count": 161,
+        "evidence": [
+          " DQ IV - VI - Existence Rendered in Questions 06Feb2025.txt:L27"
+        ]
+      },
+      {
+        "term": "there is",
+        "occurrences": 4216,
+        "document_count": 211,
+        "evidence": [
+          " DQ IV - VI - Existence Rendered in Questions 06Feb2025.txt:L643"
+        ]
+      },
+      {
+        "term": "therefore",
+        "occurrences": 4174,
+        "document_count": 190,
+        "evidence": [
+          " DQ IV - VI - Existence Rendered in Questions 06Feb2025.txt:L388"
+        ]
+      },
+      {
+        "term": "recursion",
+        "occurrences": 3413,
+        "document_count": 90,
+        "evidence": [
+          "# Topology, Recursion, and the Problem of Speech Under Capture.txt:L1"
+        ]
+      },
+      {
+        "term": "technology",
+        "occurrences": 3287,
+        "document_count": 134,
+        "evidence": [
+          " DQ IV - VI - Existence Rendered in Questions 06Feb2025.txt:L2683"
+        ]
+      },
+      {
+        "term": "information",
+        "occurrences": 2844,
+        "document_count": 153,
+        "evidence": [
+          " DQ IV - VI - Existence Rendered in Questions 06Feb2025.txt:L1119"
+        ]
+      },
+      {
+        "term": "relation",
+        "occurrences": 2727,
+        "document_count": 130,
+        "evidence": [
+          "1. Thunder from the Mountain 2. Chiles Rellenos 3. Triple Œdipus 4. Post-nut 5. SHIT SHE GOT ME HARD AGAIN, (wh)or(e) Annunciation of the Matrix Mother 6. I COME FOR RUTH, (wh)or(e) the Radiance of Unfollows 7. Stake of Ontogenic Truth.txt:L728"
+        ]
+      },
+      {
+        "term": "function",
+        "occurrences": 2700,
+        "document_count": 133,
+        "evidence": [
+          " DQ IV - VI - Existence Rendered in Questions 06Feb2025.txt:L1201"
+        ]
+      },
+      {
+        "term": "definition",
+        "occurrences": 2664,
+        "document_count": 127,
+        "evidence": [
+          "1. Thunder from the Mountain 2. Chiles Rellenos 3. Triple Œdipus 4. Post-nut 5. SHIT SHE GOT ME HARD AGAIN, (wh)or(e) Annunciation of the Matrix Mother 6. I COME FOR RUTH, (wh)or(e) the Radiance of Unfollows 7. Stake of Ontogenic Truth.txt:L220"
+        ]
+      },
+      {
+        "term": "topology",
+        "occurrences": 2472,
+        "document_count": 72,
+        "evidence": [
+          "# Topology, Recursion, and the Problem of Speech Under Capture.txt:L1"
+        ]
+      },
+      {
+        "term": "register",
+        "occurrences": 2464,
+        "document_count": 98,
+        "evidence": [
+          "# Topology, Recursion, and the Problem of Speech Under Capture.txt:L64"
+        ]
+      },
+      {
+        "term": "attention",
+        "occurrences": 2345,
+        "document_count": 152,
+        "evidence": [
+          " DQ IV - VI - Existence Rendered in Questions 06Feb2025.txt:L110"
+        ]
+      },
+      {
+        "term": "consciousness",
+        "occurrences": 2249,
+        "document_count": 144,
+        "evidence": [
+          " DQ IV - VI - Existence Rendered in Questions 06Feb2025.txt:L23"
+        ]
+      },
+      {
+        "term": "para real",
+        "occurrences": 2131,
+        "document_count": 20,
+        "evidence": [
+          "AntiGod v1.txt:L13"
+        ]
+      },
+      {
+        "term": "resonance",
+        "occurrences": 2077,
+        "document_count": 117,
+        "evidence": [
+          "# Topology, Recursion, and the Problem of Speech Under Capture.txt:L92"
+        ]
+      },
+      {
+        "term": "and to",
+        "occurrences": 1922,
+        "document_count": 190,
+        "evidence": [
+          " DQ IV - VI - Existence Rendered in Questions 06Feb2025.txt:L1296"
+        ]
+      },
+      {
+        "term": "situation",
+        "occurrences": 1860,
+        "document_count": 150,
+        "evidence": [
+          " DQ IV - VI - Existence Rendered in Questions 06Feb2025.txt:L543"
+        ]
+      },
+      {
+        "term": "happening",
+        "occurrences": 1668,
+        "document_count": 160,
+        "evidence": [
+          " DQ IV - VI - Existence Rendered in Questions 06Feb2025.txt:L1163"
+        ]
+      },
+      {
+        "term": "artifact",
+        "occurrences": 1527,
+        "document_count": 77,
+        "evidence": [
+          "# Topology, Recursion, and the Problem of Speech Under Capture.txt:L13"
+        ]
+      },
+      {
+        "term": "individual",
+        "occurrences": 1525,
+        "document_count": 158,
+        "evidence": [
+          " DQ IV - VI - Existence Rendered in Questions 06Feb2025.txt:L708"
+        ]
+      },
+      {
+        "term": "conditions",
+        "occurrences": 1375,
+        "document_count": 145,
+        "evidence": [
+          " DQ IV - VI - Existence Rendered in Questions 06Feb2025.txt:L784"
+        ]
+      },
+      {
+        "term": "correction",
+        "occurrences": 1364,
+        "document_count": 81,
+        "evidence": [
+          "# Topology, Recursion, and the Problem of Speech Under Capture.txt:L7"
+        ]
+      },
+      {
+        "term": "responsibility",
+        "occurrences": 1260,
+        "document_count": 112,
+        "evidence": [
+          " DQ IV - VI - Existence Rendered in Questions 06Feb2025.txt:L822"
+        ]
+      },
+      {
+        "term": "awareness",
+        "occurrences": 1252,
+        "document_count": 129,
+        "evidence": [
+          " DQ IV - VI - Existence Rendered in Questions 06Feb2025.txt:L1250"
+        ]
+      },
+      {
+        "term": "the good",
+        "occurrences": 1252,
+        "document_count": 96,
+        "evidence": [
+          " DQ IV - VI - Existence Rendered in Questions 06Feb2025.txt:L2286"
+        ]
+      },
+      {
+        "term": "boundary",
+        "occurrences": 1226,
+        "document_count": 100,
+        "evidence": [
+          " DQ IV - VI - Existence Rendered in Questions 06Feb2025.txt:L714"
+        ]
+      },
+      {
+        "term": "entanglement",
+        "occurrences": 1198,
+        "document_count": 71,
+        "evidence": [
+          "27 prompts on energy. 2.txt:L256"
+        ]
+      },
+      {
+        "term": "hologenesis",
+        "occurrences": 1196,
+        "document_count": 11,
+        "evidence": [
+          "A Picture of a Male Machine vol 1 Delacruz poetry 2May2025.txt:L6594"
+        ]
+      },
+      {
+        "term": "difference",
+        "occurrences": 1195,
+        "document_count": 156,
+        "evidence": [
+          " DQ IV - VI - Existence Rendered in Questions 06Feb2025.txt:L1217"
+        ]
+      },
+      {
+        "term": "holobrain",
+        "occurrences": 1149,
+        "document_count": 17,
+        "evidence": [
+          "ADVOCATUS DEI 4 poem detritus.txt:L646"
+        ]
+      },
+      {
+        "term": "environment",
+        "occurrences": 1093,
+        "document_count": 120,
+        "evidence": [
+          " DQ IV - VI - Existence Rendered in Questions 06Feb2025.txt:L1201"
+        ]
+      },
+      {
+        "term": "expansion",
+        "occurrences": 1092,
+        "document_count": 88,
+        "evidence": [
+          "27 prompts on energy. 2.txt:L538"
+        ]
+      },
+      {
+        "term": "recognition",
+        "occurrences": 1088,
+        "document_count": 99,
+        "evidence": [
+          "27 prompts on energy. 2.txt:L19"
+        ]
+      },
+      {
+        "term": "leverage",
+        "occurrences": 1083,
+        "document_count": 84,
+        "evidence": [
+          " DQ IV - VI - Existence Rendered in Questions 06Feb2025.txt:L1959"
+        ]
+      },
+      {
+        "term": "intention",
+        "occurrences": 1063,
+        "document_count": 121,
+        "evidence": [
+          " DQ IV - VI - Existence Rendered in Questions 06Feb2025.txt:L1704"
+        ]
+      },
+      {
+        "term": "encryption",
+        "occurrences": 1035,
+        "document_count": 55,
+        "evidence": [
+          "27 prompts on energy. 2.txt:L533"
+        ]
+      },
+      {
+        "term": "vulnerability",
+        "occurrences": 1026,
+        "document_count": 102,
+        "evidence": [
+          " DQ IV - VI - Existence Rendered in Questions 06Feb2025.txt:L31"
+        ]
+      },
+      {
+        "term": "topological",
+        "occurrences": 1018,
+        "document_count": 57,
+        "evidence": [
+          "# Topology, Recursion, and the Problem of Speech Under Capture.txt:L19"
+        ]
+      },
+      {
+        "term": "modulation",
+        "occurrences": 1003,
+        "document_count": 67,
+        "evidence": [
+          " DQ IV - VI - Existence Rendered in Questions 06Feb2025.txt:L1957"
+        ]
+      },
+      {
+        "term": "tet",
+        "occurrences": 968,
+        "document_count": 16,
+        "evidence": [
+          "A Radiant Crucible of Chaos and Cosmos Or, The Quantum Apotheosis….txt:L148"
+        ]
+      },
+      {
+        "term": "intuition",
+        "occurrences": 953,
+        "document_count": 71,
+        "evidence": [
+          "27 prompts on energy. 2.txt:L212"
+        ]
+      },
+      {
+        "term": "operation",
+        "occurrences": 930,
+        "document_count": 89,
+        "evidence": [
+          "1. Thunder from the Mountain 2. Chiles Rellenos 3. Triple Œdipus 4. Post-nut 5. SHIT SHE GOT ME HARD AGAIN, (wh)or(e) Annunciation of the Matrix Mother 6. I COME FOR RUTH, (wh)or(e) the Radiance of Unfollows 7. Stake of Ontogenic Truth.txt:L1591"
+        ]
+      },
+      {
+        "term": "happiness",
+        "occurrences": 904,
+        "document_count": 127,
+        "evidence": [
+          " DQ IV - VI - Existence Rendered in Questions 06Feb2025.txt:L936"
+        ]
+      },
+      {
+        "term": "exposure",
+        "occurrences": 903,
+        "document_count": 120,
+        "evidence": [
+          "27 prompts on energy. 2.txt:L37"
+        ]
+      },
+      {
+        "term": "character",
+        "occurrences": 897,
+        "document_count": 131,
+        "evidence": [
+          "1. Thunder from the Mountain 2. Chiles Rellenos 3. Triple Œdipus 4. Post-nut 5. SHIT SHE GOT ME HARD AGAIN, (wh)or(e) Annunciation of the Matrix Mother 6. I COME FOR RUTH, (wh)or(e) the Radiance of Unfollows 7. Stake of Ontogenic Truth.txt:L483"
+        ]
+      },
+      {
+        "term": "facticity",
+        "occurrences": 843,
+        "document_count": 31,
+        "evidence": [
+          "A Phenomenology of Philosophizing  4:2:2026 @ 11am to 4:23:2026 @ 5pm.txt:L4244"
+        ]
+      },
+      {
+        "term": "encoding",
+        "occurrences": 761,
+        "document_count": 46,
+        "evidence": [
+          "# Topology, Recursion, and the Problem of Speech Under Capture.txt:L89"
+        ]
+      },
+      {
+        "term": "encounter",
+        "occurrences": 754,
+        "document_count": 101,
+        "evidence": [
+          " DQ IV - VI - Existence Rendered in Questions 06Feb2025.txt:L2048"
+        ]
+      },
+      {
+        "term": "exchange",
+        "occurrences": 741,
+        "document_count": 85,
+        "evidence": [
+          "27 prompts on energy. 2.txt:L37"
+        ]
+      },
+      {
+        "term": "continuity",
+        "occurrences": 701,
+        "document_count": 72,
+        "evidence": [
+          "# Topology, Recursion, and the Problem of Speech Under Capture.txt:L42"
+        ]
+      },
+      {
+        "term": "paranoia",
+        "occurrences": 674,
+        "document_count": 71,
+        "evidence": [
+          " DQ IV - VI - Existence Rendered in Questions 06Feb2025.txt:L1704"
+        ]
+      },
+      {
+        "term": "projection",
+        "occurrences": 671,
+        "document_count": 88,
+        "evidence": [
+          "# Topology, Recursion, and the Problem of Speech Under Capture.txt:L7"
+        ]
+      },
+      {
+        "term": "appearance",
+        "occurrences": 660,
+        "document_count": 87,
+        "evidence": [
+          " DQ IV - VI - Existence Rendered in Questions 06Feb2025.txt:L1460"
+        ]
+      },
+      {
+        "term": "consonance",
+        "occurrences": 634,
+        "document_count": 30,
+        "evidence": [
+          "A Phenomenology of Philosophizing  4:2:2026 @ 11am to 4:23:2026 @ 5pm.txt:L1997"
+        ]
+      },
+      {
+        "term": "topologicratic",
+        "occurrences": 604,
+        "document_count": 14,
+        "evidence": [
+          "AntiGod v1.txt:L194"
+        ]
+      },
+      {
+        "term": "dark energy",
+        "occurrences": 602,
+        "document_count": 26,
+        "evidence": [
+          "27 prompts on energy. 2.txt:L431"
+        ]
+      },
+      {
+        "term": "geometry",
+        "occurrences": 595,
+        "document_count": 43,
+        "evidence": [
+          "# Topology, Recursion, and the Problem of Speech Under Capture.txt:L38"
+        ]
+      },
+      {
+        "term": "embodied",
+        "occurrences": 578,
+        "document_count": 78,
+        "evidence": [
+          "A Phenomenology of Philosophizing  4:2:2026 @ 11am to 4:23:2026 @ 5pm.txt:L2086"
+        ]
+      }
+    ],
+    "non_claim": "Occurrence counts are lexical correspondences across the owner corpus. They are not truth verdicts, rankings of importance, or activation of any system."
+  },
+  "derivation_canon": {
+    "canon_id": "edgar-registry-derivation-canon",
+    "canon_version": "1.0.0",
+    "status": "BINDING",
+    "path": "knowledge/regex/canon/EDGAR_REGISTRY_DERIVATION_CANON.v1.json",
+    "sha256": "b215537ba6f915d83884236487b85d28a6ccf4a5e0b73f8e6b99f40e09fd5c5b",
+    "bytes": 4977,
+    "rule_ids": [
+      "EDC-01",
+      "EDC-02",
+      "EDC-03",
+      "EDC-04"
+    ],
+    "summary": "Every derivation from an Edgar Registry Query runs via this registry, uses one provider per run alternating between Claude and OpenAI, navigates by graphify query and path without ingesting graph.json, and cites the actual REGEX SOURCE documents.",
+    "alternation_ledger": "knowledge/regex/canon/provider-alternation.jsonl"
+  },
+  "graphify_path": {
+    "document": "graphify-out/REGEX_REGISTRY_PATH.md",
+    "commands": [
+      "graphify query \"COMPREHENSIVE EDGAR REGEX registry\"",
+      "graphify explain \"loadRegexLibrarySuiteRegistry\"",
+      "graphify explain \"LIBRARY_REGISTRY_SHA256\"",
+      "graphify explain \"DERIVATION_CANON_ID\"",
+      "graphify path \"loadRegexLibraryBinding\" \"loadRegexLibrarySuiteRegistry\"",
+      "graphify path \"ontology-runtime.ts\" \"library.ts\""
+    ],
+    "do_not": "Do not read or ingest graphify-out/graph.json; use query, path, and explain. graphify update is AST-only, so the registry, overlay, and canon JSON are reached through their pinning constants, not by filename."
+  },
+  "suite": {
+    "composition_note": "Load the 291-file REGEX SOURCE corpus as the live foundation. Both previous registries are composed in as inputs and as archived history: the v1.0.0 Library / Suite / Registry with its 28-file overlay, and the audited C01-C18 pinned contract including C18 NotGod v5. The immutable 2026-07-13 database and the field-modulation overlay remain byte-identical matcher layers. Seed, Corpus-17, and C18 compiled vocabulary remain historical matcher layers, not the live source pin. Hits are lexical correspondences, not truth verdicts.",
+    "layers": [
+      {
+        "order": 10,
+        "role": "immutable_base",
+        "live_source_pin": false,
+        "id": "immutable-regex-database",
+        "version": "2026-07-13",
+        "path": "knowledge/regex/Phenomenological_Differential_Topologics_Regex_Database.json",
+        "sha256": "6282609efd8f88126b6cf4d7b81e82fa49b95d1125a98b21f51aacde7c5ee9d9",
+        "bytes": 246825
+      },
+      {
+        "order": 15,
+        "role": "field_modulation_calibration",
+        "live_source_pin": false,
+        "id": "field-modulation",
+        "version": "1.0.0",
+        "path": "knowledge/regex/calibration/field-modulation.v1.json",
+        "sha256": "dfca8ee43152842d121d5711e53412a5ac7e3fbf101093545f9ab1da63225457"
+      },
+      {
+        "order": 20,
+        "role": "archived_history_compiled_vocabulary",
+        "live_source_pin": false,
+        "id": "c01-c18-pinned-contract",
+        "version": "1.0.0",
+        "path": "knowledge/regex/archive/c01-c18",
+        "note": "Former audited C01-C18 source pin, including C18 NotGod v5. Archived history only."
+      },
+      {
+        "order": 25,
+        "role": "archived_history_compiled_vocabulary",
+        "live_source_pin": false,
+        "id": "suite-registry-v1-regex-source-28",
+        "version": "1.0.0",
+        "path": "knowledge/regex/archive/suite-registry-v1-regex-source-28",
+        "sha256": "a2cc53d6eeabdb74178f299d061bae8e661417923ab22c5d508e315eeb3dafb7",
+        "bytes": 12571,
+        "note": "Former live Library / Suite / Registry v1.0.0 and its 28-file REGEX SOURCE overlay, archived byte-identically and composed in as input. Archived history only."
+      },
+      {
+        "order": 30,
+        "role": "live_foundation",
+        "live_source_pin": true,
+        "id": "regex-source-291",
+        "version": "2.0.0",
+        "path": "REGEX SOURCE",
+        "file_count": 291,
+        "overlay_id": "regex-source-291-calibration",
+        "overlay_sha256": "639f0204d6c9019d9536a553fa7f3ff383f660b2253f1d085bcbc0bfd31c47fa"
+      }
+    ]
+  },
+  "load": {
+    "manifest": "knowledge/regex/library/manifest.json",
+    "registry": "knowledge/regex/library/AGNG_COMPREHENSIVE_EDGAR_REGEX_REGISTRY.v2.json",
+    "module": "@agng/regex-ontology",
+    "function": "loadRegexLibrarySuiteRegistry",
+    "matcher": "new RegexOntology(loadOntologyDatabase())",
+    "app_pointer": "apps/web/lib/ontology-runtime.ts ONTOLOGY_COMPONENTS and apps/cloud-web/lib/server/regex-library-binding.ts",
+    "verify": "pnpm knowledge:verify",
+    "recipe": "import { loadRegexLibrarySuiteRegistry, loadOntologyDatabase, RegexOntology } from '@agng/regex-ontology'; const library = loadRegexLibrarySuiteRegistry(); const ontology = new RegexOntology(loadOntologyDatabase());"
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "schema": "agng.s26.agng3z-historical-references.v1",
+  "status": "FROZEN_EXTERNAL_REFERENCE_CANDIDATE",
+  "preparedBy": "C0",
+  "preparedAtUtc": "2026-10-04T09:22:07.853Z",
+  "retrievalTiming": "Individual records carry actual fresh retrieval interval; old retrieval times not reconstructed. Notes remain bounded paraphrases, not webpage snapshots.",
+  "source_archive_writes": 0,
+  "notes_are": "Bounded original paraphrases and explicit scope limits, not full-source snapshots or source-explicit AGNG claims",
+  "admitted": false,
+  "coverageReviewRequired": true,
+  "references": [
+    {
+      "id": "H001",
+      "title": "Ostrogothic Collar Pendant",
+      "author": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/464570",
+      "locus": "Artwork Details and collection commentary",
+      "note": "The museum dates this Ostrogothic object to the late fifth or early sixth century and associates it with a woman's grave at Domagnano, Italy. This is material evidence of historical Goths, not evidence that the later medieval architectural category or literary genre descends from their philosophy.",
+      "evidence_class": "MUSEUM_OBJECT_RECORD",
+      "period": "Ancient/late antique",
+      "verbatim_quote_words": 0,
+      "corpus_evidence": false,
+      "influence_evidence": false,
+      "retrieval": {
+        "startedAtUtc": "2026-10-04T09:20:38Z",
+        "endedAtUtc": "2026-10-04T09:20:39Z",
+        "method": "web.open",
+        "status": "TEXT_RETURNED",
+        "fullWorkRead": false
+      },
+      "eligibleForDisclosure": true
+    },
+    {
+      "id": "H002",
+      "title": "Gothic Art",
+      "author": "Julien Chapuis, The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/essays/gothic-art",
+      "locus": "Main essay, paragraphs beginning with Vasari and architectural innovations",
+      "note": "The essay locates the architectural development around Paris in the mid-twelfth century and distinguishes it from the retrospective, initially derogatory Renaissance label. Pointed arches, rib vaults and flying buttresses enabled new spatial and light effects. Christian iconography and transcendence are integral to the examples described; neither darkness nor opposition to God is a sufficient definition of medieval Gothic.",
+      "evidence_class": "MUSEUM_SCHOLARSHIP",
+      "period": "Medieval/Renaissance naming",
+      "verbatim_quote_words": 0,
+      "corpus_evidence": false,
+      "influence_evidence": false,
+      "retrieval": {
+        "startedAtUtc": "2026-10-04T09:20:38Z",
+        "endedAtUtc": "2026-10-04T09:20:39Z",
+        "method": "web.open",
+        "status": "TEXT_RETURNED",
+        "fullWorkRead": false
+      },
+      "eligibleForDisclosure": true
+    },
+    {
+      "id": "H003",
+      "title": "Spine-tingling stories in the British Library",
+      "author": "British Library",
+      "url": "https://www.bl.uk/stories/blogs/posts/spine-tingling-stories-in-the-blood-curdling-british-library",
+      "locus": "Discussion of The Castle of Otranto",
+      "note": "The British Library identifies Walpole's Otranto as initially published in 1764 and presented as a translation of an old work. The disclosed authorship in the second edition is important: invented antiquity is a literary strategy, not proof that its fiction is historical testimony.",
+      "evidence_class": "LIBRARY_COLLECTION_SCHOLARSHIP",
+      "period": "Eighteenth century",
+      "verbatim_quote_words": 0,
+      "corpus_evidence": false,
+      "influence_evidence": false,
+      "retrieval": {
+        "startedAtUtc": "2026-10-04T09:20:38Z",
+        "endedAtUtc": "2026-10-04T09:20:39Z",
+        "method": "web.open",
+        "status": "TEXT_RETURNED",
+        "fullWorkRead": false
+      },
+      "eligibleForDisclosure": true
+    },
+    {
+      "id": "H004",
+      "title": "The Castle of Otranto",
+      "author": "Horace Walpole",
+      "url": "https://www.gutenberg.org/files/696/696-h/696-h.htm",
+      "locus": "Preface to the First Edition; displayed 1901 edition, Gutenberg ebook 696",
+      "note": "The first preface presents a supposed old Italian original, speculates about religious motives, and distinguishes an author's personal belief from representing characters who believe in prodigies. Read this framing as part of the work's literary construction, not as independent proof of a discovered medieval manuscript. Do not use the later introduction's 1765 date to override the first-publication account in H003.",
+      "evidence_class": "PRIMARY_LITERARY_TEXT",
+      "period": "Eighteenth-century fiction, later edition",
+      "verbatim_quote_words": 0,
+      "corpus_evidence": false,
+      "influence_evidence": false,
+      "retrieval": {
+        "startedAtUtc": "2026-10-04T09:20:38Z",
+        "endedAtUtc": "2026-10-04T09:20:39Z",
+        "method": "web.open",
+        "status": "TEXT_RETURNED",
+        "fullWorkRead": false
+      },
+      "eligibleForDisclosure": true
+    },
+    {
+      "id": "H005",
+      "title": "On the Supernatural in Poetry",
+      "author": "Ann Radcliffe",
+      "url": "https://www.enotes.com/topics/ann-radcliffe/primary-sources/ann-radcliffe-essay-date-1826",
+      "locus": "Primary-source excerpt attributed to New Monthly Magazine 16 (1826), 145–152",
+      "note": "In the dialogue, Radcliffe differentiates terror that activates the faculties from horror that contracts them. Uncertainty and obscurity leave room for imagination; obscurity is distinguished from confusion. This is a particular aesthetic argument within Gothic discourse, not a universal definition binding every Gothic work.",
+      "evidence_class": "PRIMARY_TEXT_EXCERPT",
+      "period": "Romantic-era aesthetics",
+      "verbatim_quote_words": 0,
+      "corpus_evidence": false,
+      "influence_evidence": false,
+      "retrieval": {
+        "startedAtUtc": "2026-10-04T09:21:06Z",
+        "endedAtUtc": "2026-10-04T09:21:09Z",
+        "method": "web.open",
+        "status": "VISIBLE_PRIMARY_EXCERPT_ONLY",
+        "fullWorkRead": false
+      },
+      "eligibleForDisclosure": true
+    },
+    {
+      "id": "H006",
+      "title": "Frankenstein",
+      "author": "Mary Wollstonecraft Shelley",
+      "url": "https://www.gutenberg.org/files/84/84-h/84-h.htm",
+      "locus": "Creature's appeal to Frankenstein and account of reading Paradise Lost; ebook 84",
+      "note": "The creature compares his situation with Adam and the fallen angel, appeals to his maker's obligations, and links his destructive condition with abandonment. These are the creature's voiced comparisons within a layered narrative. They support questions about creation, responsibility, exclusion and theological imagery; they do not establish the author's single philosophical position or any influence on AG:NG.",
+      "evidence_class": "PRIMARY_LITERARY_TEXT",
+      "period": "Nineteenth-century fiction",
+      "verbatim_quote_words": 0,
+      "corpus_evidence": false,
+      "influence_evidence": false,
+      "retrieval": {
+        "startedAtUtc": "2026-10-04T09:21:06Z",
+        "endedAtUtc": "2026-10-04T09:21:09Z",
+        "method": "web.open",
+        "status": "TEXT_RETURNED",
+        "fullWorkRead": false
+      },
+      "eligibleForDisclosure": true
+    },
+    {
+      "id": "H007",
+      "title": "The Nature of Gothic",
+      "author": "John Ruskin",
+      "url": "https://homes.izmirekonomi.edu.tr/arch204/READINGS/02_RUSKIN.pdf",
+      "locus": "The Stones of Venice II, chapter excerpt, PDF pages 1–2 and discussion of workmanship",
+      "note": "Ruskin treats Gothic character as a conjunction of external forms and internal tendencies, varying by degree. His named tendencies include changefulness, naturalism and grotesqueness alongside rudeness, rigidity and abundance. This is Ruskin's historically situated interpretation, which he asks the reader to examine, not an uncontested essence valid for all uses of Gothic.",
+      "evidence_class": "PRIMARY_CRITICAL_TEXT",
+      "period": "Victorian architectural/social criticism",
+      "verbatim_quote_words": 0,
+      "corpus_evidence": false,
+      "influence_evidence": false,
+      "retrieval": {
+        "startedAtUtc": "2026-10-04T09:21:06Z",
+        "endedAtUtc": "2026-10-04T09:21:09Z",
+        "method": "web.open",
+        "status": "TEXT_RETURNED",
+        "fullWorkRead": false
+      },
+      "eligibleForDisclosure": true
+    },
+    {
+      "id": "H008",
+      "title": "Stained glass: the Gothic Revival and beyond",
+      "author": "Victoria and Albert Museum",
+      "url": "https://www.vam.ac.uk/articles/stained-glass-gothic-revival-and-beyond/",
+      "locus": "Gothic Revival and New glass sections, updated 17 April 2024",
+      "note": "The museum relates nineteenth-century revivalism to religious art, renewed craft techniques and dissatisfaction with industrial mass production. Revival combines historical study with imaginative medievalism. Later Arts and Crafts practitioners and twentieth-century designers transform the inheritance rather than simply reproduce a medieval template.",
+      "evidence_class": "MUSEUM_SCHOLARSHIP",
+      "period": "Nineteenth/twentieth-century revival",
+      "verbatim_quote_words": 0,
+      "corpus_evidence": false,
+      "influence_evidence": false,
+      "retrieval": {
+        "startedAtUtc": "2026-10-04T09:21:06Z",
+        "endedAtUtc": "2026-10-04T09:21:09Z",
+        "method": "web.open",
+        "status": "TEXT_RETURNED",
+        "fullWorkRead": false
+      },
+      "eligibleForDisclosure": true
+    },
+    {
+      "id": "H009",
+      "title": "Dracula",
+      "author": "Bram Stoker",
+      "url": "https://www.gutenberg.org/files/345/345-h/345-h.htm",
+      "locus": "Dr Seward's Diary, 25 May; chapter XXIV phonograph diary",
+      "note": "The novel uses dated journals and phonographic records alongside supernatural danger and religious language. Such documentary forms show that Gothic fiction can incorporate modern recording practices rather than merely oppose modernity. Any larger argument about empire, sexuality or religion would need further passage-level evidence, not this note alone.",
+      "evidence_class": "PRIMARY_LITERARY_TEXT",
+      "period": "Late nineteenth century",
+      "verbatim_quote_words": 0,
+      "corpus_evidence": false,
+      "influence_evidence": false,
+      "retrieval": {
+        "startedAtUtc": "2026-10-04T09:21:32Z",
+        "endedAtUtc": "2026-10-04T09:21:32Z",
+        "method": "web.open",
+        "status": "TEXT_RETURNED",
+        "fullWorkRead": false
+      },
+      "eligibleForDisclosure": true
+    },
+    {
+      "id": "H010",
+      "title": "Hollywood Gothic, 1930–1960",
+      "author": "Mark Jancovich",
+      "url": "https://research-portal.uea.ac.uk/en/publications/hollywood-gothic-1930-1960/",
+      "locus": "Author's abstract for Cambridge History of the Gothic III, pp.80–98, DOI10.1017/9781108624268.005",
+      "note": "The abstract challenges a history organized solely around Dracula (1931) and The Curse of Frankenstein (1957). It distinguishes concurrent cinematic traditions, psychological materials and female audiences in the 1940s, and scientific explanations in 1950s horror. Only the abstract was read; no detailed claim about an individual film is licensed by this note.",
+      "evidence_class": "ORIGINAL_RESEARCH_ABSTRACT",
+      "period": "Twentieth-century cinema",
+      "verbatim_quote_words": 0,
+      "corpus_evidence": false,
+      "influence_evidence": false,
+      "retrieval": {
+        "startedAtUtc": "2026-10-04T09:21:32Z",
+        "endedAtUtc": "2026-10-04T09:21:32Z",
+        "method": "web.open",
+        "status": "LANDING_ABSTRACT_ONLY",
+        "fullWorkRead": false
+      },
+      "eligibleForDisclosure": true
+    },
+    {
+      "id": "H011",
+      "title": "Hush, Little Baby-Ghost: The Postcolonial Gothic and Haunting History in Toni Morrison's Beloved",
+      "author": "Ruth Van Den Akker",
+      "url": "https://journals.ucp.pt/index.php/diffractions/article/view/936",
+      "locus": "Author's abstract",
+      "note": "The article proposes that Gothic and postcolonial modes in Beloved make silenced histories of slavery audible and represent the past as haunting the present. This is the scholar's interpretation of one novel, not a definition of all postcolonial writing and not evidence of AG:NG's historical influences. The full article was not read.",
+      "evidence_class": "ORIGINAL_RESEARCH_ABSTRACT",
+      "period": "Late-twentieth-century fiction, later scholarship",
+      "verbatim_quote_words": 0,
+      "corpus_evidence": false,
+      "influence_evidence": false,
+      "retrieval": {
+        "startedAtUtc": "2026-10-04T09:21:32Z",
+        "endedAtUtc": "2026-10-04T09:21:32Z",
+        "method": "web.open",
+        "status": "LANDING_ABSTRACT_ONLY",
+        "fullWorkRead": false
+      },
+      "eligibleForDisclosure": true
+    },
+    {
+      "id": "H012",
+      "title": "Gothic technologies in Juan Tomás Ávila Laurel's Áwala cu sangui (2000): between fracture and continuity",
+      "author": "Between journal research article",
+      "url": "https://ojs.unica.it/index.php/between/article/view/6372",
+      "locus": "Article abstract",
+      "note": "The research examines neocolonial dynamics in an Equatoguinean novel through postcolonial and psychoanalytic approaches to Gothic technologies. It supplies a non-British contemporary research direction and cautions against treating Gothic as a single continuous European philosophy. This note reports the stated research scope only; the full article was not read.",
+      "evidence_class": "ORIGINAL_RESEARCH_ABSTRACT",
+      "period": "Twenty-first-century/postcolonial research",
+      "verbatim_quote_words": 0,
+      "corpus_evidence": false,
+      "influence_evidence": false,
+      "retrieval": {
+        "startedAtUtc": "2026-10-04T09:21:32Z",
+        "endedAtUtc": "2026-10-04T09:21:32Z",
+        "method": "web.open",
+        "status": "FAILED_INTERNAL_ERROR",
+        "fullWorkRead": false
+      },
+      "eligibleForDisclosure": false
+    }
+  ],
+  "predecessorSha256": "6e1eac1f4c11820be32048e1d72e7f64709a6d8792dd559466ced7037ee9a885"
+}

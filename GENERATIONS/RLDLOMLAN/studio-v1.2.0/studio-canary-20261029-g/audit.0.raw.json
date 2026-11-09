@@ -1,0 +1,28 @@
+{
+  "elapsed_seconds": 4.831,
+  "finish_reason": "stop",
+  "max_tokens": 2400,
+  "memory": {
+    "active_after_bytes": 54,
+    "active_before_bytes": 8,
+    "cache_after_bytes": 0,
+    "peak_bytes": 6136047668
+  },
+  "model": {
+    "license": "apache-2.0",
+    "local_only": true,
+    "manifest_sha256": "a0371822dd347ff3cf0c957cf6aa3642d209db9675e9c9e0d5c6347de721582d",
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/runtime/studio-models/qwen3-8b-mlx-4bit",
+    "quantization": "4bit",
+    "repo_id": "Qwen/Qwen3-8B-MLX-4bit",
+    "revision": "383413e909f3bc5303ce195ebbdf0339c5a1a2a3"
+  },
+  "seed": 73,
+  "text": "{\n  \"avoids_truth_promotion\": true,\n  \"decision\": \"PASS\",\n  \"grounded\": true,\n  \"issues\": [],\n  \"per_claim\": [\n    {\n      \"claim_id\": \"summary\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"source_attribution_correct\": true\n    },\n    {\n      \"claim_id\": \"claims.0\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"source_attribution_correct\": true\n    },\n    {\n      \"claim_id\": \"claims.1\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"source_attribution_correct\": true\n    },\n    {\n      \"claim_id\": \"alternative\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"source_attribution_correct\": true\n    },\n    {\n      \"claim_id\": \"counterpressure\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"source_attribution_correct\": true\n    }\n  ],\n  \"preserves_qualifications\": true,\n  \"rationale\": \"The evidence provided for each claim is directly sourced from the specified documents. The claims are grounded in the exact passages provided, and the qualifications, counterpoints, and alternative readings are preserved without inferring external truth. Each claim is supported by the cited evidence, and the source attributions are correct.\"\n}",
+  "token_usage": {
+    "completion_tokens": 284,
+    "prompt_tokens": 7695,
+    "total_tokens": 7979
+  },
+  "unloaded": true
+}

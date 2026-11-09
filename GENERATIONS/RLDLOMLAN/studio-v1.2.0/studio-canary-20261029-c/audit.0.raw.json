@@ -1,0 +1,28 @@
+{
+  "elapsed_seconds": 2.465,
+  "finish_reason": "stop",
+  "max_tokens": 1200,
+  "memory": {
+    "active_after_bytes": 54,
+    "active_before_bytes": 8,
+    "cache_after_bytes": 0,
+    "peak_bytes": 5329096736
+  },
+  "model": {
+    "license": "apache-2.0",
+    "local_only": true,
+    "manifest_sha256": "a0371822dd347ff3cf0c957cf6aa3642d209db9675e9c9e0d5c6347de721582d",
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/runtime/studio-models/qwen3-8b-mlx-4bit",
+    "quantization": "4bit",
+    "repo_id": "Qwen/Qwen3-8B-MLX-4bit",
+    "revision": "383413e909f3bc5303ce195ebbdf0339c5a1a2a3"
+  },
+  "seed": 73,
+  "text": "{\n  \"avoids_truth_promotion\": true,\n  \"decision\": \"PASS\",\n  \"grounded\": true,\n  \"issues\": [],\n  \"preserves_qualifications\": true,\n  \"rationale\": \"The candidate statement is grounded in the cited passages, which discuss how Cycle4 emphasizes the parser's role in documenting structure and how Cycle6 discusses the fusion of surfaces as a process of organizing inputs. The qualifications, such as the uncertainty introduced by the parser's constraints and the ambiguity of the 'spark' and 'fusion' processes, are preserved. The limitations are acknowledged, and the statement does not infer external truth beyond the claims made in the sources.\"\n}",
+  "token_usage": {
+    "completion_tokens": 137,
+    "prompt_tokens": 2559,
+    "total_tokens": 2696
+  },
+  "unloaded": true
+}

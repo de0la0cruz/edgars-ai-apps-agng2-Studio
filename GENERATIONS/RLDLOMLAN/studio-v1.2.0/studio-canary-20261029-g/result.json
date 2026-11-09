@@ -1,0 +1,84 @@
+{
+  "audit_independence": "SEPARATE_PROCESS_CONTEXT_SAME_LOCAL_MODEL_NOT_HUMAN",
+  "candidate": {
+    "bytes": 7866,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-g/candidate.final.json",
+    "sha256": "b6ded1ec06b640235cd576cd35aef7a2423034130dff60f892ef5aab626a28af"
+  },
+  "canonical_admission": false,
+  "completed_at": "2026-10-29T23:56:45.294682+00:00",
+  "integrated_local_execution": true,
+  "local_playable": true,
+  "local_registration": {
+    "bytes": 1071,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-g/registration.json",
+    "sha256": "3629face1a1f157071f7d37655a49ee40b1b6d21f83910d50a643096c4396015"
+  },
+  "mock": false,
+  "output_class": "PROPOSED_NOT_CANONICAL_NOT_APPROVED",
+  "product": "CERG-R(ASe)LDLOMLAN",
+  "production_green": false,
+  "production_live": false,
+  "provider": "local_mlx",
+  "publication_approved": false,
+  "result": {
+    "bytes": 4914,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-g/result.md",
+    "sha256": "df0932370698ad3c47018995157b7f8756751c7ce5b4df8f25a041e044d1cf7f"
+  },
+  "run_id": "studio-canary-20261029-g",
+  "runtime_version": "1.2.0",
+  "semantic_audit": {
+    "bytes": 1894,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-g/audit.json",
+    "sha256": "3ec123dc49a20c2b17fcbfd06e302c4d5c3e4fb513e5f729302368f7fa89dacb"
+  },
+  "stage_receipts": [
+    {
+      "bytes": 1374,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-g/freeze.done.json",
+      "sha256": "ea9db22214427f54c44e4d19899e6dd801e697022e844fd9884107b88b884c95"
+    },
+    {
+      "bytes": 11874,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-g/lenses.done.json",
+      "sha256": "8851d39221f93e2203ea301f5ff52c3f9d7c1f9ec83beb9f1220ce7a20f72a8a"
+    },
+    {
+      "bytes": 3005,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-g/generate.done.json",
+      "sha256": "e15cec4459e0902e33cd721ffb4ec2ec2338e1bf566917f1000c144e1f1c0484"
+    },
+    {
+      "bytes": 2590,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-g/critique.done.json",
+      "sha256": "f5d89a04efd82231f645fc1f2947d2de12311b4b5741ca694d7e6376b7d1a079"
+    },
+    {
+      "bytes": 2321,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-g/revise.done.json",
+      "sha256": "ebe44b8b8a35c948093f7c09e5812d0862905480ac5334b73534d2fc617532a2"
+    },
+    {
+      "bytes": 2354,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-g/validate.done.json",
+      "sha256": "32daa10890b9e6c2718f97b2785ccf95a1ff455e611ecd2386d5ae6b58b6630e"
+    },
+    {
+      "bytes": 3386,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-g/audit.done.json",
+      "sha256": "59034df325c16705e550250c91356b2cef4e8292c1bf1632c369ca86bc96b8c4"
+    },
+    {
+      "bytes": 2882,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-g/register.done.json",
+      "sha256": "209800db7415d55fad102527321502f07d66e2b36f7fe90ace9b3ac8986f7fcc"
+    }
+  ],
+  "terminal": "CERG_LOCAL_COMPLETE",
+  "validation": {
+    "bytes": 715,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-g/validation.json",
+    "sha256": "6ee2a23c3e4c2eb13960c4503f42812c9748ee13646124bbb5574ba50cd5a6ca"
+  }
+}

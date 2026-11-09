@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector10.10/memory-sample-series.v1.json",
+  "title": "Sector 10.10 raw macOS memory sample series",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "label", "started_at", "ended_at", "interval_ms", "sample_count", "physical_bytes", "summary", "interpretation_limits", "samples", "status"],
+  "properties": {
+    "schema": {"const": "agng.sector10.10.memory-sample-series.v1"},
+    "label": {"type": "string", "minLength": 1},
+    "started_at": {"type": "string", "format": "date-time"},
+    "ended_at": {"type": "string", "format": "date-time"},
+    "interval_ms": {"type": "integer", "minimum": 250},
+    "sample_count": {"type": "integer", "minimum": 1},
+    "physical_bytes": {"const": 25769803776},
+    "summary": {"type": "object"},
+    "interpretation_limits": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "samples": {"type": "array", "minItems": 1, "items": {"type": "object"}},
+    "status": {"enum": ["SAMPLE_SERIES_COMPLETE_NOT_ADMITTED", "SAMPLE_SERIES_INCOMPLETE_BLOCKED"]}
+  }
+}

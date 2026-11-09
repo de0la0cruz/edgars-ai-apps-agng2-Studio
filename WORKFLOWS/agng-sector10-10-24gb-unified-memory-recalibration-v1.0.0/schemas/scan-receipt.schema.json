@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector10.10/scan-receipt.v1.json",
+  "title": "Sector 10.10 per-file memory-reference receipt",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "sector_seat", "relative_path", "file_sha256", "hits", "resource_indicators", "disposition"],
+  "properties": {
+    "schema": {"const": "agng.sector10.10.scan-receipt.v1"},
+    "sector_seat": {"type": "string", "minLength": 2},
+    "relative_path": {"type": "string", "minLength": 1},
+    "file_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "hits": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["line", "column", "literal", "context_sha256", "classification"],
+        "properties": {
+          "line": {"type": "integer", "minimum": 1},
+          "column": {"type": "integer", "minimum": 1},
+          "literal": {"type": "string"},
+          "context_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+          "classification": {"type": "string"},
+          "reason": {"type": "string"}
+        }
+      }
+    },
+    "resource_indicators": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "disposition": {"type": "string", "minLength": 1}
+  }
+}

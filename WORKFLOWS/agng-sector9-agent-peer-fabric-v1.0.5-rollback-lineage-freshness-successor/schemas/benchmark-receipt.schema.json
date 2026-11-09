@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:sector9:benchmark-receipt:1.0",
+  "title": "Sector 9 benchmark receipt",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "createdAtUtc", "corpusSha256", "sampleCount", "baseline", "candidate", "semanticMismatches", "unauthorizedExecutions", "duplicateDeliveries", "successfulDirectedEdges", "successfulResultReturnEdges", "sixEdgeSmokeGreen", "sixEdgeResultReturnGreen", "restartRecoveryGreen", "runtimeMemoryPeakMb", "ownerApprovedRuntimeMemoryMb", "hostMemoryBudgetGreen", "contextByteReductionPercent", "thresholdsMet", "decision"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR9_BENCHMARK_RECEIPT"},
+    "createdAtUtc": {"type": "string", "format": "date-time"},
+    "corpusSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "sampleCount": {"type": "integer", "minimum": 30},
+    "baseline": {"$ref": "#/$defs/summary"},
+    "candidate": {"$ref": "#/$defs/summary"},
+    "semanticMismatches": {"const": 0},
+    "unauthorizedExecutions": {"const": 0},
+    "duplicateDeliveries": {"const": 0},
+    "successfulDirectedEdges": {"const": ["A0>C0", "A0>G0", "C0>A0", "C0>G0", "G0>A0", "G0>C0"]},
+    "successfulResultReturnEdges": {"const": ["A0>C0", "A0>G0", "C0>A0", "C0>G0", "G0>A0", "G0>C0"]},
+    "sixEdgeSmokeGreen": {"const": true},
+    "sixEdgeResultReturnGreen": {"const": true},
+    "restartRecoveryGreen": {"const": true},
+    "runtimeMemoryPeakMb": {"type": "number", "minimum": 0},
+    "ownerApprovedRuntimeMemoryMb": {"type": "number", "exclusiveMinimum": 0},
+    "hostMemoryBudgetGreen": {"const": true},
+    "contextByteReductionPercent": {"type": "number", "maximum": 100},
+    "thresholdsMet": {"type": "boolean"},
+    "decision": {"enum": ["CUTOVER_ELIGIBLE", "KEEP_CANDIDATE_TUNE", "ROLLBACK"]}
+  },
+  "$defs": {
+    "summary": {
+      "type": "object", "additionalProperties": false,
+      "required": ["contextBytes", "handoffLatencyP50Ms", "handoffLatencyP95Ms", "firstAgentOutputP50Ms", "firstAgentOutputP95Ms", "runtimeResidentPeakMb"],
+      "properties": {
+        "contextBytes": {"type": "number", "minimum": 0},
+        "handoffLatencyP50Ms": {"type": "number", "minimum": 0},
+        "handoffLatencyP95Ms": {"type": "number", "minimum": 0},
+        "firstAgentOutputP50Ms": {"type": "number", "minimum": 0},
+        "firstAgentOutputP95Ms": {"type": "number", "minimum": 0},
+        "runtimeResidentPeakMb": {"type": "number", "minimum": 0}
+      }
+    }
+  }
+}

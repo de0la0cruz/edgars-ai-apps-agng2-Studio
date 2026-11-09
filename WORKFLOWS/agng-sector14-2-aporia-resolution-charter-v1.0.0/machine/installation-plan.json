@@ -1,0 +1,23 @@
+{
+  "schema": "agng.sector14.2.installation-plan.v1",
+  "protocol": "AGNG-SECTOR14.2-APORIA-RESOLUTION-CHARTER/1.0.0",
+  "mode": "CONSTITUTIONAL_CLARIFICATION_ADDENDUM",
+  "phases": [
+    {"phase": 0, "name": "VERIFY_PACKAGE", "mutates_live_state": false},
+    {"phase": 1, "name": "DISCOVER_CURRENT_CANON_AND_BINDINGS", "mutates_live_state": false},
+    {"phase": 2, "name": "VALIDATE_24_APORIAS_AND_24_INVARIANTS", "mutates_live_state": false},
+    {"phase": 3, "name": "LOCATE_OR_EMIT_CANONIZATION_REQUESTS", "mutates_live_state": false},
+    {"phase": 4, "name": "C0_INTEGRATION_REVIEW", "mutates_live_state": false},
+    {"phase": 5, "name": "A0_INDEPENDENT_AUDIT", "mutates_live_state": false},
+    {"phase": 6, "name": "OWNER_AND_MINI_ROOT_ADOPTION", "mutates_live_state": true},
+    {"phase": 7, "name": "G0_ATOMIC_REGISTRATION", "mutates_live_state": true},
+    {"phase": 8, "name": "LIVE_SESSION_STEERING", "mutates_live_state": true},
+    {"phase": 9, "name": "CANARY_AND_TERMINAL_RECEIPT", "mutates_live_state": true}
+  ],
+  "required_parent_bindings": ["AEN", "WRITE_FORWARD", "SECTOR_11", "SECTOR_12_A", "SECTOR_12_5", "SECTOR_13_V2", "SECTOR_13_A", "SECTOR_14"],
+  "open_requests_do_not_block_charter_adoption": true,
+  "open_requests_block_dependent_capabilities": true,
+  "coadopt_invariant_register_exact_digest": true,
+  "ordinary_lane_mgx_forbidden_until_canonized": true,
+  "success_terminals": ["LIVE_SECTOR14_2_APORIA_CHARTER", "SECTOR14_2_ADOPTED_WITH_OPEN_CANONIZATION_REQUESTS"]
+}

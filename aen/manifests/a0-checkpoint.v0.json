@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "agng-aen-a0-checkpoint-v0",
+  "baselineCommit": "317276acc64276da9a688213591de5f36a1acac5",
+  "branch": "codex/aen-sovereign-devnet",
+  "worktreeCleanBeforeAenWrite": true,
+  "worktreeCount": 1,
+  "pnpmLockSha256": "e993a2bfca0b0e363a4cfe7bafbc3dcd80ebdb52d2b941d8bd81317e56aec7de",
+  "pnpmLockIdentity": "HISTORICAL_PRE_AEN_BASELINE_ONLY",
+  "currentReleasePnpmLockSha256": "c28129f1c2ae5b21350ac0fdcc954e6983e336ffe6005739d1288c88fc745faf",
+  "blockchainInstructionStack": [
+    {
+      "precedence": 1,
+      "identity": "Sacred Input Derivative Artifact Dual Ledger Parallel Integration v1",
+      "sha256": "de5f746685e821ccc0e8dd999974497448b66a559f0efb583a1cb87133f6af4c"
+    },
+    {
+      "precedence": 2,
+      "identity": "Derivative Rhizomic Index Library Addendum v1",
+      "sha256": "7adb580596bb917b34448cef21e868df7a2ad07f27649e6387ffae5b2d0500cc"
+    },
+    {
+      "precedence": 3,
+      "identity": "STARK and Architecture Completion Addendum v1",
+      "sha256": "8fb73cf16b8d33905cb71a55f480f4c9705043c37eb732a537f8c97be2892251"
+    },
+    {
+      "precedence": 4,
+      "identity": "PoS and Tokenomics Architecture Addendum v1",
+      "sha256": "08e9a80aafc3d767d195cb7ef8e9bf7243c1656e05ae680856eb45f8e23f02f3"
+    },
+    {
+      "precedence": 5,
+      "identity": "Sovereign Devnet Wallet DEX Typed Assets and On-Chain Art Addendum v1",
+      "sha256": "837e565169fcf50ba75e1776b363bcd6e5bdeda5fc00db6118a1ec0ec0a90572"
+    }
+  ],
+  "correctionSha256": "99b4e9afee1fbcae190e0ed72076e53d0c73284e40cabc62cf76420348e78166",
+  "activeAenNodeProcesses": 0,
+  "databaseMigrationsChanged": false,
+  "acceptedCloudProxyPreserved": true,
+  "cloudLessons": {
+    "open": 7,
+    "implementedNotLive": 5,
+    "liveVerified": 2,
+    "closed": 0,
+    "lessons": [
+      {
+        "id": "VERSIONED_SAFE_BASELINE_AND_ROLLBACK_REHEARSAL",
+        "lifecycle": "IMPLEMENTED_NOT_LIVE",
+        "category": "TRANSFERABLE_CONTROL",
+        "affectedAuthority": "Netlify privileged release and AEN state recovery",
+        "evidenceEarned": "Local release controls exist; AEN imports deterministic backup and restore requirements.",
+        "futureTrigger": "Privileged cloud release or AEN A2 state lifecycle implementation.",
+        "smallestRemainingProof": "Live cloud publish/restore for the cloud row; finalized restart/restore state equality for AEN.",
+        "eligibleDeployment": "Corrected four-site release for cloud closure; local-one devnet for AEN evidence only."
+      },
+      {
+        "id": "ENVIRONMENT_DELETION_IS_NOT_CREDENTIAL_REVOCATION",
+        "lifecycle": "LIVE_VERIFIED",
+        "category": "TRANSFERABLE_CONTROL",
+        "affectedAuthority": "Provider credentials and AEN validator/wallet keys",
+        "evidenceEarned": "Vulnerable deploy records and old Function URLs were contained and verified absent.",
+        "futureTrigger": "Any AEN validator, node, founder, treasury, deployer, or wallet key lifecycle implementation.",
+        "smallestRemainingProof": "Rotation, quarantine, and old-state reach tests for the exact key authority.",
+        "eligibleDeployment": "The provider deployment or local devnet key generation actually exercising that authority."
+      },
+      {
+        "id": "LITERAL_FUNCTION_METADATA_AND_PROVIDER_MANIFEST_PARITY",
+        "lifecycle": "IMPLEMENTED_NOT_LIVE",
+        "category": "CLOUD_SPECIFIC_DEFERRED",
+        "affectedAuthority": "Netlify Function packaging and schedules",
+        "evidenceEarned": "Local wrappers and parser regressions exist.",
+        "futureTrigger": "A corrected privileged Netlify four-site candidate is prepared.",
+        "smallestRemainingProof": "Live provider manifest and route/schedule parity.",
+        "eligibleDeployment": "Corrected privileged four-site cloud release."
+      },
+      {
+        "id": "PROVIDER_GENERATED_SKEW_CONFIGURATION",
+        "lifecycle": "IMPLEMENTED_NOT_LIVE",
+        "category": "CLOUD_SPECIFIC_DEFERRED",
+        "affectedAuthority": "Netlify member deploy configuration",
+        "evidenceEarned": "The v4 guard binds canonical member deploy configuration locally.",
+        "futureTrigger": "A corrected privileged member production publish is attempted.",
+        "smallestRemainingProof": "Provider-bound deploy-config readback for that publish.",
+        "eligibleDeployment": "Corrected privileged member release."
+      },
+      {
+        "id": "ALLOWLISTED_PROVIDER_RESPONSE_PROJECTION",
+        "lifecycle": "IMPLEMENTED_NOT_LIVE",
+        "category": "CLOUD_SPECIFIC_DEFERRED",
+        "affectedAuthority": "Netlify provider-response handling",
+        "evidenceEarned": "Closed projectors exist and the static proxy exercised the zero-authority subset.",
+        "futureTrigger": "The privileged four-site projection surface is invoked.",
+        "smallestRemainingProof": "Redacted live projection evidence for all four privileged units.",
+        "eligibleDeployment": "Corrected privileged four-site cloud release."
+      },
+      {
+        "id": "PERSISTENT_WORKLOAD_TOPOLOGY_EXCLUSION",
+        "lifecycle": "IMPLEMENTED_NOT_LIVE",
+        "category": "TRANSFERABLE_CONTROL",
+        "affectedAuthority": "Netlify bounded functions and the persistent AEN node",
+        "evidenceEarned": "Cloud entrypoint exclusion is implemented and locally tested.",
+        "futureTrigger": "AEN node lifecycle source or any cloud deployment topology changes.",
+        "smallestRemainingProof": "AEN node runs only as a local persistent process and is absent from all cloud bundles.",
+        "eligibleDeployment": "Local-one A2 devnet for AEN evidence; corrected cloud release for cloud closure."
+      },
+      {
+        "id": "LIVE_RATCHET_BATCH_SIZE_AND_PROXY_LAPSE",
+        "lifecycle": "LIVE_VERIFIED",
+        "category": "TRANSFERABLE_CONTROL",
+        "affectedAuthority": "Release cadence and AEN incremental delivery",
+        "evidenceEarned": "The accepted zero-authority proxy and coherent-checkpoint rule are live-verified.",
+        "futureTrigger": "Each completed green AEN increment.",
+        "smallestRemainingProof": "Commit no more than one green AEN increment and pursue the next runnable evidence.",
+        "eligibleDeployment": "Every local AEN checkpoint; cloud closure remains tied to its own privileged release."
+      }
+    ]
+  },
+  "capacityAllocation": {
+    "policy": "PLANNING_DEFAULT_NOT_RUNTIME",
+    "aenPercent": 85,
+    "cloudLedgerPercent": 10,
+    "crossLaneAuditPercent": 5
+  },
+  "collisionStatus": "NO_AEN_WRITER_OR_RUNTIME_COLLISION_AT_BASELINE",
+  "importedControls": [
+    "DETERMINISTIC_GENESIS_SNAPSHOT_RESTART_BACKUP_RESTORE_ROLLBACK",
+    "KEY_DELETION_IS_NOT_REVOCATION",
+    "PERSISTENT_NODE_IS_NOT_A_NETLIFY_FUNCTION",
+    "SMALL_GREEN_CHECKPOINTS_AND_EARLY_RUNNABLE_EVIDENCE"
+  ],
+  "ethosCheckpoint": {
+    "increment": "A0_RECONCILED_A1_PINNING",
+    "minimumAuthority": "LOCAL_REPOSITORY_ONLY",
+    "temporalEvidenceState": "IMPLEMENTED_NOT_RUNNABLE",
+    "criticalSignal": "UNMAINTAINED_OR_NONCOMPLIANT_UPSTREAM_STACK",
+    "deferredCloudLessons": 7,
+    "nextRunnableAction": "A2_LOOPBACK_ONE_VALIDATOR_FINALIZED_BLOCK"
+  }
+}

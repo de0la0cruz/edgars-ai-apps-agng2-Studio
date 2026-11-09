@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR10_CUSTODY_EVENT",
+  "sequence": 1,
+  "previousEventHash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "eventClass": "EXAMPLE_NONAUTHORITY_EVENT",
+  "bootId": "boot_example_non_authority",
+  "observedAtUtc": "2026-08-15T00:00:01Z",
+  "payload": {
+    "example": true,
+    "executable": false
+  },
+  "eventHash": "0000000000000000000000000000000000000000000000000000000000000005"
+}

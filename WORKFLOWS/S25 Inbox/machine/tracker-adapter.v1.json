@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "COSMOS_IL_SYMPHONY_TRACKER_ADAPTER",
+  "status": "COSMOS_IL_PROJECTION_ORCHESTRATION_LAYER_NOT_GREEN",
+  "symphonyIs": "minimal-scheduler-runner",
+  "symphonyIsNot": ["social-network", "general-workflow-database", "authority-plane"],
+  "tracker": "authoritative",
+  "workspaces": "existing-agentastic-worktree-isolated-do-not-double-clone",
+  "inboxGraphRole": "tracker-adapter",
+  "forumRole": "observability-and-causal-context",
+  "forumIsDispatchable": false,
+  "openingMailIsDispatch": false,
+  "visibilityEstablishesAenAuthority": false,
+  "aenAuthorityRemains": "existing-consume-and-documented-clis",
+  "dispatchableIff": [
+    "kind == capsule",
+    "compile_ready == true",
+    "lane_addressed == true",
+    "performative in dispatchPerformatives",
+    "owner_lane set and not unclaimed",
+    "not stale",
+    "hop <= hopLimit"
+  ],
+  "compileReadyIff": [
+    "owner_lane immutable and set",
+    "links[] is source of truth (empty means unrelated)",
+    "effects_on_process compiled",
+    "slice_hash present",
+    "confidence >= 0.82 OR owner_accepted_proposed_links",
+    "state != stale"
+  ],
+  "laneAddressedIff": [
+    "to_lanes.length >= 1",
+    "owner_lane set",
+    "not incoming/_unclaimed"
+  ],
+  "dispatchPerformatives": [
+    "UNLOCK",
+    "HANDOFF",
+    "GATE_BALLOT",
+    "ATTEST_REQUEST",
+    "ATTEST_VOTE",
+    "PREDICATE_REQUEST",
+    "PREDICATE_SATISFIED",
+    "WAIT",
+    "BLOCK",
+    "DEPENDENT_NOTICE"
+  ],
+  "observeOnlyPerformatives": [
+    "READ_RECEIPT",
+    "MOVEMENT",
+    "CALIBRATION",
+    "FORUM_POST",
+    "NO_OP"
+  ],
+  "pollSourceForRunner": "dispatchable-capsules-only",
+  "pollSourceForObservability": "all-frontiers",
+  "doubleIsolate": false,
+  "isFourthBus": false
+}

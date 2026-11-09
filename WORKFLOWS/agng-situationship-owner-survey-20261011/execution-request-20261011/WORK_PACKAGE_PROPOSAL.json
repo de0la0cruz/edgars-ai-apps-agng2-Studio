@@ -1,0 +1,333 @@
+{
+  "workflow": {
+    "title": "AGNG Situationship — direct Owner-review execution with two independent audits",
+    "intent": "REQUEST, not existing authorization: approve the exact Situationship v1.0 scope as a separate direct-Codex draft because the recorded S26 runtime is unselected. C0 reviews/adopts sources for this run only and authors Research then Generations; A0 independently audits each exact layer under distinct contracts; G0 verifies boundary/provenance only. No S26 execution or canonical admission. Read the controlling OWNER_SCOPE_TRANSCRIPTION.txt at /Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-owner-survey-20261011/execution-request-20261011 (sha256 f9f57dc8f52fde027340f3821c61940100018dcb29b62718972fd9eaac36179e; 16261 bytes) and EXECUTION_PROPOSAL.txt (sha256 cb8dc16358f85ee78a4be7d73f40c18052d22566cfc9d5f1a97dc0c2bf5ce789; 6269 bytes). Any pin mismatch stops."
+  },
+  "work_order": {
+    "title": "Situationship bounded sources → Research → independent R audit → Generations → independent G audit → local Owner review",
+    "allocation_mode": "AUTO_SAFE",
+    "receipt_quorum": 2
+  },
+  "waves": [
+    {
+      "ordinal": 1,
+      "title": "Parallel source preparation and independent boundary readback",
+      "lanes": [
+        {
+          "key": "sources",
+          "title": "C0 sources"
+        },
+        {
+          "key": "boundary",
+          "title": "G0 boundary"
+        }
+      ],
+      "tasks": [
+        {
+          "key": "source-admission",
+          "lane": "sources",
+          "title": "Freeze reviewed source records with bounded run-local admission",
+          "description": "Read the controlling OWNER_SCOPE_TRANSCRIPTION.txt at /Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-owner-survey-20261011/execution-request-20261011 (sha256 f9f57dc8f52fde027340f3821c61940100018dcb29b62718972fd9eaac36179e; 16261 bytes) and EXECUTION_PROPOSAL.txt (sha256 cb8dc16358f85ee78a4be7d73f40c18052d22566cfc9d5f1a97dc0c2bf5ce789; 6269 bytes). Any pin mismatch stops. Freeze exact selected corpus revisions outside SOURCE, narrative seed and external evidence with the full survey admission schema. C0 is requested as the run-local evidence admission office only, not S26/Registry/canonical admission. Admit only inspected, rights-permitted passages after checking provenance and recording admitted_by/evidence/scope; additional mandatory Owner admission remains a gate. Public-web search is allowed but never send the personal seed/name; no identifying investigation. Record unsupported formats and coverage; reviewed/unresolved leads are not admitted by repetition. Preserve seven evidence classes. Freeze exact R-AUDIT and G-AUDIT contracts for A0; no research conclusions or Generation yet. Owner approval of this package must explicitly cover the new run-specific DIRECT_CODEX_OWNER_REVIEW_DRAFT fallback. Otherwise STOP FALLBACK_AUTHORIZATION_ABSENT. Preserve NOT_S26_AUDITED / NOT_CANONICAL / NOT_GRAPH_ADMITTED; no product PASS/GREEN/LIVE/admitted/integrated. Preserve STOP_THIS_AUDIT_BOUND_RUNTIME_SELECTION_NOT_DEFINED. No SOURCE or canon writes; no paid-provider/engine/model starts, membrane execution, Graphify rebuild/raw graph ingestion, Path-1/Cosmos/Netlify/P2 RFI, signing, publication, export or TTY injection. Fresh legal-root identity and accepted task custody are required. PEACH quorum is transport only. Failed/missing semantic predicates never release dependent work merely because an upstream task is SUCCEEDED.",
+          "preferred_root": "C0",
+          "risk": "LOCAL_LOW",
+          "depends_on": [],
+          "scopes": [
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-owner-survey-20261011/execution-request-20261011",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/knowledge/corpus/source-archive.v1.json",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/sources",
+              "mode": "WRITE"
+            }
+          ]
+        },
+        {
+          "key": "boundary-readback",
+          "lane": "boundary",
+          "title": "Verify run-specific fallback authority and unchanged S26 boundary",
+          "description": "Read the controlling OWNER_SCOPE_TRANSCRIPTION.txt at /Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-owner-survey-20261011/execution-request-20261011 (sha256 f9f57dc8f52fde027340f3821c61940100018dcb29b62718972fd9eaac36179e; 16261 bytes) and EXECUTION_PROPOSAL.txt (sha256 cb8dc16358f85ee78a4be7d73f40c18052d22566cfc9d5f1a97dc0c2bf5ce789; 6269 bytes). Any pin mismatch stops. Independently verify the actual approved package, exact scope pins, legal office, proposed output-root separation and current S26 bind/pointers. Record exact fallback authorization or typed miss; do not select/repair runtime. No M06/RASe receipt fabrication; no external-reference S26 admission. Verify no other scoped custody conflict. Authorize no new effects. Return run-boundary evidence only, not a semantic Research/Generation audit. Owner approval of this package must explicitly cover the new run-specific DIRECT_CODEX_OWNER_REVIEW_DRAFT fallback. Otherwise STOP FALLBACK_AUTHORIZATION_ABSENT. Preserve NOT_S26_AUDITED / NOT_CANONICAL / NOT_GRAPH_ADMITTED; no product PASS/GREEN/LIVE/admitted/integrated. Preserve STOP_THIS_AUDIT_BOUND_RUNTIME_SELECTION_NOT_DEFINED. No SOURCE or canon writes; no paid-provider/engine/model starts, membrane execution, Graphify rebuild/raw graph ingestion, Path-1/Cosmos/Netlify/P2 RFI, signing, publication, export or TTY injection. Fresh legal-root identity and accepted task custody are required. PEACH quorum is transport only. Failed/missing semantic predicates never release dependent work merely because an upstream task is SUCCEEDED.",
+          "preferred_root": "G0",
+          "risk": "LOCAL_LOW",
+          "depends_on": [],
+          "scopes": [
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-owner-survey-20261011/execution-request-20261011",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/receipts",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/docs",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/GbotAR0/state/relay/spine-calibration/NOW.json",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/GbotAR0/state/relay/front-run/NOW.json",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/boundary",
+              "mode": "WRITE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ordinal": 2,
+      "title": "Research only after scoped admissions and boundary clearance",
+      "lanes": [
+        {
+          "key": "research",
+          "title": "C0 Research"
+        }
+      ],
+      "tasks": [
+        {
+          "key": "research",
+          "lane": "research",
+          "title": "Produce separate analytical Research and claim ledger",
+          "description": "Read the controlling OWNER_SCOPE_TRANSCRIPTION.txt at /Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-owner-survey-20261011/execution-request-20261011 (sha256 f9f57dc8f52fde027340f3821c61940100018dcb29b62718972fd9eaac36179e; 16261 bytes) and EXECUTION_PROPOSAL.txt (sha256 cb8dc16358f85ee78a4be7d73f40c18052d22566cfc9d5f1a97dc0c2bf5ce789; 6269 bytes). Any pin mismatch stops. Require actual valid run-local source admissions and G0 boundary confirmation; a typed miss blocks. Use only admitted exact passages; preserve external/corpus/generated and empirical/historical/metaphysical distinctions. Produce admitted inventory, exclusions, search/coverage log, short permitted quotations, definitions, comparisons, disagreements, counterreadings, confidence, claim ledger and void candidates. Cover all mandatory survey distinctions. Freeze candidate and hashes for the exact R-AUDIT contract; no Generation yet. Owner approval of this package must explicitly cover the new run-specific DIRECT_CODEX_OWNER_REVIEW_DRAFT fallback. Otherwise STOP FALLBACK_AUTHORIZATION_ABSENT. Preserve NOT_S26_AUDITED / NOT_CANONICAL / NOT_GRAPH_ADMITTED; no product PASS/GREEN/LIVE/admitted/integrated. Preserve STOP_THIS_AUDIT_BOUND_RUNTIME_SELECTION_NOT_DEFINED. No SOURCE or canon writes; no paid-provider/engine/model starts, membrane execution, Graphify rebuild/raw graph ingestion, Path-1/Cosmos/Netlify/P2 RFI, signing, publication, export or TTY injection. Fresh legal-root identity and accepted task custody are required. PEACH quorum is transport only. Failed/missing semantic predicates never release dependent work merely because an upstream task is SUCCEEDED.",
+          "preferred_root": "C0",
+          "risk": "LOCAL_LOW",
+          "depends_on": [
+            "source-admission",
+            "boundary-readback"
+          ],
+          "scopes": [
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-owner-survey-20261011/execution-request-20261011",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/sources",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/boundary",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/research",
+              "mode": "WRITE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ordinal": 3,
+      "title": "Designated independent Research audit",
+      "lanes": [
+        {
+          "key": "audit-r",
+          "title": "A0 Research audit"
+        }
+      ],
+      "tasks": [
+        {
+          "key": "audit-research",
+          "lane": "audit-r",
+          "title": "Independently audit frozen Research under R-AUDIT",
+          "description": "Read the controlling OWNER_SCOPE_TRANSCRIPTION.txt at /Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-owner-survey-20261011/execution-request-20261011 (sha256 f9f57dc8f52fde027340f3821c61940100018dcb29b62718972fd9eaac36179e; 16261 bytes) and EXECUTION_PROPOSAL.txt (sha256 cb8dc16358f85ee78a4be7d73f40c18052d22566cfc9d5f1a97dc0c2bf5ce789; 6269 bytes). Any pin mismatch stops. A0 independently reopens source spans and verifies exact candidate/contract bytes, provenance/admission, coverage, rights, counterevidence, no diagnosis/personal allegations, no unsupported relations. Freeze scoped Research acceptance only if no blocking findings; otherwise findings plus exact blocked predicates. Audit sources and Research, never author their conclusions. Transport acknowledgments are not audit acceptance. No Generation before this exact audit accepts exact Research bytes. Owner approval of this package must explicitly cover the new run-specific DIRECT_CODEX_OWNER_REVIEW_DRAFT fallback. Otherwise STOP FALLBACK_AUTHORIZATION_ABSENT. Preserve NOT_S26_AUDITED / NOT_CANONICAL / NOT_GRAPH_ADMITTED; no product PASS/GREEN/LIVE/admitted/integrated. Preserve STOP_THIS_AUDIT_BOUND_RUNTIME_SELECTION_NOT_DEFINED. No SOURCE or canon writes; no paid-provider/engine/model starts, membrane execution, Graphify rebuild/raw graph ingestion, Path-1/Cosmos/Netlify/P2 RFI, signing, publication, export or TTY injection. Fresh legal-root identity and accepted task custody are required. PEACH quorum is transport only. Failed/missing semantic predicates never release dependent work merely because an upstream task is SUCCEEDED.",
+          "preferred_root": "A0",
+          "risk": "LOCAL_LOW",
+          "depends_on": [
+            "research"
+          ],
+          "scopes": [
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-owner-survey-20261011/execution-request-20261011",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/sources",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/research",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/boundary",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/audits/research",
+              "mode": "WRITE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ordinal": 4,
+      "title": "Generations against independently accepted Research",
+      "lanes": [
+        {
+          "key": "generation",
+          "title": "C0 Generations"
+        }
+      ],
+      "tasks": [
+        {
+          "key": "generation",
+          "lane": "generation",
+          "title": "Write all seven forms with explicit Research lineage",
+          "description": "Read the controlling OWNER_SCOPE_TRANSCRIPTION.txt at /Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-owner-survey-20261011/execution-request-20261011 (sha256 f9f57dc8f52fde027340f3821c61940100018dcb29b62718972fd9eaac36179e; 16261 bytes) and EXECUTION_PROPOSAL.txt (sha256 cb8dc16358f85ee78a4be7d73f40c18052d22566cfc9d5f1a97dc0c2bf5ce789; 6269 bytes). Any pin mismatch stops. Verify zero-blocking-finding independent R-AUDIT acceptance binds unchanged Research. Produce substantive interleaved aphorisms, aporias, metas, claims, protected/generated voids and bounded essays with entry_id, form, Research references, evidence class and marked leaps. No fixed count; prove conceptual coverage. Preserve the exact nonliteral central operator and unresolved tensions. No inference about named person's intentions, diagnosis or cosmic chronology. Freeze Generation candidate and hashes for distinct G-AUDIT. Keep direct-draft provenance explicit. Owner approval of this package must explicitly cover the new run-specific DIRECT_CODEX_OWNER_REVIEW_DRAFT fallback. Otherwise STOP FALLBACK_AUTHORIZATION_ABSENT. Preserve NOT_S26_AUDITED / NOT_CANONICAL / NOT_GRAPH_ADMITTED; no product PASS/GREEN/LIVE/admitted/integrated. Preserve STOP_THIS_AUDIT_BOUND_RUNTIME_SELECTION_NOT_DEFINED. No SOURCE or canon writes; no paid-provider/engine/model starts, membrane execution, Graphify rebuild/raw graph ingestion, Path-1/Cosmos/Netlify/P2 RFI, signing, publication, export or TTY injection. Fresh legal-root identity and accepted task custody are required. PEACH quorum is transport only. Failed/missing semantic predicates never release dependent work merely because an upstream task is SUCCEEDED.",
+          "preferred_root": "C0",
+          "risk": "LOCAL_LOW",
+          "depends_on": [
+            "audit-research"
+          ],
+          "scopes": [
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-owner-survey-20261011/execution-request-20261011",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/sources",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/research",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/audits/research",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/generations",
+              "mode": "WRITE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ordinal": 5,
+      "title": "Designated independent Generation audit",
+      "lanes": [
+        {
+          "key": "audit-g",
+          "title": "A0 Generation audit"
+        }
+      ],
+      "tasks": [
+        {
+          "key": "audit-generation",
+          "lane": "audit-g",
+          "title": "Independently audit Generations against accepted Research",
+          "description": "Read the controlling OWNER_SCOPE_TRANSCRIPTION.txt at /Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-owner-survey-20261011/execution-request-20261011 (sha256 f9f57dc8f52fde027340f3821c61940100018dcb29b62718972fd9eaac36179e; 16261 bytes) and EXECUTION_PROPOSAL.txt (sha256 cb8dc16358f85ee78a4be7d73f40c18052d22566cfc9d5f1a97dc0c2bf5ce789; 6269 bytes). Any pin mismatch stops. Under distinct G-AUDIT, verify exact Generation/Research/R-audit pins, seven forms, coverage, traceability, protected vs generated voids, candidate relations, marked invention and nonliteral operator. Reject invented closure and retroactive use of Generation as Research evidence. Return exact scoped acceptance or blocking findings, not product PASS or S26 audit. Do not repeat the unchanged Research audit. Owner approval of this package must explicitly cover the new run-specific DIRECT_CODEX_OWNER_REVIEW_DRAFT fallback. Otherwise STOP FALLBACK_AUTHORIZATION_ABSENT. Preserve NOT_S26_AUDITED / NOT_CANONICAL / NOT_GRAPH_ADMITTED; no product PASS/GREEN/LIVE/admitted/integrated. Preserve STOP_THIS_AUDIT_BOUND_RUNTIME_SELECTION_NOT_DEFINED. No SOURCE or canon writes; no paid-provider/engine/model starts, membrane execution, Graphify rebuild/raw graph ingestion, Path-1/Cosmos/Netlify/P2 RFI, signing, publication, export or TTY injection. Fresh legal-root identity and accepted task custody are required. PEACH quorum is transport only. Failed/missing semantic predicates never release dependent work merely because an upstream task is SUCCEEDED.",
+          "preferred_root": "A0",
+          "risk": "LOCAL_LOW",
+          "depends_on": [
+            "generation"
+          ],
+          "scopes": [
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-owner-survey-20261011/execution-request-20261011",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/sources",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/research",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/audits/research",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/generations",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/audits/generation",
+              "mode": "WRITE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ordinal": 6,
+      "title": "Final local Owner-review filing",
+      "lanes": [
+        {
+          "key": "delivery",
+          "title": "C0 Owner review"
+        }
+      ],
+      "tasks": [
+        {
+          "key": "file-owner-review",
+          "lane": "delivery",
+          "title": "Verify two audits and file separate Research and Generations locally",
+          "description": "Read the controlling OWNER_SCOPE_TRANSCRIPTION.txt at /Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-owner-survey-20261011/execution-request-20261011 (sha256 f9f57dc8f52fde027340f3821c61940100018dcb29b62718972fd9eaac36179e; 16261 bytes) and EXECUTION_PROPOSAL.txt (sha256 cb8dc16358f85ee78a4be7d73f40c18052d22566cfc9d5f1a97dc0c2bf5ce789; 6269 bytes). Any pin mismatch stops. Require both independently accepted exact layer/contract digests, resolved blocking findings and unchanged source lineage. File separate .txt Research and Generation editions, admitted-source inventory/claim ledger, both real audit receipts and final manifest under delivery only. Rehash readback; report actual coverage and limitations. Source/canon/runtime/iCloud untouched. Stop for Owner review. If any required proof is missing, report NOT_COMPLETE rather than fabricate a completion terminal. Owner approval of this package must explicitly cover the new run-specific DIRECT_CODEX_OWNER_REVIEW_DRAFT fallback. Otherwise STOP FALLBACK_AUTHORIZATION_ABSENT. Preserve NOT_S26_AUDITED / NOT_CANONICAL / NOT_GRAPH_ADMITTED; no product PASS/GREEN/LIVE/admitted/integrated. Preserve STOP_THIS_AUDIT_BOUND_RUNTIME_SELECTION_NOT_DEFINED. No SOURCE or canon writes; no paid-provider/engine/model starts, membrane execution, Graphify rebuild/raw graph ingestion, Path-1/Cosmos/Netlify/P2 RFI, signing, publication, export or TTY injection. Fresh legal-root identity and accepted task custody are required. PEACH quorum is transport only. Failed/missing semantic predicates never release dependent work merely because an upstream task is SUCCEEDED.",
+          "preferred_root": "C0",
+          "risk": "LOCAL_LOW",
+          "depends_on": [
+            "audit-generation"
+          ],
+          "scopes": [
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-owner-survey-20261011/execution-request-20261011",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/sources",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/research",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/generations",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/boundary",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/audits",
+              "mode": "READ"
+            },
+            {
+              "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/delivery",
+              "mode": "WRITE"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

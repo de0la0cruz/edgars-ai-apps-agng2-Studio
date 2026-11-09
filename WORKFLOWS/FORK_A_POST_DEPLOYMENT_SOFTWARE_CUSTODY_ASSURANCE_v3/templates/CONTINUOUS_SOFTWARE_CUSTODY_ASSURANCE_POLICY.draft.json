@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "3.0.0",
+  "documentClass": "FORK_A_CONTINUOUS_SOFTWARE_CUSTODY_ASSURANCE_POLICY",
+  "status": "CONTINUOUS_SOFTWARE_CUSTODY_ASSURANCE_ACTIVE",
+  "chainId": "agng-aen-value-1",
+  "programId": "FORK_A_POST_DEPLOYMENT_SOFTWARE_CUSTODY_ASSURANCE_V3",
+  "checks": {
+    "startup": ["FIVE_ADDRESSES", "KEYRING_ENCRYPTION", "KEYRING_PERMISSIONS", "SERVICE_IDENTITY", "POLICY_DIGEST", "BINARY_DIGEST", "PUBLIC_SIGNER_SURFACE_CLOSED", "SINGLE_WRITER"],
+    "daily": ["PUBLIC_METADATA", "ACCOUNT_NUMBERS_AND_SEQUENCES", "KEYRING_PERMISSIONS", "POLICY_AND_BINARY_DIGESTS", "IDEMPOTENCY_JOURNAL", "PUBLIC_SIGNER_SURFACE_CLOSED", "UNRESOLVED_DRIFT_COUNT"],
+    "scheduledChallengeMaximumIntervalHours": 24,
+    "scheduledIsolatedRestoreMaximumIntervalDays": 30,
+    "preSign": "REQUIRE_CURRENT_LINEAGE_POLICY_SEQUENCE_APPROVALS_AND_ZERO_REQUIRED_DRIFT",
+    "postSign": "RECORD_EXACT_SIGNDOC_SIGNATURE_AND_NO_SECRET_MATERIAL",
+    "postBroadcast": "REQUIRE_AUTHORITATIVE_TX_SEQUENCE_BALANCE_AND_PROJECTION_READBACK"
+  },
+  "driftLaw": {
+    "requiredDriftFreezesNewSigning": true,
+    "unknownFreezesAffectedSigner": true,
+    "lastGreenReceiptImmutable": true,
+    "driftEventCreateOnce": true,
+    "recoveryRequiresIndependentAuditAndSuccessorReceipt": true,
+    "silentEditForbidden": true
+  },
+  "retention": {
+    "hashChainedJournal": true,
+    "challengePrivateMaterialCount": 0,
+    "receiptRetentionMode": "IMMUTABLE_PUBLIC_ONLY_METADATA"
+  },
+  "hardwareDependencyCount": 0,
+  "secretExportCount": 0
+}

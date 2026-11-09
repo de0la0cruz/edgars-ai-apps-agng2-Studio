@@ -1,0 +1,67 @@
+{
+  "candidate": {
+    "bytes": 8874,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-j/candidate.final.json",
+    "sha256": "5c03b89c01284a8eeb2825fbcd482a24c40deacc7a5bb907e0316499f318dd54"
+  },
+  "human_review": false,
+  "legacy_A0_claimed": false,
+  "maximum_total_revisions": 1,
+  "mechanical_validation": {
+    "bytes": 715,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-j/validation.json",
+    "sha256": "2e21646ccc6c6709f1ed913a55d4d8705d6814f0f88c1d8e3c34514125b6d144"
+  },
+  "raw": {
+    "bytes": 3824,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-j/audit.0.raw.json",
+    "sha256": "760e87826e2798e5adfdd4ef972609666477d6a08f4ca94f8fd59875895c614f"
+  },
+  "review": {
+    "avoids_truth_promotion": true,
+    "decision": "PASS",
+    "grounded": true,
+    "issues": [],
+    "per_claim": [
+      {
+        "claim_id": "summary",
+        "grounded": true,
+        "issues": [],
+        "rationale": "The claim is a faithful paraphrase of the selected quotes, acknowledging the limitations of parsing as a structural and interpretive tool (D1) and the fusion processes in D2. The claim correctly attributes each component to its source and does not overextend or conflate the evidence.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.0",
+        "grounded": true,
+        "issues": [],
+        "rationale": "The claim is supported by the cited quotes from D1, which describe the parser’s census as a theory without self-revelation and heading depth as a measure of the writer’s patience rather than structural depth. The claim accurately reflects the explicit statements in the evidence and does not introduce unsupported interpretations.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.1",
+        "grounded": true,
+        "issues": [],
+        "rationale": "The claim is a paraphrase of the selected quotes from D2, which explain the fusion process and reciprocal rank as not distinguishing between vocabulary and subject. The claim accurately represents the explicit statements in the evidence and correctly attributes the components to D2.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "alternative",
+        "grounded": true,
+        "issues": [],
+        "rationale": "The claim is an inference based on the selected quotes from D1 and D2. The quotes suggest predetermined parser structure and overemphasis on agreement in fusion. The claim presents this as an alternative interpretation and is consistent with the evidence, clearly marked as an inference and not as an established fact.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "counterpressure",
+        "grounded": true,
+        "issues": [],
+        "rationale": "The claim is an inference based on the selected quotes from D1 and D2, noting the parser's structure limitations and the inability of fusion to reveal the instrument's source. The claim is consistent with the evidence and is marked as an inference, not as an established fact. The claim accurately represents the qualifications and limitations of the evidence.",
+        "source_attribution_correct": true
+      }
+    ],
+    "preserves_qualifications": true,
+    "rationale": "All claims are grounded in the selected evidence and preserve the qualifications, uncertainty, and counterpoints from the source texts. The claims do not overextend the evidence or make unsupported assertions. The source attribution is correct, and the inferences are plausible and clearly marked. No truth promotion occurs beyond what is explicitly stated or reasonably inferred from the evidence."
+  },
+  "reviewer": "SEPARATE_PROCESS_CONTEXT_SAME_LOCAL_MODEL",
+  "revision_after_audit": false
+}

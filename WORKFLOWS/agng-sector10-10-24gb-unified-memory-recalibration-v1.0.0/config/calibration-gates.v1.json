@@ -1,0 +1,17 @@
+{
+  "schema": "agng.sector10.10.calibration-gates.v1",
+  "protocol": "AGNG-SECTOR10.10-24GB-UNIFIED-MEMORY-RECALIBRATION/1.0.0",
+  "ordered_gates": [
+    {"id":"G01_PACKAGE","requires":["external checksum","internal manifest","package verifier"],"terminal":"PACKAGE_VERIFIED_RECALIBRATION_CANDIDATE_NOT_EXECUTED"},
+    {"id":"G02_HOST","requires":["Darwin","arm64","Apple M4","hw.memsize=25769803776","boot-bound receipt"],"terminal":"HOST_24GIB_FACT_VERIFIED"},
+    {"id":"G03_SCOPE","requires":["exact 21 seats","current locators","active/historical status","no invented path"],"terminal":"ALL_21_SECTOR_LOCATORS_BOUND"},
+    {"id":"G04_CLASSIFY","requires":["every explicit memory hit classified","every active resource profile reviewed","zero UNKNOWN"],"terminal":"ALL_REFERENCES_CLASSIFIED_ZERO_UNKNOWN"},
+    {"id":"G05_SUCCESSORS","requires":["active bindings corrected in successors","predecessor hashes preserved","tests pass","independent verifier"],"terminal":"SUCCESSOR_PATCHSET_VERIFIED_NOT_ADOPTED"},
+    {"id":"G06_MEASURE","requires":["baseline","phase canaries","reserve","pressure and swap gates","quality nonregression","rollback"],"terminal":"MEASURED_24GIB_PROFILE_VERIFIED_NOT_ADOPTED"},
+    {"id":"G07_DAG","requires":["21 measured nodes","acyclic graph","writer/resource-safe waves","baseline comparison"],"terminal":"CRITICAL_PATH_COMPILED_NOT_EXECUTED"},
+    {"id":"G08_AUTHORITY","requires":["root review","Owner ratification","writer registration","optional finality/readback","installer pen release"],"terminal":"ROOT_APPROVED_OWNER_RATIFIED"},
+    {"id":"G09_LIVE","requires":["atomic adoption","commissioning canaries","post-adoption rescan","post-adoption DAG","immutability proof"],"terminal":"LIVE_S10_10_M4_24GB_ALL_21_SECTORS_RECALIBRATED_GREEN"}
+  ],
+  "skip_rule": "No later receipt substitutes for an earlier gate.",
+  "failure_rule": "Preserve partial evidence and emit BLOCKED_S10_10_<REASON>; never synthesize missing proof."
+}

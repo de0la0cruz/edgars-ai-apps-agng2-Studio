@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector13b/context-envelope.v1.json",
+  "title": "ContextEnvelope",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "plan_id", "query_digest", "source_snapshot_digest", "selected_items", "omitted_levels", "boundary_warnings", "token_budget", "truncation", "per_lens_receipts", "record_digest"],
+  "properties": {
+    "schema": {"const": "agng.sector13b.context-envelope.v1"},
+    "plan_id": {"type": "string", "minLength": 1},
+    "query_digest": {"$ref": "#/$defs/sha256"},
+    "source_snapshot_digest": {"$ref": "#/$defs/sha256"},
+    "selected_items": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/item"}},
+    "omitted_levels": {"type": "array", "items": {"$ref": "#/$defs/level"}, "uniqueItems": true},
+    "boundary_warnings": {"type": "array", "items": {"type": "string"}},
+    "token_budget": {"type": "integer", "minimum": 1},
+    "truncation": {"enum": ["NONE", "DISCLOSED_OPTIONAL_CONTEXT_OMISSION", "BLOCKED_REQUIRED_CONTEXT_WOULD_TRUNCATE"]},
+    "per_lens_receipts": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/sha256"}, "uniqueItems": true},
+    "record_digest": {"$ref": "#/$defs/sha256"}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "level": {"enum": ["CORPUS", "WORK", "WITNESS", "SECTION", "ARGUMENT_EPISODE", "PARAGRAPH_OR_BLOCK", "SOURCE_SPAN"]},
+    "item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["item_id", "level", "content_digest", "evidence_class", "selection_reason", "token_cost", "primary_evidence"],
+      "properties": {
+        "item_id": {"type": "string", "minLength": 1},
+        "level": {"$ref": "#/$defs/level"},
+        "content_digest": {"$ref": "#/$defs/sha256"},
+        "evidence_class": {"type": "string", "minLength": 1},
+        "selection_reason": {"type": "string", "minLength": 1},
+        "token_cost": {"type": "integer", "minimum": 0},
+        "primary_evidence": {"type": "boolean"}
+      }
+    }
+  }
+}

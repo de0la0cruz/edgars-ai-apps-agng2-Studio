@@ -1,0 +1,95 @@
+{
+  "schema": "agng-play-app-export-v1",
+  "at": "2026-10-31T20:34:13.077576+00:00",
+  "kind": "THIS_MAC_INSTALLED_STUDIO_LAUNCHER",
+  "self_contained": false,
+  "portable_to_other_mac": false,
+  "installed_studio": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio",
+  "installed_launcher": "/Users/edgardelacruz/Documents/Codex/2026-10-29/dow/outputs/play-cerg-browser.command",
+  "url": "http://127.0.0.1:3000/studio",
+  "checks": {
+    "native_applet_compilation": "PASS",
+    "native_applet_decompilation": "PASS",
+    "installed_server_check": "PASS",
+    "gui_launch": "NOT_RUN",
+    "new_research_run_started": false
+  },
+  "provider_calls": 0,
+  "source_scans": 0,
+  "live_installation_modified": false,
+  "credentials_embedded": false,
+  "files": [
+    {
+      "relative_path": "AGNG Play.app/Contents/Info.plist",
+      "bytes": 2088,
+      "sha256": "1457b0c531bbab52868efc00a05225efe8c6db94a00212dc3937c3c18887effb",
+      "mode": "0o600"
+    },
+    {
+      "relative_path": "AGNG Play.app/Contents/MacOS/applet",
+      "bytes": 66480,
+      "sha256": "3c138ea86a4eee637998c0f6f0f0fb5fec26041b02e6e353321afcb07fa1023e",
+      "mode": "0o700"
+    },
+    {
+      "relative_path": "AGNG Play.app/Contents/PkgInfo",
+      "bytes": 8,
+      "sha256": "412d70757c4fdecdd73355ac4bb3ba80c6705110d15cfbc9fe925e7b4faf7962",
+      "mode": "0o600"
+    },
+    {
+      "relative_path": "AGNG Play.app/Contents/Resources/Assets.car",
+      "bytes": 419096,
+      "sha256": "f5bde5651e78dac340ce7e43519cc22aad9536266082c0bcd777201f982fb675",
+      "mode": "0o600"
+    },
+    {
+      "relative_path": "AGNG Play.app/Contents/Resources/Scripts/main.scpt",
+      "bytes": 1696,
+      "sha256": "7fabfce83fcddb7af0500414ba9869d882f2129ad16e308806b0b565b2d27faf",
+      "mode": "0o600"
+    },
+    {
+      "relative_path": "AGNG Play.app/Contents/Resources/applet.icns",
+      "bytes": 56436,
+      "sha256": "70ac0a349770fd0e0b069fe5f3f522b53ffd61dad89c2027fad25452828c5da6",
+      "mode": "0o600"
+    },
+    {
+      "relative_path": "AGNG Play.app/Contents/Resources/applet.rsrc",
+      "bytes": 362,
+      "sha256": "355d9d34bc20ca457b6967d3072c1420b040f4b89d97b179d4fae4430efb49b3",
+      "mode": "0o600"
+    },
+    {
+      "relative_path": "AGNG Play.app/Contents/_CodeSignature/CodeResources",
+      "bytes": 3426,
+      "sha256": "fcfffcc3c465ffc9c322fdbb919099a8f0036d35b8ba919d803d9b73e7c025be",
+      "mode": "0o600"
+    },
+    {
+      "relative_path": "Check installed Studio.command",
+      "bytes": 139,
+      "sha256": "702d4a1d1b189376a3d74cd733a0f9623c4fbc192fe7d7eed04a7c72890bc991",
+      "mode": "0o700"
+    },
+    {
+      "relative_path": "Launcher.applescript",
+      "bytes": 527,
+      "sha256": "5e31568e6b44c82cf52976604ad5a2cb85922530a4c25acd02bcdf98f949dfc2",
+      "mode": "0o600"
+    },
+    {
+      "relative_path": "Open AGNG Play.command",
+      "bytes": 131,
+      "sha256": "0ee644c1d8607c3d98ad60608bd3fee8bd748a226e379124c07c09bc2d8285b3",
+      "mode": "0o700"
+    },
+    {
+      "relative_path": "README.md",
+      "bytes": 1379,
+      "sha256": "adb7cfe0ce6062c00bf46c35c924fadbbeec1ae6e7a1e19612d5973607d75aed",
+      "mode": "0o600"
+    }
+  ]
+}

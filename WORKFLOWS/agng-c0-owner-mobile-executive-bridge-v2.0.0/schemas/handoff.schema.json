@@ -1,0 +1,128 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aen.local/schemas/c0-owner-mobile-handoff-v2.0.json",
+  "title": "C0 referential mobile predicate handoff",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion", "documentClass", "protocol", "requestId", "correlationId", "originEndpoint", "accountableRoot",
+    "recipientEndpoint", "effectClass", "ownerMobileTerminal", "route", "subjectSummary", "subjectSha256",
+    "targetScopeSha256", "exactTarget", "aenRequestId", "a1PenBinding", "a1PenBindingSha256", "responseBody",
+    "responseBodySha256", "mobileDecisionProof", "artifacts", "externalEffectStillRequires",
+    "modifiedBytesRequireNewRequest", "completionCanSatisfyTriadGate", "custodyEffectAllowed",
+    "deliveryRequiredForProgress", "semanticOutcomeEstablished", "custodyTransferred"
+  ],
+  "properties": {
+    "schemaVersion": { "const": "2.0" },
+    "documentClass": { "enum": ["C0_TO_A0_OWNER_MOBILE_ROUTED_HANDOFF", "C0_TO_G0_OWNER_MOBILE_ROUTED_HANDOFF", "C0_TO_A1_OWNER_MOBILE_ROUTED_HANDOFF", "C0_TO_TRIAD_OWNER_MOBILE_ROUTED_HANDOFF"] },
+    "protocol": { "const": "AGNG-C0-OWNER-MOBILE-EXECUTIVE-BRIDGE/2.0.0" },
+    "requestId": { "$ref": "#/$defs/requestId" },
+    "correlationId": { "$ref": "#/$defs/requestId" },
+    "originEndpoint": { "const": "agentastic://98C04EC8-C271-4A5E-8179-FCA33F789026/1BAB5740-A4A2-41E8-B91D-2C60BADD55CC/C0" },
+    "accountableRoot": { "const": "C0" },
+    "recipientEndpoint": { "enum": ["A0", "G0", "A1"] },
+    "effectClass": { "enum": ["LOCAL_DANGEROUS", "LOCAL_PUBLISH_PREP", "OWNER_TEXT_EDIT", "OTHER", "A1_UI_PEN_REQUEST"] },
+    "ownerMobileTerminal": { "const": "OWNER_MOBILE_DECISION_APPROVED" },
+    "route": { "enum": ["ROUTE:A0", "ROUTE:G0", "ROUTE:A1", "ROUTE:TRIAD", "ROUTE:A0,G0", "ROUTE:A0,A1"] },
+    "subjectSummary": { "type": "string", "minLength": 1, "maxLength": 240 },
+    "subjectSha256": { "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/sha256" }] },
+    "targetScopeSha256": { "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/sha256" }] },
+    "exactTarget": { "oneOf": [{ "type": "null" }, { "type": "string", "minLength": 1, "maxLength": 256 }] },
+    "aenRequestId": { "oneOf": [{ "type": "null" }, { "type": "string", "pattern": "^req_[0-9a-f]{32}$" }] },
+    "a1PenBinding": { "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/a1" }] },
+    "a1PenBindingSha256": { "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/sha256" }] },
+    "responseBody": { "type": "string", "maxLength": 4096 },
+    "responseBodySha256": { "$ref": "#/$defs/sha256" },
+    "mobileDecisionProof": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["signedDecision", "signedDecisionSha256", "signerPublicKeySha256", "rootTrustSha256", "verificationRequiredBeforeClassification"],
+      "properties": {
+        "signedDecision": { "$ref": "https://aen.local/schemas/c0-owner-mobile-signed-decision-v2.0.json" },
+        "signedDecisionSha256": { "$ref": "#/$defs/sha256" },
+        "signerPublicKeySha256": { "$ref": "#/$defs/sha256" },
+        "rootTrustSha256": { "$ref": "#/$defs/sha256" },
+        "verificationRequiredBeforeClassification": { "const": true }
+      }
+    },
+    "artifacts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["requestSha256", "responseSha256", "signedDecisionSha256", "rootTrustSha256", "admissionContextSha256"],
+      "properties": {
+        "requestSha256": { "$ref": "#/$defs/sha256" },
+        "responseSha256": { "$ref": "#/$defs/sha256" },
+        "signedDecisionSha256": { "$ref": "#/$defs/sha256" },
+        "rootTrustSha256": { "$ref": "#/$defs/sha256" },
+        "admissionContextSha256": { "$ref": "#/$defs/sha256" }
+      }
+    },
+    "externalEffectStillRequires": {
+      "type": "array",
+      "prefixItems": [
+        { "const": "fresh aen_status and current custody" },
+        { "const": "all exact surface E-gates" },
+        { "const": "interactive untagged Owner TUI approval when applicable" },
+        { "const": "independent readback" }
+      ],
+      "minItems": 4,
+      "maxItems": 4
+    },
+    "modifiedBytesRequireNewRequest": { "const": false },
+    "completionCanSatisfyTriadGate": { "const": false },
+    "custodyEffectAllowed": { "const": false },
+    "deliveryRequiredForProgress": { "const": false },
+    "semanticOutcomeEstablished": { "const": false },
+    "custodyTransferred": { "const": false }
+  },
+  "oneOf": [
+    {
+      "properties": {
+        "documentClass": { "const": "C0_TO_A0_OWNER_MOBILE_ROUTED_HANDOFF" },
+        "recipientEndpoint": { "const": "A0" },
+        "route": { "enum": ["ROUTE:A0", "ROUTE:A0,G0", "ROUTE:A0,A1"] }
+      }
+    },
+    {
+      "properties": {
+        "documentClass": { "const": "C0_TO_G0_OWNER_MOBILE_ROUTED_HANDOFF" },
+        "recipientEndpoint": { "const": "G0" },
+        "route": { "enum": ["ROUTE:G0", "ROUTE:A0,G0"] }
+      }
+    },
+    {
+      "properties": {
+        "documentClass": { "const": "C0_TO_A1_OWNER_MOBILE_ROUTED_HANDOFF" },
+        "recipientEndpoint": { "const": "A1" },
+        "route": { "enum": ["ROUTE:A1", "ROUTE:A0,A1"] }
+      }
+    },
+    {
+      "properties": {
+        "documentClass": { "const": "C0_TO_TRIAD_OWNER_MOBILE_ROUTED_HANDOFF" },
+        "recipientEndpoint": { "enum": ["A0", "G0"] },
+        "route": { "const": "ROUTE:TRIAD" }
+      }
+    }
+  ],
+  "$defs": {
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "requestId": { "type": "string", "pattern": "^C0-[0-9]{8}T[0-9]{6}Z-[0-9a-f]{32}$" },
+    "a1": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["eligible", "terminalId", "accountableRoot", "dispatcher", "workOrderId", "leaseId", "fence", "allowedPaths", "allowedPathsSha256"],
+      "properties": {
+        "eligible": { "const": true },
+        "terminalId": { "const": "612102C2-CF69-4FF1-9047-79B3168E6129" },
+        "accountableRoot": { "const": "A0" },
+        "dispatcher": { "const": "G0" },
+        "workOrderId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "leaseId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "fence": { "type": "integer", "minimum": 1 },
+        "allowedPaths": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string", "pattern": "^apps/web/[A-Za-z0-9._/-]+$" } },
+        "allowedPathsSha256": { "$ref": "#/$defs/sha256" }
+      }
+    }
+  }
+}

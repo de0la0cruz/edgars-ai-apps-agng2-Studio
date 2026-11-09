@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR9_INSTALL_RECEIPT",
+  "protocol": "AGNG-SECTOR9-PEER-FABRIC/1.0.0",
+  "installedAtUtc": "2026-08-15T12:00:00.000Z",
+  "installedByRoot": "G0",
+  "packageManifestSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "sealedPackagePath": "/Users/edgardelacruz/.agng/s9/sealed/example",
+  "runtimeRoot": "/Users/edgardelacruz/.agng/s9",
+  "redisSocket": "/Users/edgardelacruz/.agng/s9/redis/sector9.sock",
+  "peerPorts": {"C0": 8790, "A0": 8791, "G0": 8792},
+  "agentasticTerminalDigests": {"C0": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "A0": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc", "G0": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"},
+  "cardDigests": {"C0": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "A0": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff", "G0": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"},
+  "peerRegistrySha256": "8888888888888888888888888888888888888888888888888888888888888888",
+  "launchAgentDigests": {
+    "local.agng.sector9.redis": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "local.agng.sector9.c0": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+    "local.agng.sector9.a0": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+    "local.agng.sector9.g0": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+  },
+  "successorLineageSha256": "9999999999999999999999999999999999999999999999999999999999999999",
+  "runtimeBinaries": {
+    "node": {"candidatePath": "/opt/homebrew/bin/node", "path": "/opt/homebrew/Cellar/node/24.0.0/bin/node", "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"},
+    "redisServer": {"candidatePath": "/opt/homebrew/bin/redis-server", "path": "/opt/homebrew/Cellar/redis/8.0.0/bin/redis-server", "sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"}
+  },
+  "installationStrategy": "STAGED_ATOMIC_RUNTIME_PUBLISH_WITH_GUARDED_PREDECESSOR_REPLACEMENT",
+  "state": "SECTOR9_RUNTIME_INSTALLED_NOT_CUTOVER",
+  "externalSurfaceEffectsAuthorized": false
+}

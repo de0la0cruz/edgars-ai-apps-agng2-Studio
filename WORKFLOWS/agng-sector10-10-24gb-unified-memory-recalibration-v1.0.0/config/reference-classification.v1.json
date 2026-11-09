@@ -1,0 +1,68 @@
+{
+  "schema": "agng.sector10.10.reference-classification.v1",
+  "protocol": "AGNG-SECTOR10.10-24GB-UNIFIED-MEMORY-RECALIBRATION/1.0.0",
+  "global_text_replacement_forbidden": true,
+  "memory_literals": [
+    "17179869184",
+    "APPLE_SILICON_M4_16GB",
+    "16 GB",
+    "16GB",
+    "16 GiB",
+    "16-gigabyte",
+    "16 gigabyte",
+    "M4/16 GB",
+    "M4 / 16 GB"
+  ],
+  "classes": [
+    {"id":"ACTIVE_HARD_BINDING","terminal_action":"PATCH_IN_VERSIONED_SUCCESSOR_AND_TEST","may_change_runtime":true},
+    {"id":"ACTIVE_RESOURCE_PROFILE","terminal_action":"SUPERSEDE_WITH_MEASURED_24GB_PROFILE","may_change_runtime":true},
+    {"id":"ACTIVE_OPERATING_GUIDANCE","terminal_action":"ADD_EXACT_S10_10_PRECEDENCE_OR_SUCCESSOR_TEXT","may_change_runtime":true},
+    {"id":"TEST_FIXTURE","terminal_action":"UPDATE_ONLY_IN_SUCCESSOR_TEST_TREE","may_change_runtime":false},
+    {"id":"EXAMPLE_NONLIVE","terminal_action":"UPDATE_OR_QUALIFY_IN_SUCCESSOR_EXAMPLE","may_change_runtime":false},
+    {"id":"HISTORICAL_PACKAGE_OR_RECEIPT","terminal_action":"PRESERVE_BYTES_AND_RECORD_SUPERSESSION","may_change_runtime":false},
+    {"id":"CANONICAL_SOURCE_OR_QUOTATION","terminal_action":"PRESERVE_BYTES","may_change_runtime":false},
+    {"id":"UNRELATED_NUMERIC_16","terminal_action":"PRESERVE_BYTES","may_change_runtime":false},
+    {"id":"UNKNOWN_REQUIRES_ADJUDICATION","terminal_action":"READ_CONTEXT_AND_CLASSIFY_BEFORE_GREEN","may_change_runtime":false}
+  ],
+  "active_hard_binding_indicators": [
+    "physical_memory_bytes_expected",
+    "physical_memory_bytes ===",
+    "expected_host_class",
+    "memory gate",
+    "resource policy"
+  ],
+  "resource_parameter_indicators": [
+    "driver_memory",
+    "driverMemory",
+    "executor_memory",
+    "heap_max",
+    "heap.max",
+    "pagecache",
+    "memory_limit",
+    "memory pressure",
+    "swap_delta",
+    "batch",
+    "context_length",
+    "keep_alive"
+  ],
+  "default_excluded_trees": [
+    ".git",
+    "node_modules",
+    "REGEX SOURCE",
+    "GENERATIONS",
+    "Delta",
+    "Neo4j/data",
+    "LanceDB/data",
+    "cache",
+    "quarantine"
+  ],
+  "excluded_tree_rule": "Exclusion prevents corpus/runtime-data scanning; exact workflow files inside an excluded name require an explicit scope-manifest entry.",
+  "green_requirements": [
+    "all 21 sector seats have a scan receipt",
+    "every memory-literal hit has exactly one class",
+    "every resource-bearing active file has a reviewed disposition",
+    "zero UNKNOWN_REQUIRES_ADJUDICATION remain",
+    "every changed active file belongs to a manifested successor",
+    "every preserved historical file has unchanged before/after digest"
+  ]
+}

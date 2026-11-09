@@ -1,0 +1,28 @@
+{
+  "schema": "agng.s26.claude-contract-successor-proposal.v1",
+  "status": "PROPOSED_NOT_ADMITTED",
+  "firstMiss": "S13_LOCAL_ONLY_CANDIDATE_CONTRACT_REQUIRES_ADMITTED_SUCCESSOR",
+  "controllingSources": [
+    "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/src/agng_grag_op/operator_surface.py:189",
+    "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/docs/B10_INTEGRATION_ACCEPTANCE.md:19",
+    "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/docs/COMPATIBILITY_MATRIX.md:27",
+    "WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.1.0/src/cerg_s26/membrane/bounded_generation.py"
+  ],
+  "proposedResolution": "Separate a local revision-backed source/citation requirement from processing locality in a versioned S13 candidate schema. Admit exact selected-excerpt disclosure to Claude explicitly, with independent A0 audit and G0 runtime/provider/resource binding. Do not claim local-only processing, rewrite the old schema, or waive EDC-02.",
+  "proposedFields": {
+    "sourceRevisionLocal": true,
+    "processingLocalOnly": false,
+    "sourceDisclosure": "EXACT_SELECTED_EXCERPTS_TO_CLAUDE",
+    "provider": "claude"
+  },
+  "currentBehavior": "Real run/doctor stop before invocation. Offline fixtures demonstrate only candidate mechanics; all real candidate ingestion awaits the admitted versioned contract.",
+  "nextExact": "A0_REVIEW_EXACT_CLAUDE_CANDIDATE_AND_CONTRACT_CONFLICT_THEN_G0_RETURN_VERSIONED_BIND_OR_TYPED_MISS",
+  "providerCalls": 0,
+  "sourceWrites": 0,
+  "registryWrites": 0,
+  "admitted": false,
+  "integrated": false,
+  "green": false,
+  "live": false,
+  "path1Hold": true
+}

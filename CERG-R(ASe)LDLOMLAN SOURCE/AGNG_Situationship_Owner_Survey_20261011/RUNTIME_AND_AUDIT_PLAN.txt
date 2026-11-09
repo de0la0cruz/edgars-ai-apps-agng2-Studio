@@ -1,0 +1,115 @@
+AGNG — SITUATIONSHIP
+RUNTIME BOUNDARY, EVIDENCE, AND AUDIT PLAN
+Read-only preflight performed 2026-10-11
+
+OUTCOME
+
+SURVEY_AND_RESEARCH_PREPARATION_ONLY.
+No S13/S26 run started. No final Research or Generation output. No independent audit. No engine/provider CLI execution, source edit, graph mutation, signature, or task claim.
+The read-only AEN call did not perform attestation or claim custody.
+No old run-specific direct-draft authorization was generalized to this inquiry.
+
+OBSERVED EVIDENCE
+
+1. G0 runtime-selection audit bind, read and rehashed:
+WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/receipts/G0_RUNTIME_SELECTION_AUDIT_BIND.20260929T184022Z.v1.json
+SHA-256 613de6dff4ca652c43b0ac1166c3b71b6776786fd9595e171c9a0d13b25e2efd
+decision AUDIT_BYTES_BOUND_NOT_A_SELECTION
+terminal G0_AUDIT_BIND_SCOPE_CLOSED_NOT_SELECTED
+bindScope THIS_AUDIT_ONLY
+runtimeSelectionDefined=false; membraneSelected=false; admitted=false; integrated=false
+nextExact STOP_THIS_AUDIT_BOUND_RUNTIME_SELECTION_NOT_DEFINED
+
+This is a historical receipt freshly read, not a newly issued receipt. Its embedded audit PASS concerns the accuracy of a typed miss, not runtime readiness.
+
+2. GbotAR0 pointer bodies freshly read:
+state/relay/spine-calibration/NOW.json
+SHA-256 921d6897cf3896dbc5081d861f7a7ecd2bdef486a8f5a332431ac45827c4f6ab
+14943 bytes
+state/relay/front-run/NOW.json
+SHA-256 796b6a26c96c4117f1c33d4e3ed938eab761b65b65db248164da7396891c6a33
+26402 bytes
+Both are in /Users/edgardelacruz/Desktop/GbotAR0/ and point to STOP_THIS_AUDIT_BOUND_RUNTIME_SELECTION_NOT_DEFINED with facePin G0_RUNTIME_SELECTION_AUDIT_BOUND_613de6df.
+These are old pointers on disk, not proof that every possible successor elsewhere was searched. They were not rewritten.
+
+3. Current read-only AEN status:
+caller_root=C0
+epoch=epoch_local_20260813_9cb592af; fence=1
+triad.state=NOT_GREEN
+A0, C0, G0 each current_at_audit_time=false.
+C0 last_attested_at=2026-10-09T18:44:16.906Z.
+A0 last_attested_at=2026-10-06T16:19:32.185Z.
+G0 last_attested_at=2026-10-07T11:50:59.603Z.
+No workflow title matching situationship/forget/non-love was present in the returned workflow list. This is a bounded observation, not an exhaustive database-absence claim.
+No run-specific authority, accepted custody, or M06 was established for this new inquiry.
+
+4. Blueprint v3.1, read and rehashed:
+WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/docs/CERG_RASE_LDLOMLAN_HARNESS_MEMBRANE_INTEGRATION_BLUEPRINT.v3.1.md
+SHA-256 0171b572e4e49a92deb2ce29b226847387c0b773bb2ccfb96398210f87a5e7e5
+The existing v2.5 order pin was rehashed without claiming a new full audit:
+SHA-256 5e36fa47d564829f942d62bc04452f2e068df173d7ecd8636bc043370660acac
+
+5. Shared source archive manifest, read and rehashed:
+knowledge/corpus/source-archive.v1.json
+SHA-256 b60cd2e34a185dfa2de10c4d1c254c8ca58f8b5a6f0697ec22349e06c7287bc9
+Binds CERG-R(ASe)LDLOMLAN SOURCE, open-ended membership, exact revision selection, no generated outputs inside the archive.
+No philosophical archive bodies were read for this inquiry.
+
+6. S13A route document, read and rehashed:
+WORKFLOWS/agng-sector13a-rldlomlan-generation-routing-v1.0.0/BIND.HOST.json
+SHA-256 89dd9fb0c1d5e20b57370b02fc4ed6bd5e99a6c72d181a85e62e7a1370318e9c
+Its body says admitted=true for the route and Not LIVE. It identifies GENERATIONS/RLDLOMLAN as an alias to the local warehouse and marks iCloud as a forbidden runtime destination.
+Route admission is not runtime selection or permission to execute this inquiry. No route was changed. Any iCloud copy of this survey is documentation only, not an S13 output or a copy of generated source material.
+
+7. Graphify navigation:
+Attempted graphify query for S13/S26 run admission, survey, direct draft, research, generation, and independent audit.
+Observed error: graph.json is 788838883 bytes, exceeds 536870912-byte cap.
+Classification: GRAPHIFY_UNAVAILABLE_UNDER_CURRENT_CONFIGURED_SIZE_CAP.
+The graph exists. This is not a claim that a concept, file, or source is absent.
+No raw graph was ingested, no cap raised, and no rebuild performed.
+Targeted reads of known operational paths were used as a documented fallback.
+
+8. Additional limitation:
+The specified single-designated-audit ruling path from the supplied AGENTS instructions was not readable at that exact filesystem path. The user-supplied rule was retained as an instruction; no unverified on-disk digest is claimed.
+The S26 README's old H1 status was not treated as proof that later H2–H7 work never happened. Exact later receipt bodies take precedence over a stale summary label.
+
+AUDIT CONTRACTS TO DESIGNATE AFTER AUTHORIZATION
+
+R-AUDIT — Research layer:
+- Verify each final claim points to an ADMITTED source and the exact inspected passage.
+- Verify edition, translation, revision, hash, locator, quotation accuracy, and rights/access limits.
+- Verify corpus-native/external/generated classes remain distinct.
+- Check contextual qualification and counterevidence.
+- Reject inference of causation from correlation or a diagnosis from a narrative.
+- Check philosophical disagreement is not harmonized away.
+- Verify actual search/coverage limits and omissions.
+- Freeze audited bytes and the exact audit contract.
+
+G-AUDIT — Generation layer:
+- Verify all seven requested forms and the central operator are represented.
+- Check entries against accepted Research references.
+- Verify literary interpretation is labeled as generated.
+- Reject treating literary force as empirical proof or treating Generation as upstream evidence.
+- Preserve source-protected voids; distinguish newly generated voids.
+- Check no fabricated closure, personal allegations, source-explicit promotion, or publication authority.
+- Freeze audited bytes and the distinct audit contract.
+
+One independent designated auditor per candidate/contract. A0 is a proposed office, not an already assigned or completed auditor here. G0 exact-byte transport or later registration must not be called a duplicate semantic audit. Neither this author checklist nor package hash verification is independent audit PASS.
+
+REMAINING BOUNDARIES
+
+- Exact runtime selection and product target binding remain unestablished for this inquiry.
+- Current triad attestations were not present at the status read.
+- Run-specific work package/custody/M06 have not been established.
+- Exact corpus revision selection and S26 external-reference admission are pending.
+- Independent Research audit precedes Generation; neither has occurred.
+- Existing STOP, Path-1, Cosmos, Netlify, P2 RFI, provider-spend, and graph-rebuild boundaries are not lifted.
+- No source, canonical, Registry, provider-alternation, or runtime files were modified.
+
+NEXT ACTION
+
+Owner review of this prepared scope, then establish one evidenced execution path:
+(a) the existing admitted S13/S26 path with an actual new-run selection/authority/source/resource contract; or
+(b) an explicitly scoped direct-Codex research-and-generation fallback retaining NOT_S26_AUDITED / NOT_CANONICAL / NOT_GRAPH_ADMITTED.
+
+This is not an automatic confirmation prompt, submitted owner request, or a manufactured protocol terminal. No external coordination or pending signature was invented.

@@ -1,0 +1,88 @@
+{
+  "artifacts": [
+    {
+      "bytes": 396,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-b/critique.started.json",
+      "sha256": "1175bd16ad4097aff40eb662f652cbd8dba7037cd4cab711bdfc9c25a3a6c520"
+    },
+    {
+      "bytes": 68633,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-b/critique.0.request.json",
+      "sha256": "467fceb224f6c623a661133db249d0eaf89a10baa6183b36cec0b87e26977b37"
+    },
+    {
+      "bytes": 10896,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-b/critique.0.raw.json",
+      "sha256": "9047f6170a1af835b946e678786aeb2be9a1db85f5dd2eed2403f5fbefd035a4"
+    },
+    {
+      "bytes": 719,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-b/critique.0.lifecycle.json",
+      "sha256": "5cd6a9ab8190a4fcc5aeb89bb9d4fefa06cc5fc44cb13a4862a4abd255d12b0b"
+    },
+    {
+      "bytes": 68018,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-b/critique.0.claude-transport.request.json",
+      "sha256": "db662c56d70c3c9425047e1121c03db4ed707867a531586930ae31ba5e220d8b"
+    },
+    {
+      "bytes": 6232,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-b/critique.0.claude-transport.invocation.json",
+      "sha256": "4912c42dd4743a2de56adf31e453c642e8a08bebce67e571bc48663a99d36e4b"
+    },
+    {
+      "bytes": 409,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-b/critique.0.claude-transport.transport.json",
+      "sha256": "c250851d08452466c39372914dc5e46878a0cb1ca11e701edc95f7a4aeacc587"
+    },
+    {
+      "bytes": 42537,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-b/critique.0.claude-transport.stdout.jsonl",
+      "sha256": "1534e6184694f0086d4cbbcd6b60395322f819c4007ad4a342483952802ffea9"
+    },
+    {
+      "bytes": 0,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-b/critique.0.claude-transport.stderr.raw",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 72,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-b/critique.0.claude-transport.started.json",
+      "sha256": "588309a4c588ea5b10d6b81c1ee61ce808e41b5234c045cf8de190a6b064ee97"
+    },
+    {
+      "bytes": 5730,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-b/critique.json",
+      "sha256": "12fa1f0fa1f72d23fcad722f524f10ad090a76fa526c084ad5397c283b0b2e02"
+    }
+  ],
+  "completed_at": "2026-10-30T20:05:30.768970+00:00",
+  "elapsed_seconds": 55.954,
+  "plan": {
+    "bytes": 26417,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-b/plan.json",
+    "sha256": "19187fda8b24d0c9a747db084595474c505aabcd90add2d5f6c86ab04ab6d450"
+  },
+  "predecessors": [
+    {
+      "bytes": 1441,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-b/freeze.done.json",
+      "sha256": "c216c16e67adaa6828b11ff84bf3cf66dbdbc089ac484d48ed813894e1789129"
+    },
+    {
+      "bytes": 12379,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-b/lenses.done.json",
+      "sha256": "b654c399b09830b1529ae81b07a1d4461141634b773ba45cdfa6c0594b6a87d1"
+    },
+    {
+      "bytes": 8339,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-b/generate.done.json",
+      "sha256": "656c8e153f8031f16da5c4ab74f3f81f7590a5ff594ae51167daa1f857241210"
+    }
+  ],
+  "result": {
+    "decision": "PASS"
+  },
+  "run_id": "studio-canary-20261030-retrieval131-b",
+  "stage": "critique"
+}

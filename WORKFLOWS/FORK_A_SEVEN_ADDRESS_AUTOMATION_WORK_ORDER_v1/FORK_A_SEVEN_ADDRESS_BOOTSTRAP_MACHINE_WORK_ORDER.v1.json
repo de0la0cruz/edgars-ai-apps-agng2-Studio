@@ -1,0 +1,261 @@
+{
+  "schema_version": "1.0.0",
+  "document_class": "FORK_A_SEVEN_ADDRESS_BOOTSTRAP_MACHINE_WORK_ORDER",
+  "owner": "Edgar de la Cruz",
+  "target_chain_id": "agng-aen-value-1",
+  "status": "OWNER_AUTHORIZED_LOCAL_PREPARATION_WORK_ORDER__NOT_A_TRANSACTION_OR_LIVE_NETWORK_LAUNCH",
+  "owner_manual_address_transcription_required": false,
+  "ai_may_receive_or_export_secret_material": false,
+  "external_effects_authorized": false,
+  "transactions_authorized": false,
+  "signatures_authorized": false,
+  "funding_authorized": false,
+  "public_network_launch_authorized": false,
+  "fixed_default_profile_if_no_compatible_profile_exists": {
+    "profile_id": "AGNG_AEN_VALUE_V1",
+    "cosmos_chain_id": "agng-aen-value-1",
+    "account_bech32_hrp": "agng",
+    "validator_operator_hrp": "agngvaloper",
+    "validator_consensus_hrp": "agngvalcons",
+    "account_public_key_hrp": "agngpub",
+    "validator_public_key_hrp": "agngvaloperpub",
+    "consensus_public_key_hrp": "agngvalconspub",
+    "bip44_coin_type": 60,
+    "key_algorithm": "eth_secp256k1",
+    "account_address_length_bytes": 20,
+    "hd_path_family": "m/44'/60'/0'/0/<index>",
+    "address_mapping": "PINNED_STACK_CANONICAL_ETH_ADDRESS_MAPPING"
+  },
+  "execution_lanes": {
+    "UNATTENDED_NONVALUE_FIXTURE": {
+      "required_profile_labels": [
+        "DEVNET",
+        "TEST_ONLY",
+        "NO_EXTERNAL_VALUE_INTENDED",
+        "LOOPBACK_ONLY",
+        "DISPOSABLE"
+      ],
+      "isolated_key_generation_allowed": true,
+      "required_keyring_backend": "os",
+      "forbidden_keyring_backends": [
+        "test",
+        "memory"
+      ],
+      "mnemonic_output_must_be_disabled": true,
+      "value_bearing_eligibility": false
+    },
+    "VALUE_BEARING_ISOLATED_CUSTODY": {
+      "selected_if_any_value_bearing_or_nondisposable_fact_is_true": true,
+      "ai_generated_single_hot_keys_satisfy_custody": false,
+      "permitted_key_sources": [
+        "AUDITED_EXTERNAL_OR_HARDWARE_SIGNER",
+        "ADMITTED_THRESHOLD_SIGNER",
+        "REGISTERED_MODULE_ACCOUNT"
+      ],
+      "direct_signer_or_os_confirmation_may_be_required": true,
+      "ai_may_bypass_confirmation": false,
+      "missing_custody_result": "BLOCKED_AT_ISOLATED_CUSTODY_CREATION"
+    }
+  },
+  "required_input_files": [
+    "docs/operations/continuity/authority/c0-v2-20260809/OWNER_FORK_A_PUBLIC_BECH32_ALLOCATION_BINDING_INTAKE.v1.json",
+    "docs/operations/continuity/authority/c0-v2-20260809/OWNER_FILL_SHEET_FORK_A_STEP1_STEP2_PUBLIC_ONLY.v1.json",
+    "docs/operations/continuity/authority/c0-v2-20260809/OWNER_FORK_A_GENESIS_PARAMETER_INTAKE_FILLED.v1.json",
+    "FORK_A_VALUE_BEARING_GENESIS_CANDIDATE.v1.json"
+  ],
+  "role_resolver": [
+    {
+      "role": "founder",
+      "allocation_class": "FOUNDER_ORIGINATOR_ALLOCATION",
+      "permitted_source_kinds": [
+        "KEY_BACKED_ISOLATED_SIGNER",
+        "ADMITTED_THRESHOLD_ACCOUNT",
+        "DISPOSABLE_NONVALUE_FIXTURE_KEY"
+      ],
+      "must_be_distinct_from": [
+        "validator_operator",
+        "validator_consensus",
+        "protocol_treasury",
+        "developer_contributor"
+      ]
+    },
+    {
+      "role": "validator_operator",
+      "allocation_class": "GENESIS_VALIDATOR_BOOTSTRAP_STAKE",
+      "step1_address_type": "ACCOUNT_BECH32_NOT_VALOPER_OR_VALCONS",
+      "permitted_source_kinds": [
+        "KEY_BACKED_ISOLATED_SIGNER",
+        "ADMITTED_THRESHOLD_ACCOUNT",
+        "DISPOSABLE_NONVALUE_FIXTURE_KEY"
+      ],
+      "consensus_identity_substitution_forbidden": true
+    },
+    {
+      "role": "protocol_treasury",
+      "allocation_class": "PROTOCOL_TREASURY_ALLOCATION",
+      "permitted_source_kinds": [
+        "REGISTERED_MODULE_ACCOUNT",
+        "ADMITTED_THRESHOLD_ACCOUNT",
+        "DISPOSABLE_NONVALUE_FIXTURE_KEY"
+      ],
+      "value_bearing_single_hot_key_forbidden": true
+    },
+    {
+      "role": "community_pool",
+      "allocation_class": "COMMUNITY_ECOSYSTEM_ALLOCATION",
+      "permitted_source_kinds": [
+        "REGISTERED_MODULE_ACCOUNT"
+      ],
+      "module_name_must_come_from_actual_app_wiring": true
+    },
+    {
+      "role": "future_validator_security",
+      "allocation_class": "FUTURE_VALIDATOR_AND_SECURITY_ALLOCATION",
+      "permitted_source_kinds": [
+        "KEY_BACKED_ISOLATED_SIGNER",
+        "ADMITTED_THRESHOLD_ACCOUNT",
+        "DISPOSABLE_NONVALUE_FIXTURE_KEY"
+      ]
+    },
+    {
+      "role": "developer_contributor",
+      "allocation_class": "DEVELOPER_CONTRIBUTOR_ALLOCATION",
+      "permitted_source_kinds": [
+        "KEY_BACKED_ISOLATED_SIGNER",
+        "ADMITTED_THRESHOLD_ACCOUNT",
+        "DISPOSABLE_NONVALUE_FIXTURE_KEY"
+      ]
+    },
+    {
+      "role": "devnet_liquidity",
+      "allocation_class": "DEVNET_LIQUIDITY_FIXTURE",
+      "permitted_source_kinds": [
+        "DISPOSABLE_NONVALUE_FIXTURE_KEY",
+        "KEY_BACKED_ISOLATED_SIGNER"
+      ],
+      "value_bearing_amount_rule": "ZERO_UNLESS_EXACT_OWNER_APPROVED_VALUE_BEARING_POLICY"
+    }
+  ],
+  "phases": [
+    {
+      "id": "P0_EXECUTION_ENVELOPE",
+      "actions": [
+        "DISCOVER_ACTUAL_REPOSITORY_ROOT",
+        "READ_ALL_APPLICABLE_AGENTS_AND_EXECUTION_AUTHORITY_FILES",
+        "PRESERVE_UNRELATED_OWNER_CHANGES",
+        "RECORD_COMMIT_OS_TOOLCHAIN_AND_INSTRUCTION_HASHES",
+        "CREATE_0700_RUNTIME_DIRECTORY_OUTSIDE_GIT",
+        "DISABLE_SHELL_TRACE_AND_CORE_DUMPS"
+      ]
+    },
+    {
+      "id": "P1_STEP2_PROFILE",
+      "actions": [
+        "LOCATE_AND_HASH_REQUIRED_INPUTS",
+        "INSPECT_APP_BECH32_COIN_TYPE_KEY_ALGORITHM_ADDRESS_CODEC_AND_LOADER",
+        "ADOPT_EXACT_COMPATIBLE_PROFILE_OR_CREATE_DEFAULT_PROFILE",
+        "COMPILE_PROFILE_AND_CHAIN_BINARY",
+        "VERIFY_20_BYTE_BECH32_HEX_PARITY"
+      ],
+      "output": "FORK_A_STEP2_PROFILE_RESOLUTION.v1.json"
+    },
+    {
+      "id": "P2_MODULE_ACCOUNT_INVENTORY",
+      "actions": [
+        "ENUMERATE_REGISTERED_MODULE_ACCOUNT_NAMES_AND_PERMISSIONS",
+        "DERIVE_USING_PINNED_APP_FUNCTION",
+        "SELECT_EXACT_TREASURY_AND_COMMUNITY_POOL_BRANCHES",
+        "REJECT_GUESSED_OR_UNREGISTERED_MODULE_NAMES"
+      ]
+    },
+    {
+      "id": "P3_KEY_BACKED_ROLES",
+      "actions": [
+        "SELECT_EXACT_EXECUTION_LANE_FROM_DURABLE_FACTS",
+        "INITIALIZE_OR_QUERY_KEYS_ONLY_INSIDE_ISOLATED_SIGNER",
+        "SUPPRESS_MNEMONIC_OUTPUT",
+        "RETURN_PUBLIC_ADDRESS_ONLY",
+        "LOCK_SIGNER",
+        "SCAN_ALL_VISIBLE_BOUNDARIES_FOR_SECRET_PATTERNS"
+      ]
+    },
+    {
+      "id": "P4_PUBLIC_ADDRESS_VALIDATION",
+      "actions": [
+        "VERIFY_BECH32_CHECKSUM_HRP_AND_20_BYTE_PAYLOAD",
+        "VERIFY_KEY_ACCOUNT_BECH32_HEX_ROUNDTRIP",
+        "VERIFY_MODULE_ACCOUNT_DERIVATION",
+        "REJECT_CONSENSUS_D1A_OR_OTHER_PROGRAM_IDENTITIES",
+        "REQUIRE_SEVEN_UNIQUE_STEP1_ADDRESSES"
+      ]
+    },
+    {
+      "id": "P5_ATOMIC_FORM_FILL",
+      "actions": [
+        "STRICT_PARSE_JSON_WITH_DUPLICATE_KEY_REJECTION",
+        "FILL_HRP_AND_SEVEN_ROLE_FIELDS_FROM_ONE_TYPED_OBJECT",
+        "PRESERVE_AMOUNTS_CLASSES_SUPPLY_VESTING_AND_LOCKS",
+        "VALIDATE_TEMPORARY_OUTPUTS",
+        "ATOMIC_RENAME",
+        "REREAD_AND_PROVE_THREE_VIEW_EQUALITY"
+      ]
+    },
+    {
+      "id": "P6_PUBLIC_EVIDENCE",
+      "outputs": [
+        "FORK_A_STEP2_PROFILE_RESOLUTION.v1.json",
+        "FORK_A_SEVEN_PUBLIC_ADDRESS_BINDING_RECEIPT.v1.json",
+        "FORK_A_SEVEN_PUBLIC_ADDRESS_BINDING_RECEIPT.v1.json.sha256",
+        "FORK_A_STEP1_STEP2_PUBLIC_FORM_CHANGESET.v1.json",
+        "FORK_A_SECRET_BOUNDARY_SCAN_RECEIPT.v1.json"
+      ]
+    },
+    {
+      "id": "P7_DEFINITION_OF_DONE",
+      "actions": [
+        "RUN_REPOSITORY_FORMAT_SCHEMA_TYPE_UNIT_INTEGRATION_BUILD_AND_SECRET_CHECKS",
+        "VERIFY_NO_TRANSACTION_SIGNATURE_FUNDING_LAUNCH_OR_PUBLIC_RPC_EFFECT",
+        "RETURN_EXACT_PUBLIC_VALUES_AND_RECEIPT_HASH"
+      ]
+    }
+  ],
+  "mandatory_stop_conditions": [
+    "LIVE_REPOSITORY_OR_REQUIRED_FORMS_ABSENT",
+    "APPLICABLE_AUTHORITY_OR_INSTRUCTION_PROHIBITS_MUTATION",
+    "CHAIN_PROFILE_OR_DERIVATION_CONFLICT",
+    "MNEMONIC_SUPPRESSION_OR_ISOLATED_KEYRING_UNAVAILABLE",
+    "SECRET_CROSSES_AI_LOG_GIT_EVIDENCE_OR_PROCESS_BOUNDARY",
+    "VALUE_BEARING_ROLE_LACKS_REQUIRED_HARDWARE_OR_THRESHOLD_CUSTODY",
+    "FALSE_THRESHOLD_FROM_ONE_AI_MAC_OR_ACCOUNT",
+    "MODULE_ACCOUNT_UNREGISTERED_OR_AMBIGUOUS",
+    "VALIDATOR_CONSENSUS_IDENTITY_USED_AS_ACCOUNT_ADDRESS",
+    "WRONG_HRP_CHECKSUM_PAYLOAD_LENGTH_PROGRAM_OR_DUPLICATE_ADDRESS",
+    "NONZERO_DEVNET_LIQUIDITY_IN_VALUE_PROFILE_WITHOUT_EXACT_POLICY",
+    "PUBLIC_FORM_FREEZE_OR_ALLOCATION_MISMATCH",
+    "TRANSACTION_SIGNATURE_FUNDING_LAUNCH_PUBLIC_RPC_BRIDGE_OR_EXTERNAL_EFFECT_REQUIRED"
+  ],
+  "required_public_return_fields": [
+    "account_bech32_hrp",
+    "founder",
+    "validator_operator",
+    "protocol_treasury",
+    "community_pool",
+    "future_validator_security",
+    "developer_contributor",
+    "devnet_liquidity",
+    "execution_lane",
+    "value_bearing_binding_status",
+    "binding_receipt_sha256"
+  ],
+  "required_zero_counts": {
+    "secret_material_in_ai_context": 0,
+    "secret_material_in_repository": 0,
+    "secret_material_in_logs_or_evidence": 0,
+    "signatures": 0,
+    "transactions": 0,
+    "funding_actions": 0,
+    "public_rpc_exposures": 0,
+    "network_launches": 0,
+    "external_effects": 0
+  }
+}

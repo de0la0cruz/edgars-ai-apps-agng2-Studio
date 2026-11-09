@@ -1,0 +1,11 @@
+[mcp_servers.spirits-public-onion]
+command = "/Users/edgardelacruz/Documents/Codex/2026-10-29/dow/spirits-mcp-bridge/bin/run-mcp"
+args = [
+    "--config",
+    "/Users/edgardelacruz/Documents/Codex/2026-10-29/dow/spirits-mcp-bridge/config/sources.local.json",
+]
+
+[mcp_servers.studio-rhizome]
+command = "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/studio/rhizome/run-mcp"
+args = ["--seat", "S-C0"]
+startup_timeout_sec = 30

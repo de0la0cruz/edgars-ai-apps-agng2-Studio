@@ -1,0 +1,18 @@
+{
+  "name": "agng-cosmos-il-inbox-lens",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "COSMOS-IL: projection-and-orchestration lens over Agentastic + Sector 9 + Sector 11. Not a fourth bus. Not a seat.",
+  "bin": {
+    "agng-cosmos-il": "./src/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "manifest": "node scripts/generate-manifest.mjs",
+    "verify": "node scripts/verify-package.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

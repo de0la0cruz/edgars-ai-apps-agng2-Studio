@@ -1,0 +1,136 @@
+{
+  "schemaVersion": "agng-aen-build-toolchain-v1",
+  "stage": "A1_BASE_TOOLCHAIN_PINNED_EXECUTABLE_COMPOSITION_REQUIRED",
+  "source": {
+    "repository": "https://github.com/cosmos/evm",
+    "release": "v0.7.0",
+    "tagCommit": "f4ab9a3e3fbe353468327d5cacda94b33b41ed11",
+    "tree": "b92397783999d67d210c7577498fa4cffce9fe5b",
+    "acquisitions": [
+      {
+        "identity": "CURRENT_OBSERVED_CODELOAD_TAG_ARCHIVE",
+        "locator": "https://codeload.github.com/cosmos/evm/tar.gz/refs/tags/v0.7.0",
+        "reproductionCommand": null,
+        "mediaType": "application/gzip",
+        "sha256": "cfa98e8715db1108ef2c58359d2a0814049136d54681e876235fd4a4c4a7caa1",
+        "bytes": 5384362,
+        "reproducibility": "SINGLE_OBSERVATION_NOT_REPRODUCIBILITY_PROOF",
+        "trustedForBuild": false,
+        "disposition": "OBSERVED_CURRENT_CODELOAD_NOT_BUILD_AUTHORITY"
+      },
+      {
+        "identity": "DETERMINISTIC_GIT_ARCHIVE",
+        "locator": "git+https://github.com/cosmos/evm#f4ab9a3e3fbe353468327d5cacda94b33b41ed11",
+        "reproductionCommand": "git -C $SOURCE_DIR archive --format=tar.gz --prefix=cosmos-evm-v0.7.0/ f4ab9a3e3fbe353468327d5cacda94b33b41ed11 > cosmos-evm-v0.7.0.tar.gz",
+        "mediaType": "application/gzip",
+        "sha256": "7b6d27609679749510546bdb637ea3ecfa9edf282e842ccb1bbb06c0d050d2d2",
+        "bytes": 5386624,
+        "reproducibility": "THREE_BYTE_IDENTICAL_ARCHIVE_RUNS",
+        "trustedForBuild": true,
+        "disposition": "TRUSTED_REPRODUCIBLE_BUILD_SOURCE"
+      },
+      {
+        "identity": "PRIOR_PACKAGING_OBSERVATION",
+        "locator": "https://codeload.github.com/cosmos/evm/tar.gz/refs/tags/v0.7.0",
+        "reproductionCommand": null,
+        "mediaType": "application/gzip",
+        "sha256": "28726510565700a2cf857c3daef6c9f9d25dfe07533661a57c39a3993ccf64de",
+        "bytes": null,
+        "reproducibility": "HISTORICAL_BYTES_NOT_REPRODUCED",
+        "trustedForBuild": false,
+        "disposition": "HISTORICAL_UNREPRODUCED_SUPERSEDED_PACKAGING_OBSERVATION"
+      }
+    ],
+    "trustedAcquisitionIdentity": "DETERMINISTIC_GIT_ARCHIVE",
+    "currentEnvelopeContentComparison": "BYTE_IDENTICAL_SOURCE_CONTENT_AFTER_TOP_LEVEL_PREFIX_NORMALIZATION",
+    "historicalObservationBytesReproduced": false
+  },
+  "go": {
+    "version": "1.25.12",
+    "imageRepository": "docker.io/library/golang",
+    "imageTag": "1.25.12-alpine",
+    "imageVersionAnnotation": "1.25.12-alpine3.24",
+    "platform": "linux/arm64/v8",
+    "imageIndexSha256": "56961d79ea8129efddcc0b8643fd8a5416b4e6228cfd477e3fd61deb2672c587",
+    "platformManifestSha256": "6779780b49fee40ea72c8f30bb17e6f35c410129940be57ca3cba0efb1c4c777",
+    "officialImagesRepository": "https://github.com/docker-library/official-images",
+    "officialImagesRevision": "294097713ad2eaf9ee4c5e9dc57e040ac4b402d6",
+    "arm64Base": {
+      "repository": "docker.io/library/alpine",
+      "tag": "3.24",
+      "manifestSha256": "e7a1a92a5bfeee40966aea60f0796b0e7917cc35591542701834f03a68fa3d18"
+    }
+  },
+  "policyFiles": [
+    {
+      "path": "aen/build/Dockerfile.a1-toolchain",
+      "kind": "BASE_TOOLCHAIN_DOCKERFILE",
+      "bytes": 1360,
+      "sha256": "c00b71ffe2e54e225d08b32eee577fbde6a58ceb18661218046c76df6bc9db75"
+    },
+    {
+      "path": "aen/build/README.md",
+      "kind": "BUILD_POLICY_DOCUMENT",
+      "bytes": 3574,
+      "sha256": "39dbe62cbda5b778f99f8ddc5f04a3dfa3887c7a242a3d8c5735f6b399e9b6b0"
+    }
+  ],
+  "dockerfileFrontend": {
+    "reference": "docker/dockerfile:1",
+    "sha256": "87999aa3d42bdc6bea60565083ee17e86d1f3339802f543c0d03998580f9cb89"
+  },
+  "securityReview": {
+    "state": "BASE_IMAGE_SCAN_OBSERVED_COMPOSITION_EVIDENCE_REQUIRED",
+    "selectedImageScan": {
+      "indexedPackageCount": 31,
+      "vulnerablePackageCount": 0
+    },
+    "scannerDatabaseIdentityAvailable": false,
+    "sourceSecurityState": "SECURITY_BLOCKED_PENDING_REACHABILITY_AND_DEPENDENCY_UPDATE",
+    "blockerId": "AEN_EXECUTABLE_COMPOSITION_EVIDENCE_REQUIRED",
+    "approvedForNodeBuild": false,
+    "compositionBuildEvidenceAvailable": false,
+    "cgoBuilderPolicy": {
+      "requiredWhenCosmosEvmEnabled": true,
+      "pinned": false,
+      "d1aCometOnlyCompositionMayRemainCgoDisabled": true
+    },
+    "rejectedCandidates": [
+      {
+        "identity": "GO_1_25_12_BOOKWORM_ARM64",
+        "imageTag": "1.25.12-bookworm",
+        "imageIndexSha256": "ea341baa9bd5ba6784f6d7161ace70544349a6242d54d34a0fbfd2c4d51c9d58",
+        "platformManifestSha256": "43ac7bf28ec749959ecd79550d08b800506ce1b47743d20486a854107358256d",
+        "baseManifestSha256": "adc99e0a8a54d56743fdc04ed201ce0e4f0b79f1126f9ff71f95edb82034b4af",
+        "disposition": "SECURITY_BLOCKED_NON_EXECUTABLE",
+        "criticalFindingId": "CVE-2026-12087"
+      }
+    ]
+  },
+  "lockfiles": {
+    "historicalBaseline": {
+      "repositoryCommit": "317276acc64276da9a688213591de5f36a1acac5",
+      "path": "pnpm-lock.yaml",
+      "sha256": "e993a2bfca0b0e363a4cfe7bafbc3dcd80ebdb52d2b941d8bd81317e56aec7de",
+      "bytes": 493776,
+      "authority": "HISTORICAL_PRE_AEN_BASELINE_ONLY"
+    },
+    "currentRelease": {
+      "path": "pnpm-lock.yaml",
+      "sha256": "c28129f1c2ae5b21350ac0fdcc954e6983e336ffe6005739d1288c88fc745faf",
+      "bytes": 493877,
+      "authority": "CURRENT_A1_RELEASE_INPUT"
+    },
+    "identitiesDistinct": true
+  },
+  "claims": {
+    "sourceIdentityReconciled": true,
+    "baseToolchainImagePinned": true,
+    "selectedBaseImageScanGreen": true,
+    "cosmosEvmCgoBuildContainerPinned": false,
+    "buildContainerSecurityApproved": false,
+    "nodeBinaryBuilt": false,
+    "nodeImageBuilt": false,
+    "runtimeActivationAllowed": false
+  }
+}

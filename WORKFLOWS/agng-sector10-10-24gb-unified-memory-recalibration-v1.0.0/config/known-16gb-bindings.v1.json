@@ -1,0 +1,62 @@
+{
+  "schema": "agng.sector10.10.known-16gb-bindings.v1",
+  "status": "BUILD_TIME_LOCATORS_RESCAN_REQUIRED_ON_LIVE_HOST",
+  "observed_reference_count": 18,
+  "groups": [
+    {
+      "sector":"S13B",
+      "package_selector":"agng-sector13b-corpus-epistemics-resource-governance-*",
+      "active_successor_targets":[
+        {"path_suffix":"config/resource-policy.template.json","class":"ACTIVE_RESOURCE_PROFILE","required_change":"expected_host_class becomes APPLE_SILICON_M4_24GB after live proof; unbound measured values remain unbound until canaries."},
+        {"path_suffix":"prompts/SECTOR13B_IDENTICAL_OWNER_STEERING_PROMPT.md","class":"ACTIVE_OPERATING_GUIDANCE","required_change":"M4/16 GB phase heading and guidance become 24 GiB successor guidance without changing evidence gates."}
+      ],
+      "nonruntime_successor_targets":[
+        "README.md",
+        "docs/HOST_RESOURCE_GOVERNANCE.md",
+        "docs/META_GAP_ANALYSIS.md",
+        "docs/RESEARCH_SOURCES.md",
+        "examples/resource-admission.example.json"
+      ]
+    },
+    {
+      "sector":"S14",
+      "package_selector":"agng-sector14-local-tee-*",
+      "active_successor_targets":[
+        {"path_suffix":"config/policy.v1.json","class":"ACTIVE_HARD_BINDING","required_change":"host_security_requirements.physical_memory_bytes_expected becomes the live-proved 25769803776."},
+        {"path_suffix":"src/validation.mjs","class":"ACTIVE_HARD_BINDING","required_change":"the platform-green comparison must use the 24 GiB successor expectation; preserve every other assurance predicate."},
+        {"path_suffix":"prompts/SECTOR14_IDENTICAL_OWNER_STEERING_PROMPT.md","class":"ACTIVE_OPERATING_GUIDANCE","required_change":"host fact becomes live-proved 24 GiB; assurance language remains exact."},
+        {"path_suffix":"workflows/ACTIVATION.md","class":"ACTIVE_OPERATING_GUIDANCE","required_change":"final resource audit refers to the active 24 GiB successor policy."}
+      ],
+      "test_successor_targets":["tests/helpers.mjs"],
+      "nonruntime_successor_targets":[
+        "docs/ARCHITECTURE.md",
+        "docs/GAP_ANALYSIS.md",
+        "docs/INSTALL_MACOS_M4.md",
+        "docs/RESOURCE_BUDGET.md"
+      ],
+      "caps_that_do_not_auto_expand":[
+        "coordinator target under 64 MiB RSS",
+        "native signer target under 32 MiB RSS",
+        "watchdog target under 32 MiB RSS",
+        "Docker verifier hard cap 128 MiB",
+        "transient spool hard cap 256 MiB / 2048 objects"
+      ]
+    },
+    {
+      "sector":"S16",
+      "package_selector":"agng-sector16-exhaustive-open-edge-closure-*",
+      "active_successor_targets":[
+        {"path_suffix":"prompts/SECTOR16_IDENTICAL_OWNER_CLOSEOUT_PROMPT.md","class":"ACTIVE_OPERATING_GUIDANCE","required_change":"replace the 16 GB protection premise with the adopted S10.10 24 GiB profile and its measured resource gate."}
+      ]
+    },
+    {
+      "sector":"S14",
+      "package_selector":"AGNG_Sector14_Identical_Owner_Steering_Prompt_v1.0.0.md",
+      "historical_targets":[
+        {"path_suffix":"AGNG_Sector14_Identical_Owner_Steering_Prompt_v1.0.0.md","class":"HISTORICAL_PACKAGE_OR_RECEIPT","required_change":"NONE; retain exact delivery bytes and point active execution to the successor prompt."}
+      ]
+    }
+  ],
+  "known_code_fact": "Sector 14 contains a runtime equality against 17179869184; documentation-only supersession is insufficient.",
+  "unknown_scope_rule": "This list is an accelerator, not exhaustive live evidence. The local scan controls."
+}

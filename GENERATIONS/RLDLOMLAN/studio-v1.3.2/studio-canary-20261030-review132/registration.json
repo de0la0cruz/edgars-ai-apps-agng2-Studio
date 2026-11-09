@@ -1,0 +1,24 @@
+{
+  "audit": {
+    "bytes": 8655,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/studio-canary-20261030-review132/audit.json",
+    "sha256": "876d80be35d0d9a682f061f8d5607c736b8e14d0a7bf02afe0e38c66ba27d2ea"
+  },
+  "candidate": {
+    "bytes": 10577,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/studio-canary-20261030-review132/candidate.final.json",
+    "sha256": "cc50ca98b67c9487e3c8c1a926d736b88a8f132c779f9fd4e093d03189858bbc"
+  },
+  "effective_uid": 501,
+  "historical_G0_or_AEN_admission": false,
+  "publication_approved": false,
+  "registered_at": "2026-10-30T20:44:07.787904+00:00",
+  "run_id": "studio-canary-20261030-review132",
+  "schema": "cerg-studio-local-registration-v1",
+  "scope": "LOCAL_NONCANONICAL_RUN_ONLY",
+  "validation": {
+    "bytes": 793,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/studio-canary-20261030-review132/validation.json",
+    "sha256": "19675c28f070c50a6dd5d7289e8b13774f3f5e1d8f148d152b8892bb5e108b0f"
+  }
+}

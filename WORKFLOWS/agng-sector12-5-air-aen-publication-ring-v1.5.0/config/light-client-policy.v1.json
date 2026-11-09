@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR12_5_COMPLETE_LIGHT_CLIENT_POLICY",
+  "status": "OWNER_BOUND_COMPLETE_LIGHT_CLIENT_POLICY",
+  "enabled": true,
+  "chain": {
+    "chainId": "agng-aen-value-1",
+    "genesisSha256": "adbe58b6ff77dc9be4c1074d48ac0364071eb4e84b2f7166325c0ea8fd7a2849"
+  },
+  "verification": {
+    "mode": "SEQUENTIAL",
+    "trustingPeriodSeconds": 86400,
+    "maxClockDriftSeconds": 10,
+    "primaryRequired": 1,
+    "witnessesRequired": 2,
+    "failClosedOnExpiry": true,
+    "failClosedOnDisagreement": true,
+    "failClosedOnFewerWitnesses": true,
+    "denyDestructiveReset": true
+  },
+  "providerTransport": {
+    "maxRequestsPerSecond": 8,
+    "maxInFlight": 1,
+    "transientHttpStatuses": [
+      429,
+      502,
+      504
+    ],
+    "maxAttempts": 3,
+    "backoffMilliseconds": [
+      125,
+      250
+    ]
+  },
+  "gateways": [
+    {
+      "domainId": "local",
+      "role": "primary",
+      "baseUrl": "https://edgars-mac-mini.tail9ff217.ts.net:8443",
+      "public": true,
+      "readOnly": true,
+      "broadcastAllowed": false
+    },
+    {
+      "domainId": "air",
+      "role": "witness",
+      "baseUrl": "https://agng-aen-rpc.tail9ff217.ts.net:8443",
+      "public": true,
+      "readOnly": true,
+      "broadcastAllowed": false
+    },
+    {
+      "domainId": "linode-chicago",
+      "role": "witness",
+      "baseUrl": "https://localhost-0.tail9ff217.ts.net:8443",
+      "public": true,
+      "readOnly": true,
+      "broadcastAllowed": false
+    }
+  ],
+  "transactionIngress": {
+    "separateFromReadGateways": true,
+    "public": false,
+    "enabled": false
+  },
+  "store": {
+    "private": true,
+    "namespaceByChainAndGenesis": true
+  },
+  "proof": {
+    "completeLightClient": false,
+    "productInclusionProven": false,
+    "gate4Pass": false,
+    "green": false,
+    "live": false
+  }
+}

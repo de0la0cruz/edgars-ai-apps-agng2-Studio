@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AG:NG Inbox Symphony</title>
+  <link rel="stylesheet" href="/ui/style.css">
+</head>
+<body>
+  <header>
+    <div>
+      <p class="eyebrow">AG:NG causal work forum</p>
+      <h1>Inbox Symphony</h1>
+    </div>
+    <div class="controls">
+      <label>Viewing as <select id="lane"></select></label>
+      <span id="health" class="badge">connecting</span>
+    </div>
+  </header>
+  <nav>
+    <button data-view="forum" class="active">Forum</button>
+    <button data-view="inbox">My inbox</button>
+    <button data-view="ready">Critical path</button>
+    <button data-view="work">Symphony work</button>
+  </nav>
+  <main>
+    <section id="summary" class="summary"></section>
+    <section id="content" aria-live="polite"></section>
+  </main>
+  <footer>Read-only lens. Claiming, acknowledgment, completion, and dispatch remain lane-local over the protected Unix socket.</footer>
+  <script type="module" src="/ui/app.js"></script>
+</body>
+</html>

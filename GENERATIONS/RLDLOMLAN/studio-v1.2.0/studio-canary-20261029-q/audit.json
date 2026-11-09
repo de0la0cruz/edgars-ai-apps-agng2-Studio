@@ -1,0 +1,67 @@
+{
+  "candidate": {
+    "bytes": 10117,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-q/candidate.final.json",
+    "sha256": "f72f03923da3151410caf8b5fcafe04868d1aa7a1171b8ec6de6d68f6dadd07a"
+  },
+  "human_review": false,
+  "legacy_A0_claimed": false,
+  "maximum_total_revisions": 1,
+  "mechanical_validation": {
+    "bytes": 777,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-q/validation.json",
+    "sha256": "c164b64ef3d70c6eba1f3c989322e82ccda538295e3a5a9f9208f034a5047445"
+  },
+  "raw": {
+    "bytes": 11302,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-q/audit.0.raw.json",
+    "sha256": "07ab08dd08f290626ea8c834bef474c533dea215c43b39f0b1d760f5f346077f"
+  },
+  "review": {
+    "avoids_truth_promotion": true,
+    "decision": "PASS",
+    "grounded": true,
+    "issues": [],
+    "per_claim": [
+      {
+        "claim_id": "summary",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q002 says the census is the parser theory's 'only public form — read as counts, believed as structure'. The claim restates this in the same direction. D2Q002 says 'four instruments, not four witnesses' and 'instruments that share their input is one instrument with four dials'. D2Q008 ('They read the same bytes') ties that shared input to the converging surfaces, so calling them not independent witnesses fits. D1Q004 ('everything after that is inference the instrument did not make') supports the shared caution against over-reading instrument output. The claim says outright that the shared theme is an interpretation, not something either source states. It takes material from both sources and enlarges neither.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.0",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q002 supports each clause in order: the census tells you what the parser can see; a parser is a theory of a document with no way to state its own theory; the census is that theory's only public form, read as counts and believed as structure. D1Q004 supports the last clause: when the parser types no statement, it has told you which syntax it required and not what the passage asserted. The claim drops the quote's 'in a range', which is a small simplification and does not change the relationship. Cycle4 is correctly attributed.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.1",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D2Q002 supports 'four instruments, not four witnesses' and 'instruments that share their input' being 'one instrument with four dials'. D2Q007 supplies the counterfactual condition word for word ('would multiply confidence if the surfaces were independent'). D2Q008 supplies 'They read the same bytes' and 'What multiplies is not confidence but the number of places the same reading is written down'. The claim links these with 'so', which matches how the two adjacent sentences connect. The condition is kept, not flattened. Cycle6 is correctly attributed.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "alternative",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q010 says the parser's tree is one 'it was built to find', made of 'decisions taken before the file was opened', none made by the writer. D1Q006 says a census that files items apart 'made an editorial ruling and then printed it as arithmetic'. Together they support the reading that Cycle4 is about one instrument's built-in assumptions being mistaken for the document's structure. D2Q001's note line ('fusion≠corroboration') is metadata, but D2Q007's content ('would multiply confidence if the surfaces were independent') independently implies the surfaces are not independent. So the reading that Cycle6 is about non-independent instruments being mistaken for corroboration has substantive support. The claim is hedged ('may', 'Read this way') and offers a real alternative to the summary.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "counterpressure",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D2Q007 contains the quoted condition exactly, so it supports 'conditional on dependence'. D1Q004 supports 'an instrument reports its own conditions first'. D1Q007 supports 'a stated conformance limit is the finding' ('Where a lane states what it does not claim, that sentence is the finding'). The statement that Cycle4 gives no comparable condition can be checked against the fully selected Cycle4 text, and Cycle4 never says when census output would justify more confidence. 'Neither source rejects instrument output outright' is a bounded inference: Cycle4 calls the numbers 'the material the sentence is about', and Cycle6 allows confidence under independence. Attribution to each document is correct.",
+        "source_attribution_correct": true
+      }
+    ],
+    "preserves_qualifications": true,
+    "rationale": "All five claims match their admissible quotations in subject, predicate, direction and scope. Source titles match the cited paths: Cycle4 is 'RASe Aphorisms — Cycle4 ASTsp Structure.txt' and Cycle6 is 'RASe Aphorisms — Cycle6 Spark Fusion.txt'. The two paraphrase claims (claims.0, claims.1) are faithful attributed reports. They keep Cycle6's counterfactual 'would multiply confidence if the surfaces were independent' and Cycle4's distinction between 'counts' and 'structure'. The three inference claims (summary, alternative, counterpressure) are hedged with wording like 'is an interpretation', 'may be' and 'Read this way'. They stay within the quoted clues. Counterpressure says Cycle4 'states no comparable condition'. That is a claim about something missing, but it can be checked because both documents were selected in full (omitted_bytes 0). The rest of Cycle4 contains no condition saying when census output would justify more confidence. The limitations section is substantive: it says neither document mentions the other, the documents are non-canonical and give no empirical evidence, the surfaces are not named, and neither source explains how to test independence. No claim treats the sources' assertions as established fact."
+  },
+  "reviewer": "SEPARATE_PROCESS_CONTEXT_ANTHROPIC_CLOUD_REVIEW",
+  "revision_after_audit": false
+}

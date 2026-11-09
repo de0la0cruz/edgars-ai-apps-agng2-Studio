@@ -1,0 +1,142 @@
+{
+  "schema": "agng.sector16.owner-decision-profile.v1",
+  "protocol": "AGNG-SECTOR16-EXHAUSTIVE-OPEN-EDGE-CLOSURE/1.0.0",
+  "decision_profile_id": "S16-OWNER-BATCH-001",
+  "ratification_mechanism": "PASTE_AND_EXECUTE_IDENTICAL_OWNER_PROMPT",
+  "scope": "Conservative close-out decisions only; no source-content promotion, public posting, key delegation, or authority transfer.",
+  "decisions": [
+    {
+      "id": "OD-001",
+      "decision": "REGISTRY_CATEGORIES_ARE_OPERATIONAL_INDEX",
+      "applies_to": ["Q-007", "Q-042"],
+      "effect": "Registry categories aid deterministic retrieval and do not become a truth-bearing philosophical taxonomy."
+    },
+    {
+      "id": "OD-002",
+      "decision": "QUERY057_REMAINS_HISTORICAL_UNRESTORED",
+      "applies_to": ["Q-008", "Q-011", "Q-016", "H-009"],
+      "effect": "No hash inversion, guessed reconstruction, digest rebinding, or rerun occurs without a new exact Owner query."
+    },
+    {
+      "id": "OD-003",
+      "decision": "NO_RETROACTIVE_SERIES2_PACKET",
+      "applies_to": ["Q-009"],
+      "effect": "No retrospective generation is manufactured; any future Series 2 is a new commissioned successor."
+    },
+    {
+      "id": "OD-004",
+      "decision": "ICLOUD_IS_INTEGRITY_MIRROR_ONLY",
+      "applies_to": ["Q-013", "Q-015"],
+      "effect": "iCloud may carry checksum-verifiable copies but is neither a canonical root nor a corpus-catalog member."
+    },
+    {
+      "id": "OD-005",
+      "decision": "PRESERVE_337_BOUND_SOURCE_UNTIL_SUCCESSOR",
+      "applies_to": ["Q-014", "H-007"],
+      "effect": "Later generated copies receive no silent source admission; a future Owner-ratified source-successor manifest decides them individually."
+    },
+    {
+      "id": "OD-006",
+      "decision": "COUNT_SCOPES_SPLIT_PROSPECTIVELY",
+      "applies_to": ["Q-012", "H-001"],
+      "effect": "Historical core_count remains untouched; successors expose total_record_count and active_core_count, and missing counts retain named predicates."
+    },
+    {
+      "id": "OD-007",
+      "decision": "S13A_IS_PROTOCOL_ADDENDUM_NOT_EXTRA_SEAT",
+      "applies_to": ["Q-037", "H-004"],
+      "effect": "The accepted twenty-sector table remains cardinally stable, Sector 16 occupies its existing accepted seat, and LangGraph remains the required execution plane outside the RLDLOMLAN mnemonic."
+    },
+    {
+      "id": "OD-008",
+      "decision": "S12A_HAS_SEAT_AND_LINEAGE_IDENTITIES",
+      "applies_to": ["H-005"],
+      "effect": "S12A is its seat name and ADDENDUM_TO_S12 is its lineage; neither collapses the other."
+    },
+    {
+      "id": "OD-009",
+      "decision": "FIVE_GENERATION_ROOTS_REMAIN_DISJOINT",
+      "applies_to": ["H-006"],
+      "effect": "Expression, Exchange, ASTsp, SSE, and Spark outputs fan in only through immutable manifests and cited records."
+    },
+    {
+      "id": "OD-010",
+      "decision": "SPARK057_063_REMAIN_PROPOSED_INACTIVE",
+      "applies_to": ["Q-030", "Q-034", "H-008"],
+      "effect": "Candidate maps remain visible history and neither modify Path-1 nor acquire admitted status."
+    },
+    {
+      "id": "OD-011",
+      "decision": "FROZEN_CYCLE16_ENGINE_ARCHIVED_IN_PLACE",
+      "applies_to": ["H-010"],
+      "effect": "The engine, ledger, and OPEN_PROBLEMS bytes remain at their historical paths, digest-bound and non-live."
+    },
+    {
+      "id": "OD-012",
+      "decision": "RLDLOMLAN_ROOT_IS_LAZY_CREATED",
+      "applies_to": ["H-011"],
+      "effect": "GENERATIONS/RLDLOMLAN is created only by the first admitted Sector 13A run, never as speculative scaffolding."
+    },
+    {
+      "id": "OD-013",
+      "decision": "SERIES3_10_POSTING_HOLD_RETAINED",
+      "applies_to": ["H-012"],
+      "effect": "All 472 units remain non-public unless a later purpose-exact posting authorization succeeds independently."
+    },
+    {
+      "id": "OD-014",
+      "decision": "QUALIFIED_SECTOR_CITATIONS_REQUIRED",
+      "applies_to": ["Q-028", "Q-039", "Q-041", "H-013"],
+      "effect": "Machine IDs, display labels, seat identities, protocol identifiers, and independent-canon provenance remain qualified wherever an unqualified name could collapse distinct scopes."
+    },
+    {
+      "id": "OD-015",
+      "decision": "NO_S12_5_REMAP_CAPABILITY",
+      "applies_to": ["Q-029"],
+      "effect": "The absent remap faculty is a protected negative capability until an independently authorized successor."
+    },
+    {
+      "id": "OD-016",
+      "decision": "SOURCE_INDEX_GETS_SUCCESSOR_NOT_REWRITE",
+      "applies_to": ["H-001", "H-002", "H-003", "H-004"],
+      "effect": "Create one complete SOURCE.INDEX successor and append D002; preserve D001 and all historical indices."
+    },
+    {
+      "id": "OD-017",
+      "decision": "M_GX_IS_EPHEMERAL_MAINTENANCE_OFFICE",
+      "applies_to": ["SYS-24"],
+      "effect": "M-GX/<operation-id> has a finite root-approved plan, no approval authority, no standing pen, no ordinary-lane quota, and mandatory retirement."
+    },
+    {
+      "id": "OD-018",
+      "decision": "SENSE_AND_AXIS_DISTINCTIONS_PRESERVED",
+      "applies_to": ["Q-033", "Q-046", "Q-052", "Q-055", "Q-056", "Q-058", "Q-062", "Q-066", "Q-067", "Q-070", "Q-074"],
+      "effect": "Shared surfaces and labels create scoped observations, not global identity, truth semantics, or retroactive registry mutation."
+    },
+    {
+      "id": "OD-019",
+      "decision": "NO_NEW_CORE_FROM_CLOSEOUT",
+      "applies_to": ["Q-076", "G-004"],
+      "effect": "Center of My Affairs remains cited evidence and is not minted as a core by Sector 16."
+    },
+    {
+      "id": "OD-020",
+      "decision": "ONE_FINITE_OWNER_REVIEW_BUDGET",
+      "applies_to": ["Q-026", "SYS-23"],
+      "effect": "A who-can clause is required for agency, custody, permission, authority, or effect; harmless local evidence work remains predelegated, while constitutional mutations and external effects require batched, exact, finite ratification."
+    }
+  ],
+  "expressly_not_authorized": [
+    "source-content promotion",
+    "registry in-place rewrite",
+    "public posting",
+    "release of POSTING_HOLD",
+    "Query 057 reconstruction or rerun",
+    "SPARK 057-063 activation",
+    "cycle-16 engine resumption",
+    "Air or child approval authority",
+    "new signing-key custody",
+    "additional durable writer",
+    "fictional attestation backfill"
+  ]
+}

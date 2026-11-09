@@ -1,0 +1,143 @@
+{
+  "schema": "agng.situationship.source-windows/1.0",
+  "identity_formula": "sha256(UTF8(agng.situationship.source-window.v1) + NUL + UTF8(JSON.stringify([window_id,source_sha256,UTF8_BYTE,start_inclusive,end_exclusive])))",
+  "not_s26_h4_span": true,
+  "no_unicode_or_line_ending_normalization": true,
+  "windows": [
+    {
+      "window_id": "C01-W1",
+      "witness_id": "C01",
+      "original_path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-owner-survey-20261011/execution-request-20261011/OWNER_SCOPE_TRANSCRIPTION.txt",
+      "source_sha256": "f9f57dc8f52fde027340f3821c61940100018dcb29b62718972fd9eaac36179e",
+      "offset_unit": "UTF8_BYTE",
+      "start_inclusive": 2515,
+      "end_exclusive": 3114,
+      "lf_line_start": 35,
+      "lf_line_end": 42,
+      "locator_kind": "SURVEY_SECTION_2_SEED",
+      "text": "A situationship.\nAn encounter with not loving anyone, yet being placed in a necessary, forceful, and terrible situation of forgetting.\nAn encounter with forgetfulness, which is in itself always already divine.\nI did not choose the time or place of this.\nThe hour of forgetting Pink Chu arrived through the exhaustion of the attachment itself.\nNothingness.\nThe task is not to preserve the attachment merely because it once existed.\nThe task is to investigate what remains when attachment withdraws, when memory persists without obligation, and when forgetting becomes not erasure but transformation.\n",
+      "text_sha256": "999265bfab41b4587adab12c6d5748d481595c749f153bb7e306b1e904758e02",
+      "span_id": "faff044d38daa732ca35b6263e67a620f5f7d308950ba8b732debbd20be4eacf"
+    },
+    {
+      "window_id": "C02-W1",
+      "witness_id": "C02",
+      "original_path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE/A Sextych in Grief v.1 Delacruz poetry 25Apr2025.txt",
+      "source_sha256": "d1feafb6aebe692f1fb54272b7e00c60e438fc50ab8f1b70b90e3d633b658d22",
+      "offset_unit": "UTF8_BYTE",
+      "start_inclusive": 0,
+      "end_exclusive": 400,
+      "lf_line_start": 1,
+      "lf_line_end": 14,
+      "locator_kind": "PHYSICAL_LF_LINES",
+      "text": "\nA Sextych of Grief \n\nA cycle of poems by Edgar E. Delacruz\n\n\n⸻\n\n\nThis cycle was written over daily so far since 3 days ago, in the wake of old griefs resurfacing with the spring. This will be a recurring compilation of the feeling of grief as I have lived it these days; nothing more nothing less. It is not a map to healing, but a record of wandering through sorrow with a small hope. \n\n\nE. D. \n\n",
+      "text_sha256": "fae0efe6d6942c5d3ecb22814463699080f6acf0edf6bf8ea052af407bd0a656",
+      "span_id": "cf429a19f40dd788ecfe4759ec07de09ec1b00550904e9312e64c651befdcc06"
+    },
+    {
+      "window_id": "C02-W2",
+      "witness_id": "C02",
+      "original_path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE/A Sextych in Grief v.1 Delacruz poetry 25Apr2025.txt",
+      "source_sha256": "d1feafb6aebe692f1fb54272b7e00c60e438fc50ab8f1b70b90e3d633b658d22",
+      "offset_unit": "UTF8_BYTE",
+      "start_inclusive": 1165,
+      "end_exclusive": 1372,
+      "lf_line_start": 70,
+      "lf_line_end": 81,
+      "locator_kind": "PHYSICAL_LF_LINES",
+      "text": "Grief, in the Morning\n\nApril 23, 2025 · 11:20 a.m.\n\nIn the morning is grief. \nIt is regret again,\nremorse of tears.\n\nI am hurting.\nI don’t know why now.\nIt is not love,\nbut has a mixed history with love.\n",
+      "text_sha256": "1ef0029f5120d0c1245f5b19aa9f5aa0a0efd83d65a7bbb85db03ec091e76c8c",
+      "span_id": "10e75e638edcdf3a45ae6e1f63d6ebe3a0ad1bb66bc286c60cfe75fa5a0d6a17"
+    },
+    {
+      "window_id": "C03-W0",
+      "witness_id": "C03_C04",
+      "original_path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE/•  AntiGod_ - ⁻⁻NotGod  •, v10.txt",
+      "source_sha256": "b9036e63c8fd25f4a33c86871ebc129423dbec1bfcc99a9b5c5cf2543f9484da",
+      "offset_unit": "UTF8_BYTE",
+      "start_inclusive": 0,
+      "end_exclusive": 2389,
+      "lf_line_start": 1,
+      "lf_line_end": 8,
+      "locator_kind": "PHYSICAL_LF_LINES",
+      "text": "\n•  AntiGod_ : ⁻⁻NotGod  •, v10.\nOr, Rhizombic Pornotheologic Topologicratics of a Registerial Monad\n\nfrom August 13, 2026 to August 18, 2026 from my AntiGod_:_NotGod (@pornotheologist) account. About: Written by myself. Author Bio: A life made of art is an art made of life. ‘Post-dad,’ in principle.\n\n165.\nThe following consists of a somewhat random series of IDE, programming, process, statements, building a system, and it has been my selection of major moments of prose that, taken with its technical significance, but deprived of its necessity for local identification insofar as full context is not required for a topological reading of the below, which is precisely what I'm looking to get, is a somewhat synthetic and yet not compressive or lacking in nuance and sophistication, but also not giving me a disparate and incoherent chaos of topological statements, but insofar as the programming itself functions by means of surfaces, surface edges, investigations, checks and balances, agnosticism, and verification processes to ensure that there is a distinction between real content that is actionable within specific parameters and empty beautiful prose that looks like actionable matter but is in fact mere symbol. And so, lacking the semantic capacity to recognize words as we do, it has evolved into a topological structure, and in the process of building itself and of being built, it has resulted in a series of statements that could be read topologically in an extractive sense, where we don't mean extractive in a sense to distort or contort the source material, but rather to abstract and to see the invariant grammar and the structure and the dynamism of that invariant grammar that is at play and how it might shed light to the greater system as contextualized by this conversation as a whole. In other words, the topological reading should not be divorced but should be closely attached to the context and serve as a bridge, an archival bridge of how topology is systematized and activated and how its diverse components operate. And so I see in the below a series of sequences of gestures, of boundaries, of morphologies, of processes, and of dynamisms that, when they're read properly, can create a pretty comprehensive topology in itself of the digital arena as a play of forces and constraints and boundaries that topology ultimately has to deal with.\n",
+      "text_sha256": "bf706f9b28ed14f29f11586e45374e8cd02bd2cf6f47d9ea1e9b53e104c52fe3",
+      "span_id": "e5b98c6d73923d3fa32ce2e0c7f31bebb2269a51feadfbb85a5adbc61994648d"
+    },
+    {
+      "window_id": "C03-W1",
+      "witness_id": "C03_C04",
+      "original_path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE/•  AntiGod_ - ⁻⁻NotGod  •, v10.txt",
+      "source_sha256": "b9036e63c8fd25f4a33c86871ebc129423dbec1bfcc99a9b5c5cf2543f9484da",
+      "offset_unit": "UTF8_BYTE",
+      "start_inclusive": 100559,
+      "end_exclusive": 100616,
+      "lf_line_start": 1301,
+      "lf_line_end": 1301,
+      "locator_kind": "EXACT_SUBSTRING_WITHIN_LF_LINE",
+      "text": "Not only am I a great forgetter, I'm a terrible preparer.",
+      "text_sha256": "e911f0c2757fc6e9c4099935f30533cc61220c37bf3d26c19c60170081c9838b",
+      "span_id": "b8e557706b8dad7906f689bb0ecb01dafb4aa7beff518f887811d95fa1341f11"
+    },
+    {
+      "window_id": "C03-W2",
+      "witness_id": "C03_C04",
+      "original_path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE/•  AntiGod_ - ⁻⁻NotGod  •, v10.txt",
+      "source_sha256": "b9036e63c8fd25f4a33c86871ebc129423dbec1bfcc99a9b5c5cf2543f9484da",
+      "offset_unit": "UTF8_BYTE",
+      "start_inclusive": 104071,
+      "end_exclusive": 104136,
+      "lf_line_start": 1301,
+      "lf_line_end": 1301,
+      "locator_kind": "EXACT_SUBSTRING_WITHIN_LF_LINE",
+      "text": "And within the parameters of the given are my degrees of freedom.",
+      "text_sha256": "86d4acde2ede2c8e9fd31605d2360582e32b4debaba4f5c8e69abda2386e1037",
+      "span_id": "39c433add2c83ae7e4e0aaa4f946abe708d192877ad2533a5f380fb9ebd4ccf7"
+    },
+    {
+      "window_id": "C04-W1",
+      "witness_id": "C03_C04",
+      "original_path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE/•  AntiGod_ - ⁻⁻NotGod  •, v10.txt",
+      "source_sha256": "b9036e63c8fd25f4a33c86871ebc129423dbec1bfcc99a9b5c5cf2543f9484da",
+      "offset_unit": "UTF8_BYTE",
+      "start_inclusive": 143199,
+      "end_exclusive": 144179,
+      "lf_line_start": 2065,
+      "lf_line_end": 2073,
+      "locator_kind": "PHYSICAL_LF_LINES",
+      "text": "XXIII. AG:NG rulings\n\\boxed{ \\text{Preparation may serve the future;} \\quad \\text{it may not consume the present without proportion}. }\n\\boxed{ \\text{Forgetting may release obsolete material;} \\quad \\text{it may not erase a maturing duty}. }\n\\boxed{ \\text{The present is the primary execution surface;} \\quad \\text{it is not isolated from archive or consequence}. }\n\\boxed{ \\text{A safe present may permit surrender;} \\quad \\text{safety remains corrigible by new evidence}. }\n\\boxed{ \\text{Happenstance creates co-presence;} \\quad \\text{it does not create shared purpose or destiny}. }\n\\boxed{ \\text{Facticity constrains and propels;} \\quad \\text{it does not dictate one total interpretation}. }\n\\boxed{ \\text{Artificiality indicates constructed lineage;} \\quad \\text{it does not imply full transparency}. }\n\\boxed{ \\text{Natural origin indicates inherited givenness;} \\quad \\text{it does not imply immutability}. }\n",
+      "text_sha256": "0bf422f1da82bac3f02320ac344ec71efa8edfb18d84bddf820332ddd6ce31c9",
+      "span_id": "03af67cb95dff35e6aeb74dddc05812ba62644acf1c578d51ea5eac74b552101"
+    },
+    {
+      "window_id": "C05-W1",
+      "witness_id": "C05",
+      "original_path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE/Heir to Nothing, Sum of All.txt",
+      "source_sha256": "1505f288fdfb9c8a61057d813a063a3fd408f6f384a84d251adb0375078cedc5",
+      "offset_unit": "UTF8_BYTE",
+      "start_inclusive": 5084,
+      "end_exclusive": 5508,
+      "lf_line_start": 69,
+      "lf_line_end": 73,
+      "locator_kind": "PHYSICAL_LF_LINES",
+      "text": "Obvious basically vacant, and almost a beggarly trace for the divine grace to so endure.\nSome I know not what new calamitous quandary  to feel more the eschewed fever \nof modest coy dilapidated love-hate \ncrushing me. \nI know, not right now, but freedom all too much. I need the constraint of unliberation to stay this heart that feels in its liberated of a citizenship of no nation, state, or even world.\n",
+      "text_sha256": "e2643f45e4bb849dd6eb2ab4e90c664295cd0a494af61485c757bbee1d567ab6",
+      "span_id": "9559b1866577f189cdeab63905aaa3f040a14929f4307c041483de127408e60f"
+    },
+    {
+      "window_id": "C05-W2",
+      "witness_id": "C05",
+      "original_path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE/Heir to Nothing, Sum of All.txt",
+      "source_sha256": "1505f288fdfb9c8a61057d813a063a3fd408f6f384a84d251adb0375078cedc5",
+      "offset_unit": "UTF8_BYTE",
+      "start_inclusive": 6102,
+      "end_exclusive": 6245,
+      "lf_line_start": 79,
+      "lf_line_end": 79,
+      "locator_kind": "PHYSICAL_LF_LINES",
+      "text": "I am that sum of joy that is the sum of joys to have in the sum of nothing, but the sum of a nothing that is not zero nothingness void.",
+      "text_sha256": "49c5e8a856eac99771a368b30ea412ab9ed3a053a7e01e4aa72ea3e4cc9dc514",
+      "span_id": "ee69b50fdf4c0e5a0728bd04630f3b7efd1441fcf996ddcee201ceb8fc7b32c3"
+    }
+  ]
+}

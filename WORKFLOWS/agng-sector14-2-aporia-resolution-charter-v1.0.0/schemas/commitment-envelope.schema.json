@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector14.2/commitment-envelope.v1.json",
+  "title": "Privacy-preserving public commitment envelope",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "domain_separator", "commitment_sha256", "salt_commitment_sha256", "private_event_schema", "private_event_digest", "public_fields", "linkability_review_sha256", "release_approval_sha256"],
+  "properties": {
+    "schema": {"const": "agng.sector14.2.commitment-envelope.v1"},
+    "domain_separator": {"const": "AGNG/SECTOR14.2/PUBLIC-COMMITMENT/V1"},
+    "commitment_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "salt_commitment_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "private_event_schema": {"type": "string", "minLength": 3},
+    "private_event_digest": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "public_fields": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["protocol", "commitment_version"],
+      "properties": {
+        "protocol": {"const": "AGNG-SECTOR14.2-APORIA-RESOLUTION-CHARTER/1.0.0"},
+        "commitment_version": {"const": 1}
+      }
+    },
+    "linkability_review_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "release_approval_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+  }
+}

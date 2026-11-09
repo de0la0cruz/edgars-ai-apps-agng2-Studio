@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "PEACH_REFERENTIAL_INBOX_MESSAGE",
+  "specversion": "1.0",
+  "id": "REPLACE_WITH_GLOBALLY_UNIQUE_MESSAGE_ID",
+  "source": "agng-root://REPLACE_SENDER",
+  "type": "org.agng.peach.workflow.reference.v1",
+  "subject": "REPLACE_WITH_SHORT_WORKFLOW_SUBJECT",
+  "messageId": "REPLACE_WITH_SAME_UNIQUE_MESSAGE_ID",
+  "senderRoot": "REPLACE_WITH_A0_C0_CUR0_OR_G0",
+  "recipientRoot": "REPLACE_WITH_A0_C0_CUR0_OR_G0",
+  "senderEpoch": "REPLACE_WITH_64_LOWERCASE_HEX",
+  "recipientEpoch": "REPLACE_WITH_64_LOWERCASE_HEX",
+  "correlationId": "REPLACE_WITH_CORRELATION_ID",
+  "causationIdOrNull": null,
+  "semanticIdempotencyKey": "REPLACE_WITH_64_LOWERCASE_HEX",
+  "issuedAtUtc": "REPLACE_WITH_RFC3339_UTC",
+  "expiresAtUtc": "REPLACE_WITH_LATER_RFC3339_UTC",
+  "priority": {
+    "class": "P1_CRITICAL_PATH_TO_PUBLIC_LIVE",
+    "criticalPathOrdinal": 0,
+    "deadlineUtcOrNull": null,
+    "estimatedWorkClass": "MEDIUM"
+  },
+  "dependencies": [],
+  "packageReference": {
+    "trustRootId": "AGNG_PROJECT",
+    "packageRelativePath": "REPLACE_WITH_PACKAGE_DIRECTORY",
+    "manifestRelativePath": "REPLACE_WITH_EXACT_MANIFEST_RELATIVE_PATH",
+    "manifestSha256": "REPLACE_WITH_64_LOWERCASE_HEX",
+    "entrypointRelativePath": "execution/PASTE_THIS_TO_ROOT.v1.md",
+    "entrypointSha256": "REPLACE_WITH_64_LOWERCASE_HEX",
+    "workflowClass": "REPLACE_WITH_UPPERCASE_WORKFLOW_CLASS",
+    "requestedTerminal": "REPLACE_WITH_UPPERCASE_TERMINAL"
+  },
+  "authorityEnvelope": {
+    "messageEffectClass": "AUTHORIZED_WORKFLOW_PACKAGE",
+    "requestedWorkflowEffectClass": "REPLACE_WITH_ALLOWED_EFFECT_CLASS",
+    "authorityRelativePath": "OWNER_AUTHORIZATION.v1.md",
+    "ownerOrRootAuthoritySha256": "REPLACE_WITH_64_LOWERCASE_HEX",
+    "scopeRelativePath": "OWNER_AUTHORIZATION.v1.md",
+    "scopeSha256": "REPLACE_WITH_64_LOWERCASE_HEX",
+    "allowedExecutorRoot": "REPLACE_WITH_RECIPIENT_ROOT",
+    "handshakeCustodyRequired": true,
+    "maximumExternalEffectCount": 0
+  },
+  "replyRoute": {"recipientRoot": "REPLACE_WITH_SENDER_ROOT", "correlationId": "REPLACE_WITH_SAME_CORRELATION_ID"},
+  "bodyEmbedded": false,
+  "secretMaterialIncluded": false
+}

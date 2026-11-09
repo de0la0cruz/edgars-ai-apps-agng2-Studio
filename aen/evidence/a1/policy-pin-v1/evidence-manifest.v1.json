@@ -1,0 +1,77 @@
+{
+  "$schema": "https://agng.local/schemas/aen/a1/evidence-manifest.v1.json",
+  "schemaVersion": 1,
+  "kind": "agng.aen.a1.evidence-manifest.v1",
+  "status": "CLOSED_DIRECTORY_INVENTORY_EXCLUDING_SELF",
+  "releaseId": "policy-pin-v1",
+  "directory": "aen/evidence/a1/policy-pin-v1",
+  "closure": {
+    "includedRegularFileCount": 7,
+    "excludedPaths": ["evidence-manifest.v1.json"],
+    "rule": "Every regular file directly inside the evidence directory is inventoried exactly once except this manifest, which is excluded to avoid self-reference."
+  },
+  "files": [
+    {
+      "path": "build-image.sbom.cdx.json.gz",
+      "kind": "SELECTED_TOOLCHAIN_SBOM",
+      "format": "CycloneDX 1.5 JSON, deterministic gzip",
+      "bytes": 7773,
+      "sha256": "34f98b538effe55dd162bf8dec8b722d1b135a568d64d1037782a4ead3f28c96",
+      "generator": "docker-scout 1.23.1; gzip -n -9"
+    },
+    {
+      "path": "builder-security-summary.v1.json",
+      "kind": "BUILDER_SECURITY_SUMMARY",
+      "format": "JSON",
+      "bytes": 5643,
+      "sha256": "7c8250ac641775e9e8a391fc477c0093dea1228bb2682592cce0dbc4d579f823",
+      "generator": "deterministic redacted projection of Docker Scout 1.23.1 SARIF and OCI descriptor metadata"
+    },
+    {
+      "path": "license-summary.v1.json",
+      "kind": "LICENSE_SUMMARY",
+      "format": "JSON",
+      "bytes": 3191,
+      "sha256": "870c8ed70a8fa14a7c1783af1d34cfa502bad0c1753e2546ac8944514a5f4876",
+      "generator": "deterministic projection of source license files and SBOM license fields"
+    },
+    {
+      "path": "reproducibility-receipt.v1.json",
+      "kind": "REPRODUCIBILITY_RECEIPT",
+      "format": "JSON",
+      "bytes": 3905,
+      "sha256": "a395f36f9f6a638b78abc857f25944259b6bc2b3ce3975477eaadfa89550fa00",
+      "generator": "A1 policy evidence workflow"
+    },
+    {
+      "path": "source-acquisition-receipt.v1.json",
+      "kind": "SOURCE_ACQUISITION_RECEIPT",
+      "format": "JSON",
+      "bytes": 2736,
+      "sha256": "96ea44e8b1d13c3a863aff9e40bc371250a76bfebb8517c4ba8ee16b4de938b5",
+      "generator": "git 2.50.1 (Apple Git-155) archive and byte comparison"
+    },
+    {
+      "path": "source-security-summary.v1.json",
+      "kind": "SOURCE_SECURITY_SUMMARY",
+      "format": "JSON",
+      "bytes": 7319,
+      "sha256": "9e3925bb89e3e8aba10b8285bc29079d1583f733328eda0a9238c90e16887592",
+      "generator": "deterministic redacted projection of Docker Scout 1.23.1 SARIF and manual advisory review"
+    },
+    {
+      "path": "upstream-source.sbom.spdx.json.gz",
+      "kind": "UPSTREAM_SOURCE_SBOM",
+      "format": "SPDX 2.3 JSON, gzip",
+      "bytes": 191400,
+      "sha256": "c8d3063228497d493d53fd912f96855e5b66e2cc833406474be47e323a0e82e8",
+      "generator": "docker-scout 1.23.1"
+    }
+  ],
+  "executionAuthority": "NONE",
+  "limitations": [
+    "This inventory establishes evidence-file closure, not executable-build completeness.",
+    "The manifest intentionally excludes itself; its own SHA-256 is bound by the enclosing Git commit and the higher-level AEN manifest set.",
+    "No scanner database snapshot identity, node binary, runtime image, validator, chain, or public activation is represented."
+  ]
+}

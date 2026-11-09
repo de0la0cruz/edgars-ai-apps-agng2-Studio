@@ -1,0 +1,49 @@
+{
+  "schema": "agng.sector10.10.critical-path-policy.v1",
+  "protocol": "AGNG-SECTOR10.10-24GB-UNIFIED-MEMORY-RECALIBRATION/1.0.0",
+  "required_sector_count": 21,
+  "optimization_objective": "MAXIMIZE_COMPLETED_VERIFIED_WORK_PER_WALL_TIME_WITHOUT_AUTHORITY_OR_RESOURCE_VIOLATION",
+  "dependency_sources_in_precedence_order": [
+    "current Owner-ratified sector table and successor map",
+    "current epoch/fence and AEN receipts",
+    "adopted package manifests and workflow DAGs",
+    "current live service/session receipts",
+    "historical package descriptions"
+  ],
+  "edge_types": ["REQUIRES", "AUTHORIZES", "PRODUCES", "MEASURES", "VERIFY_AFTER", "CAN_OVERLAP_MEASURED", "MUST_NOT_OVERLAP"],
+  "node_required_fields": [
+    "seat_id",
+    "status",
+    "dependencies",
+    "measured_duration_ms",
+    "measured_peak_bytes",
+    "exclusive_resources",
+    "writer_surfaces",
+    "effect_class",
+    "receipt_sha256"
+  ],
+  "scheduler_rules": [
+    "compile readiness before pull",
+    "one current mutation edge per durable resource",
+    "do not overlap nodes sharing an exclusive resource or writer surface",
+    "sum measured peak plus reserve must fit the admitted working set",
+    "Sector 14 hourly work retains a reserved execution window",
+    "external UNKNOWN effect blocks conflicting reuse",
+    "Air and children do not acquire approval by executing compute",
+    "critical path is computed from live measured nodes, not the numerical sector order"
+  ],
+  "comparison_required": {
+    "baseline":"LAST_VALID_PRE_S10_10_PROFILE",
+    "candidate":"MEASURED_24GB_SUCCESSOR_PROFILE",
+    "metrics":["wall_time","validated_completions","peak_bytes","pressure_transitions","swap_delta_bytes","retries","writer_wait_ms","approval_wait_ms","quality_nonregression"]
+  },
+  "green_requirements": [
+    "all 21 seats represented exactly once",
+    "no missing dependency node",
+    "dependency graph acyclic",
+    "all durations and memory peaks measured or explicitly zero with evidence",
+    "all resource conflicts serialized",
+    "all predecessor and successor digests recorded",
+    "candidate does not regress safety, finality, citation, or generation-quality gates"
+  ]
+}

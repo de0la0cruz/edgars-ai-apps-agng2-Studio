@@ -1,0 +1,61 @@
+{
+  "closed": true,
+  "freeProseForbidden": true,
+  "multiSelect": true,
+  "doNotOverloadSUCCESSOR": true,
+  "elicitation": [
+    "BODY_MATCH_REQUIRED",
+    "OPEN_BODY",
+    "LOOK_ONLY",
+    "WRITE_CLASS_DECLARED"
+  ],
+  "correspondenceOutcome": [
+    "CORRESPONDS",
+    "MISMATCH_MISTAKE",
+    "MISMATCH_STALE_MAP",
+    "MISMATCH_BARRIER",
+    "MISMATCH_PARENT_ABSENT",
+    "MISMATCH_PERMIT_FORBIDS",
+    "MISMATCH_WRONG_PLANE"
+  ],
+  "writeClass": [
+    "WF_SUCCESSOR_MAP",
+    "WF_ADDENDUM_PACKAGE",
+    "WF_NEW_VERSION",
+    "WF_STEP_SEAT",
+    "GENERATIONS_ROUTE_ONLY",
+    "NO_WF_WRITE"
+  ],
+  "fence": [
+    "NAMING_ONLY",
+    "NOT_LIVE",
+    "NO_GREEN_CLAIM",
+    "CREATE_ONCE",
+    "SOURCE_IMMUTABLE",
+    "DUAL_WRITE_REFUSED",
+    "TYPED_INSUFFICIENCY",
+    "CONVEYS_NO_NEW_AUTHORITY",
+    "MAIL_NOT_ASSET",
+    "SHADOW_ONLY",
+    "COMMISSION_OPEN",
+    "CORRECTION_NEW"
+  ],
+  "plane": [
+    "PLANE_LANE",
+    "PLANE_WF_CP",
+    "PLANE_WORKFLOW_PKG",
+    "PLANE_CERG_META",
+    "PLANE_INCOMING"
+  ],
+  "refuseGates": [
+    "NO_PIN",
+    "SELF_CORRESPONDS",
+    "LINEAGE_ONLY",
+    "UNKNOWN_WRITE_CLASS",
+    "UNKNOWN_BODY_CLASS",
+    "CITE_HASH_NOT_OPEN_BODY",
+    "MAIL_NOT_ASSET",
+    "BOOLEAN_WITHOUT_DIGESTS"
+  ],
+  "successorLineageMeaning": "Lane ACK/attest lineage. Does not elicit body apparatus unless BODY_MATCH_REQUIRED is also present with pins."
+}

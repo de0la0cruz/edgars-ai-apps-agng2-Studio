@@ -1,0 +1,13 @@
+{
+  "resourceId": "FILESET:f9e62133f05fec2ee4f3f0a2043459c67b2de3ffd5d6f2e3c3d26f3901e3a13d",
+  "templateId": "FILESET:*",
+  "capacity": 1,
+  "allowedModes": ["SNAPSHOT_READ", "SHARED_READ", "EXCLUSIVE_WRITE"],
+  "metadata": {
+    "paths": ["tmp/sector10-fixtures/disposable.txt"],
+    "renameBoundary": null,
+    "caseSensitive": false,
+    "worktreeRealpathSha256": "e5dd53b83524d87674d5d0a9c03f9c4f75ac058216419ad4af820a8242558177"
+  },
+  "registrationEvidenceSha256": "0000000000000000000000000000000000000000000000000000000000000005"
+}

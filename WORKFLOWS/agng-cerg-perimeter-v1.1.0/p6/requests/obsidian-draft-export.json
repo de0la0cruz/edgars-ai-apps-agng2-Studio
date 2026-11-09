@@ -1,0 +1,23 @@
+{
+  "schema": "cerg.perimeter.p6-request.v1",
+  "requestId": "p6-obsidian-draft-export-20260918T144513Z",
+  "operation": "EXPORT_OWNER_DRAFT",
+  "issuedAtUtc": "2026-09-18T14:45:13Z",
+  "expiresAtUtc": "2026-09-25T14:45:13Z",
+  "ownerDirection": {
+    "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.context/capp0/CAPP0_PERIMETER_P6_OWNER_DIRECTION.20260918T144513Z.v1.json",
+    "sha256": "41441d611b2a711bb6906d43b8911848b790c03487727e0d3008d3579ec592ee",
+    "bytes": 887
+  },
+  "payload": {
+    "draft": {
+      "path": "/Users/edgardelacruz/CERG-Perimeter-Vault/OWNER-DRAFTS/perimeter-p6-owner-draft.md",
+      "sha256": "e0697b9277d1a6159ad1b8b44fc926870393beb13227dd392047e06fe068493c",
+      "bytes": 752
+    },
+    "title": "CERG perimeter P6 owner draft",
+    "contentClass": "OWNER_EDITORIAL_DRAFT_UNTRUSTED_NOT_SOURCE",
+    "requestedProduct": "CERG-R(ASe)LDLOMLAN",
+    "requestedVersion": "2.7.0"
+  }
+}

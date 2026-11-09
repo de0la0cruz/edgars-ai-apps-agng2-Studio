@@ -1,0 +1,234 @@
+{
+  "schema_version": "agng-calibration-overlay-v1",
+  "overlay_id": "field-modulation",
+  "overlay_version": "1.0.0",
+  "origin": "calibration_addendum",
+  "created": "2026-07-14",
+  "default_enabled": true,
+  "base_database_sha256": "6282609efd8f88126b6cf4d7b81e82fa49b95d1125a98b21f51aacde7c5ee9d9",
+  "provenance_note": "Bounded methodological calibration supplied by the 2026-07-14 Mid-Flight Calibration Addendum. This overlay extends runtime lexical matching without modifying, replacing, or recategorizing the immutable corpus-derived database.",
+  "surface_variant_policy": {
+    "unicode_whitespace": true,
+    "hyphen_and_unicode_dash_separators": true,
+    "case_insensitive": true,
+    "note": "Only the declared surface forms are authoritative. The matcher deterministically permits Unicode whitespace and hyphen/dash separators between their component words."
+  },
+  "terms": [
+    {
+      "canonical_term": "field modulation",
+      "surface_forms": [
+        { "value": "field modulation", "relationship": "canonical" },
+        { "value": "field modulations", "relationship": "inflection" }
+      ],
+      "categories": ["topology_relation_and_change", "phenomenology_attention_and_situation"],
+      "scopes": [
+        "recommended_high_specificity_alternation",
+        "curated_architecture_alternation",
+        "defined_terms_alternation",
+        "comprehensive_named_phrases_alternation"
+      ],
+      "specificity": "high",
+      "origin": "calibration_addendum",
+      "overlay_version": "1.0.0",
+      "rationale": "Names observable differential change in a relational field as the preferred analytical object without positing an independently verified hidden entity."
+    },
+    {
+      "canonical_term": "relational availability",
+      "surface_forms": [{ "value": "relational availability", "relationship": "canonical" }],
+      "categories": ["topology_relation_and_change", "phenomenology_attention_and_situation"],
+      "scopes": [
+        "recommended_high_specificity_alternation",
+        "curated_architecture_alternation",
+        "defined_terms_alternation",
+        "comprehensive_named_phrases_alternation"
+      ],
+      "specificity": "high",
+      "origin": "calibration_addendum",
+      "overlay_version": "1.0.0",
+      "rationale": "Tracks what becomes available, withdraws, returns, or changes salience within an evolving relational field."
+    },
+    {
+      "canonical_term": "modulation of relational availability",
+      "surface_forms": [
+        { "value": "modulation of relational availability", "relationship": "canonical" },
+        { "value": "modulations of relational availability", "relationship": "inflection" }
+      ],
+      "categories": ["topology_relation_and_change", "phenomenology_attention_and_situation"],
+      "scopes": [
+        "recommended_high_specificity_alternation",
+        "curated_architecture_alternation",
+        "defined_terms_alternation",
+        "comprehensive_named_phrases_alternation"
+      ],
+      "specificity": "high",
+      "origin": "calibration_addendum",
+      "overlay_version": "1.0.0",
+      "rationale": "Connects differential change to transitions in attention, salience, memory, affect, resonance, and action."
+    },
+    {
+      "canonical_term": "topology of availability",
+      "surface_forms": [
+        { "value": "topology of availability", "relationship": "canonical" },
+        { "value": "topologies of availability", "relationship": "inflection" }
+      ],
+      "categories": ["topology_relation_and_change", "phenomenology_attention_and_situation"],
+      "scopes": [
+        "recommended_high_specificity_alternation",
+        "curated_architecture_alternation",
+        "defined_terms_alternation",
+        "comprehensive_named_phrases_alternation"
+      ],
+      "specificity": "high",
+      "origin": "calibration_addendum",
+      "overlay_version": "1.0.0",
+      "rationale": "Organizes the relational structure of accessibility while leaving literal mathematical status context-dependent."
+    },
+    {
+      "canonical_term": "changing topology of availability",
+      "surface_forms": [
+        { "value": "changing topology of availability", "relationship": "canonical" },
+        { "value": "changing topologies of availability", "relationship": "inflection" }
+      ],
+      "categories": ["topology_relation_and_change", "phenomenology_attention_and_situation"],
+      "scopes": [
+        "recommended_high_specificity_alternation",
+        "curated_architecture_alternation",
+        "defined_terms_alternation",
+        "comprehensive_named_phrases_alternation"
+      ],
+      "specificity": "high",
+      "origin": "calibration_addendum",
+      "overlay_version": "1.0.0",
+      "rationale": "Privileges temporal reorganization of accessibility over static classification of remembered or forgotten content."
+    },
+    {
+      "canonical_term": "relationally local",
+      "surface_forms": [{ "value": "relationally local", "relationship": "canonical" }],
+      "categories": ["discipline_and_method", "topology_relation_and_change"],
+      "scopes": [
+        "recommended_high_specificity_alternation",
+        "curated_architecture_alternation",
+        "defined_terms_alternation",
+        "comprehensive_named_phrases_alternation"
+      ],
+      "specificity": "high",
+      "origin": "calibration_addendum",
+      "overlay_version": "1.0.0",
+      "rationale": "Names the operative scale as neither atomically individual nor totalizingly global, but as an evolving neighborhood of relations."
+    },
+    {
+      "canonical_term": "relational neighborhood",
+      "surface_forms": [
+        { "value": "relational neighborhood", "relationship": "canonical" },
+        { "value": "relational neighborhoods", "relationship": "inflection" }
+      ],
+      "categories": ["topology_relation_and_change", "anthropology_social_form_and_entanglement"],
+      "scopes": [
+        "recommended_high_specificity_alternation",
+        "curated_architecture_alternation",
+        "defined_terms_alternation",
+        "comprehensive_named_phrases_alternation"
+      ],
+      "specificity": "high",
+      "origin": "calibration_addendum",
+      "overlay_version": "1.0.0",
+      "rationale": "Provides a bounded relational scale for describing how experience reorganizes without claiming a total or invisible field."
+    },
+    {
+      "canonical_term": "mode of nodalization",
+      "surface_forms": [
+        { "value": "mode of nodalization", "relationship": "canonical" },
+        { "value": "modes of nodalization", "relationship": "inflection" }
+      ],
+      "categories": ["monad_node_mode_mood_token", "topology_relation_and_change"],
+      "scopes": [
+        "recommended_high_specificity_alternation",
+        "curated_architecture_alternation",
+        "defined_terms_alternation",
+        "comprehensive_named_phrases_alternation"
+      ],
+      "specificity": "high",
+      "origin": "calibration_addendum",
+      "overlay_version": "1.0.0",
+      "rationale": "Treats nodalization as an operation or changing relational posture rather than a synonym for fixed identity."
+    },
+    {
+      "canonical_term": "renodalization",
+      "surface_forms": [
+        { "value": "renodalization", "relationship": "canonical" },
+        { "value": "renodalizations", "relationship": "inflection" },
+        { "value": "re-nodalization", "relationship": "alias" },
+        { "value": "re-nodalizations", "relationship": "inflection" },
+        { "value": "renodalize", "relationship": "inflection" },
+        { "value": "renodalizes", "relationship": "inflection" },
+        { "value": "renodalized", "relationship": "inflection" },
+        { "value": "renodalizing", "relationship": "inflection" }
+      ],
+      "categories": ["monad_node_mode_mood_token", "topology_relation_and_change"],
+      "scopes": [
+        "recommended_high_specificity_alternation",
+        "curated_architecture_alternation",
+        "defined_terms_alternation",
+        "comprehensive_named_phrases_alternation"
+      ],
+      "specificity": "high",
+      "origin": "calibration_addendum",
+      "overlay_version": "1.0.0",
+      "rationale": "Names a transition in nodal posture, including stabilization, deformation, withdrawal, or return."
+    },
+    {
+      "canonical_term": "differential trace",
+      "surface_forms": [
+        { "value": "differential trace", "relationship": "canonical" },
+        { "value": "differential traces", "relationship": "inflection" }
+      ],
+      "categories": ["archive_trace_information_and_artifact", "topology_relation_and_change"],
+      "scopes": [
+        "recommended_high_specificity_alternation",
+        "curated_architecture_alternation",
+        "defined_terms_alternation",
+        "comprehensive_named_phrases_alternation"
+      ],
+      "specificity": "high",
+      "origin": "calibration_addendum",
+      "overlay_version": "1.0.0",
+      "rationale": "Names an observable historical residue of modulation without treating the trace as proof of an invisible cause."
+    },
+    {
+      "canonical_term": "structural incompletion",
+      "surface_forms": [
+        { "value": "structural incompletion", "relationship": "canonical" },
+        { "value": "structural incompletions", "relationship": "inflection" }
+      ],
+      "categories": ["topology_relation_and_change", "epistemology_evidence_and_guardrails"],
+      "scopes": [
+        "recommended_high_specificity_alternation",
+        "curated_architecture_alternation",
+        "defined_terms_alternation",
+        "comprehensive_named_phrases_alternation"
+      ],
+      "specificity": "high",
+      "origin": "calibration_addendum",
+      "overlay_version": "1.0.0",
+      "rationale": "Marks unresolved or non-closed relational structure while preserving methodological and evidential limits."
+    },
+    {
+      "canonical_term": "accessibility transition",
+      "surface_forms": [
+        { "value": "accessibility transition", "relationship": "canonical" },
+        { "value": "accessibility transitions", "relationship": "inflection" }
+      ],
+      "categories": ["phenomenology_attention_and_situation", "topology_relation_and_change"],
+      "scopes": [
+        "recommended_high_specificity_alternation",
+        "curated_architecture_alternation",
+        "defined_terms_alternation",
+        "comprehensive_named_phrases_alternation"
+      ],
+      "specificity": "high",
+      "origin": "calibration_addendum",
+      "overlay_version": "1.0.0",
+      "rationale": "Targets changes in what becomes available, latent, salient, withdrawn, returned, or no longer action-guiding."
+    }
+  ]
+}

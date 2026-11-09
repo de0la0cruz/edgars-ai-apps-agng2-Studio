@@ -1,0 +1,44 @@
+{
+  "schema": "AGNG_GBOTAR0_AIDE_GAP_CP_PROJECTION_V1",
+  "green": false,
+  "actuator": false,
+  "firstLine": "WF-CP residuals — not S13B archive glance",
+  "orderedKeys": [
+    {
+      "id": "GATE4",
+      "look": "n=2 LIVE_CHAIN_ID_AND_GENESIS; n=3 LATEST_COMMITTED_HEADER; n=4 LIGHT_CLIENT_TRUST; n=7 simulate+poststate; n=8 OWNER_APPROVED_LIVE_CHAIN_BOUND_RECORD",
+      "expectUnlessMeasuredOtherwise": "STILL BLOCKED",
+      "cite": ".context/a0/M_A0_GATE4_RECLASSIFIED_P1_CLOSED.20260902T0045Z.v1.json"
+    },
+    {
+      "id": "1813Z",
+      "look": "config/chain-start-permit.json",
+      "ifAbsent": "ABSENT — typed insufficiency; do not remint"
+    },
+    {
+      "id": "S13",
+      "look": "product LIVE ≠ Gate4 lift ≠ product GREEN"
+    },
+    {
+      "id": "S13A",
+      "look": "product LIVE; do not rewrite GENERATIONS.bind.json"
+    },
+    {
+      "id": "S13B",
+      "look": "LIVE+ADOPTED; board BOARD_REMEASURED_NOT_GREEN; no S13B-12"
+    },
+    {
+      "id": "S12",
+      "look": "APPROVED_ACTIVE v4 seated; policy VERIFIED_CANDIDATE_NOT_ACTIVE; not product GREEN"
+    },
+    {
+      "id": "S12A",
+      "look": "GREEN_HELD_NO_REMINT — no remint"
+    },
+    {
+      "id": "BODY_MATCH",
+      "look": "only if BODY_MATCH_REQUIRED + pins; else skip"
+    }
+  ],
+  "essay": false
+}

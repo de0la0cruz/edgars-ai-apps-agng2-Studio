@@ -1,0 +1,14 @@
+#!/bin/sh
+set -eu
+# Explicit successor; public bin/cerg and bin/cerg-s26 remain unchanged.
+package=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd -P)
+repo=$(CDPATH= cd -- "$package/../.." && pwd -P)
+expected_bootstrap=78c9ee56de690e0daca72cc7a0605dcf46c44e7c2fe6972b48de7aaa5f2ea23d
+observed_bootstrap=$(/usr/bin/shasum -a 256 "$package/bootstrap.py")
+if [ "${observed_bootstrap%% *}" != "$expected_bootstrap" ]; then
+  echo 'EXECUTABLE_BOOTSTRAP_DRIFT' >&2
+  exit 2
+fi
+exec "$repo/runtime/sector13-g-rag-op-constitutional-v2.6.1/env/bin/python" -I -B \
+  "$package/bootstrap.py" "$package/MANIFEST.v1.json" \
+  03da26cd28f0bc176db157f47d88cde371499b96a4c89732ae773c6ffec79d7f "$@"

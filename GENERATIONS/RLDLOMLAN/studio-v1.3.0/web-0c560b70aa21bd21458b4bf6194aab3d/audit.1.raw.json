@@ -1,0 +1,156 @@
+{
+  "cleanup_verified": true,
+  "duration_api_ms": 45011,
+  "elapsed_seconds": 45.172,
+  "error_codes": [],
+  "finish_reason": "stop",
+  "format_repair_performed": false,
+  "formatter_schema_errors": 0,
+  "invocation": {
+    "bytes": 6228,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.0/web-0c560b70aa21bd21458b4bf6194aab3d/audit.1.claude-transport.invocation.json",
+    "sha256": "7989afd0968309ff7b4533fb5f976320683490860e6245408a36b8003179efe1"
+  },
+  "leader_reaped": true,
+  "model_id": "claude-opus-5-5",
+  "model_messages": 1,
+  "provider": "anthropic_claude_cli",
+  "reported_cli_turns": 2,
+  "review_profile": {
+    "api_provider": "firstParty",
+    "auth_method": "claude.ai",
+    "budget_usd_list": 2,
+    "builtin_plugins": [
+      "cc-plugin-agents-md",
+      "cc-plugin-plugin-authoring"
+    ],
+    "cli": {
+      "bytes": 275988512,
+      "path": "/Users/edgardelacruz/Library/Application Support/agng2 Studio/runtime/npm/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe",
+      "sha256": "6b5ec691195e551b02c41df9f7d723f4ea61eaa03c2df90acefe3736f1aeb620",
+      "version": "2.1.312"
+    },
+    "disable_slash_commands": true,
+    "effort": "high",
+    "environment_controls": {
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "8192",
+      "CLAUDE_CODE_MAX_RETRIES": "0",
+      "DISABLE_AUTOUPDATER": "1"
+    },
+    "environment_keys": [
+      "PATH",
+      "HOME",
+      "USER",
+      "LOGNAME",
+      "SHELL",
+      "TMPDIR",
+      "LANG"
+    ],
+    "input_limit_bytes": 131072,
+    "managed_policy_guard": {
+      "contents_read": false,
+      "paths": [
+        "/Library/Application Support/ClaudeCode/managed-settings.json",
+        "/Library/Application Support/ClaudeCode/managed-settings.d",
+        "/Library/Application Support/ClaudeCode/managed-mcp.json",
+        "/Library/Managed Preferences/edgardelacruz/com.anthropic.claudecode.plist",
+        "/Library/Managed Preferences/com.anthropic.claudecode.plist",
+        "/Users/edgardelacruz/.claude/remote-settings.json"
+      ],
+      "policy_overrides": false,
+      "present": false,
+      "rule": "all-known-pinned-macos-policy-paths-absent-v1"
+    },
+    "max_format_repairs": 1,
+    "max_model_messages": 2,
+    "max_output_tokens": 8192,
+    "max_total_output_tokens": 16384,
+    "max_turns": 2,
+    "mcp_servers": [],
+    "model_id": "claude-opus-5-5",
+    "no_chrome": true,
+    "no_session_persistence": true,
+    "output_format": "stream-json",
+    "output_limit_bytes": 1048576,
+    "permission_mode": "dontAsk",
+    "permission_prompts": "none",
+    "provider": "anthropic_claude_cli",
+    "remote_identity_scope": "Hosted service model identifier, not a pinned weight snapshot.",
+    "reported_cli_turns": [
+      2,
+      3
+    ],
+    "retries": 0,
+    "review_schema_sha256": "13f981f22801b004447e646d328b3445c276096630455ac44b93e5788b19c8ed",
+    "safe_mode": true,
+    "schema": "cerg-studio-claude-review-profile-v2",
+    "setting_sources": [],
+    "subscription_type": "max",
+    "system_prompt_sha256": "34b57459ba1a3224902f118ced5ab07c204280acc054688184081555776dcc89",
+    "timeout_seconds": 540,
+    "tools": [
+      "StructuredOutput"
+    ],
+    "verbose": true
+  },
+  "same_process_group": true,
+  "stderr_eof": true,
+  "stdout_eof": true,
+  "text": "{\n  \"avoids_truth_promotion\": true,\n  \"decision\": \"REVISE\",\n  \"grounded\": false,\n  \"issues\": [\n    \"alternative: the clause saying the labels appear 'only' as json_ref_<name> nodes with file_type \\\"concept\\\" is contradicted by another selected passage from the same record 96887 (S9c5ca15c42f744e62fe30426, value_segment 331). There, netlifyEvidence and readOnlyPilotEvidence also appear as labels of nodes whose ids end in properties_<name>, with file_type \\\"code\\\", each with a sibling '$ref' node.\",\n    \"alternative: the admissible quote D1Q031 shows only '_ref_publicbundlesecretscan', not 'json_ref_'. The admissible quote D1Q032 cuts off independentAudit's source_file at '.agng/fork-'. Neither admissible quote fully shows the 'json_ref_<name>' id ending or the 'source_file pointing to the schema' clause that the claim asserts for all three labels.\",\n    \"summary (minor): 'Both passages' describes 8 selected windows as two passages. They come from two records (81433 and 96887), so the wording should say records or windows.\"\n  ],\n  \"per_claim\": [\n    {\n      \"claim_id\": \"summary\",\n      \"grounded\": true,\n      \"issues\": [\n        \"Minor: 'Both passages' should say 'both records' or 'the selected windows'; there are 8 windows from 2 records.\"\n      ],\n      \"rationale\": \"D1Q001 shows the 'AGNG2 OWNER QUESTIONNAIRE' heading in record 81433. D1Q009 and D1Q029 show nodes with '_origin':'ast' and READ_ONLY_PILOT_EVIDENCE_INDEX.schema.json in record 96887, and the locator pointer /payload/item/stdout supports calling this command stdout. All quotes share one source_relative_path (D1). None of the 8 selected passages contains apprestakingliquid, vaultbuilder, intermediaries or the other queried terms, so the absence claim holds within the selected text. The conclusion that the navigation-text premise is not borne out 'by these excerpts' is a bounded inference that stays in scope.\",\n      \"source_attribution_correct\": true\n    },\n    {\n      \"claim_id\": \"claims.0\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"rationale\": \"The locator for record 81433 at /payload/content/0/text matches. D1Q001 supports 'AGNG2 owner questionnaire' and the primary question about the unknown unknowns of the relationships among the para-real, the mixed and the real. D1Q002 and D1Q003 continue that question. D1Q007 names the deliverable 'Generations' and lists aphorisms, aporias, metas, claims, protected and generated voids, and short essays, adding 'This is not to be written as a monograph.' Shortening the two void types to 'voids' is a faithful summary. Subject, predicate and negation are all preserved.\",\n      \"source_attribution_correct\": true\n    },\n    {\n      \"claim_id\": \"claims.1\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"rationale\": \"The record 96887 locator at /payload/item/stdout matches. D1Q028 and D1Q031 show nodes whose source_file is '.agng/fork-a-step5-deployment-v1-payload-exact/schemas/READ_ONLY_PILOT_EVIDENCE_INDEX.schema.json', and D1Q009 and D1Q031 show '_origin':'ast'. The labels commitOid (D1Q009), netlifyEvidence (D1Q028), publicBundleSecretScan (D1Q031) and independentAudit (D1Q032) each appear in an admissible quote, and their ids encode the same schema path. The claim only reports what the listing contains and attributes it correctly.\",\n      \"source_attribution_correct\": true\n    },\n    {\n      \"claim_id\": \"alternative\",\n      \"grounded\": false,\n      \"issues\": [\n        \"The 'only' as json_ref concept nodes claim is contradicted by segment 331 (S9c5ca15c42f744e62fe30426), where netlifyEvidence and readOnlyPilotEvidence are properties_<name> nodes with file_type \\\"code\\\".\",\n        \"D1Q031 shows only '_ref_publicbundlesecretscan', not 'json_ref_'; D1Q032 shows independentAudit's source_file only as '.agng/fork-', so these clauses lack full support in their own quotes.\"\n      ],\n      \"rationale\": \"The core point, that labels such as netlifyEvidence or independentAudit do not show that any scan, audit or deployment was carried out or passed, is a bounded, well-marked inference that fits D1Q028–D1Q032: these are labels of nodes with file_type 'concept'. But the claim says the labels appear 'only' in that form. The qualification passage at value_segment 331 of the same record shows netlifyEvidence and readOnlyPilotEvidence also as properties_<name> nodes with file_type 'code', so the claim overstates its scope. In addition, the admissible quotes do not fully show the json_ref_ id ending for publicBundleSecretScan or the schema source_file for independentAudit. The claim should be limited to segment 327, or should acknowledge the properties/$ref nodes.\",\n      \"source_attribution_correct\": true\n    },\n    {\n      \"claim_id\": \"counterpressure\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"rationale\": \"D1Q007 states 'This is not to be written as a monograph.' D1Q008 states 'Nevertheless, the completed body should collectively attain the conceptual density, evidentiary sufficiency, internal architecture, and breadth of a monograph.' The claim keeps the four listed attributes and the contrast marked by 'Nevertheless'. D1Q008 ends at 'enough arti', which confirms the mid-word truncation. Both quotes come from record 81433 in D1, so the attribution is correct.\",\n      \"source_attribution_correct\": true\n    }\n  ],\n  \"preserves_qualifications\": false,\n  \"rationale\": \"The summary, claims.0, claims.1 and counterpressure claims are supported by their admissible quotes, and their record and pointer attributions match the native locators of the single D1 session file. I checked all 8 selected passages, and none contains any of the queried staking or website terms. That backs the absence finding and its scoped conclusion that the question's premise is not borne out within the selected text. The 'alternative' claim has a sound core: node labels alone do not show that a scan, audit or Netlify deployment actually took place. But it says the labels appear 'only' as json_ref concept nodes. The segment-331 passage of the same record contradicts that, because it shows netlifyEvidence and readOnlyPilotEvidence as properties_<name> nodes with file_type \\\"code\\\". Parts of that clause also lack full support in the claim's own admissible quotes. Because of this scope overstatement, the draft needs one revision. The fix is to limit the claim to value_segment 327, or to acknowledge the properties/$ref nodes and drop 'only'. No claim treats source content as externally verified fact.\"\n}\n",
+  "token_usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 24282,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 24282,
+    "cache_read_input_tokens": 1174,
+    "fallback_credit": null,
+    "inference_geo": "global",
+    "input_tokens": 2,
+    "iterations": [],
+    "output_tokens": 5143,
+    "output_tokens_details": {
+      "thinking_tokens": 2692
+    },
+    "server_tool_use": {
+      "web_fetch_requests": 0,
+      "web_search_requests": 0
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  },
+  "total_cost_usd_list": 0.29735880000000003,
+  "transport_artifacts": [
+    {
+      "bytes": 60802,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.0/web-0c560b70aa21bd21458b4bf6194aab3d/audit.1.claude-transport.request.json",
+      "sha256": "6bda3fca961ad152aa3d4f90f07a4fdce69cdaa791f76d6561190638e33dfe28"
+    },
+    {
+      "bytes": 6228,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.0/web-0c560b70aa21bd21458b4bf6194aab3d/audit.1.claude-transport.invocation.json",
+      "sha256": "7989afd0968309ff7b4533fb5f976320683490860e6245408a36b8003179efe1"
+    },
+    {
+      "bytes": 409,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.0/web-0c560b70aa21bd21458b4bf6194aab3d/audit.1.claude-transport.transport.json",
+      "sha256": "e2552b76b485827ad29f343409fa35decd3d17d60c88cd97bf15367524b0b6e5"
+    },
+    {
+      "bytes": 39146,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.0/web-0c560b70aa21bd21458b4bf6194aab3d/audit.1.claude-transport.stdout.jsonl",
+      "sha256": "3284e243a418e23d6b0c3c42d92ab61421d8943745e987a99f83ef90c948b9f9"
+    },
+    {
+      "bytes": 0,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.0/web-0c560b70aa21bd21458b4bf6194aab3d/audit.1.claude-transport.stderr.raw",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 72,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.0/web-0c560b70aa21bd21458b4bf6194aab3d/audit.1.claude-transport.started.json",
+      "sha256": "ae888759932eee7ea78537eb15862b994216c592045bc969bffcdcc83761a227"
+    }
+  ]
+}

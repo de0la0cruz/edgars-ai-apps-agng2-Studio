@@ -1,0 +1,25 @@
+{
+  "schema": "agng.sector13b.resource-admission-receipt.v1",
+  "admission_id": "example-not-live",
+  "host_profile_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+  "workload_profile_digest": "2222222222222222222222222222222222222222222222222222222222222222",
+  "phase": "SPARK_CATALYSIS",
+  "observed_at": "2026-08-31T00:00:00Z",
+  "measurements": {
+    "physical_memory_bytes": 17179869184,
+    "memory_pressure": "NORMAL",
+    "swap_used_bytes": 0,
+    "swap_delta_bytes": 0,
+    "free_disk_bytes": 100000000000,
+    "process_resident_bytes": 0,
+    "temporary_high_water_bytes": 0,
+    "thermal_state": "UNAVAILABLE"
+  },
+  "exclusive_locks": ["SPARK_CATALYSIS"],
+  "logical_ready": true,
+  "resource_ready": true,
+  "decision": "ADMIT",
+  "reason": "EXAMPLE_ONLY_NOT_A_PHYSICAL_HOST_MEASUREMENT",
+  "expires_at": "2026-08-31T00:05:00Z",
+  "record_digest": "3333333333333333333333333333333333333333333333333333333333333333"
+}

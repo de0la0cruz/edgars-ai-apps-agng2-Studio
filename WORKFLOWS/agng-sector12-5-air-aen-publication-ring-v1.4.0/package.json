@@ -1,0 +1,21 @@
+{
+  "name": "agng-sector12-5-air-aen-publication-ring",
+  "version": "1.4.0",
+  "description": "Fail-closed paced light-provider successor and package-bound live-header verifier",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "bin": {
+    "agng-sector12-5": "./src/cli.mjs"
+  },
+  "scripts": {
+    "test:node": "node --test tests/*.test.mjs",
+    "test:go": "GOCACHE=${TMPDIR:-/tmp}/agng-sector12-5-v1.4-go-cache go test ./...",
+    "test": "npm run test:node && npm run test:go",
+    "verify": "node scripts/verify-package.mjs",
+    "check": "npm test && npm run verify",
+    "manifest:write": "node scripts/generate-manifest.mjs"
+  }
+}

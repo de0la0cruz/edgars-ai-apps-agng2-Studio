@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.agng.local/sector14/1.0.0/commit-timing-receipt.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "assurance_profile", "slot_id", "root_id", "sequence", "attestation_digest", "signed_request_digest", "postcheck_receipt_digest", "previous_attestation_digest", "host_binding_digest", "runtime_binding_digest", "policy_digest", "deadline_monotonic_ns", "signed_observed_monotonic_ns", "observed_monotonic_ns", "interval_ns", "allowed_lateness_ns", "missed_intervals", "next_deadline_monotonic_ns", "state"],
+  "properties": {
+    "schema": {"const": "agng.sector14.commit-timing-receipt.v1"},
+    "assurance_profile": {"const": "HOST_ASSISTED_HARDWARE_BACKED_ATTESTATION_NOT_CONFIDENTIAL_TEE"},
+    "slot_id": {"type": "string", "pattern": "^hourly:[A-Za-z0-9._:-]{1,120}$"},
+    "root_id": {"enum": ["A0", "C0", "G0"]},
+    "sequence": {"$ref": "#/$defs/decimal"},
+    "attestation_digest": {"$ref": "#/$defs/digest"},
+    "signed_request_digest": {"$ref": "#/$defs/digest"},
+    "postcheck_receipt_digest": {"$ref": "#/$defs/digest"},
+    "previous_attestation_digest": {"oneOf": [{"const": "GENESIS"}, {"$ref": "#/$defs/digest"}]},
+    "host_binding_digest": {"$ref": "#/$defs/digest"},
+    "runtime_binding_digest": {"$ref": "#/$defs/digest"},
+    "policy_digest": {"$ref": "#/$defs/digest"},
+    "deadline_monotonic_ns": {"$ref": "#/$defs/decimal"},
+    "signed_observed_monotonic_ns": {"$ref": "#/$defs/decimal"},
+    "observed_monotonic_ns": {"$ref": "#/$defs/decimal"},
+    "interval_ns": {"$ref": "#/$defs/decimal"},
+    "allowed_lateness_ns": {"$ref": "#/$defs/decimal"},
+    "missed_intervals": {"type": "string", "pattern": "^[1-9][0-9]*$"},
+    "next_deadline_monotonic_ns": {"$ref": "#/$defs/decimal"},
+    "state": {"const": "LOCAL_HW_RED_COMMIT_DEADLINE_EXPIRED"}
+  },
+  "$defs": {
+    "digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "decimal": {"type": "string", "pattern": "^(0|[1-9][0-9]*)$"}
+  }
+}

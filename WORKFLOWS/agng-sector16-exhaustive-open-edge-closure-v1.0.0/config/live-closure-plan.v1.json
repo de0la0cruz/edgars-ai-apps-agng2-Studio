@@ -1,0 +1,36 @@
+{
+  "schema": "agng.sector16.live-closure-plan.v1",
+  "protocol": "AGNG-SECTOR16-EXHAUSTIVE-OPEN-EDGE-CLOSURE/1.0.0",
+  "success_token": "LIVE_SECTOR16_ALL_104_TERMINAL_GREEN",
+  "failure_prefix": "BLOCKED_SECTOR16_",
+  "phases": [
+    {"ordinal":0,"id":"PACKAGE_VERIFY","office":"M-GX","requires":[],"produces":["package_verification_receipt"]},
+    {"ordinal":1,"id":"LIVE_BIND","office":"MINI/C0","requires":["PACKAGE_VERIFY"],"produces":["live_bindings_receipt"]},
+    {"ordinal":2,"id":"INVENTORY_COMPILE","office":"MINI/C0","requires":["LIVE_BIND"],"produces":["104_row_work_graph"]},
+    {"ordinal":3,"id":"PARENT_STATUS_RECONCILE","office":"MINI/A0","requires":["LIVE_BIND"],"produces":["parent_status_receipt"]},
+    {"ordinal":4,"id":"OWNER_BATCH_RATIFY","office":"OWNER_PLUS_MINI_ROOTS","requires":["INVENTORY_COMPILE","PARENT_STATUS_RECONCILE"],"produces":["owner_decision_receipt"]},
+    {"ordinal":5,"id":"BOUNDED_EVIDENCE_SWEEP","office":"MINI/C0","requires":["OWNER_BATCH_RATIFY"],"produces":["live_read_results","live_diff_results"]},
+    {"ordinal":6,"id":"MEASUREMENT_CANARIES","office":"MINI/C0","requires":["OWNER_BATCH_RATIFY"],"produces":["yield_receipt","concurrency_receipt","writer_receipt","review_budget_receipt"]},
+    {"ordinal":7,"id":"SUCCESSOR_ARTIFACTS","office":"MINI/G0","requires":["BOUNDED_EVIDENCE_SWEEP","MEASUREMENT_CANARIES"],"produces":["source_index_successor","D002","closure_register_successor"]},
+    {"ordinal":8,"id":"ROW_CLOSEOUT","office":"MINI/C0","requires":["SUCCESSOR_ARTIFACTS"],"produces":["104_row_results"]},
+    {"ordinal":9,"id":"INDEPENDENT_AUDIT","office":"MINI/A0","requires":["ROW_CLOSEOUT"],"produces":["negative_test_receipt","coverage_audit_receipt"]},
+    {"ordinal":10,"id":"DURABLE_REGISTER","office":"MINI/G0","requires":["INDEPENDENT_AUDIT"],"produces":["durable_closeout_digest"]},
+    {"ordinal":11,"id":"AEN_FINALIZE","office":"MINI_ROOTS","requires":["DURABLE_REGISTER"],"produces":["aen_finality_receipt"]},
+    {"ordinal":12,"id":"SESSION_ADOPT","office":"MINI/C0","requires":["AEN_FINALIZE"],"produces":["lane_adoption_receipts"]},
+    {"ordinal":13,"id":"GREEN_ASSERT","office":"MINI/A0","requires":["SESSION_ADOPT"],"produces":["live_sector16_receipt"]}
+  ],
+  "green_predicates": [
+    "all 104 inventory row IDs appear exactly once",
+    "every row has a terminal disposition and evidence receipt",
+    "open_count, deferred_count, conflict_count, and failure_count are zero",
+    "all live reads and diffs are source-positioned and digest-bound",
+    "every permanent aporia remains visible and non-actionable",
+    "every successor artifact preserves immutable ancestry",
+    "no source or registry artifact was rewritten in place",
+    "no public posting hold was lifted",
+    "no Air or child lane gained approval, signing, or durable-write authority",
+    "current AEN finality is independently verified",
+    "each adopted live session acknowledges the exact Sector 16 digest",
+    "M-GX is retired after installation"
+  ]
+}

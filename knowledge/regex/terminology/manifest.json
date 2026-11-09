@@ -1,0 +1,56 @@
+{
+  "schema_version": "agng-terminology-manifest-v1",
+  "base_database_sha256": "6282609efd8f88126b6cf4d7b81e82fa49b95d1125a98b21f51aacde7c5ee9d9",
+  "provenance_note": "Versioned source-governed terminology layers composed after the immutable base and field-modulation calibration overlay.",
+  "components": [
+    {
+      "component_id": "agng-seed-corpus-terminology-v1",
+      "component_version": "1.0.0",
+      "component_kind": "seed_terminology",
+      "filename": "seed-corpus-terminology.v1.json",
+      "sha256": "1f9e24984d81237bda1f3fc4832f74d25d1e92d3c8a5d0d24abb6fc05be69f34",
+      "bytes": 3657721,
+      "composition_order": 20,
+      "default_enabled": true,
+      "depends_on": [
+        "base:6282609efd8f88126b6cf4d7b81e82fa49b95d1125a98b21f51aacde7c5ee9d9",
+        "overlay:field-modulation:1.0.0:dfca8ee43152842d121d5711e53412a5ac7e3fbf101093545f9ab1da63225457"
+      ]
+    },
+    {
+      "component_id": "agng-corpus17-critical-terminology-v1",
+      "component_version": "1.0.0",
+      "component_kind": "critical_correction",
+      "filename": "corpus17-critical-terminology.v1.json",
+      "sha256": "329a03ef0570656963ed15dadb2af3eaa49eea1b2c1127d1ccbd1dd7d0cef519",
+      "bytes": 193983,
+      "composition_order": 30,
+      "default_enabled": true,
+      "depends_on": [
+        "base:6282609efd8f88126b6cf4d7b81e82fa49b95d1125a98b21f51aacde7c5ee9d9",
+        "overlay:field-modulation:1.0.0:dfca8ee43152842d121d5711e53412a5ac7e3fbf101093545f9ab1da63225457",
+        "component:agng-seed-corpus-terminology-v1:1.0.0:1f9e24984d81237bda1f3fc4832f74d25d1e92d3c8a5d0d24abb6fc05be69f34"
+      ],
+      "supporting_artifacts": [
+        {
+          "key": "rhizomic_crosslinks",
+          "filename": "supporting/corpus17_rhizomic_crosslinks.json",
+          "sha256": "40e72ee744d240adca3cc325547100c6eb40f288d5f83f7051394b1bb7933f4f",
+          "bytes": 94895
+        },
+        {
+          "key": "explicit_relation_graph",
+          "filename": "supporting/corpus17_explicit_relation_graph.json",
+          "sha256": "4557ef651800ce44e0187d50a515d5af31b8990450a080785a86ac61f169c4eb",
+          "bytes": 254004
+        },
+        {
+          "key": "document_overlap",
+          "filename": "supporting/corpus17_document_overlap.json",
+          "sha256": "71afb7752ca6bb746d88165ad5b419a1204819b219038f16c3f1af0d1bda5743",
+          "bytes": 2612
+        }
+      ]
+    }
+  ]
+}

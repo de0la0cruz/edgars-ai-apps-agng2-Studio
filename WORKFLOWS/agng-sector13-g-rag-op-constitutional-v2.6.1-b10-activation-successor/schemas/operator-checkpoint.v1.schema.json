@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:sector13:operator-checkpoint:1",
+  "title": "Immutable B9 operator checkpoint",
+  "description": "Internally emitted checkpoint. Its stage and waits are re-derived on every read.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "run_id",
+    "wave_set_id",
+    "case_id",
+    "plan",
+    "case",
+    "output_root",
+    "previous_checkpoint",
+    "evidence",
+    "stage",
+    "waits",
+    "result_ready",
+    "effects_performed",
+    "green",
+    "live",
+    "state_digest"
+  ],
+  "properties": {
+    "schema": { "const": "agng.sector13.operator-checkpoint.v1" },
+    "run_id": { "type": "string", "minLength": 1 },
+    "wave_set_id": { "type": "string", "minLength": 1 },
+    "case_id": { "type": "string", "minLength": 1 },
+    "plan": {
+      "allOf": [
+        { "$ref": "#/$defs/artifactRef" },
+        {
+          "type": "object",
+          "required": ["canonical_digest"],
+          "properties": { "canonical_digest": { "type": "string", "pattern": "^[a-f0-9]{64}$" } }
+        }
+      ]
+    },
+    "case": { "$ref": "#/$defs/artifactRef" },
+    "output_root": { "type": "string", "pattern": "^/" },
+    "previous_checkpoint": { "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/artifactRef" }] },
+    "evidence": { "type": "object" },
+    "stage": {
+      "enum": [
+        "PLAN_READY",
+        "ADMITTED_WAITING_RESULTS",
+        "EVIDENCE_BARRIER_CLOSED_WAITING_CANDIDATE",
+        "CANDIDATE_READY_WAITING_AUDIT",
+        "AUDIT_PASSED_WAITING_REGISTRATION",
+        "COMPLETE"
+      ]
+    },
+    "waits": { "type": "array", "uniqueItems": true, "items": { "type": "string" } },
+    "result_ready": { "type": "boolean" },
+    "effects_performed": { "const": false },
+    "green": { "const": false },
+    "live": { "const": false },
+    "state_digest": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+  },
+  "$defs": {
+    "artifactRef": {
+      "type": "object",
+      "required": ["path", "sha256", "bytes"],
+      "properties": {
+        "path": { "type": "string", "pattern": "^/" },
+        "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "bytes": { "type": "integer", "minimum": 0 }
+      }
+    }
+  }
+}

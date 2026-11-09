@@ -1,0 +1,197 @@
+diff --git a/lib/plugins_core/blobs_upload/index.js b/lib/plugins_core/blobs_upload/index.js
+--- a/lib/plugins_core/blobs_upload/index.js
++++ b/lib/plugins_core/blobs_upload/index.js
+@@ -1,10 +1,145 @@
+ import { getDeployStore } from '@netlify/blobs';
++import { createHash } from 'node:crypto';
+ import { inspect } from 'node:util';
+ import pMap from 'p-map';
+ import { DEFAULT_API_HOST } from '../../core/normalize_flags.js';
+ import { logError } from '../../log/logger.js';
+ import { getFileWithMetadata, getKeysToUpload, scanForBlobs } from '../../utils/blobs.js';
+ import { getBlobs } from '../../utils/frameworks_api.js';
++export const AGNG_FROZEN_BLOB_UPLOAD_V1 = 'AGNG_FROZEN_BLOB_UPLOAD_V1';
++export const AGNG_DEFAULT_BLOB_UPLOAD_DISABLED_V1 = 'AGNG_DEFAULT_BLOB_UPLOAD_DISABLED_V1';
++const FROZEN_BLOB_ENTRY_KEYS = ['data', 'key', 'metadata', 'semanticKey', 'sha256'];
++const FROZEN_BLOB_STORE_OPTION_KEYS = ['apiURL', 'deployID', 'region', 'siteID', 'token'];
++const FROZEN_BLOB_SEMANTIC_KEYS = Object.freeze([
++    '/_global-error',
++    '/_not-found',
++    '/about',
++    '/auth/callback',
++    '/confirmation',
++    '/index',
++    '/method',
++    '/privacy',
++    '/recovery',
++    '/sign-in',
++    '/sign-up',
++    '/status',
++    '/terms',
++    '404.html',
++    '500.html',
++]);
++const MAX_FROZEN_BLOB_BYTES = 128 * 1024;
++const MAX_FROZEN_BLOBS_TOTAL_BYTES = 2 * 1024 * 1024;
++const SHA256_PATTERN = /^[0-9a-f]{64}$/u;
++const BASE64URL_PATTERN = /^[A-Za-z0-9_-]+$/u;
++const failFrozenBlobUpload = (code) => {
++    throw new Error(`agng-netlify-build-frozen-blobs:${code}`);
++};
++const isExactPlainObject = (value, expectedKeys) => {
++    if (value === null || typeof value !== 'object' || Object.getPrototypeOf(value) !== Object.prototype) {
++        return false;
++    }
++    const ownKeys = Reflect.ownKeys(value);
++    if (ownKeys.some((key) => typeof key !== 'string') || ownKeys.length !== expectedKeys.length) {
++        return false;
++    }
++    const actualKeys = ownKeys.toSorted();
++    const sortedExpectedKeys = expectedKeys.toSorted();
++    return actualKeys.every((key, index) => key === sortedExpectedKeys[index]) &&
++        expectedKeys.every((key) => {
++            const descriptor = Object.getOwnPropertyDescriptor(value, key);
++            return descriptor !== undefined && Object.hasOwn(descriptor, 'value') && descriptor.enumerable;
++        });
++};
++const validateStoreOptions = (storeOptions) => {
++    if (!isExactPlainObject(storeOptions, FROZEN_BLOB_STORE_OPTION_KEYS)) {
++        failFrozenBlobUpload('store-options-invalid');
++    }
++    if (typeof storeOptions.apiURL !== 'string') {
++        failFrozenBlobUpload('store-options-invalid');
++    }
++    let apiURL;
++    try {
++        apiURL = new URL(storeOptions.apiURL);
++    }
++    catch {
++        failFrozenBlobUpload('store-options-invalid');
++    }
++    if (apiURL.href !== 'https://api.netlify.com/' ||
++        storeOptions.region !== 'us-east-2' ||
++        typeof storeOptions.deployID !== 'string' || !/^[0-9a-f]{24}$/u.test(storeOptions.deployID) ||
++        typeof storeOptions.siteID !== 'string' || !/^[0-9a-f]{8}-[0-9a-f]{4}-[1-5][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/u.test(storeOptions.siteID) ||
++        typeof storeOptions.token !== 'string' || !/^[A-Za-z0-9_-]{40}$/u.test(storeOptions.token)) {
++        failFrozenBlobUpload('store-options-invalid');
++    }
++};
++const validateFrozenEntries = (entries) => {
++    if (!Array.isArray(entries) || !Object.isFrozen(entries)) {
++        failFrozenBlobUpload('entries-invalid');
++    }
++    const keys = new Set();
++    const semanticKeys = new Set();
++    let totalBytes = 0;
++    for (const entry of entries) {
++        if (!isExactPlainObject(entry, FROZEN_BLOB_ENTRY_KEYS) || !Object.isFrozen(entry)) {
++            failFrozenBlobUpload('entry-invalid');
++        }
++        if (typeof entry.key !== 'string' || !BASE64URL_PATTERN.test(entry.key)) {
++            failFrozenBlobUpload('entry-key-invalid');
++        }
++        if (typeof entry.semanticKey !== 'string' || entry.semanticKey.length === 0) {
++            failFrozenBlobUpload('entry-semantic-key-invalid');
++        }
++        const decodedKey = Buffer.from(entry.key, 'base64url');
++        if (decodedKey.toString('base64url') !== entry.key ||
++            !Buffer.from(entry.semanticKey, 'utf8').equals(decodedKey)) {
++            failFrozenBlobUpload('entry-key-mapping-invalid');
++        }
++        if (keys.has(entry.key) || semanticKeys.has(entry.semanticKey)) {
++            failFrozenBlobUpload('entry-duplicate');
++        }
++        keys.add(entry.key);
++        semanticKeys.add(entry.semanticKey);
++        if (!Buffer.isBuffer(entry.data)) {
++            failFrozenBlobUpload('entry-data-invalid');
++        }
++        if (entry.data.length > MAX_FROZEN_BLOB_BYTES) {
++            failFrozenBlobUpload('entry-data-too-large');
++        }
++        totalBytes += entry.data.length;
++        if (!isExactPlainObject(entry.metadata, []) || !Object.isFrozen(entry.metadata)) {
++            failFrozenBlobUpload('entry-metadata-invalid');
++        }
++        if (typeof entry.sha256 !== 'string' || !SHA256_PATTERN.test(entry.sha256)) {
++            failFrozenBlobUpload('entry-sha256-invalid');
++        }
++    }
++    if (totalBytes > MAX_FROZEN_BLOBS_TOTAL_BYTES) {
++        failFrozenBlobUpload('entries-total-too-large');
++    }
++    if (entries.length !== 0 &&
++        (entries.length !== FROZEN_BLOB_SEMANTIC_KEYS.length ||
++            FROZEN_BLOB_SEMANTIC_KEYS.some((semanticKey) => !semanticKeys.has(semanticKey)))) {
++        failFrozenBlobUpload('entries-inventory-invalid');
++    }
++};
++export const uploadFrozenBlobs = async (entries, storeOptions) => {
++    validateFrozenEntries(entries);
++    if (entries.length === 0) {
++        return;
++    }
++    validateStoreOptions(storeOptions);
++    const uploads = entries.map(({ data, key, sha256 }) => {
++        if (createHash('sha256').update(data).digest('hex') !== sha256) {
++            failFrozenBlobUpload('entry-sha256-mismatch');
++        }
++        return Object.freeze({ body: new Blob([data]), key });
++    });
++    const blobStore = getDeployStore(storeOptions);
++    for (const { body, key } of uploads) {
++        await blobStore.set(key, body, { metadata: {} });
++    }
++};
+ const coreStep = async function ({ logs, deployId, buildDir, packagePath, constants: { SITE_ID, NETLIFY_API_TOKEN, NETLIFY_API_HOST }, systemLog, }) {
++    throw new Error('agng-netlify-build-default-blob-upload-disabled');
+     // This should never happen due to the condition check
+     if (!deployId || !NETLIFY_API_TOKEN) {
+@@ -58,3 +193,3 @@ const coreStep = async function ({ logs, deployId, buildDir, packagePath, constan
+ };
+-const deployAndBlobsPresent = async ({ deployId, buildDir, packagePath, constants: { NETLIFY_API_TOKEN }, }) => Boolean(NETLIFY_API_TOKEN && deployId && (await scanForBlobs(buildDir, packagePath)));
++const deployAndBlobsPresent = async () => false;
+ export const uploadBlobs = {
+diff --git a/lib/index.js b/lib/index.js
+--- a/lib/index.js
++++ b/lib/index.js
+@@ -3,5 +3,6 @@ export { getVersion } from './utils/json.js';
+ // actual main types
+ export { startDev } from './core/dev.js';
+ export { runCoreSteps } from './steps/run_core_steps.js';
++export { AGNG_DEFAULT_BLOB_UPLOAD_DISABLED_V1, AGNG_FROZEN_BLOB_UPLOAD_V1, uploadFrozenBlobs } from './plugins_core/blobs_upload/index.js';
+ // default export the buildSite function
+ export default buildSite;
+diff --git a/lib/plugins_core/blobs_upload/index.d.ts b/lib/plugins_core/blobs_upload/index.d.ts
+--- a/lib/plugins_core/blobs_upload/index.d.ts
++++ b/lib/plugins_core/blobs_upload/index.d.ts
+@@ -1,2 +1,19 @@
+ import { type CoreStep } from '../types.js';
++export declare const AGNG_DEFAULT_BLOB_UPLOAD_DISABLED_V1: "AGNG_DEFAULT_BLOB_UPLOAD_DISABLED_V1";
++export declare const AGNG_FROZEN_BLOB_UPLOAD_V1: "AGNG_FROZEN_BLOB_UPLOAD_V1";
++export type FrozenBlobEntry = Readonly<{
++    data: Buffer;
++    key: string;
++    metadata: Readonly<Record<PropertyKey, never>>;
++    semanticKey: string;
++    sha256: string;
++}>;
++export type FrozenBlobStoreOptions = Readonly<{
++    apiURL: string;
++    deployID: string;
++    region: 'us-east-2';
++    siteID: string;
++    token: string;
++}>;
++export declare const uploadFrozenBlobs: (entries: readonly FrozenBlobEntry[], storeOptions: FrozenBlobStoreOptions) => Promise<void>;
+ export declare const uploadBlobs: CoreStep;
+diff --git a/lib/index.d.ts b/lib/index.d.ts
+--- a/lib/index.d.ts
++++ b/lib/index.d.ts
+@@ -11,4 +11,6 @@ export type { NetlifyPluginUtils } from './types/options/netlify_plugin_utils.js
+ export type { ListedFunction, ListedFunctionFile } from './types/options/netlify_plugin_functions_util.js';
+ export { startDev } from './core/dev.js';
+ export { runCoreSteps } from './steps/run_core_steps.js';
++export { AGNG_DEFAULT_BLOB_UPLOAD_DISABLED_V1, AGNG_FROZEN_BLOB_UPLOAD_V1, uploadFrozenBlobs } from './plugins_core/blobs_upload/index.js';
++export type { FrozenBlobEntry, FrozenBlobStoreOptions } from './plugins_core/blobs_upload/index.js';
+ export default buildSite;

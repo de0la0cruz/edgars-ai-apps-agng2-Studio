@@ -1,0 +1,35 @@
+{
+  "schema": "agng.s26.agng3z-successor-audit-contract.v2",
+  "run_id": "agng3z-gothic-20261001T170600Z",
+  "designated_root": "A0",
+  "audit_task": "task_3ae5e74f7e84412c815c5674cdba47df",
+  "scope": "Changed offline successor and frozen input candidate; not repeat of predecessor audit; not live runtime or result approval",
+  "semantic_result_exists": false,
+  "criteria": [
+    "Verify Owner work-package and remote disclosure approvals independently; distinguish authorization from current resource, custody and external gate clearance.",
+    "Rehash changed manifest, all predecessor closures, old audit/bind and immutable STOP; no predecessor or source mutation.",
+    "Verify local source custody is not misrepresented as local-only processing; old B10 contract remains unchanged and new schema namespace is explicit.",
+    "Verify exact source-native UTF8 byte spans with H4 verifier; all Generations bytes covered; no semantic relevance or whole-archive coverage claim from lexical metadata.",
+    "Assess whether the all-paragraph selection and bounded external historical notes are sufficient and lawful for the Owner's question; note abstract-only references and corpus/refinement separation.",
+    "Independently classify missing Registry, Exchange, ASTSP and SSE producers. Do not convert descriptor validation into execution or supply a fake five-path barrier.",
+    "Inspect Spark 3.5.7 process/lifecycle/rank preservation wiring; it is unexecuted, not a live Spark result.",
+    "Inspect exact runtime/disclosure/account-terms/budget/EDC/M06/dependency bindings and fixed HTTPS boundary before any provider effect; no automatic retry after uncertain invocation.",
+    "Check intent-before-call, raw-before-postchecks, partial failure preservation, conflict handling and M07 release reconciliation requirements.",
+    "Run offline tests and unchanged regressions; report coverage limits, not a live end-to-end PASS.",
+    "Return a typed independent audit with exact unresolved items. Candidate-only safety findings must not authorize generation while producer or admission gaps remain."
+  ],
+  "future_result_audit": [
+    "At least 25 substantive interlinked entries across all seven Owner forms; compact essays; no stock prose.",
+    "Corpus judgments cite exact selected revisions and spans; historical claims cite admitted historical references; influence is never inferred merely from resemblance.",
+    "Historical Gothic meanings and discontinuities remain distinct, contemporary Goth peripheral, no forced identification of AG:NG as Gothic.",
+    "Preserve qualifiers, contrary passages, alternatives, epistemic status and protected versus generated voids.",
+    "Require actual five-lens results, component coverage, real measured usage/budget, source/Registry invariance, and observed release.",
+    "Stop at audited noncanonical Owner-review result; no export or product activation."
+  ],
+  "passClaimed": false,
+  "admitted": false,
+  "integrated": false,
+  "green": false,
+  "live": false,
+  "path1Hold": true
+}

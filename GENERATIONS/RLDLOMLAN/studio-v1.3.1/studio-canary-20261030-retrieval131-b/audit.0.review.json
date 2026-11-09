@@ -1,0 +1,63 @@
+{
+  "candidate": {
+    "bytes": 10610,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-b/candidate.final.json",
+    "sha256": "a5460b331cc85b3b61d17f4bf4a54e95fcb43bc1a73d5477b27440938d88cfef"
+  },
+  "raw": {
+    "bytes": 11929,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.1/studio-canary-20261030-retrieval131-b/audit.0.raw.json",
+    "sha256": "67799f5c1e44c21e8abf2601f120106ca1413b8cac81d32491d37be927f6e4de"
+  },
+  "review": {
+    "avoids_truth_promotion": true,
+    "decision": "REVISE",
+    "grounded": false,
+    "issues": [
+      "alternative: The conclusion 'the diagrams would not apply D2's concept' does not follow from the quoted reasons. D1Q007 only rules out a mathematical-topology claim. D2Q002 describes topologicratics as change in the structure of possible relations, not as mathematical topology. So D1's disclaimer has no bearing on whether the diagrams apply D2's concept, and the 'by contrast' framing sets up a contrast the quotes don't support.",
+      "alternative: D3Q004's 'Tree(3) is an edition title, not a mathematical result' is about the edition title. It says nothing about the word 'topology', so it can't support the claim that the sources are linked 'only by vocabulary' through 'topology'."
+    ],
+    "per_claim": [
+      {
+        "claim_id": "summary",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q003 states 'trace returning into possibility and judgment', which matches the D1 clause in the right direction. D3Q002 states 'action returning through trace to possibility and discernment', which matches 'action returning through trace'. D2Q002 states that topologicratics 'names change in the structure of possible relations ... rather than movement inside a fixed topology', which the claim reproduces accurately. D4Q005, from OCR, reads 'source graph is cyclic', and the claim notes the OCR may be wrong. The opening inference that return appears as a diagram relation rather than a defined concept is limited to 'these selected passages' and is a plausible reading of D1/D3. No visual relationships are taken from the image. Every source named is cited.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.0",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q003 and D1Q004 together read '...trace returning into possibility and judgment, and other-person response entering that return', which supports the first sentence. Calling Panel A 'a trace returning' picks out one of the several relations Panel A shows, but it doesn't contradict the source. D1Q004 states 'Return can distort, and release remains possible', which supports 'It adds that return can distort and that release remains possible'. The attribution to D1's alt text in the README path is correct.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.1",
+        "grounded": true,
+        "issues": [],
+        "rationale": "The claim restates D2Q002 almost word for word: 'Within the frozen source boundary, topologicratics names change in the structure of possible relations, stable states, and future paths rather than movement inside a fixed topology.' The subject, the predicate, the 'rather than' contrast and the frozen-boundary qualification are all kept. The attribution to the D2 .pages source is correct.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "alternative",
+        "grounded": false,
+        "issues": [
+          "The final clause, 'the diagrams would not apply D2's concept', is unsupported. D1Q007 disclaims only mathematical topology, and D2Q002's concept is not framed as mathematical, so the disclaimer doesn't bear on whether the diagrams apply D2's concept.",
+          "D3Q004's Tree(3) disclaimer is about the edition title, not 'topology', so it doesn't support the idea of a merely lexical 'topology' link."
+        ],
+        "rationale": "The individual reports are accurate. D1Q007 says 'Generated semantic reconstruction. No mathematical topology ... claim'. D3Q004 says 'Tree(3) is an edition title, not a mathematical result'. D2Q002 gives the topologicratics definition. The inference built on them doesn't follow. Ruling out a mathematical-topology claim and a mathematical reading of a title doesn't show that a diagram fails to apply a non-mathematical concept about relational structure. The 'by contrast' framing sets D2 against disclaimers that concern a different kind of claim. The conclusion therefore stretches the scope of the quoted disclaimers without its own quoted support.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "counterpressure",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q004 says 'Return can distort', which directly supports 'D1 says return can distort'. D2Q003 says D2 preserves 'an unresolved aporia' about whether time ruptures. D2Q005 says 'no disagreement is harmonized'. D2Q001 says SOURCE_EXPLICIT means 'source-backed inside the frozen run boundary; it does not mean universally true'. The claim reports each of these faithfully and correctly says D2's aporia is about time rupture, not about return. The framing inference, that the sources' own caveats limit a smooth-feedback reading, is plausible and limited in scope, resting mainly on D1's direct statement about return.",
+        "source_attribution_correct": true
+      }
+    ],
+    "preserves_qualifications": true,
+    "rationale": "I checked each claim against only its admissible quotes. The summary, claims.0, claims.1 and counterpressure report their quoted relationships accurately and attribute them to the right sources. The direction of 'trace returning into possibility and judgment' in D1, 'action returning through trace' in D3, and 'rather than movement inside a fixed topology' in D2 is preserved. The OCR caveat for D4 is kept, and the frozen-boundary, unresolved-aporia and 'can distort' qualifications are all retained. The alternative claim fails. It is hedged ('may', 'on this reading'), but its conclusion depends on two disclaimers that don't concern D2's concept. D1 disclaims mathematical topology, and D3 disclaims a mathematical reading of the Tree(3) title. D2's topologicratics is a non-mathematical concept about relational structure, so neither disclaimer shows the diagrams don't apply it. That clause stretches a narrow disclaimer into a general one and lacks its own quoted support. Because one claim is unsupported, the decision is REVISE."
+  }
+}

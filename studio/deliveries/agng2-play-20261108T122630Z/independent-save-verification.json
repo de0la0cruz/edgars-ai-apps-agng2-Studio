@@ -1,0 +1,18 @@
+[
+  {
+    "destination": "/Users/edgardelacruz/Desktop/agng2/AGNG2 Play - 20261108T122630Z",
+    "manifest_files_checked": 44,
+    "errors": [],
+    "archive_verified": true,
+    "native_signature_exit": 0,
+    "native_signature_stderr": ""
+  },
+  {
+    "destination": "/Users/edgardelacruz/Library/Mobile Documents/com~apple~CloudDocs/AGNG2/AGNG2 Play - 20261108T122630Z",
+    "manifest_files_checked": 44,
+    "errors": [],
+    "archive_verified": true,
+    "native_signature_exit": 1,
+    "native_signature_stderr": "/Users/edgardelacruz/Library/Mobile Documents/com~apple~CloudDocs/AGNG2/AGNG2 Play - 20261108T122630Z/AGNG2 Play/AGNG Play.app: resource fork, Finder information, or similar detritus not allowed"
+  }
+]

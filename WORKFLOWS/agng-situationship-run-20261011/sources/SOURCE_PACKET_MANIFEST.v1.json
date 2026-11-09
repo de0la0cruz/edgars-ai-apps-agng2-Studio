@@ -1,0 +1,99 @@
+{
+  "schema": "agng.situationship.source-packet-manifest/1.0",
+  "run": "agng-situationship",
+  "created_at": "2026-10-11T14:56:49.666Z",
+  "root": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/sources",
+  "artifacts": [
+    {
+      "path": "ARCHIVE_METADATA_INVENTORY.v1.json",
+      "bytes": 16115,
+      "sha256": "1e064fff9a8b1a39daea82db604c4bdc76900564abae7d25784324ea2a710b1d"
+    },
+    {
+      "path": "COVERAGE_AND_SEARCH.v1.json",
+      "bytes": 4851,
+      "sha256": "0b0328e661c6225688ba3b030a09f553af1137a59e0ee298d14b7265c0e90f9a"
+    },
+    {
+      "path": "EXCLUDED_UNRESOLVED.v1.json",
+      "bytes": 7213,
+      "sha256": "457090392ea2cd33c452f20bcfce4cc6fb4fe7f17d6029ab3fcf9cfce6fe0f1e"
+    },
+    {
+      "path": "EXTERNAL_EXCERPTS.v1.json",
+      "bytes": 10327,
+      "sha256": "7f334bb06a29651512368fed6da26aacbcc3fc6b7fac83e07198f2b87572fea9"
+    },
+    {
+      "path": "G-AUDIT.v1.json",
+      "bytes": 3397,
+      "sha256": "c4b42664a6a64e0e5eed4d5a1285ed38a9eeda1fa524cbe7de5f26035b5b14ae"
+    },
+    {
+      "path": "OPERATOR_WINDOW.v1.json",
+      "bytes": 2902,
+      "sha256": "bffc8d12169fad59fa25bce812e528959cca8c312c8db4831b0ba2726b0072da"
+    },
+    {
+      "path": "R-AUDIT.v1.json",
+      "bytes": 3703,
+      "sha256": "871c58d326d85ae207b76d8867ce1e98d072be6d02894e23598fb63c6384d971"
+    },
+    {
+      "path": "SELECTED_WINDOWS.v1.json",
+      "bytes": 12099,
+      "sha256": "ab7cacb9a6b391bb6b98638bb5f77e3c0f1034a55db7531a2d642abc63ce7a33"
+    },
+    {
+      "path": "SOURCE_ADMISSIONS.v1.json",
+      "bytes": 51872,
+      "sha256": "d9deb6d5ee19c08ca670442f02b5543c9b05b3d8a571265bb73b292a4acaca32"
+    },
+    {
+      "path": "SOURCE_CHECKS.v1.json",
+      "bytes": 1791,
+      "sha256": "2d7a837400c3d1c184f7d21f3d7889d76efb7f8ed5984bde77783dd03284e683"
+    },
+    {
+      "path": "SOURCE_PREPARATION_README.v1.txt",
+      "bytes": 5946,
+      "sha256": "92a3a8c77889bc34686fa4cf472ba1d8ffaae1f772c94384ccc7513f7cacbf22"
+    },
+    {
+      "path": "VERIFY_SOURCES.v1.mjs",
+      "bytes": 7582,
+      "sha256": "cf2b5d9b2a0e47aa366121ea4f952b1b40209f5ac196f89d15b8aae386df8e73"
+    },
+    {
+      "path": "witnesses/C01.snapshot.v1.json",
+      "bytes": 8962,
+      "sha256": "133e3df2e3b5c43431952234b669caec734c2391811ecac47811b8b36d19aad2"
+    },
+    {
+      "path": "witnesses/C02.snapshot.v1.json",
+      "bytes": 6529,
+      "sha256": "60afb831614754fdf137adcc6f86c059cc2dee4c6e5c8bf6667e5ea84fd93b75"
+    },
+    {
+      "path": "witnesses/C03_C04.snapshot.v1.json",
+      "bytes": 111489,
+      "sha256": "65b5109f769dfd08f58b198ac865876c008e06416eb1479c45e3614b85a62d76"
+    },
+    {
+      "path": "witnesses/C05.snapshot.v1.json",
+      "bytes": 4640,
+      "sha256": "e40b84eb3b43919c8f06b51c9b3cd693bb9d869da2904c4ca448eae2e983b139"
+    }
+  ],
+  "scope_transcription_sha256": "f9f57dc8f52fde027340f3821c61940100018dcb29b62718972fd9eaac36179e",
+  "proposal_sha256": "cb8dc16358f85ee78a4be7d73f40c18052d22566cfc9d5f1a97dc0c2bf5ce789",
+  "package_file_sha256": "cc6f017e6254a33a6e54164aad921ef770d33df7d4eab0c1ba95ab4fb8f09942",
+  "aen_package_digest": "ce8186402d38b53394750689fe3a974ebe710923ee295aa4f3714b2fb96e1eb0",
+  "owner_approval_seq": 7738,
+  "task_id": "task_cd275de8aced428f8348a282a862cc07",
+  "workflow_id": "wf_0869644d71af484596873a786c6a594c",
+  "status": "SOURCE_PACKET_FROZEN_NOT_RESEARCH_NOT_GENERATION",
+  "independentAuditCompleted": false,
+  "productGreen": false,
+  "productLive": false
+}

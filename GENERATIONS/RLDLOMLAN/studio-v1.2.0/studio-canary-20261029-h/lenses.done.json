@@ -1,0 +1,244 @@
+{
+  "artifacts": [
+    {
+      "bytes": 368,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/lenses.started.json",
+      "sha256": "d3ab6a1620c0da389707632f8618c5dc69e1cb85b7489a095f94519befb1534e"
+    },
+    {
+      "bytes": 115972,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/lenses.result.json",
+      "sha256": "92d33d7ac58d22d520d23f22d925ce8185021b88e6552c80f102cea6db19f1b3"
+    },
+    {
+      "bytes": 534,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/lenses.0.lifecycle.json",
+      "sha256": "ec152e8f81f8998cd61d2e78ad1b00c0437b7ab9d6be3ec1243e31c7a5a7d1cd"
+    },
+    {
+      "bytes": 79,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/embedding-release.json",
+      "sha256": "bf0f8496c957fe66e0d1fbcf3858559a06bb7aa3f8007e9663924a204fadf95d"
+    },
+    {
+      "bytes": 28467,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/lenses/exchange.json",
+      "sha256": "696bd0b198254b0cb159c35c9be79f7f7c1cd00f8c3f2e99e3d9575a3ec8270e"
+    },
+    {
+      "bytes": 470,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/lenses/spark-worker.log",
+      "sha256": "c8ab25d96e8b67dd181c137823d731c410afadaed8bb5001e39a1a8352576835"
+    },
+    {
+      "bytes": 4235,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/lenses/registry.json",
+      "sha256": "94b530a9c0d1b3512d64459b9a05b3ccc9519e47dfcfcad1268f63e66f6c29b7"
+    },
+    {
+      "bytes": 14936,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/lenses/astsp.json",
+      "sha256": "7e28f3ff57dba88cc50b1aeb1fdc8b16426bc7f88bdbffba14ce8675b742ba97"
+    },
+    {
+      "bytes": 82127,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/lenses/embedding-vectors.json",
+      "sha256": "319f32684b2425eb40697213b5b5bf376a27ec29f1ef089a6a59e9d51f3de075"
+    },
+    {
+      "bytes": 1388,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/lenses/sse.json",
+      "sha256": "003e00835ecb390b62de855a69a3113bb73f7611d5270a420b525ff3e734467e"
+    },
+    {
+      "bytes": 8790,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/lenses/apache-spark-catalysis.json",
+      "sha256": "05843b340e287ae1216138363464cdae54ad463e6cf32eac47d07021624b7db1"
+    },
+    {
+      "bytes": 61023,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/lenses/rase-spark-capsules.json",
+      "sha256": "c1c8df6c290c4ee9b8cab065cb8ec05708f649dddeda5c83c3c63fbb18f1b666"
+    },
+    {
+      "bytes": 734,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/lenses/llamaindex-property-graph.json",
+      "sha256": "566051dacccbf1cb5f19edb5eca43a776382ef172a4c08d5615809d187a3bd05"
+    },
+    {
+      "bytes": 21747,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/lenses/rase_spark.json",
+      "sha256": "a93f9631137675488d35d1be373b0d9d20a0fe7394d1efb490be26af4d20eb9b"
+    },
+    {
+      "bytes": 1677,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/lenses/cpu-producer.mjs",
+      "sha256": "97ad1cfc3cbc90135b787fe5fcfb80eba69f5d558a4e94f86f77952289a42c0d"
+    },
+    {
+      "bytes": 350,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/lenses/STARTED.json",
+      "sha256": "0ccc29fe0d4d424ea5e7c8b7a384654390529dd7e1e51df11d9fc341807495ca"
+    },
+    {
+      "bytes": 8722,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/lenses/cpu-producer-input.json",
+      "sha256": "c008ee4a52b55883db9f3550cc225bbd4962bceab44a6de24956b0711bf7e7df"
+    },
+    {
+      "bytes": 75198,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/lenses/COMPLETE.json",
+      "sha256": "03a665c318f4fca034eda3b523623fb10e58e263f0df2510ad1128541498111d"
+    },
+    {
+      "bytes": 79346,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/lenses/spark-worker-request.json",
+      "sha256": "c70b031728ae406bd37070d6ed5caf183a8b051c661ac7e695e845316ecc7ec3"
+    },
+    {
+      "bytes": 25414,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/lenses/cpu-producer-output.json",
+      "sha256": "8328faa5a2d19e5ed21ce901d622688f4811e0544d2d055e649b89866eabee61"
+    },
+    {
+      "bytes": 9200,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/lenses/spark-worker-result.json",
+      "sha256": "b0a11e5077732baeaca871f2b8b2ef8cd0a2897f4c8f4bc97eac58759a558e40"
+    },
+    {
+      "bytes": 60,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/lenses/delta-lens-coverage/.part-00000-9b19b915-a3d2-4104-b4d6-0eab96ecc5e8-c000.snappy.parquet.crc",
+      "sha256": "2e8c5ebbf54c5873dc5be682bfe1bdffc144411810c281bbaa4b32b7b6342427"
+    },
+    {
+      "bytes": 6576,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/lenses/delta-lens-coverage/part-00000-9b19b915-a3d2-4104-b4d6-0eab96ecc5e8-c000.snappy.parquet",
+      "sha256": "74bc79eba0f60fb59fb856d616c246c1d94e9e570157fb44aea49bbc46f62776"
+    },
+    {
+      "bytes": 3019,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/lenses/delta-lens-coverage/_delta_log/00000000000000000000.json",
+      "sha256": "4ee090ed76c7a9b4ecaba567f6e76908cac220142aa77c448da2bf2e8d2e9d70"
+    },
+    {
+      "bytes": 32,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/lenses/delta-lens-coverage/_delta_log/.00000000000000000000.crc.crc",
+      "sha256": "6b096162659e1ccf21509ef971885c2786272b54813d8faed02a6bc0e1bc427b"
+    },
+    {
+      "bytes": 32,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/lenses/delta-lens-coverage/_delta_log/.00000000000000000000.json.crc",
+      "sha256": "528a29257b275fd71cc901f8487e812f158e1a13318cb55a01e0751ac45564f1"
+    },
+    {
+      "bytes": 2818,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/lenses/delta-lens-coverage/_delta_log/00000000000000000000.crc",
+      "sha256": "f8304d8822c102ecd33f5916c04adfceca8ae93449527804befd1cede4350070"
+    },
+    {
+      "bytes": 13,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/lenses/lancedb/passages.lance/_versions/latest_version_hint.json",
+      "sha256": "2430f1a2ad2982d0067885488a4c89e21ad1d7c83b115ba8f1b20acc88dfaea8"
+    },
+    {
+      "bytes": 740,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/lenses/lancedb/passages.lance/_versions/18446744073709551614.manifest",
+      "sha256": "e85675279088454d334fa07782767302faed2e773312c7fbba467ffc99c9e731"
+    },
+    {
+      "bytes": 331,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/lenses/lancedb/passages.lance/_transactions/0-b5c293ff-cbf0-4cc0-a126-8d6c8a781dbc.txn",
+      "sha256": "2e8dc4730a6284cba611553dff8c89dd6477a6c43382caacfe70ee0ba6aeceb3"
+    },
+    {
+      "bytes": 14037,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/lenses/lancedb/passages.lance/data/11111011101111010000000163f611423793c1bcc549dafc03.lance",
+      "sha256": "a162452c16323cbd99e182a0f5e04d118b2a3edec05781f286631dccfeb51d46"
+    }
+  ],
+  "completed_at": "2026-10-30T01:09:56.791557+00:00",
+  "elapsed_seconds": 13.882,
+  "plan": {
+    "bytes": 10199,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/plan.json",
+    "sha256": "41a2d26b83d4a79ebb3f6c4c530abee995978917ff1b63e6a803de26049fa32a"
+  },
+  "predecessors": [
+    {
+      "bytes": 1374,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/freeze.done.json",
+      "sha256": "f50ae95b9493cb7851786488730da25400b23c3432e4ab274070f79f0897986d"
+    }
+  ],
+  "result": {
+    "components": {
+      "delta": {
+        "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/lenses/delta-lens-coverage",
+        "rows": 4,
+        "version": "3.3.3",
+        "version_read": 0
+      },
+      "lancedb": {
+        "database": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/lenses/lancedb",
+        "distance": "cosine",
+        "retrieved_rows": 4,
+        "table": "passages",
+        "version": "0.37.1",
+        "written_rows": 4
+      },
+      "llamaindex": {
+        "adapter_version": "0.5.2",
+        "core_version": "0.14.25",
+        "extractor": "EXPLICIT_NON_LLM_PRESERVE_NODES",
+        "index_artifact": {
+          "bytes": 734,
+          "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/lenses/llamaindex-property-graph.json",
+          "sha256": "566051dacccbf1cb5f19edb5eca43a776382ef172a4c08d5615809d187a3bd05"
+        },
+        "llm_extraction": false,
+        "operation": "PropertyGraphIndex.from_existing/property_graph_store.get_llama_nodes",
+        "roundtrip_verified": true,
+        "typed_nodes": 4
+      },
+      "neo4j": {
+        "database": "neo4j",
+        "namespace": "8e50a3e921c3a1772d1efe3c7d0a2eb3",
+        "passages": 4,
+        "status": "NON_CANONICAL_PROPOSED",
+        "uri": "bolt://127.0.0.1:7687"
+      },
+      "ollama": {
+        "dimensions": 768,
+        "external_requests": 0,
+        "inputs": 9,
+        "keep_alive": 0,
+        "model": "embeddinggemma:latest",
+        "model_sha256": "85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1",
+        "requests": 2,
+        "unloaded_observed": true
+      },
+      "spark": {
+        "application_id": "local-1793322590462",
+        "elapsed_seconds": 8.252,
+        "isolated_interpreter": true,
+        "joined_rows": 4,
+        "master": "local[2]",
+        "neo4j_connector": "5.4.3_for_spark_3",
+        "neo4j_rows_read": 4,
+        "spark_stop_completed": true,
+        "version": "3.5.7",
+        "worker_exit_code": 0,
+        "worker_pid": 46136
+      }
+    },
+    "lenses": [
+      "ASTSP",
+      "EXCHANGE",
+      "RASE_SPARK",
+      "REGISTRY",
+      "SSE"
+    ]
+  },
+  "run_id": "studio-canary-20261029-h",
+  "stage": "lenses"
+}

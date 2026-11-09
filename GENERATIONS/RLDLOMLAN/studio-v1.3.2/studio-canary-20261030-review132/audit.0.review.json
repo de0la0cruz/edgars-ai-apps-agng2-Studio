@@ -1,0 +1,94 @@
+{
+  "candidate": {
+    "bytes": 10577,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/studio-canary-20261030-review132/candidate.final.json",
+    "sha256": "cc50ca98b67c9487e3c8c1a926d736b88a8f132c779f9fd4e093d03189858bbc"
+  },
+  "raw": {
+    "bytes": 13436,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/studio-canary-20261030-review132/audit.0.raw.json",
+    "sha256": "e3aef124a59460fc1fa26a1370cb6ceb89de135c1e210c0145b885da4cec2b33"
+  },
+  "review": {
+    "avoids_truth_promotion": true,
+    "decision": "PASS",
+    "grounded": true,
+    "issues": [],
+    "per_claim": [
+      {
+        "claim_id": "summary",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1 (README path): D1Q001 shows a three-panel diagram. D1Q006 supports 'generated semantic reconstruction' and 'No mathematical topology ... claim'. D2: D2Q003 supports the claim that, within the frozen source boundary, topologicratics names change in the structure of possible relations. D2Q004 supports the unresolved aporia about whether time ruptures. D3 (SVG): D3Q001 supports 'new editorial reading map in three branches', and D3Q004 supports 'Tree(3) is an edition title, not a mathematical result'. D4 (PNG, OCR_DERIVED): D4Q004 says word for word 'New reading map; source graph is cyclic; Tree(3) is the edition title', and the claim marks that OCR text may be imperfect. Each report uses only its own source's quotes, and nothing is moved between documents.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.0",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D2Q001 says SOURCE_EXPLICIT means 'source-backed inside the frozen run boundary; it does not mean universally true'. The claim restates this faithfully and keeps the negation. D2Q021 says whether a topologicratic event ruptures time 'remains unresolved', with 'time need not rupture' and, elsewhere, 'time is also ruptured'. The claim reproduces that relationship and keeps the issue open. Both quotes come from D2 (.pages), so the attribution is correct.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.1",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q006 gives 'Generated semantic reconstruction' and lists 'No mathematical topology, proven independence of axes, ... institutional admission ... claim'. The claim names three items from that negated list accurately. D1Q011 says word for word that 'Historical source checks reported within A3 were not repeated by this task.' Both quotes come from the D1 README path, so the attribution is correct.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "alternative",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D2Q004 limits one time passage to 'in a truly topologicratic event, time is also ruptured' and sets it against 'time need not rupture'. The claim offers a hedged reading ('could', 'might') that the qualifier may mark a narrower class of events. That is a plausible, bounded way to read the quoted wording. The claim then states plainly that D2 still calls this an aporia and that 'No voice is subordinated' (D2Q030), so it neither contradicts nor resolves the source's position. The reading stays within D2.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "counterpressure",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D2Q001 limits SOURCE_EXPLICIT to support inside the frozen run boundary, not universal truth. D2Q029 says RASE_SPARK 'introduces zero new source locators' and is 'not an independent evidentiary base'. The concluding inference follows from these quotes and is bounded: SOURCE_EXPLICIT labels mark support within the boundary, and RASE_SPARK adds no evidence beyond the frozen source. Calling RASE_SPARK D2's 'method' is a fair framing, given that D2 describes RASE_SPARK's contribution. Both quotes come from D2.",
+        "source_attribution_correct": true
+      }
+    ],
+    "per_limitation": [
+      {
+        "issues": [],
+        "limitation_id": "limitations.0",
+        "rationale": "Coverage for AGNG_Tree3_Topology.png lists the method tesseract-eng-ocr and the omission OCR_IS_LOSSY_VISUAL_MEANING_NOT_EXTRACTED. The selected D4 OCR lines, such as 'Arrows preserve the source's interpreted feedback', are text only and say nothing about arrow geometry or panel layout. The limitation is therefore correct that selected text cannot show whether D4's visuals match D3's, and it is properly limited to extracted text.",
+        "scope_correct": true,
+        "supported": true
+      },
+      {
+        "issues": [],
+        "limitation_id": "limitations.1",
+        "rationale": "Coverage for AGNG_Tree3_Topology.svg lists the method inert-svg-text and the omission SVG_NON_TEXT_VISUAL_MEANING_NOT_EXTRACTED. D3's text describes reciprocal and returning relations, but no extracted geometry is available to check them against. The limitation correctly ties the gap to the documented extraction omission.",
+        "scope_correct": true,
+        "supported": true
+      },
+      {
+        "issues": [],
+        "limitation_id": "limitations.2",
+        "rationale": "In D2, paragraphs 67 (SPARK-02), 91 (SPARK-05), 113 (SPARK-08), 129 (SPARK-10) and 137 (VOID-P1) are header-only windows, and none of their body paragraphs is selected. Paragraph 71 is only a link note (SPARK-02 → SPARK-05, DELIMITED_BY_CONTRAST), not card body text. The claim-card sentences in paragraphs 41, 45 and 53 cannot be matched to these SPARK headers by locator. The limitation refers only to the selected passages, so its scope is correct.",
+        "scope_correct": true,
+        "supported": true
+      },
+      {
+        "issues": [],
+        "limitation_id": "limitations.3",
+        "rationale": "D2 paragraph 232 names a frozen source ending in 'v10.txt'. D1 line 7 cites A3-022–025, 027 and 030, and D1 line 9 names an AGNG(1).txt source. Coverage lists only the four selected documents, and none of these referenced files is among them. The limitation says only that they cannot be checked here and claims no extraction failure, so its scope is correct.",
+        "scope_correct": true,
+        "supported": true
+      },
+      {
+        "issues": [],
+        "limitation_id": "limitations.4",
+        "rationale": "D2 coverage shows complete_text_extraction=false and the omissions PAGES_NON_TEXT_VISUALS_NOT_INTERPRETED and PAGES_LOCATORS_REFER_TO_CONVERTED_PARAGRAPHS_NOT_IWA_COORDINATES. The limitation restates this documented extraction coverage accurately and does not overstate it.",
+        "scope_correct": true,
+        "supported": true
+      }
+    ],
+    "preserves_qualifications": true,
+    "rationale": "Each claim restates its admissible quotes, and the named sources match the cited source_relative_paths: D1 is the README.md inside the zip, D2 is the .pages file, D3 is the .svg and D4 is the .png. The summary reports each of the four sources separately, and each report is backed by quotes from that source alone. It keeps D4's OCR uncertainty and moves no property from one document to another. Both D2 concise claims (claims.0 and counterpressure) use only D2 quotes, and claims.1 uses only D1 quotes. The alternative offers a hedged reading of the 'truly topologicratic event' qualifier within D2 alone. It still keeps D2's statement that an aporia remains and that no voice is subordinated, so it does not resolve the disagreement or treat a hypothesis as true. Counterpressure applies D2's own qualifications about SOURCE_EXPLICIT and RASE_SPARK without widening them. Every limitation matches the coverage metadata or the selected passages. D4's lossy OCR omission, D3's SVG visual-meaning omission and D2's two Pages omissions are all recorded in coverage. The SPARK-02/05/08/10 and VOID-P1 windows are headers whose body text is not selected. The v10.txt, A3 and AGNG(1).txt references come from D2 and D1 text, and none of those files is among the four selected documents."
+  }
+}

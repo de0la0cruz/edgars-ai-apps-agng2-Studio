@@ -1,0 +1,73 @@
+{
+  "artifacts": [
+    {
+      "bytes": 370,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-i/generate.started.json",
+      "sha256": "1ce73000e9d1e30b8ff0e6ccb108b5c64673baad9c14c394ca891cba9197d9b4"
+    },
+    {
+      "bytes": 31275,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-i/generation.0.request.json",
+      "sha256": "05db6e3de7dd7394d98beabd019d42ff2b62ef80be1f4681cc65ff713c507f53"
+    },
+    {
+      "bytes": 2909,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-i/generation.0.raw.json",
+      "sha256": "1590b9c8101384b57f3305c51ba45954070165ce6e2736f55547f44765530eef"
+    },
+    {
+      "bytes": 538,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-i/generation.0.lifecycle.json",
+      "sha256": "ded47e9eedc7ed87fb61d15cc39a42474bc31590cbfa5947bf634c2ddc588a7d"
+    },
+    {
+      "bytes": 7984,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-i/candidate.json",
+      "sha256": "5db58ecedeb15fb285bd2ef974b95b54ec8580080c41da96219024798d24765f"
+    }
+  ],
+  "completed_at": "2026-10-30T01:22:20.130129+00:00",
+  "elapsed_seconds": 28.76,
+  "plan": {
+    "bytes": 10199,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-i/plan.json",
+    "sha256": "a66771b223b5ffe997e7b8bb6161102b8eb80a97d94c997a291eee2623810a68"
+  },
+  "predecessors": [
+    {
+      "bytes": 1374,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-i/freeze.done.json",
+      "sha256": "0918e439e3d27e2f6c95bc71ab1c4b88f3049d77c3bd39e76402ed0a6d1af677"
+    },
+    {
+      "bytes": 11874,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-i/lenses.done.json",
+      "sha256": "d8d1e8f9072da7072ca1afb0cac8ff05ecd242598ca6df5d2b844b5dee3a8102"
+    }
+  ],
+  "result": {
+    "attempts": 1,
+    "memory": {
+      "active_after_bytes": 54,
+      "active_before_bytes": 8,
+      "cache_after_bytes": 0,
+      "peak_bytes": 20525934632
+    },
+    "model": {
+      "license": "apache-2.0",
+      "local_only": true,
+      "manifest_sha256": "307316f8924445c8e3a8b99a8a51e6164e357855f39c797745faacd22457ea14",
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/runtime/studio-models/qwen3-32b-mlx-4bit",
+      "quantization": "4bit",
+      "repo_id": "Qwen/Qwen3-32B-MLX-4bit",
+      "revision": "ceb4c4aad0164033af0c8dd37a0641693d0d6321"
+    },
+    "token_usage": {
+      "completion_tokens": 478,
+      "prompt_tokens": 9278,
+      "total_tokens": 9756
+    }
+  },
+  "run_id": "studio-canary-20261029-i",
+  "stage": "generate"
+}

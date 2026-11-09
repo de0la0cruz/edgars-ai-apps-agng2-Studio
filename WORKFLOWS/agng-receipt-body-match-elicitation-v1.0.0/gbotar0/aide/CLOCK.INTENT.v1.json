@@ -1,0 +1,9 @@
+{
+  "schema": "AGNG_GBOTAR0_AIDE_CLOCK_INTENT_V1",
+  "green": false,
+  "actuator": false,
+  "botMustNotLoadLaunchd": true,
+  "diskTruth": "throughput-chase / wf-drain / writeforward NOT loaded; LAST_ACT stale",
+  "ownerMayLoad": ["throughput-chase", "wf-drain", "writeforward"],
+  "botActScripts": false
+}

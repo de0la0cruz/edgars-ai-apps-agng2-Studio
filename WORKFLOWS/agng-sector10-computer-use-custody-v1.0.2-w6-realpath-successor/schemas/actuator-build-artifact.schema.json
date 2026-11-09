@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/actuator-build-artifact.v1.json",
+  "title": "Sector 10 durable pre-install actuator build artifact",
+  "description": "Exact private W3 seal written before either fixed install path. A retry must reuse these bytes and command receipts rather than rebuilding after the crash boundary.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "terminal", "buildInputSha256", "actuatorSourceSha256", "artifactPath", "executableSha256", "executableSize", "executableArchitectures", "swiftBuild", "swiftShowBinPath", "codesign", "codesignVerify", "codesignDisplaySha256", "lipo", "sealedAtUtc", "externalEffectsAuthorized"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR10_ACTUATOR_BUILD_ARTIFACT"},
+    "terminal": {"const": "ACTUATOR_BUILD_ARTIFACT_SEALED_BEFORE_INSTALL"},
+    "buildInputSha256": {"$ref": "#/$defs/sha256"},
+    "actuatorSourceSha256": {"$ref": "#/$defs/sha256"},
+    "artifactPath": {"$ref": "#/$defs/absolutePath"},
+    "executableSha256": {"$ref": "#/$defs/sha256"},
+    "executableSize": {"type": "integer", "minimum": 1, "maximum": 134217728},
+    "executableArchitectures": {
+      "type": "array", "minItems": 1, "maxItems": 16, "uniqueItems": true,
+      "items": {"type": "string", "pattern": "^[A-Za-z0-9_.-]{1,64}$"}
+    },
+    "swiftBuild": {"$ref": "#/$defs/commandReceipt"},
+    "swiftShowBinPath": {"$ref": "#/$defs/commandReceipt"},
+    "codesign": {"$ref": "#/$defs/commandReceipt"},
+    "codesignVerify": {"$ref": "#/$defs/commandReceipt"},
+    "codesignDisplaySha256": {"$ref": "#/$defs/sha256"},
+    "lipo": {"$ref": "#/$defs/commandReceipt"},
+    "sealedAtUtc": {"type": "string", "format": "date-time"},
+    "externalEffectsAuthorized": {"const": false}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "absolutePath": {"type": "string", "pattern": "^/", "maxLength": 4096},
+    "commandReceipt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["commandSha256", "exitCode", "stdoutSha256", "stderrSha256"],
+      "properties": {
+        "commandSha256": {"$ref": "#/$defs/sha256"},
+        "exitCode": {"const": 0},
+        "stdoutSha256": {"$ref": "#/$defs/sha256"},
+        "stderrSha256": {"$ref": "#/$defs/sha256"}
+      }
+    }
+  }
+}

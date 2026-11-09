@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.1",
+  "documentClass": "C0_OWNER_MOBILE_BRIDGE_AUTHORIZATION_DRAFT",
+  "status": "DRAFT_NOT_YET_OWNER_SEALED",
+  "c0AuthorityEvidenceState": "CLAIMED_NOT_ESTABLISHED_REQUIRES_AEN_MCP_READBACK",
+  "candidateProtocol": "AGNG-C0-OWNER-MOBILE-AUTH-BRIDGE/1.1.0",
+  "candidateDirectory": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-c0-owner-mobile-auth-bridge-v1.1.0",
+  "authorizationIfFreshlySigned": {
+    "scope": "WAVES_1_6_ONLY",
+    "ownerOnlyActions": [
+      "confirm Mac and iPhone Tailscale identities and tailnet tcp:22 policy",
+      "create and harden the dedicated _agngmobile non-admin principal",
+      "install a root-owned sshd Match User policy and one forced bridge key",
+      "copy and system-hash-verify Stage 0 before any root execution",
+      "stage the root-owned package/runtime and split spools",
+      "run one nonce-bound restricted SSH probe",
+      "create the final root trust with the root-only sealer",
+      "inject Pushover values out of git into only the bounded C0 notifier process environment, acknowledging that process can read them, and build the exact iOS Shortcut",
+      "authorize only bounded notification smoke as a separate external transport task"
+    ],
+    "rootActionsDelegatedToAgents": false,
+    "externalEffectsAuthorized": false,
+    "e4Established": false,
+    "custodyTransferred": false,
+    "surfacesUnparked": false
+  },
+  "forbiddenEvenAfterInstallSeal": [
+    "phone response as AEN OWNER_APPROVED or E4",
+    "MCP request as execution",
+    "AEN sign or broadcast",
+    "Netlify production deploy",
+    "Supabase production mutation",
+    "live model-provider invocation",
+    "Cursor or A1 as triad root or lead",
+    "ambient standing provider or signer authority",
+    "OTHER as an effect or provider-generation escape hatch",
+    "automatic, scheduled, or unattended trust or key rotation"
+  ],
+  "candidateTerminal": "PACKAGE_VERIFIED_CANDIDATE_NOT_ACTIVE",
+  "nextFreshOwnerDecision": "AUDIT_ACCEPT_AND_BEGIN_OWNER_ROOT_BOOTSTRAP_OR_REJECT",
+  "ownerDecision": null,
+  "ownerSignedAtUtc": null
+}

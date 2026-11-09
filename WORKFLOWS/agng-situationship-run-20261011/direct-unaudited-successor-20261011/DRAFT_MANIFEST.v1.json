@@ -1,0 +1,79 @@
+{
+  "schema": "agng.situationship.direct-draft-manifest/1.0",
+  "created_at": "2026-10-11T18:02:56.143Z",
+  "run": "agng-situationship",
+  "root": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/direct-unaudited-successor-20261011",
+  "workflow_id": "wf_fc3f2762f57d4d1e81f1de60a7256773",
+  "task_id": "task_a406e2574c9b4ac8ba57de1ec4352837",
+  "terminal": "C0_DIRECT_UNAUDITED_RESEARCH_AND_GENERATIONS_WRITTEN_OWNER_REVIEW",
+  "source_manifest_sha256": "0005e10f2431967a28a6149aa89bd034d906a5056668633db8d753084727e447",
+  "artifacts": [
+    {
+      "path": "CLAIM_LEDGER.v1.json",
+      "bytes": 35932,
+      "sha256": "160e5cfaa219c8a2ea45b773902214062141ebb7e540f67158c485d74247f912"
+    },
+    {
+      "path": "COVERAGE_READBACK.v1.json",
+      "bytes": 2485,
+      "sha256": "d13233747908652fec6f6c45b85fb45a332d8a2e39fda3ef81bef3fdb0c6ddcd"
+    },
+    {
+      "path": "DRAFT_MECHANICAL_CHECK.v1.json",
+      "bytes": 1773,
+      "sha256": "aeb3e5d60dbc81276bbadc29d9249a2885b1cafabb853625603ca197bb5a0417"
+    },
+    {
+      "path": "GENERATIONS.txt",
+      "bytes": 24949,
+      "sha256": "72004e98115750f84d9ea15bef276f8ef5c7b91a9084f06e98dd77973413a3e6"
+    },
+    {
+      "path": "GENERATION_INDEX.v1.json",
+      "bytes": 24582,
+      "sha256": "e024597a47d288b2f9406c16df9f803faea2dc3ce51e25cf5309aeae5105d4d4"
+    },
+    {
+      "path": "GENERATION_SELF_CHECK.v1.json",
+      "bytes": 3023,
+      "sha256": "813cefdb80d55b9937e967423c0578bd5c82f79a458c689fd1f9ded9343086ae"
+    },
+    {
+      "path": "READ_ME_FIRST.txt",
+      "bytes": 2343,
+      "sha256": "917785c8b0bf12cfec20b0a12f4071abfcdaf773177831b5f6171b050979f687"
+    },
+    {
+      "path": "RESEARCH.txt",
+      "bytes": 28287,
+      "sha256": "dcbb39fcc8a036de99cb9fbae5b3bb9af80e94954c3e41d86ea12fd8edbdae37"
+    },
+    {
+      "path": "RESEARCH_SELF_CHECK.v1.json",
+      "bytes": 2737,
+      "sha256": "b006ae00fef956317cbd791bc33d82c4496acf6204aea40db389aedf6c995782"
+    },
+    {
+      "path": "SCOPE_AMENDMENT.v1.json",
+      "bytes": 1490,
+      "sha256": "080271aa06430d0b5c24064e96258257f7771330d10f2938318e9f5c5069972c"
+    },
+    {
+      "path": "SOURCE_FINAL_READBACK.v1.json",
+      "bytes": 2030,
+      "sha256": "f164ce558332b83ad9511625cc94b260593b312319708e6115aa44a3bc50b852"
+    },
+    {
+      "path": "VERIFY_DRAFT.v1.mjs",
+      "bytes": 5750,
+      "sha256": "d78e20d962a1748cc4ddbc53bf8dec9fd89d836c7242351b6e7b5d2730b258e7"
+    }
+  ],
+  "manifest_exclusions": "This manifest, its sidecar, final execution receipt and subsequent transport receipt are excluded to avoid circular hashing.",
+  "independentAuditPerformed": false,
+  "canonical": false,
+  "productGreen": false,
+  "productLive": false,
+  "path1Hold": true
+}
+

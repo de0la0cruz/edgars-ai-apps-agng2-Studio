@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "2.0",
+  "documentClass": "OWNER_MOBILE_EXECUTION_PLAN",
+  "planId": "plan_55555555555555555555555555555555",
+  "effectClass": "AEN_EXTERNAL_REQUEST",
+  "surface": "AEN_COSMOS",
+  "operation": "EXTERNAL_ACTION",
+  "environment": "LOCAL",
+  "executorRoot": "G0",
+  "adapterId": "AEN_SMOKE_TEST",
+  "subjectSha256": "3333333333333333333333333333333333333333333333333333333333333333",
+  "targetScopeSha256": "54854331da61427493345b76c0f90aaa7a4f66ed4ef5cb5b342585a42952ed63",
+  "gateBundleSha256": "8422cfb832b1ebb2f25ca62fa0da5a1b740a131d725a3fff869da1a22dfd2208",
+  "aenRequestId": "req_22222222222222222222222222222222",
+  "taskId": "task_mobile_exec_smoke",
+  "idempotencyKey": "idem_44444444444444444444444444444444",
+  "resourceRevision": "smoke-r1",
+  "custodyResource": "surface:AEN_COSMOS:mobile-executive-smoke",
+  "command": {
+    "executablePath": "/usr/local/libexec/aen-effects/mobile-smoke-effect",
+    "executableSha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "argv": ["--request", "req_22222222222222222222222222222222", "--idempotency-key", "idem_44444444444444444444444444444444"],
+    "cwd": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2",
+    "environmentKeys": [],
+    "timeoutSeconds": 30,
+    "outputContract": "EFFECT_COMMAND_V1"
+  },
+  "readback": {
+    "executablePath": "/usr/local/libexec/aen-effects/mobile-smoke-readback",
+    "executableSha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "argv": ["--request", "req_22222222222222222222222222222222", "--idempotency-key", "idem_44444444444444444444444444444444"],
+    "cwd": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2",
+    "environmentKeys": [],
+    "timeoutSeconds": 30,
+    "outputContract": "EFFECT_READBACK_V1"
+  },
+  "expectedPoststate": "mobile-executive-smoke:committed:idem_44444444444444444444444444444444",
+  "expectedPoststateSha256": "46428e3c50f0fcd1077b878f1b7cb61da63446ccbc3581924a4ff65a5d31e37a",
+  "rollbackEvidenceSha256": "6666666666666666666666666666666666666666666666666666666666666666"
+}

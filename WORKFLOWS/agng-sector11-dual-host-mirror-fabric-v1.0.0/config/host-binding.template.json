@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR11_HOST_BINDING",
+  "protocol": "AGNG-SECTOR11-DUAL-HOST-MIRROR/1.0.0",
+  "status": "BINDING_DRAFT_NOT_ACTIVE",
+  "hostRole": "REPLACE_WITH_MINI_OR_AIR",
+  "computerName": "REPLACE_FROM_SCUTIL",
+  "osUser": "REPLACE_FROM_ID",
+  "worktreeAbsPath": "REPLACE_WITH_ABSOLUTE_PATH",
+  "worktreeMode": "REPLACE_WITH_CANONICAL_OR_DISPOSABLE_REPLICA",
+  "roleMapRelativePath": ".agentastic/role-map.v5-triad.json",
+  "roleMapSha256": "REPLACE_WITH_64_LOWERCASE_HEX",
+  "agentasticInstanceSubject": "REPLACE_WITH_LIVE_INSTANCE_SUBJECT",
+  "transport": {
+    "sshTarget": "REPLACE_WITH_USER_AT_HOST",
+    "sshPort": 22,
+    "preferredLink": "THUNDERBOLT_IP_OR_PRIVATE_WIRED_LAN",
+    "fallbackLink": "TAILSCALE_DIRECT"
+  },
+  "sessions": [
+    {
+      "logicalId": "A0",
+      "terminalId": "REPLACE_WITH_UUID",
+      "endpointSubject": "REPLACE_WITH_AGENTASTIC_SUBJECT",
+      "providerLabelNonAuthoritative": "claude",
+      "expectedAenRootId": "REPLACE_WITH_A0_ON_MINI_OR_NULL_ON_AIR"
+    }
+  ]
+}

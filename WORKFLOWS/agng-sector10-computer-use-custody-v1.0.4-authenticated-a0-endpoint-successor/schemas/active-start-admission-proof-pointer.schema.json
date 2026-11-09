@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/active-start-admission-proof-pointer.v1.json",
+  "title": "Sector 10 durable ACTIVE start-admission proof pointer",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "activeConfigSha256", "admissionPath", "admissionSha256", "materializationReceiptSha256", "externalEffectsAuthorized"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR10_ACTIVE_START_ADMISSION_PROOF_POINTER"},
+    "activeConfigSha256": {"$ref": "#/$defs/sha256"},
+    "admissionPath": {"$ref": "#/$defs/absolutePath"},
+    "admissionSha256": {"$ref": "#/$defs/sha256"},
+    "materializationReceiptSha256": {"$ref": "#/$defs/sha256"},
+    "externalEffectsAuthorized": {"const": false}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "absolutePath": {"type": "string", "pattern": "^/", "maxLength": 4096}
+  }
+}

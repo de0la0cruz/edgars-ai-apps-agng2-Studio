@@ -1,0 +1,123 @@
+{
+  "$schema": "https://agng.local/schemas/aen/a1/builder-security-summary.v1.json",
+  "schemaVersion": 1,
+  "kind": "agng.aen.a1.builder-security-summary.v1",
+  "status": "POLICY_PINNED_NON_EXECUTABLE",
+  "observedAtUtc": "2026-07-20T12:50:28Z",
+  "dockerfileFrontend": {
+    "reference": "docker.io/docker/dockerfile:1",
+    "digest": "sha256:87999aa3d42bdc6bea60565083ee17e86d1f3339802f543c0d03998580f9cb89"
+  },
+  "selectedTarget": {
+    "repository": "docker.io/library/golang",
+    "observedTag": "1.25.12-alpine",
+    "annotatedVersion": "1.25.12-alpine3.24",
+    "indexDigest": "sha256:56961d79ea8129efddcc0b8643fd8a5416b4e6228cfd477e3fd61deb2672c587",
+    "platform": "linux/arm64/v8",
+    "platformManifestDigest": "sha256:6779780b49fee40ea72c8f30bb17e6f35c410129940be57ca3cba0efb1c4c777",
+    "annotatedBaseName": "alpine:3.24",
+    "annotatedBaseDigest": "sha256:e7a1a92a5bfeee40966aea60f0796b0e7917cc35591542701834f03a68fa3d18",
+    "officialImageRevision": "294097713ad2eaf9ee4c5e9dc57e040ac4b402d6"
+  },
+  "inputSbom": {
+    "path": "build-image.sbom.cdx.json.gz",
+    "format": "CycloneDX 1.5 JSON compressed with deterministic gzip",
+    "compressedBytes": 7773,
+    "compressedSha256": "34f98b538effe55dd162bf8dec8b722d1b135a568d64d1037782a4ead3f28c96",
+    "uncompressedBytes": 119642,
+    "uncompressedSha256": "8c35993297b04dcb01032e03f0049ed71a7179425bb0026bbc13b6c7f2409aaf",
+    "serialNumber": "urn:uuid:3c8dd2e1-6a46-4358-a88d-1b6d2cd7917a",
+    "componentCount": 31,
+    "dependencyRelationshipCount": 310,
+    "generator": "docker-scout 1.23.1"
+  },
+  "scanner": {
+    "name": "docker-scout",
+    "version": "1.23.1",
+    "gitCommit": "1f5f7a51d7dbbd427feccfa2e133aa51ec702c22",
+    "runtime": "go1.26.3 darwin/arm64",
+    "outputFormat": "SARIF 2.1.0",
+    "databaseSnapshotIdentity": null,
+    "coverageStatus": "INCOMPLETE_DATABASE_IDENTITY_NOT_EXPOSED"
+  },
+  "selectedTargetScan": {
+    "observedAtUtc": "2026-07-20T12:48:49Z",
+    "targetReference": "registry://docker.io/library/golang@sha256:6779780b49fee40ea72c8f30bb17e6f35c410129940be57ca3cba0efb1c4c777",
+    "requestedPlatform": "linux/arm64",
+    "indexedPackageCount": 31,
+    "vulnerablePackageCount": 0,
+    "uniqueVulnerabilityCount": 0,
+    "sarifResultCount": 0,
+    "severityCounts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "unspecified": 0
+    },
+    "rawSarif": {
+      "retained": false,
+      "ephemeralBytes": 443,
+      "ephemeralSha256": "69933e606e8fc010c7d1df52993f413523163ac7ca1c3247fc26bdbc6c946878"
+    },
+    "interpretation": "NO_FINDINGS_DETECTED_NOT_PROOF_OF_ABSENCE"
+  },
+  "rejectedBookwormCandidate": {
+    "status": "REJECTED_CRITICAL_FINDING",
+    "observedTag": "1.25.12-bookworm",
+    "indexDigest": "sha256:ea341baa9bd5ba6784f6d7161ace70544349a6242d54d34a0fbfd2c4d51c9d58",
+    "platformManifestDigest": "sha256:43ac7bf28ec749959ecd79550d08b800506ce1b47743d20486a854107358256d",
+    "annotatedBaseName": "buildpack-deps:bookworm-scm",
+    "annotatedBaseDigest": "sha256:adc99e0a8a54d56743fdc04ed201ce0e4f0b79f1126f9ff71f95edb82034b4af",
+    "scanCounts": {
+      "indexedPackages": 290,
+      "vulnerablePackages": 25,
+      "uniqueVulnerabilities": 156,
+      "critical": 1,
+      "high": 2,
+      "medium": 4,
+      "low": 126,
+      "unspecified": 23
+    },
+    "criticalFinding": {
+      "id": "CVE-2026-12087",
+      "severity": "CRITICAL",
+      "securityScore": "9.1",
+      "purl": "pkg:deb/debian/perl@5.36.0-7%2Bdeb12u3?os_distro=bookworm&os_name=debian&os_version=12",
+      "affectedRange": ">0",
+      "fixedVersion": "not fixed",
+      "surface": "Perl Socket.xs pack_ip_mreq_source() out-of-bounds heap read",
+      "reachability": "PRESENT_IN_BUILDER_NOT_PROVEN_REACHABLE_BY_BUILD_AND_NOT_INTENDED_FOR_NODE_RUNTIME",
+      "disposition": "REJECT_BUILDER"
+    },
+    "highFindingIds": ["CVE-2026-48959", "CVE-2026-48962"],
+    "fullSbomRetained": false,
+    "rawSarifRetained": false,
+    "rawSarifEphemeralSha256": "3c7fb05cce7ed957745be862ad2befc38f2221013b2159ac6ae49f1d9f99f600"
+  },
+  "executionBlockers": [
+    "no source has been copied and no dependency has been resolved",
+    "no node binary or final runtime image exists",
+    "the scanner did not expose a vulnerability-database snapshot identity"
+  ],
+  "requiredControlsBeforeD1A": [
+    "select a separately versioned CometBFT-only bootstrap composition and set CGO_ENABLED=0",
+    "bind its exact actual module and package closure and prove no unused Cosmos SDK or EVM package is imported",
+    "separate networked dependency acquisition from a network-disabled compile stage",
+    "generate a new composition SBOM and advisory report",
+    "prove two independent builds and scan the compiled binary and minimal runtime image"
+  ],
+  "requiredControlsBeforeCosmosEvmD1": [
+    "derive a builder with exact repository and compiler/build-base package pins",
+    "generate an SBOM and exact-digest scan for the complete derived builder",
+    "prove Cosmos EVM CGO and musl compatibility",
+    "copy only the verified node binary and required shared libraries into a distinct minimal runtime image",
+    "scan the compiled binary and final runtime image"
+  ],
+  "limitations": [
+    "No detected scanner finding is not proof of safety, completeness, or non-reachability.",
+    "Container digest immutability does not establish source provenance by itself.",
+    "Docker Scout 1.23.1 did not expose a vulnerability-database checksum or timestamp in SARIF.",
+    "No AEN node binary or separately bound CometBFT-only D1A dependency closure exists for source-call or binary reachability analysis."
+  ]
+}

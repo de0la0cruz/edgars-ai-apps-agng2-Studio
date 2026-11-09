@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/audit-receipt.v1.json",
+  "title": "Sector 10 root audit receipt",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "protocol", "receiptId", "rootId", "endpointId", "aenEpochId", "aenFence", "packageSha256", "runtimeSha256", "configSha256", "journalHeadSha256", "resourceEnforcement", "tests", "unresolved", "externalEffectsAuthorizedBySector10", "ownerE4EstablishedBySector10", "custodyTransferredByTransport", "terminal", "observedAtUtc", "secretValuesPresent"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR10_AUDIT_RECEIPT"},
+    "protocol": {"const": "AGNG-SECTOR10-COMPUTER-USE-CUSTODY/1.0.0"},
+    "receiptId": {"type": "string", "pattern": "^audit_[0-9a-f]{32}$"},
+    "rootId": {"enum": ["A0", "C0", "G0"]},
+    "endpointId": {"type": "string", "minLength": 1, "maxLength": 1024},
+    "aenEpochId": {"type": "string", "minLength": 1, "maxLength": 256},
+    "aenFence": {"type": "integer", "minimum": 1},
+    "packageSha256": {"$ref": "#/$defs/sha256"},
+    "runtimeSha256": {"$ref": "#/$defs/sha256"},
+    "configSha256": {"$ref": "#/$defs/sha256"},
+    "journalHeadSha256": {"$ref": "#/$defs/sha256"},
+    "resourceEnforcement": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["resourceId", "level", "bypassCount", "evidenceSha256"],
+        "properties": {
+          "resourceId": {"type": "string", "minLength": 1, "maxLength": 256},
+          "level": {"enum": ["OBSERVED_ONLY", "COOPERATIVE_FENCED", "MEDIATED", "HARD_ISOLATED"]},
+          "bypassCount": {"type": "integer", "minimum": 0},
+          "evidenceSha256": {"$ref": "#/$defs/sha256"}
+        }
+      }
+    },
+    "tests": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["total", "passed", "failed", "evidenceSha256"],
+      "properties": {
+        "total": {"type": "integer", "minimum": 0},
+        "passed": {"type": "integer", "minimum": 0},
+        "failed": {"type": "integer", "minimum": 0},
+        "evidenceSha256": {"$ref": "#/$defs/sha256"}
+      }
+    },
+    "unresolved": {"type": "array", "items": {"type": "string", "maxLength": 500}},
+    "externalEffectsAuthorizedBySector10": {"const": false},
+    "ownerE4EstablishedBySector10": {"const": false},
+    "custodyTransferredByTransport": {"const": false},
+    "terminal": {"enum": ["SECTOR10_SPEC_VERIFIED_CANDIDATE_NOT_ACTIVE", "SECTOR10_SHADOW_GREEN", "SECTOR10_COOPERATIVE_FENCED_GREEN", "SECTOR10_ACTIVE_RUNTIME_STARTED_LOCAL_CUSTODY_ONLY", "TYPED_NON_SUCCESS"]},
+    "observedAtUtc": {"type": "string", "format": "date-time"},
+    "secretValuesPresent": {"const": false}
+  },
+  "$defs": {"sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

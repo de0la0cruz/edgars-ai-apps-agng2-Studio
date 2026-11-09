@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "2.0",
+  "documentClass": "OWNER_MOBILE_EXECUTIVE_BROKER_INSTALL_RECEIPT",
+  "terminal": "EXECUTIVE_BROKER_AUTOMATIC_DISPATCH_ACTIVE",
+  "label": "local.aen.owner-mobile-executive-broker",
+  "target": "/Users/edgardelacruz/Library/LaunchAgents/local.aen.owner-mobile-executive-broker.plist",
+  "plistSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "installedSourceRoot": "/usr/local/libexec/agng-owner-mobile-executive-bridge-v2.0.0",
+  "nodeExecutableSha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "rootTrustSha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+  "delegationId": "omd_88888888888888888888888888888888",
+  "effectRegistrySha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+  "ambientExternalEffectsAuthorized": false,
+  "requestScopedMobileExecutionEnabled": true,
+  "perEffectDesktopApprovalRequired": false,
+  "installedAtUtc": "2026-08-14T13:10:00.000Z"
+}

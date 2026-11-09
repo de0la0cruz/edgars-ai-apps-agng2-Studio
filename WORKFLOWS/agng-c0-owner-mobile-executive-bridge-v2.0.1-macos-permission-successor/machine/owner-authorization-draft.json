@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "2.0",
+  "documentClass": "OWNER_MOBILE_EXECUTIVE_BRIDGE_AUTHORIZATION_DRAFT",
+  "status": "DRAFT_NOT_YET_OWNER_SEALED",
+  "protocol": "AGNG-C0-OWNER-MOBILE-EXECUTIVE-BRIDGE/2.0.1",
+  "candidateDirectory": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-c0-owner-mobile-executive-bridge-v2.0.1",
+  "authorizationIfFreshlySigned": {
+    "scope": "WAVES_1_9_EXECUTIVE_BRIDGE_ONLY",
+    "ambientExternalEffectsAuthorized": false,
+    "requestScopedMobileExecutionAuthorized": true,
+    "ownerUnderstandsPhoneApproveExecutes": true,
+    "perEffectDesktopApprovalRequiredAfterRatification": false,
+    "mobileApproveAutomaticallyDispatches": true,
+    "custodyTransferred": false,
+    "productionEffectsAuthorizedByInstall": false,
+    "ownerOnlyActions": [
+      "confirm host, iPhone, tailnet, SSH, account, Node, AEN source, registry, and migration facts",
+      "run pinned root bootstrap and final trust sealer",
+      "install restricted gateway key and sshd policy",
+      "build the exact iOS Shortcut",
+      "review and Ed25519-ratify the bounded standing mobile delegation"
+    ]
+  },
+  "requiredLiveProof": {
+    "terminal": "EXECUTIVE_BRIDGE_LIVE_TWO_WAY_SMOKE_GREEN",
+    "phoneApprovalEstablishesExactE4": true,
+    "automaticDispatchWithoutSecondDesktopApproval": true,
+    "exactEffectCount": 1,
+    "replayEffectCount": 0,
+    "productionOrPublicEffectCount": 0,
+    "a0MismatchCount": 0
+  },
+  "forbidden": [
+    "ambient provider, signer, database, or deploy authority",
+    "A1 external authority",
+    "mobile trust self-install or self-widening",
+    "response body execution",
+    "collapse of sign and broadcast",
+    "collapse of preview and production",
+    "automatic retry after unknown effect"
+  ],
+  "nextFreshOwnerDecision": "ADOPT_AND_SUBMIT_EXECUTIVE_INSTALL_WORK_PACKAGE_OR_REJECT",
+  "ownerDecision": null,
+  "ownerSignedAtUtc": null
+}

@@ -1,0 +1,751 @@
+{
+  "schema": "agng.situationship.claim-ledger/1.0",
+  "status": "AUTHOR_RESEARCH_DRAFT_NOT_INDEPENDENTLY_AUDITED",
+  "source_admissions_sha256": "d9deb6d5ee19c08ca670442f02b5543c9b05b3d8a571265bb73b292a4acaca32",
+  "source_packet_manifest_sha256": "0005e10f2431967a28a6149aa89bd034d906a5056668633db8d753084727e447",
+  "claims": [
+    {
+      "claim_id": "R01",
+      "claim": "The seed establishes a narrated condition, not another person's intentions or an independently proved relationship.",
+      "evidence_class": "OWNER_NARRATED_EXPERIENCE",
+      "source_refs": [
+        {
+          "source_id": "C01",
+          "window_id": "C01-W1",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "faff044d38daa732ca35b6263e67a620f5f7d308950ba8b732debbd20be4eacf"
+        }
+      ],
+      "warranted_inference": "Read the first-person avowal as avowal.",
+      "counterevidence_or_counterreading": "A narrative may be sincere without being externally complete.",
+      "limitation": "No inference about the named individual; private name not publicly searched.",
+      "confidence": "INTERPRETIVE_OR_UNRESOLVED_NOT_EMPIRICALLY_ESTABLISHED",
+      "argument_relation_status": "ARGUMENT_RELATION_CANDIDATE"
+    },
+    {
+      "claim_id": "R02",
+      "claim": "Situationship is an ambiguous relational description, not proof of a particular interpersonal contract.",
+      "evidence_class": "EXTERNAL_HISTORICAL_OR_EMPIRICAL_SCHOLARSHIP",
+      "source_refs": [
+        {
+          "source_id": "C01",
+          "window_id": "C01-W1",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "faff044d38daa732ca35b6263e67a620f5f7d308950ba8b732debbd20be4eacf"
+        },
+        {
+          "source_id": "E05",
+          "external_excerpt_id": "E05",
+          "file": "EXTERNAL_EXCERPTS.v1.json",
+          "excerpt_sha256": "de274b79de6b6fc7575286c087b6e8931217b6b2d19425f4caefc2f90b385f5c",
+          "locator": "Abstract; Methods/Participants; Limitations and Future Research",
+          "short_quote": "romantic relationships marked by ambiguity and an absence of clear labels or commitment"
+        }
+      ],
+      "warranted_inference": "Compare the study's operational category with the narrator's usage.",
+      "counterevidence_or_counterreading": "Not all ambiguous relations have the same structure.",
+      "limitation": "Retrospective cross-sectional sample; no causal or case-specific conclusion.",
+      "confidence": "BOUNDED_TO_SELECTED_SOURCE",
+      "argument_relation_status": "ARGUMENT_RELATION_CANDIDATE"
+    },
+    {
+      "claim_id": "R03",
+      "claim": "The selected poem explicitly distinguishes present hurt from love while retaining a mixed history.",
+      "evidence_class": "SOURCE_EXPLICIT_STATEMENT",
+      "source_refs": [
+        {
+          "source_id": "C02",
+          "window_id": "C02-W2",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "10e75e638edcdf3a45ae6e1f63d6ebe3a0ad1bb66bc286c60cfe75fa5a0d6a17"
+        }
+      ],
+      "warranted_inference": "Honor the poem's stated distinction.",
+      "counterevidence_or_counterreading": "Poetic avowal need not classify every remaining affect.",
+      "limitation": "Applies to this passage, not all grieving people.",
+      "confidence": "HIGH_FOR_WORDING_ONLY",
+      "argument_relation_status": "EXACT_WORDING_ONLY_NOT_AUTOMATIC_ARGUMENT_RELATION"
+    },
+    {
+      "claim_id": "R04",
+      "claim": "Residual feeling does not by itself establish or refute love.",
+      "evidence_class": "PHILOSOPHICAL_INTERPRETATION",
+      "source_refs": [
+        {
+          "source_id": "C01",
+          "window_id": "C01-W1",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "faff044d38daa732ca35b6263e67a620f5f7d308950ba8b732debbd20be4eacf"
+        },
+        {
+          "source_id": "C02",
+          "window_id": "C02-W2",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "10e75e638edcdf3a45ae6e1f63d6ebe3a0ad1bb66bc286c60cfe75fa5a0d6a17"
+        }
+      ],
+      "warranted_inference": "Avoid deriving a whole relational classification from one affect.",
+      "counterevidence_or_counterreading": "Residual feeling can sometimes be part of love.",
+      "limitation": "Conceptual caution, not an empirical diagnostic criterion.",
+      "confidence": "INTERPRETIVE_OR_UNRESOLVED_NOT_EMPIRICALLY_ESTABLISHED",
+      "argument_relation_status": "ARGUMENT_RELATION_CANDIDATE"
+    },
+    {
+      "claim_id": "R05",
+      "claim": "Remembering alone does not create an obligation to renew attachment.",
+      "evidence_class": "PHILOSOPHICAL_INTERPRETATION",
+      "source_refs": [
+        {
+          "source_id": "C01",
+          "window_id": "C01-W1",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "faff044d38daa732ca35b6263e67a620f5f7d308950ba8b732debbd20be4eacf"
+        }
+      ],
+      "warranted_inference": "Separate occurrence of recall from grounds of obligation.",
+      "counterevidence_or_counterreading": "A valid promise may independently ground an obligation.",
+      "limitation": "No claim that all past obligations expire with feeling.",
+      "confidence": "INTERPRETIVE_OR_UNRESOLVED_NOT_EMPIRICALLY_ESTABLISHED",
+      "argument_relation_status": "ARGUMENT_RELATION_CANDIDATE"
+    },
+    {
+      "claim_id": "R06",
+      "claim": "Forgetting and deliberate relinquishment concern different possible changes.",
+      "evidence_class": "PHILOSOPHICAL_INTERPRETATION",
+      "source_refs": [
+        {
+          "source_id": "C01",
+          "window_id": "C01-W1",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "faff044d38daa732ca35b6263e67a620f5f7d308950ba8b732debbd20be4eacf"
+        },
+        {
+          "source_id": "C03",
+          "window_id": "C03-W1",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "b8e557706b8dad7906f689bb0ecb01dafb4aa7beff518f887811d95fa1341f11"
+        }
+      ],
+      "warranted_inference": "Distinguish access or salience from withdrawal of claims or practices.",
+      "counterevidence_or_counterreading": "The changes can interact.",
+      "limitation": "No reliable method of autobiographical erasure is established.",
+      "confidence": "INTERPRETIVE_OR_UNRESOLVED_NOT_EMPIRICALLY_ESTABLISHED",
+      "argument_relation_status": "ARGUMENT_RELATION_CANDIDATE"
+    },
+    {
+      "claim_id": "R07",
+      "claim": "Changing an image of a person does not settle that person's independent reality.",
+      "evidence_class": "PHILOSOPHICAL_INTERPRETATION",
+      "source_refs": [
+        {
+          "source_id": "C01",
+          "window_id": "C01-W2",
+          "file": "OPERATOR_WINDOW.v1.json",
+          "span_id": "d393746a47ed9b681c150e061181faf3b6111d77f6eb51444de163e1c782932c"
+        },
+        {
+          "source_id": "E07",
+          "external_excerpt_id": "E07",
+          "file": "EXTERNAL_EXCERPTS.v1.json",
+          "excerpt_sha256": "0383b7d3abcdf28592e4a198198af11db1a11fe1b68f251d4531cf5b6f064505",
+          "locator": "§2.4.1 Need-Demand-Desire and §2.4.3 Objet petit a",
+          "short_quote": "object-cause of desire"
+        }
+      ],
+      "warranted_inference": "Maintain representation/referent distinction.",
+      "counterevidence_or_counterreading": "Images can contain accurate information.",
+      "limitation": "No claim this person's image was false or the relation imaginary.",
+      "confidence": "INTERPRETIVE_OR_UNRESOLVED_NOT_EMPIRICALLY_ESTABLISHED",
+      "argument_relation_status": "ARGUMENT_RELATION_CANDIDATE"
+    },
+    {
+      "claim_id": "R08",
+      "claim": "A fantasy scene can be distinguished analytically from a recurring rule organizing attachment.",
+      "evidence_class": "PROJECTION_AS_NONDIAGNOSTIC_ANALYTICAL_CATEGORY",
+      "source_refs": [
+        {
+          "source_id": "C01",
+          "window_id": "C01-W1",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "faff044d38daa732ca35b6263e67a620f5f7d308950ba8b732debbd20be4eacf"
+        },
+        {
+          "source_id": "E07",
+          "external_excerpt_id": "E07",
+          "file": "EXTERNAL_EXCERPTS.v1.json",
+          "excerpt_sha256": "0383b7d3abcdf28592e4a198198af11db1a11fe1b68f251d4531cf5b6f064505",
+          "locator": "§2.4.1 Need-Demand-Desire and §2.4.3 Objet petit a",
+          "short_quote": "object-cause of desire"
+        }
+      ],
+      "warranted_inference": "Offer a candidate conceptual distinction, not a discovered latent structure.",
+      "counterevidence_or_counterreading": "Scene and structure may be intertwined.",
+      "limitation": "No unconscious wish, compulsion or diagnosis inferred.",
+      "confidence": "INTERPRETIVE_OR_UNRESOLVED_NOT_EMPIRICALLY_ESTABLISHED",
+      "argument_relation_status": "ARGUMENT_RELATION_CANDIDATE"
+    },
+    {
+      "claim_id": "R09",
+      "claim": "Grief and recurring attention are not resolved into diagnoses by the selected poem.",
+      "evidence_class": "PHILOSOPHICAL_INTERPRETATION",
+      "source_refs": [
+        {
+          "source_id": "C02",
+          "window_id": "C02-W1",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "cf429a19f40dd788ecfe4759ec07de09ec1b00550904e9312e64c651befdcc06"
+        },
+        {
+          "source_id": "C02",
+          "window_id": "C02-W2",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "10e75e638edcdf3a45ae6e1f63d6ebe3a0ad1bb66bc286c60cfe75fa5a0d6a17"
+        }
+      ],
+      "warranted_inference": "Preserve the poem's grief and uncertainty without clinical labeling.",
+      "counterevidence_or_counterreading": "Loss and repetitive attention can coexist.",
+      "limitation": "No diagnostic threshold or clinical assessment supplied.",
+      "confidence": "INTERPRETIVE_OR_UNRESOLVED_NOT_EMPIRICALLY_ESTABLISHED",
+      "argument_relation_status": "ARGUMENT_RELATION_CANDIDATE"
+    },
+    {
+      "claim_id": "R10",
+      "claim": "Absence is relationally specified; poetic nothingness need not mean total emptiness.",
+      "evidence_class": "PHILOSOPHICAL_INTERPRETATION",
+      "source_refs": [
+        {
+          "source_id": "C01",
+          "window_id": "C01-W1",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "faff044d38daa732ca35b6263e67a620f5f7d308950ba8b732debbd20be4eacf"
+        },
+        {
+          "source_id": "C05",
+          "window_id": "C05-W2",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "ee69b50fdf4c0e5a0728bd04630f3b7efd1441fcf996ddcee201ceb8fc7b32c3"
+        }
+      ],
+      "warranted_inference": "Compare loss of an organizer with nonzero literary nothingness.",
+      "counterevidence_or_counterreading": "The comparison may not fit a person's lived emptiness.",
+      "limitation": "No metaphysical substance or guaranteed renewal inferred.",
+      "confidence": "INTERPRETIVE_OR_UNRESOLVED_NOT_EMPIRICALLY_ESTABLISHED",
+      "argument_relation_status": "ARGUMENT_RELATION_CANDIDATE"
+    },
+    {
+      "claim_id": "R11",
+      "claim": "An unchosen onset does not logically settle the extent of later agency.",
+      "evidence_class": "PHILOSOPHICAL_INTERPRETATION",
+      "source_refs": [
+        {
+          "source_id": "C01",
+          "window_id": "C01-W1",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "faff044d38daa732ca35b6263e67a620f5f7d308950ba8b732debbd20be4eacf"
+        },
+        {
+          "source_id": "C03",
+          "window_id": "C03-W2",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "39c433add2c83ae7e4e0aaa4f946abe708d192877ad2533a5f380fb9ebd4ccf7"
+        }
+      ],
+      "warranted_inference": "Juxtapose imposed timing and degrees of freedom.",
+      "counterevidence_or_counterreading": "Available options may remain severely constrained.",
+      "limitation": "No blame or claim that a particular option exists.",
+      "confidence": "INTERPRETIVE_OR_UNRESOLVED_NOT_EMPIRICALLY_ESTABLISHED",
+      "argument_relation_status": "ARGUMENT_RELATION_CANDIDATE"
+    },
+    {
+      "claim_id": "R12",
+      "claim": "Cessation of attachment is insufficient evidence of liberation.",
+      "evidence_class": "PHILOSOPHICAL_INTERPRETATION",
+      "source_refs": [
+        {
+          "source_id": "C01",
+          "window_id": "C01-W1",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "faff044d38daa732ca35b6263e67a620f5f7d308950ba8b732debbd20be4eacf"
+        },
+        {
+          "source_id": "C05",
+          "window_id": "C05-W1",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "9559b1866577f189cdeab63905aaa3f040a14929f4307c041483de127408e60f"
+        }
+      ],
+      "warranted_inference": "Ask what becomes possible instead of assuming absence is freedom.",
+      "counterevidence_or_counterreading": "Cessation may in some circumstances be liberating.",
+      "limitation": "No outcome attributed to the narrator.",
+      "confidence": "INTERPRETIVE_OR_UNRESOLVED_NOT_EMPIRICALLY_ESTABLISHED",
+      "argument_relation_status": "ARGUMENT_RELATION_CANDIDATE"
+    },
+    {
+      "claim_id": "R13",
+      "claim": "Protection and avoidance require context-sensitive evaluation rather than classification by withdrawal alone.",
+      "evidence_class": "PHILOSOPHICAL_INTERPRETATION",
+      "source_refs": [
+        {
+          "source_id": "C01",
+          "window_id": "C01-W1",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "faff044d38daa732ca35b6263e67a620f5f7d308950ba8b732debbd20be4eacf"
+        }
+      ],
+      "warranted_inference": "Ask what is protected and what becomes unavailable.",
+      "counterevidence_or_counterreading": "A protective limit may also entail loss.",
+      "limitation": "Generated evaluative framework, not psychological treatment advice.",
+      "confidence": "INTERPRETIVE_OR_UNRESOLVED_NOT_EMPIRICALLY_ESTABLISHED",
+      "argument_relation_status": "ARGUMENT_RELATION_CANDIDATE"
+    },
+    {
+      "claim_id": "R14",
+      "claim": "Empirical absence and apophatic limits are not interchangeable evidence.",
+      "evidence_class": "PHILOSOPHICAL_INTERPRETATION",
+      "source_refs": [
+        {
+          "source_id": "C01",
+          "window_id": "C01-W2",
+          "file": "OPERATOR_WINDOW.v1.json",
+          "span_id": "d393746a47ed9b681c150e061181faf3b6111d77f6eb51444de163e1c782932c"
+        },
+        {
+          "source_id": "E01",
+          "external_excerpt_id": "E01",
+          "file": "EXTERNAL_EXCERPTS.v1.json",
+          "excerpt_sha256": "24dcce0171ee75f00c479dc717dcb61ec021095be01942bc1d048608510d02ba",
+          "locator": "Mystical Theology III and V; printed pp. 143–144 for V, PDF pages 148–149 (1-based)",
+          "short_quote": "nor is It one, nor is It unity"
+        }
+      ],
+      "warranted_inference": "Disambiguate nonappearance from limits of predication.",
+      "counterevidence_or_counterreading": "Experience can motivate theological interpretation.",
+      "limitation": "Motivation is not a proof of transcendence.",
+      "confidence": "INTERPRETIVE_OR_UNRESOLVED_NOT_EMPIRICALLY_ESTABLISHED",
+      "argument_relation_status": "ARGUMENT_RELATION_CANDIDATE"
+    },
+    {
+      "claim_id": "R15",
+      "claim": "The selected word-pair experiment reports reduced later recall following instructed retrieval suppression.",
+      "evidence_class": "EXTERNAL_HISTORICAL_OR_EMPIRICAL_SCHOLARSHIP",
+      "source_refs": [
+        {
+          "source_id": "E03",
+          "external_excerpt_id": "E03",
+          "file": "EXTERNAL_EXCERPTS.v1.json",
+          "excerpt_sha256": "bcf98005a01a235e2ffb3247bb726cefde9d4e685e3f5f4cfa071c8750b16ae9",
+          "locator": "p. 366 opening paragraphs and task description; pp. 366–367 and Fig. 1",
+          "short_quote": "the later recall of the rejected memory becomes more difﬁcult"
+        }
+      ],
+      "warranted_inference": "Restrict inference to the reviewed laboratory task.",
+      "counterevidence_or_counterreading": "Real autobiographical contexts differ.",
+      "limitation": "No erasure, treatment recommendation or comprehensive replication review.",
+      "confidence": "BOUNDED_TO_SELECTED_SOURCE",
+      "argument_relation_status": "ARGUMENT_RELATION_CANDIDATE"
+    },
+    {
+      "claim_id": "R16",
+      "claim": "The admitted reconsolidation abstract concerns timing-sensitive updating of recall, not simple erasure.",
+      "evidence_class": "EXTERNAL_HISTORICAL_OR_EMPIRICAL_SCHOLARSHIP",
+      "source_refs": [
+        {
+          "source_id": "E04",
+          "external_excerpt_id": "E04",
+          "file": "EXTERNAL_EXCERPTS.v1.json",
+          "excerpt_sha256": "4911db4c8b72a097f2f1a55a7b2b180be4f3d8d2d7e59163c8e30592c6526bd0",
+          "locator": "Abstract: reminder/list learning and delayed versus immediate recall conditions",
+          "short_quote": "the reminder did not moderate the number of items recalled"
+        }
+      ],
+      "warranted_inference": "Use the earlier verified abstract only.",
+      "counterevidence_or_counterreading": "Replication record was not reviewed.",
+      "limitation": "Fresh access failed; no expanded full-text claim.",
+      "confidence": "BOUNDED_TO_SELECTED_SOURCE",
+      "argument_relation_status": "ARGUMENT_RELATION_CANDIDATE"
+    },
+    {
+      "claim_id": "R17",
+      "claim": "The selected reappraisal experiment reports changes in rated infatuation and attachment.",
+      "evidence_class": "EXTERNAL_HISTORICAL_OR_EMPIRICAL_SCHOLARSHIP",
+      "source_refs": [
+        {
+          "source_id": "E11",
+          "external_excerpt_id": "E11",
+          "file": "EXTERNAL_EXCERPTS.v1.json",
+          "excerpt_sha256": "d2644f63489cd0552020d6341c0ad76d747b3ad8db8fa5115a98c74da39c1287",
+          "locator": "Abstract; Study 2 Methods/Participants and Results; Discussion limitation paragraphs",
+          "short_quote": "love down-regulation decreased subjective feelings of infatuation and attachment"
+        }
+      ],
+      "warranted_inference": "Distinguish measured ratings from a philosophical definition.",
+      "counterevidence_or_counterreading": "Immediate modulation need not imply enduring change.",
+      "limitation": "Not clinical guidance or a guarantee of voluntary forgetting.",
+      "confidence": "BOUNDED_TO_SELECTED_SOURCE",
+      "argument_relation_status": "ARGUMENT_RELATION_CANDIDATE"
+    },
+    {
+      "claim_id": "R18",
+      "claim": "Dionysian negation does not simply abolish the theological referent.",
+      "evidence_class": "EXTERNAL_HISTORICAL_OR_EMPIRICAL_SCHOLARSHIP",
+      "source_refs": [
+        {
+          "source_id": "E01",
+          "external_excerpt_id": "E01",
+          "file": "EXTERNAL_EXCERPTS.v1.json",
+          "excerpt_sha256": "24dcce0171ee75f00c479dc717dcb61ec021095be01942bc1d048608510d02ba",
+          "locator": "Mystical Theology III and V; printed pp. 143–144 for V, PDF pages 148–149 (1-based)",
+          "short_quote": "nor is It one, nor is It unity"
+        }
+      ],
+      "warranted_inference": "Read chapter V's limit of affirmation and negation with its Cause-language.",
+      "counterevidence_or_counterreading": "Other apophatic readings may challenge this interpretation.",
+      "limitation": "Translation-specific comparison; no equivalence to atheism.",
+      "confidence": "BOUNDED_TO_SELECTED_SOURCE",
+      "argument_relation_status": "ARGUMENT_RELATION_CANDIDATE"
+    },
+    {
+      "claim_id": "R19",
+      "claim": "The reviewed Eckhart account supplies a noninstrumentality challenge to possessing God through detachment.",
+      "evidence_class": "EXTERNAL_HISTORICAL_OR_EMPIRICAL_SCHOLARSHIP",
+      "source_refs": [
+        {
+          "source_id": "E06",
+          "external_excerpt_id": "E06",
+          "file": "EXTERNAL_EXCERPTS.v1.json",
+          "excerpt_sha256": "cd7abda789ed9fc9279c350325c123ba9faf5837c17e6fc13648055d85962485",
+          "locator": "§6 on being and intellect; §9.1 on detachment and de-imaging",
+          "short_quote": "God should not be sought for the sake of any reward"
+        }
+      ],
+      "warranted_inference": "Use the secondary account's treatment of detachment.",
+      "counterevidence_or_counterreading": "Religious detachment need not share the Owner's operator.",
+      "limitation": "Primary sermon not admitted; comparison is not influence.",
+      "confidence": "BOUNDED_TO_SELECTED_SOURCE",
+      "argument_relation_status": "ARGUMENT_RELATION_CANDIDATE"
+    },
+    {
+      "claim_id": "R20",
+      "claim": "Nietzsche's madman dramatizes disorientation beyond a bare verbal denial.",
+      "evidence_class": "EXTERNAL_HISTORICAL_OR_EMPIRICAL_SCHOLARSHIP",
+      "source_refs": [
+        {
+          "source_id": "E02",
+          "external_excerpt_id": "E02",
+          "file": "EXTERNAL_EXCERPTS.v1.json",
+          "excerpt_sha256": "d3b0faccbd00f5ddcca468de52c3283ee71223086caf65ce986cba53d8a6d4bb",
+          "locator": "Book III §§124–125; especially §125, printed pp. 167–169",
+          "short_quote": "God is dead! God remains dead!"
+        }
+      ],
+      "warranted_inference": "Read the speech and its delayed reception together.",
+      "counterevidence_or_counterreading": "The passage is literary-philosophical, not a single exhaustive doctrine.",
+      "limitation": "No literal divine death or disproof claimed.",
+      "confidence": "BOUNDED_TO_SELECTED_SOURCE",
+      "argument_relation_status": "ARGUMENT_RELATION_CANDIDATE"
+    },
+    {
+      "claim_id": "R21",
+      "claim": "The reviewed Bataille scholarship treats transgression and taboo as interdependent.",
+      "evidence_class": "EXTERNAL_HISTORICAL_OR_EMPIRICAL_SCHOLARSHIP",
+      "source_refs": [
+        {
+          "source_id": "E10",
+          "external_excerpt_id": "E10",
+          "file": "EXTERNAL_EXCERPTS.v1.json",
+          "excerpt_sha256": "732c0ef3cf49cfcb1c4706f5f92e376c03816d447ed64e00d026d51576128f34",
+          "locator": "Repository PDF pp. 7–10 (1-based), especially p. 8 paragraph beginning A slack reading of Bataille",
+          "short_quote": "transgression reinforces and conﬁrms taboo"
+        }
+      ],
+      "warranted_inference": "Test whether opposition still depends on its target.",
+      "counterevidence_or_counterreading": "Not every transgressive act has identical consequences.",
+      "limitation": "Secondary only; sovereignty here is not merely mastery.",
+      "confidence": "BOUNDED_TO_SELECTED_SOURCE",
+      "argument_relation_status": "ARGUMENT_RELATION_CANDIDATE"
+    },
+    {
+      "claim_id": "R22",
+      "claim": "Lacanian object-cause supplies a possible person/desire distinction, not a case diagnosis.",
+      "evidence_class": "EXTERNAL_HISTORICAL_OR_EMPIRICAL_SCHOLARSHIP",
+      "source_refs": [
+        {
+          "source_id": "E07",
+          "external_excerpt_id": "E07",
+          "file": "EXTERNAL_EXCERPTS.v1.json",
+          "excerpt_sha256": "0383b7d3abcdf28592e4a198198af11db1a11fe1b68f251d4531cf5b6f064505",
+          "locator": "§2.4.1 Need-Demand-Desire and §2.4.3 Objet petit a",
+          "short_quote": "object-cause of desire"
+        }
+      ],
+      "warranted_inference": "Use theoretical distinction without asserting a hidden wish.",
+      "counterevidence_or_counterreading": "Theoretical vocabulary can overdetermine experience.",
+      "limitation": "No mapping of Lacan's Real to the AGNG real register.",
+      "confidence": "BOUNDED_TO_SELECTED_SOURCE",
+      "argument_relation_status": "ARGUMENT_RELATION_CANDIDATE"
+    },
+    {
+      "claim_id": "R23",
+      "claim": "The reviewed Derrida account complicates negation as simple deletion.",
+      "evidence_class": "EXTERNAL_HISTORICAL_OR_EMPIRICAL_SCHOLARSHIP",
+      "source_refs": [
+        {
+          "source_id": "E08",
+          "external_excerpt_id": "E08",
+          "file": "EXTERNAL_EXCERPTS.v1.json",
+          "excerpt_sha256": "0ddc8939fd5dc053e9b501b64bec1760b056c07c12959409728c7843bf828728",
+          "locator": "§3, paragraphs beginning Now, let us go to another and The fundamental question then (retrieved lines 120–123)",
+          "short_quote": "how to deny and yet also not deny"
+        }
+      ],
+      "warranted_inference": "Use denegation as a discursive problem.",
+      "counterevidence_or_counterreading": "It would be abusive to treat every denial as concealed affirmation.",
+      "limitation": "No claim that non-love means secret love.",
+      "confidence": "BOUNDED_TO_SELECTED_SOURCE",
+      "argument_relation_status": "ARGUMENT_RELATION_CANDIDATE"
+    },
+    {
+      "claim_id": "R24",
+      "claim": "The reviewed Vattimo account links weakening to an ethical constraint rather than automatic innocence.",
+      "evidence_class": "EXTERNAL_HISTORICAL_OR_EMPIRICAL_SCHOLARSHIP",
+      "source_refs": [
+        {
+          "source_id": "E09",
+          "external_excerpt_id": "E09",
+          "file": "EXTERNAL_EXCERPTS.v1.json",
+          "excerpt_sha256": "5a45211bf046c1a8738dd71db0534e4336c6a9dfa18977b1757a9f6223b256e1",
+          "locator": "§3.c–d Verwindung; §4.b kenosis; §5 Ethics, paragraphs on caritas",
+          "short_quote": "caritas is the limit of secularisation"
+        }
+      ],
+      "warranted_inference": "Use caritas and the entry's internal criticisms as pressure.",
+      "counterevidence_or_counterreading": "Its exclusionary implications complicate universal claims of nonviolence.",
+      "limitation": "Secondary account, not a neutral history or AGNG identity.",
+      "confidence": "BOUNDED_TO_SELECTED_SOURCE",
+      "argument_relation_status": "ARGUMENT_RELATION_CANDIDATE"
+    },
+    {
+      "claim_id": "R25",
+      "claim": "The ten uses of God must remain distinct until a particular connection is argued.",
+      "evidence_class": "PHILOSOPHICAL_INTERPRETATION",
+      "source_refs": [
+        {
+          "source_id": "C01",
+          "window_id": "C01-W2",
+          "file": "OPERATOR_WINDOW.v1.json",
+          "span_id": "d393746a47ed9b681c150e061181faf3b6111d77f6eb51444de163e1c782932c"
+        }
+      ],
+      "warranted_inference": "Separate being, name, sovereignty, condition, desire, prohibition, projection, absence, nothingness and Good beyond God.",
+      "counterevidence_or_counterreading": "Uses may overlap within an argued theology.",
+      "limitation": "Analytical taxonomy; not ten entities or established cosmic facts.",
+      "confidence": "INTERPRETIVE_OR_UNRESOLVED_NOT_EMPIRICALLY_ESTABLISHED",
+      "argument_relation_status": "ARGUMENT_RELATION_CANDIDATE"
+    },
+    {
+      "claim_id": "R26",
+      "claim": "The eight negative operations have different evidentiary consequences.",
+      "evidence_class": "PHILOSOPHICAL_INTERPRETATION",
+      "source_refs": [
+        {
+          "source_id": "C01",
+          "window_id": "C01-W2",
+          "file": "OPERATOR_WINDOW.v1.json",
+          "span_id": "d393746a47ed9b681c150e061181faf3b6111d77f6eb51444de163e1c782932c"
+        }
+      ],
+      "warranted_inference": "Separate naming, predication, imaging, conceptual rejection, disproof, suspension, absence and apophasis.",
+      "counterevidence_or_counterreading": "One argument might legitimately link several operations.",
+      "limitation": "No unmarked inference from a rhetorical act to ontology.",
+      "confidence": "INTERPRETIVE_OR_UNRESOLVED_NOT_EMPIRICALLY_ESTABLISHED",
+      "argument_relation_status": "ARGUMENT_RELATION_CANDIDATE"
+    },
+    {
+      "claim_id": "R27",
+      "claim": "The erotic-metaphysical operator can challenge sovereignty while risking its reinstatement in the negator.",
+      "evidence_class": "PHILOSOPHICAL_INTERPRETATION",
+      "source_refs": [
+        {
+          "source_id": "C01",
+          "window_id": "C01-W2",
+          "file": "OPERATOR_WINDOW.v1.json",
+          "span_id": "d393746a47ed9b681c150e061181faf3b6111d77f6eb51444de163e1c782932c"
+        },
+        {
+          "source_id": "E10",
+          "external_excerpt_id": "E10",
+          "file": "EXTERNAL_EXCERPTS.v1.json",
+          "excerpt_sha256": "732c0ef3cf49cfcb1c4706f5f92e376c03816d447ed64e00d026d51576128f34",
+          "locator": "Repository PDF pp. 7–10 (1-based), especially p. 8 paragraph beginning A slack reading of Bataille",
+          "short_quote": "transgression reinforces and conﬁrms taboo"
+        }
+      ],
+      "warranted_inference": "Test conquest against exposure of failed appropriation.",
+      "counterevidence_or_counterreading": "A transgressive gesture need not have only one function.",
+      "limitation": "Original interpretation; nonliteral and not permission for coercion.",
+      "confidence": "INTERPRETIVE_OR_UNRESOLVED_NOT_EMPIRICALLY_ESTABLISHED",
+      "argument_relation_status": "ARGUMENT_RELATION_CANDIDATE"
+    },
+    {
+      "claim_id": "R28",
+      "claim": "The Good beyond God is a candidate ethical question, not a proved substratum.",
+      "evidence_class": "PROVISIONAL_OR_UNRESOLVED_CONCLUSION",
+      "source_refs": [
+        {
+          "source_id": "C01",
+          "window_id": "C01-W2",
+          "file": "OPERATOR_WINDOW.v1.json",
+          "span_id": "d393746a47ed9b681c150e061181faf3b6111d77f6eb51444de163e1c782932c"
+        }
+      ],
+      "warranted_inference": "Ask what constrains negation without declaring a new sovereign.",
+      "counterevidence_or_counterreading": "Normative constraints still require justification.",
+      "limitation": "No identity of God and Good, no cosmic chronology.",
+      "confidence": "INTERPRETIVE_OR_UNRESOLVED_NOT_EMPIRICALLY_ESTABLISHED",
+      "argument_relation_status": "ARGUMENT_RELATION_CANDIDATE"
+    },
+    {
+      "claim_id": "R29",
+      "claim": "Source-preserved uncertainty differs from missing research and from newly generated questions.",
+      "evidence_class": "PHILOSOPHICAL_INTERPRETATION",
+      "source_refs": [
+        {
+          "source_id": "C01",
+          "window_id": "C01-W2",
+          "file": "OPERATOR_WINDOW.v1.json",
+          "span_id": "d393746a47ed9b681c150e061181faf3b6111d77f6eb51444de163e1c782932c"
+        },
+        {
+          "source_id": "C02",
+          "window_id": "C02-W2",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "10e75e638edcdf3a45ae6e1f63d6ebe3a0ad1bb66bc286c60cfe75fa5a0d6a17"
+        },
+        {
+          "source_id": "C05",
+          "window_id": "C05-W1",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "9559b1866577f189cdeab63905aaa3f040a14929f4307c041483de127408e60f"
+        }
+      ],
+      "warranted_inference": "Label protected and generated voids separately.",
+      "counterevidence_or_counterreading": "Not every silence is deliberately protected.",
+      "limitation": "Missing sources and audits remain deficits, not artistic accomplishments.",
+      "confidence": "INTERPRETIVE_OR_UNRESOLVED_NOT_EMPIRICALLY_ESTABLISHED",
+      "argument_relation_status": "ARGUMENT_RELATION_CANDIDATE"
+    },
+    {
+      "claim_id": "R30",
+      "claim": "Cross-source mappings are candidate interpretations; derivative commentary is not primary authority.",
+      "evidence_class": "PHILOSOPHICAL_INTERPRETATION",
+      "source_refs": [
+        {
+          "source_id": "C01",
+          "window_id": "C01-W1",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "faff044d38daa732ca35b6263e67a620f5f7d308950ba8b732debbd20be4eacf"
+        },
+        {
+          "source_id": "C02",
+          "window_id": "C02-W2",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "10e75e638edcdf3a45ae6e1f63d6ebe3a0ad1bb66bc286c60cfe75fa5a0d6a17"
+        },
+        {
+          "source_id": "C03",
+          "window_id": "C03-W2",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "39c433add2c83ae7e4e0aaa4f946abe708d192877ad2533a5f380fb9ebd4ccf7"
+        },
+        {
+          "source_id": "C04",
+          "window_id": "C04-W1",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "03af67cb95dff35e6aeb74dddc05812ba62644acf1c578d51ea5eac74b552101"
+        },
+        {
+          "source_id": "C05",
+          "window_id": "C05-W2",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "ee69b50fdf4c0e5a0728bd04630f3b7efd1441fcf996ddcee201ceb8fc7b32c3"
+        }
+      ],
+      "warranted_inference": "Use distant meanings without upgrading lexical recurrence or commentary.",
+      "counterevidence_or_counterreading": "Sparse selected windows may not represent the full system.",
+      "limitation": "No corpus-wide consensus, historical influence or canonical ruling inferred.",
+      "confidence": "INTERPRETIVE_OR_UNRESOLVED_NOT_EMPIRICALLY_ESTABLISHED",
+      "argument_relation_status": "ARGUMENT_RELATION_CANDIDATE"
+    },
+    {
+      "claim_id": "R31",
+      "claim": "Relinquishment may be modeled as withdrawal of compulsory significance rather than erasure.",
+      "evidence_class": "PHILOSOPHICAL_INTERPRETATION",
+      "source_refs": [
+        {
+          "source_id": "C01",
+          "window_id": "C01-W1",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "faff044d38daa732ca35b6263e67a620f5f7d308950ba8b732debbd20be4eacf"
+        },
+        {
+          "source_id": "C02",
+          "window_id": "C02-W2",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "10e75e638edcdf3a45ae6e1f63d6ebe3a0ad1bb66bc286c60cfe75fa5a0d6a17"
+        },
+        {
+          "source_id": "C03",
+          "window_id": "C03-W2",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "39c433add2c83ae7e4e0aaa4f946abe708d192877ad2533a5f380fb9ebd4ccf7"
+        },
+        {
+          "source_id": "C05",
+          "window_id": "C05-W2",
+          "file": "SELECTED_WINDOWS.v1.json",
+          "span_id": "ee69b50fdf4c0e5a0728bd04630f3b7efd1441fcf996ddcee201ceb8fc7b32c3"
+        }
+      ],
+      "warranted_inference": "Synthesize a limited account answerable to retained memory and reduced authority.",
+      "counterevidence_or_counterreading": "It may over-intellectualize ordinary loss or fit some experiences poorly.",
+      "limitation": "Proposed model, not measured outcome, universal theory or established system canon.",
+      "confidence": "INTERPRETIVE_OR_UNRESOLVED_NOT_EMPIRICALLY_ESTABLISHED",
+      "argument_relation_status": "ARGUMENT_RELATION_CANDIDATE"
+    },
+    {
+      "claim_id": "R32",
+      "claim": "The demand to end all demands can reproduce sovereignty; the remainder remains open.",
+      "evidence_class": "PROVISIONAL_OR_UNRESOLVED_CONCLUSION",
+      "source_refs": [
+        {
+          "source_id": "C01",
+          "window_id": "C01-W2",
+          "file": "OPERATOR_WINDOW.v1.json",
+          "span_id": "d393746a47ed9b681c150e061181faf3b6111d77f6eb51444de163e1c782932c"
+        },
+        {
+          "source_id": "E01",
+          "external_excerpt_id": "E01",
+          "file": "EXTERNAL_EXCERPTS.v1.json",
+          "excerpt_sha256": "24dcce0171ee75f00c479dc717dcb61ec021095be01942bc1d048608510d02ba",
+          "locator": "Mystical Theology III and V; printed pp. 143–144 for V, PDF pages 148–149 (1-based)",
+          "short_quote": "nor is It one, nor is It unity"
+        },
+        {
+          "source_id": "E10",
+          "external_excerpt_id": "E10",
+          "file": "EXTERNAL_EXCERPTS.v1.json",
+          "excerpt_sha256": "732c0ef3cf49cfcb1c4706f5f92e376c03816d447ed64e00d026d51576128f34",
+          "locator": "Repository PDF pp. 7–10 (1-based), especially p. 8 paragraph beginning A slack reading of Bataille",
+          "short_quote": "transgression reinforces and conﬁrms taboo"
+        }
+      ],
+      "warranted_inference": "Apply the operator's critique to its own ambition.",
+      "counterevidence_or_counterreading": "Some negations can be determinate and justified.",
+      "limitation": "No proof of God's presence or absence, no forced closure.",
+      "confidence": "INTERPRETIVE_OR_UNRESOLVED_NOT_EMPIRICALLY_ESTABLISHED",
+      "argument_relation_status": "ARGUMENT_RELATION_CANDIDATE"
+    }
+  ]
+}
+

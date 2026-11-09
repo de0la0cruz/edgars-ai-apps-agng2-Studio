@@ -1,0 +1,83 @@
+{
+  "schema_version": "agng-edgar-registry-derivation-canon-v1",
+  "canon_id": "edgar-registry-derivation-canon",
+  "canon_version": "1.0.0",
+  "status": "BINDING",
+  "authorized_on": "2026-08-19",
+  "authorization": {
+    "basis": "owner_direct_instruction",
+    "authorized_on": "2026-08-19",
+    "instruction": "The post-process derivation rule is a CANONICAL lock for Regular Exchange / Edgar Registry / AEN App. After COMPREHENSIVE EDGAR REGEX is complete, any future parable or archive derived from an Edgar Registry Query MUST: (1) occur via the Edgar Registry; (2) use either Claude or OpenAI alternatingly, one provider per run, never both; (3) use Graphify query/path and not ingest graph.json; (4) reference the actual source documents in REGEX SOURCE for source content and paradigms."
+  },
+  "scope": "Every parable, archive, paper, monograph, or other derived artifact produced from an Edgar Registry Query once the COMPREHENSIVE EDGAR REGEX Registry v2.0.0 is live. It binds Regular Exchange, the Edgar Registry, and the AEN App equally.",
+  "binds": {
+    "registry_id": "agng-comprehensive-edgar-regex-registry",
+    "registry_version": "2.0.0",
+    "registry_path": "knowledge/regex/library/AGNG_COMPREHENSIVE_EDGAR_REGEX_REGISTRY.v2.json",
+    "app_bindings": [
+      "apps/web/lib/ontology-runtime.ts",
+      "apps/cloud-web/lib/server/regex-library-binding.ts",
+      "apps/cloud-web/app/api/regex-library/route.ts"
+    ],
+    "graphify_path": "graphify-out/REGEX_REGISTRY_PATH.md",
+    "source_corpus": "REGEX SOURCE"
+  },
+  "rules": [
+    {
+      "id": "EDC-01",
+      "rule": "Derivation occurs via the Edgar Registry.",
+      "detail": "The run loads the live comprehensive Edgar registry through loadRegexLibrarySuiteRegistry and matches through RegexOntology. A derivation that never touched the registry is not an Edgar Registry derivation and may not be labelled one.",
+      "check": "The artifact records registry_id agng-comprehensive-edgar-regex-registry, its version, and the loaded registry sha256."
+    },
+    {
+      "id": "EDC-02",
+      "rule": "One provider per run, alternating across runs. Claude or OpenAI. Never both in one run.",
+      "detail": "A single run is served by exactly one provider end to end. The next run uses the other provider. Mixing providers inside one derivation is forbidden, and so is repeating the same provider twice in a row without recording why.",
+      "check": "The artifact records provider, run_index, and the prior run's provider. The alternation ledger at knowledge/regex/canon/provider-alternation.jsonl is appended once per run."
+    },
+    {
+      "id": "EDC-03",
+      "rule": "Use Graphify query and path. Do not ingest graph.json.",
+      "detail": "Navigation and relationship discovery run through graphify query, graphify path, and graphify explain, which return scoped subgraphs. Reading or loading graphify-out/graph.json wholesale is forbidden: it is a build artifact, not a retrieval surface.",
+      "check": "The artifact records the graphify queries issued. Any direct read of graph.json invalidates the run."
+    },
+    {
+      "id": "EDC-04",
+      "rule": "Reference the actual source documents in REGEX SOURCE.",
+      "detail": "Source content and paradigms come from the 291 owner files in REGEX SOURCE, cited by filename and line, not from the registry's summaries, not from the ontology database alone, and not from reconstruction.",
+      "check": "The artifact cites at least one REGEX SOURCE filename with a line reference per substantive claim drawn from the corpus."
+    }
+  ],
+  "provider_alternation": {
+    "order": [
+      "claude",
+      "openai"
+    ],
+    "one_provider_per_run": true,
+    "both_in_one_run_forbidden": true,
+    "ledger": "knowledge/regex/canon/provider-alternation.jsonl",
+    "ledger_entry_shape": {
+      "run_index": "integer",
+      "provider": "claude|openai",
+      "started_at_utc": "ISO-8601",
+      "artifact": "repo-relative path",
+      "registry_sha256": "64 hex",
+      "graphify_queries": "array of strings"
+    },
+    "state": {
+      "runs_recorded": 0,
+      "last_provider": null,
+      "next_provider": "claude"
+    }
+  },
+  "enforcement": {
+    "level": "BINDING_CANON",
+    "precedence": "This canon governs derivation procedure. It does not grant execution, deployment, provider spend, chain, or AEN seal authority, and it cannot override an owner instruction, AGENTS.md, a system or tool rule, or an operating-system permission boundary.",
+    "on_violation": "A derived artifact that fails any rule is not a canonical Edgar Registry derivation. Mark it NON_CANONICAL, state which rule failed, and do not publish it as registry-derived."
+  },
+  "non_claims": [
+    "Registry hits are lexical correspondences, not truth verdicts.",
+    "This canon is a procedure lock, not an activation, deployment, or chain authority.",
+    "Provider alternation is a sourcing discipline, not a quality ranking of either provider."
+  ]
+}

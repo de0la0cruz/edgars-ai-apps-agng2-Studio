@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:peach:watcher-heartbeat:v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "endpointId", "watcherInstanceId", "watcherStatus", "executionSlotState", "cursorRevision", "readyCount", "claimedCount", "waitingCount", "quarantineCount", "oneMinuteLoad", "observedAtUtc", "expiresAtUtc", "semanticAuthorityClaimed"],
+  "properties": {
+    "schemaVersion": {"const": "1.0.0"}, "documentClass": {"const": "PEACH_WATCHER_HEARTBEAT"}, "endpointId": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]{1,31}$"}, "watcherInstanceId": {"type": "string", "minLength": 8}, "watcherStatus": {"enum": ["ACTIVE", "DORMANT_HANDSHAKE_GATE", "DEGRADED_TRANSPORT_ONLY", "FROZEN_UNKNOWN"]}, "executionSlotState": {"enum": ["IDLE_SELF_REPORTED", "BUSY_SELF_REPORTED", "WAITING_FOR_REPLY_SELF_REPORTED", "UNKNOWN"]}, "cursorRevision": {"type": "integer", "minimum": 0}, "readyCount": {"type": "integer", "minimum": 0}, "claimedCount": {"type": "integer", "minimum": 0}, "waitingCount": {"type": "integer", "minimum": 0}, "quarantineCount": {"type": "integer", "minimum": 0}, "oneMinuteLoad": {"type": "number", "minimum": 0}, "observedAtUtc": {"type": "string", "format": "date-time"}, "expiresAtUtc": {"type": "string", "format": "date-time"}, "semanticAuthorityClaimed": {"const": false}
+  }
+}

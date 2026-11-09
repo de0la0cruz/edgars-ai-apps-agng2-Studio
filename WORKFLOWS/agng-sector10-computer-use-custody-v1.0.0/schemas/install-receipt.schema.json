@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/install-receipt.v1.json",
+  "title": "Sector 10 cross-root installation audit receipt",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "protocol", "receiptId", "installedByRootId", "endpointId", "worktreeAbsPath", "packageSha256", "runtimeSha256", "runtimeConfigSha256", "runtimeMode", "allowActivation", "socketPath", "socketMode", "journalDirectory", "launchAgents", "publicKeyIds", "privateKeyValuesDisclosed", "tccDatabaseModified", "externalEffectsAuthorized", "installedAtUtc", "terminal"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR10_INSTALL_RECEIPT"},
+    "protocol": {"const": "AGNG-SECTOR10-COMPUTER-USE-CUSTODY/1.0.0"},
+    "receiptId": {"type": "string", "pattern": "^install_[0-9a-f]{32}$"},
+    "installedByRootId": {"enum": ["G0"]},
+    "endpointId": {"type": "string", "minLength": 1, "maxLength": 1024},
+    "worktreeAbsPath": {"type": "string", "pattern": "^/", "maxLength": 4096},
+    "packageSha256": {"$ref": "#/$defs/sha256"},
+    "runtimeSha256": {"$ref": "#/$defs/sha256"},
+    "runtimeConfigSha256": {"$ref": "#/$defs/sha256"},
+    "runtimeMode": {"enum": ["SHADOW", "CANDIDATE", "ACTIVE"]},
+    "allowActivation": {"type": "boolean"},
+    "socketPath": {"type": "string", "pattern": "^/", "maxLength": 103},
+    "socketMode": {"const": "0600"},
+    "journalDirectory": {"type": "string", "pattern": "^/", "maxLength": 4096},
+    "launchAgents": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["label", "plistSha256", "loaded", "pid"],
+        "properties": {
+          "label": {"type": "string", "minLength": 1, "maxLength": 256},
+          "plistSha256": {"$ref": "#/$defs/sha256"},
+          "loaded": {"type": "boolean"},
+          "pid": {"type": ["integer", "null"], "minimum": 1}
+        }
+      }
+    },
+    "publicKeyIds": {"type": "array", "maxItems": 3, "uniqueItems": true, "items": {"type": "string", "minLength": 1, "maxLength": 256}},
+    "privateKeyValuesDisclosed": {"const": false},
+    "tccDatabaseModified": {"const": false},
+    "externalEffectsAuthorized": {"const": false},
+    "installedAtUtc": {"type": "string", "format": "date-time"},
+    "terminal": {"enum": ["SECTOR10_INSTALLED_SHADOW_NOT_ACTIVE", "SECTOR10_SHADOW_GREEN", "TYPED_NON_SUCCESS"]}
+  },
+  "$defs": {"sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

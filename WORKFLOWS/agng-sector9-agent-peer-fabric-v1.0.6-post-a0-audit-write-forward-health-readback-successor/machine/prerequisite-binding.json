@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR9_POST_AUDIT_WRITE_FORWARD_PREREQUISITE_BINDING",
+  "protocol": "AGNG-SECTOR9-PEER-FABRIC/1.0.0",
+  "status": "WAITING_FOR_DESIGNATED_A0_VERDICT",
+  "frozenCandidate": {
+    "workflowId": "wf_8044f8924eeb4c6c855192e0615733ae",
+    "candidateDirectory": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.5-rollback-lineage-freshness-successor",
+    "manifestSha256": "81b689ec276cabb44c2ed46e6a347abd2c78192af7c53876d2f3f08c92aea7e1",
+    "c0PublicationId": "pub_28fed2ae6d934ae590247a343073207e",
+    "c0PublicationDigest": "0038b11a5dedf90c66481eae2ba04210706e2a44d01fe5bafcf7dcd2a4a8678e",
+    "c0SourceFreezeTaskId": "task_c413cc16a2014551a4ffb10dec33c7c6"
+  },
+  "singleDesignatedAudit": {
+    "auditorRoot": "A0",
+    "taskId": "task_53357e46a98c4ebd92ed5c3f16baacbe",
+    "verdictPublicationId": null,
+    "verdictPublicationDigest": null,
+    "requiredLiveTaskState": "SUCCEEDED_OR_TYPED_NON_SUCCESS",
+    "mustFreezeReturnedVerdictIdentityAtExecution": true,
+    "peerReceiptsAreTransportOnly": true,
+    "semanticReauditForbiddenForSameTuple": true
+  },
+  "ruling": {
+    "path": "docs/operations/continuity/authority/AGNG_SINGLE_DESIGNATED_AUDIT_WRITE_FORWARD_RULING.v1.txt",
+    "sha256": "6e40c8ab4d0deef7faae75b232e8cc48e8bd5625dbdbd06369feb09c3a775d31"
+  },
+  "effects": {
+    "installAuthorized": false,
+    "restartAuthorized": false,
+    "runtimeLeaseAuthorized": false,
+    "preferredTransportPromotionAuthorized": false,
+    "providerWakeAuthorized": false,
+    "externalEffectsAuthorized": false
+  }
+}
+

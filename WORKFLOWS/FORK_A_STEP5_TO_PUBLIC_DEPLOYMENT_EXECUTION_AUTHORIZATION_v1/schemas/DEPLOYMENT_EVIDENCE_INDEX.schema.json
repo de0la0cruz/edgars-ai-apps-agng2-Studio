@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:fork-a:deployment:evidence-index:v1",
+  "title": "Fork A public deployment evidence index",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "fixedIdentity", "greenPredicates", "source", "paths", "targets", "canary", "liveProbes", "stabilization", "secretCounts"],
+  "properties": {
+    "schemaVersion": {"const": "1.0.0"},
+    "documentClass": {"const": "FORK_A_PUBLIC_DEPLOYMENT_EVIDENCE_INDEX"},
+    "fixedIdentity": {
+      "type": "object", "additionalProperties": false, "required": ["profile", "chainId", "baseDenom", "totalSupplyBaseUnits"],
+      "properties": {"profile": {"const": "AGNG_AEN_VALUE_V1"}, "chainId": {"const": "agng-aen-value-1"}, "baseDenom": {"const": "aagng"}, "totalSupplyBaseUnits": {"const": "1000000000000000000000000"}}
+    },
+    "greenPredicates": {
+      "type": "object", "additionalProperties": false,
+      "required": ["accepted_step3_step4_lineage_verified", "step2_successor_status_reconciled", "hermetic_host_processprobe_and_capability_green", "production_custody_green", "validator_independence_green", "production_blockchain_service_green", "supabase_migrations_rls_grants_auth_green", "local_bridge_idempotency_and_restart_green", "netlify_preview_and_production_green", "exact_one_canary_committed_and_projected", "public_https_application_and_ledger_readback_green", "rollback_backup_monitoring_and_reboot_recovery_green", "zero_secret_or_cross_profile_effect"],
+      "properties": {
+        "accepted_step3_step4_lineage_verified": {"const": true}, "step2_successor_status_reconciled": {"const": true},
+        "hermetic_host_processprobe_and_capability_green": {"const": true}, "production_custody_green": {"const": true}, "validator_independence_green": {"const": true},
+        "production_blockchain_service_green": {"const": true},
+        "supabase_migrations_rls_grants_auth_green": {"const": true}, "local_bridge_idempotency_and_restart_green": {"const": true},
+        "netlify_preview_and_production_green": {"const": true}, "exact_one_canary_committed_and_projected": {"const": true},
+        "public_https_application_and_ledger_readback_green": {"const": true}, "rollback_backup_monitoring_and_reboot_recovery_green": {"const": true},
+        "zero_secret_or_cross_profile_effect": {"const": true}
+      }
+    },
+    "source": {
+      "type": "object", "additionalProperties": false, "required": ["commitOid", "treeOid", "clean"],
+      "properties": {"commitOid": {"$ref": "#/$defs/oid"}, "treeOid": {"$ref": "#/$defs/oid"}, "clean": {"const": true}}
+    },
+    "paths": {
+      "type": "object", "additionalProperties": false,
+      "required": ["step1Binding", "step2Original", "step2StatusReconciliation", "step3Result", "step4Acceptance", "hostCapabilityEvidence", "productionCustodyEvidence", "validatorIndependenceEvidence", "productionCustodyManifest", "validatorSetManifest", "deploymentIntent", "blockchainEvidence", "supabaseEvidence", "bridgeEvidence", "netlifyEvidence", "readOnlyPilotEvidence", "cutoverEvidence", "stabilizationEvidence", "rollbackEvidence", "migrationManifest", "productionBuildManifest", "serviceConfigManifest", "rollbackPlan", "publicBundleSecretScan", "independentAudit"],
+      "properties": {
+        "step1Binding": {"$ref": "#/$defs/reference"}, "step2Original": {"$ref": "#/$defs/reference"}, "step2StatusReconciliation": {"$ref": "#/$defs/reference"},
+        "step3Result": {"$ref": "#/$defs/reference"}, "step4Acceptance": {"$ref": "#/$defs/reference"}, "hostCapabilityEvidence": {"$ref": "#/$defs/reference"},
+        "productionCustodyEvidence": {"$ref": "#/$defs/reference"}, "validatorIndependenceEvidence": {"$ref": "#/$defs/reference"},
+        "productionCustodyManifest": {"$ref": "#/$defs/reference"}, "validatorSetManifest": {"$ref": "#/$defs/reference"}, "deploymentIntent": {"$ref": "#/$defs/reference"},
+        "blockchainEvidence": {"$ref": "#/$defs/reference"}, "supabaseEvidence": {"$ref": "#/$defs/reference"}, "bridgeEvidence": {"$ref": "#/$defs/reference"},
+        "netlifyEvidence": {"$ref": "#/$defs/reference"}, "readOnlyPilotEvidence": {"$ref": "#/$defs/reference"}, "cutoverEvidence": {"$ref": "#/$defs/reference"}, "stabilizationEvidence": {"$ref": "#/$defs/reference"},
+        "rollbackEvidence": {"$ref": "#/$defs/reference"}, "migrationManifest": {"$ref": "#/$defs/reference"}, "productionBuildManifest": {"$ref": "#/$defs/reference"},
+        "serviceConfigManifest": {"$ref": "#/$defs/reference"}, "rollbackPlan": {"$ref": "#/$defs/reference"},
+        "publicBundleSecretScan": {"$ref": "#/$defs/reference"}, "independentAudit": {"$ref": "#/$defs/reference"}
+      }
+    },
+    "targets": {"type": "object", "required": ["localHostId", "productionHome", "supabaseProjectRef", "supabaseUrl", "netlifySiteId", "netlifyDeployId", "netlifyProductionUrl", "blockchainServiceId", "bridgeServiceId"]},
+    "canary": {
+      "type": "object", "additionalProperties": false,
+      "required": ["sourceAllocationClass", "destinationAllocationClass", "sourceAddress", "destinationAddress", "denom", "amountBaseUnits", "feeBaseUnits", "idempotencyKey", "transactionHash", "commitHeight", "committedCount", "duplicateCommittedCount", "sourcePreBalance", "sourcePostBalance", "destinationPreBalance", "destinationPostBalance", "totalSupplyAfter", "projectionMatches"],
+      "properties": {
+        "sourceAllocationClass": {"const": "DEVNET_LIQUIDITY_FIXTURE"}, "destinationAllocationClass": {"const": "DEVELOPER_CONTRIBUTOR_ALLOCATION"}, "sourceAddress": {"type": "string", "pattern": "^agng1[0-9a-z]+$"}, "destinationAddress": {"type": "string", "pattern": "^agng1[0-9a-z]+$"},
+        "denom": {"const": "aagng"}, "amountBaseUnits": {"const": "1"}, "feeBaseUnits": {"type": "string", "pattern": "^[0-9]+$"}, "idempotencyKey": {"$ref": "#/$defs/sha256"},
+        "transactionHash": {"type": "string", "pattern": "^[0-9A-Fa-f]{40,128}$"}, "commitHeight": {"type": "integer", "minimum": 1},
+        "committedCount": {"const": 1}, "duplicateCommittedCount": {"const": 0},
+        "sourcePreBalance": {"type": "string", "pattern": "^[0-9]+$"}, "sourcePostBalance": {"type": "string", "pattern": "^[0-9]+$"},
+        "destinationPreBalance": {"type": "string", "pattern": "^[0-9]+$"}, "destinationPostBalance": {"type": "string", "pattern": "^[0-9]+$"},
+        "totalSupplyAfter": {"const": "1000000000000000000000000"}, "projectionMatches": {"const": true}
+      }
+    },
+    "liveProbes": {
+      "type": "object", "additionalProperties": false, "required": ["publicUrl", "publicHttpStatus", "https", "chainStatusUrl", "chainId", "heightBefore", "heightAfter", "appHash", "validatorRpcPubliclyReachable", "unsafeRpcPubliclyReachable"],
+      "properties": {
+        "publicUrl": {"type": "string", "format": "uri", "pattern": "^https://"}, "publicHttpStatus": {"const": 200}, "https": {"const": true},
+        "chainStatusUrl": {"type": "string", "format": "uri", "pattern": "^https://"}, "chainId": {"const": "agng-aen-value-1"},
+        "heightBefore": {"type": "integer", "minimum": 1}, "heightAfter": {"type": "integer", "minimum": 2}, "appHash": {"type": "string", "minLength": 16},
+        "validatorRpcPubliclyReachable": {"const": false}, "unsafeRpcPubliclyReachable": {"const": false}
+      }
+    },
+    "stabilization": {"type": "object", "required": ["startedAtUtc", "endedAtUtc", "probeCount", "failedProbeCount", "hostRestartRecovery", "bridgeRestartRecovery", "projectionRepair", "backupReadable", "rollbackTested"]},
+    "secretCounts": {
+      "type": "object", "additionalProperties": false, "required": ["source", "build", "publicBundle", "logs", "evidence"],
+      "properties": {"source": {"const": 0}, "build": {"const": 0}, "publicBundle": {"const": 0}, "logs": {"const": 0}, "evidence": {"const": 0}}
+    }
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "oid": {"type": "string", "pattern": "^[0-9a-f]{40,64}$"},
+    "reference": {"type": "string", "minLength": 1, "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$)).+$"}
+  }
+}

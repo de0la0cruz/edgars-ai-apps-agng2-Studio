@@ -1,0 +1,99 @@
+{
+  "protocol": "AGNG-SECTOR10-COMPUTER-USE-CUSTODY/1.0.0",
+  "packageStatus": "CANDIDATE_NOT_ACTIVE",
+  "runtimeMode": "CANDIDATE",
+  "allowActivation": false,
+  "epochId": "epoch_local_20260813_9cb592af",
+  "worktreeAbsPath": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2",
+  "socketPath": "/Users/edgardelacruz/.agng-sector10/run/custodyd.sock",
+  "journalDirectory": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/journal",
+  "roots": [
+    {
+      "rootId": "C0",
+      "endpointId": "agentastic://98C04EC8-C271-4A5E-8179-FCA33F789026/1BAB5740-A4A2-41E8-B91D-2C60BADD55CC/C0",
+      "roles": ["SOURCE_LEAD", "EXECUTION_LEAD"]
+    },
+    {
+      "rootId": "A0",
+      "endpointId": "agentastic://98C04EC8-C271-4A5E-8179-FCA33F789026/7816818C-CC4A-4BDB-A505-D4BEF16B8E34/A0",
+      "roles": ["INDEPENDENT_AUDITOR"]
+    },
+    {
+      "rootId": "G0",
+      "endpointId": "agentastic://98C04EC8-C271-4A5E-8179-FCA33F789026/D94C140A-FE85-4DB5-BDE0-BDD41115AC12/G0",
+      "roles": ["OPERATIONS_LEAD"]
+    }
+  ],
+  "resourceCatalog": [
+    {
+      "resourceId": "GUI_SESSION:edgardelacruz",
+      "kind": "GUI_SESSION",
+      "capacity": 1,
+      "allowedModes": ["SNAPSHOT_READ", "EXCLUSIVE"]
+    },
+    {
+      "resourceId": "GENERAL_PASTEBOARD:edgardelacruz",
+      "kind": "PASTEBOARD",
+      "capacity": 1,
+      "allowedModes": ["SNAPSHOT_READ", "EXCLUSIVE"]
+    },
+    {
+      "resourceId": "DISPLAY_CONFIGURATION:edgardelacruz",
+      "kind": "DISPLAY_CONFIGURATION",
+      "capacity": 1,
+      "allowedModes": ["SNAPSHOT_READ", "EXCLUSIVE"]
+    },
+    {
+      "resourceId": "TERMINAL:1BAB5740-A4A2-41E8-B91D-2C60BADD55CC",
+      "kind": "TERMINAL_INPUT",
+      "capacity": 1,
+      "allowedModes": ["SHARED_READ", "EXCLUSIVE_WRITE"]
+    },
+    {
+      "resourceId": "TERMINAL:7816818C-CC4A-4BDB-A505-D4BEF16B8E34",
+      "kind": "TERMINAL_INPUT",
+      "capacity": 1,
+      "allowedModes": ["SHARED_READ", "EXCLUSIVE_WRITE"]
+    },
+    {
+      "resourceId": "TERMINAL:D94C140A-FE85-4DB5-BDE0-BDD41115AC12",
+      "kind": "TERMINAL_INPUT",
+      "capacity": 1,
+      "allowedModes": ["SHARED_READ", "EXCLUSIVE_WRITE"]
+    },
+    {
+      "resourceId": "WORKTREE:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2",
+      "kind": "WORKTREE",
+      "capacity": 3,
+      "allowedModes": ["SNAPSHOT_READ", "SHARED_READ", "EXCLUSIVE_WRITE"]
+    },
+    {
+      "resourceId": "FILESET:*",
+      "kind": "DYNAMIC_TEMPLATE",
+      "capacity": 1,
+      "allowedModes": ["SNAPSHOT_READ", "SHARED_READ", "EXCLUSIVE_WRITE"]
+    },
+    {
+      "resourceId": "PROCESS_GROUP:*",
+      "kind": "DYNAMIC_TEMPLATE",
+      "capacity": 1,
+      "allowedModes": ["SHARED_READ", "EXCLUSIVE"]
+    },
+    {
+      "resourceId": "EXTERNAL_EFFECT:*",
+      "kind": "DYNAMIC_TEMPLATE",
+      "capacity": 1,
+      "allowedModes": ["SNAPSHOT_READ", "EXCLUSIVE"]
+    }
+  ],
+  "policy": {
+    "defaultLeaseTtlMs": 120000,
+    "maxLeaseTtlMs": 900000,
+    "maxHardTtlMs": 1800000,
+    "heartbeatGraceMs": 15000,
+    "queueAgingMs": 30000,
+    "maxResourcesPerClaim": 8,
+    "maxQueuedRequests": 256,
+    "requireSignedCommands": true
+  }
+}

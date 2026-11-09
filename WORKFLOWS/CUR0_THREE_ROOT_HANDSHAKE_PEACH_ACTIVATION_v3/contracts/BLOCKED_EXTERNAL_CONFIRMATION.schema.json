@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:cur0:blocked-external-confirmation:v3",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "status", "runId", "actionId", "externalResource", "localWorkExhausted", "g0ExternalRouteExhaustedOrInapplicable", "whyNotCreatableByCUR0", "minimumOwnerAction", "resumePredicate", "completionClaimed", "rawSecretCount", "recordedAtUtc"],
+  "properties": {
+    "schemaVersion": {"const": "3.0.0"},
+    "documentClass": {"const": "CUR0_BLOCKED_EXTERNAL_CONFIRMATION"},
+    "status": {"const": "BLOCKED_EXTERNAL_CONFIRMATION"},
+    "runId": {"type": "string", "minLength": 1},
+    "actionId": {"type": "string", "minLength": 1},
+    "externalResource": {"type": "string", "minLength": 1},
+    "localWorkExhausted": {"const": true},
+    "g0ExternalRouteExhaustedOrInapplicable": {"const": true},
+    "whyNotCreatableByCUR0": {"type": "string", "minLength": 1},
+    "minimumOwnerAction": {"type": "string", "minLength": 1},
+    "resumePredicate": {"type": "string", "minLength": 1},
+    "completionClaimed": {"const": false},
+    "rawSecretCount": {"const": 0},
+    "recordedAtUtc": {"type": "string", "format": "date-time"}
+  }
+}

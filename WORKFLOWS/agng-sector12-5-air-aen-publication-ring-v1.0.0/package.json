@@ -1,0 +1,19 @@
+{
+  "name": "agng-sector12-5-air-aen-publication-ring",
+  "version": "1.0.0",
+  "description": "Mini-approved, Air-authored and Air-broadcast AEN Cosmos publication ring",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "bin": {
+    "agng-sector12-5": "./src/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "verify": "node scripts/verify-package.mjs",
+    "check": "npm test && npm run verify",
+    "manifest:write": "node scripts/generate-manifest.mjs"
+  }
+}

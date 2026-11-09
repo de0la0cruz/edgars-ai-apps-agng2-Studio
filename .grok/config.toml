@@ -1,0 +1,5 @@
+
+[mcp_servers.studio-rhizome]
+command = "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/studio/rhizome/run-mcp"
+args = ["--seat", "S-G0"]
+startup_timeout_sec = 30

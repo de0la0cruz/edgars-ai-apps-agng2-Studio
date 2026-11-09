@@ -1,0 +1,653 @@
+RASe Open Questions — Exhaustive Host Inventory
+==============================================
+Filed: 2026-09-02T19:55:00Z
+Host: AG:NG-2
+Owner compound: CERG-R(ASe)LDLOMLAN · WRITE_FORWARD
+Status: INVENTORY_ONLY · NOT_CLOSURE · NOT_CANONICAL · NOT_APPROVED
+activated: false
+s13Activated: false
+path1Started: false
+s13bAdopted: false
+s13aPackageMinted: false
+
+Purpose
+-------
+All-inclusive remainder list so the Owner can mint one close-out package.
+Nothing here is answered by being listed. Wording is taken from the
+application files, not paraphrased into a new series.
+
+How to close a row
+------------------
+Each Q- / G- / H- / SYS- row is one decision. Mark CLOSE / KEEP / DEFER /
+OUT_OF_SCOPE. Aporia classes (section J) are poles jointly available;
+include them only if the package is meant to cover standing aporias too.
+
+Type key
+--------
+Q     decidable question or attested open edge
+G     coverage gap (work not done; not a two-pole question)
+H     host / sector / catalog / posting remainder
+SYS   S14.2 governed aporia whose disposition is still unfinished
+A     standing aporia / koan (not a question unless Owner brings it in)
+
+Sources read (nothing invented; OPEN_PROBLEMS.md not rewritten)
+---------------------------------------------------------------
+- GENERATIONS/APHORISMS/2026-08-30-RASe Questions-Series1 Wave2 Open Questions.txt
+- REGEX SOURCE/RASe Questions — Series1 Wave2 Open Questions.txt
+- REGEX SOURCE/RASe Koans — Wave2 QUESTIONS.txt
+- REGEX SOURCE/RASe Koans — Series1 Cross-Cycle Seams.txt
+- GENERATIONS/APHORISMS/2026-09-02-RASe Aphorisms Series 3.txt (Run 5 §7)
+- GENERATIONS/APHORISMS/2026-09-02-RASe Aphorisms Series 4.txt (Run 5 §7)
+- GENERATIONS/APHORISMS/2026-09-02-RASe Aphorisms Series 5.txt (Run 5 §7)
+- GENERATIONS/META/2026-09-02-RASe Series 6-10 Open Edges.txt
+- GENERATIONS/APHORISMS/2026-09-02-RASe Aphorisms Series 6.txt … Series 10.txt
+- REGEX GENERATIONS/DIALECTIC/OPEN_PROBLEMS.md
+  (cycle 16; sha256 4b621b541320cb1ed4bff8e53df0677d2c980604eeb3b02f7ddb44bff742bb8f)
+- REGEX GENERATIONS/REGISTRY/registry.yaml  (core_count 563; corpus_file_count 337)
+- agent/SOURCE.INDEX.md
+- agent/SECTORS.md
+- WORKFLOWS/agng-sector14-2-aporia-resolution-charter-v1.0.0/docs/APORIA_REGISTER.md
+- REGEX SOURCE/RASe Aporias — Series1 Structure and Resonance.txt
+- REGEX SOURCE/RASe Aporias — Living Field Package.txt
+- REGEX SOURCE/RASe Aporias — Distance RD Package.txt
+- REGEX SOURCE/RASe Aporias — System Living Map Package.txt
+- .context/relay/_query057.json
+- .context/relay/OWNER_TWENTY_SECTORS.20260902T171659Z.v1.json
+- WORKFLOWS/agng-sector12-regex-astsp-sse-v1.0.0/GENERATIONS/SPARK-057 … SPARK-063
+
+================================================================
+A. WAVE 2 — seven questions still standing
+Source: RASe Questions — Series1 Wave2 Open Questions (7)
+Each line is still marked Open in that file.
+Koan transforms of the same seven exist (RASe Koans — Wave2 QUESTIONS)
+and are not additional questions.
+================================================================
+
+Q-001. Do a unit's semantic neighbours share a subject with it, or only a register?
+      Open — similarity proves neither.
+
+Q-002. Does the absence of any registry surface mean this passage is outside the
+      ontology, or that the ontology has not yet named it?
+      Open — a zero is not a judgement.
+
+Q-003. Do the N surface(s) here co-occur by authorship or by vocabulary habit?
+      Open — occurrence distinguishes neither.
+
+Q-004. Does the typed structure here encode dependency, or presentation?
+      Open — nesting is not entailment.
+
+Q-005. Does co-locating five differently-categorised surfaces inside one typed
+      region indicate authored convergence, or an artefact of where the parser
+      drew the block boundary?
+      Open — neither lens answers it.
+
+Q-006. Do the two semantically-near files share a subject with this unit, or
+      only a register?
+      Open — similarity distinguishes neither.
+      Not the same sentence as Q-001. Q-001 is a unit and its neighbours;
+      Q-006 is two files. Series 7 asked whether they are one remainder
+      numbered twice (Q-030).
+
+Q-007. Is the registry's category partition intended as taxonomy or as index?
+      Open — the registry does not say, and this lane will not infer it.
+      Series 7 also names this as still unjoined to Series 6 category pairs
+      (Q-043).
+
+================================================================
+B. SERIES 3–5 — operational questions left standing
+Exact sentences from each series Run 5 §7. Closed predicates from those
+runs are not restated.
+================================================================
+
+— Series 3 —
+
+Q-008. Should Query 057 be re-run under the 563-core digest?
+      Live digest: 217ea6e93d05490b470cae48ba4df20f8e9a9a5ac16dc0cb6bffb54d479e4cc6
+      Query 057 is still booked under 68da53e1…. Also H-079.
+
+Q-009. Does Series 2 need a five-run packet of its own?
+      Series 2 still has no packet. Series 3–10 are not it.
+
+Q-010. Is the 400+ map the 563 cores, the living-field units, or a third
+      artifact not yet named?
+
+— Series 4 —
+
+Q-011. Should the forty-five-byte hash ever be inverted?
+      querySha256 c9b29e1e8f5c3a0d7b4e9f2a1c6d8e0b3f5a7c9d1e4f6a8b0c2d4e6f8a0b2c4
+      queryBytes: 45. queryTextPersisted: false. Also Q-016.
+
+Q-012. Should superseded identifiers drop from core_count?
+      Registry still reports core_count: 563 including SUPERSEDED rows
+      (pass 6 superseded 0411, 0412, 0413, 0498).
+
+Q-013. Is iCloud custody a third filing root, or a mirror?
+      Series 3–10 collections now sit in GENERATIONS, REGEX SOURCE, and iCloud.
+
+— Series 5 —
+
+Q-014. Does REGEX SOURCE/RASe Aphorisms Series 3.txt enter the next catalog
+      as file 338?
+      Catalog still 337. Series 4–10 SOURCE copies are the same class of extra
+      file; one decision covers all eight, or recatalog names each.
+
+Q-015. Should iCloud mirrors be hashed in that catalog?
+
+Q-016. Should the forty-five-byte query stay unrestored?
+      Same remainder as Q-011, asked from the other side.
+
+================================================================
+C. SERIES 6–10 — twenty-five open edges
+Exact list from GENERATIONS/META/2026-09-02-RASe Series 6-10 Open Edges.txt
+Count in that file: 25. None minted. None posted.
+================================================================
+
+— Series 6 — prefix core families —
+
+Q-017. Are NotAngel and NotDaemon at AntiGod v2.txt:L2043 one event with two
+      descriptions (LΔ-06's shape) or two events in one line?
+      Also registry fourth same-line collision (Q-070). Engine Q-057.
+
+Q-018. Does NotGod v6.txt already supply an unregistered sentence between
+      Para-real prompt L1540 and Para-real complement L1838?
+      Fan-in wording: remain edgeless, or does the file already supply the
+      missing sentence? File was not re-read as a join.
+
+Q-019. Is NG-CORE-0047's name/lock split (para-real vs para-really) a
+      registration error or a deliberate two-heading?
+      Schema permits the split; it does not declare the intent.
+
+Q-020. Are rank-1 meta-displacement and the registered para- prefix the same
+      grammatical office?
+      Continued and better attested at Series 9 (Q-037). Not closed there.
+
+Q-021. Is "replacement world" in Query 057 rank 6 an antonym of NG-CORE-0039
+      or a third noun?
+
+— Series 7 — living-field / distance internals —
+
+Q-022. Are VOID-P/G/F and Ø-01…16 two formulations of one negative anatomy
+      or two anatomies that share a word?
+      Files do not declare a supersession.
+
+Q-023. Are SALIENT's jointly available poles and MΔ-06's typed remainders
+      the same device?
+      One is an inquiry object; one is a remainder type. No core names the device.
+
+Q-024. Are Wave2 Questions 1 and 6 one remainder numbered twice?
+      The file numbered them separately; the wording recurs. Gates Q-001 / Q-006.
+
+Q-025. Are Topology 10 (isolation) and APORIA-SR-06 (convergence) sequenced
+      or opposed?
+      Fan-in: isolate, then treat convergence as priority — or opposed.
+
+Q-026. Does MΔ-03 require every Ø / VOID-F unit to grow a who-can clause?
+
+— Series 8 — twenty host seats —
+
+Q-027. Is S02's UNLOCKED cell or SECTORS.md note 1 ("every status is LOCKED")
+      the current measurement?
+      Both remain in agent/SECTORS.md. Note 1 also says agent/waves/ holds 0
+      files; the S02 row cites wave_local_host_plane_s02_unlock_20260831T111919Z.
+
+Q-028. Is S15A's protocol AGNG-SECTOR9-PEER-FABRIC/1.0.0 a fossil heading or
+      a still-binding protocol name?
+      The file uses it as protocol. The Owner table uses 15A as id.
+
+Q-029. Is S12.5's missing remap faculty a protected void or a gap a later
+      addendum may fill?
+      SECTORS.md note 3: "The remap faculty therefore has no sector."
+
+Q-030. Can S03's P5-gated Path-1 and SPARK 060's "Path-1 is not a stopgate
+      on the letter matrix" both stand without a third sentence?
+      SPARK 060 is still proposed (H-078).
+
+Q-031. Does S14.2's co-adoption of 24 topologies + 24 aporias merge the
+      Series 1 files or only their digest?
+
+— Series 9 — Query 057 citation neighbourhood —
+
+Q-032. Rank 1 now shows the meta-displacement method without naming para-;
+      same office or not?
+      Continues Q-020. Junction gained a passage, not an id.
+
+Q-033. Are rank 4's virial 19.10/0158 unjoin and the para-real cluster's
+      empty edges one archive-not-architecture, or two silences?
+      Also engine Q-050.
+
+Q-034. Are rank 6's "map that must know it is a map" and SPARK 057–063 as
+      candidate maps the same self-limit?
+      Excerpt limits a project; packets limit a generate.
+
+Q-035. Does headingPath [] mean the book has no heading or the chunker
+      dropped it?
+      All six printed citations have headingPath: [].
+
+Q-036. Does this six-file set ask Wave2 Questions 1 and 6 again, still
+      unanswered?
+      Continues Q-001 / Q-006 / Q-024.
+
+— Series 10 — named unseated modules —
+
+Q-037. Should LANGGRAPH remain a required stack entry with no letter, or is
+      the acronym incomplete on purpose?
+      Required in constitutional-stack.v2.0.json. Not a letter in RLDLOMLAN.
+
+Q-038. Are PYDANTIC_LINKML and OLLAMA_MLX couplings of office or only of
+      install?
+      The stack id couples them; the letter table and the addendum's loopback
+      rule still spell them apart.
+
+Q-039. Are M01–M07's English gerunds and SNAKE_CASE ids two headings or two
+      audiences?
+      The canon prints both. It does not say who each is for.
+
+Q-040. Are S13's seven forbiddens and CERG's seven modules meant to be
+      counted together?
+
+Q-041. Are Rhizome 48 §3.1 (Expression/Exchange) and S12/S12A 1a/1b one
+      distinction in two canons, or two that only rhyme?
+
+— Extra named join (Series 7 Run 5 unit 5; not one of the 25) —
+
+Q-042. Question 7 (taxonomy or index) and Series 6's category pairs remain
+      unjoined. The registry still does not say.
+      Continues Q-007. Named by Series 7 as still open; not given its own
+      number in the 25-edge file.
+
+================================================================
+D. ENGINE OPEN_PROBLEMS — protected pairs
+REGEX GENERATIONS/DIALECTIC/OPEN_PROBLEMS.md
+Protected: they may never be closed inside that file.
+They still belong in a close-out package as named remainders.
+================================================================
+
+Q-043. APORIA-001 (cycle 1). Pair: NG-CORE-0036 (anti-theology) ×
+      NG-CORE-0037 (Theological Frame).
+      Can a negation name what it refuses without the name becoming a frame?
+      Protected. May never be closed in OPEN_PROBLEMS.md.
+
+Q-044. APORIA-003 (cycle 2). Pair: NG-CORE-0137 × NG-CORE-0139
+      (NG-CORE-0013 adjacent).
+      Surface form is the method ⟂ surface form cannot reach sense.
+      Protected.
+
+Q-045. APORIA-004 (cycle 3). Pair: NG-CORE-0018 × NG-CORE-0037.
+      Persistence is the evidence ⟂ persistence is the inflation.
+      Protected.
+
+================================================================
+E. ENGINE OPEN_PROBLEMS — hand-appended tensions still open
+Same file, sections 3.1 (cycle 12) through 3.5 (cycle 16).
+Wording follows the engine file. Coverage gaps are section F.
+================================================================
+
+— Cycle 12 / 3.1 —
+
+Q-046. Does the corpus have a three-valued semantics?
+      AntiGod v4.txt:L5836 announces three epistemic categories; 4.1 grades
+      the subjunctive as neither false nor factual. Whether 4.2 Mixed assigns
+      a truth-status the same way decides three-valued vs one-off grading.
+      Cycle 3.4 later found mixed/real epistemic forms in AntiGod v5.
+      Residual is Q-060 (categories vs registers).
+
+Q-047. Do the registerial triad and the node taxonomy sort the same thing?
+      NG-CORE-0109 sorts para-real / mixed / real (three).
+      NG-CORE-0158 sorts real-virial against virtual (two).
+      No passage places the two sortings side by side.
+
+Q-048. Is NG-CORE-0068's eight-item list closed?
+      AntiGod v1.txt:L50. Seven concrete media or agents; the eighth is a
+      modal category that may subsume the rest. L50 and L52 do not claim
+      exhaustiveness.
+
+Q-049. Is the 19.x catalogue a procedure or an inventory?
+      AntiGod v3.txt:L2065-2089. 19.8 is marked "New operation".
+
+Q-050. NG-CORE-0161 / NG-CORE-0164 token question (carried from cycle 10).
+      Blocked because NG-CORE-0162 was dropped from the live book.
+      0162's L4258 / L4264 bear directly on it. Procedural block, not
+      evidentiary close. A later cycle should take it up deliberately.
+
+— Cycle 13 / 3.2 —
+
+Q-051. Are 19.8's four rungs exhaustive?
+      AntiGod v3.txt:L2085 says "one of four" and gives no argument that no
+      fifth sense of entanglement exists.
+
+Q-052. Is virial in 19.10 the same word as in real-virial topology?
+      L2110 treats it as a predicate of a force; NG-CORE-0158
+      (AntiGod v4:L5009) treats it as half of a compound naming a topology.
+      Same remainder as Q-033.
+
+Q-053. Are the two 7.1–7.5 blocks identical, or is the second a revision?
+      AntiGod v5.txt at L302-366 and L2225-2345, identical headings.
+      A diff settles it and this cycle did not run one. Also G-006.
+
+Q-054. Are NotGod v6.txt:L924-929's six failure modes ordered or exhaustive?
+      Unnumbered; no line claims completeness. Subjects differ in logical type.
+
+Q-055. Is AntiGod v3.txt:L4937 coherent as a self-applied rule?
+      "If it becomes a mantra, demote the mantra."
+
+— Cycle 14 / 3.3 —
+
+Q-056. Is the absence of 4.2 and 4.3 deliberate or unfinished?
+      3.4 corrected the stronger reading: all three registers carry an
+      epistemic form across v4 and v5. Residual: Q-060.
+
+Q-057. Does the living-context construction extend to all nine ontology terms?
+      NotGod v5.txt:L825 defines monad, node, mode and mood and truncates.
+      NG-CORE-0165 lists nine.
+
+Q-058. What is a third?
+      NotGod v5.txt:L727 defines the Fourth as appearing through a third.
+      The corpus uses third for a person, a register, and a term in a relation.
+
+Q-059. Are NotAngel and NotDaemon disciplines in NG-CORE-0068's sense?
+      No numbered entry was found for them in the 3.3 search.
+      Related to Q-017 / Q-048.
+
+Q-060. Can a connection inventory mix formal and personal domains?
+      AntiGod v2.txt:L481-487 includes fatherhood among formal relations.
+
+Q-061. What plays the key's role in modulation?
+      v4.txt:L428 makes the key essential to encryption; L430 stops without
+      naming a counterpart. L431 announces "TET translation:" and was not read.
+      Also G-005.
+
+— Cycle 15 / 3.4 —
+
+Q-062. Are v4's epistemic categories and v5's registers one scheme or two?
+      Continues Q-046 / Q-056.
+
+Q-063. Is AntiGod v5.txt:L2732's governing formula one line or compound?
+      L2732 announces "The governing formula:" singular; L2734 supplies
+      "A monad is singular." The lines after were not read.
+
+Q-064. Is v4.txt:L41's decisive question answered?
+      "What relation makes cosmic otherness intelligible?"
+
+Q-065. Does the plain-language interface exist?
+      v10.txt:L1768 says it reproduces the architecture.
+
+Q-066. Are the glossary's Function: lines descriptive or normative?
+
+— Cycle 16 / 3.5 (terminal cycle; file says stop) —
+
+Q-067. Are level, register and epistemic category three axes or one scheme
+      named three times?
+      NG-CORE-0044 argues three. The corpus uses the same three labels
+      for all of them.
+
+Q-068. How many contextual registers are there?
+      v2.txt:L3081 and L3085 name familial and social; extension implies
+      continuation. Closed at two, or not?
+
+Q-069. Are v1:L50's and v3:L116's eight-item domains one list revised or two?
+      Four items common, four divergent each way.
+
+Q-070. Is post-theist a periodisation or a position?
+
+Q-071. Are AntiGod v3:L13-17's five negations exhaustive?
+      The list ends on a semicolon; lines below L17 were not read.
+
+================================================================
+F. ENGINE — coverage gaps (unread on purpose; still closeable)
+Not questions with two poles. A package can schedule or decline them.
+================================================================
+
+G-001. NotGod v6.txt:L930-end correctives — unread (3.2).
+      "Each failure mode has a corrective:" and no cycle has read them.
+
+G-002. AntiGod v4 principles 1–3, above L526 — unread (3.4).
+
+G-003. AntiGod v10 mixed and real layers, below L1774 — unread (3.4).
+
+G-004. Center of My Affairs (AntiGod v4.txt:L5013–5015) — named and
+      deliberately unexercised. Completes the 0156 / 0157 family.
+      3.5: the registry has no core for it. Also Q-074.
+
+G-005. L431 TET translation — unread (3.3). Related to Q-061.
+
+G-006. Diff of the two AntiGod v5 7.1–7.5 blocks — never run (Q-053).
+
+================================================================
+G. REGISTRY FINDINGS that remain Owner-decidable
+================================================================
+
+Q-072. Three locator-collision mechanisms are attested, plus a fourth:
+      (1) substring collision — NG-CORE-0138;
+      (2) same-line, colon split — 0133 / 0134 at v4 L5836;
+      (3) same-line, conjunction split — 0093 / 0094 at v4 L426;
+      (4) NotAngel / NotDaemon at v2 L2043 (0072 / 0073).
+      Is (4) a new mechanism or an instance of (2)/(3)? Also Q-017.
+
+Q-073. Glossary L4612 mis-attested 0158 and 0159.
+      3.5 amends 3.4: the defect is not uniform; audit individually,
+      not as a block. Still un-audited as a pass.
+
+Q-074. The word register is attested in two non-equivalent senses
+      (modal/registerial vs contextual). One locked term, or a split?
+
+Q-075. paranostic overclaim: 3.5 said no core. Live registry has
+      NG-CORE-0071 (paranostic overclaim). Does 0071 close the 3.5 gap,
+      or does the later lock not answer that finding?
+
+Q-076. Center of My Affairs still has no core (3.5). Mint, leave, or
+      treat as glossary-only? Same neighbourhood as G-004.
+
+Q-077. Cores whose locked term is not on the attested line
+      (3.5 listed): 0116, 0119, 0131, 0160, 0132.
+      Re-lock, re-attest, or leave as a known mismatch class?
+      0047 is a named member of the name/lock class (Q-019).
+
+================================================================
+H. HOST / SECTOR / SOURCE / CATALOG / POSTING
+================================================================
+
+H-001. agent/SOURCE.INDEX.md lists S01–S10 addendum = MISSING (10 rows).
+      SECTORS.md note 8 still says L-docs "holds 3 MISSING rows."
+      Which count is current: 10 missing addenda, 3, or two measurements
+      of different things?
+
+H-002. SOURCE.INDEX coverage table stops at S13. The accepted twenty
+      (S12A, S14, S14.2, S15A, S15B, S13B) are not rows there.
+      The index's own predicate: every sector id in SECTORS.md resolves
+      to a path or explicit MISSING. Extend the index, or leave the
+      twenty documented only in SECTORS.md?
+
+H-003. D001 SECTOR_NAMESPACE_BINDING is stale on S13 (create-once;
+      do not edit). Supersede with a new D-row, or leave the stale row
+      as the historical bind? SOURCE.INDEX calls reconciling it a REMAP item.
+
+H-004. Official twenty-sector table is accepted
+      (.context/relay/OWNER_TWENTY_SECTORS.20260902T171659Z.v1.json,
+      sha256 849ea15f5d819afbad90d31ba1933347a0b263f27e077e5cce523806d2260444).
+      Compound seats: S12+S12A = R(ASe); S13 = LDLOMLAN; S13B = CERG.
+      S13A remains a protocol string only. Final seating, or is S13A
+      still to be seated?
+
+H-005. S12A is a sector on the Owner table and its own bytes still
+      describe an addendum to Sector 12 (SECTORS.md note 5). Both
+      statements stay today. Keep the dual claim, or reconcile?
+
+H-006. Generation roots remain split (five trees). Owner forbade merge.
+      Permanent, or waiting on a later lift?
+
+H-007. Catalog corpus_file_count is still 337 after Series 3–10 SOURCE
+      copies. Recatalog now (Q-014 / Q-015), or keep 337 until an
+      Owner recatalog lift?
+
+H-008. SPARK 057–063 remain PROPOSED / activated: false
+      (digest b4d29ee9811419c90af7fe526657a3e24a19b2b006c43a1597b75a3c15dda6c8).
+      Activate, withdraw, or leave proposed? Gates Q-030 and Q-034.
+
+H-009. Query 057 remains booked under digest 68da53e1… (not live 217ea6e9…).
+      queryTextPersisted: false. queryBytes: 45. Exact-0 + FTS/ASTSP/SSE
+      100 each. Rebind, restore text, re-run, or leave as the historical
+      booking? Gates Q-008 / Q-011 / Q-016.
+
+H-010. REGEX GENERATIONS engine / ledger / OPEN_PROBLEMS are frozen leftovers
+      (state.json cycle 16, sha256 fcc62052ff86d0fb6f66872bc0ba70469a5e2ada7d17634410e30bd4d10c6302;
+      LEDGER 1cde3cff38cd0615cfb54c37593be51f404d300c5ebe41d40603302a1544154d;
+      OPEN_PROBLEMS 4b621b541320cb1ed4bff8e53df0677d2c980604eeb3b02f7ddb44bff742bb8f).
+      Resume the engine, archive it, or leave frozen?
+
+H-011. GENERATIONS/RLDLOMLAN/ is still absent. Mint when lifted, or never?
+
+H-012. Series 3–10 posting is held (POSTING_HOLD).
+      59 × 8 = 472 units across eight series, none cleared to post.
+      Prior H1–H5/H7 (~215) already posted at @pornotheologist.
+      Post, keep hold, or retire the hold as a separate decision from canon?
+
+H-013. S09 / S10 collision with S15A / S15B directories remains a living
+      citation rule (never write bare "Sector 9" or "Sector 10").
+      Keep the rule, or rename directories? SECTORS.md says do not rename.
+
+================================================================
+I. S14.2 GOVERNED APORIAS — dispositions still unfinished
+Source: APORIA_REGISTER.md (normative) + System Living Map (posteable).
+CONSTITUTIONALLY_RESOLVED rows are closed there and are not listed.
+================================================================
+
+SYS-06. Immutability / living source —
+      CONSTITUTIONALLY_RESOLVED_WITH_LIVE_BINDING_REQUEST.
+      "293 documents" is an Owner-supplied candidate observation until
+      the live manifest, paths, byte digests, exclusions, and authority
+      receipt confirm it. Also #1: exact child IDs of the six roots
+      remain a separate canonization request.
+
+SYS-08. Exactness / comprehension — PERMANENT_APORIA_PRESERVED.
+      Improve evidence without abolishing interpretation. Not closable
+      by preference. Same family as engine Q-044.
+
+SYS-09. Symmetrical generation / anti-padding —
+      CONSTITUTIONALLY_RESOLVED_WITH_MEASUREMENT.
+      A green quota count without yield metrics is
+      FORMALLY_COMPLETE_YIELD_UNPROVED. Measurement still owed.
+
+SYS-12. Eighteen lanes / one critical path — MEASUREMENT_REQUIRED.
+      Exact child IDs must first be located or canonized from the live
+      role maps. Useful concurrency is observed, not assumed.
+
+SYS-13. Single writer / throughput — MEASUREMENT_REQUIRED.
+      Queue delay, writer dwell, batch size, conflict rate, retry rate,
+      downstream idle time, approval latency. Measurement may optimize
+      the queue; it cannot silently multiply writers.
+
+SYS-20. Monotonic continuity / power-off opacity —
+      PERMANENT_APORIA_PRESERVED.
+
+SYS-23. Owner control / Owner bottleneck —
+      CONSTITUTIONALLY_RESOLVED_WITH_MEASUREMENT.
+      Review budget still owed. No metric authorizes ambient standing
+      authority.
+
+SYS-24. Installer office / ordinary lane — LOCATE_OR_CANONIZE_MISSING.
+      No located canonical artifact defines M-GX. System Living Map
+      states the open question: temporary root-authorized tool, child
+      lane, maintenance office, or one-shot installer identity that
+      must retire? Owner must locate contrary canon or ratify one of
+      the enumerated lifecycle choices before M-GX acts.
+
+================================================================
+J. STANDING APORIAS AND KOANS (not questions)
+Listed so the package can decide scope. Do not restamp as questions.
+================================================================
+
+A-SR.  APORIA-SR-01 … APORIA-SR-06
+      Structure and Meaning; Proximity and Relation; Marked Structure
+      and Latent Organization; Exact Location and Sufficient Context;
+      Stable Source and Changing Evidence Topology; Cross-Lane Convergence.
+      Compact: REGEX SOURCE/RASe Aporias — Series1 Structure and Resonance.txt
+      Living:  REGEX SOURCE/RASe Aporias — Living Field Package.txt
+
+A-RD.  SALIENT + APORIA-RD-01 … APORIA-RD-13 (14)
+      Missing Anchor; Subjectless Score; Unitless / Model-Relative Unit;
+      Arbitrary / Necessary Threshold; Natural Gap / House Rule;
+      Symmetric Distance / Asymmetric Relevance; Equal Radius / Unequal
+      Orientation; Between Documents / Inside Documents; Learned /
+      Discovered Threshold; Hybrid Strength / Commensuration Opacity;
+      Prayer–Ledger Invariant / Stylistic Accident; Retrieval Robustness /
+      Semantic Truth; House Rule / House Responsibility.
+      REGEX SOURCE/RASe Aporias — Distance RD Package.txt
+
+A-SYS. APORIA-SYS-01 … APORIA-SYS-24
+      System Living Map. Most are CONSTITUTIONALLY_RESOLVED in the
+      S14.2 register. Unfinished subset is section I.
+
+A-ENG. Protected engine pairs Q-043 / Q-044 / Q-045.
+
+A-KOAN-SEAM. Series 1 Cross-Cycle Seams — 9 koans, not questions.
+      REGEX SOURCE/RASe Koans — Series1 Cross-Cycle Seams.txt
+
+A-KOAN-W2. Wave2 QUESTIONS koans — 7 transforms of Q-001…Q-007.
+      Not additional remainders.
+
+================================================================
+K. OVERLAP INDEX (one decision can close several rows)
+================================================================
+
+Q-001 + Q-006 + Q-024 + Q-036     Wave2 subject-vs-register of neighbours
+                                 (are 1 and 6 one remainder? itself a question)
+Q-007 + Q-042                    taxonomy or index, still unjoined to pairs
+Q-011 = Q-016 = part of H-009    45-byte query invert / restore
+Q-008 + H-009                    Query 057 re-run / rebind
+Q-014 + Q-015 + H-007            recatalog 337 → 338+ and iCloud hashing
+Q-017 + Q-059 + Q-072            L2043 / disciplines / collision class
+Q-020 + Q-032                    meta-displacement vs para- prefix
+Q-033 + Q-052                    virial 19.10 vs real-virial topology
+Q-027                            S02 UNLOCKED cell vs note 1 LOCKED
+Q-030 + H-008                    SPARK 060 / Path-1 stopgate
+Q-034 + H-008                    SPARK 057–063 as maps
+Q-046 + Q-056 + Q-062 + Q-067    categories / registers / level as one scheme
+Q-048 + Q-069                    eight-item lists (v1 L50 vs v3 L116)
+Q-053 + G-006                    two 7.1–7.5 blocks
+Q-061 + G-005                    key's role / TET translation unread
+G-004 + Q-076                    Center of My Affairs
+Q-013                            iCloud root vs mirror (this file is the test)
+
+================================================================
+L. COUNTS FOR THE CLOSE-OUT PACKAGE
+================================================================
+
+Numbered rows in this file
+  Wave2 questions ............... Q-001 – Q-007           7
+  Series 3–5 operational ........ Q-008 – Q-016           9
+  Series 6–10 edges ............. Q-017 – Q-041          25
+  Series 7 extra join ........... Q-042                   1
+  Engine protected .............. Q-043 – Q-045           3
+  Engine tensions ............... Q-046 – Q-071          26
+  Registry findings ............. Q-072 – Q-077           6
+  Host / catalog / posting ...... H-001 – H-013          13
+  Coverage gaps ................. G-001 – G-006           6
+  S14.2 unfinished .............. SYS-06,08,09,12,13,20,23,24   8
+
+  Question/edge/tension/finding . Q-001 – Q-077          77
+  Plus H / G / SYS ..............                         27
+  Gross inventory rows ..........                        104
+
+Unique remainders after collapsing marked duplicates
+  (Q-011=Q-016; Q-020≈Q-032; Q-033=Q-052; several H gates
+   already counted as Q): about 90 distinct decisions if
+  the package treats overlaps as one close.
+
+Standing aporias outside the 104 (scope decision, not a count of questions)
+  SR 6 + RD 14 + SYS 24 + 3 engine protected + 9 seam koans
+
+Nothing in this inventory is closed by being written here.
+Series 3–10 aphorism files, OPEN_PROBLEMS.md, registry.yaml,
+SECTORS.md, SOURCE.INDEX.md, and engine leftovers were not rewritten.
+
+iCloud copy of these bytes is the Owner's working package input.
+GENERATIONS/META keeps the host-side twin.
+
+Close-out mark (Owner fills):
+  package id: ______________________________
+  date: ____________________________________
+  rows closed: _____ / 104
+  aporia classes included: yes / no
+  recatalog lift: yes / no
+  posting lift: yes / no
+  engine resume: yes / no / archive

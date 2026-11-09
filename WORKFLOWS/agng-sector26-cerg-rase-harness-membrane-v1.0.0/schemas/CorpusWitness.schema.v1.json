@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "agng.cerg-rase-harness-membrane.CorpusWitness.v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["witness_id", "work_id", "source_snapshot_sha256", "source_sha256", "relative_path", "revision_id", "language", "edition", "translation", "citation_scheme", "locators"],
+  "properties": {
+    "witness_id": {"$ref": "#/$defs/id"},
+    "work_id": {"$ref": "#/$defs/id"},
+    "source_snapshot_sha256": {"$ref": "#/$defs/sha256"},
+    "source_sha256": {"$ref": "#/$defs/sha256"},
+    "relative_path": {"type": "string", "minLength": 1},
+    "revision_id": {"$ref": "#/$defs/id"},
+    "language": {"type": "string", "minLength": 1},
+    "edition": {"type": "string", "minLength": 1},
+    "translation": {"type": "string", "minLength": 1},
+    "citation_scheme": {"type": "string", "minLength": 1},
+    "locators": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["scheme", "locus", "start_byte", "end_byte", "offset_unit"],
+        "properties": {
+          "scheme": {"type": "string", "minLength": 1},
+          "locus": {"type": "string", "minLength": 1},
+          "start_byte": {"type": "integer", "minimum": 0},
+          "end_byte": {"type": "integer", "minimum": 1},
+          "offset_unit": {"const": "UTF8_BYTE"}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,127}$"},
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  }
+}

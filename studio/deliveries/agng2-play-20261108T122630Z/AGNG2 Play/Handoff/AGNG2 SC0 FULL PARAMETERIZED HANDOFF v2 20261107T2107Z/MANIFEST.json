@@ -1,0 +1,124 @@
+{
+  "schema": "agng2.sc0.handoff-manifest.v1",
+  "package_id": "AGNG2 SC0 FULL PARAMETERIZED HANDOFF v2 20261107T2107Z",
+  "created_at_utc": "2026-11-07T21:05:52.371937+00:00",
+  "supersedes_package": "AGNG2 SC0 FULL PARAMETERIZED HANDOFF 20261107T2100Z",
+  "role": "FULL_PARAMETERIZED_CONTEXT_HANDOFF_NOT_ENGINE_OR_ADMISSION",
+  "files": [
+    {
+      "path": "ADMISSION_AND_EXECUTION.md",
+      "bytes": 5986,
+      "sha256": "6e9b38fafa25869c0ed4a00636b978f5579f9b15725f873fb07069139f4526b1"
+    },
+    {
+      "path": "ARTIFACT_INDEX.json",
+      "bytes": 116988,
+      "sha256": "ca731813cf4655fa931f0f2d56ffeee4d575f558d9dc98ab78294b34bfada1f5"
+    },
+    {
+      "path": "BUNDLED_EVIDENCE/CODEX_INDEPENDENT_REVIEW.md",
+      "bytes": 6608,
+      "sha256": "d4fe74688647c3ce6749e4e8cba09dd4701e309800ff7cd51f7ab9f6af9b57b1"
+    },
+    {
+      "path": "BUNDLED_EVIDENCE/CODEX_OFFLINE_FINAL_STATUS.md",
+      "bytes": 5082,
+      "sha256": "e7b1a1aa6b8e86027fad9ef02c2819d0e68f1586f4a29c1495f0dde367743f25"
+    },
+    {
+      "path": "BUNDLED_EVIDENCE/HISTORICAL_ADMISSION_OBSERVATION.json",
+      "bytes": 3161,
+      "sha256": "1033b567739c65e3d6e5ce9a1186248bc5e2f98cb591c3cd0bd363cf47831348"
+    },
+    {
+      "path": "BUNDLED_EVIDENCE/HISTORICAL_ADMISSION_REQUIREMENTS.md",
+      "bytes": 10489,
+      "sha256": "c6c620904ca86254308905b185478ebdb3aa89bcd168bcbc1fe82a7b12186a88"
+    },
+    {
+      "path": "BUNDLED_EVIDENCE/HISTORICAL_SOURCE_READINESS.json",
+      "bytes": 2782,
+      "sha256": "9079070a1ef5202fbc35f0b2b220a44802511bfdbe4cf08aa3513dba60a6f57d"
+    },
+    {
+      "path": "BUNDLED_EVIDENCE/MC0_HANDOFF_AND_SC0_WITHDRAWAL.md",
+      "bytes": 10463,
+      "sha256": "1213274f8dfa09f44af01b74b3e905e5d6f7be2fd4ebc2176b64518cc1d8c4cb"
+    },
+    {
+      "path": "BUNDLED_EVIDENCE/NINE_PATHS_RCA.md",
+      "bytes": 9034,
+      "sha256": "784e4866b4458eecd5ea3c2ef2a3d45d8782f0e6645624edbef0ed73941423b9"
+    },
+    {
+      "path": "BUNDLED_EVIDENCE/STUDIO_TRANSFER_PREPARATION_ONLY.json",
+      "bytes": 4326044,
+      "sha256": "caea2033c6946898ed4a15fdc1a71286af7055931446c03d8774d800da82375d"
+    },
+    {
+      "path": "BUNDLED_EVIDENCE/THREE_CYCLES_LESSONS.md",
+      "bytes": 2656,
+      "sha256": "7cf0fd0cf06c33ec4f05e3883189b8e0dd9ce0f5518d546c5f965ec56b4d0c33"
+    },
+    {
+      "path": "BUNDLED_EVIDENCE/THREE_CYCLES_SUMMARY.md",
+      "bytes": 2732,
+      "sha256": "f8cdfaf92c8280418cee35a7dee0eed4cc45446d7c7aaa572bcf20ffd7c4951d"
+    },
+    {
+      "path": "BUNDLED_EVIDENCE_INDEX.json",
+      "bytes": 4302,
+      "sha256": "0b7169748fa4067e5bc71b5383dd1f37798acaace84895158eb1c205558cd83b"
+    },
+    {
+      "path": "CONTEXT_REVIEW.md",
+      "bytes": 977,
+      "sha256": "4f5fc1d54f5d99ac950c272b77ccee0f2c70003b7bb86ad71e1e69260cff9bbd"
+    },
+    {
+      "path": "KEY_READBACKS.json",
+      "bytes": 3049,
+      "sha256": "8abf2c7e671fe57e978ab06baff737125e501dc2f80867313033ecb6193d3ceb"
+    },
+    {
+      "path": "OWNER_INSTRUCTIONS.md",
+      "bytes": 4548,
+      "sha256": "76866c8a1001a2e711ffa654f7c50a0151f3ee1b7fc0acfdfcf7ae4038bbbe34"
+    },
+    {
+      "path": "PARAMETERS.json",
+      "bytes": 9045,
+      "sha256": "8679ac986240b2379d980e5be35856b636ef822061a89c2573a795ed36e18ac5"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6789,
+      "sha256": "0636e56aacd1077c2544ba789a6fff613d2b8040982af065e43971503b8b3e15"
+    },
+    {
+      "path": "RECOVERY.md",
+      "bytes": 3775,
+      "sha256": "9dff34ab274d2d9878e1837e77a6650da1976fa021309f2be5de7815c50aa8a1"
+    },
+    {
+      "path": "SOURCE_AND_TRANSFER.md",
+      "bytes": 6206,
+      "sha256": "d89696d39e0fa3bd9d9dc34b2846f7733d867642729b18350f90b916779b4c9d"
+    },
+    {
+      "path": "TRANSFER_MANIFEST_SUMMARY.md",
+      "bytes": 2432,
+      "sha256": "bf7726ca98a1668f49384eae0fc9452ddca2e9f83682be75ec12c924d66d69cc"
+    },
+    {
+      "path": "VERIFY_HANDOFF.py",
+      "bytes": 1509,
+      "sha256": "2cd4e47cd7905ddde9e5b4fd57dae3b5f5573fcbe51174d0a39a998624d3fde4"
+    },
+    {
+      "path": "VERSIONED_CORRECTION.md",
+      "bytes": 1033,
+      "sha256": "f78b1ba8f83e681491f23fc1017b8777bb1c13c657fb870ee33f202229db3130"
+    }
+  ]
+}

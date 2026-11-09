@@ -1,0 +1,126 @@
+S01–S26 COVERAGE — source inventory, NOT Studio admission
+Face labels and numbered workflow package labels are retained independently. No automatic identity between these namespaces. All listed statuses are reference-only; runtime not established on Studio.
+
+S01
+  Face reference: # S01 — HOST_CONTINUITY | external-reference/GbotAR0/sectors/S01.md
+S02
+  Face reference: # S02 — LOCAL_TRIAD | external-reference/GbotAR0/sectors/S02.md
+S03
+  Face reference: # S03 — CHAIN_PATH1 | external-reference/GbotAR0/sectors/S03.md
+S04
+  Face reference: # S04 — SUPABASE | external-reference/GbotAR0/sectors/S04.md
+S05
+  Face reference: # S05 — PROVIDER | external-reference/GbotAR0/sectors/S05.md
+S06
+  Face reference: # S06 — ARM_A | external-reference/GbotAR0/sectors/S06.md
+S07
+  Face reference: # S07 — NETLIFY | external-reference/GbotAR0/sectors/S07.md
+S08
+  Face reference: # S08 — JOINED | external-reference/GbotAR0/sectors/S08.md
+S09
+  Face reference: # S09 — COSMOS | external-reference/GbotAR0/sectors/S09.md
+  Workflow source: WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.1
+  Workflow source: WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.6-post-a0-audit-write-forward-health-readback-successor
+  Workflow source: WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.9-verifier-consistent-current-binding-successor
+  Workflow source: WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.0
+  Workflow source: WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.4-pre-lease-health-successor
+  Workflow source: WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.2
+  Workflow source: WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.7-a4-b3-installed-closure-successor
+  Workflow source: WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.10-live-v107-predecessor-binding-successor
+  Workflow source: WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.11-atomic-activation-rollback-successor
+  Workflow source: WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.5-rollback-lineage-freshness-successor
+  Workflow source: WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.12-live-v110-predecessor-binding-successor
+  Workflow source: WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.3-live-aen-cli-readback-successor
+  Workflow source: WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.8-a0-current-binding-successor
+S10
+  Face reference: # S10 — EXEC_TRUTH | external-reference/GbotAR0/sectors/S10.md
+  Workflow source: WORKFLOWS/agng-sector10-computer-use-custody-v1.0.6-a0-endpoint-rebind-write-forward-successor
+  Workflow source: WORKFLOWS/agng-sector10-computer-use-custody-v1.0.1-macos-path-permission-successor
+  Workflow source: WORKFLOWS/agng-sector10-10-24gb-unified-memory-recalibration-v1.0.0
+  Workflow source: WORKFLOWS/agng-sector10-computer-use-custody-v1.0.2-w6-realpath-successor
+  Workflow source: WORKFLOWS/agng-sector10-computer-use-custody-v1.0.5-single-designated-audit-write-forward-successor
+  Workflow source: WORKFLOWS/agng-sector10-computer-use-custody-v1.0.4-authenticated-a0-endpoint-successor
+  Workflow source: WORKFLOWS/agng-sector10-computer-use-custody-v1.0.3-host-binding-successor
+  Workflow source: WORKFLOWS/agng-sector10-computer-use-custody-v1.0.0
+S11
+  Face reference: # S11 — MIRROR_FABRIC | external-reference/GbotAR0/sectors/S11.md
+  Workflow source: WORKFLOWS/agng-sector11-dual-host-mirror-fabric-v1.0.0
+S12
+  Face reference: # S12.5 — AIR_AEN_PUBLICATION_RING | external-reference/GbotAR0/sectors/S12.5.md
+  Face reference: # S12 — REGEX_ASTSP_SSE | external-reference/GbotAR0/sectors/S12.md
+  Face reference: # S12A — REGEX_GENERATIVE_WAVE | external-reference/GbotAR0/sectors/S12A.md
+  Workflow source: WORKFLOWS/agng-sector12-5-air-aen-publication-ring-v1.3.0
+  Workflow source: WORKFLOWS/agng-sector12-5-air-aen-publication-ring-v1.4.0
+  Workflow source: WORKFLOWS/agng-sector12-5-air-aen-publication-ring-v1.0.0
+  Workflow source: WORKFLOWS/agng-sector12-5-air-aen-publication-ring-v1.5.0
+  Workflow source: WORKFLOWS/Sector 12 A
+  Workflow source: WORKFLOWS/agng-sector12-5-air-aen-publication-ring-v1.1.0
+  Workflow source: WORKFLOWS/agng-sector12-regex-astsp-sse-v1.0.0
+  Workflow source: WORKFLOWS/agng-sector12-5-air-aen-publication-ring-v1.2.0
+S13
+  Face reference: # S13B — CERG | external-reference/GbotAR0/sectors/S13B.md
+  Face reference: # S13C — CERG_CONTROLS_MUTEX_HOST | external-reference/GbotAR0/sectors/S13C.md
+  Face reference: # S13 — RLDLOMLAN / G-RAG-OP | external-reference/GbotAR0/sectors/S13.md
+  Face reference: # S13A — RLDLOMLAN_GENERATION_ROUTING | external-reference/GbotAR0/sectors/S13A.md
+  Workflow source: WORKFLOWS/agng-sector13c-cerg-controls-mutex-host-v1.0.0
+  Workflow source: WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.3.0
+  Workflow source: WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.6.1-b10-activation-successor
+  Workflow source: WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.4.2-b6-c1-candidate
+  Workflow source: WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.4.0
+  Workflow source: WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.4.1
+  Workflow source: WORKFLOWS/agng-sector13b-corpus-epistemics-resource-governance-v1.0.0
+  Workflow source: WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.0.0
+  Workflow source: WORKFLOWS/agng-sector13-rase-use-prompts-series001-v1.0.0
+  Workflow source: WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.2.0-b3-delta-c1-successor
+  Workflow source: WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product
+  Workflow source: WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.1.0
+  Workflow source: WORKFLOWS/agng-sector13b-corpus-epistemics-resource-governance-v1.1.0
+  Workflow source: WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.6.0-b10-integration-candidate
+  Workflow source: WORKFLOWS/agng-sector13a-rldlomlan-generation-routing-v1.0.0
+  Workflow source: WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.2.0
+  Workflow source: WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.5.0-b9-operator-candidate
+S14
+  Face reference: # S14 — LOCAL_TEE | external-reference/GbotAR0/sectors/S14.md
+  Face reference: # S14.2 — APORIA | external-reference/GbotAR0/sectors/S14.2.md
+  Workflow source: WORKFLOWS/agng-sector14-local-tee-v1.0.0 2
+  Workflow source: WORKFLOWS/agng-sector14-2-aporia-resolution-charter-v1.0.0
+  Workflow source: WORKFLOWS/agng-sector14-local-tee-v1.0.0-2
+  Workflow source: WORKFLOWS/agng-sector14-local-tee-v1.0.0-3
+S15
+  Face reference: # S15B — computer-use-custody | external-reference/GbotAR0/sectors/S15B.md
+  Face reference: # S15A — agent-peer-fabric | external-reference/GbotAR0/sectors/S15A.md
+S16
+  Face reference: # S16 — ALL_104_TERMINAL_GREEN | external-reference/GbotAR0/sectors/S16.md
+  Workflow source: WORKFLOWS/agng-sector16-exhaustive-open-edge-closure-v1.0.0
+S17
+  Face reference: # S17 — INFERENCE_CLASS | external-reference/GbotAR0/sectors/S17.md
+  Workflow source: WORKFLOWS/agng-sector17-inference-class-constitutional-v1.0.0
+S18
+  UNRESOLVED in checked GbotAR0/sectors, source catalog and WORKFLOWS directory names. Not an assertion of global absence; no code invented.
+S19
+  UNRESOLVED in checked GbotAR0/sectors, source catalog and WORKFLOWS directory names. Not an assertion of global absence; no code invented.
+S20
+  UNRESOLVED in checked GbotAR0/sectors, source catalog and WORKFLOWS directory names. Not an assertion of global absence; no code invented.
+S21
+  UNRESOLVED in checked GbotAR0/sectors, source catalog and WORKFLOWS directory names. Not an assertion of global absence; no code invented.
+S22
+  UNRESOLVED in checked GbotAR0/sectors, source catalog and WORKFLOWS directory names. Not an assertion of global absence; no code invented.
+S23
+  UNRESOLVED in checked GbotAR0/sectors, source catalog and WORKFLOWS directory names. Not an assertion of global absence; no code invented.
+S24
+  UNRESOLVED in checked GbotAR0/sectors, source catalog and WORKFLOWS directory names. Not an assertion of global absence; no code invented.
+S25
+  Face reference: # S25 — INCOMING | external-reference/GbotAR0/sectors/S25.md
+  Workflow source: WORKFLOWS/agng-sector25-incoming-v1.0.0
+S26
+  Workflow source: WORKFLOWS/agng-sector26-agng3z-bridge-recovery-20261012
+  Workflow source: WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.1.0
+  Workflow source: WORKFLOWS/agng-sector26-agng3z-local-readiness-successor-20261004
+  Workflow source: WORKFLOWS/agng-sector26-agng3z-bridge-identity-successor-20261005
+  Workflow source: WORKFLOWS/agng-sector26-claude-backend-successor-20261003
+  Workflow source: WORKFLOWS/agng-sector26-agng3z-local-readiness-repair-20261004
+  Workflow source: WORKFLOWS/agng-sector26-agng3z-execution-successor-20261003
+  Workflow source: WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0
+  Workflow source: WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0
+  Workflow source: WORKFLOWS/agng-sector26-agng3z-producer-input-successor-20261004
+  Workflow source: WORKFLOWS/agng-sector26-agng3z-engine-identity-prestart-repair-20261005

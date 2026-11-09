@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "FORK_A_STEP3_EVIDENCE_INDEX_DRAFT",
+  "draftState": "MUST_NOT_BE_RELABELED_GREEN; COMPLETE_FROM_AUTHORITATIVE_LOCAL_READBACKS",
+  "fixedIdentity": {
+    "profile": "AGNG_AEN_VALUE_V1",
+    "chainId": "agng-aen-value-1",
+    "accountBech32Hrp": "agng",
+    "baseDenom": "aagng",
+    "displayExponent": 18,
+    "totalSupplyBaseUnits": "1000000000000000000000000",
+    "allocationCount": 7
+  },
+  "greenPredicates": {
+    "Step1_public_bindings_verified": false,
+    "separate_value_runtime_loader_implemented_and_wired": false,
+    "D1A_remains_disjoint": false,
+    "canonical_app_state_and_full_genesis_sealed": false,
+    "hermetic_value_profile_test_suite_green": false,
+    "source_tree_toolchain_and_artifact_provenance_sealed": false,
+    "zero_secret_runtime_or_chain_effect": false
+  },
+  "candidateIdentity": {
+    "initialHeight": null,
+    "validatorPublicIdentity": null,
+    "consensusParameters": null
+  },
+  "source": {
+    "commitOid": null,
+    "treeOid": null,
+    "dirty": false,
+    "scopedPatchSha256OrNone": null
+  },
+  "toolchain": {
+    "goVersion": "go1.25.12",
+    "hostDistributionKey": null,
+    "goDistributionSha256": null,
+    "reproducibleBuildsEqual": false
+  },
+  "paths": {
+    "step1Binding": null,
+    "step2Result": null,
+    "rawBoundAppState": null,
+    "parserCanonicalAppState": null,
+    "fullCometGenesis": null,
+    "executableCandidate": null,
+    "sourceProvenance": null,
+    "toolchainModuleLock": null,
+    "artifactBinaryManifest": null,
+    "hermeticTestEvidence": null,
+    "independentAudit": null,
+    "runtimeImplementationReceipt": null,
+    "runtimeBindingEvidence": null,
+    "d1aDisjointEvidence": null,
+    "transactionPolicy": null,
+    "loopbackRuntimeProof": null,
+    "reFreezeReceipt": null
+  },
+  "semanticConfirmation": {
+    "sevenPublicAllocations": false,
+    "aagngExponent18": false,
+    "fixedSupply": false,
+    "requiredModuleAccounts": false,
+    "typedTransactionPolicy": false,
+    "d1aValueProfileSeparation": false,
+    "fullRequiredSuiteGreen": false,
+    "privateMaterialFieldCount": null
+  },
+  "routing": {
+    "c0Destination": null,
+    "g0Destination": null,
+    "cur0Destination": null
+  }
+}

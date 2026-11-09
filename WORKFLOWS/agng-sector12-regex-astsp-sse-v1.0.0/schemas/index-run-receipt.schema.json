@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector12/index-run-receipt.v1.json",
+  "type": "object",
+  "required": ["schemaVersion", "documentClass", "runId", "startedAtUtc", "completedAtUtc", "corpusRoot", "projectionSha256", "sourceRegistrySha256", "parserId", "embeddingProfile", "stats", "documents", "sourceMutationPerformed", "tombstoneReconciliationPerformed", "status"],
+  "properties": {
+    "schemaVersion": { "const": "1.0" },
+    "documentClass": { "const": "SECTOR12_INDEX_RUN_RECEIPT" },
+    "runId": { "type": "string", "pattern": "^idxrun_[0-9a-f]{32}$" },
+    "projectionSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "sourceRegistrySha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "embeddingProfile": { "type": ["object", "null"] },
+    "sourceMutationPerformed": { "const": false },
+    "tombstoneReconciliationPerformed": { "const": false },
+    "status": { "const": "DERIVED_INDEX_UPDATED_WRITE_FORWARD" }
+  }
+}

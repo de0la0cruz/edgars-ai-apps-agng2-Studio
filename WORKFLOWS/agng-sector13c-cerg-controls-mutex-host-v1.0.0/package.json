@@ -1,0 +1,15 @@
+{
+  "name": "agng-sector13c-cerg-controls-mutex-host",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "S13C: CERG seven controls, RASe bind path, phase mutex, 24 GB Mini host. Remainder of S13B. Not a store. Not product GREEN.",
+  "protocol": "AGNG-S13C-CERG-CONTROLS-MUTEX-HOST/1.0.0",
+  "scripts": {
+    "mutex": "node scripts/phase-mutex.mjs",
+    "verify": "node scripts/verify-package.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

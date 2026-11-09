@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector10.10/critical-path-output.v1.json",
+  "title": "Sector 10.10 compiled critical path and safe waves",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "input_sha256", "profile_id", "topological_order", "critical_path", "critical_path_duration_ms", "waves", "blocked", "status"],
+  "properties": {
+    "schema": {"const": "agng.sector10.10.critical-path-output.v1"},
+    "input_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "profile_id": {"type": "string"},
+    "topological_order": {"type": "array", "maxItems": 21, "items": {"type": "string"}, "uniqueItems": true},
+    "critical_path": {"type": "array", "items": {"type": "string"}},
+    "critical_path_duration_ms": {"type": "integer", "minimum": 0},
+    "waves": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["wave", "nodes", "peak_sum_bytes", "duration_ms"],
+        "properties": {
+          "wave": {"type": "integer", "minimum": 1},
+          "nodes": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+          "peak_sum_bytes": {"type": "integer", "minimum": 0},
+          "duration_ms": {"type": "integer", "minimum": 0}
+        }
+      }
+    },
+    "blocked": {"type": "array", "items": {"type": "object"}},
+    "status": {"enum": ["COMPILED_MEASURED_PLAN_NOT_EXECUTED", "BLOCKED_INVALID_DAG", "BLOCKED_RESOURCE_PROFILE"]}
+  }
+}

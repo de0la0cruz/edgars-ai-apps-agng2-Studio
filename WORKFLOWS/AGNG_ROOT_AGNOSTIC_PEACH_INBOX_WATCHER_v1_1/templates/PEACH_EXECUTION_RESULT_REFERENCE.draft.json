@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "PEACH_EXECUTION_RESULT_REFERENCE",
+  "rootId": "REPLACE_WITH_EXECUTOR_ROOT",
+  "messageId": "REPLACE_WITH_SOURCE_MESSAGE_ID",
+  "messageSha256": "REPLACE_WITH_64_LOWERCASE_HEX",
+  "semanticIdempotencyKey": "REPLACE_WITH_64_LOWERCASE_HEX",
+  "correlationId": "REPLACE_WITH_CORRELATION_ID",
+  "executionId": "REPLACE_WITH_EXECUTION_ID",
+  "status": "REPLACE_WITH_COMMITTED_TERMINAL_NOT_COMMITTED_WAITING_FOR_REPLY_BLOCKED_EXTERNAL_CONFIRMATION_OR_UNKNOWN_QUARANTINED",
+  "resultPath": "REPLACE_WITH_LOCAL_RESULT_PATH",
+  "resultSha256": "REPLACE_WITH_64_LOWERCASE_HEX",
+  "authoritativeReadbackPath": "REPLACE_WITH_LOCAL_AUTHORITATIVE_READBACK_PATH",
+  "authoritativeReadbackSha256": "REPLACE_WITH_64_LOWERCASE_HEX",
+  "committedExternalEffectCount": 0,
+  "unknownExternalEffectCount": 0,
+  "requestedTerminalReached": false,
+  "secretMaterialIncluded": false,
+  "completedAtUtc": "REPLACE_WITH_RFC3339_UTC"
+}

@@ -1,0 +1,230 @@
+{
+  "schema": "agng.package-manifest.sha256.v1",
+  "protocol": "AGNG-SECTOR10.10-24GB-UNIFIED-MEMORY-RECALIBRATION/1.0.0",
+  "excludes": [
+    "MANIFEST.sha256.json"
+  ],
+  "entry_count": 44,
+  "entries": [
+    {
+      "path": "AGENTS_READ_FIRST.md",
+      "bytes": 1759,
+      "sha256": "d2fa6673eaeb0e26b4dd6fe8f5672a9142a464646b5a22e02e9ed62adb1e2b1c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3602,
+      "sha256": "6b8a6490b45581a7cbbd5fb1ee7c318989950618e19fd9550bc55758b6cf4fdc"
+    },
+    {
+      "path": "RELEASE_STATUS.json",
+      "bytes": 559,
+      "sha256": "379abf9f20030d14db35818e54d947cfe76db3a5cdeeab24dfee2c8cf71bac27"
+    },
+    {
+      "path": "config/calibration-gates.v1.json",
+      "bytes": 1970,
+      "sha256": "9f972947f12ce93ca299efed5edea1a22a47f995a9cecc7aa4c3a071dae7919b"
+    },
+    {
+      "path": "config/critical-path-policy.v1.json",
+      "bytes": 2188,
+      "sha256": "bf0d51d60f3dc629d90a05bfa0185918951330b98374f39d80f6f1ee1ca8e236"
+    },
+    {
+      "path": "config/known-16gb-bindings.v1.json",
+      "bytes": 3514,
+      "sha256": "4197fb29dce358375067250d2397ef9ccc4fffc0b1758cb56cf8d2b2883f103a"
+    },
+    {
+      "path": "config/memory-successor-policy.v1.json",
+      "bytes": 5404,
+      "sha256": "53cf7d6c3edcf04babf72214c127ab5d30efdd65fb778ebe83f3fa98097396f6"
+    },
+    {
+      "path": "config/reference-classification.v1.json",
+      "bytes": 2635,
+      "sha256": "45440119e4cf77495d635abbd5fea665d9f11bf7f45f6d1716ac56638db4d260"
+    },
+    {
+      "path": "config/sector-inventory.v1.json",
+      "bytes": 4177,
+      "sha256": "36684b89e91ae737e4f65cc366bb81b4839401e7ed91d30fbcb53e5adc071758"
+    },
+    {
+      "path": "docs/21_SECTOR_RECALIBRATION.md",
+      "bytes": 3096,
+      "sha256": "12e8ae2998d7c139cf273fbd7c3fbb89aed400d4c10693188fab6c59e257007c"
+    },
+    {
+      "path": "docs/24GB_RESOURCE_GOVERNANCE.md",
+      "bytes": 4451,
+      "sha256": "9a849c5b6194ffe7abb73385e0ba0f460ab418375f25d145b7ce4263ca3655e5"
+    },
+    {
+      "path": "docs/CONSTITUTIONAL_SUCCESSOR.md",
+      "bytes": 2822,
+      "sha256": "056ffc46cd2a12ce8fa60e18be083cbcb6d32a75352746a4b48b316c258296e9"
+    },
+    {
+      "path": "docs/CRITICAL_PATH_REMAP.md",
+      "bytes": 1939,
+      "sha256": "a62e5236bc3c17324b38e32045cccd29e1502c99c6a8f6312f854852785dea90"
+    },
+    {
+      "path": "docs/EXECUTIVE_DECISION.md",
+      "bytes": 1234,
+      "sha256": "12bc9447157923659b0df6e551712989bdc3ab07b8c9d253cb5f92e2c7dbe50e"
+    },
+    {
+      "path": "docs/KNOWN_16GB_FINDINGS.md",
+      "bytes": 2155,
+      "sha256": "f8a06aff4656ad895c64640b51ace2e9ed877b2aa4c4b4383955ab6c27b45b08"
+    },
+    {
+      "path": "docs/SAFETY_AND_NEGATIVE_GATES.md",
+      "bytes": 2425,
+      "sha256": "ab655c6282992860c714001cab17a2b4ef861085ce348ce7441cc4abd6ba212a"
+    },
+    {
+      "path": "evidence/README.md",
+      "bytes": 539,
+      "sha256": "c92541d0e118e26b4d3f6c8a2c756dfda611223a7ddb075cf213cae78769c8b7"
+    },
+    {
+      "path": "examples/critical-path-input.template.json",
+      "bytes": 5683,
+      "sha256": "bd68f9d7123830abc136309b99cc8cbad62aa146fcfb6a1e5b807ef4490fdb6f"
+    },
+    {
+      "path": "examples/sector-scope.template.json",
+      "bytes": 849,
+      "sha256": "af9479ad2f0e32242fa87e1f4df240a1b43405e09aa0d0afd0c4d248d0179182"
+    },
+    {
+      "path": "machine/24gb-host-class.v1.json",
+      "bytes": 574,
+      "sha256": "61aa1e3f49f05ebb78ce01e8849216fc760f017c5f3b590f14f8db11ccd737bb"
+    },
+    {
+      "path": "package.json",
+      "bytes": 460,
+      "sha256": "dcacfa40bb185921dc48f16b30454a006e66568fc7f9a2c8aabcbbe04fd13105"
+    },
+    {
+      "path": "prompts/S10_10_IDENTICAL_OWNER_RECALIBRATION_PROMPT.md",
+      "bytes": 22389,
+      "sha256": "12ef84c0dad3d61f185a182b2004c3d436b28da0863b5dd2696cf2f048ee7abf"
+    },
+    {
+      "path": "schemas/activation-receipt.schema.json",
+      "bytes": 1466,
+      "sha256": "b59c7402c31bd3deb0b43c3a8cc7f00a8c08d7522981e519560dbc64f691db8b"
+    },
+    {
+      "path": "schemas/canary-receipt.schema.json",
+      "bytes": 1523,
+      "sha256": "ebc3788dcc3e13663915f3451ffb35aa8de3c106828c77bc01ee79b8122244f4"
+    },
+    {
+      "path": "schemas/critical-path-input.schema.json",
+      "bytes": 1842,
+      "sha256": "7e2d748e5687f54d3fac4ffb7db3a77966d809628f5ef8410ac41525137ef0bf"
+    },
+    {
+      "path": "schemas/critical-path-output.schema.json",
+      "bytes": 1535,
+      "sha256": "b19b390484e51733a2863ff44b6920cc9cabda938ab6c66c7f3434ad2555934e"
+    },
+    {
+      "path": "schemas/host-profile.schema.json",
+      "bytes": 2295,
+      "sha256": "8000c12987cd3f41d6b638d0a275d5386288007f7f51139665359374331e5f5b"
+    },
+    {
+      "path": "schemas/memory-override.schema.json",
+      "bytes": 1333,
+      "sha256": "f0203bbfa85f254ed78e285b4be83da5adffae413662e52cd8787d57bb50f8c2"
+    },
+    {
+      "path": "schemas/memory-sample-series.schema.json",
+      "bytes": 1145,
+      "sha256": "191fea36d5feb1d917651c9f6ad587b14c2cdc5cdf1d79f06890f2d1a96ebcad"
+    },
+    {
+      "path": "schemas/resource-profile.schema.json",
+      "bytes": 2035,
+      "sha256": "75cf8dacdefa9438ca7e0d7b9dee70e974f86f808aa8f339ea5a534e0479249b"
+    },
+    {
+      "path": "schemas/scan-receipt.schema.json",
+      "bytes": 1351,
+      "sha256": "91fb854940a4769d6f088ee37be42a5cf6628ce527f7ec613776503808f1f39d"
+    },
+    {
+      "path": "schemas/sector-scan-manifest.schema.json",
+      "bytes": 2023,
+      "sha256": "97a19772a451a863b691e75c26ec2e2fd965a4670a18908713c6f96f4099d425"
+    },
+    {
+      "path": "schemas/sector-scope.schema.json",
+      "bytes": 846,
+      "sha256": "07105799b80aa425f2a72936ee72d46b2b2597aa92d9ec886f7a61f2c3a9633d"
+    },
+    {
+      "path": "scripts/collect-macos-memory-samples.mjs",
+      "bytes": 6368,
+      "sha256": "55b9085f80536ca300e3a62f10854c3eb94135cdd18fdc07683ff5af79f9258f"
+    },
+    {
+      "path": "scripts/compile-critical-path.mjs",
+      "bytes": 7519,
+      "sha256": "91bc4dfb703420586eb5bc2da074606de2d0dab416486abfd29d51e28d2eec9c"
+    },
+    {
+      "path": "scripts/generate-manifest.mjs",
+      "bytes": 1272,
+      "sha256": "4cae011e68e8bc113ca83e0a82d39322c23f1001463809d26ac971c55b698ad0"
+    },
+    {
+      "path": "scripts/probe-macos-memory.mjs",
+      "bytes": 4587,
+      "sha256": "d05ff0078edafe2715309172b04f4eaad878d4d0319c72a81c1e46770e2e7f43"
+    },
+    {
+      "path": "scripts/scan-memory-assumptions.mjs",
+      "bytes": 8629,
+      "sha256": "c5a602f18ecc5968609d87ecff00d98fcb2966b335520bf7e579a8bca5b064db"
+    },
+    {
+      "path": "scripts/verify-package.mjs",
+      "bytes": 3841,
+      "sha256": "1b9b53fdb5d9daaf29a01ee62c0a07e9e36c5154e8f0dc942ce5a5aa15c6db16"
+    },
+    {
+      "path": "tests/compiler.test.mjs",
+      "bytes": 3720,
+      "sha256": "8c92c142495d071c6a54eb54c42fcc8b453873b8e7d9e35b7db1664b4a1b6392"
+    },
+    {
+      "path": "tests/config.test.mjs",
+      "bytes": 2513,
+      "sha256": "44dcb98aae612fd1874c2355b28c8bcfb32b19463ea8f9843049143be2bb2d47"
+    },
+    {
+      "path": "tests/negative-gates.test.mjs",
+      "bytes": 2474,
+      "sha256": "8cbb191d2fbe17b2985c530384cc3cb6b4a1e0a76118cc7ecc81718399caa645"
+    },
+    {
+      "path": "tests/scanner.test.mjs",
+      "bytes": 3673,
+      "sha256": "30c2d2884d41934f7f11fbe1e749f341a9ffa75b4878b5f129894ccfd1f01d23"
+    },
+    {
+      "path": "workflows/ADOPTION_AND_ACTIVATION.md",
+      "bytes": 2331,
+      "sha256": "6f203ab1b70d42f6c32649a883bee57d5660d2224974d56f441df4b3c089f1d3"
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "workflow": {
+    "title": "Install, prove, and conditionally adopt AGNG Sector 9 peer fabric",
+    "intent": "Give the current C0/A0/G0 Agentastic triad a low-bandwidth A2A and Redis Streams build transport while preserving the existing AEN MCP ledger as the sole custody and external-effect authority"
+  },
+  "work_orders": [
+    {
+      "key": "sector9-independent-audit",
+      "title": "Parallel immutable package and compatibility audits",
+      "allocation_mode": "AUTO_SAFE",
+      "receipt_quorum": 2,
+      "waves": [
+        {
+          "ordinal": 1,
+          "title": "C0, A0, and G0 independent audits",
+          "lanes": [
+            {"key": "c0-source", "title": "AEN and source compatibility"},
+            {"key": "a0-security", "title": "Authority and adversarial verification"},
+            {"key": "g0-host", "title": "macOS, Redis, and Agentastic compatibility"}
+          ],
+          "tasks": [
+            {
+              "key": "sector9-c0-source-audit",
+              "lane": "c0-source",
+              "title": "Audit AEN and application integration",
+              "description": "Verify package manifest/tests, active AEN source, scheduler compatibility, exact worktree topology, context capsule semantics, and that Sector 9 retains MCP only for authority. Read only.",
+              "preferred_root": "C0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": [],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.0", "mode": "READ"},
+                {"resource": "service:aen-triad-mcp-installed-source", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2", "mode": "READ"}
+              ]
+            },
+            {
+              "key": "sector9-a0-security-audit",
+              "lane": "a0-security",
+              "title": "Adversarially audit peer fabric authority and recovery",
+              "description": "Verify signatures, strict schemas, loopback/socket boundaries, no arbitrary command path, runtime leases, stale custody rejection, deduplication, spool-before-stream durability, six-edge proof, rollback, and external-effect parking. Read only.",
+              "preferred_root": "A0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": [],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.0", "mode": "READ"}
+              ]
+            },
+            {
+              "key": "sector9-g0-host-audit",
+              "lane": "g0-host",
+              "title": "Audit exact Agentastic and Redis host surfaces",
+              "description": "Run the read-only doctor; resolve the live Agentastic dev CLI, instance, three terminal IDs, exact worktree, Redis binary/version, peer ports, launchd paths, and existing collisions. Do not install yet.",
+              "preferred_root": "G0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": [],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.0", "mode": "READ"},
+                {"resource": "process:agentastic-dev-read-only", "mode": "EXECUTE"},
+                {"resource": "process:sector9-host-doctor", "mode": "EXECUTE"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sector9-host-install",
+      "title": "G0 host prerequisite, install, and activation lane",
+      "allocation_mode": "OWNER_ONLY",
+      "receipt_quorum": 2,
+      "waves": [
+        {
+          "ordinal": 1,
+          "title": "Resolve Redis prerequisite",
+          "lanes": [{"key": "redis", "title": "Redis host prerequisite"}],
+          "tasks": [
+            {
+              "key": "sector9-g0-redis-prerequisite",
+              "lane": "redis",
+              "title": "Install or bind one compatible local Redis",
+              "description": "After the three audits close, reuse a source-verified compatible Redis or perform the Owner-approved Homebrew Redis install. Do not remove/replace an existing installation automatically. Return exact binary/version/digests.",
+              "preferred_root": "G0",
+              "risk": "EXTERNAL",
+              "receipt_quorum": 2,
+              "depends_on": ["sector9-c0-source-audit", "sector9-a0-security-audit", "sector9-g0-host-audit"],
+              "scopes": [
+                {"resource": "process:homebrew-sector9-redis-install", "mode": "CONTROL"},
+                {"resource": "service:local-sector9-redis-prerequisite", "mode": "CONTROL"}
+              ]
+            }
+          ]
+        },
+        {
+          "ordinal": 2,
+          "title": "Materialize content-addressed runtime",
+          "lanes": [{"key": "install", "title": "Local host install"}],
+          "tasks": [
+            {
+              "key": "sector9-g0-materialize",
+              "lane": "install",
+              "title": "Install sealed runtime, keys, cards, config, and LaunchAgents",
+              "description": "Verify current G0 custody and package manifest; create only the exact Sector 9 runtime, Redis config, peer keys/cards/registry, and four inactive LaunchAgent plists. Emit install receipt; do not start services.",
+              "preferred_root": "G0",
+              "risk": "LOCAL_HIGH",
+              "receipt_quorum": 2,
+              "depends_on": ["sector9-g0-redis-prerequisite"],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.0", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector9", "mode": "WRITE"},
+                {"resource": "fs:/Users/edgardelacruz/Library/LaunchAgents/local.agng.sector9.*.plist", "mode": "WRITE"},
+                {"resource": "process:sector9-installer", "mode": "EXECUTE"}
+              ]
+            }
+          ]
+        },
+        {
+          "ordinal": 3,
+          "title": "Independent receipt verification then service activation",
+          "lanes": [{"key": "activate", "title": "Launch and health readback"}],
+          "tasks": [
+            {
+              "key": "sector9-g0-activate",
+              "lane": "activate",
+              "title": "Activate Redis and three loopback peers",
+              "description": "Only after C0 and A0 verify the install receipt: bootstrap Redis then C0/A0/G0 peer LaunchAgents, verify socket/ports/cards/Agentastic bindings, and stop at INSTALLED_NOT_CUTOVER.",
+              "preferred_root": "G0",
+              "risk": "LOCAL_HIGH",
+              "receipt_quorum": 2,
+              "depends_on": ["sector9-g0-materialize"],
+              "scopes": [
+                {"resource": "process:launchctl-sector9", "mode": "EXECUTE"},
+                {"resource": "service:sector9-local-runtime", "mode": "CONTROL"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector9", "mode": "WRITE"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sector9-bounded-runtime",
+      "title": "Three bounded automatic-provider runtime leases",
+      "allocation_mode": "OWNER_ONLY",
+      "receipt_quorum": 2,
+      "waves": [
+        {
+          "ordinal": 1,
+          "title": "Activate equal bounded leases in parallel",
+          "lanes": [
+            {"key": "c0-runtime", "title": "C0 runtime"},
+            {"key": "a0-runtime", "title": "A0 runtime"},
+            {"key": "g0-runtime", "title": "G0 runtime"}
+          ],
+          "tasks": [
+            {
+              "key": "sector9-c0-runtime-lease",
+              "lane": "c0-runtime",
+              "title": "Open bounded C0 automatic-delivery lease",
+              "description": "Bind current C0 endpoint/epoch/fence and accepted task custody into a maximum-six-hour READ_ONLY/LOCAL_LOW provider wake-up lease; existing live terminal only; no new session, auto-approve, or external surface effect.",
+              "preferred_root": "C0",
+              "risk": "EXTERNAL",
+              "receipt_quorum": 2,
+              "depends_on": ["sector9-g0-activate"],
+              "scopes": [
+                {"resource": "service:agentastic-existing-terminal:C0", "mode": "EXECUTE"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector9/authority/C0.runtime-lease.v1.json", "mode": "WRITE"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector9/authority/history/C0", "mode": "WRITE"}
+              ]
+            },
+            {
+              "key": "sector9-a0-runtime-lease",
+              "lane": "a0-runtime",
+              "title": "Open bounded A0 automatic-delivery lease",
+              "description": "Bind current A0 endpoint/epoch/fence and accepted task custody into a maximum-six-hour READ_ONLY/LOCAL_LOW provider wake-up lease; existing live terminal only; no new session, auto-approve, or external surface effect.",
+              "preferred_root": "A0",
+              "risk": "EXTERNAL",
+              "receipt_quorum": 2,
+              "depends_on": ["sector9-g0-activate"],
+              "scopes": [
+                {"resource": "service:agentastic-existing-terminal:A0", "mode": "EXECUTE"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector9/authority/A0.runtime-lease.v1.json", "mode": "WRITE"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector9/authority/history/A0", "mode": "WRITE"}
+              ]
+            },
+            {
+              "key": "sector9-g0-runtime-lease",
+              "lane": "g0-runtime",
+              "title": "Open bounded G0 automatic-delivery lease",
+              "description": "Bind current G0 endpoint/epoch/fence and accepted task custody into a maximum-six-hour READ_ONLY/LOCAL_LOW provider wake-up lease; existing live terminal only; no new session, auto-approve, or external surface effect.",
+              "preferred_root": "G0",
+              "risk": "EXTERNAL",
+              "receipt_quorum": 2,
+              "depends_on": ["sector9-g0-activate"],
+              "scopes": [
+                {"resource": "service:agentastic-existing-terminal:G0", "mode": "EXECUTE"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector9/authority/G0.runtime-lease.v1.json", "mode": "WRITE"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector9/authority/history/G0", "mode": "WRITE"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sector9-proof-and-cutover",
+      "title": "Six-edge smoke, recovery, measurement, and conditional cutover",
+      "allocation_mode": "OWNER_ONLY",
+      "receipt_quorum": 2,
+      "waves": [
+        {
+          "ordinal": 1,
+          "title": "Every root originates two directed smoke tasks",
+          "lanes": [
+            {"key": "c0-edges", "title": "C0 origin"},
+            {"key": "a0-edges", "title": "A0 origin"},
+            {"key": "g0-edges", "title": "G0 origin"}
+          ],
+          "tasks": [
+            {
+              "key": "sector9-c0-six-edge-smoke",
+              "lane": "c0-edges",
+              "title": "Run C0 inbound and outbound peer-edge ceremony",
+              "description": "Publish C0's current receive-task binding, create outbound envelopes using each target root's distinct current receive-task binding, and prove C0>A0, C0>G0, A0>C0, and G0>C0 across task and result-return paths. Never reuse C0 custody as A0/G0 execution authority.",
+              "preferred_root": "C0",
+              "risk": "EXTERNAL",
+              "receipt_quorum": 2,
+              "depends_on": ["sector9-c0-runtime-lease", "sector9-a0-runtime-lease", "sector9-g0-runtime-lease"],
+              "scopes": [
+                {"resource": "service:sector9-peer:C0", "mode": "EXECUTE"},
+                {"resource": "service:sector9-root-state-lane:C0", "mode": "CONTROL"},
+                {"resource": "service:sector9-redis-lane:C0", "mode": "CONTROL"},
+                {"resource": "service:agentastic-existing-terminal:C0", "mode": "EXECUTE"}
+              ]
+            },
+            {
+              "key": "sector9-a0-six-edge-smoke",
+              "lane": "a0-edges",
+              "title": "Run A0 inbound and outbound peer-edge ceremony",
+              "description": "Publish A0's current receive-task binding, create outbound envelopes using each target root's distinct current receive-task binding, and independently verify A0>C0, A0>G0, C0>A0, and G0>A0 across task and result-return paths.",
+              "preferred_root": "A0",
+              "risk": "EXTERNAL",
+              "receipt_quorum": 2,
+              "depends_on": ["sector9-c0-runtime-lease", "sector9-a0-runtime-lease", "sector9-g0-runtime-lease"],
+              "scopes": [
+                {"resource": "service:sector9-peer:A0", "mode": "EXECUTE"},
+                {"resource": "service:sector9-root-state-lane:A0", "mode": "CONTROL"},
+                {"resource": "service:sector9-redis-lane:A0", "mode": "CONTROL"},
+                {"resource": "service:agentastic-existing-terminal:A0", "mode": "EXECUTE"}
+              ]
+            },
+            {
+              "key": "sector9-g0-six-edge-smoke",
+              "lane": "g0-edges",
+              "title": "Run G0 inbound and outbound peer-edge ceremony",
+              "description": "Publish G0's current receive-task binding, create outbound envelopes using each target root's distinct current receive-task binding, and prove G0>C0, G0>A0, C0>G0, and A0>G0 across task and result-return paths.",
+              "preferred_root": "G0",
+              "risk": "EXTERNAL",
+              "receipt_quorum": 2,
+              "depends_on": ["sector9-c0-runtime-lease", "sector9-a0-runtime-lease", "sector9-g0-runtime-lease"],
+              "scopes": [
+                {"resource": "service:sector9-peer:G0", "mode": "EXECUTE"},
+                {"resource": "service:sector9-root-state-lane:G0", "mode": "CONTROL"},
+                {"resource": "service:sector9-redis-lane:G0", "mode": "CONTROL"},
+                {"resource": "service:agentastic-existing-terminal:G0", "mode": "EXECUTE"}
+              ]
+            }
+          ]
+        },
+        {
+          "ordinal": 2,
+          "title": "Recovery and measured comparison",
+          "lanes": [
+            {"key": "recovery", "title": "Crash/replay recovery"},
+            {"key": "benchmark", "title": "Thirty-case efficacy benchmark"}
+          ],
+          "tasks": [
+            {
+              "key": "sector9-a0-recovery-audit",
+              "lane": "recovery",
+              "title": "Verify restart, replay, stale custody, and held effects",
+              "description": "Independently verify restart from spool, Redis loss recovery, duplicate suppression, root capacity, expired lease, stale epoch/fence rejection, and that LOCAL_HIGH/EXTERNAL never auto-deliver.",
+              "preferred_root": "A0",
+              "risk": "LOCAL_HIGH",
+              "receipt_quorum": 2,
+              "depends_on": ["sector9-c0-six-edge-smoke", "sector9-a0-six-edge-smoke", "sector9-g0-six-edge-smoke"],
+              "scopes": [
+                {"resource": "service:sector9-local-runtime", "mode": "CONTROL"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector9", "mode": "READ"}
+              ]
+            },
+            {
+              "key": "sector9-c0-benchmark",
+              "lane": "benchmark",
+              "title": "Measure Sector 9 against the prior build transport",
+              "description": "Run at least thirty equivalent handoffs; record aggregate context bytes, handoff latency, first-Agentastic-output latency, runtime resident memory, terminals, all six task/result edges, one-shot permit accounting, unauthorized execution, and duplicates; require the closed thresholds and produce the benchmark receipt. No marketing estimate may substitute for measurements.",
+              "preferred_root": "C0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": ["sector9-c0-six-edge-smoke", "sector9-a0-six-edge-smoke", "sector9-g0-six-edge-smoke"],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector9/benchmarks", "mode": "WRITE"},
+                {"resource": "process:sector9-benchmark", "mode": "EXECUTE"}
+              ]
+            }
+          ]
+        },
+        {
+          "ordinal": 3,
+          "title": "Owner-gated local build-method cutover",
+          "lanes": [{"key": "cutover", "title": "Preferred transport pointer"}],
+          "tasks": [
+            {
+              "key": "sector9-g0-cutover",
+              "lane": "cutover",
+              "title": "Set Sector 9 as preferred local build transport",
+              "description": "Only after recovery and benchmark receipts close with A0/C0/G0 mismatch zero, six task and result edges, one-shot permit accounting, Owner-approved memory budget, and a fresh Owner decision: set preferredBuildTransport=SECTOR9 while retaining authorityTransport=AEN_MCP and fallbackBuildTransport=PEACH_MCP. No external surface is unparked.",
+              "preferred_root": "G0",
+              "risk": "LOCAL_HIGH",
+              "receipt_quorum": 2,
+              "depends_on": ["sector9-a0-recovery-audit", "sector9-c0-benchmark"],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector9/preferred-transport.v1.json", "mode": "WRITE"},
+                {"resource": "service:sector9-local-runtime", "mode": "CONTROL"}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

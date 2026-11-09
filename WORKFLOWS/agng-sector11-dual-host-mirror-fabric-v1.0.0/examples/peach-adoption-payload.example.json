@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR11_PEACH_ADOPTION_PAYLOAD_EXAMPLE",
+  "exampleOnly": true,
+  "qualifiedEndpoint": "AIR/A0",
+  "exactCounterpart": "MINI/A0",
+  "packageManifestSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "topologySha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "roleMapSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "airAuthority": {
+    "aenRoot": false,
+    "canonicalWrite": false,
+    "publish": false,
+    "approve": false,
+    "externalEffect": false
+  },
+  "receiptMeaning": "EXACT_BYTES_ONLY_NOT_SEMANTIC_OUTCOME"
+}

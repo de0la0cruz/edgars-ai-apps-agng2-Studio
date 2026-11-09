@@ -1,0 +1,26 @@
+{
+  "preliminaryRuns": [
+    1,
+    2
+  ],
+  "preliminaryTests": 102,
+  "extendedFailureRuns": [
+    3,
+    4
+  ],
+  "failure": "A valid-hash malformed JSON event beyond an earlier Array.find match was skipped.",
+  "repair": "Validate every event payload as JSON before semantic recovery planning.",
+  "finalRuns": [
+    5,
+    6
+  ],
+  "finalTests": 105,
+  "finalExitCodes": [
+    0,
+    0
+  ],
+  "liveDatabaseOpened": false,
+  "liveRecoveryApplied": false,
+  "providerCalls": 0,
+  "engineStarts": 0
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": "2.0.0",
+  "document_class": "EXECUTION_ENVELOPE_VERIFICATION_GATE_RECEIPT",
+  "status": "VERIFICATION_GATE_PASS",
+  "verified_at_utc": "2026-08-11T11:35:35.809Z",
+  "envelope_manifest_sha256": "b9320f4b567e5aee66bee3ee409130ddd11d11e9a8f7981f987d06c0b84004fd",
+  "envelope_payload_aggregate_sha256": "b1ff961941b7f06ce11b9b292c1c90b9304b03974cd7eda778b040235876dee2",
+  "envelope_payload_entry_count": 13,
+  "envelope_payload_total_bytes": 464986,
+  "owner_authorization_sha256": "97368e48c809bd7643ba687bbd3a7eea6b00b2ff290c1b013bf688ce55f42875",
+  "machine_order_sha256": "7fdd80d6275b091e5e3d48772f598c447c4d845bedca489ad4f552b9d1d91bac",
+  "embedded_base_archive_sha256": "6b9701bf43d1714a1a69b01a2c0c905d02f5debb3d089173b0b6cd87ea7b3d0c",
+  "embedded_base_archive_member_count": 65,
+  "embedded_successor_archive_sha256": "cb7142111b8299b9957e213e8ff2d6a0fe449ccc1c74b707e1f7a9a95715aef1",
+  "embedded_successor_archive_member_count": 41,
+  "embedded_successor_schema_map_sha256": "3b26065ded10e4986c0e4653dd9f50779b9fa280ed0980f77e37528b8038766c",
+  "external_archive_or_sidecar_required_count": 0,
+  "source_verification_passes_live_state": false,
+  "next_required_operation": "BOOTSTRAP_AND_EXECUTE_LIVE_ACTIVATION_RUN"
+}

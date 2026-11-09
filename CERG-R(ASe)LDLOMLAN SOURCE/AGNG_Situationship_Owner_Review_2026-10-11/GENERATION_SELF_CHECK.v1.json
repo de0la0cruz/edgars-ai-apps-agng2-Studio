@@ -1,0 +1,89 @@
+{
+  "schema": "agng.situationship.generation-author-self-check/1.0",
+  "created_at": "2026-10-11T18:02:37.857Z",
+  "decision": "AUTHOR_CHECKED_GENERATIONS_OWNER_REVIEW_ONLY",
+  "generation_file": {
+    "path": "GENERATIONS.txt",
+    "bytes": 24949,
+    "sha256": "72004e98115750f84d9ea15bef276f8ef5c7b91a9084f06e98dd77973413a3e6"
+  },
+  "research_file": {
+    "path": "RESEARCH.txt",
+    "bytes": 28287,
+    "sha256": "dcbb39fcc8a036de99cb9fbae5b3bb9af80e94954c3e41d86ea12fd8edbdae37"
+  },
+  "claim_ledger": {
+    "path": "CLAIM_LEDGER.v1.json",
+    "bytes": 35932,
+    "sha256": "160e5cfaa219c8a2ea45b773902214062141ebb7e540f67158c485d74247f912"
+  },
+  "entry_count": 36,
+  "forms": {
+    "APHORISM": 7,
+    "BOUNDED_SHORT_ESSAY": 8,
+    "CLAIM": 4,
+    "PROTECTED_VOID": 3,
+    "APORIA": 5,
+    "META": 5,
+    "GENERATED_VOID": 4
+  },
+  "mechanical_checks": 498,
+  "mechanical_failures": [],
+  "author_semantic_findings": [
+    {
+      "check": "Research preceded generation",
+      "evidence": "RESEARCH_SELF_CHECK.v1.json freezes Research and ledger hashes before GENERATIONS.txt creation."
+    },
+    {
+      "check": "No retrospective evidence laundering",
+      "evidence": "All Generation research references resolve to Research; Research ledger references only the frozen admissions packet, not Generations."
+    },
+    {
+      "check": "Nonliteral operator retained",
+      "evidence": "G21 and G35 directly address the operator; no literal sexual instruction, harm or proof of divine nonexistence."
+    },
+    {
+      "check": "Counterpressure retained",
+      "evidence": "G22, G25 and G26 question the sovereign negator and dependency on the negated name."
+    },
+    {
+      "check": "Private subject not characterized",
+      "evidence": "G06 and G28 explicitly limit access to narration and distinguish person from image; no private name in Generation layer."
+    },
+    {
+      "check": "All requested forms present",
+      "evidence": {
+        "APHORISM": 7,
+        "BOUNDED_SHORT_ESSAY": 8,
+        "CLAIM": 4,
+        "PROTECTED_VOID": 3,
+        "APORIA": 5,
+        "META": 5,
+        "GENERATED_VOID": 4
+      }
+    },
+    {
+      "check": "Protected/generated void distinction",
+      "evidence": "G04/C02, G13/C05 and G29/C01 retain source uncertainty; G08, G17, G27 and G34 explicitly generate questions."
+    },
+    {
+      "check": "Required conceptual coverage",
+      "evidence": "Research D01-D13, sections 5-6; Generations develop those distinctions without making every research claim a literary entry."
+    },
+    {
+      "check": "No compulsory consolation",
+      "evidence": "G12 and G35 preserve disorientation and the possibility of nonliberating cessation."
+    }
+  ],
+  "independent_audit_performed": false,
+  "independent_research_audit": "DEFERRED_NOT_PERFORMED",
+  "independent_generation_audit": "DEFERRED_NOT_PERFORMED",
+  "passClaimed": false,
+  "admitted": false,
+  "integrated": false,
+  "green": false,
+  "live": false,
+  "productGreen": false,
+  "productLive": false
+}
+

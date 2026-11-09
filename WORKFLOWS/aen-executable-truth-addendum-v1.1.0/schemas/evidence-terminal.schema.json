@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:aen:schema:evidence-terminal:1.1.0",
+  "title": "AEN conjunctive evidence terminal",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "terminal_id",
+    "profile_id",
+    "subject_type",
+    "subject_id",
+    "epoch_id",
+    "artifact_digest",
+    "requirements",
+    "observations",
+    "unknown_effect_ids",
+    "unresolved_core_rows",
+    "compiled_state",
+    "compiled_at",
+    "compiler_root"
+  ],
+  "properties": {
+    "schema_version": { "const": "1.1.0" },
+    "terminal_id": { "type": "string", "minLength": 1 },
+    "profile_id": { "type": "string", "minLength": 1 },
+    "subject_type": { "enum": ["TASK", "WORK_ORDER", "WORKFLOW", "ARM", "RELEASE", "EFFECT", "CHAIN", "PROTOCOL"] },
+    "subject_id": { "type": "string", "minLength": 1 },
+    "epoch_id": { "type": "string", "minLength": 1 },
+    "artifact_digest": { "$ref": "#/$defs/sha256" },
+    "requirements": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/requirement" } },
+    "observations": { "type": "array", "items": { "$ref": "#/$defs/observation" } },
+    "unknown_effect_ids": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+    "unresolved_core_rows": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+    "compiled_state": { "enum": ["GREEN", "RED", "BLOCKED", "QUARANTINED"] },
+    "compiled_at": { "type": "string", "format": "date-time" },
+    "compiler_root": { "enum": ["C0", "A0", "G0"] },
+    "independent_verifier_root": { "enum": ["C0", "A0", "G0"] },
+    "map_digest": { "$ref": "#/$defs/sha256" }
+  },
+  "$defs": {
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "requirement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["requirement_id", "required", "requires_independent_verifier", "freshness_seconds"],
+      "properties": {
+        "requirement_id": { "type": "string", "minLength": 1 },
+        "required": { "type": "boolean" },
+        "requires_independent_verifier": { "type": "boolean" },
+        "freshness_seconds": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "observation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["requirement_id", "state", "epoch_id", "artifact_digest", "producer_root", "observed_at", "evidence_digest"],
+      "properties": {
+        "requirement_id": { "type": "string" },
+        "state": { "enum": ["VALID", "INVALID", "INDETERMINATE", "SUPERSEDED"] },
+        "epoch_id": { "type": "string" },
+        "artifact_digest": { "$ref": "#/$defs/sha256" },
+        "producer_root": { "enum": ["C0", "A0", "G0"] },
+        "verifier_root": { "type": ["string", "null"], "enum": ["C0", "A0", "G0", null] },
+        "observed_at": { "type": "string", "format": "date-time" },
+        "valid_until": { "type": ["string", "null"], "format": "date-time" },
+        "evidence_digest": { "$ref": "#/$defs/sha256" }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "compiled_state": { "const": "GREEN" } } },
+      "then": {
+        "properties": {
+          "unknown_effect_ids": { "type": "array", "maxItems": 0 },
+          "unresolved_core_rows": { "type": "array", "maxItems": 0 }
+        }
+      }
+    }
+  ]
+}

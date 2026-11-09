@@ -1,0 +1,492 @@
+{
+  "$schema": "../schemas/critical-map.schema.json",
+  "protocol": "AEN-CRITICAL-MAP/1.0.0",
+  "package_version": "1.0.0",
+  "status": "CALIBRATION_CANDIDATE_NOT_ACTIVE",
+  "primary_objective": "JOINED_PRODUCT_GREEN",
+  "primary_objective_contract": "One exact release digest binds the admitted parable candidate, Supabase production head, final AEN Cosmos event, Netlify production URL and bytes, local source provenance, three-root independent join, Owner terminal, and zero unknown effects.",
+  "planning_start": {
+    "owner_report": "The local AEN triad validators went GREEN during package construction.",
+    "classification": "OWNER_REPORTED_CURRENT",
+    "consume_if_readback_confirms": "T5_LOCAL_TRIAD_CANONICAL_GREEN",
+    "replay_completed_ceremonies": false,
+    "does_not_establish": [
+      "CHAIN_W8_VALIDATOR_DOMAIN_INDEPENDENCE_GREEN",
+      "ANY_SURFACE_E4_E7",
+      "ANY_EXTERNAL_EFFECT",
+      "JOINED_PRODUCT_GREEN"
+    ]
+  },
+  "inherits_active_protocol": "AEN-TRIAD/1.0.0",
+  "compatible_candidate": "AEN-EXECUTABLE-TRUTH/1.1.0",
+  "external_effects_authorized": false,
+  "canonical_changes_authorized": false,
+  "identity": {
+    "owner": "OWNER",
+    "host": "AGENTASTIC",
+    "accountable_roots": ["C0", "A0", "G0"],
+    "model_brand_confers_role": false,
+    "cursor_in_triad_denominator": false
+  },
+  "namespaces": {
+    "TRIAD_W8_VALIDATOR_INDEPENDENCE": "A different AEN root validates one origin root's exact local readiness evidence.",
+    "CHAIN_W8_VALIDATOR_DOMAIN_INDEPENDENCE": "The separately governed external validator domains satisfy the Path-1 chain-independence contract.",
+    "unqualified_W8_allowed_in_dependency": false
+  },
+  "surface_gate_semantics": {
+    "common": {
+      "E1_TRIAD_CURRENT": "Current LOCAL_TRIAD_CANONICAL_GREEN readback for the exact claim.",
+      "E2_LINEAGE_INTACT": "Local event chain plus relevant artifact/effect predecessor lineage verifies.",
+      "E4_OWNER_AUTHORIZED": "An exact, unexpired, one-shot permit or an exact Owner-ratified runtime policy capability binds this action, bytes, target, idempotency key, epoch, and expected revision.",
+      "E5_SECRETS_PREFLIGHTED": "Least-privilege secret custody is verified without exporting secret values.",
+      "E6_TARGET_PREFLIGHTED": "The exact destination, environment, identifiers, versions, and current revisions are read back.",
+      "E7_ROLLBACK_REHEARSED": "A fail-closed abort, repair, recovery, or reconciliation path for the exact effect class is rehearsed."
+    },
+    "E3_VALIDATORS_INDEPENDENT": {
+      "AEN_COSMOS": "Owner-sealed Path-1 validator roster, independent domains/operators/control planes, and an effect verifier distinct from the executor.",
+      "SUPABASE": "The migration/control executor is distinct from an eligible independent security and poststate verifier.",
+      "NETLIFY": "The build/deploy executor is distinct from an eligible artifact, target, URL, and canary verifier.",
+      "OTHER_MODEL_PROVIDER": "The generator cannot self-admit; provider provenance and candidate bytes are independently verified by an eligible root."
+    },
+    "gate_reuse_across_surface_or_claim": false
+  },
+  "joined_execution_order": [
+    "S2_SUPABASE_PRODUCTION_APPLY",
+    "S3_SUPABASE_CONTROL_EFFECT_CLOSED",
+    "C7_COSMOS_PRODUCT_TX_CANDIDATE",
+    "C8_COSMOS_SIGN_ADMISSION",
+    "C9_COSMOS_SIGN_EFFECT",
+    "C10_COSMOS_SIGNED_BYTES_VERIFIED",
+    "C11_COSMOS_BROADCAST_ADMISSION",
+    "C12_COSMOS_BROADCAST_EFFECT",
+    "C13_AEN_COSMOS_EVENT_FINAL",
+    "A3_ARM_A_RELEASE_ADMISSION_GREEN",
+    "A4_ARM_A_PRODUCTION_EFFECT",
+    "A5_POST_DEPLOY_CUSTODY_GREEN",
+    "J1_JOINED_RELEASE_MISMATCH_ZERO",
+    "J2_JOINED_PRODUCT_GREEN"
+  ],
+  "evidence_classes": [
+    "LOCAL_SOURCE_VERIFIED",
+    "PRIMARY_DOC_VERIFIED",
+    "OWNER_REPORTED_CURRENT",
+    "DESKTOP_READBACK_REQUIRED",
+    "INFERENCE"
+  ],
+  "nodes": [
+    {
+      "id": "H0_FACTUAL_BASELINE",
+      "lane": "HOST_CONTINUITY",
+      "title": "Capture package, host, installed source, ledger, epoch, root, pen, quarantine, hold, and external-surface baseline",
+      "effect_class": "READ_VERIFY",
+      "depends_on": [],
+      "terminal": "BASELINE_CURRENT_OR_TYPED_NON_SUCCESS"
+    },
+    {
+      "id": "H1_POINTER_CONSUMPTION_CLASSIFIED",
+      "lane": "HOST_CONTINUITY",
+      "title": "Determine whether authenticated Agentastic launch consumes role-map-LATEST.path and whether it resolves to the ratified v5 map",
+      "effect_class": "READ_VERIFY",
+      "depends_on": ["H0_FACTUAL_BASELINE"],
+      "terminal": "POINTER_CONSUMPTION_CLASSIFIED"
+    },
+    {
+      "id": "H2_POINTER_SAFE_FOR_RESTART",
+      "lane": "HOST_CONTINUITY",
+      "title": "If and only if a restart consumes a stale pointer, obtain a bounded Owner authorization and repair it with readback",
+      "effect_class": "LOCAL_CONTROL_CONDITIONAL",
+      "depends_on": ["H1_POINTER_CONSUMPTION_CLASSIFIED"],
+      "owner_gate": "REQUIRED_IF_MUTATION",
+      "terminal": "POINTER_SAFE_OR_NOT_ON_RESTART_PATH"
+    },
+    {
+      "id": "T0_CANONICAL_BRIDGE_VERIFIED",
+      "lane": "LOCAL_TRIAD",
+      "title": "Verify the installed MCP server source, shared database path, event chain, and tool/resource discovery",
+      "effect_class": "READ_VERIFY",
+      "depends_on": ["H0_FACTUAL_BASELINE"],
+      "conditional_dependencies": [
+        {
+          "node": "H2_POINTER_SAFE_FOR_RESTART",
+          "when": "BRIDGE_RESTART_REQUIRED_AND_LAUNCH_CONSUMES_LATEST_POINTER"
+        }
+      ],
+      "terminal": "CANONICAL_BRIDGE_VERIFIED"
+    },
+    {
+      "id": "T1_ALL_ROOTS_CURRENT",
+      "lane": "LOCAL_TRIAD",
+      "title": "C0, A0, and G0 independently resolve identity and become current in one protocol epoch",
+      "effect_class": "LOCAL_PROTOCOL_ATTESTATION",
+      "depends_on": ["T0_CANONICAL_BRIDGE_VERIFIED"],
+      "terminal": "ALL_ROOTS_CURRENT_SAME_PROTOCOL_EPOCH"
+    },
+    {
+      "id": "M0_C0_PEACH_PATH_CLASSIFIED",
+      "lane": "HOST_CONTINUITY",
+      "title": "Determine whether the reported dormant C0 PEACH watcher is required for current pair transport",
+      "effect_class": "READ_VERIFY",
+      "depends_on": ["T0_CANONICAL_BRIDGE_VERIFIED"],
+      "terminal": "C0_PEACH_REQUIRED_CURRENT_OR_HISTORICAL_DORMANT"
+    },
+    {
+      "id": "T2_LOCAL_PAIR_SEALS",
+      "lane": "LOCAL_TRIAD",
+      "title": "Seal A0-C0, A0-G0, and C0-G0 with each third root as pair-specific validator",
+      "effect_class": "LOCAL_PROTOCOL_CEREMONY",
+      "depends_on": ["T1_ALL_ROOTS_CURRENT"],
+      "conditional_dependencies": [
+        {
+          "node": "M0_C0_PEACH_PATH_CLASSIFIED",
+          "when": "CURRENT_PAIR_TRANSPORT_REQUIRES_C0_PEACH_WATCHER"
+        }
+      ],
+      "terminal": "THREE_PAIR_SEALS_CURRENT_EPOCH"
+    },
+    {
+      "id": "T3_LOCAL_W5_W8_VALID",
+      "lane": "LOCAL_TRIAD",
+      "title": "Independently validate W5-W8 for every root, including TRIAD_W8_VALIDATOR_INDEPENDENCE",
+      "effect_class": "LOCAL_PROTOCOL_CEREMONY",
+      "depends_on": ["T1_ALL_ROOTS_CURRENT"],
+      "terminal": "TWELVE_LOCAL_READINESS_VALIDATIONS"
+    },
+    {
+      "id": "T4_LOCAL_TRIAD_GREEN",
+      "lane": "LOCAL_TRIAD",
+      "title": "Compute local triad GREEN from current roots, pair seals, local W5-W8, and valid ledger chain",
+      "effect_class": "COMPUTED_READBACK",
+      "depends_on": ["T1_ALL_ROOTS_CURRENT", "T2_LOCAL_PAIR_SEALS", "T3_LOCAL_W5_W8_VALID"],
+      "terminal": "LOCAL_TRIAD_GREEN"
+    },
+    {
+      "id": "T5_LOCAL_TRIAD_CANONICAL_GREEN",
+      "lane": "LOCAL_TRIAD",
+      "title": "Seal one immutable current snapshot digest and three root receipts with valid ancestry to the join head",
+      "effect_class": "LOCAL_PROTOCOL_CEREMONY",
+      "depends_on": ["T4_LOCAL_TRIAD_GREEN"],
+      "terminal": "TRIAD_CANONICAL_CURRENT_CURSOR_NONESSENTIAL_GREEN"
+    },
+    {
+      "id": "P0_PATH1_DOMAIN_EVIDENCE",
+      "lane": "CHAIN_PATH1",
+      "title": "Read back exact independent validator domain, host, admin-key, contact, control-plane, cost, and availability evidence",
+      "effect_class": "READ_VERIFY_OR_EXISTINGLY_AUTHORIZED_PROVIDER_WORK",
+      "depends_on": ["H0_FACTUAL_BASELINE"],
+      "terminal": "FOUR_VALIDATOR_ROSTER_CANDIDATE_COMPLETE"
+    },
+    {
+      "id": "P1_OWNER_VALIDATOR_ROSTER_SEALED",
+      "lane": "CHAIN_PATH1",
+      "title": "Owner confirms the exact four-validator roster candidate and any required price/provider decisions",
+      "effect_class": "OWNER_DECISION",
+      "depends_on": ["P0_PATH1_DOMAIN_EVIDENCE"],
+      "owner_gate": "OWNER_CONFIRMED_VALIDATOR_ROSTER",
+      "terminal": "OWNER_VALIDATOR_ROSTER_SEALED"
+    },
+    {
+      "id": "P2_CHAIN_W8_VALIDATOR_DOMAIN_GREEN",
+      "lane": "CHAIN_PATH1",
+      "title": "Verify Path-1 external validator-domain independence against the Owner-sealed roster",
+      "effect_class": "READ_VERIFY",
+      "depends_on": ["P1_OWNER_VALIDATOR_ROSTER_SEALED"],
+      "terminal": "CHAIN_W8_VALIDATOR_DOMAIN_INDEPENDENCE_GREEN"
+    },
+    {
+      "id": "P3_GENESIS_CANDIDATE_SEALED",
+      "lane": "CHAIN_PATH1",
+      "title": "Build, validate, distribute, and content-seal one exact successor genesis candidate without starting the chain",
+      "effect_class": "LOCAL_BUILD_AND_CONTENT_SEAL",
+      "depends_on": ["P2_CHAIN_W8_VALIDATOR_DOMAIN_GREEN"],
+      "terminal": "EXACT_SUCCESSOR_GENESIS_CANDIDATE_SEALED"
+    },
+    {
+      "id": "P4_COSMOS_CHAIN_ADMISSION_GREEN",
+      "lane": "CHAIN_PATH1",
+      "title": "Conjunctively admit one exact successor-chain start only after local triad, external validator, genesis, target, key, recovery, and Owner gates close",
+      "effect_class": "OWNER_GATED_EXTERNAL_ADMISSION",
+      "depends_on": ["T5_LOCAL_TRIAD_CANONICAL_GREEN", "P2_CHAIN_W8_VALIDATOR_DOMAIN_GREEN", "P3_GENESIS_CANDIDATE_SEALED"],
+      "owner_gate": "FRESH_ONE_SHOT_CHAIN_START_PERMIT",
+      "terminal": "COSMOS_CHAIN_ADMISSION_GREEN"
+    },
+    {
+      "id": "P5_SUCCESSOR_CHAIN_START",
+      "lane": "CHAIN_PATH1",
+      "title": "Start the admitted successor network",
+      "effect_class": "EXTERNAL_CHAIN_EFFECT",
+      "depends_on": ["P4_COSMOS_CHAIN_ADMISSION_GREEN"],
+      "authorized_by_this_package": false,
+      "terminal": "CHAIN_START_ATTEMPT_RECORDED"
+    },
+    {
+      "id": "P6_COSMOS_FACTICITY_GREEN",
+      "lane": "CHAIN_PATH1",
+      "title": "Establish block production, independent readback, header binding where applicable, and restart/recovery continuity",
+      "effect_class": "EXTERNAL_READBACK",
+      "depends_on": ["P5_SUCCESSOR_CHAIN_START"],
+      "terminal": "COSMOS_FACTICITY_GREEN_OR_UNKNOWN_QUARANTINE"
+    },
+    {
+      "id": "S0_SUPABASE_BRANCH_DRY_RUN_GREEN",
+      "lane": "SUPABASE_UNPARK",
+      "title": "Dry-run exact versioned migrations on a local restore, development project, or branch and verify grants, RLS, Auth, functions, advisors, and repair evidence",
+      "effect_class": "NONPRODUCTION_VERIFY",
+      "depends_on": ["T5_LOCAL_TRIAD_CANONICAL_GREEN", "A0_ARM_A_READ_ONLY_AUDIT"],
+      "terminal": "SUPABASE_BRANCH_DRY_RUN_GREEN"
+    },
+    {
+      "id": "R0_PROVIDER_RUNTIME_POLICY_CURRENT",
+      "lane": "PROVIDER_CANDIDATE",
+      "title": "Verify an exact Owner-ratified runtime policy or request a fresh one-shot generation permit",
+      "effect_class": "OWNER_POLICY_OR_REQUEST",
+      "depends_on": ["T5_LOCAL_TRIAD_CANONICAL_GREEN", "A0_ARM_A_READ_ONLY_AUDIT"],
+      "terminal": "PROVIDER_RUNTIME_POLICY_CURRENT_OR_OWNER_REQUESTED"
+    },
+    {
+      "id": "R1_PROVIDER_GENERATION_EFFECT",
+      "lane": "PROVIDER_CANDIDATE",
+      "title": "Invoke one selected provider once for one bounded input, output, cost policy, and idempotency key",
+      "effect_class": "EXTERNAL_PROVIDER_EFFECT",
+      "depends_on": ["R0_PROVIDER_RUNTIME_POLICY_CURRENT"],
+      "authorized_by_this_package": false,
+      "terminal": "PARABLE_CANDIDATE_SEALED_OR_UNKNOWN_QUARANTINE"
+    },
+    {
+      "id": "R2_PARABLE_CANDIDATE_ADMITTED",
+      "lane": "PROVIDER_CANDIDATE",
+      "title": "Have a distinct eligible root verify provider provenance and exact candidate bytes and admit them canonically",
+      "effect_class": "INDEPENDENT_CANDIDATE_ADMISSION",
+      "depends_on": ["R1_PROVIDER_GENERATION_EFFECT"],
+      "terminal": "PARABLE_CANDIDATE_ADMITTED"
+    },
+    {
+      "id": "A0_ARM_A_READ_ONLY_AUDIT",
+      "lane": "ARM_A_RELEASE",
+      "title": "Audit Arm A source/runtime, Netlify, Supabase, provider adapter, queues/workers, and release-profile predicates",
+      "effect_class": "READ_VERIFY",
+      "depends_on": ["H0_FACTUAL_BASELINE"],
+      "terminal": "ARM_A_AUDIT_EVIDENCE_CLOSED"
+    },
+    {
+      "id": "A1_ARM_A_SOURCE_MIGRATION",
+      "lane": "ARM_A_RELEASE",
+      "title": "Perform the admitted source/app migration under exact local custody",
+      "effect_class": "LOCAL_MUTATION",
+      "depends_on": ["T5_LOCAL_TRIAD_CANONICAL_GREEN", "A0_ARM_A_READ_ONLY_AUDIT"],
+      "owner_gate": "EXISTING_OR_FRESH_WORK_PACKAGE_APPROVAL",
+      "terminal": "ARM_A_SOURCE_CANDIDATE_SEALED"
+    },
+    {
+      "id": "A2_ARM_A_BUILD_TEST_GREEN",
+      "lane": "ARM_A_RELEASE",
+      "title": "Build and test Arm A from fresh derived state and close its local runtime predicates",
+      "effect_class": "LOCAL_EXECUTION",
+      "depends_on": ["A1_ARM_A_SOURCE_MIGRATION"],
+      "terminal": "ARM_A_LOCAL_BUILD_TEST_GREEN"
+    },
+    {
+      "id": "N0_NETLIFY_PREVIEW_GREEN",
+      "lane": "NETLIFY_UNPARK",
+      "title": "Verify a fresh local build and separately admitted Deploy Preview against the staging backend and exact artifact digest",
+      "effect_class": "NONPRODUCTION_PREVIEW_EFFECT_AND_READBACK",
+      "depends_on": ["A2_ARM_A_BUILD_TEST_GREEN", "S0_SUPABASE_BRANCH_DRY_RUN_GREEN"],
+      "owner_gate": "EXISTING_OR_FRESH_PREVIEW_PERMIT_AS_REQUIRED",
+      "terminal": "NETLIFY_PREVIEW_GREEN_NOT_PRODUCTION"
+    },
+    {
+      "id": "J0_RELEASE_CONTRACT_SEALED",
+      "lane": "JOINED_PRODUCT",
+      "title": "Seal one exact release digest binding source, build, parable candidate, Supabase migration/target, live AEN chain/transaction intent, Netlify artifact/target, expected poststates, executors, verifiers, and recovery plans",
+      "effect_class": "CONTENT_SEAL",
+      "depends_on": ["T5_LOCAL_TRIAD_CANONICAL_GREEN", "P6_COSMOS_FACTICITY_GREEN", "S0_SUPABASE_BRANCH_DRY_RUN_GREEN", "N0_NETLIFY_PREVIEW_GREEN", "R2_PARABLE_CANDIDATE_ADMITTED", "A2_ARM_A_BUILD_TEST_GREEN"],
+      "terminal": "JOINED_RELEASE_CONTRACT_SEALED"
+    },
+    {
+      "id": "S1_SUPABASE_CONTROL_ADMISSION_GREEN",
+      "lane": "SUPABASE_UNPARK",
+      "title": "Close the exact Supabase E1-E7 claim and obtain one production control/apply permit",
+      "effect_class": "OWNER_GATED_EXTERNAL_ADMISSION",
+      "depends_on": ["J0_RELEASE_CONTRACT_SEALED", "S0_SUPABASE_BRANCH_DRY_RUN_GREEN"],
+      "owner_gate": "FRESH_ONE_SHOT_SUPABASE_CONTROL_PERMIT",
+      "terminal": "SUPABASE_CONTROL_ADMISSION_GREEN"
+    },
+    {
+      "id": "S2_SUPABASE_PRODUCTION_APPLY",
+      "lane": "SUPABASE_UNPARK",
+      "title": "Apply the exact admitted production migration/control bytes once",
+      "effect_class": "EXTERNAL_SUPABASE_EFFECT",
+      "depends_on": ["S1_SUPABASE_CONTROL_ADMISSION_GREEN"],
+      "authorized_by_this_package": false,
+      "terminal": "SUPABASE_EFFECT_ATTEMPT_RECORDED"
+    },
+    {
+      "id": "S3_SUPABASE_CONTROL_EFFECT_CLOSED",
+      "lane": "SUPABASE_UNPARK",
+      "title": "Independently read back schema head, grants, RLS, Auth/functions, advisors, target identity, and release digest",
+      "effect_class": "EXTERNAL_READBACK",
+      "depends_on": ["S2_SUPABASE_PRODUCTION_APPLY"],
+      "terminal": "SUPABASE_CONTROL_EFFECT_CLOSED_OR_UNKNOWN_QUARANTINE"
+    },
+    {
+      "id": "C7_COSMOS_PRODUCT_TX_CANDIDATE",
+      "lane": "COSMOS_PRODUCT_EFFECT",
+      "title": "Generate and simulate one exact unsigned Regular Exchange transaction bound to the joined release after the live chain and Supabase poststate are read back",
+      "effect_class": "LOCAL_BUILD_AND_SIMULATION",
+      "depends_on": ["J0_RELEASE_CONTRACT_SEALED", "P6_COSMOS_FACTICITY_GREEN", "S3_SUPABASE_CONTROL_EFFECT_CLOSED"],
+      "terminal": "COSMOS_UNSIGNED_TX_CANDIDATE_SEALED"
+    },
+    {
+      "id": "C8_COSMOS_SIGN_ADMISSION",
+      "lane": "COSMOS_PRODUCT_EFFECT",
+      "title": "Close the exact SIGN claim E1-E7 and obtain one one-shot SIGN permit",
+      "effect_class": "OWNER_GATED_EXTERNAL_ADMISSION",
+      "depends_on": ["C7_COSMOS_PRODUCT_TX_CANDIDATE"],
+      "owner_gate": "FRESH_ONE_SHOT_COSMOS_SIGN_PERMIT",
+      "terminal": "COSMOS_SIGN_ADMISSION_GREEN"
+    },
+    {
+      "id": "C9_COSMOS_SIGN_EFFECT",
+      "lane": "COSMOS_PRODUCT_EFFECT",
+      "title": "Sign the exact admitted transaction bytes without broadcasting",
+      "effect_class": "EXTERNAL_SIGNER_EFFECT",
+      "depends_on": ["C8_COSMOS_SIGN_ADMISSION"],
+      "authorized_by_this_package": false,
+      "terminal": "COSMOS_SIGN_ATTEMPT_RECORDED"
+    },
+    {
+      "id": "C10_COSMOS_SIGNED_BYTES_VERIFIED",
+      "lane": "COSMOS_PRODUCT_EFFECT",
+      "title": "Independently verify signed bytes, signatures, chain ID, account number/sequence, fee/gas, release ID, and zero broadcast evidence",
+      "effect_class": "INDEPENDENT_READBACK",
+      "depends_on": ["C9_COSMOS_SIGN_EFFECT"],
+      "terminal": "COSMOS_SIGNED_BYTES_VERIFIED_NOT_BROADCAST"
+    },
+    {
+      "id": "C11_COSMOS_BROADCAST_ADMISSION",
+      "lane": "COSMOS_PRODUCT_EFFECT",
+      "title": "Close the exact BROADCAST claim E1-E7 and obtain a separate one-shot BROADCAST permit for the verified signed digest",
+      "effect_class": "OWNER_GATED_EXTERNAL_ADMISSION",
+      "depends_on": ["C10_COSMOS_SIGNED_BYTES_VERIFIED"],
+      "owner_gate": "FRESH_ONE_SHOT_COSMOS_BROADCAST_PERMIT",
+      "terminal": "COSMOS_BROADCAST_ADMISSION_GREEN"
+    },
+    {
+      "id": "C12_COSMOS_BROADCAST_EFFECT",
+      "lane": "COSMOS_PRODUCT_EFFECT",
+      "title": "Broadcast the exact verified signed bytes once; record CheckTx/mempool result without claiming commitment",
+      "effect_class": "EXTERNAL_COSMOS_BROADCAST_EFFECT",
+      "depends_on": ["C11_COSMOS_BROADCAST_ADMISSION"],
+      "authorized_by_this_package": false,
+      "terminal": "COSMOS_BROADCAST_ATTEMPT_RECORDED"
+    },
+    {
+      "id": "C13_AEN_COSMOS_EVENT_FINAL",
+      "lane": "COSMOS_PRODUCT_EFFECT",
+      "title": "Prove block inclusion/execution, application-state readback, transaction identity, release digest, and header/AppHash binding where required",
+      "effect_class": "EXTERNAL_READBACK",
+      "depends_on": ["C12_COSMOS_BROADCAST_EFFECT"],
+      "terminal": "AEN_COSMOS_EVENT_FINAL_OR_UNKNOWN_QUARANTINE"
+    },
+    {
+      "id": "A3_ARM_A_RELEASE_ADMISSION_GREEN",
+      "lane": "ARM_A_RELEASE",
+      "title": "Close the exact Netlify production E1-E7 claim after required Supabase and Cosmos product readbacks and obtain one production deploy permit",
+      "effect_class": "OWNER_GATED_EXTERNAL_ADMISSION",
+      "depends_on": ["J0_RELEASE_CONTRACT_SEALED", "N0_NETLIFY_PREVIEW_GREEN", "S3_SUPABASE_CONTROL_EFFECT_CLOSED", "C13_AEN_COSMOS_EVENT_FINAL"],
+      "owner_gate": "FRESH_ONE_SHOT_NETLIFY_PRODUCTION_PERMIT",
+      "terminal": "NETLIFY_PRODUCTION_ADMISSION_GREEN"
+    },
+    {
+      "id": "A4_ARM_A_PRODUCTION_EFFECT",
+      "lane": "ARM_A_RELEASE",
+      "title": "Deploy the exact admitted artifact to the exact Netlify production target once",
+      "effect_class": "EXTERNAL_NETLIFY_PRODUCTION_EFFECT",
+      "depends_on": ["A3_ARM_A_RELEASE_ADMISSION_GREEN"],
+      "authorized_by_this_package": false,
+      "terminal": "PRODUCTION_ATTEMPT_RECORDED"
+    },
+    {
+      "id": "A5_POST_DEPLOY_CUSTODY_GREEN",
+      "lane": "ARM_A_RELEASE",
+      "title": "Independently read back Netlify deploy ID, public URL, exact bytes, canaries, release digest, usability, and post-deploy software custody",
+      "effect_class": "EXTERNAL_READBACK",
+      "depends_on": ["A4_ARM_A_PRODUCTION_EFFECT"],
+      "terminal": "POST_DEPLOY_SOFTWARE_CUSTODY_GREEN_OR_UNKNOWN_QUARANTINE"
+    },
+    {
+      "id": "J1_JOINED_RELEASE_MISMATCH_ZERO",
+      "lane": "JOINED_PRODUCT",
+      "title": "Three eligible roots independently compare the exact release contract against provider, Supabase, Cosmos, Netlify, and local-source poststates with mismatch count zero",
+      "effect_class": "INDEPENDENT_CONJUNCTIVE_JOIN",
+      "depends_on": ["R2_PARABLE_CANDIDATE_ADMITTED", "S3_SUPABASE_CONTROL_EFFECT_CLOSED", "C13_AEN_COSMOS_EVENT_FINAL", "A5_POST_DEPLOY_CUSTODY_GREEN", "A2_ARM_A_BUILD_TEST_GREEN"],
+      "terminal": "JOINED_RELEASE_MISMATCH_ZERO"
+    },
+    {
+      "id": "J2_JOINED_PRODUCT_GREEN",
+      "lane": "JOINED_PRODUCT",
+      "title": "Compile the Owner terminal for the exact Regular Exchange release after three-root join and zero unknown effects",
+      "effect_class": "OWNER_CONJUNCTIVE_TERMINAL",
+      "depends_on": ["J1_JOINED_RELEASE_MISMATCH_ZERO"],
+      "owner_gate": "OWNER_JOINED_RELEASE_TERMINAL",
+      "terminal": "JOINED_PRODUCT_GREEN"
+    },
+    {
+      "id": "E0_EXECUTABLE_TRUTH_AUDIT",
+      "lane": "EXECUTABLE_TRUTH_AUDIT",
+      "title": "Audit executable-truth v1.1.0 as an immutable adoption candidate without activation",
+      "effect_class": "READ_VERIFY_CAPACITY_SUBORDINATE",
+      "depends_on": ["T0_CANONICAL_BRIDGE_VERIFIED"],
+      "terminal": "AUDIT_EVIDENCE_CLOSED_OR_TYPED_NON_SUCCESS"
+    },
+    {
+      "id": "E1_EXECUTABLE_TRUTH_OWNER_DECISION",
+      "lane": "EXECUTABLE_TRUTH_AUDIT",
+      "title": "Request a fresh Owner decision on an exact adoption candidate only after audit closure",
+      "effect_class": "OWNER_DECISION",
+      "depends_on": ["E0_EXECUTABLE_TRUTH_AUDIT"],
+      "owner_gate": "FRESH_EXACT_ADOPTION_CANDIDATE_SEAL",
+      "terminal": "OWNER_DECISION_REQUESTED_NOT_INFERRED"
+    }
+  ],
+  "forbidden_edges": [
+    ["P2_CHAIN_W8_VALIDATOR_DOMAIN_GREEN", "T2_LOCAL_PAIR_SEALS"],
+    ["P2_CHAIN_W8_VALIDATOR_DOMAIN_GREEN", "T3_LOCAL_W5_W8_VALID"],
+    ["P2_CHAIN_W8_VALIDATOR_DOMAIN_GREEN", "S1_SUPABASE_CONTROL_ADMISSION_GREEN"],
+    ["P2_CHAIN_W8_VALIDATOR_DOMAIN_GREEN", "R0_PROVIDER_RUNTIME_POLICY_CURRENT"],
+    ["P5_SUCCESSOR_CHAIN_START", "T4_LOCAL_TRIAD_GREEN"],
+    ["E0_EXECUTABLE_TRUTH_AUDIT", "T1_ALL_ROOTS_CURRENT"],
+    ["A4_ARM_A_PRODUCTION_EFFECT", "P4_COSMOS_CHAIN_ADMISSION_GREEN"]
+  ],
+  "required_parallel_frontier": [
+    "P0_PATH1_DOMAIN_EVIDENCE",
+    "A0_ARM_A_READ_ONLY_AUDIT",
+    "H1_POINTER_CONSUMPTION_CLASSIFIED"
+  ],
+  "reported_status_claims": [
+    {
+      "claim": "The local AEN triad validators went GREEN during package construction",
+      "evidence_class": "OWNER_REPORTED_CURRENT",
+      "required_readback": "current aen_status, aen_verify_ledger, same-epoch roots, three pair seals, twelve local W5-W8 validations, and canonical snapshot receipts"
+    },
+    {
+      "claim": "The newer GREEN report supersedes the earlier parked local-triad status for planning but does not establish external Path-1 validator-domain E3",
+      "evidence_class": "OWNER_REPORTED_CURRENT",
+      "required_readback": "separate local triad and AEN_COSMOS/E3 rows and evidence digests"
+    },
+    {
+      "claim": "role-map-LATEST.path targets v4 while v5 is ratified",
+      "evidence_class": "OWNER_REPORTED_CURRENT",
+      "required_readback": "canonical pointer bytes plus authenticated launcher consumption path"
+    },
+    {
+      "claim": "Path-1 external validator W8 is not green and chain start is rejected",
+      "evidence_class": "OWNER_REPORTED_CURRENT",
+      "required_readback": "Path-1 receipts, exact Owner roster status, external target readback, and chain-state rows"
+    },
+    {
+      "claim": "executable-truth v1.1.0 is candidate-not-active",
+      "evidence_class": "LOCAL_SOURCE_VERIFIED",
+      "required_readback": "installed package digest and active protocol epoch before relying on desktop state"
+    }
+  ]
+}

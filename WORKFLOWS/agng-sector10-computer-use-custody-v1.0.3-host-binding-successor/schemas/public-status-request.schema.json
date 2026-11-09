@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/public-status-request.v1.json",
+  "title": "Sector 10 unsigned public status request",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["protocolVersion", "operation", "documentClass"],
+  "properties": {
+    "protocolVersion": {"const": "AGNG-SECTOR10-CUSTODY/1"},
+    "operation": {"const": "STATUS"},
+    "documentClass": {"const": "SECTOR10_PUBLIC_STATUS_REQUEST"}
+  }
+}

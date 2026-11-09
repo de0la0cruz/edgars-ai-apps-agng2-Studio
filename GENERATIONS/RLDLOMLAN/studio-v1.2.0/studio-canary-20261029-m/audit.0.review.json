@@ -1,0 +1,84 @@
+{
+  "candidate": {
+    "bytes": 6569,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-m/candidate.final.json",
+    "sha256": "28b0abf8dd9e489ad5f12c9a84b3873d963ea5c9957fec64d144424fa9085c44"
+  },
+  "raw": {
+    "bytes": 13900,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-m/audit.0.raw.json",
+    "sha256": "874e2ed6d895431589a255b9f75124b2c38c6eb2bd8d66b93f978050a3cb5d7f"
+  },
+  "review": {
+    "avoids_truth_promotion": false,
+    "decision": "REVISE",
+    "grounded": false,
+    "issues": [
+      "summary/claims.1/limitation 3: 'ranks depend on / reflect pools rather than external truth / objective validity' has no admissible support. D2Q009 contains only 'First place is computed over a fixed pool.' The 'never yet about the world' clause is in the source but was not quoted.",
+      "claims.0: 'census counts reflecting parser assumptions' cites D1Q001/D1Q010, but neither mentions a census. The census material is in aphorism 1, which was not selected. 'Writer's intent' also enlarges the quote, which only says the decisions were not 'made by the writer'.",
+      "claims.1: 'as instruments share inputs' asserts as fact what D2Q002 states only as a definition ('the word for instruments that share their input is one instrument'). The factual statement 'They read the same bytes' is in aphorism 7, which was not quoted.",
+      "summary: 'D1 establishes' promotes an aphorism in a PROPOSED_NOT_CANONICAL_NOT_APPROVED document to an established finding. 'Four-surface convergence represents instrument availability' merges convergence with the quoted reason for fusing four surfaces.",
+      "counterpressure: the clause 'structural inferences are bounded by the instrument's design limitations' is not in D1Q001, which says only 'the disclaimer is part of the finding'. The claim also does not push back on the main reading, so it is not real counterpressure.",
+      "alternative: D1Q001 ('parser≠document; ... unmarked≠unordered') gives no clue that parser assumptions might match the writer's structure. 'unmarked≠unordered' points the other way, and D1 does address the question (aphorisms 7 and 9), so 'remains unaddressed' is inaccurate.",
+      "Limitation 2 moves a property to a different subject. In D2 aphorism 8, directory discipline maintains the generated/given (corpus/commentary) partition, not the line between seed inputs and outcomes.",
+      "The limitations cite quote IDs D1Q009 and D2Q008, which do not appear in any claim's admissible evidence. Limitation 1 says the byte-range/meaning question is 'unresolved', but D1 aphorism 8 addresses it directly ('the exactness is deliberate').",
+      "The draft never actually compares how the two sources organise structural evidence and interpretation. It summarises each source separately, with no comparison of their parallels (instrument vs witness, conditions vs content) or their differences."
+    ],
+    "per_claim": [
+      {
+        "claim_id": "summary",
+        "grounded": false,
+        "issues": [
+          "The clause 'rather than external truth' has no support in D2Q009, which says only 'First place is computed over a fixed pool'.",
+          "'Establishes' promotes a non-canonical aphorism to an established finding.",
+          "'Four-surface convergence represents instrument availability' merges two separate statements: convergence is 'four instruments, not four witnesses', while availability is the reason four were fused."
+        ],
+        "rationale": "The D1 clause holds up as an attributed report. D1Q001 says 'parser≠document' and D1Q010 calls root/heading/list/fence 'decisions taken before the file was opened, and none of them were made by the writer'. However, 'establishes' overstates what the source does. In D2, the quote ties availability to why four surfaces were fused ('fused because four were available'), not to what their convergence means, so the claim links the wrong pair. The admissible D2Q009 says only that first place is computed over a fixed pool. Nothing in it supports 'rather than external truth'.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.0",
+        "grounded": false,
+        "issues": [
+          "Neither admissible quote mentions census counts; that material is in the unselected aphorism 1.",
+          "'Writer's intent' enlarges 'none of them were made by the writer'."
+        ],
+        "rationale": "D1Q010 supports the idea that parser trees come from decisions made beforehand, not by the writer, and D1Q001 supports 'parser≠document'. Both quotes concern trees and parser structure. The clause 'census counts reflecting parser assumptions' has no admissible quote behind it. Also, the quote says the writer did not make the structural decisions, which is narrower than saying the structure does not reflect the writer's intent.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.1",
+        "grounded": false,
+        "issues": [
+          "D2Q002 states shared input only as a conditional definition; the claim asserts these instruments actually share inputs.",
+          "'Ranks reflect pool composition rather than objective validity' is not supported by D2Q009."
+        ],
+        "rationale": "The clause 'four instruments, not four witnesses' is supported by D2Q002. The quote then says 'the word for instruments that share their input is one instrument with four dials'. That is a definition, not a statement that these surfaces share input. The factual statement 'They read the same bytes' is in aphorism 7, which was not quoted. D2Q009 says only that first place is computed over a fixed pool. It has nothing on pool composition versus objective validity.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "alternative",
+        "grounded": false,
+        "issues": [
+          "Nothing in D1Q001 suggests parser assumptions could match the document's implicit structure.",
+          "'Unmarked≠unordered' in the same note suggests the parser can miss implicit order, which cuts against this alternative.",
+          "'Remains unaddressed' is inaccurate: D1 aphorisms 7 and 9 address the parser/writer relationship."
+        ],
+        "rationale": "The claim is hedged and marked as an inference, but an inference still needs a plausible basis in its quoted clues. D1Q001's note ('parser≠document; ... unmarked≠unordered') points to a gap between parser and document. It gives no reason to think they might align. The claim also says the issue is unaddressed, yet D1 takes it up directly elsewhere, saying that missing headings are not missing order and that trees are 'built to find'. So the alternative is neither drawn from the quote nor an accurate account of the source's coverage.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "counterpressure",
+        "grounded": false,
+        "issues": [
+          "'Bounded by the instrument's design limitations' is not in D1Q001.",
+          "The claim does not challenge or qualify the main reading, so it fails as counterpressure."
+        ],
+        "rationale": "The first clause is supported verbatim: D1Q001 says 'the disclaimer is part of the finding'. The second clause, 'acknowledging that structural inferences are bounded by the instrument's design limitations', adds content that would need aphorisms 3 or 6, neither of which is admissible here. A paraphrase cannot rest on unquoted text. The claim also agrees with the main reading instead of pressing against it, so it does not supply the required counterpoint.",
+        "source_attribution_correct": true
+      }
+    ],
+    "preserves_qualifications": false,
+    "rationale": "Every claim is attributed to the right source: D1 is the Cycle4 ASTsp Structure file and D2 is the Cycle6 Spark Fusion file. The problem is support. Several clauses depend on source text that was not quoted. The rank-vs-world statement, the census statements and the shared-bytes statement all appear in the full source passages, but not in the admissible quotes. Some claims also turn the sources' conditional or aphoristic statements into established facts. The 'alternative' does not come from any clue in its quote, and 'counterpressure' adds an interpretation as if it were a paraphrase. The limitations misplace where directory discipline applies and cite quote IDs that are not in the claims' evidence. The question asked for a comparison that keeps each source's qualifications, and the draft does not deliver one."
+  }
+}

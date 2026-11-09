@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.1",
+  "documentClass": "C0_OWNER_MOBILE_OPEN_SPEC",
+  "mode": "BINARY",
+  "effectClass": "AEN_EXTERNAL_REQUEST",
+  "subjectSummary": "Request Owner mobile predicate for a source-sealed AEN candidate; no sign or broadcast",
+  "allowedRoutes": ["ROUTE:G0", "ROUTE:A0", "ROUTE:TRIAD"],
+  "suggestedRoute": "ROUTE:G0",
+  "subjectSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "targetScope": {
+    "surface": "AEN_COSMOS",
+    "operation": "EXTERNAL_ACTION",
+    "environment": "LOCAL",
+    "exactTarget": "AEN_COSMOS:CHAIN_ID_FROM_CURRENT_PREFLIGHT",
+    "artifactSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "idempotencyKey": "idem_00000000000000000000000000000000",
+    "resourceRevision": "REPLACE_WITH_CURRENT_CHAIN_TARGET_REVISION"
+  },
+  "targetScopeSha256": "3994aac3af45a11f9b7e65b1ac7595e79336006e3d4d8b27b02d738a86a6b680",
+  "exactTarget": "AEN_COSMOS:CHAIN_ID_FROM_CURRENT_PREFLIGHT",
+  "priority": 1,
+  "pushSafe": false
+}

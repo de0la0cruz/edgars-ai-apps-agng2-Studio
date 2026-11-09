@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR11_POLICY",
+  "protocol": "AGNG-SECTOR11-DUAL-HOST-MIRROR/1.0.0",
+  "status": "INSTALL_CANDIDATE_NOT_ACTIVE",
+  "topology": {
+    "canonicalHost": "MINI",
+    "mirrorHost": "AIR",
+    "requiredRoots": ["A0", "C0", "G0"],
+    "requiredChildCount": 6,
+    "counterpartRoutingOnly": true,
+    "rootFirstActivation": true
+  },
+  "authority": {
+    "relayMayMintAenAuthority": false,
+    "airMaySetAenRootId": false,
+    "airMayWriteCanonicalWorktree": false,
+    "airMayPublish": false,
+    "airMayApprove": false,
+    "airMayExecuteExternalEffects": false,
+    "miniChildMayPublishAfterSeparateCurrentAenAdoption": true,
+    "miniChildMayApprove": false,
+    "miniRootsAreOnlyApprovers": true
+  },
+  "transport": {
+    "primary": "OPENSSH_OVER_THUNDERBOLT_IP_OR_PRIVATE_WIRED_LAN",
+    "fallback": "OPENSSH_OVER_TAILSCALE_DIRECT",
+    "rawRedisAcrossHostsAllowed": false,
+    "sharedWritableWorktreeAllowed": false,
+    "sharedAenDatabaseAllowed": false,
+    "maximumCompressedEnvelopeBytes": 1048576,
+    "maximumUncompressedPayloadBytes": 4194304,
+    "defaultTtlSeconds": 3600,
+    "maximumTtlSeconds": 86400
+  },
+  "liveness": {
+    "launchdWatchersMayRemainActive": true,
+    "modelKeepalivePromptsAllowed": false,
+    "automaticWakeRequiresVerifiedEnvelope": true,
+    "maximumConcurrentWakePerEndpoint": 1,
+    "retryBackoffSeconds": [1, 2, 5, 10, 30, 60, 300]
+  },
+  "computerUse": {
+    "hostLocalOnly": true,
+    "airComputerUseInitiallyEnabled": false,
+    "clipboardReplicationAllowed": false,
+    "sector10CustodyRequired": true
+  }
+}

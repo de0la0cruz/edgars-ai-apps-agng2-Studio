@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:inbox-symphony:journal-event:1.0.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "event_id", "sequence", "previous_event_sha256", "occurred_at_utc", "type", "actor", "payload", "event_sha256"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"}, "event_id": {"type": "string", "pattern": "^isevt_[0-9a-f]{32}$"}, "sequence": {"type": "integer", "minimum": 1}, "previous_event_sha256": {"$ref": "#/$defs/sha256"}, "occurred_at_utc": {"type": "string", "format": "date-time"}, "type": {"enum": ["MESSAGE_INGESTED", "MESSAGE_OBSERVED", "MESSAGE_CLAIMED", "RESULT_RETURNED", "NODE_STATE_IMPORTED", "CAPSULE_INTENT_CREATED", "INTENT_DISPOSITION_RECORDED"]}, "actor": {"type": "string", "pattern": "^(MINI|AIR)/[A-Z][A-Z0-9_-]{0,31}$"}, "payload": {"type": "object"}, "event_sha256": {"$ref": "#/$defs/sha256"}
+  },
+  "$defs": {"sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

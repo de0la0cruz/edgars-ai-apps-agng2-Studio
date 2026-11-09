@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:sector9:invocation-permit-consumption:1.0",
+  "title": "Durable one-shot provider invocation permit consumption",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "protocol", "consumedAtUtc", "rootId", "leaseSha256", "permitId", "taskId", "envelopeSha256", "purpose", "oneShotConsumed", "externalSurfaceEffectsAuthorized"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR9_INVOCATION_PERMIT_CONSUMPTION"},
+    "protocol": {"const": "AGNG-SECTOR9-PEER-FABRIC/1.0.0"},
+    "consumedAtUtc": {"type": "string", "format": "date-time"},
+    "rootId": {"enum": ["C0", "A0", "G0"]},
+    "leaseSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "permitId": {"type": "string", "pattern": "^s9permit_[0-9a-f]{32}$"},
+    "taskId": {"type": "string", "pattern": "^s9task_[0-9a-f]{32}$"},
+    "envelopeSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "purpose": {"enum": ["TASK_DELIVERY", "RESULT_DELIVERY"]},
+    "oneShotConsumed": {"const": true},
+    "externalSurfaceEffectsAuthorized": {"const": false}
+  }
+}

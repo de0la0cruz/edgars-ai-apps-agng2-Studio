@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Co-Parenting Aide//PLE Meet Greet//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ple-meet-greet-20260825-1500@edgardelacruz
+DTSTAMP:20260825T161400Z
+DTSTART;TZID=America/Detroit:20260825T150000
+DTEND;TZID=America/Detroit:20260825T160000
+SUMMARY:PLE Meet & Greet (grades 1-5)
+DESCRIPTION:Pleasant Lake Elementary Meet & Greet for grades 1-5. Meet the teacher, drop off supplies, PTA table, new Anchors Away car number, meet the bus driver in the bus loop.
+LOCATION:Pleasant Lake Elementary
+END:VEVENT
+END:VCALENDAR

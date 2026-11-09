@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/product-transaction.v1.json",
+  "title": "Source-locked native ProductTransaction",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "typeUrl", "chainId", "fee", "message"],
+  "properties": {
+    "schemaVersion": {"const": "agng-aen-product-transaction-v1"},
+    "typeUrl": {"const": "agng.aen.product.v1.MsgRecordProductCommitment"},
+    "chainId": {"const": "agng-aen-value-1"},
+    "fee": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["denom", "amountBaseUnits"],
+      "properties": {
+        "denom": {"const": "aagng"},
+        "amountBaseUnits": {"type": "string", "pattern": "^[1-9][0-9]*$"}
+      }
+    },
+    "message": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schemaVersion", "releaseId", "candidateSha256", "provenanceSha256"],
+      "properties": {
+        "schemaVersion": {"const": "agng-aen-product-commitment-v1"},
+        "releaseId": {"type": "string", "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:-]{0,127}$"},
+        "candidateSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "provenanceSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+      }
+    }
+  }
+}
+

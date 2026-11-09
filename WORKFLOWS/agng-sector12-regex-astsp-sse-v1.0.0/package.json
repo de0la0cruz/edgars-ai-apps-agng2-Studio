@@ -1,0 +1,20 @@
+{
+  "name": "agng-sector12-regex-astsp-sse",
+  "version": "1.0.0",
+  "description": "Independent Regular Exchange projection, AST structural parsing, and local semantic search for AG:NG",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=24.15.0"
+  },
+  "bin": {
+    "agng-sector12": "./src/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "verify": "node scripts/verify-package.mjs",
+    "check": "npm test && npm run verify",
+    "manifest:write": "node scripts/generate-manifest.mjs",
+    "projection:write": "node scripts/generate-base-projection.mjs"
+  }
+}

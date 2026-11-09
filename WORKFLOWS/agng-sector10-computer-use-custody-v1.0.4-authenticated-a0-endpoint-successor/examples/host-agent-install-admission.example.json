@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR10_HOST_AGENT_INSTALL_ADMISSION",
+  "protocol": "AGNG-SECTOR10-COMPUTER-USE-CUSTODY/1.0.0",
+  "status": "AEN_TASK_CUSTODY_ACCEPTED_AND_STARTED",
+  "rootId": "G0",
+  "endpointId": "agentastic://98C04EC8-C271-4A5E-8179-FCA33F789026/D94C140A-FE85-4DB5-BDE0-BDD41115AC12/G0",
+  "taskId": "sector10-g0-shadow-install",
+  "epochId": "example-not-current",
+  "aenFence": 1,
+  "packageManifestSha256": "0000000000000000000000000000000000000000000000000000000000000001",
+  "aenStatusSha256": "0000000000000000000000000000000000000000000000000000000000000002",
+  "acceptedCustodySha256": "0000000000000000000000000000000000000000000000000000000000000003",
+  "issuedAtUtc": "2000-01-01T00:00:00Z",
+  "expiresAtUtc": "2000-01-01T00:01:00Z",
+  "authorizedOperations": ["MATERIALIZE_SHADOW_RUNTIME"],
+  "externalEffectsAuthorized": false
+}

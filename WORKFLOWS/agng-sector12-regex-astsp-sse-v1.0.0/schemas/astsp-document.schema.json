@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector12/astsp-document.v1.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "parser", "sourcePath", "sourceRevisionId", "root", "explicitRelations", "diagnostics", "epistemicBoundary"],
+  "properties": {
+    "schemaVersion": { "const": "1.0" },
+    "documentClass": { "const": "ASTSP_DOCUMENT" },
+    "parser": { "type": "object" },
+    "sourcePath": { "type": "string", "minLength": 1 },
+    "sourceRevisionId": { "type": "string", "minLength": 1 },
+    "root": { "$ref": "#/$defs/node" },
+    "explicitRelations": { "type": "array", "items": { "type": "object" } },
+    "diagnostics": { "type": "array", "items": { "type": "object" } },
+    "epistemicBoundary": { "type": "object" }
+  },
+  "$defs": {
+    "node": {
+      "type": "object",
+      "required": ["nodeId", "type", "sourceRange", "children"],
+      "properties": {
+        "nodeId": { "type": "string", "pattern": "^ast_[0-9a-f]{32}$" },
+        "type": { "type": "string" },
+        "sourceRange": {
+          "type": "object",
+          "required": ["startLine", "endLine", "startOffset", "endOffset"],
+          "properties": {
+            "startLine": { "type": "integer", "minimum": 1 },
+            "endLine": { "type": "integer", "minimum": 1 },
+            "startOffset": { "type": "integer", "minimum": 0 },
+            "endOffset": { "type": "integer", "minimum": 0 }
+          }
+        },
+        "children": { "type": "array", "items": { "$ref": "#/$defs/node" } }
+      }
+    }
+  }
+}

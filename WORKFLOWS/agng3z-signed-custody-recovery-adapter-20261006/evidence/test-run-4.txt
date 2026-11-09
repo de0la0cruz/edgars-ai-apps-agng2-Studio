@@ -1,0 +1,139 @@
+✔ default plan changes zero bytes (9.992542ms)
+✔ 55 expired ACCEPTED tokens become revoked history plus 55 OFFERED only (13.455834ms)
+✔ exact replay returns original evidence and no duplicate effect (12.5355ms)
+✔ interleaved plans compare-and-swap; second apply returns first evidence (14.723917ms)
+✔ real second SQLite connection holds writer lock; no partial recovery (5409.057875ms)
+✔ crash rollback at after-revoke (17.505917ms)
+✔ crash rollback at before-commit (18.425041ms)
+✔ CAS rejects changed ledger after planning (8.51625ms)
+✔ event and consumption evidence reject UPDATE and DELETE (10.382792ms)
+✔ no arbitrary Ledger, path or forged fixture handle accepted (0.149708ms)
+✔ fixture handles cannot select live-apply (2.559334ms)
+✔ fixture ledger cannot be retargeted or have transaction methods replaced (2.317375ms)
+✔ wrong root (2.5125ms)
+✔ wrong concrete endpoint (2.54375ms)
+✔ wrong epoch id (2.614542ms)
+✔ wrong epoch fence (2.650834ms)
+✔ expired root attestation (2.885666ms)
+✔ future root attestation (2.797834ms)
+✔ missing authorization (2.662042ms)
+✔ rejected owner request (2.582916ms)
+✔ rejected owner authorization (2.733667ms)
+✔ changed request bytes (2.427875ms)
+✔ noncanonical request bytes (2.37425ms)
+✔ changed authorization bytes (2.646917ms)
+✔ changed authorization expiry column (2.447667ms)
+✔ invalid signature (2.412292ms)
+✔ wrong trusted owner key (2.349667ms)
+✔ expired signed approval (2.968958ms)
+✔ signed wrong holder (2.86425ms)
+✔ signed wrong task (2.854291ms)
+✔ signed escalation to engine start (2.827ms)
+✔ signed duplicate token ID (2.955084ms)
+✔ signed 54-token list (2.736208ms)
+✔ signed nonexistent token ID (3.209584ms)
+✔ signed wrong ancestry (2.553083ms)
+✔ altered task scope (3.031375ms)
+✔ coordinated scope and token alteration still rejected by history (3.233334ms)
+✔ wrong token holder (3.480916ms)
+✔ live token is not evicted (3.374ms)
+✔ offered token is not accepted-token recovery (3.31375ms)
+✔ terminal task rejected (2.701166ms)
+✔ held task rejected (2.629166ms)
+✔ paused workflow rejected (2.686417ms)
+✔ started-then-relabelled task rejected (2.518375ms)
+✔ unknown task effect rejected (2.9645ms)
+✔ known publication means reconciliation required (2.864375ms)
+✔ fence counter rollback rejected (4.824917ms)
+✔ TTL extension rejected (5.326292ms)
+✔ fractional TTL rejected (5.295875ms)
+✔ second foreign conflicting token blocks even if expired (3.571292ms)
+✔ undeclared same-task token blocks recovery (3.459458ms)
+✔ invalid clock (2.553625ms)
+✔ signed workflow mismatch (2.712084ms)
+✔ acceptance timestamp moved outside original event interval (3.481292ms)
+✔ accepted scope mode changed with task scope (3.207542ms)
+✔ approval record without append-only Owner event rejected (2.437584ms)
+✔ ledger payload tampering fails hash chain (2.472625ms)
+✔ authorization request digest cannot be changed even with consistent row hash (2.39275ms)
+✔ changed authorization identity cannot consume same request twice (11.488375ms)
+✔ consumption tampering detected against append-only recovery event (11.670334ms)
+✔ permission boundary denies Owner key and production database access (0.314625ms)
+✔ default command is plan; apply requires separate exact plan digest (0.177125ms)
+✔ command rejects override --now (0.04ms)
+✔ command rejects override --root (0.042291ms)
+✔ command rejects override --database (0.03275ms)
+✔ command rejects override --private-key (0.025209ms)
+✔ command rejects override --fixtureFault (0.0415ms)
+✔ command rejects override --ttl (0.023583ms)
+✔ command rejects override --receipt (0.026042ms)
+✔ duplicate arguments rejected (0.032625ms)
+✔ live factory rejects caller now before any process/DB access (0.108042ms)
+✔ live factory rejects caller root before any process/DB access (0.021417ms)
+✔ live factory rejects caller database before any process/DB access (0.019333ms)
+✔ live factory rejects caller ledger before any process/DB access (0.02325ms)
+✔ live factory rejects caller clock before any process/DB access (0.018333ms)
+✔ live factory rejects caller ownerPublicKey before any process/DB access (0.018583ms)
+✔ live factory rejects caller fixtureDependencies before any process/DB access (0.017708ms)
+✔ own process plus sibling own-root bridge establishes bounded G0 identity (0.137ms)
+✔ identity fails closed: C0 session (0.059625ms)
+✔ identity fails closed: borrowed G0 sibling (0.031792ms)
+✔ identity fails closed: wrong pane (0.030459ms)
+✔ identity fails closed: child bridge (0.030042ms)
+✔ identity fails closed: duplicate bridges (0.030958ms)
+✔ identity fails closed: foreign uid (0.02525ms)
+✔ identity fails closed: wrong DB (0.028083ms)
+✔ identity fails closed: endpoint override (0.033041ms)
+✔ full fixture live-gate path accepts only signed package plus audited bytes and quorum (4.21625ms)
+✔ live-gate refusal: missing work approval (3.281959ms)
+✔ live-gate refusal: bad work signature (3.74875ms)
+✔ live-gate refusal: expired apply custody (3.717208ms)
+✔ live-gate refusal: apply task not STARTED (3.821125ms)
+✔ live-gate refusal: scope alteration (3.389667ms)
+✔ live-gate refusal: audit missing success (3.326875ms)
+✔ live-gate refusal: quorum missing G0 (3.622709ms)
+✔ live-gate refusal: quorum wrong digest (3.601291ms)
+✔ live-gate refusal: audit decision not PASS (3.669375ms)
+✔ live-gate refusal: old manifest (3.225541ms)
+✔ live-gate refusal: remaining audit finding (3.126042ms)
+✔ live-gate refusal: audit green assertion (3.517583ms)
+✔ invalid resource normalization is typed, not plain thrown (3.001125ms)
+✔ malformed signed JSON is a typed failure (2.073625ms)
+✖ valid-hash malformed event JSON produces typed failure with no mutation (10.697958ms)
+✔ apply custody cannot be rebound to an invented acceptance subject (3.206292ms)
+✔ signed contract without the exact output scope is rejected (2.853334ms)
+✔ live code binds trusted system time and 5000ms contention policy (0.124291ms)
+ℹ tests 105
+ℹ suites 0
+ℹ pass 104
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5756.498542
+
+✖ failing tests:
+
+test at adapter.test.mjs:115:1
+✖ valid-hash malformed event JSON produces typed failure with no mutation (10.697958ms)
+  AssertionError [ERR_ASSERTION]: Missing expected exception.
+      at TestContext.<anonymous> (file:///Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng3z-signed-custody-recovery-adapter-20261006/adapter.test.mjs:120:78)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: [Function (anonymous)],
+    operator: 'throws',
+    diff: 'simple'
+  }
+
+# source_hashes {"common.mjs":"1d5bda059c3637517b863619d43bce17ed17afb194da12cd32e45e47ed7971d4","policy.mjs":"cea1022be83fc26bb603b3448c858e2b9896018fea9aaeb9d13e09fd7fa5eb78","process-identity.mjs":"7e9531f75cbc07e5bc576bb9dfe76f51555c7a9512bac42fe02104604a7fabf1","live-gates.mjs":"7304e283dbad7399928afde263fe670ff440cbf6d452159c8bf81690b8b1748d","recovery.mjs":"9a14805580bbeb34e670f2f2ec6c5d93c3906304ba436d0b55016d0ca799f0ab","fixture.mjs":"b8620249b3d8d3056390a6f18489ae06c60b18bb850f974e217a738bd83a4d15","recovery.test.mjs":"d8cc36ae296be8e21368d45d740acdb5cfdd709915f5a5c4d5754b9d8b234b66","adapter.test.mjs":"56bbe6ae1bbca956f509e46de3b476b45b5281af82629e31dcae1e4de58d002c","suite.mjs":"3c35bf0ad6458ee6e39c7e910380024eac92e62cdcbd8a21fd4f515db0406242","live-entry.mjs":"527ce9206a2a7f4850960fe528a37c05a456a5ea5298926f31a21257c5767c16","authenticated-live-adapter":"5291d3d8284ab77fe0a2fd94d45498a1b8f1457a4e2a52d02384824b18830576"}
+# fixture_output /Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.agng/state/c0/s26/agng3z-custody-recovery-adapter-20261006/.fixture-ledgers/
+
+# predecessor_pins_unchanged 26
+# offline_only true

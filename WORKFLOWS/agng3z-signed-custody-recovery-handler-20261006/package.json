@@ -1,0 +1,8 @@
+{
+  "name": "agng3z-signed-custody-recovery-offline-candidate",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node offline-fixture-test-runner.mjs" },
+  "engines": { "node": ">=24" }
+}

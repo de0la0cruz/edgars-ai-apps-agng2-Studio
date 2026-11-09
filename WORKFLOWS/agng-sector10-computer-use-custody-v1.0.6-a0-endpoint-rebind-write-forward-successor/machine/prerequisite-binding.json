@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR10_POST_SINGLE_AUDIT_ENDPOINT_REBIND_PREREQUISITE",
+  "protocol": "AGNG-SECTOR10-COMPUTER-USE-CUSTODY/1.0.0",
+  "status": "WAITING_FOR_SINGLE_A0_VERDICT",
+  "predecessor": {
+    "workflowId": "wf_29dcfa676fa54ae893786949bdd94e98",
+    "packageDirectory": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.5-single-designated-audit-write-forward-successor",
+    "manifestSha256": "a47ce0762717615dd31a4ad61e23dff9f139e6613324c072f7dc31b3b3298273",
+    "auditContractSha256": "37a4958f11847e253ec75ce909e02663f611d3261691bb60a715e03cd1ceb639",
+    "designatedAuditor": "A0",
+    "auditTaskId": "task_4f52ade2f89346b3ae11cac47eb98df8",
+    "verdictPublicationId": null,
+    "verdictPublicationDigest": null,
+    "mustFreezeVerdictIdentityAtExecution": true,
+    "peerReceiptsAreTransportOnly": true
+  },
+  "endpointDrift": {
+    "instanceId": "98C04EC8-C271-4A5E-8179-FCA33F789026",
+    "rootId": "A0",
+    "oldAuthenticatedEndpoint": "agentastic://98C04EC8-C271-4A5E-8179-FCA33F789026/60C5A837-E8D5-4414-B7EA-E85721EF841D/A0",
+    "currentAuthenticatedEndpoint": "agentastic://98C04EC8-C271-4A5E-8179-FCA33F789026/B0FD05BA-A5BF-4AEC-9A23-4FA13A513DB1/A0",
+    "currentAenEvidenceSeq": 2794,
+    "terminalResource": null,
+    "terminalResourceRequiresFreshAgentasticReadback": true,
+    "uriComponentMustNotBeInferredAsTerminalResource": true
+  },
+  "ruling": {
+    "path": "docs/operations/continuity/authority/AGNG_SINGLE_DESIGNATED_AUDIT_WRITE_FORWARD_RULING.v1.txt",
+    "sha256": "6e40c8ab4d0deef7faae75b232e8cc48e8bd5625dbdbd06369feb09c3a775d31"
+  },
+  "effects": {
+    "w1ThroughW7Authorized": false,
+    "installAuthorized": false,
+    "tccMutationAuthorized": false,
+    "launchAgentMutationAuthorized": false,
+    "providerInvocationAuthorized": false,
+    "externalEffectsAuthorized": false
+  }
+}
+

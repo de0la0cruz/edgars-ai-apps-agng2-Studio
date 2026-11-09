@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:peach:inbox-cursor:v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "endpointId", "revision", "processed", "semanticKeys", "lastLedgerEntrySha256OrNull", "updatedAtUtc"],
+  "properties": {
+    "schemaVersion": {"const": "1.0.0"}, "documentClass": {"const": "PEACH_INBOX_CURSOR"}, "endpointId": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]{1,31}$"}, "revision": {"type": "integer", "minimum": 0},
+    "processed": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["messageSha256", "semanticIdempotencyKey", "disposition", "receiptSha256"], "properties": {"messageSha256": {"$ref": "#/$defs/sha"}, "semanticIdempotencyKey": {"$ref": "#/$defs/sha"}, "disposition": {"type": "string"}, "receiptSha256": {"$ref": "#/$defs/sha"}}}},
+    "semanticKeys": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["semanticIdempotencyKey", "semanticFingerprintSha256", "firstMessageSha256", "receiptSha256"], "properties": {"semanticIdempotencyKey": {"$ref": "#/$defs/sha"}, "semanticFingerprintSha256": {"$ref": "#/$defs/sha"}, "firstMessageSha256": {"$ref": "#/$defs/sha"}, "receiptSha256": {"$ref": "#/$defs/sha"}}}},
+    "lastLedgerEntrySha256OrNull": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"}, "updatedAtUtc": {"type": "string", "format": "date-time"}
+  },
+  "$defs": {"sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

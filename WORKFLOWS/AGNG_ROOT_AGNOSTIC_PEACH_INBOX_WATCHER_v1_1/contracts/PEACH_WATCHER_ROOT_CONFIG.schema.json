@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:peach:watcher-root-config:v1.1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "status", "protocolId", "rootId", "rootEpoch", "controlRoot", "paths", "flatInboxIngress", "trustRoots", "peerInboxRoutes", "handshakeCustodyGate", "allowedWorkflowEffectClasses", "polling", "loadBarrier", "executorBridge", "chainAnchorAdapter", "secretMaterialIncluded"],
+  "properties": {
+    "schemaVersion": {"const": "1.1.0"}, "documentClass": {"const": "PEACH_WATCHER_ROOT_CONFIG"},
+    "status": {"enum": ["ACTIVE_CURRENT", "DORMANT_AWAITING_CURRENT_HANDSHAKE_CUSTODY"]}, "protocolId": {"const": "AGNG_ROOT_AGNOSTIC_PEACH_INBOX_WATCHER_V1_1"},
+    "rootId": {"enum": ["A0", "C0", "CUR0", "G0"]}, "rootEpoch": {"$ref": "#/$defs/sha"}, "controlRoot": {"type": "string", "minLength": 1},
+    "paths": {"type": "object", "additionalProperties": false, "required": ["inboxFlat", "inboxIncoming", "inboxReceipts", "inboxQuarantine", "outboxPending", "outboxDelivered", "stateRoot", "ledgerBacklog"], "properties": {"inboxFlat": {"$ref": "#/$defs/rel"}, "inboxIncoming": {"$ref": "#/$defs/rel"}, "inboxReceipts": {"$ref": "#/$defs/rel"}, "inboxQuarantine": {"$ref": "#/$defs/rel"}, "outboxPending": {"$ref": "#/$defs/rel"}, "outboxDelivered": {"$ref": "#/$defs/rel"}, "stateRoot": {"$ref": "#/$defs/rel"}, "ledgerBacklog": {"$ref": "#/$defs/rel"}}},
+    "flatInboxIngress": {"type": "object", "additionalProperties": false, "required": ["mode", "baselineRequiredBeforeWatcherStart", "autoPublishNewReferentialMessages", "requireExactSidecar", "retainFlatSource", "maximumEntriesPerDrain", "nonReferentialAutoExecutionAllowed"], "properties": {"mode": {"const": "BASELINE_EXISTING_THEN_AUTOPUBLISH_NEW_REFERENTIAL_ONLY"}, "baselineRequiredBeforeWatcherStart": {"const": true}, "autoPublishNewReferentialMessages": {"const": true}, "requireExactSidecar": {"const": true}, "retainFlatSource": {"const": true}, "maximumEntriesPerDrain": {"type": "integer", "minimum": 1, "maximum": 1024}, "nonReferentialAutoExecutionAllowed": {"const": false}}},
+    "trustRoots": {"type": "array", "minItems": 1, "maxItems": 16, "items": {"type": "object", "additionalProperties": false, "required": ["id", "absolutePath"], "properties": {"id": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]{1,63}$"}, "absolutePath": {"type": "string", "pattern": "^/"}}}},
+    "peerInboxRoutes": {"type": "array", "minItems": 1, "maxItems": 3, "items": {"type": "object", "additionalProperties": false, "required": ["rootId", "incomingAbsolutePath"], "properties": {"rootId": {"enum": ["A0", "C0", "CUR0", "G0"]}, "incomingAbsolutePath": {"type": "string", "pattern": "^/.*/incoming/?$"}}}},
+    "handshakeCustodyGate": {"type": "object", "additionalProperties": false, "required": ["state", "proofBundlePath", "proofBundleSha256", "currentFenceSha256", "expiresAtUtc"], "properties": {"state": {"enum": ["CURRENT_VERIFIED_DUAL_END", "DORMANT_NOT_CURRENT"]}, "proofBundlePath": {"type": "string", "minLength": 1}, "proofBundleSha256": {"$ref": "#/$defs/sha"}, "currentFenceSha256": {"$ref": "#/$defs/sha"}, "expiresAtUtc": {"type": "string", "format": "date-time"}}},
+    "allowedWorkflowEffectClasses": {"type": "array", "minItems": 1, "maxItems": 64, "uniqueItems": true, "items": {"type": "string", "pattern": "^[A-Z0-9_]+$"}},
+    "polling": {"type": "object", "additionalProperties": false, "required": ["activeIntervalMs", "maximumIdleIntervalMs", "stabilityWindowMs"], "properties": {"activeIntervalMs": {"type": "integer", "minimum": 1000, "maximum": 60000}, "maximumIdleIntervalMs": {"type": "integer", "minimum": 5000, "maximum": 600000}, "stabilityWindowMs": {"type": "integer", "minimum": 100, "maximum": 30000}}},
+    "loadBarrier": {"type": "object", "additionalProperties": false, "required": ["enabled", "oneMinuteMaximumForHeavy", "safetyAndTransportExempt"], "properties": {"enabled": {"type": "boolean"}, "oneMinuteMaximumForHeavy": {"type": "number", "minimum": 0.1, "maximum": 1000}, "safetyAndTransportExempt": {"const": true}}},
+    "executorBridge": {"type": "object", "additionalProperties": false, "required": ["mode", "messageSuppliedCommandAllowed"], "properties": {"mode": {"const": "ROOT_AGENT_READY_QUEUE"}, "messageSuppliedCommandAllowed": {"const": false}}},
+    "chainAnchorAdapter": {"type": "object", "additionalProperties": false, "required": ["state", "typedTransactionRequired", "memoTransferFallbackAllowed"], "properties": {"state": {"enum": ["PENDING_IMPLEMENTATION", "AVAILABLE_CURRENT"]}, "typedTransactionRequired": {"const": true}, "memoTransferFallbackAllowed": {"const": false}}},
+    "secretMaterialIncluded": {"const": false}
+  },
+  "$defs": {"sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "rel": {"type": "string", "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*\\\\).+$"}}
+}

@@ -1,0 +1,89 @@
+{
+  "schema": "agng.sector25.incoming.contract/1.1",
+  "protocol": "AGNG-S25-INCOMING/1.1.0",
+  "displayName": "S25 Incoming",
+  "row": 25,
+  "green": false,
+  "writeTrue": true,
+  "crossSinkLook": true,
+  "unparked": true,
+  "fourthBus": false,
+  "actuator": false,
+  "freshHours": 24,
+  "timezone": "America/Detroit",
+  "custodyLane": "A0",
+  "seats": [
+    "C0",
+    "A0",
+    "G0",
+    "A1",
+    "C1",
+    "G1"
+  ],
+  "notSeats": [
+    "A3",
+    "C2",
+    "G4",
+    "AX",
+    "GX",
+    "G2",
+    "G3",
+    "relay",
+    "Capp0"
+  ],
+  "sink": {
+    "C0": "c0",
+    "A0": "a0",
+    "G0": "g0",
+    "A1": "a1",
+    "C1": "c1",
+    "G1": "g1"
+  },
+  "planes": {
+    "present": ".agng/inbox/{sink}/incoming/",
+    "historical": ".agng/inbox/{sink}/",
+    "look": "gbotar0 incoming [LANE]",
+    "worktreeLook": "node scripts/incoming-look.mjs",
+    "retrievalOptional": ".agng/bin/inbox query --to M-{LANE}",
+    "irWriter": "gbotar0 lane-send (fan_ir_pointer)",
+    "wfWriter": "gbotar0 wf inject (fan_wf_cite)"
+  },
+  "law": [
+    "incoming is present; inbox is historical",
+    "fresh-24h addressed is the alert; incoming_total is not DO NOW",
+    "to[] must contain the seated dest; office/lane_id is issuer not dest",
+    "write the dest incoming/ not only the author sink",
+    "look is cross-sink: folder is not dest",
+    "one addressee; no nine-lane fan",
+    "pointer not body",
+    "incoming is not an actuator",
+    "addressed is not in flight",
+    "process own slot only; foreign incoming untouched",
+    "G1 never-auto",
+    "do not expand NEXT_VERBS",
+    "do not invent GREEN"
+  ],
+  "predecessor": {
+    "path": "WORKFLOWS/S25 Inbox",
+    "protocol": "AGNG-COSMOS-IL-INBOX-LENS/1.0.0",
+    "status": "historical overlay; do not load as S25 SoT"
+  },
+  "identity": {
+    "resolveBy": [
+      "path",
+      "protocol"
+    ],
+    "path": "WORKFLOWS/agng-sector25-incoming-v1.0.0",
+    "neverReuse": [
+      "AGNG-COSMOS-IL-INBOX-LENS/1.0.0",
+      "agng-cosmos-il-inbox-lens"
+    ]
+  },
+  "admitted": true,
+  "ownerGreenlight": {
+    "atUtc": "2026-09-10T19:37:42Z",
+    "messageRef": "t1807u",
+    "word": "GREEN light S25",
+    "means": "Owner adopts AGNG-S25-INCOMING/1.0.0 as SoT LOOK process; package.green stays false (not actuator)"
+  }
+}

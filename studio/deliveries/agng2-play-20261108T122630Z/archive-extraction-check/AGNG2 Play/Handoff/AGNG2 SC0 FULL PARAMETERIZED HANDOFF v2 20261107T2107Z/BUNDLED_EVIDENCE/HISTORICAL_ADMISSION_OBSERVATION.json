@@ -1,0 +1,77 @@
+{
+  "schema": "agng.spark.current-admission-readback.v1",
+  "observed_at_utc": "2026-11-07T19:02:17Z",
+  "read_method": "System sqlite3 -readonly against existing AEN continuity database; no status CLI, bootstrap, claim or token access.",
+  "status": "EXACT_S26_REMOTE_BATCH_ADMISSION_NOT_ESTABLISHED",
+  "root_readback": {
+    "C0": {
+      "stored_status": "ATTESTED",
+      "last_attested_at": "2026-11-07T18:52:57.907Z"
+    },
+    "A0": {
+      "stored_status": "ATTESTED",
+      "last_attested_at": "2026-10-16T09:02:58.881Z"
+    },
+    "G0": {
+      "stored_status": "ATTESTED",
+      "last_attested_at": "2026-10-30T10:18:17.947Z"
+    }
+  },
+  "root_limit": "C0 date is newer than the earlier observation. Stored rows alone are not authenticated endpoint/epoch/fence readback or approval for this run.",
+  "task_readback": [
+    {
+      "task_id": "task_7c9a85773677453bb2ecf78eceb075f9",
+      "purpose": "Bind accepted S13 barrier and issue fresh exact S26 generation admission",
+      "status": "PROPOSED",
+      "updated_at": "2026-10-31T15:36:59.782Z"
+    },
+    {
+      "task_id": "task_cb74780962284ef591eafacfda39d1c9",
+      "purpose": "Pinned doctor and one admitted generation",
+      "status": "PROPOSED",
+      "updated_at": "2026-10-31T15:36:59.782Z"
+    },
+    {
+      "task_id": "task_8c1198565aa247e0b6575b9d5857844e",
+      "purpose": "Genuine same-run five-lens Spark evidence",
+      "status": "PROPOSED",
+      "updated_at": "2026-10-31T15:36:59.782Z"
+    }
+  ],
+  "custody_readback": {
+    "query": "resources whose path includes s26, latest8 by fence",
+    "fences": [
+      4491,
+      4490,
+      4489,
+      4488,
+      4487,
+      4486,
+      4485,
+      4484
+    ],
+    "stored_state": "ACCEPTED",
+    "expires_at": "2026-11-01T04:33:16.820Z",
+    "usable_now": false
+  },
+  "protocol": {
+    "owner_manual": "WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.1.0/OWNER_MANUAL.md",
+    "current_scope": "Local MLX, one-call/zero-spend policy, one frozen witness<=1MiB, five exact accepted same-run descriptors; generation advances to AUDIT, not GREEN",
+    "approval_requirements": "Independent changed-candidate A0 audit, exact G0 binding/admission digest established through AEN custody and G0/Owner readback, not self-authored JSON",
+    "million_essay_limit": "No existing million-essay remote batch admission or authenticated reconciliation has been established."
+  },
+  "next_required": [
+    "Reviewed remote/batch runtime successor with genuine authenticated A0/G0 binding for exact Codex route and current target",
+    "Exact source revision coverage and accepted same-run five-lens evidence",
+    "Enforceable per-call and total spending/request limits with user authority",
+    "Pre-effect tool/network isolation, current custody and hard owned-process lifecycle support",
+    "Authoritative resumable batch journal and external-effect reconciliation; current candidate one-lifetime journal is not a million-job scheduler",
+    "Capacity-reserved storage and observed resource limits"
+  ],
+  "effects": {
+    "tasks_claimed": 0,
+    "attestations_created": 0,
+    "custody_granted": 0,
+    "provider_calls": 0
+  }
+}

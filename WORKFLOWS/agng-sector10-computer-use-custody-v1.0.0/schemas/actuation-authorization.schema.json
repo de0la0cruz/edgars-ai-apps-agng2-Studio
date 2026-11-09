@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/actuation-authorization.v1.json",
+  "title": "Holder-signed post-ACCEPT actuation authorization",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["authorizationId", "leaseId", "rootId", "endpointId", "protocolEpoch", "resourceId", "fence", "actionId", "scopeDigestSha256", "operationIntentSha256", "actionEnvelopeSha256", "actionPayloadDigestSha256", "expectedFocusDigestSha256", "actionType", "requestedMode", "batchCount"],
+  "properties": {
+    "authorizationId": {"type": "string", "pattern": "^actauth_[0-9a-f]{32}$"},
+    "leaseId": {"type": "string", "pattern": "^lease_[0-9a-f]{32}$"},
+    "rootId": {"enum": ["A0", "C0", "G0"]},
+    "endpointId": {"type": "string", "minLength": 2, "maxLength": 1024},
+    "protocolEpoch": {"type": "string", "minLength": 1, "maxLength": 256},
+    "resourceId": {"type": "string", "minLength": 1, "maxLength": 256},
+    "fence": {"type": "integer", "minimum": 1, "maximum": 9007199254740991},
+    "actionId": {"type": "string", "pattern": "^act_[0-9a-f]{32}$"},
+    "scopeDigestSha256": {"$ref": "#/$defs/sha256"},
+    "operationIntentSha256": {"$ref": "#/$defs/sha256"},
+    "actionEnvelopeSha256": {"$ref": "#/$defs/sha256"},
+    "actionPayloadDigestSha256": {"$ref": "#/$defs/sha256"},
+    "expectedFocusDigestSha256": {"$ref": "#/$defs/sha256"},
+    "actionType": {"enum": ["KEY_CHORD", "TEXT_ENTRY_WITHOUT_CLIPBOARD", "POINTER_CLICK"]},
+    "requestedMode": {"const": "LIVE"},
+    "batchCount": {"type": "integer", "minimum": 1, "maximum": 64}
+  },
+  "$defs": {"sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

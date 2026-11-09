@@ -1,0 +1,166 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:fork-a:step3:evidence-index:v1",
+  "title": "Fork A Step 3 Evidence Index",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "documentClass",
+    "fixedIdentity",
+    "greenPredicates",
+    "candidateIdentity",
+    "source",
+    "toolchain",
+    "paths",
+    "semanticConfirmation",
+    "routing"
+  ],
+  "properties": {
+    "schemaVersion": {"const": "1.0.0"},
+    "documentClass": {"const": "FORK_A_STEP3_EVIDENCE_INDEX"},
+    "fixedIdentity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["profile", "chainId", "accountBech32Hrp", "baseDenom", "displayExponent", "totalSupplyBaseUnits", "allocationCount"],
+      "properties": {
+        "profile": {"const": "AGNG_AEN_VALUE_V1"},
+        "chainId": {"const": "agng-aen-value-1"},
+        "accountBech32Hrp": {"const": "agng"},
+        "baseDenom": {"const": "aagng"},
+        "displayExponent": {"const": 18},
+        "totalSupplyBaseUnits": {"const": "1000000000000000000000000"},
+        "allocationCount": {"const": 7}
+      }
+    },
+    "greenPredicates": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "Step1_public_bindings_verified",
+        "separate_value_runtime_loader_implemented_and_wired",
+        "D1A_remains_disjoint",
+        "canonical_app_state_and_full_genesis_sealed",
+        "hermetic_value_profile_test_suite_green",
+        "source_tree_toolchain_and_artifact_provenance_sealed",
+        "zero_secret_runtime_or_chain_effect"
+      ],
+      "properties": {
+        "Step1_public_bindings_verified": {"const": true},
+        "separate_value_runtime_loader_implemented_and_wired": {"const": true},
+        "D1A_remains_disjoint": {"const": true},
+        "canonical_app_state_and_full_genesis_sealed": {"const": true},
+        "hermetic_value_profile_test_suite_green": {"const": true},
+        "source_tree_toolchain_and_artifact_provenance_sealed": {"const": true},
+        "zero_secret_runtime_or_chain_effect": {"const": true}
+      }
+    },
+    "candidateIdentity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["initialHeight", "validatorPublicIdentity", "consensusParameters"],
+      "properties": {
+        "initialHeight": {"type": "string", "pattern": "^[1-9][0-9]*$"},
+        "validatorPublicIdentity": {"type": "object", "minProperties": 2},
+        "consensusParameters": {"type": "object", "minProperties": 1}
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["commitOid", "treeOid", "dirty", "scopedPatchSha256OrNone"],
+      "properties": {
+        "commitOid": {"type": "string", "pattern": "^[0-9a-f]{40,64}$"},
+        "treeOid": {"type": "string", "pattern": "^[0-9a-f]{40,64}$"},
+        "dirty": {"const": false},
+        "scopedPatchSha256OrNone": {"const": null}
+      }
+    },
+    "toolchain": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["goVersion", "hostDistributionKey", "goDistributionSha256", "reproducibleBuildsEqual"],
+      "properties": {
+        "goVersion": {"const": "go1.25.12"},
+        "hostDistributionKey": {"enum": ["darwin-arm64-tar", "darwin-amd64-tar", "linux-amd64-tar", "linux-arm64-tar"]},
+        "goDistributionSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "reproducibleBuildsEqual": {"const": true}
+      }
+    },
+    "paths": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "step1Binding",
+        "step2Result",
+        "rawBoundAppState",
+        "parserCanonicalAppState",
+        "fullCometGenesis",
+        "executableCandidate",
+        "sourceProvenance",
+        "toolchainModuleLock",
+        "artifactBinaryManifest",
+        "hermeticTestEvidence",
+        "independentAudit",
+        "runtimeImplementationReceipt",
+        "runtimeBindingEvidence",
+        "d1aDisjointEvidence",
+        "transactionPolicy",
+        "loopbackRuntimeProof",
+        "reFreezeReceipt"
+      ],
+      "properties": {
+        "step1Binding": {"$ref": "#/$defs/relativePath"},
+        "step2Result": {"$ref": "#/$defs/relativePath"},
+        "rawBoundAppState": {"$ref": "#/$defs/relativePath"},
+        "parserCanonicalAppState": {"$ref": "#/$defs/relativePath"},
+        "fullCometGenesis": {"$ref": "#/$defs/relativePath"},
+        "executableCandidate": {"$ref": "#/$defs/relativePath"},
+        "sourceProvenance": {"$ref": "#/$defs/relativePath"},
+        "toolchainModuleLock": {"$ref": "#/$defs/relativePath"},
+        "artifactBinaryManifest": {"$ref": "#/$defs/relativePath"},
+        "hermeticTestEvidence": {"$ref": "#/$defs/relativePath"},
+        "independentAudit": {"$ref": "#/$defs/relativePath"},
+        "runtimeImplementationReceipt": {"$ref": "#/$defs/relativePath"},
+        "runtimeBindingEvidence": {"$ref": "#/$defs/relativePath"},
+        "d1aDisjointEvidence": {"$ref": "#/$defs/relativePath"},
+        "transactionPolicy": {"$ref": "#/$defs/relativePath"},
+        "loopbackRuntimeProof": {"$ref": "#/$defs/relativePath"},
+        "reFreezeReceipt": {"$ref": "#/$defs/relativePath"}
+      }
+    },
+    "semanticConfirmation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["sevenPublicAllocations", "aagngExponent18", "fixedSupply", "requiredModuleAccounts", "typedTransactionPolicy", "d1aValueProfileSeparation", "fullRequiredSuiteGreen", "privateMaterialFieldCount"],
+      "properties": {
+        "sevenPublicAllocations": {"const": true},
+        "aagngExponent18": {"const": true},
+        "fixedSupply": {"const": true},
+        "requiredModuleAccounts": {"const": true},
+        "typedTransactionPolicy": {"const": true},
+        "d1aValueProfileSeparation": {"const": true},
+        "fullRequiredSuiteGreen": {"const": true},
+        "privateMaterialFieldCount": {"const": 0}
+      }
+    },
+    "routing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["c0Destination", "g0Destination", "cur0Destination"],
+      "properties": {
+        "c0Destination": {"type": "string", "minLength": 1},
+        "g0Destination": {"type": "string", "minLength": 1},
+        "cur0Destination": {"type": "string", "minLength": 1}
+      }
+    }
+  },
+  "$defs": {
+    "relativePath": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Target-relative by default. Prefix with @evidence/ for a file relative to the evidence-index directory outside the clean source worktree.",
+      "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$)).+$"
+    }
+  }
+}

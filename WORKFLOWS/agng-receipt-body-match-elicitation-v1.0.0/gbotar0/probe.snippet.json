@@ -1,0 +1,16 @@
+{
+  "id": "S_RECEIPT_BODY_MATCH",
+  "protocol": "AGNG-RECEIPT-BODY-MATCH/1.0.0",
+  "install": false,
+  "ownerSeated": true,
+  "reason": "Owner seated on AGNG2. install remains false while GbotAR0 is absent — do not invent the OS.",
+  "whenSeatedMeasure": [
+    "BODY_MATCH_SOT_PRESENT_LOOK_ONLY",
+    "BODY_MATCH_NO_ELICITATION",
+    "BODY_MATCH_INSUFFICIENT_PIN"
+  ],
+  "neverMeasure": ["GREEN", "APPROVED_ACTIVE", "LIVE_RUNTIME"],
+  "lookCommand": "node WORKFLOWS/agng-receipt-body-match-elicitation-v1.0.0/scripts/look-match.mjs",
+  "openBodyCommand": "node WORKFLOWS/agng-receipt-body-match-elicitation-v1.0.0/scripts/open-body.mjs",
+  "citeWithoutBytes": "CITE_HASH_NOT_OPEN_BODY"
+}

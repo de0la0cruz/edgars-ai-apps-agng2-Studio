@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:fork-a:read-only-pilot:evidence-index:v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "source", "paths", "publicUrl", "secretCounts"],
+  "properties": {
+    "schemaVersion": {"const": "1.0.0"},
+    "documentClass": {"const": "FORK_A_PUBLIC_READ_ONLY_PILOT_EVIDENCE_INDEX"},
+    "source": {"type": "object", "additionalProperties": false, "required": ["commitOid", "treeOid", "clean"], "properties": {"commitOid": {"type": "string", "pattern": "^[0-9a-f]{40,64}$"}, "treeOid": {"type": "string", "pattern": "^[0-9a-f]{40,64}$"}, "clean": {"const": true}}},
+    "paths": {"type": "object", "additionalProperties": false, "required": ["step1Binding", "step2Original", "step2StatusReconciliation", "step3Result", "step4Acceptance", "hostCapabilityEvidence", "netlifyEvidence", "readOnlyPilotEvidence", "publicBundleSecretScan", "independentAudit"], "properties": {"step1Binding": {"$ref": "#/$defs/reference"}, "step2Original": {"$ref": "#/$defs/reference"}, "step2StatusReconciliation": {"$ref": "#/$defs/reference"}, "step3Result": {"$ref": "#/$defs/reference"}, "step4Acceptance": {"$ref": "#/$defs/reference"}, "hostCapabilityEvidence": {"$ref": "#/$defs/reference"}, "netlifyEvidence": {"$ref": "#/$defs/reference"}, "readOnlyPilotEvidence": {"$ref": "#/$defs/reference"}, "publicBundleSecretScan": {"$ref": "#/$defs/reference"}, "independentAudit": {"$ref": "#/$defs/reference"}}},
+    "publicUrl": {"type": "string", "format": "uri", "pattern": "^https://"},
+    "secretCounts": {"type": "object", "additionalProperties": false, "required": ["source", "build", "publicBundle", "logs", "evidence"], "properties": {"source": {"const": 0}, "build": {"const": 0}, "publicBundle": {"const": 0}, "logs": {"const": 0}, "evidence": {"const": 0}}}
+  },
+  "$defs": {"reference": {"type": "string", "minLength": 1, "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$)).+$"}}
+}

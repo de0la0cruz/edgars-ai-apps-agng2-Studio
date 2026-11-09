@@ -1,0 +1,104 @@
+{
+  "candidate": {
+    "bytes": 10716,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/studio-canary-20261030-review132/candidate.json",
+    "sha256": "107556e470eaeb7e495a832d1bc2fe890c4ae49211b70a835ccdcd4ef800abda"
+  },
+  "legacy_A0_claimed": false,
+  "raw": {
+    "bytes": 14487,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/studio-canary-20261030-review132/critique.0.raw.json",
+    "sha256": "d42ebbdfe2cf88a89d11f54f0819c386d497a06e54e60d578dd1ad30c4b39db1"
+  },
+  "review": {
+    "avoids_truth_promotion": true,
+    "decision": "REVISE",
+    "grounded": false,
+    "issues": [
+      "alternative: the clause that D2 'labels the matter ... a SOURCE_EXPLICIT_CONTRADICTION' rests only on the bare card header D2Q020 ('SPARK-06 · APORIA · SOURCE_EXPLICIT_CONTRADICTION'). That header does not say SPARK-06 is about time rupture. Headers alone cannot support a content claim, and separate blocks do not prove native adjacency.",
+      "counterpressure: the premise 'its many SOURCE_EXPLICIT spark cards' has no support in the admissible quotes D2Q029 and D2Q001, which mention neither spark cards nor how many there are. The claim also treats the cards as RASE_SPARK's output, a link that rests only on the shared word 'SPARK'. So the conclusion that card count 'should not be read as several independent confirmations' moves a property of RASE_SPARK onto cards whose source role is not shown in the quotes."
+    ],
+    "per_claim": [
+      {
+        "claim_id": "summary",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1 (README.md path): D1Q001 gives the three-panel alt text, and D1Q006 says 'Generated semantic reconstruction. No mathematical topology ... claim', which supports the reconstruction and no-mathematical-topology clauses. D2: D2Q003 supports 'within the frozen source boundary, topologicratics names change in the structure of possible relations', and D2Q004 supports keeping an unresolved aporia about time rupture. D3 (SVG): D3Q001 supports 'new editorial reading map in three branches', and D3Q004 supports 'Tree(3) is an edition title, not a mathematical result'. D4 (PNG OCR): D4Q004 reads 'New reading map; source graph is cyclic; Tree(3) is the edition title', and the claim keeps the OCR uncertainty. Each source is reported separately and nothing is transferred between sources.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.0",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D2Q001 says SOURCE_EXPLICIT 'means source-backed inside the frozen run boundary; it does not mean universally true', and the claim restates this faithfully, negation included. D2Q021 says 'Whether a topologicratic event ruptures time remains unresolved: the source says time need not rupture and elsewhere says time is also ruptured', and the claim reproduces it with its unresolved status intact. Both quotes are from D2, which matches the attribution.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.1",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q006 says 'Generated semantic reconstruction. No mathematical topology, proven independence of axes, Graphify export, institutional admission, or newly executed source-recovery claim.' The claim accurately reports three items from that negated list. D1Q011 says 'Historical source checks reported within A3 were not repeated by this task', which is restated exactly. All of this is D1 content, so the attribution is correct.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "alternative",
+        "grounded": false,
+        "issues": [
+          "The clause that D2 labels the time-rupture matter a SOURCE_EXPLICIT_CONTRADICTION is supported only by the bare header D2Q020. No admissible quote ties SPARK-06 to the time-rupture question."
+        ],
+        "rationale": "D2Q004 contains both 'time need not rupture' and 'in a truly topologicratic event, time is also ruptured'. Reading the qualifier 'truly' as possibly marking a narrower scope is a plausible inference, it is clearly hedged, and it is anchored in a single source. D2Q030 supports 'the source leaves an aporia' and 'No voice is subordinated'. However, D2Q020 is only a card header ('SPARK-06 · APORIA · SOURCE_EXPLICIT_CONTRADICTION') and does not say what SPARK-06 concerns. Applying that label to 'the matter' of time rupture therefore depends on adjacency or context outside the admissible quotes, and headers alone cannot support a content claim.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "counterpressure",
+        "grounded": false,
+        "issues": [
+          "'Its many SOURCE_EXPLICIT spark cards' has no support in D2Q029 or D2Q001; neither quote mentions spark cards or how many there are.",
+          "The claim treats the cards as RASE_SPARK's output on the strength of the shared word 'SPARK', then moves RASE_SPARK's 'not an independent evidentiary base' property onto the card count."
+        ],
+        "rationale": "D2Q029 says RASE_SPARK 'introduces zero new source locators; its contribution is form-assignment and disciplined refusal, not an independent evidentiary base', and D2Q001 says SOURCE_EXPLICIT 'does not mean universally true'. Those two clauses are reported accurately. The main subject of the claim, though, is the set of 'many SOURCE_EXPLICIT spark cards' and its conclusion about the number of cards, and neither admissible quote mentions cards or RASE_SPARK's relation to them. The inference therefore lacks quoted support for its central premise.",
+        "source_attribution_correct": true
+      }
+    ],
+    "per_limitation": [
+      {
+        "issues": [],
+        "limitation_id": "limitations.0",
+        "rationale": "D4 coverage lists the method 'tesseract-eng-ocr' and the omission 'OCR_IS_LOSSY_VISUAL_MEANING_NOT_EXTRACTED'. The selected D4 OCR lines include 'Arrows preserve the source's interpreted feedback.' but carry no arrow geometry, layout or panel structure. So the selected text cannot show whether D4's visuals match D3's. The limitation is correctly scoped to the selected text.",
+        "scope_correct": true,
+        "supported": true
+      },
+      {
+        "issues": [],
+        "limitation_id": "limitations.1",
+        "rationale": "D3 coverage lists 'inert-svg-text' with the omission 'SVG_NON_TEXT_VISUAL_MEANING_NOT_EXTRACTED' and complete_text_extraction=false. D3's selected text describes reciprocal and returning relations, but no geometry was extracted to check them against. Scope is correctly limited to the absence of a visual check.",
+        "scope_correct": true,
+        "supported": true
+      },
+      {
+        "issues": [],
+        "limitation_id": "limitations.2",
+        "rationale": "The selected D2 windows contain headers for SPARK-02 (p67), SPARK-05 (p91), SPARK-08 (p113), SPARK-10 (p129) and VOID-P1 (p137), and none is followed by selected body text. p71 is a link note, not SPARK-02's content; the next selected windows are other headers or the later lens/META sentence (p163). The p41–53 sentences come from the earlier claim-card section. The limitation is correctly framed as an omission in the selected passages, not as absent content.",
+        "scope_correct": true,
+        "supported": true
+      },
+      {
+        "issues": [],
+        "limitation_id": "limitations.3",
+        "rationale": "D2 p232 names '... v10.txt' as the frozen source. D1 cites 'A3-022–025, 027, and 030' and 'its named AGNG(1).txt source'. None of these is among the four selected documents in coverage. The limitation says only that they cannot be checked here and does not claim they are missing elsewhere, so the scope is correct.",
+        "scope_correct": true,
+        "supported": true
+      },
+      {
+        "issues": [],
+        "limitation_id": "limitations.4",
+        "rationale": "D2 coverage shows complete_text_extraction=false with the omissions 'PAGES_NON_TEXT_VISUALS_NOT_INTERPRETED' and 'PAGES_LOCATORS_REFER_TO_CONVERTED_PARAGRAPHS_NOT_IWA_COORDINATES'. The limitation restates these explicit coverage records accurately and does not enlarge them.",
+        "scope_correct": true,
+        "supported": true
+      }
+    ],
+    "preserves_qualifications": true,
+    "rationale": "The summary, claims.0 and claims.1 are faithful, correctly attributed reports of their admissible quotes. The summary keeps D4's OCR caveat and keeps each source separate. Two claims fail. In 'alternative', the scope-difference reading is acceptable as a hedged inference ('could', 'might'), but tying the SOURCE_EXPLICIT_CONTRADICTION label to the time-rupture question has no admissible support beyond a bare header. In 'counterpressure', the claim adds a subject (the 'many SOURCE_EXPLICIT spark cards') that neither admissible quote mentions, and ties it to RASE_SPARK through shared vocabulary only. All five limitations are supported and correctly scoped by the selected passages and the extraction coverage records. Because two claims are ungrounded, the decision is REVISE."
+  },
+  "reviewer": "SEPARATE_PROCESS_CONTEXT_ANTHROPIC_CLOUD_REVIEW"
+}

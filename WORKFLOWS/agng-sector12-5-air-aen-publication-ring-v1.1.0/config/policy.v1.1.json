@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR12_5_OFFLINE_NATIVE_SUCCESSOR_POLICY",
+  "protocol": "AGNG-SECTOR12.5-AIR-AEN-PUBLICATION-RING/1.1.0",
+  "status": "OWNER_APPROVED_OFFLINE_SUCCESSOR_NOT_BOUND",
+  "predecessor": {
+    "path": "../agng-sector12-5-air-aen-publication-ring-v1.0.0",
+    "manifestSha256": "3c119007a0800e98fdf9956d786f1bd5d34151e270b642ab21c9c02f22942375",
+    "mustRemainByteIntact": true
+  },
+  "runtimeSource": {
+    "sourceReferenceRoot": "var/agng-checkout-quarantine-20260828/var/desktop-intake/AIR-TO-MINI/unpack/aen/path1-node",
+    "sealedRuntimeSourceLockSha256": "6c7c0822e6e6d54ac97466d954fa8ce8716e095768bc056e5e368d3026a7180d",
+    "sourceReferenceLockFileSha256": "0d5a1b0f5875f413043905c9415220c3fc185041b06b54440bafdc4392bda772",
+    "binarySha256AtCommission": "bedff751fddc270ac9bc20f096a4bbeb1c8f1cb376f3ab8a40545dfb4288b09c",
+    "consensusApplicationSha256": "38eed41bfa134c4288b23e287425f88fd64ab612a8a508c0b0dbbf56216b738e",
+    "applicationModelSha256": "7043548b30f571021958e1770182c3dadd3d3427e358b1c9db095875d7b9b81e",
+    "transactionPolicySha256": "700024e6a28d6aaceed48dbab851a050d3c6c062f3b39a91512f5faa25a8b382",
+    "sourceReferenceIsNotLegacyAenNode": true,
+    "sourceReferenceLockDiffersFromSealedRuntimeOnlyByKnownMaterializationContext": false
+  },
+  "wireContract": {
+    "encoding": "canonical-json-utf8-no-trailing-newline",
+    "transactionSchemaVersion": "agng-aen-product-transaction-v1",
+    "typeUrl": "agng.aen.product.v1.MsgRecordProductCommitment",
+    "chainId": "agng-aen-value-1",
+    "messageSchemaVersion": "agng-aen-product-commitment-v1",
+    "feeDenom": "aagng",
+    "positiveFeeRequired": true,
+    "maximumTransactionBytes": 4096
+  },
+  "topology": {
+    "domains": ["local", "air", "linode-chicago"],
+    "publicReadGatewaysRequired": 3,
+    "primaryRequired": 1,
+    "witnessesRequired": 2,
+    "trustPeriodSeconds": 1209600,
+    "checkpointRefreshMaxSeconds": 86400,
+    "failClosedOnExpiry": true,
+    "failClosedOnDisagreement": true,
+    "failClosedOnFewerWitnesses": true,
+    "administrativeIndependenceProved": false,
+    "geographicIndependenceProved": false,
+    "byzantineToleranceProved": false
+  },
+  "authority": {
+    "miniRootsOnlyApprovers": true,
+    "airMayAuthorPublicCommitmentIntent": true,
+    "airMayApprove": false,
+    "airMaySign": false,
+    "airMayHoldSignerKey": false,
+    "publicGatewayMayBroadcast": false,
+    "signAndBroadcastPermitsDistinct": true,
+    "oneShotSignPermitRequired": true,
+    "oneShotBroadcastPermitRequired": true,
+    "packageMayMintPermit": false,
+    "packageMaySign": false,
+    "packageMayBroadcast": false
+  },
+  "privacy": {
+    "commitmentDigestsOnly": true,
+    "corpusBodyAllowed": false,
+    "promptAllowed": false,
+    "credentialAllowed": false,
+    "principalIdentityAllowed": false,
+    "arbitraryCommandAllowed": false
+  },
+  "proofBoundary": {
+    "encodingIsSimulation": false,
+    "simulationIsReadback": false,
+    "readbackIsCryptographicInclusionProof": false,
+    "sameHeightHttpEqualityIsLightClientVerification": false,
+    "callerBooleanIsProof": false,
+    "fixtureHashIsLiveProof": false,
+    "poststateProofCurrentlyAvailable": false
+  }
+}

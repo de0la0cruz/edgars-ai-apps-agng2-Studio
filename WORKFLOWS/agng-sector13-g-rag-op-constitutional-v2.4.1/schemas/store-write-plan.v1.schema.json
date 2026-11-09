@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "agng.sector13.b3-store-write-plan.v1",
+  "title": "Sector 13 B3 run-scoped store/write plan",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "run_id",
+    "playable_bind_sha256",
+    "snapshot_sha256",
+    "writer_lease",
+    "custody_bind",
+    "owner_authorization",
+    "currentness",
+    "consumption_root"
+  ],
+  "properties": {
+    "schema": { "const": "agng.sector13.b3-store-write-plan.v1" },
+    "run_id": { "type": "string", "minLength": 1 },
+    "playable_bind_sha256": { "$ref": "#/$defs/digest" },
+    "snapshot_sha256": { "$ref": "#/$defs/digest" },
+    "writer_lease": { "$ref": "#/$defs/artifact" },
+    "custody_bind": { "$ref": "#/$defs/artifact" },
+    "owner_authorization": { "$ref": "#/$defs/artifact" },
+    "currentness": { "$ref": "#/$defs/artifact" },
+    "consumption_root": { "type": "string", "pattern": "^/" }
+  },
+  "$defs": {
+    "digest": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "artifact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256"],
+      "properties": {
+        "path": { "type": "string", "pattern": "^/" },
+        "sha256": { "$ref": "#/$defs/digest" }
+      }
+    }
+  }
+}

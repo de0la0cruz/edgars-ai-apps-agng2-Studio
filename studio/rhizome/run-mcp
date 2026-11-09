@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+RHIZOME_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd -P)
+RHIZOME_PYTHON=${RHIZOME_PYTHON:-/Users/edgardelacruz/.local/share/uv/tools/mistral-vibe/bin/python}
+export PYTHONDONTWRITEBYTECODE=1
+exec "$RHIZOME_PYTHON" "$RHIZOME_DIR/server.py" "$@"

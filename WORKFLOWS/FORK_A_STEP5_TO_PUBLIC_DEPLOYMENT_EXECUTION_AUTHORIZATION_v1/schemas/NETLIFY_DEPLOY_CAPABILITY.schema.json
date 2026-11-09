@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:fork-a:netlify-deploy-capability:v1",
+  "oneOf": [
+    {
+      "type": "object", "additionalProperties": false,
+      "required": ["schemaVersion", "documentClass", "status", "ownerAuthorizationSha256", "deploymentId", "executablePath", "executableSha256", "cliVersion", "allowedCommands", "targetSiteId", "allowedNetworkDestinations", "credentialStoreReference", "credentialMaterialIncluded", "selectedCapabilityEvent", "eventAConsumed", "eventBConsumed", "issuedAtUtc", "expiresAtUtc", "managedDenyBypassAllowed"],
+      "properties": {
+        "schemaVersion": {"const": "1.0.0"}, "documentClass": {"const": "NETLIFY_DEPLOY_CAPABILITY_ACTIVATION"}, "status": {"const": "ACTIVE_BOUNDED_CAPABILITY"},
+        "ownerAuthorizationSha256": {"$ref": "#/$defs/sha256"}, "deploymentId": {"type": "string", "minLength": 1}, "executablePath": {"type": "string", "minLength": 1}, "executableSha256": {"$ref": "#/$defs/sha256"}, "cliVersion": {"type": "string", "minLength": 1},
+        "allowedCommands": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"enum": ["status", "api getSite", "env:list", "env:set", "deploy", "deploy --prod", "rollback"]}},
+        "targetSiteId": {"type": "string", "minLength": 1}, "allowedNetworkDestinations": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+        "credentialStoreReference": {"type": "string", "minLength": 1}, "credentialMaterialIncluded": {"const": false}, "selectedCapabilityEvent": {"enum": ["NONE", "EVENT_A", "EVENT_B"]}, "eventAConsumed": {"type": "boolean"}, "eventBConsumed": {"type": "boolean"}, "issuedAtUtc": {"type": "string", "format": "date-time"}, "expiresAtUtc": {"type": "string", "format": "date-time"}, "managedDenyBypassAllowed": {"const": false}
+      }
+    },
+    {
+      "type": "object", "additionalProperties": false,
+      "required": ["schemaVersion", "documentClass", "status", "activationSha256", "deploymentId", "effects", "requarantined", "credentialMaterialIncluded", "closedAtUtc"],
+      "properties": {"schemaVersion": {"const": "1.0.0"}, "documentClass": {"const": "NETLIFY_DEPLOY_CAPABILITY_CLOSURE"}, "status": {"const": "CAPABILITY_CLOSED_AND_REQUARANTINED"}, "activationSha256": {"$ref": "#/$defs/sha256"}, "deploymentId": {"type": "string", "minLength": 1}, "effects": {"type": "array", "items": {"type": "object", "required": ["command", "siteId", "startedAtUtc", "endedAtUtc", "result"]}}, "requarantined": {"const": true}, "credentialMaterialIncluded": {"const": false}, "closedAtUtc": {"type": "string", "format": "date-time"}}
+    }
+  ],
+  "$defs": {"sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

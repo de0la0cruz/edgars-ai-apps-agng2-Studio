@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR12_5_POSTSTATE_PROOF_RUNTIME_DELTA",
+  "status": "HEADER_VERIFIER_SOURCE_IMPLEMENTED_CANDIDATE_NOT_BOUND_REMAINDER_REQUIRED",
+  "sourceLockedApplication": "agng-aen-value-product-commitment-app",
+  "currentReadbackPathPrefix": "/agng/product/v1/",
+  "currentReadbackReturnsValue": true,
+  "currentReadbackReturnsCryptographicProof": false,
+  "observedAbsentQueryProofOps": null,
+  "sourceLockedFullStateProofForm": {
+    "availableOffline": true,
+    "description": "A complete captured CommitmentState is canonically hashed as schemaVersion, height, and releaseId-sorted commitment entries. It is a full-state proof only when the recomputed hash equals a cryptographically verified next-header AppHash.",
+    "completeLightClientSourceSuccessorAvailable": true,
+    "completeLightClientSourceSuccessorBoundOrRunLive": false,
+    "w4LiveHeaderVerifierSourceAvailable": true,
+    "w4LiveHeaderVerifierBoundOrRunLive": false,
+    "w4ProductVerifierWiringAvailable": true,
+    "notEquivalentToProofOps": true,
+    "notEstablishedByReceiptBooleans": true
+  },
+  "requiredRuntimeDelta": [
+    "Provide either a deterministic inclusion proof for the exact commitment key and value at a named committed height, or a complete CommitmentState capture bound to that height.",
+    "Define and pin the proof type, key encoding, value encoding, store identity, and root-to-AppHash correspondence.",
+    "Bind and execute this v1.5.0 package and its pinned complete-light-client executable against an Owner-accepted checkpoint and an admitted witness set; package fixtures and caller booleans are not live proof.",
+    "Capture a complete source-locked CommitmentState H, or a deterministic inclusion proof, before comparing it to the capability-authenticated next-header H+1 AppHash.",
+    "Keep public gateways read-only and exclude check_tx and all broadcast methods from their allowlists."
+  ],
+  "requiredTests": [
+    "positive inclusion proof verifies against the expected key, value, height, and AppHash",
+    "complete canonical CommitmentState recomputes the source-locked StateHash and matches a cryptographically verified next-header AppHash",
+    "tampered key, value, proof, height, or AppHash fails",
+    "absence proof is distinct from inclusion proof and cannot prove an expected value",
+    "expired or overdue trusted checkpoint fails closed",
+    "primary and either witness disagreement fails closed",
+    "fewer than two distinct witnesses fails closed"
+  ],
+  "thisFileIsNotProof": true,
+  "gate4Pass": false,
+  "green": false,
+  "live": false
+}

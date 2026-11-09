@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR9_INVOCATION_PERMIT_CONSUMPTION",
+  "protocol": "AGNG-SECTOR9-PEER-FABRIC/1.0.0",
+  "consumedAtUtc": "2026-08-15T12:05:00.000Z",
+  "rootId": "C0",
+  "leaseSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "permitId": "s9permit_00000000000000000000000000000000",
+  "taskId": "s9task_0123456789abcdef0123456789abcdef",
+  "envelopeSha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "purpose": "TASK_DELIVERY",
+  "oneShotConsumed": true,
+  "externalSurfaceEffectsAuthorized": false
+}

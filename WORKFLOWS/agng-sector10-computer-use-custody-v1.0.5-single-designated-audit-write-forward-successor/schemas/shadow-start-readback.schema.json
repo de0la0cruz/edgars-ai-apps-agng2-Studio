@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/shadow-start-readback.v1.json",
+  "title": "Sector 10 shadow launchd start readback",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["terminal", "label", "domain", "bootstrap", "readback", "brokerStatusSha256", "executableLeasesIssued", "externalEffectsAuthorized", "startedAtUtc"],
+  "properties": {
+    "terminal": {"const": "SECTOR10_SHADOW_LAUNCHD_AND_BROKER_HEALTH_READBACK"},
+    "label": {"const": "local.agng.sector10.custodyd"},
+    "domain": {"type": "string", "pattern": "^gui/[0-9]+$"},
+    "bootstrap": {"$ref": "#/$defs/launchctlResult"},
+    "readback": {"$ref": "#/$defs/launchctlResult"},
+    "brokerStatusSha256": {"$ref": "#/$defs/sha256"},
+    "executableLeasesIssued": {"const": false},
+    "externalEffectsAuthorized": {"const": false},
+    "startedAtUtc": {"type": "string", "format": "date-time"}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "launchctlResult": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["exitCode", "stdoutSha256", "stderrSha256"],
+      "properties": {
+        "exitCode": {"type": "integer"},
+        "stdoutSha256": {"$ref": "#/$defs/sha256"},
+        "stderrSha256": {"$ref": "#/$defs/sha256"}
+      }
+    }
+  }
+}

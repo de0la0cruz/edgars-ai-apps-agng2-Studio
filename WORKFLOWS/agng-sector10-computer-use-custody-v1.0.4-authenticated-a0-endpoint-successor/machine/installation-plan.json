@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR10_INSTALLATION_PLAN",
+  "protocol": "AGNG-SECTOR10-COMPUTER-USE-CUSTODY/1.0.0",
+  "packageVersion": "1.0.4",
+  "status": "CANDIDATE_NOT_ACTIVE",
+  "writeForward": true,
+  "waves": [
+    {
+      "ordinal": 0,
+      "name": "HOST_BINDING_REPAIR_AND_CURRENT_READBACK",
+      "parallel": [
+        "C0_AEN_PACKAGE_BINDING_READBACK",
+        "A0_EXACT_LIVE_ENDPOINT_ATTESTATION_AND_READBACK",
+        "G0_AGENTASTIC_HOST_BINDING_READBACK"
+      ],
+      "terminal": "THREE_CURRENT_BINDING_RECEIPTS_READY_FOR_JOIN"
+    },
+    {
+      "ordinal": 1,
+      "name": "THREE_ROOT_HOST_BINDING_JOIN",
+      "serial": ["C0_COMPILE_EXACT_CURRENT_BINDING_COMPARISON"],
+      "terminal": "SECTOR10_V103_HOST_BINDING_THREE_ROOT_MISMATCH_ZERO"
+    },
+    {
+      "ordinal": 2,
+      "name": "SHADOW_MATERIALIZE_ONLY",
+      "serial": [
+        "G0_PREPARE_MATERIALIZE_ONLY_CLAIMED_CONTEXT_ADMISSION",
+        "G0_MATERIALIZE_INACTIVE_SHADOW_BYTES"
+      ],
+      "terminal": "SECTOR10_SHADOW_MATERIALIZED_NOT_STARTED"
+    },
+    {
+      "ordinal": 3,
+      "name": "INDEPENDENT_MATERIALIZATION_VERIFICATION",
+      "parallel": [
+        "C0_VERIFY_SOURCE_CONFIG_RUNTIME_PLIST_AND_RECEIPT",
+        "A0_VERIFY_NONEXECUTABILITY_AND_NO_ACTIVATION_AUTHORITY"
+      ],
+      "terminal": "SECTOR10_V103_SHADOW_MATERIALIZATION_VERIFIED_NOT_STARTED"
+    }
+  ],
+  "hardDependencies": [
+    "CURRENT_AEN_TRIAD_AND_LEDGER",
+    "EXACT_LIVE_AGENTASTIC_INSTANCE_AND_TERMINALS",
+    "A0_AEN_ENDPOINT_EQUALS_CANDIDATE_LIVE_ENDPOINT",
+    "THREE_ROOT_HOST_BINDING_MISMATCH_ZERO",
+    "PACKAGE_MANIFEST_AND_TESTS_PASS",
+    "NO_UNRESOLVED_EXISTING_RUNTIME_COLLISION"
+  ],
+  "explicitlyNotInThisSuccessor": [
+    "START_SHADOW_RUNTIME",
+    "W2_ROOT_KEY_GENERATION",
+    "W3_ACTUATOR",
+    "W4_CLIPBOARD_SIMULATION",
+    "W5_BYPASS_DISPOSITION",
+    "W6_HOST_PROOF",
+    "W7_ACTIVE_CUTOVER",
+    "TCC_MUTATION",
+    "LAUNCHAGENT_BOOTSTRAP_OR_BOOTOUT",
+    "EXTERNAL_EFFECT"
+  ],
+  "externalSurfaceEffectsAuthorized": false,
+  "ownerE4EstablishedByThisPlan": false
+}

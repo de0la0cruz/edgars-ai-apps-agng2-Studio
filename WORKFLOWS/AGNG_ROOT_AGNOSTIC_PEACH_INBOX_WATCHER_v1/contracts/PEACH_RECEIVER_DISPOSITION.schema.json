@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:peach:receiver-disposition:v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "receiverRoot", "messageId", "messageSha256", "semanticIdempotencyKey", "disposition", "exactBytesVerified", "recipientEpochMatched", "subjectPackageVerified", "handshakeCustodyGateCurrent", "authorityClassification", "readyItemSha256OrNull", "priorReceiptSha256OrNull", "transportEffectCount", "semanticOutcomeEstablished", "secretMaterialIncluded", "emittedAtUtc"],
+  "properties": {
+    "schemaVersion": {"const": "1.0.0"}, "documentClass": {"const": "PEACH_RECEIVER_DISPOSITION"}, "receiverRoot": {"enum": ["A0", "C0", "CUR0", "G0"]}, "messageId": {"type": "string"}, "messageSha256": {"$ref": "#/$defs/sha"}, "semanticIdempotencyKey": {"$ref": "#/$defs/sha"},
+    "disposition": {"enum": ["TRANSPORT_ACCEPTED", "READY_FOR_ROOT_AGENT", "HELD_DEPENDENCY_OR_AUTHORITY", "QUARANTINED", "DUPLICATE_IDENTICAL_NO_REEXECUTION"]},
+    "exactBytesVerified": {"type": "boolean"}, "recipientEpochMatched": {"type": "boolean"}, "subjectPackageVerified": {"type": "boolean"}, "handshakeCustodyGateCurrent": {"type": "boolean"}, "authorityClassification": {"type": "string"}, "readyItemSha256OrNull": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"}, "priorReceiptSha256OrNull": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"}, "transportEffectCount": {"const": 0}, "semanticOutcomeEstablished": {"const": false}, "secretMaterialIncluded": {"const": false}, "emittedAtUtc": {"type": "string", "format": "date-time"}
+  },
+  "$defs": {"sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

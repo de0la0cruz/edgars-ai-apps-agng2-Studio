@@ -1,0 +1,58 @@
+{
+  "schema": "agng.sector13b.isolated-rase-source.v1",
+  "documentClass": "S13B_ISOLATED_RASE_SOURCE_BIND",
+  "status": "CANDIDATE_NOT_ADOPTED",
+  "decision": "SOURCE_COMMISSION_GAP_PRODUCER_KEY_HOLDS",
+  "producerKey": "evidence_class",
+  "producerKeyHolds": true,
+  "wantedClasses": [
+    "REGISTRY_LEXICAL",
+    "EXCHANGE_OCCURRENCE",
+    "ASTSP_STRUCTURAL",
+    "SSE_RESONANCE_HYPOTHESIS",
+    "RASE_SPARK_PROPOSAL"
+  ],
+  "boundFeed": null,
+  "lastBindAttempt": {
+    "atUtc": "2026-09-09T12:07:31Z",
+    "terminal": "NO_LAWFUL_CLOSED_S13_RASE_FEED_FOUND",
+    "receiptRef": "OWNER_S13B_RASE_FEED_BIND_ATTEMPT.20260909T120731Z.v1",
+    "receiptSha256": "ef492de1ff198a5312a9222d211ed114a08443d3d98d7059c6567a1d0f376b6e",
+    "measured": "No closed Sector 13 RASe wave / graph snapshot on disk carries evidence_class nodes outside examples and S12A.",
+    "refused": [
+      "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.0.0/examples/graph-snapshot.example.json",
+      "WORKFLOWS/agng-sector14-2-aporia-resolution-charter-v1.0.0/config/terminology-map.v1.json",
+      "GENERATIONS_WAREHOUSE/02_PRESENT/S12A_RASe"
+    ],
+    "sector13ControlHasEvidenceClass": false
+  },
+  "fiveLensParkedUntilFeedBound": true,
+  "currentRootsAre": "BINDS_NOT_FEEDS",
+  "currentRoots": [
+    "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.0.0",
+    "WORKFLOWS/agng-sector13a-rldlomlan-generation-routing-v1.0.0",
+    "WORKFLOWS/agng-sector13-rase-use-prompts-series001-v1.0.0",
+    "REGEX SOURCE",
+    ".agng/state/c0/s13b/M_C0_S13B-04_CORPUS_WITNESS_PROFILE.20260907T194552Z.v1.json",
+    ".agng/state/c0/s13b/M_C0_S13B-05_SCHEMA_AND_STAGING.20260907T200337Z.v1.json",
+    "GENERATIONS_WAREHOUSE/02_PRESENT/RLDLOMLAN_S13/LIVE"
+  ],
+  "forbiddenAsFeed": [
+    ".sector12/generations",
+    "GENERATIONS_WAREHOUSE/02_PRESENT/S12A_RASe",
+    "examples/",
+    "TYPED_INSUFFICIENCY",
+    "001233Z",
+    "184234Z"
+  ],
+  "mustNot": [
+    "retune the producer to count REGEX SOURCE *.txt as REGISTRY_LEXICAL",
+    "count S13B-04/05 bind receipts as isolated RASe nodes",
+    "promote S12A_RASe generation receipts",
+    "promote S12A WAVE1 generation receipts",
+    "treat S14.2 terminology-map or examples as a live feed",
+    "invent evidence_class nodes in the seven binds",
+    "format-change 001233Z"
+  ],
+  "next": "Five-lens stays parked. Owner does not invent a snapshot. A later bind requires a closed Sector 13 RASe wave / graph snapshot that already carries evidence_class nodes — not examples, not S12A."
+}

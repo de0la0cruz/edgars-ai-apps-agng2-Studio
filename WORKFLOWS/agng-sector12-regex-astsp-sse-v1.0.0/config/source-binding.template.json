@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR12_SOURCE_BINDING",
+  "status": "HOST_BINDING_REQUIRED",
+  "regularExpressionRegistry": {
+    "relativePath": "knowledge/regex/Phenomenological_Differential_Topologics_Regex_Database.json",
+    "expectedSha256": "6282609efd8f88126b6cf4d7b81e82fa49b95d1125a98b21f51aacde7c5ee9d9",
+    "expectedSizeBytes": null,
+    "readOnly": true
+  },
+  "corpus": {
+    "authorizedRoot": "HOST_FILL_RELATIVE_CORPUS_ROOT",
+    "readOnly": true,
+    "allowedExtensions": [
+      ".md",
+      ".markdown",
+      ".txt"
+    ]
+  },
+  "runtime": {
+    "relativeRoot": ".sector12",
+    "database": ".sector12/regular-exchange.sqlite3",
+    "candidateOutputRoot": ".sector12/candidates"
+  }
+}

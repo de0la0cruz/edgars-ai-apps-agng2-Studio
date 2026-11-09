@@ -1,0 +1,193 @@
+{
+  "allowed_span_ids": [
+    "Scd81cfb89b6a9cbd7821024a",
+    "S5c147b96187f6627efb522de",
+    "Sf3f68473752b99ac474c1a3e",
+    "S7c17009a828d1ab6c19c53f8",
+    "S549e66046f4418eb8dd27011",
+    "S397bef9cdbd9341db9d1f158",
+    "S4669333a02d393698e6c1c51",
+    "S304fd4d66864b801129448a5",
+    "Sb34f1a8dcb627e3bea7d6218",
+    "S522d0f9fd05aba7649b27318",
+    "Sf73e77a9a1cbf527545fb8b0",
+    "Sf96c9f1ffd2de712095df2c7",
+    "Sad38aa6de80103eaeb89466c",
+    "S826f1e96db82dd8af6a4ac26",
+    "S060a350e22c75e683e9d18bf",
+    "Sbfe8c270e2baf25f2483d950",
+    "S5bd106c0cc8a8c454ecb9cbf",
+    "S44aa063b54bd95b97bddfc94",
+    "Sda57a7850fdda6c45d7aabc8",
+    "Sbf6519aec1ca902466ec5964",
+    "S2b23e415c986d624c74cc9e8",
+    "Saecb1daa33bc6d6d6a641c58",
+    "S58cd5d26e1badd063635030e",
+    "Sa56a836212dd50400c6b097a"
+  ],
+  "candidate": {
+    "alternative": {
+      "evidence": [
+        {
+          "quote": "In historical linguistics, an asterisk marks a reconstructed form: **\\*men-** is a scholarly reconstruction, whereas Greek **μανία** is attested. Proto-Indo-European (PIE) has no surviving documents;",
+          "quote_id": "D1Q006",
+          "span_id": "S7c17009a828d1ab6c19c53f8"
+        },
+        {
+          "quote": "[American Heritage: mania](https://www.ahdictionary.com/word/search.html?q=mania) | AHD places it in **\\*men-**, a reconstructed family concerning thought and mental states. This differs from the birth family below.",
+          "quote_id": "D1Q017",
+          "span_id": "Sb34f1a8dcb627e3bea7d6218"
+        },
+        {
+          "quote": "[American Heritage: genius](https://www.ahdictionary.com/word/search.html?q=genius) | AHD places Latin *genius* in the birth/begetting family **\\*ǵenh₁-**, listed under its traditional heading *genə-*.",
+          "quote_id": "D1Q021",
+          "span_id": "S522d0f9fd05aba7649b27318"
+        },
+        {
+          "quote": "It is not formed by adding *in-* to modern English *genius*. [American Heritage: ingenious](https://www.ahdictionary.com/word/search.html?q=ingenious) | *Ingenium* and *genius* share the birth family.",
+          "quote_id": "D1Q024",
+          "span_id": "Sf73e77a9a1cbf527545fb8b0"
+        }
+      ],
+      "kind": "INFERENCE",
+      "span_ids": [
+        "S7c17009a828d1ab6c19c53f8",
+        "Sb34f1a8dcb627e3bea7d6218",
+        "S522d0f9fd05aba7649b27318",
+        "Sf73e77a9a1cbf527545fb8b0"
+      ],
+      "text": "Another reading: the report's root assignments mostly repeat one cited dictionary's placements rather than reaching its own independent result. The report attributes both the *men- family for mania and the *ǵenh₁- family for genius to AHD, and it marks *men- as a scholarly reconstruction. On this reading, even the genius/ingenious link is AHD's placement within a reconstructed family, as reported by the survey."
+    },
+    "claims": [
+      {
+        "evidence": [
+          {
+            "quote": "**Genius and ingenious have a real shared ancestry.** The other words follow different histories. Similar meanings, sounds, or religious associations do not establish a common root.",
+            "quote_id": "D1Q004",
+            "span_id": "Sf3f68473752b99ac474c1a3e"
+          },
+          {
+            "quote": "[American Heritage: genius](https://www.ahdictionary.com/word/search.html?q=genius) | AHD places Latin *genius* in the birth/begetting family **\\*ǵenh₁-**, listed under its traditional heading *genə-*.",
+            "quote_id": "D1Q021",
+            "span_id": "S522d0f9fd05aba7649b27318"
+          },
+          {
+            "quote": "It is not formed by adding *in-* to modern English *genius*. [American Heritage: ingenious](https://www.ahdictionary.com/word/search.html?q=ingenious) | *Ingenium* and *genius* share the birth family.",
+            "quote_id": "D1Q024",
+            "span_id": "Sf73e77a9a1cbf527545fb8b0"
+          }
+        ],
+        "kind": "PARAPHRASE",
+        "span_ids": [
+          "Sf3f68473752b99ac474c1a3e",
+          "S522d0f9fd05aba7649b27318",
+          "Sf73e77a9a1cbf527545fb8b0"
+        ],
+        "text": "The report says genius and ingenious have a real shared ancestry. It reports that AHD places Latin genius in the birth/begetting family *ǵenh₁-, and that ingenium and genius share that family. It adds that ingenious is not formed by adding in- to modern English genius."
+      },
+      {
+        "evidence": [
+          {
+            "quote": "Remaining open questions in this survey are the deeper ancestry of *spīrāre*, the disputed Iranian-to-PIE proposal behind *magic*, and the ultimate origin of the Greek sphinx name.",
+            "quote_id": "D1Q055",
+            "span_id": "Sa56a836212dd50400c6b097a"
+          },
+          {
+            "quote": "No common ancestral word joining all six English terms has been established here.",
+            "quote_id": "D1Q056",
+            "span_id": "Sa56a836212dd50400c6b097a"
+          }
+        ],
+        "kind": "PARAPHRASE",
+        "span_ids": [
+          "Sa56a836212dd50400c6b097a"
+        ],
+        "text": "The report lists three open questions: the deeper ancestry of spīrāre, the disputed Iranian-to-PIE proposal behind magic, and the ultimate origin of the Greek sphinx name. It states that no common ancestral word joining all six English terms has been established."
+      }
+    ],
+    "counterpressure": {
+      "evidence": [
+        {
+          "quote": "[Oxford: sphinx](https://www.oxfordlearnersdictionaries.com/us/definition/english/sphinx) | Oxford says **“apparently”**. Treat the association with tightening or strangling as a proposed explanation, not a proven full ancestry.",
+          "quote_id": "D1Q027",
+          "span_id": "Sf96c9f1ffd2de712095df2c7"
+        },
+        {
+          "quote": "This survey establishes neither a further PIE root nor the often-repeated Egyptian *šsp ꜥnḫ* derivation. |",
+          "quote_id": "D1Q028",
+          "span_id": "Sf96c9f1ffd2de712095df2c7"
+        },
+        {
+          "quote": "**Sphinxes also require a distinction between a word and the traditions it names.** The Egyptian royal image can combine a ruler's human head with a lion's body: the Met's sphinx of Hatshepsut represents that female pharaoh with royal",
+          "quote_id": "D1Q048",
+          "span_id": "Saecb1daa33bc6d6d6a641c58"
+        },
+        {
+          "quote": "These roles should not be flattened into one universal “spirit.” [The Metropolitan Museum of Art: *Dangerous Beauty*, Sphinx gallery discussion](https://www.metmuseum.org/exhibitions/listings/2018/dangerous-beauty/exhibition-gallery),",
+          "quote_id": "D1Q052",
+          "span_id": "S58cd5d26e1badd063635030e"
+        }
+      ],
+      "kind": "INFERENCE",
+      "span_ids": [
+        "Sf96c9f1ffd2de712095df2c7",
+        "Saecb1daa33bc6d6d6a641c58",
+        "S58cd5d26e1badd063635030e"
+      ],
+      "text": "The sphinx material limits any tidy synthesis. The report notes that Oxford says 'apparently' when linking Sphinx to sphíngein. It says the survey establishes neither a further PIE root nor the Egyptian šsp ꜥnḫ derivation. It also separates the Egyptian royal human-headed lion image from Greek tomb-guarding and riddling sphinxes, which it says should not be flattened into one universal 'spirit'."
+    },
+    "limitations": [
+      "The selected passages describe what AHD, Oxford, Encyclopaedia Iranica, LSJ, NIMH and the museums say. They do not reproduce those cited pages, so those references are not independently checked in this analysis.",
+      "The report does not settle whether Iranian maguš derives from reconstructed *magh-. AHD calls the link possible, while the Iranica article reports no satisfactory established Indo-European etymology.",
+      "The report gives no secure PIE ancestry for Latin spīrāre. It also does not settle the ultimate origin of the Greek sphinx name.",
+      "The report describes itself as a bounded survey of public dictionaries, classical texts, academic references and museum collections, checked on 30 October 2026. It does not claim to be exhaustive."
+    ],
+    "summary": {
+      "evidence": [
+        {
+          "quote": "**Genius and ingenious have a real shared ancestry.** The other words follow different histories. Similar meanings, sounds, or religious associations do not establish a common root.",
+          "quote_id": "D1Q004",
+          "span_id": "Sf3f68473752b99ac474c1a3e"
+        },
+        {
+          "quote": "[American Heritage: magic](https://www.ahdictionary.com/word/search.html?q=magic), [American Heritage: magus](https://www.ahdictionary.com/word/search.html?q=magus) | The Iranian borrowing is much firmer than the proposed PIE derivation.",
+          "quote_id": "D1Q014",
+          "span_id": "S304fd4d66864b801129448a5"
+        },
+        {
+          "quote": "Aphrodite/Eros. This is evidence for a philosophical and religious classification in the dialogue. It does not establish a shared etymology between *mania* and *genius*, or a medical identity between inspiration and a manic episode.",
+          "quote_id": "D1Q044",
+          "span_id": "Sbf6519aec1ca902466ec5964"
+        },
+        {
+          "quote": "No common ancestral word joining all six English terms has been established here.",
+          "quote_id": "D1Q056",
+          "span_id": "Sa56a836212dd50400c6b097a"
+        }
+      ],
+      "kind": "INFERENCE",
+      "span_ids": [
+        "Sf3f68473752b99ac474c1a3e",
+        "S304fd4d66864b801129448a5",
+        "Sbf6519aec1ca902466ec5964",
+        "Sa56a836212dd50400c6b097a"
+      ],
+      "text": "The report supports one shared ancestry, between genius and ingenious. It treats the other words' histories as separate. On magic, it rates the Iranian borrowing as much firmer than the proposed PIE derivation. It reads Plato's link between mania and inspiration as a classification within the dialogue, not as a shared etymology with genius or a medical identity. It says no common ancestral word joining all six terms has been established."
+    }
+  },
+  "canonical_derivation": false,
+  "provider": "anthropic_claude_cli",
+  "raw_generation": {
+    "bytes": 11077,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-cef63e2a897bc78247f1d52c9c6a473e/generation.0.raw.json",
+    "sha256": "7cf5f154b6de47147fe1c28b9f4b399e574012942e9abee3cb051de1e5ef0d1d"
+  },
+  "run_id": "web-cef63e2a897bc78247f1d52c9c6a473e",
+  "schema": "cerg-studio-candidate-v1",
+  "selection": {
+    "bytes": 42956,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-cef63e2a897bc78247f1d52c9c6a473e/selection.json",
+    "sha256": "db4c218149a4cb44e2500c27c40e9cabe534a739416042bb1f6785fd1d531041"
+  },
+  "status": "PROPOSED_NOT_CANONICAL_NOT_APPROVED"
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector16/source-index-successor.v1.json",
+  "title": "Sector 16 Source Index Successor",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "successor_id", "predecessor_path", "predecessor_sha256", "owner_sector_table_sha256", "seats", "D_row", "created_at"],
+  "properties": {
+    "schema": {"const": "agng.sector16.source-index-successor.v1"},
+    "successor_id": {"type": "string", "pattern": "^SOURCE-INDEX-SUCCESSOR-[A-Za-z0-9._-]+$"},
+    "predecessor_path": {"type": "string", "minLength": 1},
+    "predecessor_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "owner_sector_table_sha256": {"const": "849ea15f5d819afbad90d31ba1933347a0b263f27e077e5cce523806d2260444"},
+    "seats": {
+      "type": "array",
+      "minItems": 20,
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["seat_id", "status", "qualified_identifier"],
+        "properties": {
+          "seat_id": {"type": "string", "minLength": 1},
+          "status": {"enum": ["PRESENT", "MISSING", "SUPERSEDED", "DORMANT"]},
+          "qualified_identifier": {"type": "string", "minLength": 1},
+          "path": {"type": "string"},
+          "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+        }
+      }
+    },
+    "D_row": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "predecessor", "namespace_map_sha256"],
+      "properties": {
+        "id": {"const": "D002"},
+        "predecessor": {"const": "D001"},
+        "namespace_map_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+      }
+    },
+    "created_at": {"type": "string", "format": "date-time"}
+  }
+}

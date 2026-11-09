@@ -1,0 +1,47 @@
+node_modules
+# Owner source archive: evidence, never formatter input.
+/CERG-R(ASe)LDLOMLAN SOURCE/
+# Canonical JSON bytes are independently pinned by the source-archive loader.
+knowledge/corpus/source-archive.v1.json
+node_modules.incomplete
+.next
+dist
+coverage
+.agng
+.agentastic
+.context
+CODEX_ACK_SEQ101_VERIFIED.v1.json
+GROK_TO_CODEX_LATEST.json
+LIVE_HANDSHAKE_DEPLOYED.v1.json
+MISSING_WORKTREE_RECOVERY.v1.json
+MISSING_WORKTREE_RECOVERY.v1.md
+TO_CODEX_LATEST.json
+docs/operations/continuity/live-handshake-seq101
+docs/operations/continuity/missing-worktree-recovery.v1.md
+docs/operations/convivio/acknowledgements
+docs/operations/convivio/dissemination
+docs/operations/convivio/minutes
+knowledge/regex/Phenomenological_Differential_Topologics_Regex_Database.json
+knowledge/regex/Phenomenological_Differential_Topologics_Regex_Guide.md
+knowledge/regex/Phenomenological_Differential_Topologics_Terms.txt
+knowledge/regex/terminology/seed-corpus-terminology.v1.json
+knowledge/regex/terminology/corpus17-critical-terminology.v1.json
+knowledge/regex/terminology/supporting/corpus17_explicit_relation_graph.json
+knowledge/regex/terminology/supporting/corpus17_rhizomic_crosslinks.json
+knowledge/regex/archive/c01-c18/C01_C18_ARCHIVED_PINNED_CONTRACT.v1.json
+knowledge/regex/archive/suite-registry-v1-regex-source-28/AGNG_REGEX_LIBRARY_SUITE_REGISTRY.v1.json
+knowledge/regex/archive/suite-registry-v1-regex-source-28/regex-source-28-calibration.v1.json
+knowledge/regex/archive/suite-registry-v1-regex-source-28/SUITE_REGISTRY_V1_ARCHIVED_CONTRACT.v1.json
+knowledge/regex/canon/EDGAR_REGISTRY_DERIVATION_CANON.v1.json
+knowledge/regex/library/AGNG_COMPREHENSIVE_EDGAR_REGEX_REGISTRY.v2.json
+knowledge/regex/source-folder/regex-source-291-calibration.v1.json
+REGEX\ GENERATIONS/engine/*.json
+REGEX\ GENERATIONS/LEDGER/aen_anchor.json
+fixtures/dropbox/Phenomenological_Differential_Topologics_Regex_Database.json
+fixtures/dropbox/Phenomenological_Differential_Topologics_Regex_Guide.md
+fixtures/dropbox/Phenomenological_Differential_Topologics_Terms.txt
+pnpm-lock.yaml
+aen/node/source-lock.v1.json
+aen/release/test/fixtures/scanner-materialization/*.json
+docs/operations/continuity/agng-storage-decoupling-20260721-g1.public-receipt.v1.json
+docs/operations/continuity/last-accepted.public-checkpoint.v1.json

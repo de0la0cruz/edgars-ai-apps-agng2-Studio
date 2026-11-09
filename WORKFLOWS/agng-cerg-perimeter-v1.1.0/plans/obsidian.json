@@ -1,0 +1,26 @@
+{
+  "schema": "cerg.perimeter.fixture-plan.v1",
+  "scope": "OFFLINE_FIXTURE_ONLY",
+  "request_ref": {
+    "path": "requests/obsidian.json",
+    "sha256": "9f8f66b3a5d44aaab00714bafb9196f208c5130a42a4f66ebc65aa1b6659b0a6",
+    "bytes": 978
+  },
+  "request_id": "fixture-obsidian",
+  "integration": "OBSIDIAN",
+  "operation": "BUILD_PROJECTION",
+  "fixture_ref": {
+    "path": "fixtures/obsidian.json",
+    "sha256": "e385c9ed3c826c3f05cf708cdca30398306168c6d12f8fcf30dc364179d570a8",
+    "bytes": 588
+  },
+  "expires_at": "2099-01-01T00:00:00Z",
+  "effects": {
+    "network": 0,
+    "filesystem": 0,
+    "core": 0
+  },
+  "green": false,
+  "live": false,
+  "plan_sha256": "d00f3ae48a36cf19084a2075bfec897ce2224d400900f2b6cf7e1c2a9f4555c9"
+}

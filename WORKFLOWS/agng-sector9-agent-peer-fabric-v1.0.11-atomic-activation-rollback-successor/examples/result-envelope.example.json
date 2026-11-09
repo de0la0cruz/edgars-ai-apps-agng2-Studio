@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR9_RESULT_ENVELOPE",
+  "protocol": "AGNG-SECTOR9-PEER-FABRIC/1.0.0",
+  "taskId": "s9task_0123456789abcdef0123456789abcdef",
+  "producerRoot": "A0",
+  "createdAtUtc": "2026-08-15T12:10:00.000Z",
+  "terminal": "SECTOR9_EXAMPLE_VERIFIED",
+  "resultSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "artifacts": [],
+  "aenReceiptRequired": true,
+  "semanticOutcomeEstablished": false,
+  "custodyTransferred": false,
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "sector9-A0-0123456789abcdef",
+    "publicKeySha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+  }
+}

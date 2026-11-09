@@ -1,0 +1,22 @@
+{
+  "schema": "cerg.perimeter.p6-request.v1",
+  "requestId": "p6-yc-qm-proposal-20260918T144513Z",
+  "operation": "cerg_propose_run",
+  "issuedAtUtc": "2026-09-18T14:45:13Z",
+  "expiresAtUtc": "2026-09-25T14:45:13Z",
+  "ownerDirection": {
+    "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.context/capp0/CAPP0_PERIMETER_P6_OWNER_DIRECTION.20260918T144513Z.v1.json",
+    "sha256": "41441d611b2a711bb6906d43b8911848b790c03487727e0d3008d3579ec592ee",
+    "bytes": 887
+  },
+  "payload": {
+    "qmScopeId": "local-status-only:agng-p5-canary",
+    "qmPrincipal": "owner:direct-chat",
+    "qmSessionId": "capp0-local-p6",
+    "intent": "Prepare one bounded CERG perimeter run proposal; do not admit or execute it.",
+    "requestedProduct": "CERG-R(ASe)LDLOMLAN",
+    "requestedVersion": "2.7.0",
+    "requestedEffect": "RUN_PROPOSAL",
+    "candidateRefs": []
+  }
+}

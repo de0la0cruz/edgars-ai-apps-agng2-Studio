@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.agng.local/sector14/1.0.0/postcheck-receipt.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "assurance_profile", "verifier_runtime", "state", "precheck_receipt_digest", "signed_request_digest", "attestation_digest", "signer_key_fingerprint", "sequence", "slot_id", "root_id"],
+  "properties": {
+    "schema": {"const": "agng.sector14.postcheck-receipt.v1"},
+    "assurance_profile": {"const": "HOST_ASSISTED_HARDWARE_BACKED_ATTESTATION_NOT_CONFIDENTIAL_TEE"},
+    "verifier_runtime": {"enum": ["DOCKER_DESKTOP_ISOLATED_VERIFIER", "IN_PROCESS_TEST_ONLY"]},
+    "state": {"enum": ["LOCAL_HW_GREEN", "LOCAL_HW_DEGRADED", "LOCAL_HW_RED"]},
+    "precheck_receipt_digest": {"$ref": "#/$defs/digest"},
+    "signed_request_digest": {"$ref": "#/$defs/digest"},
+    "attestation_digest": {"$ref": "#/$defs/digest"},
+    "signer_key_fingerprint": {"$ref": "#/$defs/digest"},
+    "sequence": {"$ref": "#/$defs/decimal"},
+    "slot_id": {"type": "string"},
+    "root_id": {"enum": ["A0", "C0", "G0"]}
+  },
+  "$defs": {
+    "digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "decimal": {"type": "string", "pattern": "^(0|[1-9][0-9]*)$"}
+  }
+}

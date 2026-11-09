@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector10.10/host-profile.v1.json",
+  "title": "Sector 10.10 measured host profile",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "captured_at", "host", "memory", "commands", "profile_status"],
+  "properties": {
+    "schema": {"const": "agng.sector10.10.host-profile.v1"},
+    "captured_at": {"type": "string", "format": "date-time"},
+    "host": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["architecture", "hardware_model", "os_version", "boot_id"],
+      "properties": {
+        "architecture": {"type": "string", "minLength": 1},
+        "hardware_model": {"type": "string", "minLength": 1},
+        "chip_brand": {"type": ["string", "null"]},
+        "os_version": {"type": "string", "minLength": 1},
+        "boot_id": {"type": "string", "minLength": 1}
+      }
+    },
+    "memory": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["physical_bytes", "expected_bytes", "page_size_bytes", "vm_stat", "swap_usage", "memory_pressure"],
+      "properties": {
+        "physical_bytes": {"type": "integer", "minimum": 0},
+        "expected_bytes": {"const": 25769803776},
+        "page_size_bytes": {"type": "integer", "minimum": 0},
+        "vm_stat": {"type": "object"},
+        "swap_usage": {"type": "string"},
+        "memory_pressure": {"type": "string"}
+      }
+    },
+    "docker": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "required": ["available", "server_version"],
+      "properties": {
+        "available": {"type": "boolean"},
+        "server_version": {"type": ["string", "null"]}
+      }
+    },
+    "commands": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "ok", "exit_code"],
+        "properties": {
+          "name": {"type": "string"},
+          "ok": {"type": "boolean"},
+          "exit_code": {"type": ["integer", "null"]}
+        }
+      }
+    },
+    "profile_status": {
+      "enum": ["VERIFIED_APPLE_M4_24GIB", "BLOCKED_NOT_DARWIN", "BLOCKED_NOT_ARM64", "BLOCKED_NOT_APPLE_M4", "BLOCKED_MEMORY_MISMATCH", "BLOCKED_PROBE_FAILURE"]
+    }
+  }
+}

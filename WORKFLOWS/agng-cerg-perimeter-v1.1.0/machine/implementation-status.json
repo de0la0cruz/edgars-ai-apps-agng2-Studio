@@ -1,0 +1,23 @@
+{
+  "schema": "cerg.perimeter.implementation-status.v1",
+  "scope": "OWNER_DIRECTED_P0_P6_BOUNDED_SUCCESSOR",
+  "phases": {
+    "P0": "OFFLINE_DEFAULTS_BOUND_EXTERNAL_CHOICES_HELD",
+    "P1a": "EXACT_REFERENCES_VERIFIED",
+    "P1b": "SCOPED_TOWER_REPAIRED_CORE_BOOT_RECOVERY_HELD",
+    "P2": "IMPLEMENTED_FIXTURE_CONTRACTS_ONLY",
+    "P3": "IMPLEMENTED_FIVE_FIXTURE_ADAPTERS_REPLAY_MODEL_ONLY",
+    "P4": "IMPLEMENTED_NONMUTATING_FACE",
+    "P5": "COMPLETE_FIVE_OF_FIVE_BY_EXACT_RECEIPTS",
+    "P6": "IMPLEMENTED_AWAITING_EXACT_EXECUTION",
+    "P7": "NOT_AUDITED",
+    "P8": "NOT_APPLICABLE_NO_CORE_SUCCESSOR",
+    "P9": "NOT_REGISTERED_NOT_LIVE"
+  },
+  "classification": "P6_BOUNDED_SUCCESSOR_CANDIDATE",
+  "green": false,
+  "live": false,
+  "externalIntegrationsEnabled": [],
+  "fullProgramAcceptance": "machine/acceptance.json remains original plan; do not treat fixture tests as live-case completion.",
+  "next": "Execute both P6 operations, freeze the exact candidate, obtain one P7 independent composition audit, decide P8 and request exact G0 P9 registration."
+}

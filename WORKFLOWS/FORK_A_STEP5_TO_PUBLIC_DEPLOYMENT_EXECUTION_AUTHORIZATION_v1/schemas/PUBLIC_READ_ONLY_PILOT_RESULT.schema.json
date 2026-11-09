@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:fork-a:read-only-pilot:result:v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "status", "owner", "publicUrl", "source", "lineage", "security", "mutationBoundary"],
+  "properties": {
+    "schemaVersion": {"const": "1.0.0"},
+    "documentClass": {"const": "FORK_A_PUBLIC_READ_ONLY_PILOT_RESULT"},
+    "status": {"const": "FORK_A_PUBLIC_READ_ONLY_PILOT_GREEN_AWAITING_PRODUCTION_CUSTODY"},
+    "owner": {"const": "Edgar de la Cruz"},
+    "publicUrl": {"type": "string", "pattern": "^https://"},
+    "source": {"type": "object", "minProperties": 3},
+    "lineage": {"type": "object", "minProperties": 5},
+    "security": {"type": "object", "minProperties": 4},
+    "mutationBoundary": {"type": "object", "additionalProperties": false, "required": ["valueIntentInsertAllowed", "signingPathReachable", "broadcastPathReachable", "fundingEffectCount", "canaryAuthorizedOrExecuted"], "properties": {"valueIntentInsertAllowed": {"const": false}, "signingPathReachable": {"const": false}, "broadcastPathReachable": {"const": false}, "fundingEffectCount": {"const": 0}, "canaryAuthorizedOrExecuted": {"const": false}}}
+  }
+}

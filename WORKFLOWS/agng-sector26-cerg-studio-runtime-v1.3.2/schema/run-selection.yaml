@@ -1,0 +1,231 @@
+id: https://agng.local/schema/cerg-studio-selection-v1.3
+name: cerg_studio_selection
+description: Exact local source revisions and bounded UTF-8 passages; corpus text
+  is untrusted evidence.
+prefixes:
+  linkml: https://w3id.org/linkml/
+  cerg: https://agng.local/schema/
+imports:
+- linkml:types
+default_prefix: cerg
+default_range: string
+types:
+  sha256:
+    typeof: string
+    pattern: ^[a-f0-9]{64}$
+classes:
+  Selection:
+    tree_root: true
+    attributes:
+      run_id:
+        required: true
+        pattern: ^[A-Za-z0-9][A-Za-z0-9._-]{0,95}$
+      snapshot_sha256:
+        required: true
+        range: sha256
+      sources:
+        required: true
+        range: SourceRecord
+        multivalued: true
+        inlined_as_list: true
+        minimum_cardinality: 1
+        maximum_cardinality: 4
+      spans:
+        required: true
+        range: SpanRecord
+        multivalued: true
+        inlined_as_list: true
+        minimum_cardinality: 1
+        maximum_cardinality: 48
+      registry:
+        required: true
+        range: RegistryRecord
+        inlined: true
+      coverage:
+        required: true
+        range: CoverageRecord
+        inlined: true
+      validation:
+        required: true
+        range: ValidationRecord
+        inlined: true
+      engine_evidence_scope:
+        required: true
+        equals_string: SELECTED_EXTRACTED_TEXT_ONLY
+  SourceRecord:
+    attributes:
+      relative_path:
+        required: true
+      source_path:
+        required: true
+      sha256:
+        required: true
+        range: sha256
+      bytes:
+        required: true
+        range: integer
+        minimum_value: 1
+      source_id:
+        required: true
+        range: sha256
+      text_sha256:
+        required: true
+        range: sha256
+      text_bytes:
+        required: true
+        range: integer
+        minimum_value: 1
+      extraction_ref:
+        required: true
+        range: ArtifactRef
+        inlined: true
+      extraction_receipt_json:
+        required: true
+  SpanRecord:
+    attributes:
+      span_id:
+        required: true
+        pattern: ^S[0-9a-f]{24}$
+      source_path:
+        required: true
+      source_relative_path:
+        required: true
+      source_sha256:
+        required: true
+        range: sha256
+      start_byte:
+        required: true
+        range: integer
+        minimum_value: 0
+      end_byte:
+        required: true
+        range: integer
+        minimum_value: 1
+      line_start:
+        required: true
+        range: integer
+        minimum_value: 1
+      line_end:
+        required: true
+        range: integer
+        minimum_value: 1
+      text:
+        required: true
+      source_id:
+        required: true
+        range: sha256
+      text_sha256:
+        required: true
+        range: sha256
+      extraction_sha256:
+        required: true
+        range: sha256
+      block_id:
+        required: true
+      native_locator_json:
+        required: true
+      support_ranges_json:
+        required: true
+      quality:
+        required: true
+      coordinate_basis:
+        required: true
+        equals_string: EXTRACTED_UTF8
+  RegistryRecord:
+    attributes:
+      path:
+        required: true
+      sha256:
+        required: true
+        range: sha256
+      id:
+        required: true
+      version:
+        required: true
+  FileCoverage:
+    attributes:
+      source_relative_path:
+        required: true
+      total_lines:
+        required: true
+        range: integer
+        minimum_value: 1
+      selected_windows:
+        required: true
+        range: integer
+        minimum_value: 1
+        maximum_value: 48
+      selected_bytes:
+        required: true
+        range: integer
+        minimum_value: 1
+      omitted_bytes:
+        required: true
+        range: integer
+        minimum_value: 0
+      original_bytes:
+        required: true
+        range: integer
+        minimum_value: 1
+      extracted_bytes:
+        required: true
+        range: integer
+        minimum_value: 1
+      extraction_coverage_json:
+        required: true
+      coordinate_basis:
+        required: true
+        equals_string: EXTRACTED_UTF8
+  CoverageRecord:
+    attributes:
+      scope:
+        required: true
+        equals_string: EXPLICIT_SELECTED_DOCUMENTS_ONLY
+      countercontext_search:
+        required: true
+        equals_string: LEXICAL_SCAN_OF_ALL_EXTRACTED_SELECTED_LEAF_TEXT_NOT_NATIVE_OR_SEMANTIC_EXHAUSTIVENESS
+      candidate_windows:
+        required: true
+        range: integer
+        minimum_value: 1
+      selected_windows:
+        required: true
+        range: integer
+        minimum_value: 1
+        maximum_value: 48
+      selected_characters:
+        required: true
+        range: integer
+        minimum_value: 1
+        maximum_value: 12000
+      files:
+        required: true
+        range: FileCoverage
+        multivalued: true
+        inlined_as_list: true
+        minimum_cardinality: 1
+        maximum_cardinality: 4
+  ValidationRecord:
+    attributes:
+      linkml_schema_sha256:
+        required: true
+        range: sha256
+      json_schema_sha256:
+        required: true
+        range: sha256
+      methods:
+        required: true
+        multivalued: true
+        minimum_cardinality: 2
+        maximum_cardinality: 2
+  ArtifactRef:
+    attributes:
+      path:
+        required: true
+      sha256:
+        required: true
+        range: sha256
+      bytes:
+        required: true
+        range: integer
+        minimum_value: 1

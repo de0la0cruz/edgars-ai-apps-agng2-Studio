@@ -1,0 +1,14 @@
+{
+  "name": "@agng/ai",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@agng/shared": "workspace:*",
+    "openai": "6.46.0",
+    "zod": "4.4.3"
+  }
+}

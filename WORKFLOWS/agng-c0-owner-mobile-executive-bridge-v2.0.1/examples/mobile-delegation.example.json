@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "2.0",
+  "documentClass": "OWNER_MOBILE_EXECUTIVE_DELEGATION",
+  "delegationId": "omd_88888888888888888888888888888888",
+  "decisionPublicKeyPem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEASVlOKowDap1xhq1WD72eWRypRCdhqFqORMsBO5Gs1oQ=\n-----END PUBLIC KEY-----\n",
+  "decisionPublicKeySha256": "1b6fae1b428b7a470dbfa5062d28b87d078088006f2d1c51ad66acb7adc139c5",
+  "policySha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+  "effectRegistrySha256": "7777777777777777777777777777777777777777777777777777777777777777",
+  "rootTrustSha256": "8888888888888888888888888888888888888888888888888888888888888888",
+  "allowedEffectClasses": ["AEN_EXTERNAL_REQUEST", "AEN_SIGN_REQUEST", "AEN_BROADCAST_REQUEST", "NETLIFY_PREVIEW_REQUEST", "NETLIFY_PROD_REQUEST", "SUPABASE_MUTATION_REQUEST", "MODEL_GENERATE_CANDIDATE_REQUEST"],
+  "maxPermitTtlSeconds": 900,
+  "validFromUtc": "2026-08-14T13:00:00.000Z",
+  "expiresAtUtc": "2026-09-13T13:00:00.000Z",
+  "perEffectDesktopApprovalRequired": false,
+  "mobileApproveAutomaticallyDispatches": true,
+  "custodyTransferred": false
+}

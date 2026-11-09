@@ -1,0 +1,13 @@
+**
+!aen/
+!aen/node/
+!aen/node/**
+!aen/release/
+!aen/release/Dockerfile.d1a
+!aen/release/contracts/
+!aen/release/contracts/d1a-release-contract.v1.json
+!aen/release/contracts/scanner-policy.v1.json
+!aen/release/contracts/Dockerfile.d1a.bound
+!aen/release/cmd/
+!aen/release/cmd/source-verify/
+!aen/release/cmd/source-verify/main.go

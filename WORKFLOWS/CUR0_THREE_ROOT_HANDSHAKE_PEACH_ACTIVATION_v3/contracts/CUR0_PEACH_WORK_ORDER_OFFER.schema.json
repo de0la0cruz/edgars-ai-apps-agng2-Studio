@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:cur0:peach-work-order-offer:v3",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "offerId", "wave", "actionId", "senderRoot", "recipientRoot", "recipientRole", "recipientEpoch", "authoritySha256", "payloadSha256", "correlationId", "semanticIdempotencyKey", "effectClass", "scope", "issuedAtUtc", "expiresAtUtc", "acceptanceState", "secretMaterialIncluded"],
+  "properties": {
+    "schemaVersion": {"const": "3.0.0"}, "documentClass": {"const": "CUR0_PEACH_WORK_ORDER_OFFER"}, "offerId": {"type": "string", "minLength": 1}, "wave": {"type": "integer", "minimum": 0, "maximum": 7}, "actionId": {"type": "string", "pattern": "^[A-Z0-9_]+$"},
+    "senderRoot": {"const": "CUR0"}, "recipientRoot": {"enum": ["CUR0", "A0", "C0", "G0"]}, "recipientRole": {"type": "string", "minLength": 1}, "recipientEpoch": {"type": ["string", "integer"]},
+    "authoritySha256": {"$ref": "#/$defs/sha"}, "payloadSha256": {"$ref": "#/$defs/sha"}, "correlationId": {"type": "string", "minLength": 1}, "semanticIdempotencyKey": {"$ref": "#/$defs/sha"}, "effectClass": {"type": "string", "minLength": 1}, "scope": {"type": "object", "minProperties": 1},
+    "issuedAtUtc": {"type": "string", "format": "date-time"}, "expiresAtUtc": {"type": "string", "format": "date-time"}, "acceptanceState": {"const": "PENDING_RECEIVER"}, "secretMaterialIncluded": {"const": false}
+  },
+  "$defs": {"sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aen.local/schemas/c0-owner-mobile-package-verification-v2.0.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "state", "fileCount", "manifestSha256", "ambientExternalEffectsAuthorized", "requestScopedMobileExecutionCapable", "mobileApprovalAutomaticallyDispatchesAfterStandingDelegation"],
+  "properties": {
+    "schemaVersion": { "const": "2.0" },
+    "documentClass": { "const": "C0_OWNER_MOBILE_PACKAGE_VERIFICATION" },
+    "state": { "const": "EXECUTIVE_PACKAGE_VERIFIED_CANDIDATE_NOT_ACTIVE" },
+    "fileCount": { "type": "integer", "minimum": 1 },
+    "manifestSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "ambientExternalEffectsAuthorized": { "const": false },
+    "requestScopedMobileExecutionCapable": { "const": true },
+    "mobileApprovalAutomaticallyDispatchesAfterStandingDelegation": { "const": true }
+  }
+}

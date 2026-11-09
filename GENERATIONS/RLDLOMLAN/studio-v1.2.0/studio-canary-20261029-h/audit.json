@@ -1,0 +1,74 @@
+{
+  "candidate": {
+    "bytes": 7984,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/candidate.final.json",
+    "sha256": "3f15c19e5aaa3eff42219d2496535bc7425d4e42144d7d0f9662af27b5457a7e"
+  },
+  "human_review": false,
+  "legacy_A0_claimed": false,
+  "raw": {
+    "bytes": 6877,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-h/audit.0.raw.json",
+    "sha256": "dd4a7acc21ad397386d5b5e702a62bba99e36934fa10b4115aec94538ff48d99"
+  },
+  "review": {
+    "avoids_truth_promotion": true,
+    "decision": "REVISE",
+    "grounded": false,
+    "issues": [
+      "Claim 'summary' cites multiple sources but lacks explicit support for the broader claim that both documents 'examine the relationship between structure and interpretation in text' and 'emphasize the significance of maintaining unfiltered evidence.' The evidence includes metadata and a few lines, but none of the quoted text directly supports the overall conceptual claim or connects the two documents in the stated way.",
+      "Claim 'claims.0' cites D1 and references the idea of the parser as an instrument with biases. While the evidence includes relevant aphorisms, the claim attributes a 'theory' and 'biases' to the parser in a way not directly stated in the cited text. The aphorisms describe what the parser reports, but they do not explicitly state the parser has 'biases' or is 'framing' its findings.",
+      "Claim 'claims.1' draws from D2 and makes a generalization about fusion and disjointness. While the evidence includes some relevant lines, the claim combines ideas from different quotes and adds interpretive weight (e.g., 'introduce biases,' 'maintaining disjoint evidence prevents conflating commentary with source') that are not explicitly stated or implied by the cited text.",
+      "Claim 'alternative' proposes an interpretation that these aphorisms could be read as advocating structured methods of textual analysis. However, the cited text does not support this alternative reading; instead, the cited aphorisms caution against assuming that precision in parsing correlates with accuracy in interpretation. The evidence does not allow for the inference or advocacy of structured methods.",
+      "Claim 'counterpressure' is well-supported by the evidence, especially by the cited text from D1 and D2, which directly caution against equating precision with truth. However, the overall decision is 'REVISE' because not all claims are fully grounded."
+    ],
+    "per_claim": [
+      {
+        "claim_id": "summary",
+        "grounded": false,
+        "issues": [
+          "The claim 'examine the relationship between structure and interpretation in text' and 'emphasize the significance of maintaining unfiltered evidence' is not directly supported by the cited evidence. The evidence includes metadata and fragments but does not provide sufficient context or explicit statements to ground the broader conceptual claim."
+        ],
+        "rationale": "The claim generalizes about the relationship between structure and interpretation and the emphasis on maintaining unfiltered evidence, but the evidence does not directly support these generalizations. The cited text includes metadata and fragments but lacks explicit statements about the broader conceptual ideas.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.0",
+        "grounded": false,
+        "issues": [
+          "The claim attributes 'biases' and 'framing' to the parser, which are not directly stated in the cited evidence. The aphorisms describe what the parser reports but do not explicitly state the parser has biases or is framing findings."
+        ],
+        "rationale": "The claim adds interpretive weight by describing the parser as having biases and framing findings, but the cited evidence only states that the parser reports certain conditions and inferences are made post-hoc. The claim introduces concepts not directly supported by the evidence.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.1",
+        "grounded": false,
+        "issues": [
+          "The claim combines ideas from different quotes and adds interpretive weight by stating 'introduce biases' and 'maintaining disjoint evidence prevents conflating commentary with source.' These phrases are not directly supported by the cited evidence."
+        ],
+        "rationale": "The claim generalizes and combines ideas from different quotes to suggest fusion introduces biases and disjointness prevents conflating commentary with source. These statements are not directly supported by the evidence and go beyond what is explicitly stated.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "alternative",
+        "grounded": false,
+        "issues": [
+          "The claim proposes an interpretation that these aphorisms could be read as advocating structured methods of textual analysis, but the cited evidence does not support this alternative reading. Instead, the evidence cautions against assuming precision in parsing correlates with accuracy in interpretation."
+        ],
+        "rationale": "The claim introduces an alternative reading of the documents that is not supported by the cited evidence. The evidence focuses on cautioning against assumptions and does not advocate for structured methods of textual analysis.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "counterpressure",
+        "grounded": true,
+        "issues": [],
+        "rationale": "The claim is well-supported by the cited evidence, especially by the lines from D1 and D2 that directly caution against equating precision with truth and highlight the distinction between inference and evidence. The evidence includes explicit warnings and conceptual distinctions that support the claim.",
+        "source_attribution_correct": true
+      }
+    ],
+    "preserves_qualifications": true,
+    "rationale": "The review found that several claims lack full support from the cited evidence. The 'summary' and 'claims' are generalizations that go beyond the exact text of the cited quotes, often adding interpretive weight or conceptual connections not present in the evidence. The 'alternative' claim is especially problematic, as it proposes a reading of the documents that is not supported by the evidence. While 'counterpressure' is well-supported, the overall lack of grounding in the cited evidence necessitates a 'REVISE' decision."
+  },
+  "reviewer": "SEPARATE_PROCESS_CONTEXT_SAME_LOCAL_MODEL"
+}

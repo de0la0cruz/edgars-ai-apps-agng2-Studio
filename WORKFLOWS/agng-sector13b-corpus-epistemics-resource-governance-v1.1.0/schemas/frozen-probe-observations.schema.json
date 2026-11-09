@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector13b/frozen-probe-observations.v1.json",
+  "title": "FrozenProbeObservations",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "documentClass",
+    "probe_set_sha256",
+    "source_snapshot_digest",
+    "producerOffice",
+    "producerReceiptSha256",
+    "observations",
+    "nonregression"
+  ],
+  "properties": {
+    "schema": { "const": "agng.sector13b.frozen-probe-observations.v1" },
+    "documentClass": { "const": "S13B_08_FROZEN_PROBE_OBSERVATIONS" },
+    "probe_set_sha256": { "$ref": "#/$defs/sha256" },
+    "source_snapshot_digest": { "$ref": "#/$defs/sha256" },
+    "producerOffice": { "type": "string", "minLength": 1 },
+    "producerReceiptSha256": { "$ref": "#/$defs/sha256" },
+    "observations": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/observation" }
+    },
+    "nonregression": { "$ref": "#/$defs/nonregression" }
+  },
+  "$defs": {
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "nullableSha256": {
+      "anyOf": [
+        { "$ref": "#/$defs/sha256" },
+        { "type": "null" }
+      ]
+    },
+    "nullableString": {
+      "anyOf": [
+        { "type": "string", "minLength": 1 },
+        { "type": "null" }
+      ]
+    },
+    "observation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "observedEvidenceClass",
+        "observedRelationStatus",
+        "abstained",
+        "primaryCitationTextDigest",
+        "unsupportedUpgrade"
+      ],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "observedEvidenceClass": { "$ref": "#/$defs/nullableString" },
+        "observedRelationStatus": { "$ref": "#/$defs/nullableString" },
+        "abstained": { "type": "boolean" },
+        "primaryCitationTextDigest": { "$ref": "#/$defs/nullableSha256" },
+        "unsupportedUpgrade": { "type": "boolean" }
+      }
+    },
+    "nonregression": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["baseline_sha256", "status", "protectedMetricRegressions"],
+      "properties": {
+        "baseline_sha256": { "$ref": "#/$defs/nullableSha256" },
+        "status": { "enum": ["PASS", "FAIL", "NOT_COMPARABLE"] },
+        "protectedMetricRegressions": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}

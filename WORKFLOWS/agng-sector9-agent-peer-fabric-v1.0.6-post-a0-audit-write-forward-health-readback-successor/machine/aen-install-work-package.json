@@ -1,0 +1,113 @@
+{
+  "workflow": {
+    "title": "Sector 9 v1.0.6 post-A0-audit WRITE_FORWARD health-readback preparation",
+    "intent": "After the exact A0 single designated semantic-audit task for frozen Sector 9 v1.0.5 closes, immediately release disjoint C0, A0, and G0 WRITE_FORWARD tasks that prepare exact current install/runtime health readback inputs, then mechanically join their references and digests; PEACH and ledger receipts are transport only, and this package authorizes no install, restart, runtime lease, provider wake, preferred-transport promotion, or external effect"
+  },
+  "work_orders": [
+    {
+      "key": "sector9-v106-post-a0-audit-health-readback-preparation",
+      "title": "Prepare current Sector 9 health readback after one designated audit",
+      "allocation_mode": "OWNER_ONLY",
+      "receipt_quorum": 2,
+      "waves": [
+        {
+          "ordinal": 1,
+          "title": "Three-root disjoint WRITE_FORWARD preparation",
+          "lanes": [
+            {"key": "c0-expected-byte-contract", "title": "C0 expected-byte readback contract writer"},
+            {"key": "a0-health-taxonomy", "title": "A0 post-audit health taxonomy writer"},
+            {"key": "g0-current-runtime-facts", "title": "G0 current runtime fact writer"}
+          ],
+          "tasks": [
+            {
+              "key": "sector9-v106-c0-expected-byte-readback-contract",
+              "lane": "c0-expected-byte-contract",
+              "title": "Compile the exact installed-byte and rollback-lineage readback contract",
+              "description": "WRITE_FORWARD only after fresh AEN readback proves A0 task task_53357e46a98c4ebd92ed5c3f16baacbe closed with its exact verdict publication frozen. Consume that verdict without repeating its semantic audit. Bind the v1.0.5 manifest, exact C0 source-freeze publication, expected installed source/runtime paths, install-receipt fields, rollback-lineage fields, plist labels, socket path, zero-lease predicate, and all expected digests into a deterministic readback contract. Do not read secrets, mutate installed runtime, install, restart, open a lease, wake a provider, promote transport, or perform an external effect. Receipt quorum is exact-byte transport only.",
+              "preferred_root": "C0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": [],
+              "scopes": [
+                {"resource": "service:aen-triad-mcp", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.5-rollback-lineage-freshness-successor", "mode": "READ"},
+                {"resource": "artifact:sector9-v105-c0-source-freeze", "mode": "READ"},
+                {"resource": "artifact:sector9-v105-a0-source-audit", "mode": "READ"},
+                {"resource": "artifact:sector9-v106-c0-expected-byte-readback-contract", "mode": "WRITE"}
+              ]
+            },
+            {
+              "key": "sector9-v106-a0-health-acceptance-taxonomy",
+              "lane": "a0-health-taxonomy",
+              "title": "Release audit custody and author the distinct health acceptance taxonomy",
+              "description": "After publishing the sole v1.0.5 semantic verdict and releasing its audit custody, rotate immediately to WRITE_FORWARD. Without rereading or re-auditing v1.0.5 source semantics, define the distinct later current-health acceptance and typed-failure taxonomy: exact installed-byte match, rollback-lineage freshness, process/socket/Agentastic currentness, zero leases, ambiguity quarantine, and receipt freshness. Bind the exact prior verdict identity as an input. Do not mutate runtime, install, restart, open a lease, wake a provider, promote transport, or perform an external effect. Receipt quorum is exact-byte transport only.",
+              "preferred_root": "A0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": [],
+              "scopes": [
+                {"resource": "service:aen-triad-mcp", "mode": "READ"},
+                {"resource": "artifact:sector9-v105-a0-source-audit", "mode": "READ"},
+                {"resource": "artifact:sector9-v106-a0-health-acceptance-taxonomy", "mode": "WRITE"}
+              ]
+            },
+            {
+              "key": "sector9-v106-g0-current-runtime-facts",
+              "lane": "g0-current-runtime-facts",
+              "title": "Record fresh current installed-runtime facts without mutation",
+              "description": "WRITE_FORWARD only after fresh AEN readback proves the exact A0 designated verdict closed. Run bounded read-only probes and record current factual state for the existing Sector 9 install: exact regular-file and single-link properties, installed manifest and receipt digests, rollback-lineage bytes, four LaunchAgent plist digests and labels, Redis socket, Redis and three peer process health, Agentastic instance/terminal bindings, and zero existing runtime leases. Do not stop, start, restart, replace, chmod, install, open a lease, wake a provider, promote transport, or perform an external effect. A denied probe yields a typed fact gap rather than a retry or inferred green. Receipt quorum is exact-byte transport only.",
+              "preferred_root": "G0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": [],
+              "scopes": [
+                {"resource": "service:aen-triad-mcp", "mode": "READ"},
+                {"resource": "service:agentastic-live-instance", "mode": "READ"},
+                {"resource": "service:sector9-local-runtime", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/.agng/s9", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Library/LaunchAgents/local.agng.sector9.redis.plist", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Library/LaunchAgents/local.agng.sector9.c0.plist", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Library/LaunchAgents/local.agng.sector9.a0.plist", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Library/LaunchAgents/local.agng.sector9.g0.plist", "mode": "READ"},
+                {"resource": "process:sector9-v106-read-only-health-probes", "mode": "EXECUTE"},
+                {"resource": "artifact:sector9-v106-g0-current-runtime-facts", "mode": "WRITE"}
+              ]
+            }
+          ]
+        },
+        {
+          "ordinal": 2,
+          "title": "Mechanical current-health input join",
+          "lanes": [
+            {"key": "c0-health-input-join", "title": "C0 exact reference and digest join writer"}
+          ],
+          "tasks": [
+            {
+              "key": "sector9-v106-c0-mechanical-health-input-join",
+              "lane": "c0-health-input-join",
+              "title": "Mechanically join the three post-audit health-readback inputs",
+              "description": "After all three disjoint WRITE_FORWARD outputs close, copy only their exact artifact IDs, byte lengths, digests, typed terminals, current AEN epoch/fence, and the sole A0 semantic-verdict reference into one canonical preparation bundle. Do not reinterpret source semantics or host facts, do not report runtime health as established, and do not schedule or perform install, restart, lease, provider wake, preferred-transport promotion, or external effects. A mismatch or unavailable input is preserved as a typed blocker. Receipt quorum is exact-byte transport only.",
+              "preferred_root": "C0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": [
+                "sector9-v106-c0-expected-byte-readback-contract",
+                "sector9-v106-a0-health-acceptance-taxonomy",
+                "sector9-v106-g0-current-runtime-facts"
+              ],
+              "scopes": [
+                {"resource": "service:aen-triad-mcp", "mode": "READ"},
+                {"resource": "artifact:sector9-v105-a0-source-audit", "mode": "READ"},
+                {"resource": "artifact:sector9-v106-c0-expected-byte-readback-contract", "mode": "READ"},
+                {"resource": "artifact:sector9-v106-a0-health-acceptance-taxonomy", "mode": "READ"},
+                {"resource": "artifact:sector9-v106-g0-current-runtime-facts", "mode": "READ"},
+                {"resource": "artifact:sector9-v106-current-health-readback-preparation-bundle", "mode": "WRITE"}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+

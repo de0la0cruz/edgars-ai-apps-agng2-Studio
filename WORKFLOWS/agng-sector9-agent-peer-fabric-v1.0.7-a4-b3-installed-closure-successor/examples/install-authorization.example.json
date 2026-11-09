@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR9_INSTALL_AUTHORIZATION_READBACK",
+  "protocol": "AGNG-SECTOR9-PEER-FABRIC/1.0.0",
+  "issuedAtUtc": "2026-08-15T12:00:00.000Z",
+  "expiresAtUtc": "2026-08-15T13:00:00.000Z",
+  "rootId": "G0",
+  "endpointSubject": "agentastic://98C04EC8-C271-4A5E-8179-FCA33F789026/D94C140A-FE85-4DB5-BDE0-BDD41115AC12/G0",
+  "workflowId": "workflow_sector9_install",
+  "taskId": "sector9-g0-materialize",
+  "epochId": "epoch_local_20260813_9cb592af",
+  "fence": 1,
+  "ledgerHeadSequence": 1,
+  "aenStatusSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "acceptedCustodySha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "packageManifestSha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+  "operations": ["INSTALL"],
+  "externalSurfaceEffectsAuthorized": false,
+  "source": "AEN_MCP_READBACK_REQUIRES_ROOT_RECHECK"
+}

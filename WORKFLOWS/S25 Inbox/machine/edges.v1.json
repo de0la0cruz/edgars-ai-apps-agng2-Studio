@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "COSMOS_IL_CONSTITUTIONAL_EDGES",
+  "status": "COSMOS_IL_PROJECTION_ORCHESTRATION_LAYER_NOT_GREEN",
+  "stolenFrom": [
+    "icloud/cosmos-inbox-protocol",
+    "icloud/agng-inbox-symphony-v1.0.0"
+  ],
+  "unknownEffectQuarantine": {
+    "class": "UNKNOWN_QUARANTINED",
+    "error": "ERR_UNKNOWN_EFFECT",
+    "knownLinkTypes": ["successor", "unlocks", "dependent", "predicate", "gate", "barrier", "attest", "correlated"],
+    "knownOps": ["unlock", "satisfy_predicate", "request_attestation", "lift_barrier", "emit_capsule", "wait"],
+    "correlatedUnlocks": false,
+    "unknownCannotUnlock": true,
+    "compileEffectsStillReturnsKnownArray": true
+  },
+  "oneShotCapsulePermits": {
+    "schema": "agng.cosmos-il.capsule-permit.v1",
+    "oneShot": true,
+    "mintAt": "emit",
+    "consumeAt": "processCapsule",
+    "replayError": "ERR_PERMIT_CONSUMED",
+    "inputMismatchError": "ERR_PERMIT_INPUT",
+    "cannotReuseAcrossPerformatives": true,
+    "isAenAuthority": false,
+    "noEd25519InThisOverlay": true
+  },
+  "strictInputParsing": {
+    "parser": "JSON.parse only",
+    "forbiddenKeys": ["__proto__", "constructor", "prototype"],
+    "rejectUnknownKeys": true,
+    "rejectMissingRequired": true,
+    "trimStableStrings": true,
+    "canonicalByteEqualityRequiredOnCli": false,
+    "error": "ERR_STRICT_PARSE"
+  },
+  "deliveryPlanes": {
+    "hostLocal": ["dev-notify", "allowlisted-dev-send", "agng-sector9"],
+    "miniAir": ["agng-sector11"],
+    "cosmosIlMustNotOpenSsh": true,
+    "inventedBusError": "ERR_FOURTH_BUS",
+    "wrongPlaneError": "ERR_DELIVERY_PLANE",
+    "s11ReceiptEstablishesAenAuthority": false,
+    "s11ReceiptEstablishesSemanticOutcome": false,
+    "hostLocalNotifyDoesNotCrossToAir": true
+  },
+  "unlockOnlyOnAdmittedGraphChange": {
+    "quarantinedCannotUnlock": true,
+    "visibilityCannotUnlock": true,
+    "restrictedPresenceCannotUnlock": true,
+    "s11ReceiptCannotUnlock": true,
+    "onlyAdmittedGraphChangePlusCompileReadyLaneAddressedCapsuleUnlocks": true
+  }
+}

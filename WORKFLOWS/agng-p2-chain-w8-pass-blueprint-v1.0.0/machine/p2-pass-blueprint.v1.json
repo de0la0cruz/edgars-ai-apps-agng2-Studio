@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "1.0.0",
+  "protocol": "AGNG-P2-CHAIN-W8-PASS-BLUEPRINT/1.0.0",
+  "status": "PLANNING_ONLY_NO_EXTERNAL_EFFECT",
+  "objective": "CHAIN_W8_VALIDATOR_DOMAIN_INDEPENDENCE_GREEN",
+  "recommendedTopology": {
+    "commissioningOwners": 1,
+    "validatorDomains": 4,
+    "ownerOperatedMaximum": 1,
+    "independentExternalOperatorsMinimum": 3,
+    "sameOperatorMulticloudQualifies": false,
+    "sameOperatorMultiregionQualifies": false
+  },
+  "preservedStops": [
+    {
+      "id": "A0_LANE_SEND_GATE4_BLOCKED_STOP",
+      "action": "lane-send",
+      "state": "HOLD",
+      "next": "STOP"
+    },
+    {
+      "id": "TRIAD_FIRE_CU_FLAPPING_STOP",
+      "action": "triad-fire",
+      "state": "HOLD",
+      "next": "STOP"
+    }
+  ],
+  "gates": [
+    {
+      "id": "B0_BLUEPRINT_FROZEN",
+      "actor": "C0",
+      "effectClass": "LOCAL_DOCUMENTATION",
+      "dependsOn": [],
+      "terminal": "P2_BLUEPRINT_FROZEN_NO_EXTERNAL_EFFECT"
+    },
+    {
+      "id": "O1_RFI_ONLY",
+      "actor": "OWNER",
+      "effectClass": "OWNER_DECISION",
+      "dependsOn": ["B0_BLUEPRINT_FROZEN"],
+      "terminal": "OWNER_AUTHORIZED_P2_OPERATOR_RFI_ONLY"
+    },
+    {
+      "id": "E1_OPERATOR_RESPONSES",
+      "actor": "C0_OR_OWNER_AUTHORIZED_COORDINATOR",
+      "effectClass": "EXTERNAL_COMMUNICATION",
+      "dependsOn": ["O1_RFI_ONLY"],
+      "terminal": "FOUR_COMPLETE_OPERATOR_EVIDENCE_PACKETS"
+    },
+    {
+      "id": "O2_OPERATOR_SELECTION",
+      "actor": "OWNER",
+      "effectClass": "OWNER_DECISION",
+      "dependsOn": ["E1_OPERATOR_RESPONSES"],
+      "terminal": "OWNER_SELECTED_P2_FOUR_OPERATOR_CANDIDATES_NO_PURCHASE"
+    },
+    {
+      "id": "O3_PROVIDER_ONBOARDING",
+      "actor": "OWNER",
+      "effectClass": "OWNER_GATED_PROVIDER_EFFECTS",
+      "dependsOn": ["O2_OPERATOR_SELECTION"],
+      "terminal": "FOUR_OPERATOR_ONBOARDINGS_EVIDENCE_COMPLETE"
+    },
+    {
+      "id": "P0_PATH1_DOMAIN_EVIDENCE",
+      "actor": "C0",
+      "effectClass": "READ_VERIFY_OR_EXISTINGLY_AUTHORIZED_PROVIDER_WORK",
+      "dependsOn": ["O3_PROVIDER_ONBOARDING"],
+      "terminal": "FOUR_VALIDATOR_ROSTER_CANDIDATE_COMPLETE"
+    },
+    {
+      "id": "P1_OWNER_VALIDATOR_ROSTER_SEALED",
+      "actor": "OWNER",
+      "effectClass": "OWNER_DECISION",
+      "dependsOn": ["P0_PATH1_DOMAIN_EVIDENCE"],
+      "terminal": "OWNER_VALIDATOR_ROSTER_SEALED"
+    },
+    {
+      "id": "P2_CHAIN_W8_VALIDATOR_DOMAIN_GREEN",
+      "actor": "DESIGNATED_INDEPENDENT_VERIFIER",
+      "effectClass": "READ_VERIFY",
+      "dependsOn": ["P1_OWNER_VALIDATOR_ROSTER_SEALED"],
+      "terminal": "CHAIN_W8_VALIDATOR_DOMAIN_INDEPENDENCE_GREEN"
+    },
+    {
+      "id": "P3_GENESIS_CANDIDATE_SEALED",
+      "actor": "SEPARATELY_ADMITTED_BUILDER_AND_VERIFIER",
+      "effectClass": "LOCAL_BUILD_AND_CONTENT_SEAL",
+      "dependsOn": ["P2_CHAIN_W8_VALIDATOR_DOMAIN_GREEN"],
+      "terminal": "EXACT_SUCCESSOR_GENESIS_CANDIDATE_SEALED",
+      "authorizedByThisPackage": false
+    }
+  ],
+  "operatorEvidenceRequired": [
+    "LEGAL_ENTITY_AND_PUBLIC_PRESENCE",
+    "PUBLIC_CONFIRMATION_CONTACT",
+    "HOST_PROVIDER_ACCOUNT_REGION_JURISDICTION",
+    "EXCLUSIVE_ADMIN_CONTROL",
+    "NEGATIVE_CROSS_DOMAIN_ACCESS_TEST",
+    "UNIQUE_ED25519_CONSENSUS_PUBLIC_KEY",
+    "UNIQUE_NODE_ID",
+    "OPERATOR_LOCAL_SIGNER_OR_KMS",
+    "OPERATOR_LOCAL_SIGN_STATE_WRITER",
+    "NO_SHARED_CONTROL_PLANE",
+    "PUBLIC_P2P_PRIVATE_RPC_POSTURE",
+    "MONITORING_ONCALL_INCIDENT_COMMITMENT",
+    "CURRENT_COST_AND_AVAILABILITY",
+    "EXACT_CUSTOM_BINARY_AND_CHAIN_ACCEPTANCE",
+    "NO_PRIVATE_CONSENSUS_MATERIAL_IN_EVIDENCE"
+  ],
+  "failClosedConditions": [
+    "FEWER_THAN_FOUR_DOMAINS",
+    "FEWER_THAN_FOUR_ACCOUNTABLE_OPERATORS",
+    "OWNER_ADMINISTERS_MORE_THAN_ONE_DOMAIN",
+    "SHARED_PARENT_RESELLER_SUBCONTRACTOR_UNRESOLVED",
+    "SHARED_ADMIN_CREDENTIAL_OR_CONTROL_PLANE",
+    "SHARED_SIGNER_KMS_OR_SIGN_STATE_WRITER",
+    "DUPLICATE_CONSENSUS_PUBLIC_KEY_OR_NODE_ID",
+    "MISSING_PUBLIC_CONFIRMATION_CONTACT",
+    "UNKNOWN_COST_AVAILABILITY_OR_SCOPE",
+    "PRIVATE_KEY_OR_SECRET_IN_EVIDENCE",
+    "OWNER_SEAL_DIGEST_MISMATCH",
+    "ANY_UNRESOLVED_MISS"
+  ],
+  "nonClaims": {
+    "p2Pass": false,
+    "p3Authorized": false,
+    "chainStartAuthorized": false,
+    "productGreen": false,
+    "productLive": false,
+    "path1Lifted": false,
+    "a0LaneSendAuthorized": false,
+    "triadFireAuthorized": false
+  },
+  "nextOwnerAction": "OWNER_AUTHORIZE_P2_FOUR_OPERATOR_RFI_ONLY_NO_PURCHASE_NO_DEPLOY"
+}
+

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:inbox-symphony:node-state-import:1.0.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["node_id", "lifecycle", "source_current", "custody_available", "capacity_available", "permit_current", "quarantined", "finalized", "authority_receipt_sha256", "worktree_revision", "source_revision"],
+  "properties": {
+    "node_id": {"type": "string", "pattern": "^[A-Z][A-Z0-9_.:-]{0,127}$"},
+    "lifecycle": {"enum": ["QUEUED", "LEASED", "WORKING", "AWAITING_ATTESTATION", "HELD", "QUARANTINED", "RETRYABLE", "UNKNOWN", "SUCCEEDED", "FAILED", "EXPIRED"]},
+    "source_current": {"type": "boolean"}, "custody_available": {"type": "boolean"}, "capacity_available": {"type": "boolean"}, "permit_current": {"type": "boolean"}, "quarantined": {"type": "boolean"}, "finalized": {"type": "boolean"},
+    "authority_receipt_sha256": {"$ref": "#/$defs/sha256"}, "worktree_revision": {"$ref": "#/$defs/sha256"}, "source_revision": {"$ref": "#/$defs/sha256"}
+  },
+  "$defs": {"sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

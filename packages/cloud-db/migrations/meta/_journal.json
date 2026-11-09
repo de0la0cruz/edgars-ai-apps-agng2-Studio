@@ -1,0 +1,54 @@
+{
+  "track": "agng-cloud-control",
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "version": 1,
+      "filename": "0001_cloud_control_foundation.sql",
+      "sha256": "6a8aab37a272a2995961b8338324643f1c43a8547492684f75f82ca404fc29b1",
+      "description": "Private schemas, least-privilege roles, profiles, identity mappings, and device foundation"
+    },
+    {
+      "version": 2,
+      "filename": "0002_cloud_mailbox_records.sql",
+      "sha256": "d53c0d36a2cef009ef09e84cf66140e45e0402ed0f468201636644ad9b74e2ec",
+      "description": "Member mailbox, immutable envelopes, leases, idempotency, audit, revocation, and deletion records"
+    },
+    {
+      "version": 3,
+      "filename": "0003_cloud_security_and_routines.sql",
+      "sha256": "9630e5b1c25ab61d3399fc3f9304f437cc07f4776d04c1bbf8582a4ba1d2b34f",
+      "description": "Forced RLS, state guards, transaction-local context, and allowlisted member and device routines"
+    },
+    {
+      "version": 4,
+      "filename": "0004_pairing_replay_quota_projections.sql",
+      "sha256": "7466074eeb7db7867b6f14ca2ed11ce9192aa80101c4d75a2b1a2797db0a962d",
+      "description": "One-use pairing proof, versioned device keys, persistent replay defense, transactional quotas, and typed projections"
+    },
+    {
+      "version": 5,
+      "filename": "0005_revoke_public_type_usage.sql",
+      "sha256": "305fcf12b5baa088bd54c6bc9360e70fe5b49b3d1fa76f9f540db59e8c661ead",
+      "description": "Revoke effective PUBLIC type usage and keep future application types owner-private by default"
+    },
+    {
+      "version": 6,
+      "filename": "0006_initial_pairing_resolution.sql",
+      "sha256": "e0edb69b5030ab4a59281f5c040460d756d0b24eb1519e0f4c599f72c2e7845d",
+      "description": "Authoritative initial-pairing recovery, cancellation tombstones, and proof-cancellation serialization"
+    },
+    {
+      "version": 7,
+      "filename": "0007_device_key_ceremony_recovery.sql",
+      "sha256": "99bf7ba014b96a116172fddca1f903198220b625f69a22bdda614041ac606a39",
+      "description": "Exact device-key recovery outcomes, pre-proof cancellation, durable terminal receipts, and atomic server-authoritative rollback"
+    },
+    {
+      "version": 8,
+      "filename": "0008_revoke_recovery_composite_type_usage.sql",
+      "sha256": "a47cee6f1f0e0ade911bc10b86f48452f7f95ecb6b73990219f031147fabbcd8",
+      "description": "Revoke effective PUBLIC authority from the five late recovery row types and their derived arrays"
+    }
+  ]
+}

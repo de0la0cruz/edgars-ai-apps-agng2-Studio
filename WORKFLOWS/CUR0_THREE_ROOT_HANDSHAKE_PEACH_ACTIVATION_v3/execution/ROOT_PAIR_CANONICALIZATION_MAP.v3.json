@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "3.0.0",
+  "documentClass": "CUR0_ROOT_PAIR_CANONICALIZATION_MAP",
+  "status": "OWNER_AUTHORIZED_PROSPECTIVE_CANONICALIZATION_NOT_LIVE_STATE",
+  "accountableRoot": "CUR0",
+  "externalFunctionRoot": "G0",
+  "mapping": [
+    {"sealedOrdinal": 1, "legacySchemaPairId": "CLAUDE_CURSOR", "canonicalRootPairId": "CUR0_A0", "display": "CUR0–A0", "parties": ["CUR0", "A0"], "independentVerifier": "C0"},
+    {"sealedOrdinal": 2, "legacySchemaPairId": "CURSOR_CODEX", "canonicalRootPairId": "CUR0_C0", "display": "CUR0–C0", "parties": ["CUR0", "C0"], "independentVerifier": "A0"},
+    {"sealedOrdinal": 3, "legacySchemaPairId": "CURSOR_GROK", "canonicalRootPairId": "CUR0_G0", "display": "CUR0–G0", "parties": ["CUR0", "G0"], "independentVerifier": "A0"}
+  ],
+  "laws": {
+    "sealedOrderChanged": false,
+    "historicalSourceBytesRewritten": false,
+    "oldLiveStateImported": false,
+    "canonicalPairSideIsRootNotChildLabel": true,
+    "handshakeIncludesRootCustodyAllocation": true,
+    "pairCandidatePreparationIncrementsLiveCounters": false,
+    "finalTripleActivationIsAtomic": true,
+    "rootHandshakeCountAfterCommit": 3,
+    "rootCustodyTransferCountAfterCommit": 3,
+    "formalDagTransitionCommitCountAfterCommit": 1,
+    "childInheritanceRequiresCurrentRootHandshake": true,
+    "childInheritanceCreatesNewHandshakeOrCustody": false
+  }
+}

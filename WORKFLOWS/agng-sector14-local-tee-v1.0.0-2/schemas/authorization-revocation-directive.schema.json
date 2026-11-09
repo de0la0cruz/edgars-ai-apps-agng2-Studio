@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.agng.local/sector14/1.0.0/authorization-revocation-directive.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "directive", "owner_signer", "owner_signature", "g0_admission"],
+  "properties": {
+    "schema": {"const": "agng.sector14.authorization-revocation-directive.v1"},
+    "directive": {
+      "type": "object", "additionalProperties": false,
+      "required": ["protocol", "state", "binding_id", "host_binding_digest", "policy_digest", "authorization_id", "authorization_digest", "authorization_scope", "state_sequence", "previous_state_event_digest", "effective_at_utc", "reason_digest", "owner_request_digest"],
+      "properties": {
+        "protocol": {"const": "AGNG-SECTOR14-AUTHORIZATION-REVOCATION/1.0"}, "state": {"const": "REVOKED"},
+        "binding_id": {"$ref": "#/$defs/nonempty"}, "host_binding_digest": {"$ref": "#/$defs/digest"}, "policy_digest": {"$ref": "#/$defs/digest"},
+        "authorization_id": {"$ref": "#/$defs/nonempty"}, "authorization_digest": {"$ref": "#/$defs/digest"},
+        "authorization_scope": {"enum": ["SECTOR14_LOCAL_TEE_ACTIVATION", "AEN_ATTESTATION_COMMITMENT_V1"]},
+        "state_sequence": {"$ref": "#/$defs/positiveDecimal"},
+        "previous_state_event_digest": {"oneOf": [{"const": "GENESIS"}, {"$ref": "#/$defs/digest"}]},
+        "effective_at_utc": {"$ref": "#/$defs/utc"}, "reason_digest": {"$ref": "#/$defs/digest"}, "owner_request_digest": {"$ref": "#/$defs/digest"}
+      }
+    },
+    "owner_signer": {"$ref": "#/$defs/signer"}, "owner_signature": {"$ref": "#/$defs/signature"},
+    "g0_admission": {
+      "type": "object", "additionalProperties": false, "required": ["schema", "payload", "signer", "signature"],
+      "properties": {
+        "schema": {"const": "agng.sector14.g0-authorization-state-admission.v1"},
+        "payload": {
+          "type": "object", "additionalProperties": false,
+          "required": ["protocol", "state", "directive_digest", "binding_id", "host_binding_digest", "policy_digest", "authorization_id", "authorization_digest", "authorization_scope", "state_sequence", "previous_state_event_digest", "authorization_state", "event_id", "event_digest", "event_head_sequence", "event_head_digest", "g0_writer_binding_digest", "owner_authority_record_digest", "owner_authorization_id", "owner_authorization_digest", "owner_request_digest", "owner_key_id", "owner_key_fingerprint", "owner_key_algorithm"],
+          "properties": {
+            "protocol": {"const": "AGNG-SECTOR14-G0-AUTHORIZATION-STATE-ADMISSION/1.0"}, "state": {"const": "AUTHORIZATION_STATE_ADMITTED"},
+            "directive_digest": {"$ref": "#/$defs/digest"}, "binding_id": {"$ref": "#/$defs/nonempty"}, "host_binding_digest": {"$ref": "#/$defs/digest"}, "policy_digest": {"$ref": "#/$defs/digest"},
+            "authorization_id": {"$ref": "#/$defs/nonempty"}, "authorization_digest": {"$ref": "#/$defs/digest"}, "authorization_scope": {"enum": ["SECTOR14_LOCAL_TEE_ACTIVATION", "AEN_ATTESTATION_COMMITMENT_V1"]},
+            "state_sequence": {"$ref": "#/$defs/positiveDecimal"}, "previous_state_event_digest": {"oneOf": [{"const": "GENESIS"}, {"$ref": "#/$defs/digest"}]}, "authorization_state": {"const": "REVOKED"},
+            "event_id": {"$ref": "#/$defs/nonempty"}, "event_digest": {"$ref": "#/$defs/digest"}, "event_head_sequence": {"$ref": "#/$defs/positiveDecimal"}, "event_head_digest": {"$ref": "#/$defs/digest"}, "g0_writer_binding_digest": {"$ref": "#/$defs/digest"}, "owner_authority_record_digest": {"$ref": "#/$defs/digest"}, "owner_authorization_id": {"$ref": "#/$defs/nonempty"}, "owner_authorization_digest": {"$ref": "#/$defs/digest"}, "owner_request_digest": {"$ref": "#/$defs/digest"}, "owner_key_id": {"$ref": "#/$defs/nonempty"}, "owner_key_fingerprint": {"$ref": "#/$defs/digest"}, "owner_key_algorithm": {"const": "ED25519"}
+          }
+        },
+        "signer": {"$ref": "#/$defs/signer"}, "signature": {"$ref": "#/$defs/signature"}
+      }
+    }
+  },
+  "$defs": {
+    "digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "positiveDecimal": {"type": "string", "pattern": "^[1-9][0-9]*$"}, "nonempty": {"type": "string", "minLength": 1}, "utc": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d{3})?Z$"},
+    "signer": {"type": "object", "additionalProperties": false, "required": ["algorithm", "public_key_pem_base64", "public_key_fingerprint_sha256"], "properties": {"algorithm": {"const": "ED25519"}, "public_key_pem_base64": {"type": "string", "minLength": 1}, "public_key_fingerprint_sha256": {"$ref": "#/$defs/digest"}}},
+    "signature": {"type": "object", "additionalProperties": false, "required": ["state", "canonicalization", "signed_payload_digest", "value_base64"], "properties": {"state": {"const": "SIGNED"}, "canonicalization": {"const": "AGNG_SORTED_JSON_UTF8_LF_V1"}, "signed_payload_digest": {"$ref": "#/$defs/digest"}, "value_base64": {"type": "string", "minLength": 1}}}
+  }
+}

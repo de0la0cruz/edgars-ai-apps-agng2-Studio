@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR10_ACTIVE_RUNTIME_AUTHORIZATION_INTENT",
+  "ownerDecisionId": "example-expired-owner-intent-not-authority",
+  "aenApprovalReceiptSha256": "0000000000000000000000000000000000000000000000000000000000000001",
+  "ownerKeyId": "example-owner-key-not-registered",
+  "issuedAtUtc": "2000-01-01T00:00:00Z",
+  "expiresAtUtc": "2000-01-01T00:01:00Z",
+  "authorizedResourceIds": ["GUI_SESSION:edgardelacruz"],
+  "authorizedDynamicResources": [],
+  "enforcementByResource": [
+    {
+      "resourceId": "GUI_SESSION:edgardelacruz",
+      "level": "COOPERATIVE_FENCED",
+      "bypassCount": 1,
+      "evidenceSha256": "0000000000000000000000000000000000000000000000000000000000000002"
+    }
+  ]
+}

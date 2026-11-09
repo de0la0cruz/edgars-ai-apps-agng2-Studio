@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector13b/artifact-lifecycle-record.v1.json",
+  "title": "ArtifactLifecycleRecord",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "artifact_id", "content_digest", "logical_class", "parents", "source_snapshot_digest", "evidence_status", "storage_class", "active_references", "rebuildable", "rebuild_profile_digests", "recursion_exclusions", "compaction_eligible", "record_digest"],
+  "properties": {
+    "schema": {"const": "agng.sector13b.artifact-lifecycle-record.v1"},
+    "artifact_id": {"type": "string", "minLength": 1},
+    "content_digest": {"$ref": "#/$defs/sha256"},
+    "logical_class": {"type": "string", "minLength": 1},
+    "parents": {"type": "array", "items": {"type": "string", "minLength": 1}, "uniqueItems": true},
+    "source_snapshot_digest": {"$ref": "#/$defs/sha256"},
+    "evidence_status": {"enum": ["SOURCE", "MIRROR", "EXCHANGE", "EVIDENCE", "HYPOTHESIS", "CANDIDATE", "ADMITTED_STATE", "VERIFIED_LIVE_EFFECT"]},
+    "storage_class": {"enum": ["HOT_ACTIVE", "WARM_REFERENCED", "COLD_IMMUTABLE", "REBUILDABLE_CACHE", "QUARANTINED_UNKNOWN", "SUPERSEDED_VISIBLE"]},
+    "active_references": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "rebuildable": {"type": "boolean"},
+    "rebuild_profile_digests": {"type": "array", "items": {"$ref": "#/$defs/sha256"}, "uniqueItems": true},
+    "recursion_exclusions": {"type": "array", "items": {"type": "string", "minLength": 1}, "uniqueItems": true},
+    "compaction_eligible": {"type": "boolean"},
+    "successor_id": {"type": ["string", "null"]},
+    "record_digest": {"$ref": "#/$defs/sha256"}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+  }
+}

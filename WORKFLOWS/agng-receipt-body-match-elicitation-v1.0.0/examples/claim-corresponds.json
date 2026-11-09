@@ -1,0 +1,19 @@
+{
+  "tags": [
+    "BODY_MATCH_REQUIRED",
+    "LOOK_ONLY",
+    "WRITE_CLASS_DECLARED"
+  ],
+  "pins": {
+    "bodyClass": "WORKFLOW_PKG",
+    "workflowPackageId": "agng-receipt-body-match-elicitation-v1.0.0",
+    "workflowManifestSha256": "b9778e5bf376372c0475e75e7860d065a3d12f17d9f87c0e717bd2d0d715b06b",
+    "bodyPath": "WORKFLOWS/agng-receipt-body-match-elicitation-v1.0.0/examples/fixture-body.json",
+    "successorClaim": {
+      "kind": "STEP_ID",
+      "id": "STEP_DEMO"
+    },
+    "writeClass": "NO_WF_WRITE",
+    "successorPolicy": "NONE"
+  }
+}

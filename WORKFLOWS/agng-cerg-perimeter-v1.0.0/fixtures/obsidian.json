@@ -1,0 +1,22 @@
+{
+  "synthetic": true,
+  "integration": "OBSIDIAN",
+  "run_id": "fixture-run-1",
+  "title": "Synthetic cited result",
+  "receipts": [
+    {
+      "id": "r1",
+      "run_id": "fixture-run-1",
+      "evidence_class": "LEXICAL_OCCURRENCE",
+      "locator": "synthetic.txt:1",
+      "text": "[click](javascript:alert(1)) <script>void(0)</script> is inert quoted fixture text."
+    },
+    {
+      "id": "r2",
+      "run_id": "fixture-run-1",
+      "evidence_class": "SOURCE_POSTURE",
+      "locator": "synthetic.txt:2",
+      "text": "The synthetic speaker expresses uncertainty."
+    }
+  ]
+}

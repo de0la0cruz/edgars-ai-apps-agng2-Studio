@@ -1,0 +1,14 @@
+{
+  "name": "agng-sector14-2-aporia-resolution-charter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "manifest": "node scripts/generate-manifest.mjs",
+    "verify": "node scripts/verify-package.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

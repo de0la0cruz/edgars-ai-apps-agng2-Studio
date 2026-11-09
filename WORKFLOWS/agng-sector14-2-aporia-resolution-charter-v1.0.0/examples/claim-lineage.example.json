@@ -1,0 +1,31 @@
+{
+  "schema": "agng.sector14.2.claim-lineage.v1",
+  "claim_id": "clm_example_0001",
+  "claim_text_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+  "evidence_refs": [
+    {
+      "evidence_class": "EXCHANGE_OCCURRENCE",
+      "locator": "exchange:entry/example#occurrence-1",
+      "content_sha256": "2222222222222222222222222222222222222222222222222222222222222222"
+    },
+    {
+      "evidence_class": "SSE_RESONANCE_HYPOTHESIS",
+      "locator": "sse:receipt/example#neighbor-2",
+      "content_sha256": "3333333333333333333333333333333333333333333333333333333333333333",
+      "model_or_profile_sha256": "4444444444444444444444444444444444444444444444444444444444444444"
+    }
+  ],
+  "activities": [
+    {
+      "activity_id": "activity_weave_example",
+      "kind": "CLAIM_WEAVE",
+      "implementation_sha256": "5555555555555555555555555555555555555555555555555555555555555555"
+    }
+  ],
+  "producer_endpoint": "MINI/C0",
+  "counterevidence_refs": ["sse:receipt/example#counterpoint-1"],
+  "remainder_refs": ["graph:frontier/example#remainder-1"],
+  "claim_status": "PROPOSED_NOT_CANONICAL_NOT_APPROVED",
+  "canonical_authority": false,
+  "g0_registration_state": "REGISTERED_NONCANONICAL"
+}

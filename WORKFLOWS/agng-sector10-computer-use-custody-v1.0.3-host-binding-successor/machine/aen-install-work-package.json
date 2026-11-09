@@ -1,0 +1,177 @@
+{
+  "workflow": {
+    "title": "Sector 10 v1.0.3 host-binding repair, three-root join, and shadow materialization only",
+    "intent": "Repair the factual A0 Agentastic endpoint divergence under current AEN readback, require a three-root mismatch-zero join, then materialize but never start the inactive Sector 10 shadow runtime"
+  },
+  "work_orders": [
+    {
+      "key": "sector10-v103-host-binding-repair-join",
+      "title": "Repair and independently join current AEN and Agentastic host bindings",
+      "allocation_mode": "OWNER_ONLY",
+      "receipt_quorum": 2,
+      "waves": [
+        {
+          "ordinal": 1,
+          "title": "Three disjoint current-binding readbacks and the exact A0 endpoint repair",
+          "lanes": [
+            {"key": "c0-binding", "title": "C0 AEN and package binding readback"},
+            {"key": "a0-binding", "title": "A0 exact live-endpoint attestation and readback"},
+            {"key": "g0-binding", "title": "G0 independent Agentastic host readback"}
+          ],
+          "tasks": [
+            {
+              "key": "sector10-v103-c0-host-binding-readback",
+              "lane": "c0-binding",
+              "title": "Compare the v1.0.3 candidate against fresh authenticated AEN root rows",
+              "description": "Read-only. Verify the immutable package, source publication pub_56df97566fd643a889f25661a87134b7, candidate endpoint set, epoch/fence and current C0/A0/G0 AEN rows. Record the authoring A0 divergence exactly. Do not infer that the observed Agentastic pane is already an authenticated AEN endpoint and do not enter W1.",
+              "preferred_root": "C0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": [],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.3-host-binding-successor", "mode": "READ"},
+                {"resource": "service:aen-triad-mcp-current-status", "mode": "READ"},
+                {"resource": "service:aen-triad-mcp-ledger-verify", "mode": "READ"}
+              ]
+            },
+            {
+              "key": "sector10-v103-a0-endpoint-repair-readback",
+              "lane": "a0-binding",
+              "title": "Bind A0 to the exact live Agentastic endpoint and reread AEN",
+              "description": "If and only if fresh installed aen_status still differs from the candidate A0 endpoint agentastic://98C04EC8-C271-4A5E-8179-FCA33F789026/7816818C-CC4A-4BDB-A505-D4BEF16B8E34/A0, authenticated A0 performs the current two-call aen_attest ceremony with that exact endpoint subject and then rereads aen_status. Verify the exact live Agentastic pane through the supported dev JSON interface. Publish the current endpoint/epoch/fence receipt or a typed blocker. No install, key generation, TCC, LaunchAgent mutation, shadow materialization, or start.",
+              "preferred_root": "A0",
+              "risk": "LOCAL_HIGH",
+              "receipt_quorum": 2,
+              "depends_on": [],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.3-host-binding-successor", "mode": "READ"},
+                {"resource": "service:aen-root-attestation-a0", "mode": "CONTROL"},
+                {"resource": "process:agentastic-dev-read-only", "mode": "EXECUTE"},
+                {"resource": "service:aen-triad-mcp-current-status", "mode": "READ"}
+              ]
+            },
+            {
+              "key": "sector10-v103-g0-agentastic-binding-readback",
+              "lane": "g0-binding",
+              "title": "Independently verify all three live Agentastic panes and host bindings",
+              "description": "Read-only host verification. Use the supported Agentastic dev JSON interface and fresh aen_status to compare the exact C0/A0/G0 endpoints, instance, worktree and live terminal identities against the v1.0.3 candidate. Publish mismatch-zero or the exact divergence. Do not install, materialize, start, change TCC, touch a LaunchAgent, or mutate another root's attestation.",
+              "preferred_root": "G0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": [],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.3-host-binding-successor", "mode": "READ"},
+                {"resource": "process:agentastic-dev-read-only", "mode": "EXECUTE"},
+                {"resource": "service:aen-triad-mcp-current-status", "mode": "READ"},
+                {"resource": "service:sector10-doctor", "mode": "EXECUTE"}
+              ]
+            }
+          ]
+        },
+        {
+          "ordinal": 2,
+          "title": "Three-root exact host-binding mismatch-zero join",
+          "lanes": [
+            {"key": "c0-join", "title": "C0 immutable host-binding join"}
+          ],
+          "tasks": [
+            {
+              "key": "sector10-v103-c0-host-binding-join",
+              "lane": "c0-join",
+              "title": "Seal the exact v1.0.3 host-binding join before W1",
+              "description": "Consume the three independently verified current receipts. Require the configured endpoints to match fresh AEN and live Agentastic readbacks exactly, the same epoch/fence and package manifest, mismatchCount=0, and terminal SECTOR10_V103_HOST_BINDING_THREE_ROOT_MISMATCH_ZERO. If any field differs, publish a typed blocker. This task cannot install, materialize, start, change TCC, or authorize activation.",
+              "preferred_root": "C0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": [
+                "sector10-v103-c0-host-binding-readback",
+                "sector10-v103-a0-endpoint-repair-readback",
+                "sector10-v103-g0-agentastic-binding-readback"
+              ],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.3-host-binding-successor", "mode": "READ"},
+                {"resource": "service:aen-triad-mcp-current-status", "mode": "READ"},
+                {"resource": "service:agentastic-supported-dev-interface", "mode": "READ"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sector10-v103-w1-shadow-materialize-only",
+      "title": "Materialize and independently verify inactive shadow bytes without start",
+      "allocation_mode": "OWNER_ONLY",
+      "receipt_quorum": 2,
+      "waves": [
+        {
+          "ordinal": 1,
+          "title": "G0 materializes only after the exact three-root host-binding join",
+          "lanes": [
+            {"key": "g0-materialize", "title": "G0 inactive shadow materialization"}
+          ],
+          "tasks": [
+            {
+              "key": "sector10-v103-g0-shadow-materialize",
+              "lane": "g0-materialize",
+              "title": "Materialize sealed v1.0.3 current-user shadow bytes without starting",
+              "description": "Only after SECTOR10_V103_HOST_BINDING_THREE_ROOT_MISMATCH_ZERO, authenticated G0 rereads exact current custody, prepares a fresh claimed-context admission authorizing MATERIALIZE_SHADOW_RUNTIME only, and materializes inactive v1.0.3 shadow bytes. Stop at SECTOR10_SHADOW_MATERIALIZED_NOT_STARTED. Never run start-shadow, launchctl bootstrap/bootout, issue a lease, generate sibling keys, change TCC, enter W2-W7, or reuse predecessor task_fd21d29a0c674123bdf3b949a882b799.",
+              "preferred_root": "G0",
+              "risk": "LOCAL_HIGH",
+              "receipt_quorum": 2,
+              "depends_on": ["sector10-v103-c0-host-binding-join"],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.3-host-binding-successor", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/admissions", "mode": "WRITE"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10", "mode": "WRITE"},
+                {"resource": "fs:/Users/edgardelacruz/.agng-sector10/run", "mode": "WRITE"},
+                {"resource": "fs:/Users/edgardelacruz/Library/LaunchAgents/local.agng.sector10.custodyd.plist", "mode": "WRITE"},
+                {"resource": "process:sector10-prepare-shadow-install-admission", "mode": "EXECUTE"}
+              ]
+            }
+          ]
+        },
+        {
+          "ordinal": 2,
+          "title": "Two independent inactive-byte and nonexecutability verifications",
+          "lanes": [
+            {"key": "c0-shadow-verify", "title": "C0 source and materialization verification"},
+            {"key": "a0-shadow-verify", "title": "A0 independent nonexecutability audit"}
+          ],
+          "tasks": [
+            {
+              "key": "sector10-v103-c0-shadow-materialization-verify",
+              "lane": "c0-shadow-verify",
+              "title": "Source-verify v1.0.3 shadow materialization bytes and receipt",
+              "description": "Read-only. Recompute the package, config, runtime, plist and receipt digests; prove the exact current host bindings, CANDIDATE runtimeMode, allowActivation=false, no root keys, and no started process or executable lease. Publish mismatch-zero or a typed blocker. Do not start the shadow.",
+              "preferred_root": "C0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": ["sector10-v103-g0-shadow-materialize"],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.3-host-binding-successor", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Library/LaunchAgents/local.agng.sector10.custodyd.plist", "mode": "READ"}
+              ]
+            },
+            {
+              "key": "sector10-v103-a0-shadow-materialization-audit",
+              "lane": "a0-shadow-verify",
+              "title": "Independently audit v1.0.3 shadow materialization and nonexecutability",
+              "description": "Read-only. Independently reproduce the materialization digest and current-host checks, verify no activation/key authority, and prove the package stopped before start. Publish mismatch-zero or a typed blocker. Do not start the shadow or enter W2-W7.",
+              "preferred_root": "A0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": ["sector10-v103-g0-shadow-materialize"],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector10-computer-use-custody-v1.0.3-host-binding-successor", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Library/LaunchAgents/local.agng.sector10.custodyd.plist", "mode": "READ"}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

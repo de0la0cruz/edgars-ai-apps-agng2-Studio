@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "https://schemas.agng.local/sector14/1.0.0/public-commitment.schema.json",
+  "type": "object", "additionalProperties": false,
+  "required": ["schema", "assurance_profile", "attestation_digest", "signed_request_digest", "signer_key_fingerprint", "host_id_digest", "host_binding_digest", "boot_session_digest", "slot_id", "root_id", "sequence", "observed_utc", "local_state", "postcheck_state", "policy_digest", "evidence_manifest_digest", "aen_epoch_id", "aen_fence", "aen_event_head_sequence", "aen_event_head_digest", "predecessor_chain_anchor", "commitment_digest"],
+  "properties": {
+    "schema": {"const": "agng.sector14.public-commitment.v1"}, "assurance_profile": {"const": "HOST_ASSISTED_HARDWARE_BACKED_ATTESTATION_NOT_CONFIDENTIAL_TEE"},
+    "attestation_digest": {"$ref": "#/$defs/digest"}, "signed_request_digest": {"$ref": "#/$defs/digest"}, "signer_key_fingerprint": {"$ref": "#/$defs/digest"}, "host_id_digest": {"$ref": "#/$defs/digest"}, "host_binding_digest": {"$ref": "#/$defs/digest"}, "boot_session_digest": {"$ref": "#/$defs/digest"},
+    "slot_id": {"type": "string"}, "root_id": {"enum": ["A0", "C0", "G0"]}, "sequence": {"$ref": "#/$defs/decimal"}, "observed_utc": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d{3})?Z$"},
+    "local_state": {"enum": ["LOCAL_HW_GREEN", "LOCAL_HW_DEGRADED", "LOCAL_HW_RED"]}, "postcheck_state": {"enum": ["LOCAL_HW_GREEN", "LOCAL_HW_DEGRADED", "LOCAL_HW_RED"]},
+    "policy_digest": {"$ref": "#/$defs/digest"}, "evidence_manifest_digest": {"$ref": "#/$defs/digest"}, "aen_epoch_id": {"type": "string"}, "aen_fence": {"$ref": "#/$defs/decimal"}, "aen_event_head_sequence": {"$ref": "#/$defs/decimal"}, "aen_event_head_digest": {"$ref": "#/$defs/digest"},
+    "predecessor_chain_anchor": {"$ref": "#/$defs/chain"}, "commitment_digest": {"$ref": "#/$defs/digest"}
+  },
+  "$defs": {"digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "decimal": {"type": "string", "pattern": "^(0|[1-9][0-9]*)$"}, "chain": {"type": "object", "additionalProperties": false, "required": ["state", "chain_id", "height", "block_hash"], "properties": {"state": {"enum": ["PREDECESSOR_CHAIN_FINAL_GREEN", "PREDECESSOR_CHAIN_FINAL_RED"]}, "chain_id": {"type": "string"}, "height": {"$ref": "#/$defs/decimal"}, "block_hash": {"$ref": "#/$defs/digest"}}}}
+}

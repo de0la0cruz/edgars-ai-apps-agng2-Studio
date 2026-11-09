@@ -1,0 +1,24 @@
+{
+  "schema": "AGNG_GBOTAR0_AIDE_BODY_MATCH_CITE_V1",
+  "green": false,
+  "actuator": false,
+  "mayActBindLive": false,
+  "mayAct": "DOCUMENTED_ONLY",
+  "package": "WORKFLOWS/agng-receipt-body-match-elicitation-v1.0.0",
+  "elicitWhen": {
+    "tag": "BODY_MATCH_REQUIRED",
+    "pinsRequired": ["bodyClass", "workflowPackageId", "workflowManifestSha256", "successorClaim"]
+  },
+  "else": "IDLE",
+  "filenameSuccessorElicits": false,
+  "bareSuccessorTagElicits": false,
+  "projectBodyMatch": "tagged-fresh-only",
+  "openBodyReuse": true,
+  "inventSecondOpener": false,
+  "citeWithoutBytes": "CITE_HASH_NOT_OPEN_BODY",
+  "incomingMail": "MISMATCH_WRONG_PLANE",
+  "s13bCapsule": "MAIL_NOT_ASSET",
+  "lookMatch": "node /Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-receipt-body-match-elicitation-v1.0.0/scripts/look-match.mjs",
+  "openBody": "node /Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-receipt-body-match-elicitation-v1.0.0/scripts/open-body.mjs",
+  "digestStableSilenceIncludesThisMeasure": true
+}

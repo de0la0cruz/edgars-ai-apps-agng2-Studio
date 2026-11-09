@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR9_RUNTIME_POLICY",
+  "status": "OWNER_ACTIVATION_REQUIRED",
+  "automaticDelivery": {
+    "allowedRiskClasses": ["READ_ONLY", "LOCAL_LOW"],
+    "forbiddenRiskClasses": ["LOCAL_HIGH", "EXTERNAL"],
+    "maxOutstandingPerRoot": 1,
+    "maxAutomaticDeliveriesPerRootPerHour": 30,
+    "runtimeLeaseRequired": true,
+    "maximumRuntimeLeaseSeconds": 21600,
+    "requiresExistingLiveTerminal": true,
+    "providerInvocationIsExecutingEffect": true,
+    "requiresOneShotInvocationPermit": true,
+    "taskAndResultWakeEachConsumePermit": true,
+    "mayLaunchNewProviderSession": false,
+    "mayUseAgentasticAutoApprove": false
+  },
+  "routing": {
+    "roots": ["C0", "A0", "G0"],
+    "allowedDirectedEdges": [
+      "C0>A0",
+      "C0>G0",
+      "A0>C0",
+      "A0>G0",
+      "G0>C0",
+      "G0>A0"
+    ],
+    "maxHopCount": 8,
+    "broadcastExpandsToExactRecipients": true,
+    "a1IsRoot": false,
+    "cursorIsPeer": false
+  },
+  "task": {
+    "defaultTtlSeconds": 3600,
+    "maximumTtlSeconds": 21600,
+    "maximumEnvelopeBytes": 65536,
+    "maximumInlineBytes": 2048,
+    "maximumCapsuleBytes": 16777216,
+    "requiredAuthorityState": "AEN_TASK_READY_OR_RUNNING_WITH_ACCEPTED_CUSTODY",
+    "permitProposedReadOnlyWithoutCustody": false,
+    "externalSurfaceEffectsAuthorized": false
+  },
+  "context": {
+    "alwaysLoad": ["L0", "L1"],
+    "resolveByDigestOnDemand": ["L2", "L3", "L4"],
+    "compression": "BROTLI",
+    "digest": "SHA-256",
+    "embeddingsRequired": false,
+    "rawChainOfThoughtAllowed": false,
+    "secretsAllowed": false
+  },
+  "redis": {
+    "deliveryPrimitive": "STREAMS_CONSUMER_GROUPS",
+    "pubsubForAuthoritativeDeliveryAllowed": false,
+    "appendOnly": true,
+    "appendFsync": "everysec",
+    "maxMemoryMb": 256,
+    "evictionPolicy": "noeviction",
+    "streamMaxLenApprox": 10000,
+    "socketOnly": true
+  },
+  "a2a": {
+    "protocolVersion": "1.0",
+    "binding": "JSONRPC",
+    "loopbackOnly": true,
+    "supportedMethods": ["SendMessage", "GetTask", "ListTasks", "CancelTask"],
+    "streaming": false,
+    "pushNotifications": false,
+    "digestReferenceExtension": "urn:agng:sector9:digest-reference:1.0",
+    "cardSignatureGrantsAenAuthority": false
+  },
+  "agentastic": {
+    "interface": "SYSTEM_DEV_CLI_JSON_RPC_OVER_UNIX_SOCKET",
+    "deliveryCommand": "dev send",
+    "promptTemplate": "SECTOR9_TASK {taskId} {envelopeSha256}; run agng-sector9 consume --root {root} --task {taskId}",
+    "rawSocketExposureAllowed": false,
+    "arbitraryShellFromEnvelopeAllowed": false
+  },
+  "authority": {
+    "mcpRetainedFor": [
+      "AEN_STATUS_AND_ATTESTATION",
+      "WORK_PACKAGE",
+      "CUSTODY",
+      "OWNER_GATES",
+      "LEDGER_RECEIPTS"
+    ],
+    "mcpUsedForBulkContext": false,
+    "sector9MayMintCustody": false,
+    "sector9MaySetE1ThroughE7": false,
+    "sector9MayExecuteExternalSurfaceEffects": false,
+    "peachReceiptTransfersCustody": false
+  }
+}

@@ -1,0 +1,424 @@
+{
+  "kind": "agng.agent-bridge.expired-handshake-work-retired.v1",
+  "schemaVersion": 1,
+  "recordedAt": "2026-07-26T11:24:59Z",
+  "event": "EXPIRED_HANDSHAKE_WORK_RETIRED",
+  "formalHandshake": "T_NOT_SEALABLE",
+  "retireRoot": "/tmp/agng-retired-expired-handshake-20260726",
+  "count": 68,
+  "items": [
+    {
+      "path": "AUTHORITY_CORRECTION_ACK.v1.json",
+      "sha256": "b78144425aacb02f12045610281c54ff558e006c86c11f0d5b6d38388ddbcb6c",
+      "bytes": 2320,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/AUTHORITY_CORRECTION_ACK.v1.json"
+    },
+    {
+      "path": "COLLISION_HALT.v1.json",
+      "sha256": "232bbc9980c228f1629b3f5c81d02d080ab5656969121e0f893b3c946f56b683",
+      "bytes": 7466,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/COLLISION_HALT.v1.json"
+    },
+    {
+      "path": "GROK_CODEX_ACK_WATCH_STATUS.json",
+      "sha256": "409935b324c03f409e1da50a50fd561c12d13aa1d919debf27ec2d956f76e465",
+      "bytes": 3690,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/GROK_CODEX_ACK_WATCH_STATUS.json"
+    },
+    {
+      "path": "GROK_CODEX_FOLLOWUP_RELAY.prompt.txt",
+      "sha256": "dccf3462b2ed39045fafa7f5352030cb14e76fa4ee36cdc61c4d5b00dc35dcb9",
+      "bytes": 1591,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/GROK_CODEX_FOLLOWUP_RELAY.prompt.txt"
+    },
+    {
+      "path": "GROK_CODEX_FOLLOWUP_RELAY_SUMMARY.txt",
+      "sha256": "6506da74b2cdc928543038e3275a75aec42240ba1a117b17c163485f1d00b00a",
+      "bytes": 672,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/GROK_CODEX_FOLLOWUP_RELAY_SUMMARY.txt"
+    },
+    {
+      "path": "GROK_COLLISION_CONTAINED.v1.json",
+      "sha256": "406e0f37646b95e4f6af8ba6691673fd7a5bad80fc0e75f7b67a6343f3008783",
+      "bytes": 6979,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/GROK_COLLISION_CONTAINED.v1.json"
+    },
+    {
+      "path": "GROK_DUPLICATE_WRITER_STOPPED.v1.json",
+      "sha256": "210b0dd5b51f7f2086d3d5de820763ddf39139f41a0aa60dcdf8c10d0fba1ee3",
+      "bytes": 5743,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/GROK_DUPLICATE_WRITER_STOPPED.v1.json"
+    },
+    {
+      "path": "GROK_LIAISON_ACTIVATED.v1.json",
+      "sha256": "dc0586caae24b51290c04579405561c9146a2e504b9ea9bfbc7d01996d5d7ec8",
+      "bytes": 23012,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/GROK_LIAISON_ACTIVATED.v1.json"
+    },
+    {
+      "path": "GROK_LIAISON_CONTRACT_LOADED.v1.json",
+      "sha256": "3892f55d0ea53ecefdd12b7b945e2132332a7701f99a03622df9a253f6da429f",
+      "bytes": 12524,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/GROK_LIAISON_CONTRACT_LOADED.v1.json"
+    },
+    {
+      "path": "GROK_SEAL_CAMPAIGN_MONITOR.prompt.txt",
+      "sha256": "d8325567dfb91c1c12bb4473382cd76ee13dc15e760a9cae9822c89911e88241",
+      "bytes": 3781,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/GROK_SEAL_CAMPAIGN_MONITOR.prompt.txt"
+    },
+    {
+      "path": "GROK_SOURCE_WRITER_ACTIVATION.v1.json",
+      "sha256": "0eff70b195cfd03cc725eddcf91705d3b1c6ee54bcabdc1c285b53b5d3a80de5",
+      "bytes": 5838,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/GROK_SOURCE_WRITER_ACTIVATION.v1.json"
+    },
+    {
+      "path": "GROK_TO_CODEX_HANDSHAKE_CRITICAL_15.prompt.txt",
+      "sha256": "2f5bdfadc29191d8bc2a3a6bedd6db03e008cf91a1421ed668de0101931b1d25",
+      "bytes": 4445,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/GROK_TO_CODEX_HANDSHAKE_CRITICAL_15.prompt.txt"
+    },
+    {
+      "path": "L00_RELAY_LIAISON_REPORT.json",
+      "sha256": "d05c10d32f326efd7a149ffbe0b73a3b6f793d83380fec43c53c0b35ac864048",
+      "bytes": 3383,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/L00_RELAY_LIAISON_REPORT.json"
+    },
+    {
+      "path": "PEN_TRANSFER_REQUEST.v1.json",
+      "sha256": "4cfef2d6ccc47407f622fca73347378ff2521c8afd17ad81616bd2a401a98437",
+      "bytes": 1279,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/PEN_TRANSFER_REQUEST.v1.json"
+    },
+    {
+      "path": "PHASE2_CRITICALS.json",
+      "sha256": "0676c2996454fdd2228b96eef220147652c2bfdcb5edd447b05b597112190d8f",
+      "bytes": 1537,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/PHASE2_CRITICALS.json"
+    },
+    {
+      "path": "TO_CODEX_SEQ_001.json",
+      "sha256": "ca8e409ad5160c2fd5504ef7f423c6d9cd415877c39c323139380672c4458e00",
+      "bytes": 27933,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/TO_CODEX_SEQ_001.json"
+    },
+    {
+      "path": "TO_CODEX_SEQ_002.json",
+      "sha256": "720e2fbdc95401b860f2f04d389aba22b2652ee751c317de60a762bf906e392b",
+      "bytes": 47265,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/TO_CODEX_SEQ_002.json"
+    },
+    {
+      "path": "TO_CODEX_SEQ_003.json",
+      "sha256": "696022d17b1c3c65dc75f90d3e32073e2175f718c74d46c396aea2bf859ce0be",
+      "bytes": 61656,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/TO_CODEX_SEQ_003.json"
+    },
+    {
+      "path": "TO_CODEX_SEQ_004.json",
+      "sha256": "eb53866dfef5d3a27964a05f338c11258edaedfc828a90b7ffbdd8e394cd3a61",
+      "bytes": 64026,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/TO_CODEX_SEQ_004.json"
+    },
+    {
+      "path": "TO_CODEX_SEQ_005.json",
+      "sha256": "d4b1128352d894721d6baa67da00d1f884e691cc400e78665848a8bbec167b4c",
+      "bytes": 80331,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/TO_CODEX_SEQ_005.json"
+    },
+    {
+      "path": "TO_CODEX_SEQ_006.json",
+      "sha256": "8c597c763f98b43b5a351b2bc69ce823b37dda3f66f49666bb31c190f0833706",
+      "bytes": 92533,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/TO_CODEX_SEQ_006.json"
+    },
+    {
+      "path": "TO_CODEX_SEQ_007.json",
+      "sha256": "5a3d3af89c64eea977e7acaaf37533dfe1e9717d99894544b8c7bb620dd86fb2",
+      "bytes": 92533,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/TO_CODEX_SEQ_007.json"
+    },
+    {
+      "path": "TO_CODEX_SEQ_008.json",
+      "sha256": "e41e50586266c6488b99d65774e2873fa9c1814e2fc65948d56b196d631f0d1b",
+      "bytes": 91409,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/TO_CODEX_SEQ_008.json"
+    },
+    {
+      "path": "TO_CODEX_SEQ_009.json",
+      "sha256": "156b4bb085109eceb9ba64a70a131caf98debcf0f4774a86cd2faaa125c640b4",
+      "bytes": 106081,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/TO_CODEX_SEQ_009.json"
+    },
+    {
+      "path": "TO_CODEX_SEQ_010.json",
+      "sha256": "e7d5890799de19e80d5857f72c5bc54b229b15993c8605d2d17794ba837df543",
+      "bytes": 108576,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/TO_CODEX_SEQ_010.json"
+    },
+    {
+      "path": "TO_CODEX_SEQ_031.json",
+      "sha256": "6c90662044ca42131fd3780df24911c6070058c0adbfec5401afbb781efd315a",
+      "bytes": 12297,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/TO_CODEX_SEQ_031.json"
+    },
+    {
+      "path": "TO_CODEX_SEQ_032.json",
+      "sha256": "758a184e18a84f55aeccc5b17ac71fe6f35dee131037a1bf38f4758fdacbb22d",
+      "bytes": 12297,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/TO_CODEX_SEQ_032.json"
+    },
+    {
+      "path": "TO_CODEX_SEQ_033.json",
+      "sha256": "316821750af2d771825f8365e60c74be7d249f04d6834e149cb00ef331c5375a",
+      "bytes": 12297,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/TO_CODEX_SEQ_033.json"
+    },
+    {
+      "path": "TO_CODEX_SEQ_034.json",
+      "sha256": "8a8846e692d12d9533694cc70b35992c519fbae422c5169b3246ef6e59f9d5e1",
+      "bytes": 12297,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/TO_CODEX_SEQ_034.json"
+    },
+    {
+      "path": "TO_CODEX_SEQ_041.json",
+      "sha256": "9c6ad23f8ac144e55f99e6938d7a46897e31f9d6f46b8e96d194b1760ea95ac3",
+      "bytes": 12297,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/TO_CODEX_SEQ_041.json"
+    },
+    {
+      "path": "TO_CODEX_SEQ_042.json",
+      "sha256": "fc2016fae1fdef1214d9338ba0e9e0aac0d1d8e8eb24d19b426c5aea7cfda63f",
+      "bytes": 12297,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/TO_CODEX_SEQ_042.json"
+    },
+    {
+      "path": "TO_CODEX_SEQ_043.json",
+      "sha256": "7d6ff7895e95822c19fc823b37307918d6c8a6b5a31297aeefb8d2f994a872f7",
+      "bytes": 3030,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/TO_CODEX_SEQ_043.json"
+    },
+    {
+      "path": "TO_CODEX_SEQ_044.json",
+      "sha256": "6bc8ff8485b4416a58bcf83cabf4df796b599a1b087f53514fde3ca1837edbb5",
+      "bytes": 13197,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/TO_CODEX_SEQ_044.json"
+    },
+    {
+      "path": "TO_CODEX_SEQ_045.json",
+      "sha256": "f82d951f70b62f9a99bea47555f33f3800485a6ba5258a7ffa4b33483a040591",
+      "bytes": 13195,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/TO_CODEX_SEQ_045.json"
+    },
+    {
+      "path": "TO_CODEX_SEQ_046.json",
+      "sha256": "c070a46e64228da903e0582aea6d165c648e0e4131ee226260af1ebd2bef1c7b",
+      "bytes": 12544,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/TO_CODEX_SEQ_046.json"
+    },
+    {
+      "path": "TO_CODEX_SEQ_047.json",
+      "sha256": "3478bf770b779e1a7301c12f3b7c63c01284978c85a5ff58d7620c3162e2accb",
+      "bytes": 12604,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/TO_CODEX_SEQ_047.json"
+    },
+    {
+      "path": "TO_CODEX_SEQ_048.json",
+      "sha256": "881327a672375a4804203219ba7955971dec2254c47d7544f50087ddb2d91192",
+      "bytes": 12355,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/TO_CODEX_SEQ_048.json"
+    },
+    {
+      "path": "TO_CODEX_SEQ_051.json",
+      "sha256": "33252ce174f81010fffd00429953dfff8fd9864628d419ce6bc7ea7323c8d01d",
+      "bytes": 12734,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/TO_CODEX_SEQ_051.json"
+    },
+    {
+      "path": "TO_CODEX_SEQ_052.json",
+      "sha256": "ae388f6f7c15d190921ab93359c1f0edd9bc6f67f1408b9ee0337ab98a782632",
+      "bytes": 3510,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/TO_CODEX_SEQ_052.json"
+    },
+    {
+      "path": "TO_CODEX_SEQ_053.json",
+      "sha256": "934f580963b1868ce59cb79943752c6162eac14e928926ef5d02a48d45c137df",
+      "bytes": 12704,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/TO_CODEX_SEQ_053.json"
+    },
+    {
+      "path": "TO_CODEX_SEQ_054.json",
+      "sha256": "9b98f3cbe57e054c86235015c6a9bcf367f51aa603592c8892fb632bdce0e2ed",
+      "bytes": 12705,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/TO_CODEX_SEQ_054.json"
+    },
+    {
+      "path": "TO_CODEX_SEQ_055.json",
+      "sha256": "5f637990aced80628a9b7611633db174c9008af7a2c63041a656b507e37a753f",
+      "bytes": 12707,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/TO_CODEX_SEQ_055.json"
+    },
+    {
+      "path": "TO_CODEX_SEQ_056.json",
+      "sha256": "68321c84b6414a8c0c170b6162012b27d6c0820828f415e4d55a2cf5104ca6e4",
+      "bytes": 4090,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/TO_CODEX_SEQ_056.json"
+    },
+    {
+      "path": "TO_CODEX_SEQ_057.json",
+      "sha256": "77302b612132a2941fd33f5497f7bf86e112d5691342c140a598102c41a5d678",
+      "bytes": 12924,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/TO_CODEX_SEQ_057.json"
+    },
+    {
+      "path": "TO_CODEX_SEQ_061.json",
+      "sha256": "794b1cce90bb8b705bd21372cf2f6f36bd352a9f296c774219387c38bcaec975",
+      "bytes": 12924,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/TO_CODEX_SEQ_061.json"
+    },
+    {
+      "path": "TO_CODEX_SEQ_062.json",
+      "sha256": "0e57dbd3a21e55a9d5e1aecb97dec133c3cdc52fa502cb4b35edfc0dad4eba3b",
+      "bytes": 13147,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/TO_CODEX_SEQ_062.json"
+    },
+    {
+      "path": "TO_CODEX_SEQ_071.json",
+      "sha256": "9e212fa4ea759e6c5ae03c753a2d41c59476f606997c6126fe5bb55d0b034201",
+      "bytes": 4268,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/TO_CODEX_SEQ_071.json"
+    },
+    {
+      "path": "TO_CODEX_SEQ_081.json",
+      "sha256": "53a9bd506ee1b0f2b88464cc781ddf3a2eb453a418cde5ddb58621cc14d2cf2b",
+      "bytes": 4219,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/TO_CODEX_SEQ_081.json"
+    },
+    {
+      "path": "TO_CODEX_SEQ_091.json",
+      "sha256": "c68165b4bcd06e163804b03a83cddc684f86966d2499b9f4095d58fb820152b2",
+      "bytes": 4943,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/TO_CODEX_SEQ_091.json"
+    },
+    {
+      "path": "TO_CODEX_SEQ_092.json",
+      "sha256": "967d98abb5b753dae3dec956b42b1593f63ce209700213266f01999abb4cf561",
+      "bytes": 6614,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/TO_CODEX_SEQ_092.json"
+    },
+    {
+      "path": "TO_CODEX_SEQ_093.json",
+      "sha256": "3a3281c2c471228ab196926a7b019eadc24ba4a7d85b9b704a5b6b6ae01b0cc6",
+      "bytes": 6611,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/TO_CODEX_SEQ_093.json"
+    },
+    {
+      "path": "WF-C2-key-pen-routing.json",
+      "sha256": "e550dd6a46a39f8a3589a3a3161ebb8cae09c421485e7a5236553e80fbbb53d6",
+      "bytes": 28524,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/WF-C2-key-pen-routing.json"
+    },
+    {
+      "path": "WF-TERMINAL.json",
+      "sha256": "0f847691104f9af2a598522824067a4aa37a216f3c2bbe05eb55381e387b1224",
+      "bytes": 12073,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/WF-TERMINAL.json"
+    },
+    {
+      "path": "WF_RELAY_REPORT.json",
+      "sha256": "1520b3cc3a6c98ec4a529bab5dd351bc9fa9cd73e364a6245570ad31f1b7f877",
+      "bytes": 21060,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/WF_RELAY_REPORT.json"
+    },
+    {
+      "path": "WORKFLOW_MODE.json",
+      "sha256": "2a7096da8cc7d663b87a4f93b684da534039441aac129cae4695f21c2ce4c597",
+      "bytes": 931,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/WORKFLOW_MODE.json"
+    },
+    {
+      "path": "WRITER_HARD_STOP.json",
+      "sha256": "38a2fe1926486ae2262e677ff1adf8f85203cd48772e492277d17eeaa6cf22ad",
+      "bytes": 662,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/root-drops/WRITER_HARD_STOP.json"
+    },
+    {
+      "path": "waves/agng-grok-handshake-wave-20260725/TO_CODEX_SEQ_002.json",
+      "sha256": "720e2fbdc95401b860f2f04d389aba22b2652ee751c317de60a762bf906e392b",
+      "bytes": 47265,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/waves/agng-grok-handshake-wave-20260725/TO_CODEX_SEQ_002.json"
+    },
+    {
+      "path": "waves/agng-grok-handshake-wave-20260725/TO_CODEX_SEQ_003.json",
+      "sha256": "696022d17b1c3c65dc75f90d3e32073e2175f718c74d46c396aea2bf859ce0be",
+      "bytes": 61656,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/waves/agng-grok-handshake-wave-20260725/TO_CODEX_SEQ_003.json"
+    },
+    {
+      "path": "waves/agng-grok-handshake-wave-20260725/TO_CODEX_HUMAN_SUMMARY.txt",
+      "sha256": "c123426bc38cc6df0d3f7cf1007c8ef209adbdaecb10acaa8741b1e26ef77645",
+      "bytes": 917,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/waves/agng-grok-handshake-wave-20260725/TO_CODEX_HUMAN_SUMMARY.txt"
+    },
+    {
+      "path": "waves/agng-grok-handshake-wave-20260725/TO_CODEX_SEQ_008.json",
+      "sha256": "e41e50586266c6488b99d65774e2873fa9c1814e2fc65948d56b196d631f0d1b",
+      "bytes": 91409,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/waves/agng-grok-handshake-wave-20260725/TO_CODEX_SEQ_008.json"
+    },
+    {
+      "path": "waves/agng-grok-handshake-wave-20260725/TO_CODEX_SEQ_004.json",
+      "sha256": "eb53866dfef5d3a27964a05f338c11258edaedfc828a90b7ffbdd8e394cd3a61",
+      "bytes": 64026,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/waves/agng-grok-handshake-wave-20260725/TO_CODEX_SEQ_004.json"
+    },
+    {
+      "path": "waves/agng-grok-handshake-wave-20260725/TO_CODEX_SEQ_005.json",
+      "sha256": "d4b1128352d894721d6baa67da00d1f884e691cc400e78665848a8bbec167b4c",
+      "bytes": 80331,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/waves/agng-grok-handshake-wave-20260725/TO_CODEX_SEQ_005.json"
+    },
+    {
+      "path": "waves/agng-grok-handshake-wave-20260725/TO_CODEX_SEQ_009.json",
+      "sha256": "156b4bb085109eceb9ba64a70a131caf98debcf0f4774a86cd2faaa125c640b4",
+      "bytes": 106081,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/waves/agng-grok-handshake-wave-20260725/TO_CODEX_SEQ_009.json"
+    },
+    {
+      "path": "waves/agng-grok-handshake-wave-20260725/TO_CODEX_SEQ_006.json",
+      "sha256": "8c597c763f98b43b5a351b2bc69ce823b37dda3f66f49666bb31c190f0833706",
+      "bytes": 92533,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/waves/agng-grok-handshake-wave-20260725/TO_CODEX_SEQ_006.json"
+    },
+    {
+      "path": "waves/agng-grok-handshake-wave-20260725/TO_CODEX_SEQ_010.json",
+      "sha256": "e7d5890799de19e80d5857f72c5bc54b229b15993c8605d2d17794ba837df543",
+      "bytes": 108576,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/waves/agng-grok-handshake-wave-20260725/TO_CODEX_SEQ_010.json"
+    },
+    {
+      "path": "waves/agng-grok-handshake-wave-20260725/TO_CODEX_SEQ_007.json",
+      "sha256": "5a3d3af89c64eea977e7acaaf37533dfe1e9717d99894544b8c7bb620dd86fb2",
+      "bytes": 92533,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/waves/agng-grok-handshake-wave-20260725/TO_CODEX_SEQ_007.json"
+    },
+    {
+      "path": "waves/agng-grok-handshake-wave-20260725/TO_CODEX_LATEST.json",
+      "sha256": "e7d5890799de19e80d5857f72c5bc54b229b15993c8605d2d17794ba837df543",
+      "bytes": 108576,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/waves/agng-grok-handshake-wave-20260725/TO_CODEX_LATEST.json"
+    },
+    {
+      "path": "waves/agng-grok-handshake-wave-20260725/TO_CODEX_SEQ_001.json",
+      "sha256": "ca8e409ad5160c2fd5504ef7f423c6d9cd415877c39c323139380672c4458e00",
+      "bytes": 27933,
+      "destination": "/tmp/agng-retired-expired-handshake-20260726/waves/agng-grok-handshake-wave-20260725/TO_CODEX_SEQ_001.json"
+    }
+  ],
+  "alsoPlanned": {
+    "gitWorktreePrune": true,
+    "reason": "prunable worktrees point at non-existent /private/tmp paths"
+  },
+  "note": "Expired operational drops moved outside the repo; not deleted without inventory."
+}

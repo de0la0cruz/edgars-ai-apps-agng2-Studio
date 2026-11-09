@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR10_INSTALL_RECEIPT",
+  "protocol": "AGNG-SECTOR10-COMPUTER-USE-CUSTODY/1.0.0",
+  "receiptId": "install_00000000000000000000000000000001",
+  "installedByRootId": "G0",
+  "endpointId": "agentastic://example.invalid/non-authoritative/G0",
+  "worktreeAbsPath": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2",
+  "packageSha256": "0000000000000000000000000000000000000000000000000000000000000010",
+  "runtimeSha256": "0000000000000000000000000000000000000000000000000000000000000011",
+  "runtimeConfigSha256": "0000000000000000000000000000000000000000000000000000000000000012",
+  "runtimeMode": "SHADOW",
+  "allowActivation": false,
+  "socketPath": "/Users/edgardelacruz/.agng-sector10/run/custodyd.sock",
+  "socketMode": "0600",
+  "journalDirectory": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/sector10/journal",
+  "launchAgents": [
+    {
+      "label": "local.agng.sector10.custodyd",
+      "plistSha256": "0000000000000000000000000000000000000000000000000000000000000016",
+      "loaded": false,
+      "pid": null
+    }
+  ],
+  "publicKeyIds": [],
+  "privateKeyValuesDisclosed": false,
+  "tccDatabaseModified": false,
+  "externalEffectsAuthorized": false,
+  "installedAtUtc": "2026-08-15T00:00:05Z",
+  "terminal": "SECTOR10_INSTALLED_SHADOW_NOT_ACTIVE"
+}

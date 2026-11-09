@@ -1,0 +1,119 @@
+r(self, request: dict, snapshot=None):\n+        from llama_index.core import VectorStoreIndex\n+        from llama_index.core.schema import QueryBundle, TextNode\n+        if request.get(\"run_id\") != self.run_id:\n+            raise B4Error(\"QUERY_RUN_MISMATCH\")\n+        if snapshot is not None and canonical_digest(snapshot) != self.snapshot_sha256:\n+            raise B4Error(\"QUERY_SNAPSHOT_MISMATCH\")\n+        question = request.get(\"question\", \"\")\n+        limit = request.get(\"max_resonance_neighbors\", 4)\n+        if not isinstance(question, str) or not question.strip() or len(question) > 8000:\n+            raise B4Error(\"QUERY_EMPTY_OR_TOO_LARGE\")\n+        if type(limit) is not int or not 1 <= limit <= 24:\n+            raise B4Error(\"QUERY_LIMIT\")\n+        allowed = request.get(\"evidence_ids\", [r[\"id\"] for r in self.records])\n+        if not allowed or not set(allowed) <= {r[\"id\"] for r in self.records}:\n+            raise B4Error(\"UNSELECTED_EVIDENCE\")\n+        rows = self.embedding_rows(snapshot)\n+        selected = {r[\"id\"]: r for r in self.records if r[\"id\"] in allowed}\n+        nodes = [TextNode(id_=r[\"id\"], text=selected[r[\"id\"]][\"text\"],\n+                          embedding=r[\"vector\"])\n+                 for r in rows if r[\"id\"] in selected]\n+        # Explicit local embedding implementation prevents LlamaIndex d
+
+r(self, request: dict, snapshot=None):\n+        from llama_index.core import VectorStoreIndex\n+        from llama_index.core.schema import QueryBundle, TextNode\n+        if request.get(\"run_id\") != self.run_id:\n+            raise B4Error(\"QUERY_RUN_MISMATCH\")\n+        if snapshot is not None and canonical_digest(snapshot) != self.snapshot_sha256:\n+            raise B4Error(\"QUERY_SNAPSHOT_MISMATCH\")\n+        question = request.get(\"question\", \"\")\n+        limit = request.get(\"max_resonance_neighbors\", 4)\n+        if not isinstance(question, str) or not question.strip() or len(question) > 8000:\n+            raise B4Error(\"QUERY_EMPTY_OR_TOO_LARGE\")\n+        if type(limit) is not int or not 1 <= limit <= 24:\n+            raise B4Error(\"QUERY_LIMIT\")\n+        allowed = request.get(\"evidence_ids\", [r[\"id\"] for r in self.records])\n+        if not allowed or not set(allowed) <= {r[\"id\"] for r in self.records}:\n+            raise B4Error(\"UNSELECTED_EVIDENCE\")\n+        rows = self.embedding_rows(snapshot)\n+        selected = {r[\"id\"]: r for r in self.records if r[\"id\"] in allowed}\n+        nodes = [TextNode(id_=r[\"id\"], text=selected[r[\"id\"]][\"text\"],\n+                          embedding=r[\"vector\"])\n+                 for r in rows if r[\"id\"] in selected]\n+        # Explicit local embedding implementation prevents LlamaIndex d
+
+request: dict, snapshot=None):\n        from llama_index.core import VectorStoreIndex\n        from llama_index.core.schema import QueryBundle, TextNode\n        if request.get(\"run_id\") != self.run_id:\n            raise B4Error(\"QUERY_RUN_MISMATCH\")\n        if snapshot is not None and canonical_digest(snapshot) != self.snapshot_sha256:\n            raise B4Error(\"QUERY_SNAPSHOT_MISMATCH\")\n        question = request.get(\"question\", \"\")\n        limit = request.get(\"max_resonance_neighbors\", 4)\n        if not isinstance(question, str) or not question.strip() or len(question) > 8000:\n            raise B4Error(\"QUERY_EMPTY_OR_TOO_LARGE\")\n        if type(limit) is not int or not 1 <= limit <= 24:\n            raise B4Error(\"QUERY_LIMIT\")\n        allowed = request.get(\"evidence_ids\", [r[\"id\"] for r in self.records])\n        if not allowed or not set(allowed) <= {r[\"id\"] for r in self.records}:\n            raise B4Error(\"UNSELECTED_EVIDENCE\")\n        rows = self.embedding_rows(snapshot)\n        selected = {r[\"id\"]: r for r in self.records if r[\"id\"] in allowed}\n        nodes = [TextNode(id_=r[\"id\"], text=selected[r[\"id\"]][\"text\"],\n                          embedding=r[\"vector\"])\n                 for r in rows if r[\"id\"] in selected]\n        # Explicit local embedding implementation prevents LlamaIndex defaulting\n        # to OpenA
+
+request: dict, snapshot=None):\n        from llama_index.core import VectorStoreIndex\n        from llama_index.core.schema import QueryBundle, TextNode\n        if request.get(\"run_id\") != self.run_id:\n            raise B4Error(\"QUERY_RUN_MISMATCH\")\n        if snapshot is not None and canonical_digest(snapshot) != self.snapshot_sha256:\n            raise B4Error(\"QUERY_SNAPSHOT_MISMATCH\")\n        question = request.get(\"question\", \"\")\n        limit = request.get(\"max_resonance_neighbors\", 4)\n        if not isinstance(question, str) or not question.strip() or len(question) > 8000:\n            raise B4Error(\"QUERY_EMPTY_OR_TOO_LARGE\")\n        if type(limit) is not int or not 1 <= limit <= 24:\n            raise B4Error(\"QUERY_LIMIT\")\n        allowed = request.get(\"evidence_ids\", [r[\"id\"] for r in self.records])\n        if not allowed or not set(allowed) <= {r[\"id\"] for r in self.records}:\n            raise B4Error(\"UNSELECTED_EVIDENCE\")\n        rows = self.embedding_rows(snapshot)\n        selected = {r[\"id\"]: r for r in self.records if r[\"id\"] in allowed}\n        nodes = [TextNode(id_=r[\"id\"], text=selected[r[\"id\"]][\"text\"],\n                          embedding=r[\"vector\"])\n                 for r in rows if r[\"id\"] in selected]\n        # Explicit local embedding implementation prevents LlamaIndex defaulting\n        # to OpenA
+
+)]
+
+    def retrieve_asrr(self, request: dict, snapshot=None):
+        from llama_index.core import VectorStoreIndex
+        from llama_index.core.schema import QueryBundle, TextNode
+        if request.get("run_id") != self.run_id:
+            raise B4Error("QUERY_RUN_MISMATCH")
+        if snapshot is not None and canonical_digest(snapshot) != self.snapshot_sha256:
+            raise B4Error("QUERY_SNAPSHOT_MISMATCH")
+        question = request.get("question", "")
+        limit = request.get("max_resonance_neighbors", 4)
+        if not isinstance(question, str) or not question.strip() or len(question) > 8000:
+            raise B4Error("QUERY_EMPTY_OR_TOO_LARGE")
+        if type(limit) is not int or not 1 <= limit <= 24:
+            raise B4Error("QUERY_LIMIT")
+        allowed = request.get("evidence_ids", [r["id"] for r in self.records])
+        if not allowed or not set(allowed) <= {r["id"] for r in self.records}:
+            raise B4Error("UNSELECTED_EVIDENCE")
+        rows = self.embedding_rows(snapshot)
+        selected = {r["id"]: r for r in self.records if r["id"] in allowed}
+        nodes = [TextNode(id_=r["id"], text=selected[r["id"]]["text"],
+                          embedding=r["vector"])
+                 for r in rows if r["id"] in selected]
+        # Explicit local embedding implementation prevents LlamaIndex defaulting
+        # to OpenAI. Precomputed vectors and Q
+
+)]
+
+    def retrieve_asrr(self, request: dict, snapshot=None):
+        from llama_index.core import VectorStoreIndex
+        from llama_index.core.schema import QueryBundle, TextNode
+        if request.get("run_id") != self.run_id:
+            raise B4Error("QUERY_RUN_MISMATCH")
+        if snapshot is not None and canonical_digest(snapshot) != self.snapshot_sha256:
+            raise B4Error("QUERY_SNAPSHOT_MISMATCH")
+        question = request.get("question", "")
+        limit = request.get("max_resonance_neighbors", 4)
+        if not isinstance(question, str) or not question.strip() or len(question) > 8000:
+            raise B4Error("QUERY_EMPTY_OR_TOO_LARGE")
+        if type(limit) is not int or not 1 <= limit <= 24:
+            raise B4Error("QUERY_LIMIT")
+        allowed = request.get("evidence_ids", [r["id"] for r in self.records])
+        if not allowed or not set(allowed) <= {r["id"] for r in self.records}:
+            raise B4Error("UNSELECTED_EVIDENCE")
+        rows = self.embedding_rows(snapshot)
+        selected = {r["id"]: r for r in self.records if r["id"] in allowed}
+        nodes = [TextNode(id_=r["id"], text=selected[r["id"]]["text"],
+                          embedding=r["vector"])
+                 for r in rows if r["id"] in selected]
+        # Explicit local embedding implementation prevents LlamaIndex defaulting
+        # to OpenAI. Precomputed vectors and Q
+
+)]
+
+    def retrieve_asrr(self, request: dict, snapshot=None):
+        from llama_index.core import VectorStoreIndex
+        from llama_index.core.schema import QueryBundle, TextNode
+        if request.get("run_id") != self.run_id:
+            raise B4Error("QUERY_RUN_MISMATCH")
+        if snapshot is not None and canonical_digest(snapshot) != self.snapshot_sha256:
+            raise B4Error("QUERY_SNAPSHOT_MISMATCH")
+        question = request.get("question", "")
+        limit = request.get("max_resonance_neighbors", 4)
+        if not isinstance(question, str) or not question.strip() or len(question) > 8000:
+            raise B4Error("QUERY_EMPTY_OR_TOO_LARGE")
+        if type(limit) is not int or not 1 <= limit <= 24:
+            raise B4Error("QUERY_LIMIT")
+        allowed = request.get("evidence_ids", [r["id"] for r in self.records])
+        if not allowed or not set(allowed) <= {r["id"] for r in self.records}:
+            raise B4Error("UNSELECTED_EVIDENCE")
+        rows = self.embedding_rows(snapshot)
+        selected = {r["id"]: r for r in self.records if r["id"] in allowed}
+        nodes = [TextNode(id_=r["id"], text=selected[r["id"]]["text"],
+                          embedding=r["vector"])
+                 for r in rows if r["id"] in selected]
+        # Explicit local embedding implementation prevents LlamaIndex defaulting
+        # to OpenAI. Precomputed vectors and Q
+
+CERG-R(ASe)LDLOMLAN — AGNG2 OWNER QUESTIONNAIRE
+
+1. Run name
+
+AGNG2
+
+⸻
+
+2. Primary question
+
+What are the unknown unknowns of the relationships among the para-real, the mixed, and the real, including all of their interconnections?
+
+More precisely: as the corpus presently stands, what remains unknown not merely as an acknowledged gap, but as an as-yet-unformulated problem, relation, contradiction, bridge, overlap, displacement, or possibility among the para-real, the mixed, and the real?
+
+The run should investigate not only each register in isolation but the relations among them: where they cross, blur, generate one another, resist one another, become mutually constitutive, falsely appear commensurable, or reveal distinctions not yet explicitly named. The object is therefore not simply to catalogue what the corpus already says about these three registers, but to discover what the corpus makes possible to ask once their semantic relations are treated as a system.
+
+⸻
+
+3. Final deliverable
+
+The final deliverable is Generations, produced as a structured series of:
+
+* aphorisms
+* aporias
+* metas
+* claims
+* protected voids
+* generated voids
+* short essays
+
+This is not to be written as a monograph.
+
+Nevertheless, the completed body should collectively attain the conceptual density, evidentiary sufficiency, internal architecture, and breadth of a monograph. It should contain enough arti

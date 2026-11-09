@@ -1,0 +1,6 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "urn:agng:peach:local-execution-event:v1", "type": "object", "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "rootId", "eventClass", "messageSha256", "subjectManifestSha256OrNull", "receiptSha256", "semanticEffectCount", "externalEffectCount", "secretMaterialIncluded", "recordedAtUtc"],
+  "properties": {"schemaVersion": {"const": "1.0.0"}, "documentClass": {"const": "PEACH_LOCAL_EXECUTION_EVENT"}, "rootId": {"enum": ["A0", "C0", "CUR0", "G0"]}, "eventClass": {"type": "string", "pattern": "^[A-Z0-9_]+$"}, "messageSha256": {"$ref": "#/$defs/sha"}, "subjectManifestSha256OrNull": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"}, "receiptSha256": {"$ref": "#/$defs/sha"}, "semanticEffectCount": {"type": "integer", "minimum": 0}, "externalEffectCount": {"type": "integer", "minimum": 0}, "secretMaterialIncluded": {"const": false}, "recordedAtUtc": {"type": "string", "format": "date-time"}},
+  "$defs": {"sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

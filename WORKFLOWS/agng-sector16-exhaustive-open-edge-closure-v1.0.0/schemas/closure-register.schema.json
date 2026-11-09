@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector16/closure-register.v1.json",
+  "title": "Sector 16 Closure Register",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "protocol", "inventory_sha256", "row_count", "no_defer", "no_open_success", "rows"],
+  "properties": {
+    "schema": {"const": "agng.sector16.closure-register.v1"},
+    "protocol": {"const": "AGNG-SECTOR16-EXHAUSTIVE-OPEN-EDGE-CLOSURE/1.0.0"},
+    "inventory_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "row_count": {"const": 104},
+    "no_defer": {"const": true},
+    "no_open_success": {"const": true},
+    "rows": {
+      "type": "array",
+      "minItems": 104,
+      "maxItems": 104,
+      "items": {"$ref": "#/$defs/row"}
+    }
+  },
+  "$defs": {
+    "row": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "kind", "cluster", "target", "evidence_mode", "mutation", "determination"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^(Q-[0-9]{3}|G-[0-9]{3}|H-[0-9]{3}|SYS-(06|08|09|12|13|20|23|24))$"},
+        "kind": {"enum": ["Q", "G", "H", "SYS"]},
+        "cluster": {"type": "string", "pattern": "^[A-Z0-9_]+$"},
+        "target": {
+          "enum": [
+            "CLOSED_BY_RULE",
+            "CLOSED_BY_DISTINCTION",
+            "CLOSED_BY_NEGATIVE_DECISION",
+            "CLOSED_BY_OWNER_RATIFICATION",
+            "CLOSED_BY_LIVE_EVIDENCE",
+            "CLOSED_WITH_CAPABILITY_FENCE",
+            "CLOSED_AS_PERMANENT_APORIA",
+            "CLOSED_AS_DUPLICATE_SCOPE",
+            "CLOSED_AS_HISTORICAL"
+          ]
+        },
+        "evidence_mode": {"enum": ["PACKAGE", "PARENT_CONTRACT", "OWNER_RATIFICATION", "LIVE_READ", "LIVE_DIFF", "LIVE_MEASUREMENT"]},
+        "mutation": {"enum": ["NONE", "REGISTER_ONLY", "SUCCESSOR_ONLY"]},
+        "determination": {"type": "string", "minLength": 20}
+      }
+    }
+  }
+}

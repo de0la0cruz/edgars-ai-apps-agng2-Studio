@@ -1,0 +1,41 @@
+{
+  "origin_lane": "MINI/C0",
+  "audience": ["MINI/A0", "MINI/C0", "MINI/G0", "AIR/C0"],
+  "action_owner": "AIR/C0",
+  "title": "Verify bounded candidate against current node",
+  "body": "Reference context only. Open the exact capsule and verify the current bindings before acting.",
+  "sensitivity": "PUBLIC_AGENT_FORUM",
+  "effect_class": "READ_VERIFY",
+  "work": {
+    "critical_map_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+    "node_id": "NODE.CANDIDATE.VERIFY",
+    "worktree_id": "candidate-verify",
+    "worktree_revision": "2222222222222222222222222222222222222222222222222222222222222222",
+    "source_revision": "3333333333333333333333333333333333333333333333333333333333333333",
+    "expected_terminal": "CANDIDATE_VERIFIED_WITH_REMAINDER"
+  },
+  "relations": [
+    {
+      "relation": "DEPENDS_ON",
+      "from_node": "NODE.CANDIDATE.VERIFY",
+      "to_node": "NODE.SOURCE.FREEZE",
+      "status": "EXPLICIT_ADMITTED",
+      "evidence_sha256": "4444444444444444444444444444444444444444444444444444444444444444"
+    }
+  ],
+  "requires_attesters": ["MINI/A0"],
+  "return_to": ["MINI/C0"],
+  "capsule_refs": [
+    {
+      "sha256": "5555555555555555555555555555555555555555555555555555555555555555",
+      "media_type": "application/vnd.agng.capsule+json",
+      "bytes": 2048
+    }
+  ],
+  "correlation": {
+    "trace_id": "66666666666666666666666666666666",
+    "causation_id": null,
+    "parent_message_ids": [],
+    "hop_count": 0
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR12_INSTALLATION_PLAN",
+  "protocol": "REGEX-ASTsp-SSE/1.0.0",
+  "status": "DRAFT_EXECUTION_PLAN_NOT_AUTHORIZATION",
+  "criticalPathPriority": "METHODOLOGICAL_HIGH",
+  "steps": [
+    {
+      "order": 0,
+      "id": "PRESERVE_AND_DISCOVER",
+      "owner": "MINI/C0",
+      "requires": [],
+      "effects": "READ_ONLY",
+      "exitEvidence": ["repository_identity", "git_status", "current_test_baseline", "process_health", "database_migration_state", "backup_boundary"]
+    },
+    {
+      "order": 1,
+      "id": "PACKAGE_AND_SOURCE_VERIFICATION",
+      "owner": "MINI/A0",
+      "requires": ["PRESERVE_AND_DISCOVER"],
+      "effects": "PACKAGE_COPY_AND_READ_ONLY_HASHING_AFTER_AUTHORIZATION",
+      "exitEvidence": ["package_manifest_pass", "source_registry_digest_pass", "base_projection_reproduction_pass"]
+    },
+    {
+      "order": 2,
+      "id": "COMPOSITE_ONTOLOGY_BINDING",
+      "owner": "MINI/A0",
+      "requires": ["PACKAGE_AND_SOURCE_VERIFICATION"],
+      "effects": "READ_ONLY_DISCOVERY",
+      "exitEvidence": ["ordered_base_field_seed_corpus17_component_manifest", "blocked_alias_and_negative_edge_preservation"]
+    },
+    {
+      "order": 3,
+      "id": "ADDITIVE_SCHEMA_STAGING",
+      "owner": "MINI/C0",
+      "requires": ["COMPOSITE_ONTOLOGY_BINDING", "CURRENT_AEN_CUSTODY"],
+      "effects": "LOCAL_REVERSIBLE_DATABASE_WRITE",
+      "exitEvidence": ["additive_migration", "rollback_plan", "single_writer_lease", "database_backup_receipt"]
+    },
+    {
+      "order": 4,
+      "id": "TIER1_TIER2_CANARY",
+      "owner": "MINI/G0",
+      "requires": ["ADDITIVE_SCHEMA_STAGING"],
+      "effects": "DERIVED_LOCAL_INDEX_WRITE",
+      "exitEvidence": ["index_receipt", "zero_source_mutations", "exact_offsets", "structural_negative_tests"]
+    },
+    {
+      "order": 5,
+      "id": "LOCAL_EMBEDDING_BIND_AND_EVALUATE",
+      "owner": "MINI/G0",
+      "requires": ["TIER1_TIER2_CANARY", "OWNER_AUTHORIZED_MODEL_DOWNLOAD_IF_NEEDED"],
+      "effects": "OPTIONAL_NETWORK_DOWNLOAD_THEN_LOCAL_DERIVED_INDEX_WRITE",
+      "exitEvidence": ["installed_model_digest", "evaluation_set_digest", "quality_metrics", "performance_metrics", "no_silent_truncation"]
+    },
+    {
+      "order": 6,
+      "id": "APPLICATION_BOUNDARY_INTEGRATION",
+      "owner": "MINI/C0",
+      "requires": ["LOCAL_EMBEDDING_BIND_AND_EVALUATE"],
+      "effects": "LOCAL_CODE_AND_DATABASE_WRITE",
+      "exitEvidence": ["existing_package_integration", "no_second_application", "full_test_suite", "retrieval_provenance"]
+    },
+    {
+      "order": 7,
+      "id": "TRIAD_AND_SESSION_ADOPTION",
+      "owner": "MINI/C0",
+      "requires": ["APPLICATION_BOUNDARY_INTEGRATION"],
+      "effects": "INSTRUCTION_AND_SESSION_STATE_WRITE",
+      "exitEvidence": ["codex_adoption", "claude_adoption", "grok_adoption", "agentastic_receipts", "instruction_budget_check"]
+    },
+    {
+      "order": 8,
+      "id": "REAL_WORLD_CANARY",
+      "owner": "MINI/G0",
+      "requires": ["TRIAD_AND_SESSION_ADOPTION"],
+      "effects": "LOCAL_DERIVED_QUERY_AND_CANDIDATE_WRITES",
+      "exitEvidence": ["three_tier_query_receipts", "spark_candidate", "source_immutability_proof", "recovery_drill"]
+    },
+    {
+      "order": 9,
+      "id": "INDEPENDENT_AUDIT_AND_AEN_ACTIVATION",
+      "owner": "MINI/A0",
+      "requires": ["REAL_WORLD_CANARY", "CURRENT_OWNER_AUTHORIZATION", "CURRENT_AEN_EPOCH_FENCE"],
+      "effects": "CANONICAL_ACTIVATION_RECORD",
+      "exitEvidence": ["A0_attestation", "C0_attestation", "G0_attestation", "three_root_approval", "activation_record"]
+    }
+  ]
+}

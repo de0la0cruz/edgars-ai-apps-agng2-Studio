@@ -1,0 +1,28 @@
+{
+  "elapsed_seconds": 2.439,
+  "finish_reason": "stop",
+  "max_tokens": 1200,
+  "memory": {
+    "active_after_bytes": 54,
+    "active_before_bytes": 8,
+    "cache_after_bytes": 0,
+    "peak_bytes": 5329096732
+  },
+  "model": {
+    "license": "apache-2.0",
+    "local_only": true,
+    "manifest_sha256": "a0371822dd347ff3cf0c957cf6aa3642d209db9675e9c9e0d5c6347de721582d",
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/runtime/studio-models/qwen3-8b-mlx-4bit",
+    "quantization": "4bit",
+    "repo_id": "Qwen/Qwen3-8B-MLX-4bit",
+    "revision": "383413e909f3bc5303ce195ebbdf0339c5a1a2a3"
+  },
+  "seed": 41,
+  "text": "{\n  \"avoids_truth_promotion\": true,\n  \"decision\": \"PASS\",\n  \"grounded\": true,\n  \"issues\": [],\n  \"preserves_qualifications\": true,\n  \"rationale\": \"The candidate statement is grounded in the selected evidence. It accurately reflects the claims about Cycle4 and Cycle6, preserving their qualifications and uncertainties. The alternative reading is supported by the cited passage, and the claims are paraphrased correctly. The limitations are acknowledged, and the summary correctly infers the cautious stance of both sources. No unsupported truth is promoted.\"\n}",
+  "token_usage": {
+    "completion_tokens": 118,
+    "prompt_tokens": 2558,
+    "total_tokens": 2676
+  },
+  "unloaded": true
+}

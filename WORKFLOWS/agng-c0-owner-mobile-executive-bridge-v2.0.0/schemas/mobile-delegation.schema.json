@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aen.local/schemas/owner-mobile-executive-delegation-v2.0.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "delegationId", "decisionPublicKeyPem", "decisionPublicKeySha256", "policySha256", "effectRegistrySha256", "rootTrustSha256", "allowedEffectClasses", "maxPermitTtlSeconds", "validFromUtc", "expiresAtUtc", "perEffectDesktopApprovalRequired", "mobileApproveAutomaticallyDispatches", "custodyTransferred"],
+  "properties": {
+    "schemaVersion": { "const": "2.0" },
+    "documentClass": { "const": "OWNER_MOBILE_EXECUTIVE_DELEGATION" },
+    "delegationId": { "type": "string", "pattern": "^omd_[0-9a-f]{32}$" },
+    "decisionPublicKeyPem": { "type": "string", "pattern": "^-----BEGIN PUBLIC KEY-----\\n" },
+    "decisionPublicKeySha256": { "$ref": "#/$defs/sha256" },
+    "policySha256": { "$ref": "#/$defs/sha256" },
+    "effectRegistrySha256": { "$ref": "#/$defs/sha256" },
+    "rootTrustSha256": { "$ref": "#/$defs/sha256" },
+    "allowedEffectClasses": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "enum": ["AEN_EXTERNAL_REQUEST", "AEN_SIGN_REQUEST", "AEN_BROADCAST_REQUEST", "NETLIFY_PREVIEW_REQUEST", "NETLIFY_PROD_REQUEST", "SUPABASE_MUTATION_REQUEST", "MODEL_GENERATE_CANDIDATE_REQUEST"] } },
+    "maxPermitTtlSeconds": { "type": "integer", "minimum": 60, "maximum": 3600 },
+    "validFromUtc": { "type": "string", "format": "date-time" },
+    "expiresAtUtc": { "type": "string", "format": "date-time" },
+    "perEffectDesktopApprovalRequired": { "const": false },
+    "mobileApproveAutomaticallyDispatches": { "const": true },
+    "custodyTransferred": { "const": false }
+  },
+  "$defs": { "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" } }
+}

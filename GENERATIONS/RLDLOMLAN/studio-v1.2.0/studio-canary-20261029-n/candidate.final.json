@@ -1,0 +1,171 @@
+{
+  "allowed_span_ids": [
+    "S060b3d8d53321e035ecf7609",
+    "S7754286a90559c966f71d51d",
+    "Se2fe6a5786329e6c7e94e8e8",
+    "Sac93dc51cd1bb52604a3378e"
+  ],
+  "candidate": {
+    "alternative": {
+      "evidence": [
+        {
+          "quote": "The conformance limit is the shortest line under the table and it is doing more work than the table. Where a lane states what it does not claim, that sentence is the finding; the numbers above it are the material the sentence is about.\n\n7.",
+          "quote_id": "D1Q007",
+          "span_id": "S7754286a90559c966f71d51d"
+        },
+        {
+          "quote": "The architecture of the finding is a fact about the shelf the instruments were taken from, and no fusion rule can see the shelf it was handed.\n\n3. The remainder is kept so the result cannot be mistaken for clean.",
+          "quote_id": "D2Q003",
+          "span_id": "Se2fe6a5786329e6c7e94e8e8"
+        },
+        {
+          "quote": "A dossier that retains its weakest surviving evidence has stated its own margin; one that quietly drops it has improved its appearance and destroyed its use.",
+          "quote_id": "D2Q004",
+          "span_id": "Se2fe6a5786329e6c7e94e8e8"
+        }
+      ],
+      "kind": "INFERENCE",
+      "span_ids": [
+        "S7754286a90559c966f71d51d",
+        "Se2fe6a5786329e6c7e94e8e8"
+      ],
+      "text": "Another reading is that the two texts do more than doubt their instruments: they also give retained qualifications a positive job, though not the same job. In D1, a lane's statement of what it does not claim is 'the finding', and the numbers are its material. In D2, the remainder is kept so the result cannot be mistaken for clean. Keeping the weakest surviving evidence states the dossier's margin, and dropping it would destroy the dossier's use. So in D1 the disclaimer is the finding, while in D2 the remainder serves the result."
+    },
+    "claims": [
+      {
+        "evidence": [
+          {
+            "quote": "1. A census tells you what the parser can see. A parser is a theory of a document with no way to state its own theory, so the census is that theory's only public form — read as counts, believed as structure.\n\n2.",
+            "quote_id": "D1Q002",
+            "span_id": "S060b3d8d53321e035ecf7609"
+          },
+          {
+            "quote": "When the parser types no statement in a range, it has told you which syntax it required and not what the passage asserted. An instrument reports its own conditions first; everything after that is inference the instrument did not make.",
+            "quote_id": "D1Q004",
+            "span_id": "S060b3d8d53321e035ecf7609"
+          },
+          {
+            "quote": "Every tree the parser builds is a tree it was built to find. Root, heading, list, fence: four names for four decisions taken before the file was opened, and none of them were made by the writer.\n\nEND RASe Aphorisms — Cycle4 — 9/9",
+            "quote_id": "D1Q010",
+            "span_id": "S7754286a90559c966f71d51d"
+          }
+        ],
+        "kind": "PARAPHRASE",
+        "span_ids": [
+          "S060b3d8d53321e035ecf7609",
+          "S7754286a90559c966f71d51d"
+        ],
+        "text": "D1 places structural evidence on the side of the instrument. A census is the parser's theory in its only public form, and a range with no typed statement shows the syntax the parser required, not what the passage asserted. Each tree is one the parser was built to find, and its node types are decisions the writer did not make."
+      },
+      {
+        "evidence": [
+          {
+            "quote": "1. Fusion orders retrieval. Four surfaces converging is four instruments, not four witnesses — and the word for instruments that share their input is one instrument with four dials.\n\n2. Four surfaces were fused because four were available.",
+            "quote_id": "D2Q002",
+            "span_id": "Se2fe6a5786329e6c7e94e8e8"
+          },
+          {
+            "quote": "4. Reciprocal rank rewards being present everywhere. An item that scores on every lens may be the subject of the corpus or may simply be its vocabulary, and the score is computed identically in both cases.\n\n5.",
+            "quote_id": "D2Q005",
+            "span_id": "Sac93dc51cd1bb52604a3378e"
+          },
+          {
+            "quote": "Publishing the seed list as an outcome is how a backlog gets reported as an achievement — the inventory is real, the accomplishment is scheduling.\n\n7. Agreement across surfaces would multiply confidence if the surfaces were independent.",
+            "quote_id": "D2Q007",
+            "span_id": "Sac93dc51cd1bb52604a3378e"
+          },
+          {
+            "quote": "They read the same bytes. What multiplies is not confidence but the number of places the same reading is written down.\n\n8. The generated is kept disjoint from the given, by path and by proof.",
+            "quote_id": "D2Q008",
+            "span_id": "Sac93dc51cd1bb52604a3378e"
+          }
+        ],
+        "kind": "PARAPHRASE",
+        "span_ids": [
+          "Se2fe6a5786329e6c7e94e8e8",
+          "Sac93dc51cd1bb52604a3378e"
+        ],
+        "text": "D2 says agreement across surfaces would multiply confidence if the surfaces were independent, but they read the same bytes. So what multiplies is the number of places the same reading is written down. Four converging surfaces are four instruments, not four witnesses. A reciprocal-rank score is computed the same way whether an item is the corpus's subject or only its vocabulary."
+      }
+    ],
+    "counterpressure": {
+      "evidence": [
+        {
+          "quote": "The byte range is exact and the meaning is not, and the exactness is deliberate. Precision about position buys nothing about content — a citation can be perfect and still be pointing at the reason you were wrong.\n\n9.",
+          "quote_id": "D1Q009",
+          "span_id": "S7754286a90559c966f71d51d"
+        },
+        {
+          "quote": "A spark is named for what it might start. That is a promise the artifact cannot keep, does not claim, and will be read as having made the moment the name travels without the document.\n\n6. A seed is an input to work not yet done.",
+          "quote_id": "D2Q006",
+          "span_id": "Sac93dc51cd1bb52604a3378e"
+        },
+        {
+          "quote": "Publishing the seed list as an outcome is how a backlog gets reported as an achievement — the inventory is real, the accomplishment is scheduling.\n\n7. Agreement across surfaces would multiply confidence if the surfaces were independent.",
+          "quote_id": "D2Q007",
+          "span_id": "Sac93dc51cd1bb52604a3378e"
+        }
+      ],
+      "kind": "PARAPHRASE",
+      "span_ids": [
+        "S7754286a90559c966f71d51d",
+        "Sac93dc51cd1bb52604a3378e"
+      ],
+      "text": "Neither text calls instrument output useless. D1 says the exactness of the byte range is deliberate, even though precision about position buys nothing about content. D2 calls a seed an input to work not yet done, says the seed inventory is real, and objects to publishing the seed list as an outcome. D2's independence objection also comes with a condition: agreement would multiply confidence if the surfaces were independent."
+    },
+    "limitations": [
+      "Both documents are aphorism sets marked PROPOSED_NOT_CANONICAL_NOT_APPROVED. They give no empirical data showing whether their claims about parsers, fusion or ranking hold.",
+      "D1 says documents 'usually' stop nesting because they stopped waiting, and that list items and paragraphs are 'frequently' one sentence. It gives no evidence for how often either happens.",
+      "D2 says the surfaces 'read the same bytes' but does not say whether different processing methods over the same input ever add information that is not redundant.",
+      "Neither document says how to tell an item that is the corpus's subject from one that is only its vocabulary, or how to tell ordered unmarked prose from disorganised prose.",
+      "D2's 'never yet about the world' leaves open what, if anything, would let a rank become a statement about the world.",
+      "D2's 'by path and by proof' and 'directory discipline' are not explained. The passages give no proof method or directory layout."
+    ],
+    "summary": {
+      "evidence": [
+        {
+          "quote": "1. A census tells you what the parser can see. A parser is a theory of a document with no way to state its own theory, so the census is that theory's only public form — read as counts, believed as structure.\n\n2.",
+          "quote_id": "D1Q002",
+          "span_id": "S060b3d8d53321e035ecf7609"
+        },
+        {
+          "quote": "When the parser types no statement in a range, it has told you which syntax it required and not what the passage asserted. An instrument reports its own conditions first; everything after that is inference the instrument did not make.",
+          "quote_id": "D1Q004",
+          "span_id": "S060b3d8d53321e035ecf7609"
+        },
+        {
+          "quote": "1. Fusion orders retrieval. Four surfaces converging is four instruments, not four witnesses — and the word for instruments that share their input is one instrument with four dials.\n\n2. Four surfaces were fused because four were available.",
+          "quote_id": "D2Q002",
+          "span_id": "Se2fe6a5786329e6c7e94e8e8"
+        },
+        {
+          "quote": "Change the pool and the winner changes without a single score being wrong — which is why a rank is a statement about the pool, and never yet about the world.\n\nEND RASe Aphorisms — Cycle6 — 9/9",
+          "quote_id": "D2Q010",
+          "span_id": "Sac93dc51cd1bb52604a3378e"
+        }
+      ],
+      "kind": "PARAPHRASE",
+      "span_ids": [
+        "S060b3d8d53321e035ecf7609",
+        "Se2fe6a5786329e6c7e94e8e8",
+        "Sac93dc51cd1bb52604a3378e"
+      ],
+      "text": "Both aphorism sets warn against reading instrument output as more than it is. D1 says a census tells you what the parser can see, and that a range with no typed statement shows the syntax the parser required, not what the passage asserted. D2 says fusion orders retrieval and that a rank is a statement about the pool, 'never yet about the world'."
+    }
+  },
+  "canonical_derivation": false,
+  "provider": "anthropic_claude_cli",
+  "raw_generation": {
+    "bytes": 10841,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-n/revision.0.raw.json",
+    "sha256": "11aec52033450a0e348c57cb79a4ba296dfd6c27be024159bca0eb0f26b9a388"
+  },
+  "run_id": "studio-canary-20261029-n",
+  "schema": "cerg-studio-candidate-v1",
+  "selection": {
+    "bytes": 9185,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-n/selection.json",
+    "sha256": "b129332e062bc1f703ebe79d9aec5b96b90dede7854c328ec5525cbe9fa596d0"
+  },
+  "status": "PROPOSED_NOT_CANONICAL_NOT_APPROVED"
+}

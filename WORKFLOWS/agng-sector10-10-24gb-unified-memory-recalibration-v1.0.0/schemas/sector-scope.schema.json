@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector10.10/sector-scope.v1.json",
+  "title": "Sector 10.10 exhaustive sector scope",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "status", "sectors"],
+  "properties": {
+    "schema": {"const": "agng.sector10.10.sector-scope.v1"},
+    "status": {"enum": ["TEMPLATE_MISSING_LOCATORS_NOT_EXECUTABLE", "BOUND_21_SECTOR_SCOPE"]},
+    "sectors": {
+      "type": "array", "minItems": 21, "maxItems": 21,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["seat_id", "paths"],
+        "properties": {
+          "seat_id": {"type": "string"},
+          "paths": {"type": "array", "items": {"type": "string", "minLength": 1}, "uniqueItems": true}
+        }
+      }
+    }
+  }
+}

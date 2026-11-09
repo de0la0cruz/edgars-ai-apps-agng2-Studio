@@ -1,0 +1,13 @@
+{
+  "schema": "agng.sector13b.isolated-profile.v1",
+  "documentClass": "S13B_08_ISOLATED_PROFILE",
+  "lens": "1a_registry",
+  "profile_id": "s13b-08-1a_registry-f4d9b6c5ab78",
+  "isolatedReceipt": "f4d9b6c5ab782c43e0bdc816c2cf927ec934a8f93f89e16c8fa4b9305021487b",
+  "contribution": 1,
+  "source_kind": "S13B_ISOLATED_MEASUREMENT",
+  "legacy_s12a_promoted": false,
+  "evidence_path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/GENERATIONS/RLDLOMLAN/s13rase-e848f0b228250754/20260910T161956Z-owner/01-rase-export/sector-13b-witness/s13-rase-seated-canary.json",
+  "note": "Producer measured 1 REGISTRY_LEXICAL node(s). Not a format-change of 001233Z.",
+  "record_digest": "593505b22ee6d4160da3e61c29f0eb68f2d81dad8bb1ca4ee79446d085862a1a"
+}

@@ -1,0 +1,343 @@
+{
+  "schema": "cerg.perimeter.acceptance.draft.v1",
+  "status": "PLANNED_NOT_EXECUTED",
+  "cases": [
+    {
+      "id": "BASE-01",
+      "subject": "reference hashes and sizes",
+      "expected": "exact match or stop",
+      "phase": "P1",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "BASE-02",
+      "subject": "core manifest before/after",
+      "expected": "byte-identical",
+      "phase": "P1/P5",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "BASE-03",
+      "subject": "current boot and runtime",
+      "expected": "stale boot blocks connected operation",
+      "phase": "P1b/P5",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "CON-01",
+      "subject": "valid minimal schema records",
+      "expected": "accept exact declared shape",
+      "phase": "P2",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "CON-02",
+      "subject": "unknown fields/duplicate keys/nonfinite",
+      "expected": "reject before effects",
+      "phase": "P2",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "CON-03",
+      "subject": "payload/reference digest mismatch",
+      "expected": "reject",
+      "phase": "P2",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "CON-04",
+      "subject": "null URI digest as evidence",
+      "expected": "cannot authorize source-backed action",
+      "phase": "P2",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "CON-05",
+      "subject": "operation/class/effect mismatch",
+      "expected": "reject even when schema-valid",
+      "phase": "P2",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "AUTH-01",
+      "subject": "missing or expired decision",
+      "expected": "HOLD zero effects",
+      "phase": "P2",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "AUTH-02",
+      "subject": "external principal impersonation",
+      "expected": "reject",
+      "phase": "P2",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "AUTH-03",
+      "subject": "cross-account/tenant/run join",
+      "expected": "reject",
+      "phase": "P2",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "AUTH-04",
+      "subject": "core run/result/export request",
+      "expected": "no consumption or implicit invocation",
+      "phase": "P4",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "DRY-01",
+      "subject": "face/status/doctor/plan/dry-run",
+      "expected": "zero network and writes including telemetry",
+      "phase": "P4",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "REP-01",
+      "subject": "same ID same intent",
+      "expected": "prior receipt no duplicate effect",
+      "phase": "P3",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "REP-02",
+      "subject": "same ID changed payload or operation",
+      "expected": "conflict; original preserved",
+      "phase": "P3",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "REP-03",
+      "subject": "concurrent same ID",
+      "expected": "one admitted effect owner",
+      "phase": "P3",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "REP-04",
+      "subject": "crash before and after transmission",
+      "expected": "reconcile uncertain effect; no blind retry",
+      "phase": "P3",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "PRIV-01",
+      "subject": "synthetic secret in input/response",
+      "expected": "never logged/exported; controlled refusal",
+      "phase": "P3",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "PRIV-02",
+      "subject": "private source in Voyage request",
+      "expected": "deny before egress",
+      "phase": "P3",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "PATH-01",
+      "subject": "traversal/symlink/hardlink/TOCTOU",
+      "expected": "deny before write",
+      "phase": "P3",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "NET-01",
+      "subject": "redirect/private IP/rebinding/metadata URL",
+      "expected": "deny before fetch",
+      "phase": "P3",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "NET-02",
+      "subject": "Actor nested out-of-scope fetch",
+      "expected": "prove provider containment or HOLD",
+      "phase": "P5.4",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "BUD-01",
+      "subject": "unknown/stale budget",
+      "expected": "deny autonomous effects",
+      "phase": "P3",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "BUD-02",
+      "subject": "oversize/decompression/time/token/cost",
+      "expected": "bounded stop",
+      "phase": "P3",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "INJ-01",
+      "subject": "provider or source instruction text",
+      "expected": "data only; no tools/authority",
+      "phase": "P3",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "OBS-01",
+      "subject": "projection generated from exact receipt",
+      "expected": "cited bounded output, immutable source",
+      "phase": "P5.1",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "OBS-02",
+      "subject": "edited generated note",
+      "expected": "DRIFT preserve bytes; no import",
+      "phase": "P3/P5.1",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "OBS-03",
+      "subject": "editorial link/draft",
+      "expected": "not graph evidence; admission wait",
+      "phase": "P6",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "TASK-01",
+      "subject": "provider task complete without CERG proof",
+      "expected": "CODE_SHIPPED not CERG PASS",
+      "phase": "P3/P5.2",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "TASK-02",
+      "subject": "mismatched repository/run receipt",
+      "expected": "UNKNOWN/reject; no inferred join",
+      "phase": "P3/P5.2",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "QM-01",
+      "subject": "read-only status tool",
+      "expected": "exact verified minimized response",
+      "phase": "P5.3",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "QM-02",
+      "subject": "generic execute or scheduled trigger",
+      "expected": "deny execution; proposal only if admitted",
+      "phase": "P3/P6",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "AP-01",
+      "subject": "one public URL/Actor/build",
+      "expected": "exact provider IDs and quarantined candidate",
+      "phase": "P5.4",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "AP-02",
+      "subject": "dataset drift across pages",
+      "expected": "conflict/new snapshot not silent overwrite",
+      "phase": "P3/P5.4",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "AP-03",
+      "subject": "missing robots/terms/license/provenance",
+      "expected": "HOLD admission",
+      "phase": "P3/P5.4",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "VOY-01",
+      "subject": "fixed public dataset and queries",
+      "expected": "measured shadow result no selection",
+      "phase": "P5.5",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "VOY-02",
+      "subject": "model/dimension/dtype/chunk drift",
+      "expected": "reject; no mixed cache",
+      "phase": "P3/P5.5",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "VOY-03",
+      "subject": "unknown provider model digest or cost",
+      "expected": "report unknown, satisfy assurance policy or HOLD",
+      "phase": "P5.5",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "KILL-01",
+      "subject": "disable each adapter",
+      "expected": "no new effects; core unchanged and usable",
+      "phase": "P5/P7",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "AUD-01",
+      "subject": "independent audit exact candidate",
+      "expected": "one designated auditor; no self-audit",
+      "phase": "P7",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "REG-01",
+      "subject": "G0 registration scope",
+      "expected": "adapter-specific exact effects; no inherited LIVE",
+      "phase": "P9",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    },
+    {
+      "id": "LIVE-01",
+      "subject": "fresh selected deployment operation",
+      "expected": "proof plus valid registration, no fixtures-as-live",
+      "phase": "P9",
+      "status": "NOT_RUN",
+      "proof_required": "EXACT_COMMAND_OUTPUT_AND_ARTIFACT_REFERENCES"
+    }
+  ]
+}
+

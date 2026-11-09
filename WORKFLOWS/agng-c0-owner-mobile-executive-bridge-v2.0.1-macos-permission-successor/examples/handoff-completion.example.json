@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "2.0",
+  "documentClass": "C0_OWNER_MOBILE_HANDOFF_COMPLETION",
+  "requestId": "C0-20260814T130000Z-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "terminal": "OWNER_MOBILE_DECISION_APPROVED",
+  "archiveDirectory": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/state/c0/owner-mobile-bridge/archive/C0-20260814T130000Z-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "handoffs": [
+    {
+      "target": "A0",
+      "directory": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agng/inbox/a0/incoming/C0-20260814T130000Z-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "sha256": "6666666666666666666666666666666666666666666666666666666666666666"
+    }
+  ],
+  "agentasticPointers": [
+    {
+      "target": "A0",
+      "inbox": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agentastic/inbox/60C5A837-E8D5-4414-B7EA-E85721EF841D.md"
+    }
+  ],
+  "next": "ROOT_REREADS_FRESH_CUSTODY_AND_GATES_BEFORE_ANY_ACTION",
+  "externalEffectsAuthorized": false,
+  "e4Established": false,
+  "custodyTransferred": false,
+  "semanticOutcomeEstablished": false,
+  "completedAtUtc": "2026-08-14T13:05:03.000Z"
+}

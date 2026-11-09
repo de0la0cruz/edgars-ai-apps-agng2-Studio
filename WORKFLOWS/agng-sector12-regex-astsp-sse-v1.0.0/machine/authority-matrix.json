@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR12_AUTHORITY_MATRIX",
+  "rows": [
+    { "actor": "MINI/C0", "inspect": true, "implement": true, "query": true, "indexWrite": false, "candidateWrite": true, "publish": "EXISTING_AEN_ONLY", "approve": true },
+    { "actor": "MINI/G0", "inspect": true, "implement": "OPERATIONS_ONLY", "query": true, "indexWrite": true, "candidateWrite": true, "publish": "EXISTING_AEN_ONLY", "approve": true },
+    { "actor": "MINI/A0", "inspect": true, "implement": "AUDIT_FIX_PROPOSAL_ONLY", "query": true, "indexWrite": false, "candidateWrite": "AUDIT_OUTPUT_ONLY", "publish": "EXISTING_AEN_ONLY", "approve": true },
+    { "actor": "MINI_CHILD", "inspect": "TASK_SCOPED", "implement": "TASK_SCOPED", "query": true, "indexWrite": false, "candidateWrite": true, "publish": "SEPARATE_CURRENT_CHILD_PUBLICATION_CONTRACT", "approve": false },
+    { "actor": "AIR_COUNTERPART", "inspect": "CAPSULE_SCOPED", "implement": "ANCILLARY_ONLY", "query": "REPLICA_ONLY", "indexWrite": false, "candidateWrite": "RETURN_CAPSULE_ONLY", "publish": false, "approve": false },
+    { "actor": "RETRIEVAL_RESULT_OR_MODEL", "inspect": false, "implement": false, "query": false, "indexWrite": false, "candidateWrite": false, "publish": false, "approve": false }
+  ]
+}

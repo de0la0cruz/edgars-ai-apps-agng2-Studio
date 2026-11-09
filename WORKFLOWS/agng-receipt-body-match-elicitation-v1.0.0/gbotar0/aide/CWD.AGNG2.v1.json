@@ -1,0 +1,12 @@
+{
+  "schema": "AGNG_GBOTAR0_AIDE_CWD_V1",
+  "green": false,
+  "agng2": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2",
+  "mustCdAgng2BeforeNode": true,
+  "relativeWorkflowsFromGbotar0Cwd": "FORBIDDEN",
+  "lookMatch": "node /Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-receipt-body-match-elicitation-v1.0.0/scripts/look-match.mjs",
+  "openBody": "node /Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-receipt-body-match-elicitation-v1.0.0/scripts/open-body.mjs",
+  "seatBind": "node /Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-receipt-body-match-elicitation-v1.0.0/scripts/seat-bind.mjs",
+  "inventSecondOpener": false,
+  "citeWithoutBytes": "CITE_HASH_NOT_OPEN_BODY"
+}

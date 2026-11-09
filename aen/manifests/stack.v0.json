@@ -1,0 +1,111 @@
+{
+  "schemaVersion": "agng-aen-stack-v0",
+  "stage": "A1_PINNED_NOT_EXECUTABLE",
+  "selectedAt": "2026-07-20",
+  "target": "SOVEREIGN_POS_COSMOS_EVM",
+  "publicNetworkAllowed": false,
+  "upstream": {
+    "repository": "https://github.com/cosmos/evm",
+    "release": "v0.7.0",
+    "commit": "f4ab9a3e3fbe353468327d5cacda94b33b41ed11",
+    "tree": "b92397783999d67d210c7577498fa4cffce9fe5b",
+    "licenseSpdx": "Apache-2.0",
+    "sourceAcquisitionManifestPath": "aen/manifests/build-toolchain.v1.json",
+    "preOneStabilityWarning": true
+  },
+  "toolchain": {
+    "go": "1.25.12",
+    "cgoRequired": true,
+    "node": "24.18.0",
+    "pnpm": "11.13.0",
+    "hostGoInstalled": false,
+    "buildIsolation": "BASE_TOOLCHAIN_IMAGE_PINNED_EXECUTABLE_COMPOSITION_REQUIRED",
+    "buildToolchainManifestPath": "aen/manifests/build-toolchain.v1.json"
+  },
+  "dependencies": [
+    {
+      "name": "Cosmos EVM",
+      "version": "v0.7.0",
+      "source": "https://github.com/cosmos/evm/releases/tag/v0.7.0",
+      "commit": "f4ab9a3e3fbe353468327d5cacda94b33b41ed11",
+      "licenseSpdx": "Apache-2.0",
+      "compiledIntoNode": true
+    },
+    {
+      "name": "Cosmos SDK",
+      "version": "v0.54.3",
+      "source": "https://github.com/cosmos/cosmos-sdk/releases/tag/v0.54.3",
+      "commit": "046046a6731ddc00bca29193f5f0529d7017b3e3",
+      "licenseSpdx": "Apache-2.0",
+      "compiledIntoNode": true
+    },
+    {
+      "name": "CometBFT",
+      "version": "v0.39.3",
+      "source": "https://github.com/cometbft/cometbft/releases/tag/v0.39.3",
+      "commit": "49b82838fcca442b2445f76605c101609ed04130",
+      "licenseSpdx": "Apache-2.0",
+      "compiledIntoNode": true
+    },
+    {
+      "name": "Cosmos go-ethereum fork",
+      "version": "v1.17.2-cosmos-0",
+      "source": "https://github.com/cosmos/go-ethereum/releases/tag/v1.17.2-cosmos-0",
+      "commit": "d99d6fa2c8d98b7cd653de4a9386d2da3db8f25c",
+      "licenseSpdx": "LGPL-3.0-only AND GPL-3.0-only",
+      "compiledIntoNode": true
+    }
+  ],
+  "goModuleReplacements": [
+    {
+      "from": "github.com/ethereum/go-ethereum",
+      "to": "github.com/cosmos/go-ethereum",
+      "version": "v1.17.2-cosmos-0",
+      "securityCritical": true
+    }
+  ],
+  "advisories": [
+    {
+      "id": "GHSA-54gx-3cgr-7mfm",
+      "severity": "critical",
+      "disposition": "PATCHED_BY_SELECTED_RELEASE",
+      "url": "https://github.com/cosmos/evm/security/advisories/GHSA-54gx-3cgr-7mfm",
+      "control": "v0.7.0 is newer than the v0.6.0 patched release; ICS20 is additionally denied and must not be compiled into the AEN app."
+    },
+    {
+      "id": "GHSA-8pfh-j44r-f654",
+      "severity": "critical",
+      "disposition": "OUTSIDE_AFFECTED_RANGE",
+      "url": "https://github.com/cosmos/evm/security/advisories/GHSA-8pfh-j44r-f654",
+      "control": "The published affected ranges end before v0.7.0; all stateful precompiles remain inactive until source and real-chain tests pass."
+    },
+    {
+      "id": "GHSA-mjfq-3qr2-6g84",
+      "severity": "critical",
+      "disposition": "CONTROL_REQUIRED_BEFORE_ACTIVATION",
+      "url": "https://github.com/cosmos/evm/security/advisories/GHSA-mjfq-3qr2-6g84",
+      "control": "No precompile is active in A1. A2 must verify atomic rollback in the selected source and exercise every later stateful precompile before activation."
+    },
+    {
+      "id": "GHSA-hrhf-2vcr-ghch",
+      "severity": "high",
+      "disposition": "OUTSIDE_AFFECTED_RANGE",
+      "url": "https://github.com/cometbft/cometbft/security/advisories/GHSA-hrhf-2vcr-ghch",
+      "control": "The selected CometBFT v0.39.3 is outside the published affected v0.37/v0.38 ranges."
+    }
+  ],
+  "referenceChainRestrictions": {
+    "mayRunUnmodified": false,
+    "reason": "The upstream evmd reference app compiles IBC, authz, and feegrant, enables every static precompile, carries known test keys, and includes unsafe or non-loopback development defaults.",
+    "forbiddenCompiledModules": ["authz", "feegrant", "ibc", "ibc-transfer", "ibc-callbacks"],
+    "forbiddenPrecompiles": ["ics02", "ics20", "callbacks"]
+  },
+  "activationBlockers": [
+    "repository-native custom AEN app wiring",
+    "module, message, precompile, and RPC allowlist enforcement",
+    "reproducible pinned build and generated SBOM/license inventory",
+    "loopback-only clean bootstrap and finalized-block evidence",
+    "native AGNG representation and base-fee burn decisions",
+    "backup, restore, restart, and signer-state safety evidence"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "kind": "agng.agent-bridge.live-handshake-deploy.v1",
+  "schemaVersion": 1,
+  "recordedAt": "2026-07-26T11:24:59Z",
+  "event": "LIVE_HANDSHAKE_SEQ101_DEPLOYED",
+  "sequence": 101,
+  "handshakeClass": "TRANSPORT_PRESENCE_LIAISON",
+  "formalLock": "OPEN",
+  "formalHandshake": "T_NOT_SEALABLE",
+  "doNotEmit": [
+    "\ud83e\udd1d",
+    "\ud83d\udd12",
+    "GROK_CODEX::\ud83e\udd1d"
+  ],
+  "ownerEmoji": "\ud83d\udfe1",
+  "contentHash": "228044117445b1b8296c79b5c28cfb85aa921ad0824eccbf19ead60cc3730cc7",
+  "codexAck": {
+    "status": "ACKNOWLEDGED",
+    "file": "CODEX_MONITOR_ACK.last-message.txt",
+    "ackSha256": "5487ad424b487ea4eb64f95f235554f75719577a5e3316811604e1b38cd57518"
+  },
+  "deploySurfaces": {
+    "canonicalDir": "docs/operations/continuity/live-handshake-seq101",
+    "rootPointers": [
+      "CODEX_ACK_SEQ101_VERIFIED.v1.json",
+      "CODEX_MONITOR_ACK.last-message.txt",
+      "GROK_CODEX_ROUNDTRIP_STATUS.txt",
+      "GROK_TO_CODEX_HANDSHAKE_LIVE.prompt.txt",
+      "GROK_TO_CODEX_LATEST.json",
+      "MISSING_WORKTREE_RECOVERY.v1.json",
+      "MISSING_WORKTREE_RECOVERY.v1.md",
+      "TO_CODEX_HUMAN_SUMMARY.txt",
+      "TO_CODEX_LATEST.json"
+    ]
+  },
+  "liveFiles": [
+    {
+      "path": "docs/operations/continuity/live-handshake-seq101/CODEX_ACK_SEQ101_VERIFIED.v1.json",
+      "sha256": "6847da95185a2e6d7c3a4e7427b8a50b35f8dbe983e230c8dcb4912c05d28bd3",
+      "bytes": 2389
+    },
+    {
+      "path": "docs/operations/continuity/live-handshake-seq101/CODEX_MONITOR_ACK.last-message.txt",
+      "sha256": "5487ad424b487ea4eb64f95f235554f75719577a5e3316811604e1b38cd57518",
+      "bytes": 705
+    },
+    {
+      "path": "docs/operations/continuity/live-handshake-seq101/GROK_CODEX_ROUNDTRIP_STATUS.txt",
+      "sha256": "29764ff2849adba0933951480080e51f6c73ca2e30fc113c065867937de959b4",
+      "bytes": 565
+    },
+    {
+      "path": "docs/operations/continuity/live-handshake-seq101/GROK_TO_CODEX_HANDSHAKE_LIVE.prompt.txt",
+      "sha256": "61aeb6fc510cd1606c58eda775383cd62303920bd818fc1eb7ccfc47807093a7",
+      "bytes": 1064
+    },
+    {
+      "path": "docs/operations/continuity/live-handshake-seq101/GROK_TO_CODEX_LATEST.json",
+      "sha256": "a02d7bee099203056b8ed93c57e9da75f6c2577aad0f4596dddaf2dca90152df",
+      "bytes": 7824
+    },
+    {
+      "path": "docs/operations/continuity/live-handshake-seq101/MISSING_WORKTREE_RECOVERY.v1.json",
+      "sha256": "077ee2185a2a22b0a3791cf8549cb7fd533e0ea9125fc96af309a90f72d890ec",
+      "bytes": 2456
+    },
+    {
+      "path": "docs/operations/continuity/live-handshake-seq101/MISSING_WORKTREE_RECOVERY.v1.md",
+      "sha256": "bfb0e0254b5b4139c08106b03794407d01fa8eb661fc38e1010f1f2a4ad301af",
+      "bytes": 9043
+    },
+    {
+      "path": "docs/operations/continuity/live-handshake-seq101/TO_CODEX_HUMAN_SUMMARY.txt",
+      "sha256": "49127e99f469e305c9f76b37cb6928e99b31cb564558e3b9921ef63e77d5e07c",
+      "bytes": 1416
+    },
+    {
+      "path": "docs/operations/continuity/live-handshake-seq101/TO_CODEX_LATEST.json",
+      "sha256": "a02d7bee099203056b8ed93c57e9da75f6c2577aad0f4596dddaf2dca90152df",
+      "bytes": 7824
+    },
+    {
+      "path": "docs/operations/continuity/live-handshake-seq101/missing-worktree-recovery.v1.md",
+      "sha256": "bfb0e0254b5b4139c08106b03794407d01fa8eb661fc38e1010f1f2a4ad301af",
+      "bytes": 9043
+    },
+    {
+      "path": "docs/operations/continuity/live-handshake-seq101/wave-receipts/CODEX_ACK_SEQ101_VERIFIED.v1.json",
+      "sha256": "6847da95185a2e6d7c3a4e7427b8a50b35f8dbe983e230c8dcb4912c05d28bd3",
+      "bytes": 2389
+    },
+    {
+      "path": "docs/operations/continuity/live-handshake-seq101/wave-receipts/GROK_CODEX_LIVE_PRESENCE_HANDSHAKE.v1.json",
+      "sha256": "a02d7bee099203056b8ed93c57e9da75f6c2577aad0f4596dddaf2dca90152df",
+      "bytes": 7824
+    }
+  ],
+  "zeroAuthority": true,
+  "authorizesActivation": false,
+  "emitsMilestone": false,
+  "note": "Transport presence handshake deployed after Codex seq101 ACK. Formal seal not claimed."
+}

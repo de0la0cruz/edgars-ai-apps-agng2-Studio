@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR12_OWNER_AUTHORIZATION_DRAFT",
+  "status": "INERT_TEMPLATE_NOT_AUTHORIZATION",
+  "ownerDecisionRequired": true,
+  "authorizedPackageManifestSha256": "HOST_FILL_AFTER_PACKAGE_VERIFICATION",
+  "authorizedRepositoryRoot": "HOST_FILL_EXACT_PATH",
+  "authorizedCorpusRoot": "HOST_FILL_EXACT_READ_ONLY_PATH",
+  "authorizedRuntimeRoot": "HOST_FILL_EXACT_LOCAL_PATH",
+  "networkEffects": {
+    "ollamaInstall": false,
+    "embeddingModelPull": false,
+    "approvedModelAndDigest": null
+  },
+  "localEffects": {
+    "copyIntoWorkflows": false,
+    "additiveMigration": false,
+    "derivedIndexWrite": false,
+    "instructionFileUpdate": false,
+    "currentSessionInjection": false,
+    "aenActivation": false
+  },
+  "sourceRegistryMutation": false,
+  "sourceCorpusMutation": false,
+  "externalDeploymentPublicationSigningBroadcast": false,
+  "expiresAtUtc": "HOST_FILL",
+  "ownerSignature": "HOST_FILL_THROUGH_CURRENT_OWNER_AUTHORIZATION_MECHANISM"
+}

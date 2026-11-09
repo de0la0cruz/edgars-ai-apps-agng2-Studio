@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "2.0",
+  "documentClass": "SECTOR13_CONSTITUTIONAL_STACK",
+  "protocol": "AGNG-SECTOR13-G-RAG-OP-CONSTITUTIONAL/2.0.0",
+  "status": "REPLACEMENT_CANDIDATE_NOT_ACTIVE",
+  "host": "MINI",
+  "components": [
+    {
+      "id": "NEO4J",
+      "title": "Constitutional Truth Engine",
+      "required": true,
+      "plane": "ADMITTED_GRAPH_STATE",
+      "selection": "Neo4j 5.26 LTS Community, digest-pinned at installation",
+      "mayPromoteCanon": false
+    },
+    {
+      "id": "LLAMAINDEX",
+      "title": "Constitutional Abstraction Layer",
+      "required": true,
+      "plane": "TYPED_TRANSLATION_AND_RETRIEVAL",
+      "selection": "LlamaIndex PropertyGraphIndex with Neo4jPropertyGraphStore",
+      "llmPathExtraction": "DISABLED"
+    },
+    {
+      "id": "LANGGRAPH",
+      "title": "Constitutional Execution Plane",
+      "required": true,
+      "plane": "STATEFUL_ORCHESTRATION",
+      "selection": "LangGraph StateGraph with local SQLite checkpointer"
+    },
+    {
+      "id": "APACHE_SPARK",
+      "title": "Constitutional Catalysis Engine",
+      "required": true,
+      "plane": "DISCRETE_BATCH_COMPUTE",
+      "selection": "Apache Spark 3.5.7 local mode, bounded cores and memory",
+      "notTheSameAs": "RASE_SPARK_CAPSULE"
+    },
+    {
+      "id": "PYDANTIC_LINKML",
+      "title": "Constitutional Schema & Type Guard",
+      "required": true,
+      "plane": "SCHEMA_AUTHORITY",
+      "selection": "LinkML source schema plus strict generated/runtime Pydantic v2 models"
+    },
+    {
+      "id": "OLLAMA_MLX",
+      "title": "Constitutional Inference Engine",
+      "required": true,
+      "plane": "LOCAL_INFERENCE_AND_DENSE_KERNELS",
+      "selection": "Loopback-only Ollama plus Apple MLX",
+      "network": "127.0.0.1_ONLY"
+    },
+    {
+      "id": "DELTA_LAKE",
+      "title": "Constitutional Storage Ledger",
+      "required": true,
+      "plane": "TEMPORAL_PROCESSING_LEDGER",
+      "selection": "Delta Lake 3.3.x over local Parquet with Spark 3.5.7",
+      "rejectedAlternative": "Apache Iceberg"
+    },
+    {
+      "id": "LANCEDB",
+      "title": "Constitutional Vector Cache",
+      "required": true,
+      "plane": "REBUILDABLE_VECTOR_CACHE",
+      "selection": "Embedded LanceDB on local APFS",
+      "rejectedAlternative": "Qdrant"
+    }
+  ],
+  "resolution": {
+    "exactPythonLockRequiredBeforeActivation": true,
+    "wheelHashesRequiredBeforeActivation": true,
+    "neo4jImageDigestRequiredBeforeActivation": true,
+    "ollamaModelDigestRequiredBeforeActivation": true,
+    "sparkScalaConnectorCompatibilityRequiredBeforeActivation": true
+  },
+  "forbidden": [
+    "COMPONENT_BYPASS",
+    "DIRECT_AGENT_NEO4J_WRITE",
+    "DIRECT_AGENT_DELTA_WRITE",
+    "DIRECT_AGENT_LANCEDB_WRITE",
+    "REMOTE_OLLAMA_BIND",
+    "AIR_TRUTH_STORE_REPLICA",
+    "AUTO_CANON_PROMOTION"
+  ]
+}

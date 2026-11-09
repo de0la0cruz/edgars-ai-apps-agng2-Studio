@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/actuation-receipt-encoding-failure.v1.json",
+  "title": "Native actuator emergency receipt-encoding failure record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "terminal", "errorCode", "actuationOutcomeEstablished", "semanticOutcomeEstablished", "custodyTransferred"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "AGNG_COMPUTER_USE_ACTUATION_RECEIPT_ENCODING_FAILURE"},
+    "terminal": {"const": "ACTUATION_RECEIPT_ENCODING_FAILED_QUERY_BROKER"},
+    "errorCode": {"const": "RECEIPT_ENCODING_FAILED"},
+    "actuationOutcomeEstablished": {"const": false},
+    "semanticOutcomeEstablished": {"const": false},
+    "custodyTransferred": {"const": false}
+  }
+}

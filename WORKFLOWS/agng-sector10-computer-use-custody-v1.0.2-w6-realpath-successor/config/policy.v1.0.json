@@ -1,0 +1,90 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR10_POLICY",
+  "protocol": "AGNG-SECTOR10-COMPUTER-USE-CUSTODY/1.0.0",
+  "status": "CANDIDATE_NOT_ACTIVE",
+  "writeForward": true,
+  "defaultEnforcementLevel": "OBSERVED_ONLY",
+  "activationRequires": [
+    "CURRENT_AEN_TASK_AND_CUSTODY",
+    "THREE_ROOT_PACKAGE_VERIFICATION",
+    "SHADOW_PROOF",
+    "RECOVERY_PROOF",
+    "THREE_INDEPENDENT_ROOT_KEY_ATTESTATIONS",
+    "AEN_APPROVAL_RECEIPT_BOUND",
+    "RESOURCE_SPECIFIC_BYPASS_EVIDENCE",
+    "FRESH_OWNER_CUTOVER"
+  ],
+  "conflictRules": {
+    "readRead": "COMPATIBLE",
+    "readWrite": "CONFLICT_UNLESS_RESOURCE_PROVES_SNAPSHOT_READ",
+    "writeWrite": "CONFLICT_UNLESS_EXACT_DISJOINT_SUBRESOURCES",
+    "guiActuate": "EXCLUSIVE_WITH_ALL_GUI_ACTUATE",
+    "guiObserve": "MAY_OVERLAP_BUT_CANNOT_ESTABLISH_POSTSTATE",
+    "pasteboardWrite": "EXCLUSIVE",
+    "terminalWrite": "EXCLUSIVE_PER_TERMINAL",
+    "externalEffect": "EXCLUSIVE_PER_EXACT_REQUEST"
+  },
+  "priority": {
+    "ownerPhysicalInput": 1000,
+    "recoveryReconciliation": 900,
+    "activeExternalEffectReadback": 800,
+    "criticalPathWithDeadline": 600,
+    "normal": 400,
+    "background": 200,
+    "agingEnabled": true,
+    "higherPriorityReassignsActiveFence": false,
+    "ownerInputAbortsGuiEmission": true,
+    "holderNotificationTransport": "SECTOR9_NONAUTHORITY"
+  },
+  "gui": {
+    "initialCapacity": 1,
+    "singleAquaSession": true,
+    "requireConsoleUserMatch": true,
+    "requireFrontmostApplication": true,
+    "requireFocusedWindow": true,
+    "requireWindowFingerprint": true,
+    "requireDisplayRevision": true,
+    "tagSyntheticEventsWithLeaseFence": true,
+    "pauseOnUntaggedHumanInput": false,
+    "abortOnUntaggedHumanInput": true,
+    "abortOnFocusMismatch": true,
+    "eventTapFailure": "FAIL_CLOSED",
+    "screenshotEvidenceMayContainSecrets": true
+  },
+  "pasteboard": {
+    "interAgentBusAllowed": false,
+    "fallbackOnly": false,
+    "liveMutationImplemented": false,
+    "requiresGuiLease": true,
+    "requiresPasteboardLease": true,
+    "requireCustomUti": true,
+    "requireNonce": true,
+    "requireChangeCount": true,
+    "requireDigest": true,
+    "restoreOnlyIfStillOwner": true
+  },
+  "tcc": {
+    "brokerReceivesTcc": false,
+    "stableActuatorIdentityRequired": true,
+    "ownerManualGrantRequired": true,
+    "databaseMutationAllowed": false,
+    "automaticResetAllowed": false,
+    "leastPrivilegePerCapability": true
+  },
+  "externalEffects": {
+    "authorizedBySector10": false,
+    "sector10LeaseCanSatisfyE4": false,
+    "sector10GreenCanUnparkSurface": false,
+    "unknownOutcomeRequiresQuarantine": true
+  },
+  "deferredByDefault": [
+    "ENDPOINT_SECURITY_SYSTEM_EXTENSION",
+    "NETWORK_EXTENSION_OR_PF_CHANGE",
+    "DTRACE_OR_SIP_REDUCTION",
+    "FULL_VM_MIGRATION",
+    "SANDBOX_EXEC_PROFILE",
+    "KEYSTROKE_TRANSCRIPTING",
+    "AUTOMATIC_GIT_COMMIT"
+  ]
+}

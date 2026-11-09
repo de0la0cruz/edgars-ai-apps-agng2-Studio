@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/close-command.v1.json",
+  "title": "Executable Sector 10 CLOSE payload",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["leaseId", "rootId", "endpointId", "outcome", "readbackId", "readbackReceiptSha256"],
+  "properties": {
+    "leaseId": {"type": "string", "pattern": "^lease_[0-9a-f]{32}$"},
+    "rootId": {"enum": ["A0", "C0", "G0"]},
+    "endpointId": {"type": "string", "pattern": "^[A-Za-z][A-Za-z0-9:/.?&=_+-]{1,1023}$"},
+    "outcome": {"enum": ["LOCAL_POSTSTATE_ESTABLISHED", "KNOWN_NONCOMMIT", "COMMITTED"]},
+    "readbackId": {"type": "string", "pattern": "^readback_[0-9a-f]{32}$"},
+    "readbackReceiptSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  }
+}

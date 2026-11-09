@@ -1,0 +1,237 @@
+{
+  "cleanup_verified": true,
+  "duration_api_ms": 15970,
+  "elapsed_seconds": 16.14,
+  "error_codes": [],
+  "finish_reason": "stop",
+  "format_repair_performed": false,
+  "formatter_schema_errors": 0,
+  "generation_profile": {
+    "api_provider": "firstParty",
+    "auth_method": "claude.ai",
+    "budget_usd_list": 2,
+    "builtin_plugins": [
+      "cc-plugin-agents-md",
+      "cc-plugin-plugin-authoring"
+    ],
+    "cli": {
+      "bytes": 275988512,
+      "path": "/Users/edgardelacruz/Library/Application Support/agng2 Studio/runtime/npm/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe",
+      "sha256": "6b5ec691195e551b02c41df9f7d723f4ea61eaa03c2df90acefe3736f1aeb620",
+      "version": "2.1.312"
+    },
+    "disable_slash_commands": true,
+    "dynamic_schema_rule": "Exact GeneratedCandidate template plus host quote-ID enum at $defs.GeneratedClaim.properties.evidence_ids.items.enum.",
+    "effort": "high",
+    "environment_controls": {
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "8192",
+      "CLAUDE_CODE_MAX_RETRIES": "0",
+      "DISABLE_AUTOUPDATER": "1"
+    },
+    "environment_keys": [
+      "PATH",
+      "HOME",
+      "USER",
+      "LOGNAME",
+      "SHELL",
+      "TMPDIR",
+      "LANG"
+    ],
+    "generation_schema_template_sha256": "416ece7a89c27f81b4170fb1310c63861add97f8b06231642d8249b3ad037bc7",
+    "input_limit_bytes": 131072,
+    "managed_policy_guard": {
+      "contents_read": false,
+      "paths": [
+        "/Library/Application Support/ClaudeCode/managed-settings.json",
+        "/Library/Application Support/ClaudeCode/managed-settings.d",
+        "/Library/Application Support/ClaudeCode/managed-mcp.json",
+        "/Library/Managed Preferences/edgardelacruz/com.anthropic.claudecode.plist",
+        "/Library/Managed Preferences/com.anthropic.claudecode.plist",
+        "/Users/edgardelacruz/.claude/remote-settings.json"
+      ],
+      "policy_overrides": false,
+      "present": false,
+      "rule": "all-known-pinned-macos-policy-paths-absent-v1"
+    },
+    "max_format_repairs": 1,
+    "max_model_messages": 2,
+    "max_output_tokens": 8192,
+    "max_total_output_tokens": 16384,
+    "max_turns": 2,
+    "mcp_servers": [],
+    "model_id": "claude-opus-5-5",
+    "no_chrome": true,
+    "no_session_persistence": true,
+    "output_format": "stream-json",
+    "output_limit_bytes": 1048576,
+    "permission_mode": "dontAsk",
+    "permission_prompts": "none",
+    "provider": "anthropic_claude_cli",
+    "remote_identity_scope": "Hosted service model identifier, not a pinned weight snapshot.",
+    "reported_cli_turns": [
+      2,
+      3
+    ],
+    "retries": 0,
+    "role": "generation_and_revision",
+    "safe_mode": true,
+    "schema": "cerg-studio-claude-generation-profile-v1",
+    "schema_repair_rule": "One evidenced formatter schema correction; preserve schema-valid text, kind, evidence IDs, claim positions and limitations.",
+    "setting_sources": [],
+    "shared_transport": {
+      "bytes": 27889,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/WORKFLOWS/agng-sector26-cerg-studio-runtime-v1.3.2/src/cerg_studio/claude_review.py",
+      "sha256": "b58a2cdb37e4cac4faa168f44eeee4609fc9b0f7b4da73ef3ff5787ea391df8a"
+    },
+    "subscription_type": "max",
+    "system_prompt_sha256": "12695c162fe5418eaa3327669a8e7db299cf79dfe41e30078c835b60d826440b",
+    "timeout_seconds": 540,
+    "tools": [
+      "StructuredOutput"
+    ],
+    "verbose": true
+  },
+  "invocation": {
+    "bytes": 9067,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-3ee7bd60c1b6bdc28eb9e4dfa4658671/revision.0.claude-generation.invocation.json",
+    "sha256": "204f15bd282b1407decb08daa986db07eee6774fa0a9016bd4a62015ae3c5d6b"
+  },
+  "leader_reaped": true,
+  "model_id": "claude-opus-5-5",
+  "model_messages": 1,
+  "provider": "anthropic_claude_cli",
+  "reported_cli_turns": 2,
+  "same_process_group": true,
+  "schema_identity": {
+    "evidence_ids": [
+      "D1Q001",
+      "D1Q002",
+      "D1Q003",
+      "D1Q004",
+      "D1Q005",
+      "D1Q006",
+      "D1Q007",
+      "D1Q008",
+      "D1Q009",
+      "D1Q010",
+      "D1Q011",
+      "D1Q012",
+      "D1Q013",
+      "D1Q014",
+      "D1Q015",
+      "D1Q016",
+      "D1Q017",
+      "D2Q001",
+      "D2Q002",
+      "D2Q003",
+      "D2Q004",
+      "D2Q005",
+      "D2Q006",
+      "D2Q007",
+      "D2Q008",
+      "D2Q009",
+      "D2Q010",
+      "D2Q011",
+      "D2Q012",
+      "D2Q013",
+      "D2Q014",
+      "D2Q015",
+      "D2Q016",
+      "D2Q017",
+      "D2Q018",
+      "D2Q019",
+      "D2Q020",
+      "D2Q021",
+      "D2Q022",
+      "D3Q001",
+      "D3Q002",
+      "D3Q003",
+      "D3Q004",
+      "D3Q005",
+      "D3Q006",
+      "D3Q007",
+      "D3Q008",
+      "D3Q009",
+      "D3Q010",
+      "D3Q011",
+      "D3Q012",
+      "D3Q013",
+      "D3Q014",
+      "D3Q015",
+      "D3Q016",
+      "D4Q001",
+      "D4Q002",
+      "D4Q003",
+      "D4Q004",
+      "D4Q005",
+      "D4Q006",
+      "D4Q007",
+      "D4Q008",
+      "D4Q009",
+      "D4Q010",
+      "D4Q011",
+      "D4Q012"
+    ],
+    "sha256": "16df4cb1b5f771083a9815d71ec7952d52944fd85b6bca84adc78027c011c98d",
+    "template_sha256": "416ece7a89c27f81b4170fb1310c63861add97f8b06231642d8249b3ad037bc7"
+  },
+  "stderr_eof": true,
+  "stdout_eof": true,
+  "text": "{\n  \"alternative\": {\n    \"evidence_ids\": [\n      \"D3Q009\",\n      \"D2Q017\",\n      \"D1Q007\"\n    ],\n    \"kind\": \"INFERENCE\",\n    \"text\": \"A different reading is possible. Calder's survey (R06) describes a broad sense of evil that covers bad states as well as wrongdoing, and it separates natural evil from moral evil. On that basis, the calamity in Isaiah 45 (H08) and the human troubles in Hesiod's Pandora story (H02) could count as evil in the broad, natural sense. This would group them with suffering rather than with especially grave moral wrongdoing, without turning either into moral wickedness.\"\n  },\n  \"claims\": [\n    {\n      \"evidence_ids\": [\n        \"D4Q003\",\n        \"D4Q004\",\n        \"D4Q005\"\n      ],\n      \"kind\": \"PARAPHRASE\",\n      \"text\": \"The H09 brief says AHD traces god through Germanic *gudam and gheu(ə)-, and evil through Germanic *ubilaz and wap-. It calls these separate reconstructed lexical families. It states that no common ancestry between God and evil follows from these entries, and that word-family reconstruction is not divine genealogy.\"\n    },\n    {\n      \"evidence_ids\": [\n        \"D2Q017\",\n        \"D2Q018\"\n      ],\n      \"kind\": \"PARAPHRASE\",\n      \"text\": \"The H08 brief reports that Isaiah 45 places light/darkness and prosperity/calamity under divine agency, and that the NAB translates the pair as weal/woe. It warns against silently replacing calamity/woe with moral wickedness. It also says to keep the ancient verse separate from the modern Catholic note.\"\n    }\n  ],\n  \"counterpressure\": {\n    \"evidence_ids\": [\n      \"D1Q001\",\n      \"D1Q017\",\n      \"D1Q012\",\n      \"D3Q010\",\n      \"D3Q015\",\n      \"D3Q016\"\n    ],\n    \"kind\": \"INFERENCE\",\n    \"text\": \"Any comparison is limited by what these records are. The poetic-and-Mesopotamian genealogies file says its sources were summarized by research agents and are not original-page excerpts. The ORACC Enki/Ea page (H04) was read only through search-index excerpts. The Enki and Ninmaḫ translation (H03) has gaps and uncertain readings. Calder (R06) records disagreement that prevents treating any one theory as final. The onion-service searches followed zero links and are not admitted as historical evidence.\"\n  },\n  \"limitations\": [\n    \"All four selected files describe their contents as summaries written by research agents, not excerpts from the original pages, so the original wording of Hesiod, Isaiah, the Quran, Augustine, Nietzsche and the other works cannot be checked against these passages.\",\n    \"The four onion-service searches were bounded discovery only: zero result links were followed, the Ahmia normalized text is partial, and no discovery claim is admitted as historical evidence.\",\n    \"Several dates are left unsettled. The Hesiod translation page does not independently settle the Theogony's composition date. The date of the Enki/Ea merger is explicitly unclear. The suggested final editing range for biblical texts is explicitly approximate.\",\n    \"In the H06 brief, the hypothesized southern origin of Yahweh and the timing of differentiation from neighboring traditions remain uncertain or debated, and the precise etymology of the divine name is not settled.\",\n    \"The briefs do not decide which metaphysical account is true. Comparing the texts establishes only how their claims differ, and Calder's survey records competing views rather than one established final account.\",\n    \"The H07 brief says later Jewish and Christian developments are diverse and that Hayes's lecture is not an exhaustive genealogy of Satan, demons or all explanations of evil.\"\n  ],\n  \"summary\": {\n    \"evidence_ids\": [\n      \"D4Q003\",\n      \"D4Q005\",\n      \"D1Q003\",\n      \"D1Q005\",\n      \"D2Q021\",\n      \"D2Q017\",\n      \"D2Q018\",\n      \"D3Q009\"\n    ],\n    \"kind\": \"INFERENCE\",\n    \"text\": \"Read together, the four briefs keep separate kinds of claim. AHD word histories (H09) are reconstructed lexical families. Hesiod's Theogony (H01) gives a particular poetic parentage. Surah Al-Ikhlas (R08) and Isaiah 45 (H08) are scriptural claims about divine identity and agency. Calder's survey (R06) is a philosophical analysis of the concept of evil. The briefs repeatedly warn against turning one kind of claim into another.\"\n  }\n}\n",
+  "token_usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 54947,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 54947,
+    "cache_read_input_tokens": 1713,
+    "fallback_credit": null,
+    "inference_geo": "global",
+    "input_tokens": 2,
+    "iterations": [],
+    "output_tokens": 2017,
+    "output_tokens_details": {
+      "thinking_tokens": 465
+    },
+    "server_tool_use": {
+      "web_fetch_requests": 0,
+      "web_search_requests": 0
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  },
+  "total_cost_usd_list": 0.48026660000000004,
+  "transport_artifacts": [
+    {
+      "bytes": 132965,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-3ee7bd60c1b6bdc28eb9e4dfa4658671/revision.0.claude-generation.request.json",
+      "sha256": "21eea84ad6e81bd00da3c2713ced14a7c2fdc55d02d886119b43a1bdbf0b2892"
+    },
+    {
+      "bytes": 9067,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-3ee7bd60c1b6bdc28eb9e4dfa4658671/revision.0.claude-generation.invocation.json",
+      "sha256": "204f15bd282b1407decb08daa986db07eee6774fa0a9016bd4a62015ae3c5d6b"
+    },
+    {
+      "bytes": 411,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-3ee7bd60c1b6bdc28eb9e4dfa4658671/revision.0.claude-generation.transport.json",
+      "sha256": "95d9f9715d65a9a3aa5112544ec1d4eed095e9b33eb1a7b42aff66504a0a1256"
+    },
+    {
+      "bytes": 21531,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-3ee7bd60c1b6bdc28eb9e4dfa4658671/revision.0.claude-generation.stdout.jsonl",
+      "sha256": "2e5fe1e2ae468acabec245c56eda712e3b01ff09ad7bde2b8a8d4dbba42ccae8"
+    },
+    {
+      "bytes": 336,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-3ee7bd60c1b6bdc28eb9e4dfa4658671/revision.0.claude-generation.stderr.raw",
+      "sha256": "993096d26345f24e2b52e7760e0c83294e1ce77634ed725b6940461c69def1ee"
+    },
+    {
+      "bytes": 70,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-3ee7bd60c1b6bdc28eb9e4dfa4658671/revision.0.claude-generation.started.json",
+      "sha256": "e61b602b2b795b9b6d5550cdd2715084e2059c946fd6c77d6ea39af54d5727db"
+    }
+  ]
+}

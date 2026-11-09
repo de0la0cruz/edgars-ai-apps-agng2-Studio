@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR11_INSTALLATION_PLAN",
+  "protocol": "AGNG-SECTOR11-DUAL-HOST-MIRROR/1.0.0",
+  "status": "CANDIDATE_REQUIRES_HOST_PROOF_AND_AEN_ADMISSION",
+  "sector": 11,
+  "priority": "METHODOLOGICAL_CRITICAL_PATH",
+  "predecessors": [
+    "AGNG-SECTOR9-PEER-FABRIC/1.0.0",
+    "AGNG-SECTOR10-COMPUTER-USE-CUSTODY/1.0.0",
+    "AEN-TRIAD/1.0.0"
+  ],
+  "offices": {
+    "C0": "SOURCE_AND_CANONICAL_EXECUTION_LEAD",
+    "G0": "INSTALLATION_AND_OPERATIONS_LEAD",
+    "A0": "INDEPENDENT_AUDIT_LEAD"
+  },
+  "phases": [
+    {
+      "id": "S11-P0",
+      "name": "PACKAGE_VERIFICATION",
+      "requires": ["MANIFEST_MATCH", "TESTS_GREEN", "NO_SECRET_FILES"],
+      "terminal": "PACKAGE_VERIFIED_CANDIDATE_NOT_ACTIVE"
+    },
+    {
+      "id": "S11-P1",
+      "name": "DUAL_HOST_BINDING",
+      "requires": ["MINI_HOST_PROOF", "AIR_HOST_PROOF", "SAME_SIX_CHILD_IDS", "NINE_LIVE_SESSIONS_PER_HOST"],
+      "terminal": "TOPOLOGY_BOUND_NOT_ACTIVE"
+    },
+    {
+      "id": "S11-P2",
+      "name": "PRIVATE_TRANSPORT_AND_ROOT_KEYS",
+      "requires": ["PINNED_SSH_HOST_KEYS", "FORCED_COMMAND", "NO_FORWARDING", "SIX_ROOT_PAIR_PUBLIC_KEYS"],
+      "terminal": "ROOT_TRANSPORT_PROVED_NOT_ACTIVE"
+    },
+    {
+      "id": "S11-P3",
+      "name": "AEN_ADOPTION",
+      "requires": ["CURRENT_EPOCH_AND_FENCE", "OWNER_AUTHORIZATION_DIGEST", "TRIAD_REVIEW", "TOPOLOGY_AND_TRUST_PUBLICATION"],
+      "terminal": "ROOTS_ONLY_ACTIVATION_RECORD"
+    },
+    {
+      "id": "S11-P4",
+      "name": "PEACH_ROOT_LAUNCH",
+      "requires": ["AIR_A0_ADOPTION", "AIR_C0_ADOPTION", "AIR_G0_ADOPTION", "THREE_ROUND_TRIPS", "OUTAGE_RECOVERY"],
+      "terminal": "ROOT_MIRROR_FABRIC_GREEN"
+    },
+    {
+      "id": "S11-P5",
+      "name": "CHILD_MIGRATION_AND_ACTIVATION",
+      "requires": ["EXACT_SIX_CHILD_AEN_ADOPTION", "TWELVE_CHILD_PAIR_KEYS", "ALL_ENDPOINT_TRUST_REGISTRY", "PAIRWISE_SMOKE_TESTS"],
+      "terminal": "EIGHTEEN_ENDPOINT_FABRIC_GREEN"
+    },
+    {
+      "id": "S11-P6",
+      "name": "MEASURED_CUTOVER",
+      "requires": ["DUAL_HOST_BEATS_OR_COMPLEMENTS_BASELINE", "NO_AUTHORITY_VIOLATIONS", "NO_MODEL_KEEPALIVE_TURNS"],
+      "terminal": "SECTOR11_CANONICAL_MODUS_OPERANDI"
+    }
+  ],
+  "externalSurfaceEffectsAuthorizedByThisPlan": false,
+  "ownerApprovalEmbedded": false
+}

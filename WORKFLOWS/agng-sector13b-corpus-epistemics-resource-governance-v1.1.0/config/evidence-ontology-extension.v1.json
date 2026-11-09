@@ -1,0 +1,76 @@
+{
+  "schema": "agng.sector13b.evidence-ontology-extension.v1",
+  "canonical_authority_default": false,
+  "classes": [
+    {
+      "id": "CORPUS_WITNESS_METADATA",
+      "meaning": "Digest-bound identity, edition, language or translation metadata for a source witness.",
+      "may_be_primary_evidence": false
+    },
+    {
+      "id": "SOURCE_EXPLICIT_CONCEPT_RELATION",
+      "meaning": "A concept relation explicitly stated at reconstructable source spans.",
+      "may_be_primary_evidence": true
+    },
+    {
+      "id": "EXTERNAL_REFERENCE",
+      "meaning": "A frozen cited external scheme or scholarly reference; separate from project source/canon.",
+      "may_be_primary_evidence": false
+    },
+    {
+      "id": "MODEL_PROPOSED_CONCEPT_MAPPING",
+      "meaning": "A model-bound concept-sense or cross-lingual mapping candidate.",
+      "may_be_primary_evidence": false
+    },
+    {
+      "id": "SOURCE_EXPLICIT_ARGUMENT_RELATION",
+      "meaning": "An argument relation explicitly expressed by the cited source language.",
+      "may_be_primary_evidence": true
+    },
+    {
+      "id": "EDITORIAL_ARGUMENT_ANNOTATION",
+      "meaning": "A named human/editorial argument annotation with provenance.",
+      "may_be_primary_evidence": false
+    },
+    {
+      "id": "ARGUMENT_RELATION_CANDIDATE",
+      "meaning": "A deterministic or model-generated argument relation proposal.",
+      "may_be_primary_evidence": false
+    },
+    {
+      "id": "DERIVED_NAVIGATION_ONLY",
+      "meaning": "A summary or hierarchy node usable for navigation but not in place of source evidence.",
+      "may_be_primary_evidence": false
+    },
+    {
+      "id": "RELATION_UNKNOWN",
+      "meaning": "Available evidence does not settle the relation.",
+      "may_be_primary_evidence": false
+    }
+  ],
+  "mapping_statuses": [
+    "SOURCE_EXPLICIT_MAPPING",
+    "EDITORIAL_MAPPING",
+    "EXTERNAL_REFERENCE_MAPPING",
+    "MODEL_PROPOSED_MAPPING",
+    "OWNER_ADMITTED_INTERPRETIVE_MAPPING",
+    "RELATION_UNKNOWN"
+  ],
+  "argument_statuses": [
+    "SOURCE_EXPLICIT_ARGUMENT_RELATION",
+    "EDITORIAL_ARGUMENT_ANNOTATION",
+    "ARGUMENT_RELATION_CANDIDATE",
+    "RELATION_UNKNOWN"
+  ],
+  "forbidden_promotions": [
+    "EXTERNAL_REFERENCE->SOURCE_EXPLICIT_CONCEPT_RELATION",
+    "MODEL_PROPOSED_CONCEPT_MAPPING->SOURCE_EXPLICIT_CONCEPT_RELATION",
+    "ARGUMENT_RELATION_CANDIDATE->SOURCE_EXPLICIT_ARGUMENT_RELATION_WITHOUT_EXACT_SOURCE_RELATIONAL_EVIDENCE",
+    "DERIVED_NAVIGATION_ONLY->SOURCE_EXPLICIT",
+    "SSE_RESONANCE_HYPOTHESIS->HISTORICAL_INFLUENCE",
+    "TRANSLATION_EQUIVALENT->GLOBAL_IDENTITY",
+    "G0_ADMITTED_STATE->PHILOSOPHICAL_TRUTH"
+  ],
+  "owl_same_as_for_interpretive_mapping": "FORBIDDEN_BY_DEFAULT",
+  "unknown_is_positive_remainder": true
+}

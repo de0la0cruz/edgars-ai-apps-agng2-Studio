@@ -1,0 +1,35 @@
+#!/usr/bin/env node
+
+import fs from "node:fs";
+import path from "node:path";
+import {
+  atomicWriteJson, createOnceBytes, ensureDirectory, fail, handshakeCustodyGateStatus,
+  parseJsonFile, regular, resolveBeneath, scanNoSecrets, sha256, shaFile, validateConfig,
+  validateExecutionResult, validateSidecar, writeSidecar
+} from "./common.mjs";
+
+const argument = (name) => { const index = process.argv.indexOf(name); return index >= 0 ? process.argv[index + 1] : undefined; };
+const configFile = argument("--config"); const messageSha = argument("--message-sha256"); const resultReferenceFile = argument("--result-reference");
+if (!configFile || !/^[0-9a-f]{64}$/.test(messageSha || "") || !resultReferenceFile) { process.stderr.write("usage: complete-ready-item.mjs --config <json> --message-sha256 <sha> --result-reference <json>\n"); process.exit(2); }
+
+function inside(candidate, root) { const resolved = fs.realpathSync(candidate); const base = fs.realpathSync(root); return resolved === base || resolved.startsWith(`${base}${path.sep}`); }
+
+try {
+  const configPath = path.resolve(configFile); const config = validateConfig(parseJsonFile(configPath), configPath); const stateRoot = resolveBeneath(config.controlRoot, config.paths.stateRoot, "stateRoot"); const claimDirectory = path.join(stateRoot, "claimed", `${messageSha}.claim`); const completedDirectory = path.join(stateRoot, "completed", `claim.${messageSha}`); const resultBytes = fs.readFileSync(path.resolve(resultReferenceFile)); scanNoSecrets(resultBytes.toString("utf8"), resultReferenceFile); const result = validateExecutionResult(parseJsonFile(path.resolve(resultReferenceFile)));
+  if (fs.existsSync(completedDirectory)) { const existing = path.join(completedDirectory, "execution-result-reference.json"); if (fs.existsSync(existing) && fs.readFileSync(existing).equals(resultBytes)) { process.stdout.write(`${JSON.stringify({ status: "IDENTICAL_COMPLETION_ALREADY_SEALED", endpointId: config.endpointId, messageSha256: messageSha, completedDirectory }, null, 2)}\n`); process.exit(0); } fail("completed claim exists with different result bytes"); }
+  const workItemPath = path.join(claimDirectory, "work-item.json"); const claimPath = path.join(claimDirectory, "claim.json"); const readyDigest = validateSidecar(workItemPath, `${workItemPath}.sha256`); const claimDigest = validateSidecar(claimPath, `${claimPath}.sha256`); const item = parseJsonFile(workItemPath); const claim = parseJsonFile(claimPath);
+  if (item.messageSha256 !== messageSha || claim.messageSha256 !== messageSha || claim.readyItemSha256 !== readyDigest || result.endpointId !== config.endpointId || result.messageId !== item.messageId || result.messageSha256 !== messageSha || result.semanticIdempotencyKey !== item.semanticIdempotencyKey || result.correlationId !== item.correlationId || result.executionId !== claim.executionId) fail("result does not match claimed work identity");
+  if (result.committedExternalEffectCount + result.unknownExternalEffectCount > item.maximumExternalEffectCount) fail("result exceeds admitted maximum external effect count");
+  if (result.status !== "UNKNOWN_QUARANTINED") { const gate = handshakeCustodyGateStatus(config); if (!gate.current || config.handshakeCustodyGate.currentFenceSha256 !== claim.handshakeFenceSha256) fail(`cannot commit known result under stale handshake/custody fence: ${gate.reason}`); }
+  const allowedRoots = [config.controlRoot, ...config.trustRoots.map((entry) => entry.absolutePath)];
+  for (const [candidate, expected, label] of [[result.resultPath, result.resultSha256, "result"], [result.authoritativeReadbackPath, result.authoritativeReadbackSha256, "authoritative readback"]]) { const absolute = path.isAbsolute(candidate) ? path.resolve(candidate) : resolveBeneath(config.controlRoot, candidate, label); regular(absolute, label); if (!allowedRoots.some((root) => inside(absolute, root))) fail(`${label} is outside configured control/trust roots`); if (shaFile(absolute) !== expected) fail(`${label} digest mismatch`); scanNoSecrets(fs.readFileSync(absolute, "utf8"), label); }
+  const sealedResultPath = path.join(claimDirectory, "execution-result-reference.json"); const sealedResult = createOnceBytes(sealedResultPath, resultBytes); writeSidecar(sealedResultPath, sealedResult.sha256);
+  const dependencyReceiptAdmitted = ["COMMITTED_TERMINAL", "NOT_COMMITTED"].includes(result.status);
+  const completion = { schemaVersion: "1.0.0", documentClass: "PEACH_READY_WORK_COMPLETION", endpointId: config.endpointId, messageSha256: messageSha, executionId: result.executionId, claimSha256: claimDigest, executionResultReferenceSha256: sealedResult.sha256, status: result.status, requestedTerminalReached: result.requestedTerminalReached, committedExternalEffectCount: result.committedExternalEffectCount, unknownExternalEffectCount: result.unknownExternalEffectCount, dependencyReceiptAdmitted, secretMaterialIncluded: false, completedAtUtc: result.completedAtUtc };
+  const completionPath = path.join(claimDirectory, "completion.json"); const completionDigest = atomicWriteJson(completionPath, completion); writeSidecar(completionPath, completionDigest);
+  if (dependencyReceiptAdmitted) { const admittedDirectory = path.join(stateRoot, "admitted-receipts"); ensureDirectory(admittedDirectory); const marker = { schemaVersion: "1.0.0", documentClass: "PEACH_ADMITTED_DEPENDENCY_RECEIPT", endpointId: config.endpointId, receiptSha256: sealedResult.sha256, status: result.status, messageSha256: messageSha, admittedAtUtc: result.completedAtUtc, secretMaterialIncluded: false }; const markerPath = path.join(admittedDirectory, `${sealedResult.sha256}.json`); const markerDigest = atomicWriteJson(markerPath, marker); writeSidecar(markerPath, markerDigest); }
+  const localEvents = path.join(stateRoot, "local-events"); ensureDirectory(localEvents); const event = { schemaVersion: "1.0.0", documentClass: "PEACH_LOCAL_EXECUTION_EVENT", endpointId: config.endpointId, eventClass: result.status === "UNKNOWN_QUARANTINED" ? "ENDPOINT_AGENT_EXECUTION_UNKNOWN_QUARANTINED" : `ENDPOINT_AGENT_EXECUTION_${result.status}`, messageSha256: messageSha, subjectManifestSha256OrNull: item.manifestSha256, receiptSha256: sealedResult.sha256, semanticEffectCount: result.status === "COMMITTED_TERMINAL" ? 1 : 0, externalEffectCount: result.committedExternalEffectCount + result.unknownExternalEffectCount, secretMaterialIncluded: false, recordedAtUtc: result.completedAtUtc };
+  atomicWriteJson(path.join(localEvents, `result.${sealedResult.sha256}.json`), event);
+  ensureDirectory(path.dirname(completedDirectory)); fs.renameSync(claimDirectory, completedDirectory);
+  process.stdout.write(`${JSON.stringify({ status: result.status, endpointId: config.endpointId, messageSha256: messageSha, completionSha256: completionDigest, executionResultReferenceSha256: sealedResult.sha256, completedDirectory, dependencyReceiptAdmitted, replyMustUseReferentialPeachEnvelope: true }, null, 2)}\n`);
+} catch (error) { process.stderr.write(`${error.stack || error.message}\n`); process.exit(1); }

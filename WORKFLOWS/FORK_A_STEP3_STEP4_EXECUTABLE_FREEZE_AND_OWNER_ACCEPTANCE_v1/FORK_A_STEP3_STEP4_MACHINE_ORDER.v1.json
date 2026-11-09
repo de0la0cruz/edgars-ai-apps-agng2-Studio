@@ -1,0 +1,456 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "FORK_A_STEP3_STEP4_EXECUTABLE_FREEZE_AND_OWNER_ACCEPTANCE_MACHINE_ORDER",
+  "owner": "Edgar de la Cruz",
+  "authorization": "DIRECT_OWNER_AUTHORIZED_FOR_STEP3_IMPLEMENTATION_AND_CONDITIONAL_STEP4_MATERIALIZATION",
+  "executionMode": "REAL_LOCAL_REPOSITORY_EFFECT_NOT_ANALYSIS_OR_DRY_RUN",
+  "requiredTerminalResult": "STEP3_GREEN_AND_STEP4_EXACT_ACCEPTANCE_COMMITTED",
+  "ownerManualTechnicalWorkRequired": false,
+  "fixedIdentity": {
+    "profile": "AGNG_AEN_VALUE_V1",
+    "chainId": "agng-aen-value-1",
+    "accountBech32Hrp": "agng",
+    "accountIdLengthBytes": 20,
+    "keyAlgorithm": "eth_secp256k1",
+    "bip44CoinType": 60,
+    "baseDenom": "aagng",
+    "displayDenom": "AGNG",
+    "displayExponent": 18,
+    "totalSupplyBaseUnits": "1000000000000000000000000",
+    "allocationCount": 7,
+    "step2ResultDocument": "C0_FORK_A_STEP2_SOURCE_INTEGRATION_RESULT.v1.json",
+    "step2ResultSha256": "c47c0850febc10583c41bc7a0b0382762211669ace0d182946a103c7cddaf039"
+  },
+  "authoritativePreconditions": {
+    "step1": {
+      "requiredStatus": "COMPLETE",
+      "requiredPublicAddressesBound": true,
+      "requiredOwnerStep1BindingRequired": false,
+      "privateMaterialFieldCount": 0,
+      "discoverActualBindingAndDigestLocally": true
+    },
+    "step2": {
+      "requiredProfile": "AGNG_AEN_VALUE_V1",
+      "requiredResultSha256": "c47c0850febc10583c41bc7a0b0382762211669ace0d182946a103c7cddaf039",
+      "currentKnownState": "SOURCE_IMPLEMENTED_RUNTIME_UNWIRED",
+      "runtimeUnwiredDisposition": "IMPLEMENT_IN_STEP3"
+    }
+  },
+  "ownerAuthorizedActions": [
+    "DISCOVER_FREEZE_AND_COMPARE_ACTUAL_SOURCE_TREE",
+    "WRITE_EXACT_VALUE_RUNTIME_SOURCE_CONE",
+    "IMPLEMENT_SEPARATE_VALUE_APPLICATION_LOADER_AND_STORE",
+    "IMPLEMENT_EXACT_DEFAULT_DENY_TRANSACTION_SURFACE",
+    "IMPLEMENT_PROFILE_AWARE_D1A_DISJOINT_RUNTIME_SELECTION",
+    "IMPLEMENT_CANONICAL_APP_STATE_AND_FULL_COMET_GENESIS_MATERIALIZATION",
+    "CREATE_HERMETIC_TESTDATA_AND_TEMPORARY_DIRECTORIES",
+    "REPAIR_PROCESSPROBE_TEST_WITH_CONTROLLED_PROCESS_FIXTURE",
+    "INSTALL_OR_SELECT_AND_VERIFY_GO_1_25_12",
+    "BUILD_RUN_RESTART_AND_QUERY_LOOPBACK_ONLY_VALUE_NODE",
+    "CREATE_SOURCE_TOOLCHAIN_ARTIFACT_AND_TEST_PROVENANCE",
+    "RUN_INDEPENDENT_AUDIT",
+    "FILL_SEAL_AND_CHECKSUM_STEP3",
+    "CONDITIONALLY_FILL_SEAL_AND_CHECKSUM_STEP4",
+    "ROUTE_STEP4_TO_C0_G0_CUR0_DURABLE_DESTINATIONS",
+    "PREPARE_SEPARATELY_FENCED_STEP5_READINESS_PACKET",
+    "REPAIR_ORDINARY_FAILURES_AND_CONTINUE"
+  ],
+  "forbiddenShortcuts": [
+    "RETURN_CHECKLIST_INSTEAD_OF_IMPLEMENTATION",
+    "MARK_PARSER_ONLY_PROFILE_EXECUTABLE",
+    "TREAT_FORMATTED_APP_STATE_AS_COMPLETE_COMET_GENESIS",
+    "MODIFY_D1A_SEMANTICS_OR_STATE",
+    "FALL_THROUGH_FROM_UNKNOWN_CHAIN_OR_PROFILE_TO_D1A_OR_VALUE",
+    "HIDE_REQUIRED_TEST_FAILURE_BY_UNEXPLAINED_SKIP",
+    "USE_STABLE_EXTERNAL_TMP_PATH_IN_HERMETIC_TEST",
+    "INVENT_DIGEST_OR_LOCAL_PATH",
+    "CREATE_STEP4_BEFORE_STEP3_GREEN",
+    "TREAT_STEP4_AS_INSTALL_START_SIGN_BROADCAST_CUTOVER_PUBLIC_RPC_OR_FUNDING_AUTHORITY",
+    "PUT_SIGNER_VALIDATOR_SUPABASE_SECRET_OR_SERVICE_ROLE_KEY_IN_BROWSER_OR_PUBLIC_ARTIFACT",
+    "CALL_SUPABASE_PROJECTION_OR_HTTP_SUCCESS_A_LEDGER_COMMIT"
+  ],
+  "sourceOperation": {
+    "executor": "OWNER_AUTHORIZED_LOCAL_AI_C0_VALUE_RUNTIME_SOURCE_PEN",
+    "baseTreeSelection": "OBSERVE_AND_PERSIST_EXACT_GIT_COMMIT_TREE_AND_DIRTY_STATE_BEFORE_FIRST_WRITE",
+    "compareBeforeEveryWrite": true,
+    "preserveUnrelatedOwnerChanges": true,
+    "authorizedExistingPaths": [
+      "aen/node/node.go",
+      "aen/node/runtime_binding.go",
+      "aen/node/inherited_operator.go",
+      "aen/node/app/value_profile.go",
+      "aen/node/app/value_profile_test.go",
+      "aen/node/app/step1_binding_validation_test.go"
+    ],
+    "authorizedSubtrees": [
+      "aen/node/cmd/aend/",
+      "aen/node/testdata/value_profile/",
+      "docs/operations/continuity/authority/c0-v2-20260809/"
+    ],
+    "authorizedNewFileFamilies": [
+      "aen/node/app/value_application*.go",
+      "aen/node/app/value_genesis*.go",
+      "aen/node/app/value_tx*.go",
+      "aen/node/app/value_store*.go",
+      "new value-app state/store/runtime paths",
+      "one isolated local worktree and bounded local Step-3 freeze commit; no push/merge/tag",
+      "Step3 Step4 evidence receipts manifests and sidecars"
+    ],
+    "goModGoSumWriteCondition": "ONLY_IF_REQUIRED_DEPENDENCY_CHANGE_IS_DEMONSTRATED_AND_SEALED",
+    "d1aSemanticWriteCount": 0,
+    "termination": [
+      "STEP4_ACCEPTANCE_COMMITTED",
+      "OWNER_REVOCATION",
+      "UNRECONCILED_SOURCE_TREE_FENCE_CONFLICT",
+      "SECRET_BOUNDARY_INCIDENT"
+    ]
+  },
+  "runtimeArchitecture": {
+    "requiredSeparateValueConstructor": true,
+    "requiredDurableState": [
+      "BANK_BALANCES",
+      "ACCOUNT_NUMBERS_AND_SEQUENCES",
+      "MODULE_ACCOUNT_REGISTRY_AND_CUSTODY",
+      "SUPPLY",
+      "LAST_COMMITTED_HEIGHT_AND_APP_HASH",
+      "TRANSACTION_REPLAY_STATE"
+    ],
+    "requiredAtomicity": [
+      "REJECTED_TRANSACTION_MUTATES_NO_MESSAGE_STATE",
+      "SUCCESSFUL_TRANSACTION_COMMITS_ALL_MESSAGE_WRITES_OR_NONE",
+      "COMMIT_IS_DURABLE_ACROSS_RESTART",
+      "AUTHORITATIVE_QUERY_READS_COMMITTED_STATE"
+    ],
+    "standardStackPreference": "USE_PINNED_COSMOS_BASEAPP_XAUTH_XBANK_WHEN_ALREADY_PRESENT_OTHERWISE_IMPLEMENT_EQUIVALENT_WITHOUT_CUSTOM_CRYPTOGRAPHY",
+    "minimumTransactionSurfaceIfNoBroaderAdmittedPolicy": {
+      "allowed": ["SIGNED_AAGNG_TRANSFER_ONLY"],
+      "orderedSequenceReplayProtection": true,
+      "postGenesisMint": false,
+      "burn": false,
+      "arbitraryModuleMessages": false,
+      "governance": false,
+      "bridge": false,
+      "smartContracts": false,
+      "ibc": false,
+      "adminMessages": false,
+      "unregisteredMessageDisposition": "REJECT",
+      "requiredBounds": ["TX_BYTES", "MESSAGE_COUNT", "AMOUNT_OVERFLOW", "GAS", "FEE"],
+      "feePolicyMustBeExplicitlyFrozen": true
+    }
+  },
+  "d1aSeparation": {
+    "d1aChainId": "agng-aen-devnet-1",
+    "valueChainId": "agng-aen-value-1",
+    "d1aConstructorAndStorePreserved": true,
+    "valueConstructorAndStoreDistinct": true,
+    "unknownOrMismatchedProfileDisposition": "FAIL_CLOSED",
+    "crossProfileStoreOpenAllowed": false,
+    "crossProfileGenesisAllowed": false,
+    "requiredBidirectionalTests": true
+  },
+  "genesisFreeze": {
+    "rawBoundAppStateRequired": true,
+    "parserCanonicalAppStateRequired": true,
+    "fullCometGenesisRequired": true,
+    "applicationValidateGenesisRequired": true,
+    "genesisFieldsRequired": [
+      "genesis_time",
+      "chain_id",
+      "initial_height",
+      "consensus_params",
+      "validators",
+      "app_hash",
+      "app_state"
+    ],
+    "validatorConsensusIdentityDistinctFromValidatorOperatorAccount": true,
+    "initialHeightMustBePositive": true,
+    "sevenAllocationConservationRequired": true,
+    "genesisOnlyIssuanceEqualsFixedSupply": true
+  },
+  "toolchainAndProvenance": {
+    "requiredGoVersion": "go1.25.12",
+    "officialDistributionHashByHost": {
+      "darwin-arm64-tar": "fa2c88bbcf64bd3b2aef355f026cfec6d3a4a01c132f999c8f8c964eb767164f",
+      "darwin-amd64-tar": "00a2e743b82bccec03c51c4b0f7e46d5fec52184075fd6c5183c3bb39ae9fb00",
+      "linux-amd64-tar": "234828b7a89e0e303d2556310ee549fbcf253d28de937bac3da13d6294262ac1",
+      "linux-arm64-tar": "8b5884aef89600aef5b0b051fb971f11f49bb996521e911f30f02a66884f7bd2"
+    },
+    "requiredEvidence": [
+      "GO_VERSION",
+      "GO_DISTRIBUTION_SHA256",
+      "GO_ENV_JSON_SHA256",
+      "GO_MOD_SHA256",
+      "GO_SUM_SHA256",
+      "GO_MOD_VERIFY_PASS",
+      "GO_LIST_M_ALL_JSON_SHA256",
+      "GO_VERSION_M_BINARY_JSON_SHA256",
+      "SOURCE_COMMIT_OID",
+      "SOURCE_TREE_OID",
+      "DIRTY_PATCH_OR_ZERO_DIRTY_DIGEST",
+      "TWO_CLEAN_BUILD_BINARY_SHA256_EQUALITY",
+      "ARTIFACT_MANIFEST_SHA256",
+      "TEST_INVENTORY_SHA256"
+    ],
+    "buildFlagsMustBeRecorded": true,
+    "dependencyGraphMustBeFrozen": true
+  },
+  "testLaw": {
+    "stableExternalTmpPathCount": 0,
+    "allowedFixtureRoots": ["REPOSITORY_TESTDATA", "TESTING_T_TEMPDIR"],
+    "processprobeDarwinFailureDisposition": "CREATE_CONTROLLED_RETAINED_PROCESS_FIXTURE_OR_CONTROLLED_D1A_HARNESS_AND_RUN_NOT_BLANKET_SKIP",
+    "requiredTests": [
+      "SEVEN_ADDRESS_TO_20_BYTE_ID_MAPPINGS",
+      "ALLOCATION_CONSERVATION",
+      "MODULE_ACCOUNT_BINDINGS",
+      "MALFORMED_JSON",
+      "DUPLICATE_JSON_KEYS",
+      "INVALID_SIGNATURE",
+      "WRONG_CHAIN_DOMAIN_SIGNATURE",
+      "INVALID_ACCOUNT_SEQUENCE_AND_REPLAY",
+      "OVERFLOW_AND_NEGATIVE_AMOUNT_REJECTION",
+      "UNREGISTERED_MESSAGE_REJECTION",
+      "RESTART_RECOVERY",
+      "NO_MUTATION_ON_REJECTED_TRANSACTION",
+      "COMMIT_AND_AUTHORITATIVE_READBACK",
+      "D1A_VALUE_BIDIRECTIONAL_DISJOINTNESS"
+    ],
+    "fullRequiredSuiteMustBeGreen": true,
+    "failureDispositionMustBeSealed": true,
+    "testInventoryMustBeSealed": true
+  },
+  "phases": [
+    {
+      "id": "P0_CONTINUITY_AND_FENCED_INTENT",
+      "actions": [
+        "DISCOVER_ACTUAL_REPOSITORY_ROOT_AND_APPLICABLE_AGENTS_AUTHORITY_ARCHITECTURE_SECURITY_FILES",
+        "VERIFY_PACKAGE_AND_EMBEDDED_STEP1_AUTHORITY_ARCHIVE",
+      "LOCATE_AND_VERIFY_ACTUAL_STEP1_BINDING_AND_STEP2_RESULT",
+      "IF_STEP1_BINDING_IS_ABSENT_EXECUTE_THE_EMBEDDED_STEP1_V2_AUTHORIZATION_AND_MACHINE_ORDER_BEFORE_CONTINUING",
+      "RECORD_BRANCH_COMMIT_TREE_DIRTY_STATUS_AND_UNRELATED_OWNER_CHANGES",
+      "CREATE_ISOLATED_LOCAL_FREEZE_WORKTREE_WITHOUT_MUTATING_THE_OWNER_WORKTREE",
+      "CREATE_DURABLE_RUN_INTENT_WITH_EXACT_WRITABLE_PATHS_OPERATION_ID_AND_FENCE"
+      ],
+      "output": "STEP3_SOURCE_OPERATION_INTENT.v1.json"
+    },
+    {
+      "id": "P1_BASELINE_AND_TEST_CLASSIFICATION",
+      "actions": [
+        "RUN_EXISTING_RELEVANT_AND_FULL_TEST_BASELINES",
+        "REPRODUCE_RUNTIME_UNWIRED_AND_PROCESSPROBE_FAILURES",
+        "CLASSIFY_HERMETIC_UNIT_INTEGRATION_LIVE_PROCESS_AND_PLATFORM_TESTS",
+        "SEAL_BASELINE_REPORT"
+      ],
+      "output": "STEP3_BASELINE_TEST_AND_RUNTIME_REPORT.v1.json"
+    },
+    {
+      "id": "P2_TOOLCHAIN_AND_MODULE_GRAPH",
+      "actions": [
+        "VERIFY_OR_INSTALL_OFFICIAL_GO_1_25_12_FOR_HOST",
+        "RUN_GO_MOD_VERIFY",
+        "FREEZE_GO_ENV_MODULE_GRAPH_GO_MOD_GO_SUM_AND_BUILD_FLAGS",
+        "REJECT_UNEXPLAINED_DEPENDENCY_UPGRADE"
+      ],
+      "output": "STEP3_TOOLCHAIN_AND_MODULE_PROVENANCE.v1.json"
+    },
+    {
+      "id": "P3_HERMETIC_TEST_REPAIR",
+      "actions": [
+        "REMOVE_STABLE_TMP_DEPENDENCY_FROM_STEP1_BINDING_TEST",
+        "ADD_REPOSITORY_TESTDATA_OR_TEMPDIR_FIXTURE",
+        "CREATE_CONTROLLED_PROCESSPROBE_FIXTURE_OR_D1A_HARNESS",
+        "PROVE_NO_REQUIRED_TEST_IS_HIDDEN"
+      ],
+      "output": "STEP3_HERMETIC_FIXTURE_RECEIPT.v1.json"
+    },
+    {
+      "id": "P4_SEPARATE_VALUE_APPLICATION",
+      "actions": [
+        "IMPLEMENT_VALUE_APPLICATION_CONSTRUCTOR",
+        "IMPLEMENT_DURABLE_BANK_ACCOUNT_MODULE_SUPPLY_SEQUENCE_AND_REPLAY_STATE",
+        "IMPLEMENT_ATOMIC_COMMIT_RESTART_AND_TYPED_QUERY_READBACK",
+        "KEEP_D1A_CONSTRUCTOR_AND_STORE_UNCHANGED"
+      ],
+      "output": "STEP3_VALUE_APPLICATION_IMPLEMENTATION_RECEIPT.v1.json"
+    },
+    {
+      "id": "P5_TRANSACTION_SURFACE",
+      "actions": [
+        "RESOLVE_EXISTING_ADMITTED_TRANSACTION_POLICY_OR_APPLY_LEAST_AUTHORITY_DEFAULT",
+        "WIRE_SIGNATURE_CHAIN_ACCOUNT_SEQUENCE_FEE_GAS_SIZE_AND_OVERFLOW_CHECKS",
+        "REGISTER_ONLY_EXACT_ADMITTED_MESSAGES",
+        "PROVE_REJECTION_MUTATES_NO_MESSAGE_STATE",
+        "SEAL_TYPED_POLICY"
+      ],
+      "output": "STEP3_TYPED_TRANSACTION_POLICY.v1.json"
+    },
+    {
+      "id": "P6_PROFILE_RUNTIME_BINDING",
+      "actions": [
+        "WIRE_EXACT_CHAIN_AND_PROFILE_TO_VALUE_APPLICATION",
+        "SEPARATE_HOME_STORE_GENESIS_AND_CONFIG_NAMESPACES",
+        "FAIL_CLOSED_ON_UNKNOWN_OR_CROSS_PROFILE_INPUT",
+        "RETAIN_LOOPBACK_ONLY_AND_NO_PUBLIC_RPC_RESTRICTIONS",
+        "RUN_BIDIRECTIONAL_D1A_VALUE_DISJOINTNESS_TESTS"
+      ],
+      "output": "STEP3_RUNTIME_BINDING_AND_D1A_DISJOINTNESS_RECEIPT.v1.json"
+    },
+    {
+      "id": "P7_GENESIS_MATERIALIZATION",
+      "actions": [
+        "LOAD_VERIFIED_STEP1_SEVEN_ADDRESS_BINDING",
+        "CREATE_RAW_BOUND_APP_STATE",
+        "STRICT_PARSE_VALIDATE_AND_CREATE_PARSER_CANONICAL_APP_STATE",
+        "CREATE_COMPLETE_COMET_GENESIS_WITH_VALIDATOR_AND_CONSENSUS_PARAMETERS",
+        "RUN_APPLICATION_AND_COMET_GENESIS_VALIDATION",
+        "SEAL_ALL_EXACT_BYTES_AND_HASHES"
+      ],
+      "output": "STEP3_CANONICAL_GENESIS_MANIFEST.v1.json"
+    },
+    {
+      "id": "P8_BUILD_AND_LOOPBACK_RUNTIME_PROOF",
+      "actions": [
+        "BUILD_TWICE_FROM_CLEAN_PINNED_INPUTS_AND_COMPARE_BINARY_BYTES",
+        "START_LOOPBACK_ONLY_VALUE_NODE_FROM_SEALED_GENESIS",
+        "VERIFY_FIRST_FINALIZED_BLOCK_APP_HASH_SUPPLY_SEVEN_BALANCES_MODULE_BINDINGS_AND_ACCOUNT_SEQUENCES",
+        "SUBMIT_ALLOWED_TRANSACTION_AND_REJECT_INVALID_SIGNATURE_SEQUENCE_OVERFLOW_AND_UNKNOWN_MESSAGE",
+        "RESTART_AND_PROVE_COMMITTED_STATE_RECOVERY",
+        "STOP_CLEANLY_AND_SEAL_RUNTIME_READBACKS"
+      ],
+      "output": "STEP3_LOOPBACK_EXECUTABLE_RUNTIME_PROOF.v1.json"
+    },
+    {
+      "id": "P9_FULL_SUITE_AND_SECRET_SCAN",
+      "actions": [
+        "RUN_FORMAT_SCHEMA_TYPE_UNIT_INTEGRATION_PLATFORM_RUNTIME_BUILD_AND_SECRET_CHECKS",
+        "REQUIRE_FULL_REQUIRED_SUITE_GREEN",
+        "SCAN_REPOSITORY_LOGS_TRANSCRIPTS_EVIDENCE_GENESIS_AND_ARTIFACTS_FOR_SECRET MATERIAL",
+        "SEAL_TEST_INVENTORY_FAILURE_DISPOSITION_AND_ZERO_SECRET_RECEIPT"
+      ],
+      "output": "STEP3_HERMETIC_TEST_AND_SECRET_EVIDENCE.v1.json"
+    },
+    {
+      "id": "P10_SOURCE_AND_ARTIFACT_FREEZE",
+      "actions": [
+        "CREATE_ONE_BOUNDED_LOCAL_FREEZE_COMMIT_AND_REQUIRE_A_CLEAN_WORKTREE_WITHOUT_PUSH_MERGE_OR_TAG",
+        "FREEZE_MODULE_GRAPH_TOOLCHAIN_BUILD_INFO_BINARY_AND_ALL_GENESIS_BYTES",
+        "CREATE_DETERMINISTIC_CANDIDATE_MANIFEST_ARCHIVE_AND_SIDECARS",
+        "REBUILD_AND_COMPARE_ARCHIVE"
+      ],
+      "output": "FORK_A_STEP3_EXECUTABLE_FREEZE_CANDIDATE.v1.json"
+    },
+    {
+      "id": "P11_INDEPENDENT_AUDIT_AND_STEP3_FINALIZATION",
+      "actions": [
+        "RUN_INDEPENDENT_READ_ONLY_AUDITOR_FROM_CLEAN_EXTRACTION",
+        "VERIFY_EVERY_STEP3_PREDICATE_AND_DIGEST",
+        "CREATE_STEP3_EVIDENCE_INDEX",
+        "RUN_PACKAGE_FINALIZER",
+        "REQUIRE_STEP3_EXECUTABLE_FREEZE_GREEN"
+      ],
+      "output": "FORK_A_STEP3_EXECUTABLE_FREEZE_RESULT.v1.json"
+    },
+    {
+      "id": "P12_CONDITIONAL_STEP4_ACCEPTANCE",
+      "precondition": "STEP3_EXECUTABLE_FREEZE_GREEN",
+      "actions": [
+        "MATERIALIZE_EXACT_STEP4_FROM_STEP3_RESULT_AND_THIS_OWNER_AUTHORIZATION",
+        "BIND_IDENTITY_DIGEST_SET_LINEAGE_SEMANTICS_SUPERSESSION_NON_EFFECT_ID_TIME_AND_ROUTING",
+        "CREATE_IDEMPOTENT_OWNER_ACCEPTANCE_TOKEN",
+        "WRITE_ATOMICALLY_REREAD_VALIDATE_AND_CHECKSUM",
+        "ROUTE_TO_C0_G0_CUR0"
+      ],
+      "output": "OWNER_FORK_A_STEP4_ACCEPT_EXACT_EXECUTABLE_FREEZE.v1.json"
+    },
+    {
+      "id": "P13_STEP5_READINESS_HANDOFF",
+      "precondition": "STEP4_ACCEPT_EXACT_EXECUTABLE_VALUE_PROFILE_FREEZE_ONLY",
+      "actions": [
+        "DISCOVER_ACTUAL_LOCAL_APP_SUPABASE_NETLIFY_AND_LEDGER_BRIDGE_STATE",
+        "COMPLETE_ALL_REVERSIBLE_NON_EFFECT_STEP5_PREFLIGHT_AND_IMPLEMENTATION",
+        "CREATE_EXACT_STEP5_READINESS_PACKET_AND_SINGLE_OWNER_GO_RECORD",
+        "DO_NOT_INSTALL_START_SIGN_BROADCAST_CUTOVER_ENABLE_PUBLIC_RPC_OR_FUND_WITHOUT_STEP5_GO"
+      ],
+      "output": "FORK_A_STEP5_READINESS_AND_AUTHORIZATION_HANDOFF.v1.json"
+    }
+  ],
+  "step3GreenPredicate": {
+    "Step1_public_bindings_verified": true,
+    "separate_value_runtime_loader_implemented_and_wired": true,
+    "D1A_remains_disjoint": true,
+    "canonical_app_state_and_full_genesis_sealed": true,
+    "hermetic_value_profile_test_suite_green": true,
+    "source_tree_toolchain_and_artifact_provenance_sealed": true,
+    "zero_secret_runtime_or_chain_effect": true
+  },
+  "step3RequiredDigestFields": [
+    "executableCandidateDigest",
+    "fullCometGenesisSha256",
+    "rawBoundAppStateSha256",
+    "parserCanonicalAppStateSha256",
+    "sourceCommitOid",
+    "sourceTreeOid",
+    "toolchainModuleLockSha256",
+    "artifactBinaryManifestSha256",
+    "hermeticTestEvidenceSha256",
+    "independentAuditSha256"
+  ],
+  "step4": {
+    "decision": "ACCEPT_EXACT_EXECUTABLE_VALUE_PROFILE_FREEZE_ONLY",
+    "ownerIdentity": "Edgar de la Cruz",
+    "ownerChannel": "DIRECT_OWNER_AUTHORIZATION_PACKAGE_AND_AUTHENTICATED_LOCAL_AI_SESSION",
+    "candidateMode": "IMMUTABLE_FREEZE",
+    "supersession": "SUPERSEDE_PREPARE_ONLY_C791EE7D_AND_EF11D419_FOR_EXECUTABLE_USE_ONLY",
+    "nonEffectBoundary": {
+      "install": false,
+      "start": false,
+      "sign": false,
+      "broadcast": false,
+      "cutover": false,
+      "publicRpc": false,
+      "funding": false
+    },
+    "affirmation": "I verified the exact listed bytes and accept only this immutable executable value-profile freeze. This acceptance creates no runtime, credential, signer, deployment, broadcast, installation, or cutover authority. Any changed digest requires a new Step-4 acceptance.",
+    "materializationAllowedOnlyAfterGreen": true
+  },
+  "step5CriticalPath": {
+    "separateAuthorizationRequired": true,
+    "reversiblePreflightAndImplementationAuthorizedAfterStep4": true,
+    "liveEffectAuthorizedByThisOrder": false,
+    "targetArchitecture": [
+      "NETLIFY_CLIENT",
+      "AUTHENTICATED_SERVER_OR_EDGE_REQUEST",
+      "SUPABASE_RLS_PROTECTED_INTENT_AND_PROJECTION",
+      "PRIVATE_IDEMPOTENT_LEDGER_BRIDGE_WORKER",
+      "SECURED_AGNG_SIGNER_AND_RPC",
+      "AGNG_LEDGER_COMMIT_AND_AUTHORITATIVE_READBACK",
+      "SUPABASE_PROJECTION_UPDATE",
+      "USER_VISIBLE_CONFIRMATION"
+    ],
+    "browserSecretAndSignerCount": 0,
+    "supabaseIsLedgerOfRecord": false,
+    "netlifyIsValidatorOrSigner": false
+  },
+  "recoveryLadder": {
+    "NO_VALUE_APPLICATION": "IMPLEMENT_IT",
+    "PARSER_ONLY": "WIRE_EXECUTABLE_LOADER_AND_STATE",
+    "NO_DURABLE_STORE": "IMPLEMENT_PINNED_TRANSACTIONAL_STORE",
+    "NO_TRANSACTION_SURFACE": "IMPLEMENT_LEAST_AUTHORITY_DEFAULT_AND_TEST",
+    "TMP_DEPENDENT_TEST": "MOVE_TO_TESTDATA_OR_TEMPDIR",
+    "D1A_PROCESS_NOT_FOUND": "CREATE_CONTROLLED_FIXTURE_OR_HARNESS_AND_RERUN",
+    "NO_GENESIS_BUILDER": "IMPLEMENT_FROM_ACTUAL_APP_CODEC_AND_COMET_TYPES",
+    "NO_LOCAL_VALUE_CHAIN": "INITIALIZE_AND_RUN_LOOPBACK_PROOF",
+    "NO_PROVENANCE_TOOL": "IMPLEMENT_EVIDENCE_GENERATOR_AND_INDEPENDENT_VERIFIER",
+    "ORDINARY_BUILD_OR_TEST_FAILURE": "DIAGNOSE_REPAIR_AND_RERUN_TO_GREEN",
+    "STEP3_NOT_GREEN": "DO_NOT_CREATE_STEP4_CONTINUE_STEP3",
+    "STEP4_GREEN": "PREPARE_STEP5_READINESS_AND_SINGLE_GO_PACKET"
+  },
+  "trueTerminalConditionsOnly": [
+    "STEP3_GREEN_AND_STEP4_EXACT_ACCEPTANCE_COMMITTED",
+    "CURRENT_HIGHER_PRIORITY_OWNER_ORDER_REVOKES_AUTHORIZATION",
+    "REAL_REPOSITORY_INACCESSIBLE",
+    "IRRECONCILABLE_STEP1_STEP2_FIXED_FACT_CONFLICT",
+    "ALL_SECRET_PRESERVING_IMPLEMENTATIONS_PROHIBITED_BY_OS_OR_PROVIDER_POLICY",
+    "CONFIRMED_SECRET_BOUNDARY_INCIDENT_REQUIRES_OWNER_RESPONSE",
+    "SOURCE_CORRUPTION_PREVENTS_TRUSTWORTHY_RECOVERY"
+  ]
+}

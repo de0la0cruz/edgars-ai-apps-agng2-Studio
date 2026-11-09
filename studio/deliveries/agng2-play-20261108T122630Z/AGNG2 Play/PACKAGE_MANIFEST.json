@@ -1,0 +1,226 @@
+{
+  "schema": "agng2.saved-app-package.v1",
+  "complete_million_run": false,
+  "files": [
+    {
+      "path": "AGNG Play.app/Contents/Info.plist",
+      "bytes": 2088,
+      "sha256": "1457b0c531bbab52868efc00a05225efe8c6db94a00212dc3937c3c18887effb"
+    },
+    {
+      "path": "AGNG Play.app/Contents/MacOS/applet",
+      "bytes": 66480,
+      "sha256": "3c138ea86a4eee637998c0f6f0f0fb5fec26041b02e6e353321afcb07fa1023e"
+    },
+    {
+      "path": "AGNG Play.app/Contents/PkgInfo",
+      "bytes": 8,
+      "sha256": "412d70757c4fdecdd73355ac4bb3ba80c6705110d15cfbc9fe925e7b4faf7962"
+    },
+    {
+      "path": "AGNG Play.app/Contents/Resources/Assets.car",
+      "bytes": 419096,
+      "sha256": "f5bde5651e78dac340ce7e43519cc22aad9536266082c0bcd777201f982fb675"
+    },
+    {
+      "path": "AGNG Play.app/Contents/Resources/Scripts/main.scpt",
+      "bytes": 1696,
+      "sha256": "7fabfce83fcddb7af0500414ba9869d882f2129ad16e308806b0b565b2d27faf"
+    },
+    {
+      "path": "AGNG Play.app/Contents/Resources/applet.icns",
+      "bytes": 56436,
+      "sha256": "70ac0a349770fd0e0b069fe5f3f522b53ffd61dad89c2027fad25452828c5da6"
+    },
+    {
+      "path": "AGNG Play.app/Contents/Resources/applet.rsrc",
+      "bytes": 362,
+      "sha256": "355d9d34bc20ca457b6967d3072c1420b040f4b89d97b179d4fae4430efb49b3"
+    },
+    {
+      "path": "AGNG Play.app/Contents/_CodeSignature/CodeResources",
+      "bytes": 3426,
+      "sha256": "fcfffcc3c465ffc9c322fdbb919099a8f0036d35b8ba919d803d9b73e7c025be"
+    },
+    {
+      "path": "Check installed Studio.command",
+      "bytes": 139,
+      "sha256": "702d4a1d1b189376a3d74cd733a0f9623c4fbc192fe7d7eed04a7c72890bc991"
+    },
+    {
+      "path": "Evidence/Original app bundle manifest.json",
+      "bytes": 3175,
+      "sha256": "1a01a7562aa794cf318e33bdc3a62dc2461ac15c4dd7d65ac92e26bf7aa1ab76"
+    },
+    {
+      "path": "Evidence/Save state.json",
+      "bytes": 1853,
+      "sha256": "3a800b0c31b85e54d6ee39c25508f7a183c6a89dd47a3d4b727b5bf2232aedf9"
+    },
+    {
+      "path": "Generations/Historical TreeInfinity 1000/AGNG_TREE_INFINITY_1000_SHORT_ESSAYS.txt",
+      "bytes": 595285,
+      "sha256": "36d236847a631effa591c16c3dd069d5748e3fb265b28f340017e03cdf365e2b"
+    },
+    {
+      "path": "Generations/Historical TreeInfinity 1000/AGNG_TREE_INFINITY_TITLE_INDEX.txt",
+      "bytes": 69435,
+      "sha256": "50d9f57fac4af87ad223527bb58a077a3347eb482f89e8380ae573cf5247e2fc"
+    },
+    {
+      "path": "Generations/Historical TreeInfinity 1000/EXPORT_CHECK.1000.v2.json",
+      "bytes": 7961,
+      "sha256": "174c2fdb93e207e81af2b79ff164bcceececba2b511c6903e177e3734d128c58"
+    },
+    {
+      "path": "Generations/Historical TreeInfinity 1000/SOURCE_MANIFEST.v5.json",
+      "bytes": 78492,
+      "sha256": "cc5b9c9641d2c04a6b78c1cdbc0cff90f0ceeef5e7ee5832b2a0d8c98d2a9104"
+    },
+    {
+      "path": "Handoff/AGNG2 SC0 FULL PARAMETERIZED HANDOFF v2 20261107T2107Z/ADMISSION_AND_EXECUTION.md",
+      "bytes": 5986,
+      "sha256": "6e9b38fafa25869c0ed4a00636b978f5579f9b15725f873fb07069139f4526b1"
+    },
+    {
+      "path": "Handoff/AGNG2 SC0 FULL PARAMETERIZED HANDOFF v2 20261107T2107Z/ARTIFACT_INDEX.json",
+      "bytes": 116988,
+      "sha256": "ca731813cf4655fa931f0f2d56ffeee4d575f558d9dc98ab78294b34bfada1f5"
+    },
+    {
+      "path": "Handoff/AGNG2 SC0 FULL PARAMETERIZED HANDOFF v2 20261107T2107Z/BUNDLED_EVIDENCE/CODEX_INDEPENDENT_REVIEW.md",
+      "bytes": 6608,
+      "sha256": "d4fe74688647c3ce6749e4e8cba09dd4701e309800ff7cd51f7ab9f6af9b57b1"
+    },
+    {
+      "path": "Handoff/AGNG2 SC0 FULL PARAMETERIZED HANDOFF v2 20261107T2107Z/BUNDLED_EVIDENCE/CODEX_OFFLINE_FINAL_STATUS.md",
+      "bytes": 5082,
+      "sha256": "e7b1a1aa6b8e86027fad9ef02c2819d0e68f1586f4a29c1495f0dde367743f25"
+    },
+    {
+      "path": "Handoff/AGNG2 SC0 FULL PARAMETERIZED HANDOFF v2 20261107T2107Z/BUNDLED_EVIDENCE/HISTORICAL_ADMISSION_OBSERVATION.json",
+      "bytes": 3161,
+      "sha256": "1033b567739c65e3d6e5ce9a1186248bc5e2f98cb591c3cd0bd363cf47831348"
+    },
+    {
+      "path": "Handoff/AGNG2 SC0 FULL PARAMETERIZED HANDOFF v2 20261107T2107Z/BUNDLED_EVIDENCE/HISTORICAL_ADMISSION_REQUIREMENTS.md",
+      "bytes": 10489,
+      "sha256": "c6c620904ca86254308905b185478ebdb3aa89bcd168bcbc1fe82a7b12186a88"
+    },
+    {
+      "path": "Handoff/AGNG2 SC0 FULL PARAMETERIZED HANDOFF v2 20261107T2107Z/BUNDLED_EVIDENCE/HISTORICAL_SOURCE_READINESS.json",
+      "bytes": 2782,
+      "sha256": "9079070a1ef5202fbc35f0b2b220a44802511bfdbe4cf08aa3513dba60a6f57d"
+    },
+    {
+      "path": "Handoff/AGNG2 SC0 FULL PARAMETERIZED HANDOFF v2 20261107T2107Z/BUNDLED_EVIDENCE/MC0_HANDOFF_AND_SC0_WITHDRAWAL.md",
+      "bytes": 10463,
+      "sha256": "1213274f8dfa09f44af01b74b3e905e5d6f7be2fd4ebc2176b64518cc1d8c4cb"
+    },
+    {
+      "path": "Handoff/AGNG2 SC0 FULL PARAMETERIZED HANDOFF v2 20261107T2107Z/BUNDLED_EVIDENCE/NINE_PATHS_RCA.md",
+      "bytes": 9034,
+      "sha256": "784e4866b4458eecd5ea3c2ef2a3d45d8782f0e6645624edbef0ed73941423b9"
+    },
+    {
+      "path": "Handoff/AGNG2 SC0 FULL PARAMETERIZED HANDOFF v2 20261107T2107Z/BUNDLED_EVIDENCE/STUDIO_TRANSFER_PREPARATION_ONLY.json",
+      "bytes": 4326044,
+      "sha256": "caea2033c6946898ed4a15fdc1a71286af7055931446c03d8774d800da82375d"
+    },
+    {
+      "path": "Handoff/AGNG2 SC0 FULL PARAMETERIZED HANDOFF v2 20261107T2107Z/BUNDLED_EVIDENCE/THREE_CYCLES_LESSONS.md",
+      "bytes": 2656,
+      "sha256": "7cf0fd0cf06c33ec4f05e3883189b8e0dd9ce0f5518d546c5f965ec56b4d0c33"
+    },
+    {
+      "path": "Handoff/AGNG2 SC0 FULL PARAMETERIZED HANDOFF v2 20261107T2107Z/BUNDLED_EVIDENCE/THREE_CYCLES_SUMMARY.md",
+      "bytes": 2732,
+      "sha256": "f8cdfaf92c8280418cee35a7dee0eed4cc45446d7c7aaa572bcf20ffd7c4951d"
+    },
+    {
+      "path": "Handoff/AGNG2 SC0 FULL PARAMETERIZED HANDOFF v2 20261107T2107Z/BUNDLED_EVIDENCE_INDEX.json",
+      "bytes": 4302,
+      "sha256": "0b7169748fa4067e5bc71b5383dd1f37798acaace84895158eb1c205558cd83b"
+    },
+    {
+      "path": "Handoff/AGNG2 SC0 FULL PARAMETERIZED HANDOFF v2 20261107T2107Z/CONTEXT_REVIEW.md",
+      "bytes": 977,
+      "sha256": "4f5fc1d54f5d99ac950c272b77ccee0f2c70003b7bb86ad71e1e69260cff9bbd"
+    },
+    {
+      "path": "Handoff/AGNG2 SC0 FULL PARAMETERIZED HANDOFF v2 20261107T2107Z/KEY_READBACKS.json",
+      "bytes": 3049,
+      "sha256": "8abf2c7e671fe57e978ab06baff737125e501dc2f80867313033ecb6193d3ceb"
+    },
+    {
+      "path": "Handoff/AGNG2 SC0 FULL PARAMETERIZED HANDOFF v2 20261107T2107Z/MANIFEST.json",
+      "bytes": 4174,
+      "sha256": "86693b8502cc9796786bdb21a18ccdb35680f67f8324dd44f87834335dce6eb4"
+    },
+    {
+      "path": "Handoff/AGNG2 SC0 FULL PARAMETERIZED HANDOFF v2 20261107T2107Z/OWNER_INSTRUCTIONS.md",
+      "bytes": 4548,
+      "sha256": "76866c8a1001a2e711ffa654f7c50a0151f3ee1b7fc0acfdfcf7ae4038bbbe34"
+    },
+    {
+      "path": "Handoff/AGNG2 SC0 FULL PARAMETERIZED HANDOFF v2 20261107T2107Z/PARAMETERS.json",
+      "bytes": 9045,
+      "sha256": "8679ac986240b2379d980e5be35856b636ef822061a89c2573a795ed36e18ac5"
+    },
+    {
+      "path": "Handoff/AGNG2 SC0 FULL PARAMETERIZED HANDOFF v2 20261107T2107Z/README.md",
+      "bytes": 6789,
+      "sha256": "0636e56aacd1077c2544ba789a6fff613d2b8040982af065e43971503b8b3e15"
+    },
+    {
+      "path": "Handoff/AGNG2 SC0 FULL PARAMETERIZED HANDOFF v2 20261107T2107Z/RECOVERY.md",
+      "bytes": 3775,
+      "sha256": "9dff34ab274d2d9878e1837e77a6650da1976fa021309f2be5de7815c50aa8a1"
+    },
+    {
+      "path": "Handoff/AGNG2 SC0 FULL PARAMETERIZED HANDOFF v2 20261107T2107Z/SHA256SUMS.txt",
+      "bytes": 2338,
+      "sha256": "0543617cdb3a9a7ab7077f290e7c7f9ebc8c1cacea4e62f8c3a9c0dc911ede23"
+    },
+    {
+      "path": "Handoff/AGNG2 SC0 FULL PARAMETERIZED HANDOFF v2 20261107T2107Z/SOURCE_AND_TRANSFER.md",
+      "bytes": 6206,
+      "sha256": "d89696d39e0fa3bd9d9dc34b2846f7733d867642729b18350f90b916779b4c9d"
+    },
+    {
+      "path": "Handoff/AGNG2 SC0 FULL PARAMETERIZED HANDOFF v2 20261107T2107Z/TRANSFER_MANIFEST_SUMMARY.md",
+      "bytes": 2432,
+      "sha256": "bf7726ca98a1668f49384eae0fc9452ddca2e9f83682be75ec12c924d66d69cc"
+    },
+    {
+      "path": "Handoff/AGNG2 SC0 FULL PARAMETERIZED HANDOFF v2 20261107T2107Z/VERIFY_HANDOFF.py",
+      "bytes": 1509,
+      "sha256": "2cd4e47cd7905ddde9e5b4fd57dae3b5f5573fcbe51174d0a39a998624d3fde4"
+    },
+    {
+      "path": "Handoff/AGNG2 SC0 FULL PARAMETERIZED HANDOFF v2 20261107T2107Z/VERSIONED_CORRECTION.md",
+      "bytes": 1033,
+      "sha256": "f78b1ba8f83e681491f23fc1017b8777bb1c13c657fb870ee33f202229db3130"
+    },
+    {
+      "path": "Launcher.applescript",
+      "bytes": 527,
+      "sha256": "5e31568e6b44c82cf52976604ad5a2cb85922530a4c25acd02bcdf98f949dfc2"
+    },
+    {
+      "path": "Open AGNG Play.command",
+      "bytes": 131,
+      "sha256": "0ee644c1d8607c3d98ad60608bd3fee8bd748a226e379124c07c09bc2d8285b3"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1379,
+      "sha256": "adb7cfe0ce6062c00bf46c35c924fadbbeec1ae6e7a1e19612d5973607d75aed"
+    },
+    {
+      "path": "START HERE - RUN INCOMPLETE.txt",
+      "bytes": 1371,
+      "sha256": "1573a5614bec1465167fd0fc5dd23bdb4add3139cae8a9705f0188588ebeafd0"
+    }
+  ]
+}

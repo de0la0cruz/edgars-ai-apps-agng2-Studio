@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "2.0",
+  "documentClass": "SECTOR13_CONSTITUTIONAL_AUTHORITY_MATRIX",
+  "protocol": "AGNG-SECTOR13-G-RAG-OP-CONSTITUTIONAL/2.0.0",
+  "authorities": [
+    {
+      "surface": "SOURCE_AND_CANON_FILESYSTEM",
+      "authority": "OWNER_ADMISSION_PROCESS",
+      "meaning": "CONTENT_AUTHORITY",
+      "sector13MayWrite": false
+    },
+    {
+      "surface": "REGULAR_EXPRESSION_REGISTRY",
+      "authority": "EXISTING_REGISTRY_CONTRACT",
+      "meaning": "LEXICAL_AUTHORITY",
+      "sector13MayWrite": false
+    },
+    {
+      "surface": "LINKML_SCHEMA",
+      "authority": "MINI_ROOT_APPROVED_SCHEMA_DIGEST",
+      "meaning": "SECTOR13_SCHEMA_AUTHORITY",
+      "sector13MayWrite": "VERSIONED_MIGRATION_ONLY"
+    },
+    {
+      "surface": "NEO4J",
+      "authority": "MINI/G0",
+      "meaning": "ADMITTED_GRAPH_STATE",
+      "sector13MayWrite": "GATEWAY_ONLY"
+    },
+    {
+      "surface": "DELTA_LAKE",
+      "authority": "MINI/G0",
+      "meaning": "TEMPORAL_PROCESSING_LEDGER",
+      "sector13MayWrite": "GATEWAY_ONLY"
+    },
+    {
+      "surface": "LANCEDB",
+      "authority": "MINI/G0",
+      "meaning": "REBUILDABLE_VECTOR_CACHE",
+      "sector13MayWrite": "GATEWAY_ONLY"
+    },
+    {
+      "surface": "LANGGRAPH_CHECKPOINT",
+      "authority": "MINI/C0_RUNTIME",
+      "meaning": "EXECUTION_CHECKPOINT_ONLY",
+      "sector13MayWrite": true
+    },
+    {
+      "surface": "AEN_COSMOS_CHAIN",
+      "authority": "MINI/A0_MINI/C0_MINI/G0_PER_DOMAIN",
+      "meaning": "PUBLIC_APPROVAL_AND_COMMITMENT",
+      "sector13MayWrite": "SEPARATE_SECTOR12_5_ORDER_ONLY"
+    }
+  ],
+  "actors": [
+    {"actor":"MINI/C0","coordinate":true,"weave":true,"revise":true,"approve":true,"durableWrite":false},
+    {"actor":"MINI/A0","remainder":true,"critique":true,"audit":true,"approve":true,"durableWrite":false},
+    {"actor":"MINI/G0","register":true,"durableWrite":true,"approve":true,"schemaBypass":false},
+    {"actor":"MINI_CHILD","capsuleWork":true,"approve":false,"durableWrite":false},
+    {"actor":"AIR_COUNTERPART","returnCapsule":true,"approve":false,"durableWrite":false},
+    {"actor":"MODEL","propose":true,"approve":false,"durableWrite":false}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "2.0.0",
+  "documentClass": "CUR0_COUNTERPARTY_INDEPENDENT_AUDIT_PACKAGE_MANIFEST",
+  "status": "THREE_ROOT_READ_ONLY_AUDIT_PROMPTS_AND_MODULATION_CONFORMANCE_SCHEMA_FROZEN",
+  "packageLiveEffectCount": 0,
+  "manifestSelfExcluded": true,
+  "manifestSidecarExcluded": true,
+  "payloadEntryCount": 8,
+  "payloadTotalBytes": 30916,
+  "payloadAggregateSha256": "88dd94e5a09456cdda1b8781157d0e5a05c71f925b7b6fc5a5e1068cf8081de3",
+  "entries": [
+    {"path": "COUNTERPARTY_ROOT_AUDIT_RESULT.schema.json", "bytes": 3593, "sha256": "a286327ef1926db93469793d37545d4c46b073d0b331a3a38503676577299f6a"},
+    {"path": "CUR0_TASK_CUSTODY_MODULATION_WORK_ORDER.schema.json", "bytes": 5041, "sha256": "e54ef184b7374d557e284b0561f16f4542eea3265215b761b1bd1d6760b86b5c"},
+    {"path": "OWNER_AGGREGATION_RULE.v2.md", "bytes": 1236, "sha256": "606e2bf2ac1c8c51c3d684afee990d48dc9e00b046deb10f59d6a80cb2b61dc1"},
+    {"path": "OWNER_THREE_COUNTERPARTY_AUDIT_AGGREGATION.schema.json", "bytes": 3156, "sha256": "da4d0fb1f2c23660d027734871149580490cae74cf40d3222cac9474cc602805"},
+    {"path": "PASTE_TO_A0_INDEPENDENT_AUDIT.v2.md", "bytes": 6029, "sha256": "fa4f9099a67200b4791c8cb942e8ce1968dae14ba445b548beeb8f0ac60f22f2"},
+    {"path": "PASTE_TO_C0_INDEPENDENT_AUDIT.v2.md", "bytes": 5159, "sha256": "1a533c718455d0a1b610cfd503c65d2b38071e588f8885057dbf273665658c9b"},
+    {"path": "PASTE_TO_G0_INDEPENDENT_AUDIT.v2.md", "bytes": 5482, "sha256": "d18e5f75a4eccee23524a631f8cf22fe9dc780e15917c08443765c31c83f872d"},
+    {"path": "README.md", "bytes": 1220, "sha256": "ef4bfc566d47e4c6a83af73a4e296ed5bb2cf5f0d69e9e4b9fcdd76b34c7db75"}
+  ]
+}

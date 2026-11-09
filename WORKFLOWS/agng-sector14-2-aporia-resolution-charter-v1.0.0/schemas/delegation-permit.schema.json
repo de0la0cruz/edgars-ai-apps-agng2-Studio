@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector14.2/delegation-permit.v1.json",
+  "title": "Finite bounded delegation permit",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "permit_id", "delegation_class", "subject_endpoint", "purpose", "input_digest_set_sha256", "max_uses", "issued_at_utc", "expires_at_utc", "revocation_state", "aen_epoch", "custody_fence", "approvals"],
+  "properties": {
+    "schema": {"const": "agng.sector14.2.delegation-permit.v1"},
+    "permit_id": {"type": "string", "minLength": 8},
+    "delegation_class": {"enum": ["A_LOCAL_HARMLESS", "B_LOCAL_CANDIDATE", "C_EFFECT_READY", "D_CONSTITUTIONAL"]},
+    "subject_endpoint": {"type": "string", "pattern": "^(MINI|AIR)/[A-Za-z0-9._-]+$"},
+    "purpose": {"type": "string", "minLength": 3},
+    "input_digest_set_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "max_uses": {"type": "integer", "minimum": 1},
+    "issued_at_utc": {"type": "string", "format": "date-time"},
+    "expires_at_utc": {"type": "string", "format": "date-time"},
+    "revocation_state": {"enum": ["ACTIVE", "REVOKED", "EXPIRED", "CONSUMED"]},
+    "aen_epoch": {"type": "integer", "minimum": 0},
+    "custody_fence": {"type": "integer", "minimum": 0},
+    "approvals": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"enum": ["OWNER", "MINI/A0", "MINI/C0", "MINI/G0"]}
+    }
+  }
+}

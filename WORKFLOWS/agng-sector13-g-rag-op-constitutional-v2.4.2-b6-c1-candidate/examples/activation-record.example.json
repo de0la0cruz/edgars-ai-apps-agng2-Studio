@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "2.0",
+  "documentClass": "SECTOR13_ACTIVATION_RECORD",
+  "protocol": "AGNG-SECTOR13-G-RAG-OP-CONSTITUTIONAL/2.0.0",
+  "status": "EXAMPLE_NOT_LIVE",
+  "ownerAcceptedPackageDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "supersededV1Digest": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "sourceBeforeDigest": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+  "sourceAfterDigest": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+  "registryBeforeDigest": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+  "registryAfterDigest": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+  "componentLockDigest": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+  "linkmlSchemaDigest": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+  "neo4jImageDigest": "sha256:EXAMPLE_ONLY",
+  "ollamaModelDigests": [],
+  "tests": [],
+  "greenToken": ""
+}

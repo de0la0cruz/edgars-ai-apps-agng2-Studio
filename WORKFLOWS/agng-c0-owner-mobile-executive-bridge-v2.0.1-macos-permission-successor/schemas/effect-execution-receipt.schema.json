@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aen.local/schemas/owner-mobile-effect-execution-receipt-v2.0.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "requestId", "aenRequestId", "permitId", "signedDecisionSha256", "effectClass", "surface", "operation", "environment", "targetScopeSha256", "executionPlanSha256", "idempotencyKey", "terminal", "executionExitCode", "executionSignal", "executionStdoutSha256", "executionStderrSha256", "executionTimedOut", "readback", "readbackSha256", "observedPoststateSha256", "independentA0VerificationRequired", "retryAllowed", "custodyTransferred", "completedAtUtc"],
+  "properties": {
+    "schemaVersion": { "const": "2.0" },
+    "documentClass": { "const": "OWNER_MOBILE_EFFECT_EXECUTION_RECEIPT" },
+    "requestId": { "type": "string", "pattern": "^C0-[0-9]{8}T[0-9]{6}Z-[0-9a-f]{32}$" },
+    "aenRequestId": { "type": "string", "pattern": "^req_[0-9a-f]{32}$" },
+    "permitId": { "type": "string", "pattern": "^mep_[0-9a-f]{32}$" },
+    "signedDecisionSha256": { "$ref": "#/$defs/sha256" },
+    "effectClass": { "type": "string", "minLength": 3 },
+    "surface": { "type": "string", "minLength": 3 },
+    "operation": { "type": "string", "minLength": 3 },
+    "environment": { "type": "string", "minLength": 3 },
+    "targetScopeSha256": { "$ref": "#/$defs/sha256" },
+    "executionPlanSha256": { "$ref": "#/$defs/sha256" },
+    "idempotencyKey": { "type": "string", "pattern": "^idem_[0-9a-f]{32}$" },
+    "terminal": { "enum": ["COMMITTED", "KNOWN_NONCOMMIT", "UNKNOWN_QUARANTINED"] },
+    "executionExitCode": { "type": ["integer", "null"] },
+    "executionSignal": { "type": ["string", "null"] },
+    "executionStdoutSha256": { "$ref": "#/$defs/nullableSha256" },
+    "executionStderrSha256": { "$ref": "#/$defs/nullableSha256" },
+    "executionTimedOut": { "type": "boolean" },
+    "readback": { "oneOf": [{ "type": "null" }, { "$ref": "effect-readback.schema.json" }] },
+    "readbackSha256": { "$ref": "#/$defs/nullableSha256" },
+    "observedPoststateSha256": { "$ref": "#/$defs/nullableSha256" },
+    "independentA0VerificationRequired": { "const": true },
+    "retryAllowed": { "const": false },
+    "custodyTransferred": { "const": false },
+    "reasonCode": { "type": "string", "minLength": 1, "maxLength": 240 },
+    "completedAtUtc": { "type": "string", "format": "date-time" }
+  },
+  "$defs": {
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "nullableSha256": { "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/sha256" }] }
+  }
+}

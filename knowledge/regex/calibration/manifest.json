@@ -1,0 +1,15 @@
+{
+  "schema_version": "agng-calibration-manifest-v1",
+  "base_database_sha256": "6282609efd8f88126b6cf4d7b81e82fa49b95d1125a98b21f51aacde7c5ee9d9",
+  "provenance_note": "Calibration overlays are separately versioned runtime vocabulary. They do not alter the immutable corpus-derived regex artifacts or their manifest.",
+  "overlays": [
+    {
+      "overlay_id": "field-modulation",
+      "overlay_version": "1.0.0",
+      "origin": "calibration_addendum",
+      "filename": "field-modulation.v1.json",
+      "sha256": "dfca8ee43152842d121d5711e53412a5ac7e3fbf101093545f9ab1da63225457",
+      "default_enabled": true
+    }
+  ]
+}

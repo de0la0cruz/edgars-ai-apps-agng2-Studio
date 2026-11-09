@@ -1,0 +1,180 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "FORK_A_STEP5_TO_PUBLIC_DEPLOYMENT_EXECUTION_PACKAGE_MANIFEST",
+  "packageName": "FORK_A_STEP5_TO_PUBLIC_DEPLOYMENT_EXECUTION_AUTHORIZATION_v1",
+  "packageStatus": "DIRECT_OWNER_AUTHORIZED_EXECUTION_ORDER_READY_NO_EFFECTS_YET",
+  "generatedAtUtc": "2026-08-11T12:40:00Z",
+  "payloadCount": 28,
+  "payloadBytes": 222823,
+  "payloadAggregateSha256": "610a8e548e614cab605f2d9cabe1d60ae115ea4047487bab252a3f109a5e0307",
+  "payloadAggregateLineFormat": "<sha256><two-spaces><decimal-bytes><two-spaces><package-relative-path><LF>; bytewise lexical order",
+  "payloadFiles": [
+    {
+      "path": "CRITICAL_PATH_STEP5_TO_PUBLIC_LIVE.v1.md",
+      "sha256": "224aa836012788bbefe329f8ce636893195c58a3bbe5866acf2695704004a35b",
+      "bytes": 7686
+    },
+    {
+      "path": "CURRENT_STATE_AND_GATE_INTEGRATION.v1.md",
+      "sha256": "71f97d28c147bc30f5f1a8d03b1cc79cbc40e1ae18ee7636d9a725f451389886",
+      "bytes": 6872
+    },
+    {
+      "path": "FORK_A_STEP5_TO_PUBLIC_DEPLOYMENT_MACHINE_ORDER.v1.json",
+      "sha256": "e334310c89716902e8950c921896c843a105cc82007598d8d2a31de99f103754",
+      "bytes": 20593
+    },
+    {
+      "path": "OWNER_DIRECT_EXECUTION_AUTHORIZATION_STEP5_TO_PUBLIC_DEPLOYMENT.v1.md",
+      "sha256": "d3eb041963b22060565b557d97dd0c4d85ab3c50235d1eaf50fa243c54bb6fac",
+      "bytes": 18201
+    },
+    {
+      "path": "PASTE_THIS_TO_LOCAL_AI_FOR_FULL_DEPLOY.v1.md",
+      "sha256": "e57206a4a4ff75b75413358096381a5cd80cb6e38a303d74f374a7dcbf4f4f83",
+      "bytes": 3609
+    },
+    {
+      "path": "POST_DEPLOYMENT_EXCHANGE_LINKAGE_CRITICAL_PATH.v1.md",
+      "sha256": "d034da36af2b5df276a190e84fd157a419722e09131ae87b0f51a6856593d047",
+      "bytes": 2748
+    },
+    {
+      "path": "README.md",
+      "sha256": "2e1fc7c231245bdf52f2618c3b649d238a088169d1735d80e764d618267a8699",
+      "bytes": 2742
+    },
+    {
+      "path": "bin/bootstrap-deployment-run.mjs",
+      "sha256": "d9fc54f92032bd25b8964c7eb26f3fa2c4f85cbc4a55984bd397bc0acda5ee3a",
+      "bytes": 7116
+    },
+    {
+      "path": "bin/build-package-manifest.mjs",
+      "sha256": "6fe55f8953b8fe8e15e0bb26f75b7f5671666a53e51b36e3c17a0a0348c238c3",
+      "bytes": 4306
+    },
+    {
+      "path": "bin/finalize-public-deployment.mjs",
+      "sha256": "3fb04e6722c752024c9296fdb4bfc3f91110bc4475e2a82d46a659171e05ca81",
+      "bytes": 31069
+    },
+    {
+      "path": "bin/finalize-public-read-only-pilot.mjs",
+      "sha256": "eae2101fff5c7d4c9f744ff386d9e7c274d4975ed25627c34cd1c28d46277379",
+      "bytes": 8137
+    },
+    {
+      "path": "bin/verify-package.mjs",
+      "sha256": "609a5d6085fdb6cc6c7ce11bde9f80d057d3391fe35b779d5b245f399a5bc1e9",
+      "bytes": 7458
+    },
+    {
+      "path": "dependencies/FORK_A_STEP3_STEP4_EXECUTABLE_FREEZE_AND_OWNER_ACCEPTANCE_v1.tar.gz",
+      "sha256": "d6868032def80eea21af87557ee2d91cd2ccb1f6aeeedcf699b620ec7e1129dd",
+      "bytes": 51307
+    },
+    {
+      "path": "dependencies/FORK_A_STEP3_STEP4_EXECUTABLE_FREEZE_AND_OWNER_ACCEPTANCE_v1.tar.gz.sha256",
+      "sha256": "1f7c9080e8cca6a948adfd7a787616becf0b95283bc5dec8b667805948332c71",
+      "bytes": 134
+    },
+    {
+      "path": "research/PRODUCTION_DEPLOYMENT_RESEARCH_BASIS.v1.md",
+      "sha256": "69fdc063cd2f5e4ee20d788645a746286b9f4b4668c450416b681aa1511c16e2",
+      "bytes": 8531
+    },
+    {
+      "path": "schemas/DEPLOYMENT_BLOCKER_OR_ROLLBACK.schema.json",
+      "sha256": "538a58d56c4e0fccdc7e5425b6eb739eded82c4a91aa90eda424839191f1d6d1",
+      "bytes": 1197
+    },
+    {
+      "path": "schemas/DEPLOYMENT_EVIDENCE_INDEX.schema.json",
+      "sha256": "a5316a6f1591c6f7079d8f49d1db4636799befb86f9f128afb324c1bd5a07e88",
+      "bytes": 8143
+    },
+    {
+      "path": "schemas/DEPLOYMENT_INTENT.schema.json",
+      "sha256": "519eec943af64a2b6edf82944df6e998ffdb03841cf0eabea5d431681eae03ec",
+      "bytes": 3794
+    },
+    {
+      "path": "schemas/DEPLOYMENT_SUPPORTING_EVIDENCE.schema.json",
+      "sha256": "06232c0677d78d1d125c811ab2a5fd76053eb76f7a6b99b5881be422820b8923",
+      "bytes": 13762
+    },
+    {
+      "path": "schemas/NETLIFY_DEPLOY_CAPABILITY.schema.json",
+      "sha256": "7f5c0cfee61e9ba84a91b61384d1c20506a9dbe120fc7ab89fb82df43260c8e0",
+      "bytes": 2751
+    },
+    {
+      "path": "schemas/PUBLIC_DEPLOYMENT_RESULT.schema.json",
+      "sha256": "24304bc119abc37bedf022e2f2035894714e07e262aa2ff657fadf28cf94acde",
+      "bytes": 1408
+    },
+    {
+      "path": "schemas/PUBLIC_READ_ONLY_PILOT_RESULT.schema.json",
+      "sha256": "79730346589cef7e24132c7e167ffd613bc54e54768bdaeab6c6b70f87fb9475",
+      "bytes": 1254
+    },
+    {
+      "path": "schemas/READ_ONLY_PILOT_EVIDENCE_INDEX.schema.json",
+      "sha256": "720474702ef2e89e809a95f7b7f06fc5b60c026e362fe70f52773b91582b6b67",
+      "bytes": 2001
+    },
+    {
+      "path": "templates/CURRENT_GATE_AND_CUSTODY_EVIDENCE.draft.json",
+      "sha256": "08b12c627c51ef4998f05998b2a300b591633d102c4cfd4db7bd0336984b5187",
+      "bytes": 1776
+    },
+    {
+      "path": "templates/DEPLOYMENT_EVIDENCE_INDEX.draft.json",
+      "sha256": "efabc1c47590dae866d09a0b8dc5a594d955f4a624d5c50c1a4ac7b6e70d1f97",
+      "bytes": 3229
+    },
+    {
+      "path": "templates/DEPLOYMENT_INTENT.draft.json",
+      "sha256": "99dab4fa9b0f8c5afc7e1c8e8c8aa71da0fb4cf2a9fc34922369220d7984371e",
+      "bytes": 1378
+    },
+    {
+      "path": "templates/READ_ONLY_PILOT_EVIDENCE_INDEX.draft.json",
+      "sha256": "b25773b1b0d33bbedd11a02497b8a71f5ff24064b7a2e0e62a274ad46a53d69c",
+      "bytes": 580
+    },
+    {
+      "path": "verification/DETERMINISTIC_PACKAGING_RECIPE.v1.md",
+      "sha256": "2641bac5a7fbdace6f5e9fec8e49498b563f8a8b2494ff4fdfaed168fe8cd782",
+      "bytes": 1041
+    }
+  ],
+  "manifestExclusionLaw": {
+    "payloadExcludesManifest": true,
+    "payloadExcludesManifestSidecar": true,
+    "manifestDoesNotContainOwnOrArchiveDigest": true
+  },
+  "embeddedDependencies": {
+    "step3Step4ExecutionPackage": {
+      "path": "dependencies/FORK_A_STEP3_STEP4_EXECUTABLE_FREEZE_AND_OWNER_ACCEPTANCE_v1.tar.gz",
+      "sha256": "d6868032def80eea21af87557ee2d91cd2ccb1f6aeeedcf699b620ec7e1129dd",
+      "sidecarPath": "dependencies/FORK_A_STEP3_STEP4_EXECUTABLE_FREEZE_AND_OWNER_ACCEPTANCE_v1.tar.gz.sha256",
+      "purpose": "EXACT_PREVIOUS_STEP3_STEP4_EXECUTION_AUTHORIZATION_PACKAGE"
+    }
+  },
+  "executionEntrypoints": {
+    "verify": "node bin/verify-package.mjs",
+    "bootstrap": "node bin/bootstrap-deployment-run.mjs --target <absolute-repository>",
+    "readOnlyFinalizer": "node bin/finalize-public-read-only-pilot.mjs --target <repo> --evidence <index> --output <directory>",
+    "fullFinalizer": "node bin/finalize-public-deployment.mjs --target <repo> --evidence <index> --output <directory>"
+  },
+  "authorityBoundary": {
+    "publicReadOnlyPilotAuthorizedAfterItsExactGates": true,
+    "publicValueMutationRequiresProductionCustodyAndValidatorIndependence": true,
+    "exactCanaryOnly": true,
+    "arbitraryTransfers": false,
+    "paidPurchaseWithoutConfirmation": false,
+    "managedCapabilityBypass": false
+  }
+}

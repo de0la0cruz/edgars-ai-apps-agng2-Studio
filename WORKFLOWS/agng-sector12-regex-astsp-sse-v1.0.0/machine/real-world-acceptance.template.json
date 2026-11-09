@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR12_REAL_WORLD_ACCEPTANCE_RECEIPT",
+  "status": "HOST_EXECUTION_REQUIRED",
+  "host": { "machine": "Mac Mini", "architecture": "arm64", "chip": "M4", "osVersion": "HOST_FILL" },
+  "identities": {
+    "packageManifestSha256": "HOST_FILL",
+    "sourceRegistrySha256": "6282609efd8f88126b6cf4d7b81e82fa49b95d1125a98b21f51aacde7c5ee9d9",
+    "regularExchangeProjectionSha256": "HOST_FILL",
+    "orderedOntologyComponents": [],
+    "parserProfileSha256": "HOST_FILL",
+    "chunkerProfileSha256": "HOST_FILL",
+    "embeddingProfileSha256": "HOST_FILL",
+    "evaluationSetSha256": "HOST_FILL"
+  },
+  "tests": { "package": "HOST_FILL", "application": "HOST_FILL", "recovery": "HOST_FILL" },
+  "quality": { "recallAt10": null, "mrr": null, "ndcgAt10": null, "counterpointCoverage": null, "epistemicViolations": null },
+  "performance": { "coldIndexSeconds": null, "warmQueryP50Ms": null, "warmQueryP95Ms": null, "peakResidentBytes": null, "databaseBytes": null, "remoteBytesDuringQuery": null },
+  "sourceMutationCount": null,
+  "attestations": [],
+  "activationPerformed": false
+}

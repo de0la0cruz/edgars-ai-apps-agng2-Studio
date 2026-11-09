@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:counterparty-root-handshake-custody-audit-result:v2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "greenResultSchemaOnly", "rootId", "status", "auditId", "runId", "readOnly", "auditLiveEffectCount", "programEpochId", "programEpochState", "liveHandshakeCount", "liveCustodyTransferCount", "formalDagTransitionCommitCount", "finalAtomicTransactionId", "globalReadbackSha256", "pairRows", "futureModulationConformance", "rawSecretCount", "auditedAtUtc"],
+  "properties": {
+    "schemaVersion": {"const": "2.0.0"},
+    "documentClass": {"const": "COUNTERPARTY_ROOT_HANDSHAKE_CUSTODY_INDEPENDENT_AUDIT_RESULT"},
+    "greenResultSchemaOnly": {"const": true},
+    "rootId": {"enum": ["A0", "C0", "G0"]},
+    "status": {"enum": ["A0_INDEPENDENT_AUDIT_PASS", "C0_INDEPENDENT_AUDIT_PASS", "G0_INDEPENDENT_AUDIT_PASS"]},
+    "auditId": {"type": "string", "minLength": 1},
+    "runId": {"type": "string", "minLength": 1},
+    "readOnly": {"const": true},
+    "auditLiveEffectCount": {"const": 0},
+    "programEpochId": {"type": "string", "minLength": 1},
+    "programEpochState": {"const": "CURRENT_LIVE"},
+    "liveHandshakeCount": {"const": 3},
+    "liveCustodyTransferCount": {"const": 3},
+    "formalDagTransitionCommitCount": {"const": 1},
+    "finalAtomicTransactionId": {"type": "string", "minLength": 1},
+    "globalReadbackSha256": {"$ref": "#/$defs/sha"},
+    "pairRows": {"type": "array", "minItems": 3, "maxItems": 3, "items": {"$ref": "#/$defs/pairRow"}},
+    "futureModulationConformance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "syntheticValidFixtureCount", "negativeFixtureCount", "testEffectCount", "rootCounterDelta", "evidenceSha256"],
+      "properties": {
+        "status": {"const": "PASS"},
+        "syntheticValidFixtureCount": {"type": "integer", "minimum": 1},
+        "negativeFixtureCount": {"type": "integer", "minimum": 5},
+        "testEffectCount": {"const": 0},
+        "rootCounterDelta": {"const": 0},
+        "evidenceSha256": {"$ref": "#/$defs/sha"}
+      }
+    },
+    "rawSecretCount": {"const": 0},
+    "auditedAtUtc": {"type": "string", "format": "date-time"}
+  },
+  "$defs": {
+    "sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "pairRow": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["canonicalRootPair", "auditorRole", "cur0ReadbackSha256", "counterpartyReadbackSha256", "canonicalVerifierRoot", "canonicalVerifierAttestationSha256", "handshakeSubjectSha256", "custodyAllocationSubjectSha256", "endpointEquality", "currentAtAuditTime", "verdict"],
+      "properties": {
+        "canonicalRootPair": {"enum": ["CUR0_A0", "CUR0_C0", "CUR0_G0"]},
+        "auditorRole": {"enum": ["PARTY_ENDPOINT", "CANONICAL_NONPARTY_VERIFIER", "SUPPLEMENTAL_NONPARTY_CROSS_CHECK"]},
+        "cur0ReadbackSha256": {"$ref": "#/$defs/sha"},
+        "counterpartyReadbackSha256": {"$ref": "#/$defs/sha"},
+        "canonicalVerifierRoot": {"enum": ["A0", "C0"]},
+        "canonicalVerifierAttestationSha256": {"$ref": "#/$defs/sha"},
+        "handshakeSubjectSha256": {"$ref": "#/$defs/sha"},
+        "custodyAllocationSubjectSha256": {"$ref": "#/$defs/sha"},
+        "endpointEquality": {"type": "boolean"},
+        "currentAtAuditTime": {"type": "boolean"},
+        "verdict": {"enum": ["VERIFIED_CURRENT_MATCH", "PARTY_ENDPOINT_CURRENT_MATCH", "SUPPLEMENTAL_MATCH", "SUPPLEMENTAL_DIVERGENCE", "NOT_OBSERVED", "FAILED"]}
+      }
+    }
+  }
+}

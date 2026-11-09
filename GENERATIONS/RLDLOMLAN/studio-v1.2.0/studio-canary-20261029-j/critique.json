@@ -1,0 +1,59 @@
+{
+  "candidate": {
+    "bytes": 8874,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-j/candidate.json",
+    "sha256": "5c03b89c01284a8eeb2825fbcd482a24c40deacc7a5bb907e0316499f318dd54"
+  },
+  "legacy_A0_claimed": false,
+  "raw": {
+    "bytes": 3804,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-j/critique.0.raw.json",
+    "sha256": "eb3d1af2998d2df85da93290328351be30a60bb7b6f80d51fae5ea59feaa0e22"
+  },
+  "review": {
+    "avoids_truth_promotion": true,
+    "decision": "PASS",
+    "grounded": true,
+    "issues": [],
+    "per_claim": [
+      {
+        "claim_id": "summary",
+        "grounded": true,
+        "issues": [],
+        "rationale": "The claim is a paraphrase of multiple quotes from D1 and D2. D1 quotes highlight the parser’s inability to self-reveal and its structure as predetermined. D2 quotes describe fusion as involving multiple instruments and risks conflating presence with significance. The paraphrase accurately reflects the content and context of the cited passages.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.0",
+        "grounded": true,
+        "issues": [],
+        "rationale": "The claim is a paraphrase of three quotes from D1. The first quote describes the census as the parser’s only public form of theory. The second and third quotes describe heading depth as a reflection of the writer’s patience rather than structural depth. These paraphrases are supported by the exact wording of the cited quotes.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.1",
+        "grounded": true,
+        "issues": [],
+        "rationale": "The claim is a paraphrase of multiple quotes from D2. The first quote describes fusion as involving multiple instruments sharing input. The second quote describes reciprocal rank as not distinguishing between vocabulary and subject, only presence. These paraphrases are supported by the exact wording of the cited quotes.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "alternative",
+        "grounded": true,
+        "issues": [],
+        "rationale": "The claim presents an inference based on quotes from D1 and D2. D1’s quote suggests that parser structure is predetermined and not reflective of the writer’s intention. D2’s quotes suggest fusion overemphasizes agreement and conflates instruments with independent witnesses. The inference is plausible and marked as such, consistent with the cited evidence.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "counterpressure",
+        "grounded": true,
+        "issues": [],
+        "rationale": "The claim is an inference based on quotes from D1 and D2. D1’s quote notes that parser structure is not the writer’s intention. D2’s quote states that fusion cannot reveal the shelf from which instruments were taken. These inferences are plausible and consistent with the cited evidence.",
+        "source_attribution_correct": true
+      }
+    ],
+    "preserves_qualifications": true,
+    "rationale": "The overall evaluation is grounded in the cited evidence and preserves the qualifications and uncertainties present in the source text. The paraphrases and inferences are consistent with the cited quotes and marked as such where necessary. No unsupported truth promotion or inventing of facts occurred."
+  },
+  "reviewer": "SEPARATE_PROCESS_CONTEXT_SAME_LOCAL_MODEL"
+}

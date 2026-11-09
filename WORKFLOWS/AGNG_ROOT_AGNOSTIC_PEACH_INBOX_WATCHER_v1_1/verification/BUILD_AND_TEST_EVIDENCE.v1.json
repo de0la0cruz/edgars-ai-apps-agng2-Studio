@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "AGNG_PEACH_WATCHER_BUILD_AND_TEST_EVIDENCE",
+  "packageId": "AGNG_ROOT_AGNOSTIC_PEACH_INBOX_WATCHER_V1_1",
+  "executedAtUtc": "2026-08-12T07:48:12Z",
+  "toolchain": {
+    "node": "v24.14.0",
+    "platform": "linux-x86_64",
+    "jsonSchemaDraft": "2020-12",
+    "independentSchemaCompiler": "ajv-8.17.1-with-ajv-formats-3.0.1"
+  },
+  "staticVerification": {
+    "nodeSyntaxCheckedScriptCount": 12,
+    "nodeSyntaxMismatchCount": 0,
+    "strictJsonParsedFileCount": 31,
+    "strictJsonMismatchCount": 0,
+    "draft202012CompiledSchemaCount": 23,
+    "schemaCompileMismatchCount": 0
+  },
+  "runtimeFixtureVerification": {
+    "schemaValidatedRuntimeRecordCount": 0,
+    "runtimeRecordSchemaMismatchCount": 0,
+    "selfTestTerminal": "PEACH_WATCHER_V1_1_SELF_TEST_GREEN",
+    "tests": {
+      "strictPairProofGate": true,
+      "mandatoryIncomingPeerRoutes": true,
+      "flatBacklogBaselineNoReplay": true,
+      "newFlatReferentialPeachAutoPublished": true,
+      "nonReferentialFlatAutoExecutionForbidden": true,
+      "senderOutboxAndConfiguredPeerRoute": true,
+      "threeMessagesQueued": true,
+      "nonFifoPriority": true,
+      "exactClaim": true,
+      "typedCompletion": true,
+      "soleWatcherLedgerEvents": true,
+      "identicalRedeliveryNoExecution": true,
+      "semanticKeyMutationRejectedAtSender": true,
+      "unauthorizedEffectQuarantined": true,
+      "missingDependencyHeld": true,
+      "wrongEpochQuarantined": true,
+      "dormantGateHold": true,
+      "sidecarTamperQuarantine": true,
+      "incompletePublicationIgnored": true,
+      "singleWatcherLock": true,
+      "supervisorDefinitionRendered": true,
+      "hashChainContinuity": true
+    }
+  },
+  "hostSpecificTestsStillRequiredPerInstallingRoot": [
+    "actual dual-end handshake/custody proof and independent verifier currentness",
+    "actual trust-root and peer-route permissions",
+    "actual flat-inbox baseline count and zero historical replay",
+    "actual producer route migration to peer incoming directories",
+    "actual resident root-agent execution bridge",
+    "actual query/reply dual-end canary",
+    "actual crash/restart and unknown-effect reconciliation",
+    "actual idle CPU and filesystem-I/O measurement",
+    "actual per-user supervisor install/restart and service-context path access",
+    "actual current unexpired ACTIVE heartbeat from the supervised PID",
+    "distinct independent installation audit"
+  ],
+  "installed": false,
+  "started": false,
+  "semanticEffectCount": 0,
+  "externalEffectCount": 0,
+  "secretMaterialIncluded": false
+}

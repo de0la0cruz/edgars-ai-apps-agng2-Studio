@@ -1,0 +1,36 @@
+{
+  "schema": "agng.sector10.10.sector-inventory.v1",
+  "protocol": "AGNG-SECTOR10.10-24GB-UNIFIED-MEMORY-RECALIBRATION/1.0.0",
+  "count": 21,
+  "ordering_rule": "OWNER_SUPPLIED_SEAT_ORDER_NOT_NUMERIC_SORT",
+  "s10_10_is_successor_overlay_not_additional_primary_seat": true,
+  "sectors": [
+    {"seat_id":"S01","display_name":"Host Continuity","machine_name":"HOST_CONTINUITY","memory_relevance":"HIGH","workload_plane":"HOST_CONTROL","required_scan":true},
+    {"seat_id":"S02","display_name":"Local Triad","machine_name":"LOCAL_TRIAD","memory_relevance":"MEDIUM","workload_plane":"AGENT_CONTROL","required_scan":true},
+    {"seat_id":"S03","display_name":"Chain Path 1","machine_name":"CHAIN_PATH1","memory_relevance":"LOW","workload_plane":"EXTERNAL_EFFECT","required_scan":true},
+    {"seat_id":"S04","display_name":"Supa Based","machine_name":"SUPA_BASED","memory_relevance":"LOW","workload_plane":"REMOTE_SERVICE","required_scan":true},
+    {"seat_id":"S05","display_name":"Provider","machine_name":"PROVIDER","memory_relevance":"MEDIUM","workload_plane":"AGENT_PROVIDER","required_scan":true},
+    {"seat_id":"S06","display_name":"Arm A","machine_name":"ARM_A","memory_relevance":"HIGH","workload_plane":"HOST_EXECUTION","required_scan":true},
+    {"seat_id":"S07","display_name":"Netlify","machine_name":"NETLIFY","memory_relevance":"LOW","workload_plane":"REMOTE_SERVICE","required_scan":true},
+    {"seat_id":"S08","display_name":"Joined","machine_name":"JOINED","memory_relevance":"MEDIUM","workload_plane":"COORDINATION","required_scan":true},
+    {"seat_id":"S09","display_name":"Cosmos","machine_name":"COSMOS","memory_relevance":"MEDIUM","workload_plane":"CHAIN_CLIENT","required_scan":true},
+    {"seat_id":"S10","display_name":"Executive Truth","machine_name":"EXECUTIVE_TRUTH","memory_relevance":"LOW","workload_plane":"AUTHORITY_CONTROL","required_scan":true},
+    {"seat_id":"S11","display_name":"Mirror Fabric","machine_name":"MIRROR_FABRIC","memory_relevance":"MEDIUM","workload_plane":"DUAL_HOST_TRANSPORT","required_scan":true},
+    {"seat_id":"S12","display_name":"Regex, ASTsp, SSE","machine_name":"REGEX_ASTSP_SSE","memory_relevance":"HIGH","workload_plane":"RASE_EVIDENCE","required_scan":true},
+    {"seat_id":"S12A","display_name":"Unnamed","machine_name":"UNNAMED","memory_relevance":"HIGH","workload_plane":"RASE_GENERATION","required_scan":true},
+    {"seat_id":"S12.5A","display_name":"AEN","machine_name":"AEN","memory_relevance":"MEDIUM","workload_plane":"CHAIN_PUBLICATION","required_scan":true},
+    {"seat_id":"S13","display_name":"RLDLOMLAN","machine_name":"RLDLOMLAN","memory_relevance":"VERY_HIGH","workload_plane":"GRAPH_RAG_SYNTHESIS","required_scan":true},
+    {"seat_id":"S14","display_name":"Local TEE","machine_name":"LOCAL_TEE","memory_relevance":"MEDIUM","workload_plane":"ATTESTATION_CONTROL","required_scan":true},
+    {"seat_id":"S14.2","display_name":"Aporia","machine_name":"APORIA","memory_relevance":"LOW","workload_plane":"CONSTITUTIONAL_CONTROL","required_scan":true},
+    {"seat_id":"S15A","display_name":"Agent Peer Fabric","machine_name":"AGENT_PEER_FABRIC","memory_relevance":"MEDIUM","workload_plane":"AGENT_TRANSPORT","required_scan":true},
+    {"seat_id":"S15B","display_name":"Computer-Use Custody","machine_name":"COMPUTER_USE_CUSTODY","memory_relevance":"MEDIUM","workload_plane":"COMPUTER_USE","required_scan":true},
+    {"seat_id":"S13B","display_name":"CERG","machine_name":"CORPUS_EPISTEMICS_RESOURCE_GOVERNANCE","memory_relevance":"VERY_HIGH","workload_plane":"RESOURCE_GOVERNANCE","required_scan":true},
+    {"seat_id":"S16","display_name":"Exhaustive Open-Edge Closure","machine_name":"EXHAUSTIVE_OPEN_EDGE_CLOSURE","memory_relevance":"HIGH","workload_plane":"CLOSEOUT_COMMISSIONING","required_scan":true}
+  ],
+  "identity_rules": [
+    "Display names do not replace machine names or seat IDs.",
+    "Historical protocol identifiers remain qualified where seats were later reseated.",
+    "S10.10 changes the host-memory premise and scheduling profile; it does not renumber these 21 seats.",
+    "A missing local package path is reported MISSING_LOCATOR, never interpreted as an absent sector."
+  ]
+}

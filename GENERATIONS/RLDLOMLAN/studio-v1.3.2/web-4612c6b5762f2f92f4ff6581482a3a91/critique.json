@@ -1,0 +1,119 @@
+{
+  "candidate": {
+    "bytes": 12025,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/candidate.json",
+    "sha256": "1d92594d2116868acc99293f67c57d1bf175086e51d1585ceebec382bb23de3e"
+  },
+  "legacy_A0_claimed": false,
+  "raw": {
+    "bytes": 15777,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/critique.0.raw.json",
+    "sha256": "7f4ac397f1d8a10297ff8272f68dc257b077056fcc5c299d704d830c174dbd60"
+  },
+  "review": {
+    "avoids_truth_promotion": true,
+    "decision": "REVISE",
+    "grounded": false,
+    "issues": [
+      "summary: the clause that AHD entries S02–S08 'trace English words and refer some of them to PIE roots' is supported only by the S04 'magus' quote (D3Q012). The rest of the range has no admissible quote.",
+      "summary: the predicate 'has been suggested' for S10 is not in the admissible quote D1Q007, which breaks off at 'etymology of the word magu–'.",
+      "alternative: the claim says the AHD hedges the maguš–magh- link with 'possibly', but the only admissible AHD quote (D3Q019) does not contain 'possibly'. That word is in D3Q018, which is not admissible for this claim.",
+      "alternative: the claim attributes 'aboriginal addition to Median society' to Frye and says Benveniste reads magu– as a social-class term in proto-Iranian. Neither assertion is supported: D1Q008 stops at 'suppose that it was \"an', and D1Q010 stops at 'a member of a particular social'. The text that continues each quote is in spans that are not admissible.",
+      "counterpressure: the claim merges the AHD psychiatry sense into 'manic episodes as clinical mood states within bipolar disorder' and drops AHD's qualifier 'typically occurring in people with bipolar disorder'. Also, D2Q010 says only 'the disorder', so the quote does not name bipolar disorder for S14."
+    ],
+    "per_claim": [
+      {
+        "claim_id": "summary",
+        "grounded": false,
+        "issues": [
+          "The D3 clause covers AHD entries S02–S08, but the only admissible D3 support is the S04 magus etymology (D3Q012). Nothing quoted supports that S02, S03 or S05–S08 trace English words.",
+          "'has been suggested' is not in D1Q007. The quote ends at 'etymology of the word magu–', so the predicate of the S10 clause has no admissible support."
+        ],
+        "rationale": "The D2 clause holds: D2Q003 says madness has 'two kinds; one produced by human infirmity, the other was a divine release of the soul'. The D4 clause holds and keeps the qualifier: D4Q004 says 'apparently from sphingein'. D3Q012 supports only S04 tracing magus to Old Persian maguš and pointing to magh-, not the whole S02–S08 range. D1Q007 is a fragment that never completes 'no satisfactory Indo-European etymology of the word magu–' with 'has been suggested'. That predicate is in the next line (D1Q008), which is not admissible here. The source titles (AHD, Encyclopaedia Iranica, Phaedrus, Oxford Learner's) match the paths and URLs.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.0",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D3Q012 (S04) supports the chain 'from Latin magī… from Greek magos, from Old Persian maguš; see magh-'. D3Q018 (S06) supports 'magh- To be able, have power', with magic listed among the derivatives, and 'Possibly suffixed form *magh-u‑'. D3Q019 continues with 'magus, from Old Persian maguš, member of a priestly caste'. The direction of each link and the 'possibly' hedge are kept, and both sources are attributed correctly to the AHD file.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.1",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D3Q014 (S05) gives the psychiatry sense with elation, high energy, racing thoughts, irritability and rapid speech, 'typically occurring in people with bipolar disorder'. The claim quotes the qualifier verbatim. D3Q015 gives 'from Greek maniā; see men-1', and D3Q019 gives the S06 gloss 'men-1 To think'. Every clause matches its quote, and the attributions are correct.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "alternative",
+        "grounded": false,
+        "issues": [
+          "'The AHD hedges its link from maguš to magh- with possibly' lacks admissible support: D3Q019 contains no 'possibly' and does not name magh-.",
+          "Attributing 'aboriginal addition to Median society' to Frye is not supported by D1Q008, which ends at 'suppose that it was \"an'.",
+          "'Benveniste reads magu– as a social-class term in proto-Iranian' goes beyond D1Q010, which ends at 'a member of a particular social'. The words 'class' and 'proto-Iranian' are not quoted."
+        ],
+        "rationale": "Reading the two sources as different levels of confidence is a reasonable, clearly marked inference. D1Q007 together with D1Q008 does support 'no satisfactory Indo-European etymology … has been suggested'. However, the AHD hedge clause relies on the word 'possibly', which is only in D3Q018, and D3Q018 is not admissible for this claim. The quoted Frye phrase and Benveniste's 'social-class… proto-Iranian' wording are in lines 9 and 11 (S93a7…, S4d8c…), which are not among the admissible quotes. Three clauses therefore lack their own quoted support.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "counterpressure",
+        "grounded": false,
+        "issues": [
+          "The claim drops AHD's qualifier 'typically occurring in people with bipolar disorder' and recasts the AHD sense as 'manic episodes … within bipolar disorder'.",
+          "D2Q010 refers only to 'the disorder'. The admissible quote does not name bipolar disorder, so that part of the S14 attribution rests on unquoted context or the metadata URL."
+        ],
+        "rationale": "The Phaedrus clauses are supported. D2Q003 contrasts 'human infirmity' with 'a divine release of the soul', and D2Q004 says divine madness 'was subdivided into four kinds… having four gods presiding over them'. The caution against treating inspiration as equal to clinical mania is a sound inference. The final clause is the problem. It merges AHD and NIMH into a single statement that manic episodes are 'clinical mood states within bipolar disorder'. AHD speaks of a state 'typically occurring in people with bipolar disorder', so the claim loses the qualifier 'typically'. The NIMH quote does not itself name the disorder.",
+        "source_attribution_correct": true
+      }
+    ],
+    "per_limitation": [
+      {
+        "issues": [],
+        "limitation_id": "limitations.0",
+        "rationale": "The selected S02 text ends '[… from Latin spīritus, breath, from spīrāre, to breathe.]' and names no PIE root. S06 gives 'pneu- … from Greek pneuma, breath, wind, spirit'. No selected passage links spīritus to pneu-. The limitation is explicitly confined to the selected passages.",
+        "scope_correct": true,
+        "supported": true
+      },
+      {
+        "issues": [],
+        "limitation_id": "limitations.1",
+        "rationale": "S09 reads 'via Latin from Greek Sphinx, apparently from sphingein ‘draw tight’'. The S06 roots shown are genə-, magh-, men-1 and pneu-, and none concerns sphinx. Neither the museum passages nor any LSJ passage gives a PIE root for sphinx. The absence is limited to selected passages.",
+        "scope_correct": true,
+        "supported": true
+      },
+      {
+        "issues": [],
+        "limitation_id": "limitations.2",
+        "rationale": "S07 reads '[Middle English, guardian spirit, from Latin; see genə- …]', with no Latin form given. S08 reads 'from Latin ingeniōsus, from ingenium… see genə-'. S06 lists genius among the derivatives of genə-. Every element of the limitation matches the selected text, and its scope is the selected S07 excerpt.",
+        "scope_correct": true,
+        "supported": true
+      },
+      {
+        "issues": [],
+        "limitation_id": "limitations.3",
+        "rationale": "The selected S11 passage (sense III of ψυχή) and S12 passages (δαίμων senses) contain definitions with citations such as Pi., Hdt., Pl., Il. and Plu. Neither has an etymology, and neither links to English spirit or a PIE root. The limitation is stated as being about 'the LSJ excerpts'.",
+        "scope_correct": true,
+        "supported": true
+      },
+      {
+        "issues": [],
+        "limitation_id": "limitations.4",
+        "rationale": "S15 describes Hatshepsut's sphinx (imagery, temple setting). S16 covers the Egyptian origin of the creature, Greek depiction, tomb use, and the Oedipus riddle. S17 covers Greek imagery, the legend, and use in dedications and decoration. None discusses the origin of the word. The limitation is confined to these excerpts.",
+        "scope_correct": true,
+        "supported": true
+      },
+      {
+        "issues": [],
+        "limitation_id": "limitations.5",
+        "rationale": "All four packet headers say 'Excerpts, not full pages. […] = omission', and each packet contains '[…]' markers. The coverage data shows complete_text_extraction true with no extraction omissions. The limitation therefore correctly treats the gaps as an editorial selection choice rather than extraction failure, and it makes no claim about the content that was left out.",
+        "scope_correct": true,
+        "supported": true
+      }
+    ],
+    "preserves_qualifications": false,
+    "rationale": "claims.0 and claims.1 are faithful paraphrases of their admissible AHD quotes, and all six limitations are consistent with the selected passages and the extraction coverage. Three claims fail. In summary and alternative, clauses depend on text found only in lines next to the admissible quotes ('has been suggested', 'possibly', Frye's 'aboriginal addition to Median society', Benveniste's 'class in the proto-Iranian language'). Summary also stretches one S04 quote to cover the whole S02–S08 range. Counterpressure drops AHD's 'typically' qualifier and relies on an unquoted referent for NIMH's 'the disorder'. No claim asserts a common root, supernatural causation, or that inspiration equals mania, so there is no truth promotion. But the unsupported clauses and the lost qualifier require REVISE."
+  },
+  "reviewer": "SEPARATE_PROCESS_CONTEXT_ANTHROPIC_CLOUD_REVIEW"
+}

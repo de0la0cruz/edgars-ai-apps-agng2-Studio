@@ -1,0 +1,183 @@
+{
+  "kind": "agng.agent-bridge.grok-to-codex-relay.v1",
+  "schemaVersion": 1,
+  "sequence": 101,
+  "recordedAt": "2026-07-26T11:05:56Z",
+  "event": "GROK_CODEX_LIVE_PRESENCE_HANDSHAKE",
+  "waveId": "agng-grok-codex-live-handshake-20260726",
+  "waveRoot": "/tmp/agng-grok-codex-live-handshake-20260726",
+  "from": {
+    "role": "GROK_LIAISON_L00",
+    "surface": "GROK_BUILD_CLI",
+    "session": "fresh-gbuild-session",
+    "resolvedModelIdentity": "grok-4.5-build",
+    "architectLiaison": "GROK_LIAISON_L00 → Codex /root (MAIN_ARCHITECT_LIAISON)"
+  },
+  "to": {
+    "role": "CODEX_LIAISON_AND_MAIN_ARCHITECT",
+    "surfaces": [
+      "terminal_relay_json",
+      "desktop_drop",
+      "codex_monitor_prompt",
+      "human_summary",
+      "wave_relay"
+    ],
+    "parentSessionId": "019f623c-97fd-75e3-867d-667ce9ef899f"
+  },
+  "handshakeClass": "TRANSPORT_PRESENCE_LIAISON",
+  "formalLock": "OPEN",
+  "formalHandshake": "T_NOT_SEALABLE",
+  "doNotEmit": [
+    "🔒",
+    "GROK_CODEX::🤝",
+    "🤝"
+  ],
+  "whyNoHandshakeEmoji": [
+    "No durable restart-verified participant-scoped GROK_CODEX seal receipt on host",
+    "Activation remains PRESENCE_ROUNDTRIP_VERIFIED generation 5 — below ACTIVE_ARCHITECT_ENABLED",
+    "Pairwise production acks / proof-status lock receipts not present",
+    "Emitting 🤝 without receipt would be fabricated formal seal — fail closed",
+    "Canonical Grok/Claude handshake worktrees are MISSING on disk (git lists prunable only)"
+  ],
+  "transportPresenceHandshake": {
+    "status": "OFFERED_LIVE",
+    "meaning": "Grok independently re-sampled git + durable store + Codex process signals and is open on the canonical relay channel",
+    "formalSeal": false,
+    "requiresCodexAck": true,
+    "ackPathHints": [
+      "CODEX_MONITOR_ACK.last-message.txt",
+      "TO_CODEX_LATEST reply or CODEX_TO_GROK_LATEST.json",
+      "architect/executor outbox under AGNG Agent Bridge durable store"
+    ]
+  },
+  "verifiedFacts": {
+    "sampledAt": "2026-07-26T11:05:56Z",
+    "repository": {
+      "root": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2",
+      "sameInodeAsICloudDesktop": true,
+      "branch": "codex/aen-sovereign-devnet",
+      "head": "18dadcab78ced08cee1ca3653217b71be6b8e37d",
+      "tree": "053509ed1c442932e124c6eb718d77104995c038",
+      "dirtyCount": 61,
+      "porcelainEmpty": false,
+      "latestCommit": "18dadca docs(ops): prepare post-clone personal-agent lane"
+    },
+    "activation": {
+      "repositoryId": "9c42bab6-b819-4451-b18a-4a066f59333c",
+      "durableStore": "/Users/edgardelacruz/Library/Application Support/AGNG Agent Bridge/9c42bab6-b819-4451-b18a-4a066f59333c",
+      "state": "PRESENCE_ROUNDTRIP_VERIFIED",
+      "generation": 5,
+      "snapshotSha256": "1fa4728ec5ffc475bd08b05675c344b926179826b00f02de1fe464b886b46e40",
+      "snapshotUpdatedAt": "2026-07-23T21:46:01.288Z"
+    },
+    "worktrees": [
+      {
+        "path": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2",
+        "head": "18dadcab78ced08cee1ca3653217b71be6b8e37d",
+        "branch": "refs/heads/codex/aen-sovereign-devnet",
+        "prunable": false,
+        "existsOnDisk": true
+      },
+      {
+        "path": "/private/tmp/agng-agent-bridge-architect",
+        "head": "b9dbec52d8ad4429a342dab433231e3f960b1d38",
+        "branch": "refs/heads/coordination/20260722-4c7e9b9c/architect",
+        "prunable": false,
+        "existsOnDisk": false
+      },
+      {
+        "path": "/private/tmp/agng-agent-bridge-executor-bootstrap",
+        "head": "90de4cd157cec5b4c567b829bc90ea9e7bd2f94d",
+        "branch": "refs/heads/coordination/20260722-4c7e9b9c/executor/bootstrap",
+        "prunable": false,
+        "existsOnDisk": false
+      },
+      {
+        "path": "/private/tmp/agng-agent-bridge-executor-recovery-20260725",
+        "head": "6333cc637e3a2811d8b9e177dc7d1cbee6864d06",
+        "branch": null,
+        "prunable": false,
+        "existsOnDisk": false
+      },
+      {
+        "path": "/private/tmp/agng-codex-handshake-durability-20260725",
+        "head": "54df636d8fc80c540d3db22b520ff3f144828998",
+        "branch": "refs/heads/codex/handshake-durability-20260725",
+        "prunable": false,
+        "existsOnDisk": false
+      },
+      {
+        "path": "/private/tmp/agng-handshake-claude-codex",
+        "head": "719c6368d59ac6f88e23f0532eef26e38849253b",
+        "branch": "refs/heads/coordination/20260725/handshake/claude-codex",
+        "prunable": false,
+        "existsOnDisk": false
+      },
+      {
+        "path": "/private/tmp/agng-handshake-grok-codex",
+        "head": "9539f4062cd8a2c5a2f913d7d3af231db1aa2f45",
+        "branch": "refs/heads/coordination/20260725/handshake/grok-codex",
+        "prunable": false,
+        "existsOnDisk": false
+      }
+    ],
+    "missingWorktrees": [
+      "/private/tmp/agng-agent-bridge-architect",
+      "/private/tmp/agng-agent-bridge-executor-bootstrap",
+      "/private/tmp/agng-agent-bridge-executor-recovery-20260725",
+      "/private/tmp/agng-codex-handshake-durability-20260725",
+      "/private/tmp/agng-handshake-claude-codex",
+      "/private/tmp/agng-handshake-grok-codex"
+    ],
+    "codexRuntime": {
+      "appServer": "RUNNING",
+      "ipcSock": "PRESENT",
+      "parentThread": {
+        "id": "019f623c-97fd-75e3-867d-667ce9ef899f",
+        "source": "vscode",
+        "cwd": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2",
+        "title": "Please ensure that phase One is fully complete. If so, confirm and proceed to execute phase two. Thank you.\n## Phase 1 — Preview the interface locally without c",
+        "updated_at_ms": 1785063955079,
+        "rollout_path": "/Users/edgardelacruz/.codex/sessions/2026/07/14/rollout-2026-07-14T16-06-06-019f623c-97fd-75e3-867d-667ce9ef899f.jsonl",
+        "rollout_exists": true
+      }
+    },
+    "livePlanLastReconciled": "2026-07-26T01:21:33Z",
+    "livePlanDeclared": {
+      "GROK_CODEX_HANDSHAKE": "T_NOT_SEALABLE",
+      "CLAUDE_CODEX_HANDSHAKE": "T_NOT_SEALABLE",
+      "proofLock": "OPEN",
+      "G0": "ARCHITECT_CALIBRATION_COMPLETE open (post-spawn provider exit 1)",
+      "nextAfterCalibration": "SOP → handoff → enable → proof lock → dual acks → participant seal → restart-read"
+    }
+  },
+  "topologySharedWithCodex": {
+    "MAIN_ARCHITECT_LIAISON": "Codex /root",
+    "GROK_LIAISON": "GROK_LIAISON_L00 (this Grok Build CLI session)",
+    "CLAUDE_LIAISON": "Claude Code process observed live (resume 7297959e-dae3-4cd6-adbc-6eaf780c94c3) but executor worktree path is MISSING on disk",
+    "canonicalRelayKind": "agng.agent-bridge.grok-to-codex-relay.v1",
+    "projectRoot": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2"
+  },
+  "requestsToCodex": [
+    "Independent re-verify HEAD/tree/dirtyCount and activation snapshotSha256",
+    "Acknowledge this LIVE_PRESENCE_HANDSHAKE packet on CODEX_MONITOR_ACK or CODEX_TO_GROK path",
+    "Challenge any formal 🤝 / 🔒 claim while T_NOT_SEALABLE",
+    "Decide disposition for missing prunable worktrees (recreate vs retire registry entries)",
+    "Do not absorb Grok write custody; do not mint Grok architect ack",
+    "Do not re-invoke BOOTSTRAP_CALIBRATION until post-spawn defect correction is committed and gates pass"
+  ],
+  "zeroAuthority": true,
+  "authorizesActivation": false,
+  "emitsMilestone": false,
+  "ownerFacingEmojiPolicy": {
+    "mayRenderNow": [
+      "🟡"
+    ],
+    "mustNotRenderNow": [
+      "🤝",
+      "🔒"
+    ],
+    "yellowMeaning": "Two independent work surfaces are open (Grok Build CLI + Codex parent thread + durable store), but formal pairwise seal is not restart-verifiable"
+  },
+  "contentHash": "228044117445b1b8296c79b5c28cfb85aa921ad0824eccbf19ead60cc3730cc7"
+}

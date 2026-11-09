@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR9_ROOT_VERIFICATION_RECEIPT",
+  "rootId": "A0",
+  "createdAtUtc": "2026-08-15T12:30:00.000Z",
+  "packageManifestSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "installReceiptSha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "benchmarkReceiptSha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+  "sixEdgeSmokeGreen": true,
+  "sixEdgeResultReturnGreen": true,
+  "providerPermitAccountingGreen": true,
+  "hostMemoryBudgetGreen": true,
+  "recoveryGreen": true,
+  "mismatchCount": 0,
+  "aenReceiptRef": "receipt_example_not_authority",
+  "terminal": "SECTOR9_ROOT_VERIFICATION_CLOSED"
+}

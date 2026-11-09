@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector10.10/activation-receipt.v1.json",
+  "title": "Sector 10.10 host activation receipt",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "protocol", "host_profile_sha256", "scan_manifest_sha256", "sector_receipts", "successor_overrides", "canary_receipts", "critical_path_sha256", "authority_receipts", "predecessor_immutability", "status"],
+  "properties": {
+    "schema": {"const": "agng.sector10.10.activation-receipt.v1"},
+    "protocol": {"const": "AGNG-SECTOR10.10-24GB-UNIFIED-MEMORY-RECALIBRATION/1.0.0"},
+    "host_profile_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "scan_manifest_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "sector_receipts": {"type": "array", "minItems": 21, "maxItems": 21, "items": {"type": "object"}},
+    "successor_overrides": {"type": "array", "items": {"type": "object"}},
+    "canary_receipts": {"type": "array", "items": {"type": "object"}},
+    "critical_path_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "authority_receipts": {"type": "array", "minItems": 1, "items": {"type": "object"}},
+    "predecessor_immutability": {"type": "array", "minItems": 1, "items": {"type": "object"}},
+    "status": {"enum": ["PACKAGE_VERIFIED_RECALIBRATION_CANDIDATE_NOT_EXECUTED", "LIVE_S10_10_M4_24GB_ALL_21_SECTORS_RECALIBRATED_GREEN", "BLOCKED"]}
+  }
+}

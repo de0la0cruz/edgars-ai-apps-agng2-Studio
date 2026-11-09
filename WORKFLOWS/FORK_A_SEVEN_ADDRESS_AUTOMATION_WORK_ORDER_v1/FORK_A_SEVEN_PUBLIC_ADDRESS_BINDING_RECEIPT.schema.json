@@ -1,0 +1,238 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:fork-a:seven-public-address-binding-receipt:v1",
+  "title": "Fork A Seven Public Address Binding Receipt",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "document_class",
+    "chain_id",
+    "profile_id",
+    "account_bech32_hrp",
+    "bip44_coin_type",
+    "key_algorithm",
+    "hd_path_family",
+    "execution_lane",
+    "value_bearing_binding_status",
+    "bindings",
+    "validation",
+    "input_sha256",
+    "output_sha256",
+    "zero_counts"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "document_class": {
+      "const": "FORK_A_SEVEN_PUBLIC_ADDRESS_BINDING_RECEIPT"
+    },
+    "chain_id": {
+      "const": "agng-aen-value-1"
+    },
+    "profile_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "account_bech32_hrp": {
+      "type": "string",
+      "pattern": "^[a-z0-9]{1,83}$"
+    },
+    "bip44_coin_type": {
+      "const": 60
+    },
+    "key_algorithm": {
+      "const": "eth_secp256k1"
+    },
+    "hd_path_family": {
+      "type": "string",
+      "minLength": 1
+    },
+    "execution_lane": {
+      "enum": [
+        "UNATTENDED_NONVALUE_FIXTURE",
+        "VALUE_BEARING_ISOLATED_CUSTODY"
+      ]
+    },
+    "value_bearing_binding_status": {
+      "enum": [
+        "READY",
+        "BLOCKED_AT_ISOLATED_CUSTODY_CREATION",
+        "NOT_APPLICABLE_NONVALUE"
+      ]
+    },
+    "bindings": {
+      "type": "array",
+      "minItems": 7,
+      "maxItems": 7,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "role",
+          "allocation_class",
+          "account_bech32_address",
+          "source_kind",
+          "source_identifier",
+          "address_validation_passed"
+        ],
+        "properties": {
+          "role": {
+            "enum": [
+              "founder",
+              "validator_operator",
+              "protocol_treasury",
+              "community_pool",
+              "future_validator_security",
+              "developer_contributor",
+              "devnet_liquidity"
+            ]
+          },
+          "allocation_class": {
+            "enum": [
+              "FOUNDER_ORIGINATOR_ALLOCATION",
+              "GENESIS_VALIDATOR_BOOTSTRAP_STAKE",
+              "PROTOCOL_TREASURY_ALLOCATION",
+              "COMMUNITY_ECOSYSTEM_ALLOCATION",
+              "FUTURE_VALIDATOR_AND_SECURITY_ALLOCATION",
+              "DEVELOPER_CONTRIBUTOR_ALLOCATION",
+              "DEVNET_LIQUIDITY_FIXTURE"
+            ]
+          },
+          "account_bech32_address": {
+            "type": "string",
+            "minLength": 8,
+            "maxLength": 128
+          },
+          "source_kind": {
+            "enum": [
+              "KEY_BACKED_ISOLATED_SIGNER",
+              "REGISTERED_MODULE_ACCOUNT",
+              "ADMITTED_THRESHOLD_ACCOUNT",
+              "DISPOSABLE_NONVALUE_FIXTURE_KEY"
+            ]
+          },
+          "source_identifier": {
+            "type": "string",
+            "minLength": 1
+          },
+          "module_name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "public_key_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "evm_hex_address": {
+            "type": "string",
+            "pattern": "^0x[0-9a-fA-F]{40}$"
+          },
+          "address_validation_passed": {
+            "const": true
+          }
+        }
+      }
+    },
+    "validation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "all_checksums_valid",
+        "all_hrps_match",
+        "all_payload_lengths_20_bytes",
+        "all_seven_addresses_unique",
+        "module_derivations_match_app",
+        "key_accounts_roundtrip_bech32_hex",
+        "no_consensus_identity_substitution",
+        "all_public_views_equal"
+      ],
+      "properties": {
+        "all_checksums_valid": {
+          "const": true
+        },
+        "all_hrps_match": {
+          "const": true
+        },
+        "all_payload_lengths_20_bytes": {
+          "const": true
+        },
+        "all_seven_addresses_unique": {
+          "const": true
+        },
+        "module_derivations_match_app": {
+          "const": true
+        },
+        "key_accounts_roundtrip_bech32_hex": {
+          "const": true
+        },
+        "no_consensus_identity_substitution": {
+          "const": true
+        },
+        "all_public_views_equal": {
+          "const": true
+        }
+      }
+    },
+    "input_sha256": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      }
+    },
+    "output_sha256": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      }
+    },
+    "zero_counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "secret_material_in_ai_context",
+        "secret_material_in_repository",
+        "secret_material_in_logs_or_evidence",
+        "signatures",
+        "transactions",
+        "funding_actions",
+        "public_rpc_exposures",
+        "network_launches",
+        "external_effects"
+      ],
+      "properties": {
+        "secret_material_in_ai_context": {
+          "const": 0
+        },
+        "secret_material_in_repository": {
+          "const": 0
+        },
+        "secret_material_in_logs_or_evidence": {
+          "const": 0
+        },
+        "signatures": {
+          "const": 0
+        },
+        "transactions": {
+          "const": 0
+        },
+        "funding_actions": {
+          "const": 0
+        },
+        "public_rpc_exposures": {
+          "const": 0
+        },
+        "network_launches": {
+          "const": 0
+        },
+        "external_effects": {
+          "const": 0
+        }
+      }
+    }
+  }
+}

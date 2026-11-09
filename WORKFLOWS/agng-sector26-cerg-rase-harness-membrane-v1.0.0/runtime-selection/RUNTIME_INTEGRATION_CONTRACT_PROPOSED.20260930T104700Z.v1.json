@@ -1,0 +1,264 @@
+{
+  "schema": "agng.s26.playable-runtime-successor-contract-proposal.v1",
+  "createdAtUtc": "2026-09-30T10:47:00Z",
+  "authority": {
+    "source": "Direct Owner request in this thread: is S26 a playable unit with CERG-R(ASe)LDLOMLAN -- if not make it such.",
+    "scope": "Prepare and seek task custody for a successor implementation; no self-issued audit, integration, runtime selection, activation or provider spend."
+  },
+  "status": "PROPOSED_NOT_ADMITTED_NOT_IMPLEMENTED",
+  "product": "CERG-R(ASe)LDLOMLAN",
+  "currentFinding": "S26_OFFLINE_COMPONENTS_NOT_SELECTED_IN_PRODUCT",
+  "currentG0Terminal": "G0_AUDIT_BIND_SCOPE_CLOSED_NOT_SELECTED",
+  "predecessorPins": [
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/docs/CERG_RASE_LDLOMLAN_HARNESS_MEMBRANE_INTEGRATION_BLUEPRINT.v3.1.md",
+      "sha256": "0171b572e4e49a92deb2ce29b226847387c0b773bb2ccfb96398210f87a5e7e5",
+      "bytes": 20757
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/docs/CERG_RASE_LDLOMLAN_HARNESS_MEMBRANE_INTEGRATION_BLUEPRINT.v2.5.md",
+      "sha256": "5e36fa47d564829f942d62bc04452f2e068df173d7ecd8636bc043370660acac",
+      "bytes": 38200
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/receipts/G0_H7_SUCCESSOR_INTEGRATION.20260929T115846Z.v1.json",
+      "sha256": "05ee2081b26f190e2b978cde1e8c5527d476a122bd5fa66cda18147f2a612913",
+      "bytes": 4468
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/receipts/A0_RUNTIME_SELECTION_CONSIDER_AUDIT.20260929T151813Z.v1.json",
+      "sha256": "472f9227f5ac61ef2b1d20f5661035c9264a70870472f829660ddd037659ef38",
+      "bytes": 15534
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/receipts/G0_RUNTIME_SELECTION_AUDIT_BIND.20260929T184022Z.v1.json",
+      "sha256": "613de6dff4ca652c43b0ac1166c3b71b6776786fd9595e171c9a0d13b25e2efd",
+      "bytes": 4117
+    },
+    {
+      "path": "bin/cerg",
+      "sha256": "c63743b12f74d02a248634985efddddf4e0b2d4a692b48fb2667043f16ecfd80",
+      "bytes": 843
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/src/agng_grag_op/product.py",
+      "sha256": "04aa50586858334694b871126d1e487da7ba0962f2fc80b5e24a6216d3cd1010",
+      "bytes": 11977
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/src/agng_grag_op/operator_surface.py",
+      "sha256": "838125276fc76dd24b477fc60d9183282016c8e1f4d75acc26ebd2fcb3524071",
+      "bytes": 24129
+    },
+    {
+      "path": "knowledge/regex/canon/EDGAR_REGISTRY_DERIVATION_CANON.v1.json",
+      "sha256": "b215537ba6f915d83884236487b85d28a6ccf4a5e0b73f8e6b99f40e09fd5c5b",
+      "bytes": 4977
+    }
+  ],
+  "sourceInventory": [
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/src/agng_grag_op/membrane/__init__.py",
+      "sha256": "6f9747adefd7de810055aeb7f9c1ee9d85ef493536aec5223b3ffc1c5484e656",
+      "bytes": 500
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/src/agng_grag_op/membrane/bounded_generation.py",
+      "sha256": "cda017bd6183bc10a103b6e35d93ee4c9a8457cd09f5312fee3e40b89a426d1d",
+      "bytes": 21052
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/src/agng_grag_op/membrane/catalog.py",
+      "sha256": "e6d99a3cda0a548e03ea5077184b252535392d59c5ef9f0939ad68ebe9699a7b",
+      "bytes": 1833
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/src/agng_grag_op/membrane/citation.py",
+      "sha256": "46f653242b5ba62f5cccfd31f2f4157be650ff81efb9bcec18df4752454be37b",
+      "bytes": 4599
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/src/agng_grag_op/membrane/context_planner.py",
+      "sha256": "e13b766d32f31c95981d9f460e9abf53b74235a8c80c3ff1eed264c1c7da7d29",
+      "bytes": 2296
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/src/agng_grag_op/membrane/contracts.py",
+      "sha256": "d1a35ee94509deacd188fddfaf5433f5683e2f32923020535963d8ffad79c011",
+      "bytes": 3709
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/src/agng_grag_op/membrane/external_reference.py",
+      "sha256": "e7c957b3fa4b482fe854b2234fe5916afdf79138a45cd30a855c99bd4270d52b",
+      "bytes": 4043
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/src/agng_grag_op/membrane/h2_contracts.py",
+      "sha256": "ae6374c9be0dc0848f5f4366ebc6552cb6eeae4c2d287aa5091c5a13c87aad46",
+      "bytes": 5833
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/src/agng_grag_op/membrane/philosophical_records.py",
+      "sha256": "c229af9c7dbb69b9c858d36f8c41ea3d263a6de3081a6598158d03b23e06a8c7",
+      "bytes": 13256
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/src/agng_grag_op/membrane/proxy.py",
+      "sha256": "b11b7af24da51da141da9a57a8d338586486f35d9bba53422bd2c17f71c6f833",
+      "bytes": 3696
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/src/agng_grag_op/membrane/rase_paths.py",
+      "sha256": "903d5f3851ec3e6dd983bed9691e4bb54d12380c17894b547f58e5782197f2b6",
+      "bytes": 9732
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/src/agng_grag_op/membrane/repeatability_pressure.py",
+      "sha256": "4d51a80450cb6001402c0bb622f8e8d5da6ba4934edc475f094e871d828d99c3",
+      "bytes": 16967
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/src/agng_grag_op/membrane/resource_admission.py",
+      "sha256": "1f7263e64cd3521402b3c56aa4f6a9f39490a4e924124ffdd6c63437a07cfd94",
+      "bytes": 7897
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/src/agng_grag_op/membrane/scratch.py",
+      "sha256": "df1c499715613f475cd9b8c00e82a781b2bd308bfb9fc4bfb4d00e7d6bf61ff4",
+      "bytes": 5529
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/src/agng_grag_op/membrane/segmentation.py",
+      "sha256": "b15227aae3d4c9e37ca71f00c25bb8a19ebd4833abd289c0de9af304b10e23f6",
+      "bytes": 6578
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/src/agng_grag_op/membrane/spark_lifecycle.py",
+      "sha256": "9aa9a92951f18030f827a880e2aabafdcfc72cf826c6402f7e8be9959dd554fe",
+      "bytes": 5211
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/src/agng_grag_op/membrane/staging.py",
+      "sha256": "72f77c13d3da09f911aa20bd8f3c3d1d9160dd0d44f24f8abc69d3f13eadea82",
+      "bytes": 3880
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/src/agng_grag_op/membrane/window_reader.py",
+      "sha256": "e90776138a85c70cfc949bcebc9548bb8f4928a58a898a2b63ce522be41633db",
+      "bytes": 4587
+    }
+  ],
+  "sourceInventorySha256": "820d8ef6c0e15c6060671dcafb085a5b190e1c40c18116274480faabdef27a59",
+  "inventoryRecipe": "SHA256 of UTF-8 JSON.stringify(sourceInventory), no trailing newline; paths sorted by filename.",
+  "proposedTarget": {
+    "successorRoot": "WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.0.0",
+    "entrypoint": "bin/cerg-s26",
+    "pythonNamespace": "cerg_s26",
+    "packageVersion": "1.0.0.dev1",
+    "productController": "S13 v2.7.0 agng_grag_op.product / operator_surface, pinned above",
+    "preserveExistingEntrypoint": true,
+    "preserveHistoricalS26Bytes": true,
+    "namespaceRule": "Package exact upstream S26 membrane modules in a new cerg_s26.membrane namespace with an explicit import relocation manifest. Preserve agng_grag_op for S13. Never use ambient PYTHONPATH precedence as a selection.",
+    "targetCurrentlyImplemented": false,
+    "noSecondController": true
+  },
+  "interfaces": {
+    "commandsProposed": [
+      "face",
+      "doctor",
+      "run",
+      "status",
+      "resume",
+      "result"
+    ],
+    "export": "Not implemented or invoked by this successor; remains a separately admitted G0 effect through existing product.",
+    "contractInput": "Exact immutable selection manifest + Owner selection + designated A0 implementation audit + G0 binding; every reference path, SHA256, bytes.",
+    "runInput": "Existing schema-valid S13 RunPlan and operator case, exact GENERATIONS/RLDLOMLAN descendant, frozen M01 catalog and witness revision, M04 context, five same-run RASe descriptors, one admitted provider/model/profile, M06 and lifecycle evidence.",
+    "execution": "Use existing S13 controller's named waits; membrane runs only as a continuation at the applicable evidence barrier. No parallel task/state-machine that invents accepted evidence.",
+    "stage": "Create-once H5 candidate translated into the existing S13 candidate/evidence schema with full M01 citation identity retained and original H5 payload digest bound.",
+    "result": "Existing product result remains unavailable until designated A0 audit plus exact G0 registration. Staged candidate is not registered result.",
+    "missingBackend": "Typed BACKEND_UNBOUND / named wait; not a fabricated descriptor, template result, or success.",
+    "generatedOutput": "Persist raw output create-once before validation, retain rejected output under restricted run-local quarantine; no source bodies or credentials in stdout.",
+    "resume": "Before any effect, reconcile effect journal and exact artifacts. Started-but-unresolved is UNKNOWN_EFFECT, never automatic retry. Concurrent attempts use an exclusive OS-level run lock and create-once effect key."
+  },
+  "acceptance": [
+    {
+      "id": "RT1",
+      "office": "C0",
+      "gate": "Exact entrypoint/package/module closure and isolation; constructors/imports have no writes; predecessor pins unchanged."
+    },
+    {
+      "id": "RT2",
+      "office": "C0",
+      "gate": "All 90 baseline tests plus end-to-end controller tests: missing/forged descriptor, cross-run/edition, citation drift, unsupported format, namespace shadow, partial journal, interrupt/resume, concurrent duplicate and conflict."
+    },
+    {
+      "id": "RT3",
+      "office": "G0",
+      "gate": "Fresh host/boot/profile telemetry, exact one provider, independent M06 admissions for Spark then generation; provider canon compatibility explicitly resolved, not inferred."
+    },
+    {
+      "id": "RT4",
+      "office": "A0",
+      "gate": "One designated independent audit of exact implementation candidate/contract/baseline. Historical consider-only audit is not reused as implementation audit."
+    },
+    {
+      "id": "RT5",
+      "office": "G0",
+      "gate": "Bind only audited bytes under current office/lease. Exact selected runtime target and manifest, not only audit bytes."
+    },
+    {
+      "id": "RT6",
+      "office": "C0",
+      "gate": "Separately admitted bounded real witness canary: five same-run results; real Spark 3.5.7 and observed unload; real admitted generator; exact spans; alternative/counterpressure/remainder; no duplicate effect; raw-before-postchecks; result/audit/G0 registration; M07 reachability and release."
+    },
+    {
+      "id": "RT7",
+      "office": "A0/G0/C0",
+      "gate": "Canary audit is distinct live-execution predicate, then exact G0 activation and C0 readback/doctor. Only that scope may be called production-playable; no Path-1 release."
+    }
+  ],
+  "currentMissList": [
+    "S26_RUNTIME_INTEGRATION_TASK_CUSTODY_NOT_ESTABLISHED",
+    "EXACT_RUNTIME_SELECTION_NOT_REGISTERED",
+    "PRODUCT_CONTINUATION_ADAPTER_NOT_IMPLEMENTED",
+    "REAL_GENERATION_AND_PHASE_ISOLATION_BACKEND_NOT_BOUND",
+    "PROVIDER_CANON_COMPATIBILITY_AND_PROVIDER_ADMISSION_UNRESOLVED",
+    "BOUNDED_LIVE_S26_PRODUCT_CANARY_NOT_ESTABLISHED"
+  ],
+  "offlineBaseline": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/src runtime/sector13-g-rag-op-constitutional-v2.6.1/env/bin/python -m unittest discover -s WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/tests -q",
+    "testsRun": 90,
+    "failures": 0,
+    "errors": 0,
+    "exitCode": 0,
+    "evidenceClass": "OFFLINE_REGRESSION_ONLY",
+    "productionProof": false
+  },
+  "providerPolicy": {
+    "registryDerivedRuns": "EDC-02: Claude or OpenAI, one per run; alternation ledger bound at actual start. No historical run is relabeled.",
+    "localGenerator": "Ollama/MLX or a deterministic test-double cannot be called an EDC-02 provider. Noncanonical offline tests may exercise mechanics only.",
+    "spend": "HOLD; this proposal grants no provider call/model download or local heavy-phase start."
+  },
+  "holds": [
+    "PATH_1",
+    "COSMOS",
+    "NETLIFY",
+    "P2_RFI_SEND",
+    "PROVIDER_SPEND",
+    "GRAPHIFY_REBUILD",
+    "CANON_PROMOTION"
+  ],
+  "flags": {
+    "passClaimed": false,
+    "admitted": false,
+    "integrated": false,
+    "green": false,
+    "live": false,
+    "productGreen": false,
+    "productLive": false,
+    "h7SliceClosed": false,
+    "path1Hold": true
+  },
+  "nextExact": "OWNER_APPROVE_EXACT_S26_RUNTIME_WORK_PACKAGE_THEN_C0_ACCEPT_SCOPED_CUSTODY"
+}

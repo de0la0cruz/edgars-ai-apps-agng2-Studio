@@ -1,0 +1,54 @@
+{
+  "schema_version": "agng-edgar-registry-provider-rotation-amendment-v1",
+  "amendment_id": "edgar-registry-provider-rotation-amendment",
+  "amendment_version": "1.0.0",
+  "status": "BINDING",
+  "authorized_on": "2026-10-16",
+  "authorization": {
+    "basis": "owner_direct_instruction",
+    "instruction": "Add xAI Grok as the third generation provider and rotate future AGNG Edgar Registry derivations in the order OpenAI Codex, Anthropic Claude, xAI Grok."
+  },
+  "base_canon": {
+    "canon_id": "edgar-registry-derivation-canon",
+    "canon_version": "1.0.0",
+    "path": "knowledge/regex/canon/EDGAR_REGISTRY_DERIVATION_CANON.v1.json",
+    "sha256": "b215537ba6f915d83884236487b85d28a6ccf4a5e0b73f8e6b99f40e09fd5c5b",
+    "bytes": 4977
+  },
+  "supersession": {
+    "rule_id": "EDC-02",
+    "scope": "Provider membership and rotation order only.",
+    "preserved_requirements": [
+      "Exactly one provider serves a generation run end to end.",
+      "Providers may not be mixed within one run.",
+      "One provider-alternation ledger entry is appended per completed run.",
+      "A provider used outside its scheduled turn makes the derivation NON_CANONICAL."
+    ],
+    "preserved_base_bytes": true
+  },
+  "provider_rotation": {
+    "order": ["openai", "claude", "xai"],
+    "display_names": {
+      "openai": "OpenAI Codex",
+      "claude": "Anthropic Claude",
+      "xai": "xAI Grok"
+    },
+    "one_provider_per_run": true,
+    "mixed_provider_run_forbidden": true,
+    "ledger": "knowledge/regex/canon/provider-alternation.jsonl",
+    "effective_from_run_index": 8,
+    "continuity": {
+      "prior_run_index": 7,
+      "prior_provider": "openai",
+      "next_provider": "claude"
+    }
+  },
+  "enforcement": {
+    "level": "BINDING_CANON_AMENDMENT",
+    "on_violation": "Fail closed. Mark the artifact NON_CANONICAL, identify EDC-02, and do not publish it as an Edgar Registry derivation.",
+    "non_authorities": [
+      "This amendment does not authorize a provider call or provider spend.",
+      "This amendment does not grant runtime admission, publication, deployment, canonical promotion, GREEN, LIVE, chain, or AEN seal authority."
+    ]
+  }
+}

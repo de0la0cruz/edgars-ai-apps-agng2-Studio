@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/active-cutover-recovery-receipt.v1.json",
+  "title": "Sector 10 unknown active-cutover recovery receipt",
+  "description": "Durable evidence that cutover crossed bootout without establishing the requested ACTIVE terminal. It authorizes no blind retry or external effect.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion", "documentClass", "terminal", "packageManifestSha256",
+    "activeConfigSha256", "authorizationRecordSha256",
+    "materializationReceiptSha256", "aenCutoverAdmissionSha256", "aenStartAdmissionSha256",
+    "failureCode", "failureMessageSha256", "bootoutAttempted",
+    "bootstrapAttempted", "kickstartAttempted", "bootout", "drained", "canonicalPlistReplacementSha256", "startPermitSha256",
+    "bootstrap", "kickstart", "serviceReadback", "brokerStatusSha256",
+    "activeProcessMayHaveStarted", "outcomeEstablished",
+    "blindRetryAuthorized", "ownerAenReconciliationRequired",
+    "externalEffectsAuthorized", "recordedAtUtc"
+  ],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR10_ACTIVE_CUTOVER_RECOVERY_RECEIPT"},
+    "terminal": {"const": "ACTIVE_CUTOVER_OUTCOME_UNKNOWN_RECONCILIATION_REQUIRED"},
+    "packageManifestSha256": {"$ref": "#/$defs/sha256"},
+    "activeConfigSha256": {"$ref": "#/$defs/sha256"},
+    "authorizationRecordSha256": {"$ref": "#/$defs/sha256"},
+    "materializationReceiptSha256": {"$ref": "#/$defs/sha256"},
+    "aenCutoverAdmissionSha256": {"$ref": "#/$defs/sha256"},
+    "aenStartAdmissionSha256": {"oneOf": [{"$ref": "#/$defs/sha256"}, {"type": "null"}]},
+    "failureCode": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]{1,127}$"},
+    "failureMessageSha256": {"$ref": "#/$defs/sha256"},
+    "bootoutAttempted": {"const": true},
+    "bootstrapAttempted": {"type": "boolean"},
+    "kickstartAttempted": {"type": "boolean"},
+    "bootout": {"$ref": "#/$defs/nullableLaunchctlResult"},
+    "drained": {"$ref": "#/$defs/nullableDrainReadback"},
+    "canonicalPlistReplacementSha256": {"oneOf": [{"$ref": "#/$defs/sha256"}, {"type": "null"}]},
+    "startPermitSha256": {"oneOf": [{"$ref": "#/$defs/sha256"}, {"type": "null"}]},
+    "bootstrap": {"$ref": "#/$defs/nullableLaunchctlResult"},
+    "kickstart": {"$ref": "#/$defs/nullableLaunchctlResult"},
+    "serviceReadback": {"$ref": "#/$defs/nullableLaunchctlResult"},
+    "brokerStatusSha256": {"oneOf": [{"$ref": "#/$defs/sha256"}, {"type": "null"}]},
+    "activeProcessMayHaveStarted": {"type": "boolean"},
+    "outcomeEstablished": {"const": false},
+    "blindRetryAuthorized": {"const": false},
+    "ownerAenReconciliationRequired": {"const": true},
+    "externalEffectsAuthorized": {"const": false},
+    "recordedAtUtc": {"type": "string", "format": "date-time"}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"bootstrapAttempted": {"const": true}}, "required": ["bootstrapAttempted"]},
+      "then": {"properties": {"activeProcessMayHaveStarted": {"const": true}, "startPermitSha256": {"$ref": "#/$defs/sha256"}, "canonicalPlistReplacementSha256": {"$ref": "#/$defs/sha256"}}},
+      "else": {"properties": {"activeProcessMayHaveStarted": {"const": false}}}
+    }
+  ],
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "launchctlResult": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["exitCode", "stdoutSha256", "stderrSha256"],
+      "properties": {
+        "exitCode": {"type": "integer"},
+        "stdoutSha256": {"$ref": "#/$defs/sha256"},
+        "stderrSha256": {"$ref": "#/$defs/sha256"}
+      }
+    },
+    "nullableLaunchctlResult": {
+      "oneOf": [{"$ref": "#/$defs/launchctlResult"}, {"type": "null"}]
+    },
+    "drainReadback": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["absent", "readback", "socketAbsent"],
+      "properties": {
+        "absent": {"type": "boolean"},
+        "readback": {"$ref": "#/$defs/launchctlResult"},
+        "socketAbsent": {"type": "boolean"}
+      }
+    },
+    "nullableDrainReadback": {
+      "oneOf": [{"$ref": "#/$defs/drainReadback"}, {"type": "null"}]
+    }
+  }
+}

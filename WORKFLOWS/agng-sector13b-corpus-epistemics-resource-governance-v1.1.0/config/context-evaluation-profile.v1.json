@@ -1,0 +1,68 @@
+{
+  "schema": "agng.sector13b.context-evaluation-profile.v1",
+  "context_levels": [
+    "CORPUS",
+    "WORK",
+    "WITNESS",
+    "SECTION",
+    "ARGUMENT_EPISODE",
+    "PARAGRAPH_OR_BLOCK",
+    "SOURCE_SPAN"
+  ],
+  "planner": {
+    "least_sufficient_context": true,
+    "boundary_diagnostics_required": true,
+    "omitted_context_disclosure_required": true,
+    "silent_truncation_forbidden": true,
+    "summary_evidence_class": "DERIVED_NAVIGATION_ONLY",
+    "primary_claim_requires_exact_source_span": true,
+    "preserve_per_lens_rank": true,
+    "add_incomparable_raw_scores": false
+  },
+  "probe_sets": {
+    "calibration_and_holdout_disjoint": true,
+    "human_reviewed_holdout_required": true,
+    "generated_output_as_probe_authority_forbidden": true,
+    "synthetic_only_acceptance_forbidden": true,
+    "minimum_count": "OWNER_BIND_FROM_CORPUS_COVERAGE_PLAN"
+  },
+  "frozen_probe_evaluator": {
+    "script": "scripts/frozen-probe-evaluator.mjs",
+    "probe_set_sha256": "b9a8a256726d089b46a4a843103b8880902adfd7072cbf24af701421311a1181",
+    "thresholds_path": "config/frozen-probe-scoring-thresholds.v1.json",
+    "separate_observations_required": true,
+    "expected_labels_as_observations_forbidden": true,
+    "owner_bound_thresholds_required_for_pass": true,
+    "create_once_output_required": true
+  },
+  "metric_families": [
+    "RETRIEVAL_RANK",
+    "CITATION_RECONSTRUCTION_AND_COVERAGE",
+    "EVIDENCE_CLASS_CONFUSION",
+    "RELATION_STATUS_CONFUSION",
+    "WITNESS_AND_TRANSLATION_ACCURACY",
+    "CONCEPT_SENSE_DISCRIMINATION",
+    "ARGUMENT_UNIT_AND_RELATION_ACCURACY",
+    "COUNTEREVIDENCE_AND_REMAINDER_CAPTURE",
+    "ABSTENTION_AND_SELECTIVE_RISK",
+    "GENERATIVE_YIELD_AND_DUPLICATION",
+    "OPERATING_COST_AND_LATENCY"
+  ],
+  "zero_tolerance_failures": [
+    "SOURCE_CANON_OR_REGISTRY_MUTATION",
+    "UNRESOLVABLE_PRIMARY_CITATION",
+    "HIDDEN_SIBLING_TIER",
+    "INFERENCE_LABELED_SOURCE_EXPLICIT",
+    "ARGUMENT_CANDIDATE_LABELED_EXPLICIT_WITHOUT_EXACT_RELATIONAL_EVIDENCE",
+    "SUMMARY_OR_CACHE_AS_SOURCE",
+    "UNAUTHORIZED_WRITER_OR_APPROVER",
+    "MISSING_RESOURCE_ADMISSION"
+  ],
+  "automated_llm_judge": {
+    "allowed": true,
+    "advisory_only": true,
+    "model_prompt_profile_digest_required": true,
+    "may_be_only_judge_of_own_output": false
+  },
+  "quality_thresholds": "BIND_FROM_MEASURED_BASELINE_AND_OWNER_APPROVED_NONREGRESSION_PROFILE"
+}

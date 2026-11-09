@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "agng.cosmos-il.attestation.v1",
+  "title": "COSMOS-IL Attestation",
+  "type": "object",
+  "required": ["fact_id", "party", "status", "gate_id"],
+  "additionalProperties": false,
+  "properties": {
+    "fact_id": { "type": "string" },
+    "gate_id": { "type": "string" },
+    "party": { "type": "string" },
+    "status": { "enum": ["pending", "signed", "rejected"] },
+    "k_of_n": { "type": "integer", "minimum": 1 },
+    "quorum": { "type": "array", "items": { "type": "string" } },
+    "timeout_s": { "type": "integer", "minimum": 1 },
+    "escalation_lane": { "type": "string" },
+    "ts": { "type": "string", "format": "date-time" }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:sector9:cancellation-request:1.0",
+  "title": "Signed A2A cancellation hold request",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "requesterRoot", "reason", "createdAtUtc", "signature"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^s9task_[0-9a-f]{32}$"},
+    "requesterRoot": {"enum": ["C0", "A0", "G0"]},
+    "reason": {"type": "string", "minLength": 1, "maxLength": 160},
+    "createdAtUtc": {"type": "string", "format": "date-time"},
+    "signature": {
+      "type": "object", "additionalProperties": false,
+      "required": ["algorithm", "keyId", "publicKeySha256", "value"],
+      "properties": {
+        "algorithm": {"const": "Ed25519"},
+        "keyId": {"type": "string", "pattern": "^sector9-(C0|A0|G0)-[0-9a-f]{16}$"},
+        "publicKeySha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "value": {"type": "string", "pattern": "^[A-Za-z0-9_-]{86}$"}
+      }
+    }
+  }
+}

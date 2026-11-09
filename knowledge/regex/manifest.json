@@ -1,0 +1,27 @@
+{
+  "manifest_version": 1,
+  "preserved_at": "2026-07-13T00:00:00.000Z",
+  "artifacts": [
+    {
+      "original_attachment_name": "1-Phenomenological_Differential_Topologics_Regex_Database.json",
+      "canonical_filename": "Phenomenological_Differential_Topologics_Regex_Database.json",
+      "bytes": 246825,
+      "sha256": "6282609efd8f88126b6cf4d7b81e82fa49b95d1125a98b21f51aacde7c5ee9d9",
+      "role": "machine-readable-source-of-truth"
+    },
+    {
+      "original_attachment_name": "2-Phenomenological_Differential_Topologics_Terms.txt",
+      "canonical_filename": "Phenomenological_Differential_Topologics_Terms.txt",
+      "bytes": 66692,
+      "sha256": "673675af7ff6658ba350dacc3bde1d28917ba20a2df025db8d53926845d14607",
+      "role": "complete-human-readable-inventory"
+    },
+    {
+      "original_attachment_name": "3-Phenomenological_Differential_Topologics_Regex_Guide.md",
+      "canonical_filename": "Phenomenological_Differential_Topologics_Regex_Guide.md",
+      "bytes": 2009,
+      "sha256": "c7730916ae1819045feb410a2172cb1280b8c5dd7f113a259b6655826936efcc",
+      "role": "operating-specification"
+    }
+  ]
+}

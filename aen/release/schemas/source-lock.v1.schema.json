@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/aen/source-lock.v1.schema.json",
+  "title": "AG:NG AEN repository-native node source lock",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "kind", "entrypointPackages", "sourceSetSha256", "files"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "kind": { "const": "agng.aen.node.source-lock.v1" },
+    "entrypointPackages": {
+      "const": ["./cmd/aend", "./cmd/aen-process-probe", "./cmd/aen-provision"]
+    },
+    "sourceSetSha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "files": {
+      "type": "array",
+      "minItems": 5,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["path", "bytes", "sha256"],
+        "properties": {
+          "path": {
+            "type": "string",
+            "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))(?!source-lock\\.v1\\.json$)[A-Za-z0-9._/-]+$"
+          },
+          "bytes": { "type": "integer", "minimum": 1 },
+          "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+        }
+      }
+    }
+  }
+}

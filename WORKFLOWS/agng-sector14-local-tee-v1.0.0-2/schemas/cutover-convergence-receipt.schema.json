@@ -1,0 +1,265 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.agng.local/sector14/1.0.0/cutover-convergence-receipt.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema", "receipt_id", "receipt_sequence", "previous_convergence_receipt_digest",
+    "preparation_digest", "observed_at_utc", "observed_runtime_binding_digest",
+    "observed_runtime_config_path", "observed_runtime_config_file_sha256",
+    "observed_node_runtime_executable_path", "observed_node_runtime_executable_sha256",
+    "observed_node_runtime_code_requirement_sha256", "observed_coordinator_cli_path",
+    "observed_coordinator_cli_sha256", "observed_coordinator_adapter_module_path",
+    "observed_coordinator_adapter_module_sha256", "observed_watchdog_adapter_module_path",
+    "observed_watchdog_adapter_module_sha256", "observed_coordinator_launchd_plist_path",
+    "observed_coordinator_launchd_plist_sha256", "observed_watchdog_launchd_plist_path",
+    "observed_watchdog_launchd_plist_sha256", "observed_coordinator_program_arguments",
+    "observed_coordinator_program_arguments_sha256", "observed_watchdog_program_arguments",
+    "observed_watchdog_program_arguments_sha256", "observed_verifier_image_digest",
+    "observed_freshness_evaluator_sha256", "observed_g0_writer_binding_digest",
+    "observed_coordinator_label", "observed_watchdog_label", "observed_coordinator_service_loaded",
+    "observed_watchdog_service_loaded", "state", "mismatch_fields", "recovery_disposition",
+    "append_only", "legacy_freshness_reactivated"
+  ],
+  "properties": {
+    "schema": {"const": "agng.sector14.cutover-convergence-receipt.v1"},
+    "receipt_id": {"$ref": "#/$defs/nullableString"},
+    "receipt_sequence": {"$ref": "#/$defs/nullableDecimal"},
+    "previous_convergence_receipt_digest": {"oneOf": [{"type": "null"}, {"const": "GENESIS"}, {"$ref": "#/$defs/digest"}]},
+    "preparation_digest": {"$ref": "#/$defs/nullableDigest"},
+    "observed_at_utc": {"$ref": "#/$defs/nullableUtc"},
+    "observed_runtime_binding_digest": {"$ref": "#/$defs/nullableDigest"},
+    "observed_runtime_config_path": {"$ref": "#/$defs/nullablePath"},
+    "observed_runtime_config_file_sha256": {"$ref": "#/$defs/nullableDigest"},
+    "observed_node_runtime_executable_path": {"$ref": "#/$defs/nullablePath"},
+    "observed_node_runtime_executable_sha256": {"$ref": "#/$defs/nullableDigest"},
+    "observed_node_runtime_code_requirement_sha256": {"$ref": "#/$defs/nullableDigest"},
+    "observed_coordinator_cli_path": {"$ref": "#/$defs/nullablePath"},
+    "observed_coordinator_cli_sha256": {"$ref": "#/$defs/nullableDigest"},
+    "observed_coordinator_adapter_module_path": {"$ref": "#/$defs/nullablePath"},
+    "observed_coordinator_adapter_module_sha256": {"$ref": "#/$defs/nullableDigest"},
+    "observed_watchdog_adapter_module_path": {"$ref": "#/$defs/nullablePath"},
+    "observed_watchdog_adapter_module_sha256": {"$ref": "#/$defs/nullableDigest"},
+    "observed_coordinator_launchd_plist_path": {"$ref": "#/$defs/nullablePath"},
+    "observed_coordinator_launchd_plist_sha256": {"$ref": "#/$defs/nullableDigest"},
+    "observed_watchdog_launchd_plist_path": {"$ref": "#/$defs/nullablePath"},
+    "observed_watchdog_launchd_plist_sha256": {"$ref": "#/$defs/nullableDigest"},
+    "observed_coordinator_program_arguments": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "observed_coordinator_program_arguments_sha256": {"$ref": "#/$defs/nullableDigest"},
+    "observed_watchdog_program_arguments": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "observed_watchdog_program_arguments_sha256": {"$ref": "#/$defs/nullableDigest"},
+    "observed_verifier_image_digest": {"$ref": "#/$defs/nullableImage"},
+    "observed_freshness_evaluator_sha256": {"$ref": "#/$defs/nullableDigest"},
+    "observed_g0_writer_binding_digest": {"$ref": "#/$defs/nullableDigest"},
+    "observed_coordinator_label": {"$ref": "#/$defs/nullableString"},
+    "observed_watchdog_label": {"$ref": "#/$defs/nullableString"},
+    "observed_coordinator_service_loaded": {"type": ["boolean", "null"]},
+    "observed_watchdog_service_loaded": {"type": ["boolean", "null"]},
+    "state": {"enum": ["NOT_OBSERVED_TEMPLATE", "CONVERGED", "RED_CUTOVER_RUNTIME_MISMATCH"]},
+    "mismatch_fields": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/mismatchField"}},
+    "recovery_disposition": {"oneOf": [{"type": "null"}, {"enum": ["INITIAL_CONVERGENCE", "FORWARD_RECOVERY_REQUIRED", "FORWARD_RECOVERY_CONVERGED"]}]},
+    "append_only": {"const": true},
+    "legacy_freshness_reactivated": {"const": false}
+  },
+  "oneOf": [
+    {"$ref": "#/$defs/template"},
+    {"$ref": "#/$defs/live"}
+  ],
+  "$defs": {
+    "digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "nullableDigest": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/digest"}]},
+    "decimal": {"type": "string", "pattern": "^(0|[1-9][0-9]*)$"},
+    "positiveDecimal": {"type": "string", "pattern": "^[1-9][0-9]*$"},
+    "recoveryDecimal": {"type": "string", "pattern": "^(?:[2-9]|[1-9][0-9]+)$"},
+    "nullableDecimal": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/decimal"}]},
+    "string": {"type": "string", "minLength": 1, "pattern": "^[^\\u0000\\r\\n]+$"},
+    "nullableString": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/string"}]},
+    "utc": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d{3})?Z$"},
+    "nullableUtc": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/utc"}]},
+    "path": {"type": "string", "pattern": "^/[^\\u0000\\r\\n]+$"},
+    "nullablePath": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/path"}]},
+    "image": {"type": "string", "pattern": "^sha256:[0-9a-f]{64}$"},
+    "nullableImage": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/image"}]},
+    "coordinatorArguments": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 8,
+      "prefixItems": [
+        {"$ref": "#/$defs/path"},
+        {"const": "--disallow-code-generation-from-strings"},
+        {"$ref": "#/$defs/path"},
+        {"const": "coordinator"},
+        {"const": "--config"},
+        {"$ref": "#/$defs/path"},
+        {"const": "--runtime"},
+        {"$ref": "#/$defs/path"}
+      ],
+      "items": false
+    },
+    "watchdogArguments": {
+      "type": "array",
+      "minItems": 9,
+      "maxItems": 9,
+      "prefixItems": [
+        {"$ref": "#/$defs/path"},
+        {"const": "--disallow-code-generation-from-strings"},
+        {"$ref": "#/$defs/path"},
+        {"const": "watchdog"},
+        {"const": "--config"},
+        {"$ref": "#/$defs/path"},
+        {"const": "--runtime"},
+        {"$ref": "#/$defs/path"},
+        {"const": "--notify-only"}
+      ],
+      "items": false
+    },
+    "mismatchField": {
+      "enum": [
+        "observed_runtime_binding_digest", "observed_runtime_config_path",
+        "observed_runtime_config_file_sha256", "observed_node_runtime_executable_path",
+        "observed_node_runtime_executable_sha256", "observed_node_runtime_code_requirement_sha256",
+        "observed_coordinator_cli_path", "observed_coordinator_cli_sha256",
+        "observed_coordinator_adapter_module_path", "observed_coordinator_adapter_module_sha256",
+        "observed_watchdog_adapter_module_path", "observed_watchdog_adapter_module_sha256",
+        "observed_coordinator_launchd_plist_path", "observed_coordinator_launchd_plist_sha256",
+        "observed_watchdog_launchd_plist_path", "observed_watchdog_launchd_plist_sha256",
+        "observed_coordinator_label", "observed_watchdog_label",
+        "observed_coordinator_program_arguments", "observed_coordinator_program_arguments_sha256",
+        "observed_watchdog_program_arguments", "observed_watchdog_program_arguments_sha256",
+        "observed_verifier_image_digest", "observed_freshness_evaluator_sha256",
+        "observed_g0_writer_binding_digest", "observed_coordinator_service_loaded",
+        "observed_watchdog_service_loaded"
+      ]
+    },
+    "template": {
+      "type": "object",
+      "properties": {
+        "receipt_id": {"type": "null"},
+        "receipt_sequence": {"type": "null"},
+        "previous_convergence_receipt_digest": {"type": "null"},
+        "preparation_digest": {"type": "null"},
+        "observed_at_utc": {"type": "null"},
+        "observed_runtime_binding_digest": {"type": "null"},
+        "observed_runtime_config_path": {"type": "null"},
+        "observed_runtime_config_file_sha256": {"type": "null"},
+        "observed_node_runtime_executable_path": {"type": "null"},
+        "observed_node_runtime_executable_sha256": {"type": "null"},
+        "observed_node_runtime_code_requirement_sha256": {"type": "null"},
+        "observed_coordinator_cli_path": {"type": "null"},
+        "observed_coordinator_cli_sha256": {"type": "null"},
+        "observed_coordinator_adapter_module_path": {"type": "null"},
+        "observed_coordinator_adapter_module_sha256": {"type": "null"},
+        "observed_watchdog_adapter_module_path": {"type": "null"},
+        "observed_watchdog_adapter_module_sha256": {"type": "null"},
+        "observed_coordinator_launchd_plist_path": {"type": "null"},
+        "observed_coordinator_launchd_plist_sha256": {"type": "null"},
+        "observed_watchdog_launchd_plist_path": {"type": "null"},
+        "observed_watchdog_launchd_plist_sha256": {"type": "null"},
+        "observed_coordinator_program_arguments": {"type": "array", "maxItems": 0},
+        "observed_coordinator_program_arguments_sha256": {"type": "null"},
+        "observed_watchdog_program_arguments": {"type": "array", "maxItems": 0},
+        "observed_watchdog_program_arguments_sha256": {"type": "null"},
+        "observed_verifier_image_digest": {"type": "null"},
+        "observed_freshness_evaluator_sha256": {"type": "null"},
+        "observed_g0_writer_binding_digest": {"type": "null"},
+        "observed_coordinator_label": {"type": "null"},
+        "observed_watchdog_label": {"type": "null"},
+        "observed_coordinator_service_loaded": {"type": "null"},
+        "observed_watchdog_service_loaded": {"type": "null"},
+        "state": {"const": "NOT_OBSERVED_TEMPLATE"},
+        "mismatch_fields": {"type": "array", "maxItems": 0},
+        "recovery_disposition": {"type": "null"}
+      }
+    },
+    "liveCommon": {
+      "type": "object",
+      "properties": {
+        "receipt_id": {"$ref": "#/$defs/string"},
+        "receipt_sequence": {"$ref": "#/$defs/positiveDecimal"},
+        "previous_convergence_receipt_digest": {"oneOf": [{"const": "GENESIS"}, {"$ref": "#/$defs/digest"}]},
+        "preparation_digest": {"$ref": "#/$defs/digest"},
+        "observed_at_utc": {"$ref": "#/$defs/utc"},
+        "observed_runtime_binding_digest": {"$ref": "#/$defs/digest"},
+        "observed_runtime_config_path": {"$ref": "#/$defs/path"},
+        "observed_runtime_config_file_sha256": {"$ref": "#/$defs/digest"},
+        "observed_node_runtime_executable_path": {"$ref": "#/$defs/path"},
+        "observed_node_runtime_executable_sha256": {"$ref": "#/$defs/digest"},
+        "observed_node_runtime_code_requirement_sha256": {"$ref": "#/$defs/digest"},
+        "observed_coordinator_cli_path": {"$ref": "#/$defs/path"},
+        "observed_coordinator_cli_sha256": {"$ref": "#/$defs/digest"},
+        "observed_coordinator_adapter_module_path": {"$ref": "#/$defs/path"},
+        "observed_coordinator_adapter_module_sha256": {"$ref": "#/$defs/digest"},
+        "observed_watchdog_adapter_module_path": {"$ref": "#/$defs/path"},
+        "observed_watchdog_adapter_module_sha256": {"$ref": "#/$defs/digest"},
+        "observed_coordinator_launchd_plist_path": {"$ref": "#/$defs/path"},
+        "observed_coordinator_launchd_plist_sha256": {"$ref": "#/$defs/digest"},
+        "observed_watchdog_launchd_plist_path": {"$ref": "#/$defs/path"},
+        "observed_watchdog_launchd_plist_sha256": {"$ref": "#/$defs/digest"},
+        "observed_coordinator_program_arguments_sha256": {"$ref": "#/$defs/digest"},
+        "observed_watchdog_program_arguments_sha256": {"$ref": "#/$defs/digest"},
+        "observed_verifier_image_digest": {"$ref": "#/$defs/image"},
+        "observed_freshness_evaluator_sha256": {"$ref": "#/$defs/digest"},
+        "observed_g0_writer_binding_digest": {"$ref": "#/$defs/digest"},
+        "observed_coordinator_label": {"$ref": "#/$defs/string"},
+        "observed_watchdog_label": {"$ref": "#/$defs/string"},
+        "observed_coordinator_service_loaded": {"type": "boolean"},
+        "observed_watchdog_service_loaded": {"type": "boolean"}
+      }
+    },
+    "convergedTopology": {
+      "type": "object",
+      "properties": {
+        "observed_coordinator_program_arguments": {"$ref": "#/$defs/coordinatorArguments"},
+        "observed_watchdog_program_arguments": {"$ref": "#/$defs/watchdogArguments"},
+        "observed_coordinator_label": {"const": "com.agng.sector14.coordinator"},
+        "observed_watchdog_label": {"const": "com.agng.sector14.watchdog"},
+        "observed_coordinator_service_loaded": {"const": true},
+        "observed_watchdog_service_loaded": {"const": true},
+        "mismatch_fields": {"type": "array", "maxItems": 0}
+      }
+    },
+    "initialConverged": {
+      "type": "object",
+      "properties": {
+        "state": {"const": "CONVERGED"},
+        "receipt_sequence": {"const": "1"},
+        "previous_convergence_receipt_digest": {"const": "GENESIS"},
+        "recovery_disposition": {"const": "INITIAL_CONVERGENCE"}
+      },
+      "allOf": [{"$ref": "#/$defs/convergedTopology"}]
+    },
+    "recoveryConverged": {
+      "type": "object",
+      "properties": {
+        "state": {"const": "CONVERGED"},
+        "receipt_sequence": {"$ref": "#/$defs/recoveryDecimal"},
+        "previous_convergence_receipt_digest": {"$ref": "#/$defs/digest"},
+        "recovery_disposition": {"const": "FORWARD_RECOVERY_CONVERGED"}
+      },
+      "allOf": [{"$ref": "#/$defs/convergedTopology"}]
+    },
+    "initialRed": {
+      "type": "object",
+      "properties": {
+        "state": {"const": "RED_CUTOVER_RUNTIME_MISMATCH"},
+        "receipt_sequence": {"const": "1"},
+        "previous_convergence_receipt_digest": {"const": "GENESIS"},
+        "mismatch_fields": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/mismatchField"}},
+        "recovery_disposition": {"const": "FORWARD_RECOVERY_REQUIRED"}
+      }
+    },
+    "live": {
+      "type": "object",
+      "allOf": [
+        {"$ref": "#/$defs/liveCommon"},
+        {
+          "oneOf": [
+            {"$ref": "#/$defs/initialConverged"},
+            {"$ref": "#/$defs/recoveryConverged"},
+            {"$ref": "#/$defs/initialRed"}
+          ]
+        }
+      ]
+    }
+  }
+}

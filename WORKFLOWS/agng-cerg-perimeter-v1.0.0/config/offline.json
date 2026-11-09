@@ -1,0 +1,32 @@
+{
+  "schema": "cerg.perimeter.offline-binding.v1",
+  "version": "1.0.0",
+  "scope": "P2_P4_OFFLINE_ONLY",
+  "owner_scope": {
+    "path": "/Users/edgardelacruz/Desktop/Capp0/state/repairs/perimeter-offline-20260917/OWNER_SCOPE.json",
+    "bytes": 776,
+    "sha256": "253710864673730857e27c5975aec6ba18621a7f5a7d438b645fbd3833df5d48"
+  },
+  "blueprint": {
+    "path": "/Users/edgardelacruz/.codex/visualizations/2026/08/24/01a034d6-5dc1-7733-b811-876f5dffdd86/cerg-perimeter-blueprint-20260917/BLUEPRINT.md",
+    "bytes": 30171,
+    "sha256": "c867c8d86ed75b32ef40c96bf43d3114ef35a99dfe8c6d47bdbcf27921140b0e"
+  },
+  "max_bytes": 1048576,
+  "max_items": 100,
+  "max_seconds": 30,
+  "concurrency": 1,
+  "external_requests": 0,
+  "external_budget_usd": 0,
+  "unattended": false,
+  "adapters_enabled": {
+    "APIFY": false,
+    "OBSIDIAN": false,
+    "YC_QM": false,
+    "QM_TASKS": false,
+    "VOYAGE": false
+  },
+  "canonical_store_writes": false,
+  "green": false,
+  "live": false
+}

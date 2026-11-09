@@ -1,0 +1,9 @@
+{
+  "actionAuthorizationId": "actauth_00000000000000000000000000000001",
+  "batchIndex": 0,
+  "reservationId": "actres_00000000000000000000000000000001",
+  "reportReceiptSha256": "a0202f234cb2520aee3f67a8e2dec894a0c6f165148dc88cc8a14dddbcb652ff",
+  "terminal": "ACTUATION_BATCH_POSTED_AWAITING_READBACK",
+  "leaseState": "ACTIVE",
+  "recordedAtUtc": "2000-01-01T00:00:00Z"
+}

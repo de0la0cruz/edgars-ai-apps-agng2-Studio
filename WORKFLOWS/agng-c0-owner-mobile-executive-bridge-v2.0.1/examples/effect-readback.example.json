@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "2.0",
+  "documentClass": "OWNER_MOBILE_EFFECT_READBACK",
+  "effectClass": "AEN_EXTERNAL_REQUEST",
+  "surface": "AEN_COSMOS",
+  "operation": "EXTERNAL_ACTION",
+  "environment": "LOCAL",
+  "idempotencyKey": "idem_44444444444444444444444444444444",
+  "result": "COMMITTED",
+  "observedPoststateSha256": "46428e3c50f0fcd1077b878f1b7cb61da63446ccbc3581924a4ff65a5d31e37a",
+  "observedAtUtc": "2026-08-14T13:05:00.000Z",
+  "providerReceiptReference": "local-smoke:receipt:001"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "PEACH_CHILD_ENDPOINT_DELEGATION_RECEIPT",
+  "delegationId": "REPLACE_WITH_CREATE_ONCE_DELEGATION_ID",
+  "accountableRootId": "REPLACE_WITH_A0_C0_CUR0_OR_G0",
+  "accountableRootEpoch": "REPLACE_WITH_64_LOWERCASE_HEX",
+  "parentEndpointId": "REPLACE_WITH_PARENT_ROOT_OR_REGISTERED_CHILD",
+  "childEndpointId": "REPLACE_WITH_CHILD_ENDPOINT",
+  "childEndpointEpoch": "REPLACE_WITH_64_LOWERCASE_HEX",
+  "delegationDepth": 1,
+  "parentHandshakeCustodyProofBundleSha256": "REPLACE_WITH_64_LOWERCASE_HEX",
+  "parentFenceSha256": "REPLACE_WITH_64_LOWERCASE_HEX",
+  "inheritedCounterpartyRoots": ["REPLACE_WITH_CURRENT_COUNTERPARTY_ROOT"],
+  "allowedWorkflowEffectClasses": ["READ_ONLY_AUDIT", "LOCAL_SOURCE_AND_TEST"],
+  "inboxRelativePath": ".agng/inbox/REPLACE_CHILD_LOWERCASE",
+  "inheritanceMode": "INHERIT_PARENT_ROOT_HANDSHAKE_AND_CUSTODY_NO_NEW_MINT",
+  "mayMintHandshakeOrCustody": false,
+  "mayExpandParentAuthority": false,
+  "issuedAtUtc": "REPLACE_WITH_RFC3339_UTC",
+  "expiresAtUtc": "REPLACE_WITH_LATER_RFC3339_UTC",
+  "secretMaterialIncluded": false
+}

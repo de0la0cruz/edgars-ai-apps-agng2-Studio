@@ -1,0 +1,5 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema", "$id": "urn:agng:peach:raw-quarantine-terminal:v1", "type": "object", "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "endpointId", "baseName", "observedSha256", "reason", "semanticEffectCount", "quarantinedAtUtc"],
+  "properties": {"schemaVersion": {"const": "1.0.0"}, "documentClass": {"const": "PEACH_RAW_QUARANTINE_TERMINAL"}, "endpointId": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]{1,31}$"}, "baseName": {"type": "string"}, "observedSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "reason": {"type": "string"}, "semanticEffectCount": {"const": 0}, "quarantinedAtUtc": {"type": "string", "format": "date-time"}}
+}

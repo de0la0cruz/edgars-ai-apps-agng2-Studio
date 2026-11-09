@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/actuator-materialization-admission.v1.json",
+  "title": "Sector 10 G0 actuator materialization admission",
+  "description": "Closed W3 AEN task/custody admission. Runtime additionally requires a fresh window no longer than five minutes and exact equality with the loaded config, package manifest and recomputed actuator-source inventory.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "protocol", "status", "rootId", "endpointId", "taskId", "epochId", "aenFence", "packageManifestSha256", "actuatorSourceSha256", "aenStatusSha256", "acceptedCustodySha256", "issuedAtUtc", "expiresAtUtc", "authorizedOperations", "externalEffectsAuthorized"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR10_ACTUATOR_MATERIALIZATION_ADMISSION"},
+    "protocol": {"const": "AGNG-SECTOR10-COMPUTER-USE-CUSTODY/1.0.0"},
+    "status": {"const": "AEN_TASK_CUSTODY_ACCEPTED_AND_STARTED"},
+    "rootId": {"const": "G0"},
+    "endpointId": {"const": "agentastic://98C04EC8-C271-4A5E-8179-FCA33F789026/D94C140A-FE85-4DB5-BDE0-BDD41115AC12/G0"},
+    "taskId": {"const": "sector10-g0-actuator-materialize"},
+    "epochId": {"type": "string", "minLength": 1, "maxLength": 256},
+    "aenFence": {"type": "integer", "minimum": 1},
+    "packageManifestSha256": {"$ref": "#/$defs/sha256"},
+    "actuatorSourceSha256": {"$ref": "#/$defs/sha256"},
+    "aenStatusSha256": {"$ref": "#/$defs/sha256"},
+    "acceptedCustodySha256": {"$ref": "#/$defs/sha256"},
+    "issuedAtUtc": {"type": "string", "format": "date-time"},
+    "expiresAtUtc": {"type": "string", "format": "date-time"},
+    "authorizedOperations": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 1,
+      "uniqueItems": true,
+      "items": {"const": "MATERIALIZE_ACTUATOR"}
+    },
+    "externalEffectsAuthorized": {"const": false}
+  },
+  "$defs": {"sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

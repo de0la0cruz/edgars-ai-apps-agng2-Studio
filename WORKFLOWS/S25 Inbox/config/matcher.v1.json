@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "COSMOS_IL_MATCHER",
+  "unrelatedBelow": 0.7,
+  "proposeFrom": 0.7,
+  "autoApplyAt": 0.82,
+  "neverInventTopology": true,
+  "staleOnCriticalMapOrWorkTreeMutation": true,
+  "compileOrder": ["gate", "attest", "predicate", "barrier", "successor", "unlocks", "dependent", "movement"],
+  "noLinkWins": true,
+  "compileReadyRequiresAutoApplyOrOwnerAccept": true
+}

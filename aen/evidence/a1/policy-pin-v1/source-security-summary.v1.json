@@ -1,0 +1,211 @@
+{
+  "$schema": "https://agng.local/schemas/aen/a1/source-security-summary.v1.json",
+  "schemaVersion": 1,
+  "kind": "agng.aen.a1.source-security-summary.v1",
+  "status": "SECURITY_BLOCKED_PENDING_REACHABILITY_AND_DEPENDENCY_UPDATE",
+  "source": {
+    "repository": "https://github.com/cosmos/evm.git",
+    "version": "v0.7.0",
+    "commit": "f4ab9a3e3fbe353468327d5cacda94b33b41ed11",
+    "tree": "b92397783999d67d210c7577498fa4cffce9fe5b"
+  },
+  "inputSbom": {
+    "path": "upstream-source.sbom.spdx.json.gz",
+    "format": "SPDX 2.3 JSON compressed with gzip",
+    "compressedBytes": 191400,
+    "compressedSha256": "c8d3063228497d493d53fd912f96855e5b66e2cc833406474be47e323a0e82e8",
+    "uncompressedBytes": 2472266,
+    "uncompressedSha256": "5d2addac170cba42b0e6fd15b9b2d3f9653e901d2f9ead500f47f8fc9c59a116",
+    "packageCount": 2175,
+    "generator": "docker-scout 1.23.1"
+  },
+  "scanner": {
+    "name": "docker-scout",
+    "version": "1.23.1",
+    "gitCommit": "1f5f7a51d7dbbd427feccfa2e133aa51ec702c22",
+    "databaseSnapshotIdentity": null,
+    "coverageStatus": "INCOMPLETE_DATABASE_IDENTITY_AND_COMPILED_REACHABILITY_UNAVAILABLE"
+  },
+  "repositoryWideScan": {
+    "observedAtUtc": "2026-07-20T12:37:44Z",
+    "vulnerablePackageCount": 102,
+    "uniqueVulnerabilityCount": 158,
+    "sarifResultCount": 296,
+    "severityCounts": {
+      "critical": 12,
+      "high": 64,
+      "medium": 58,
+      "low": 20,
+      "unspecified": 4
+    },
+    "fixedVersionAvailableCount": 145,
+    "unfixedCount": 13,
+    "rawSarif": {
+      "retained": false,
+      "ephemeralBytes": 1468298,
+      "ephemeralSha256": "04a68cf2e538494c4591c91a0f3543b7d9d4cb666d29f5d789a2c32bf26d133a"
+    },
+    "scopeNote": "The source SBOM covers the whole upstream repository, including tests, examples, GitHub Actions, npm tooling, and packages that are not proven members of a future node binary."
+  },
+  "goPackageScan": {
+    "observedAtUtc": "2026-07-20T12:39:19Z",
+    "vulnerablePackageCount": 12,
+    "uniqueVulnerabilityCount": 30,
+    "sarifResultCount": 51,
+    "severityCounts": {
+      "critical": 8,
+      "high": 6,
+      "medium": 11,
+      "low": 1,
+      "unspecified": 4
+    },
+    "fixedVersionAvailableCount": 24,
+    "unfixedCount": 6,
+    "rawSarif": {
+      "retained": false,
+      "ephemeralBytes": 172384,
+      "ephemeralSha256": "0fbc7ce362b32548e931cfba11e150e979831d817be2f21ce193e3259d88cf5c"
+    }
+  },
+  "criticalFindings": [
+    {
+      "id": "CVE-2020-36632",
+      "package": "pkg:npm/flat@4.1.1",
+      "fixedVersion": "5.0.1",
+      "surface": "repository tooling; not proven runtime"
+    },
+    {
+      "id": "CVE-2025-7783",
+      "package": "pkg:npm/form-data@2.3.3,2.5.1,3.0.1,4.0.0",
+      "fixedVersion": "3.0.4",
+      "surface": "repository tooling; not proven runtime"
+    },
+    {
+      "id": "CVE-2026-39821",
+      "package": "pkg:golang/golang.org/x/net@0.47.0,0.53.0",
+      "fixedVersion": "0.55.0",
+      "surface": "Go source dependency; compiled reachability unknown"
+    },
+    {
+      "id": "CVE-2026-39830",
+      "package": "pkg:golang/golang.org/x/crypto@0.45.0,0.50.0",
+      "fixedVersion": "0.52.0",
+      "surface": "Go source dependency; compiled reachability unknown"
+    },
+    {
+      "id": "CVE-2026-39831",
+      "package": "pkg:golang/golang.org/x/crypto@0.45.0,0.50.0",
+      "fixedVersion": "0.52.0",
+      "surface": "Go source dependency; compiled reachability unknown"
+    },
+    {
+      "id": "CVE-2026-39832",
+      "package": "pkg:golang/golang.org/x/crypto@0.45.0,0.50.0",
+      "fixedVersion": "0.52.0",
+      "surface": "Go source dependency; compiled reachability unknown"
+    },
+    {
+      "id": "CVE-2026-39833",
+      "package": "pkg:golang/golang.org/x/crypto@0.45.0,0.50.0",
+      "fixedVersion": "0.52.0",
+      "surface": "Go source dependency; compiled reachability unknown"
+    },
+    {
+      "id": "CVE-2026-39834",
+      "package": "pkg:golang/golang.org/x/crypto@0.45.0,0.50.0",
+      "fixedVersion": "0.52.0",
+      "surface": "Go source dependency; compiled reachability unknown"
+    },
+    {
+      "id": "CVE-2026-41242",
+      "package": "pkg:npm/protobufjs@6.11.4",
+      "fixedVersion": "7.5.5",
+      "surface": "repository tooling; not proven runtime"
+    },
+    {
+      "id": "CVE-2026-42508",
+      "package": "pkg:golang/golang.org/x/crypto@0.45.0,0.50.0",
+      "fixedVersion": "0.52.0",
+      "surface": "Go source dependency; compiled reachability unknown"
+    },
+    {
+      "id": "CVE-2026-46595",
+      "package": "pkg:golang/golang.org/x/crypto@0.45.0,0.50.0",
+      "fixedVersion": "0.52.0",
+      "surface": "Go source dependency; compiled reachability unknown"
+    },
+    {
+      "id": "GHSA-vjh7-7g9h-fjfh",
+      "package": "pkg:npm/elliptic@6.5.4",
+      "fixedVersion": "6.6.1",
+      "surface": "repository tooling; not proven runtime"
+    }
+  ],
+  "unfixedGoFindings": [
+    {
+      "id": "CVE-2024-38365",
+      "package": "github.com/btcsuite/btcd@0.24.2",
+      "severity": "HIGH"
+    },
+    {
+      "id": "CVE-2026-26014",
+      "package": "github.com/pion/dtls/v2@2.2.12",
+      "severity": "MEDIUM"
+    },
+    {
+      "id": "GHSA-86h5-xcpx-cfqc",
+      "package": "github.com/cosmos/cosmos-sdk@0.54.3",
+      "severity": "UNSPECIFIED"
+    },
+    {
+      "id": "GHSA-qfc5-6r3j-jj22",
+      "package": "github.com/cosmos/cosmos-sdk@0.54.3",
+      "severity": "UNSPECIFIED"
+    },
+    {
+      "id": "GHSA-w5w5-2882-47pc",
+      "package": "github.com/cosmos/cosmos-sdk@0.54.3",
+      "severity": "UNSPECIFIED"
+    },
+    {
+      "id": "GO-2026-5932",
+      "package": "golang.org/x/crypto@0.45.0,0.50.0",
+      "severity": "UNSPECIFIED"
+    }
+  ],
+  "manualUpstreamAdvisories": [
+    {
+      "id": "GHSA-54gx-3cgr-7mfm",
+      "scannerReported": false,
+      "disposition": "PATCHED_BY_SELECTED_RELEASE_AND_ICS20_DENIED"
+    },
+    {
+      "id": "GHSA-8pfh-j44r-f654",
+      "scannerReported": false,
+      "disposition": "OUTSIDE_PUBLISHED_AFFECTED_RANGE"
+    },
+    {
+      "id": "GHSA-mjfq-3qr2-6g84",
+      "scannerReported": false,
+      "disposition": "STATEFUL_PRECOMPILES_DISABLED_PENDING_ATOMIC_ROLLBACK_TESTS"
+    },
+    {
+      "id": "GHSA-hrhf-2vcr-ghch",
+      "scannerReported": false,
+      "disposition": "SELECTED_COMETBFT_0_39_3_OUTSIDE_PUBLISHED_0_37_AND_0_38_RANGES"
+    }
+  ],
+  "requiredBeforeExecutableBuild": [
+    "construct the actual AEN application dependency graph rather than treating the upstream repository-wide SBOM as runtime closure",
+    "review and update affected direct and transitive Go modules or document a source-grounded non-reachability disposition",
+    "run govulncheck in source mode on the AEN application",
+    "run govulncheck and Docker Scout against the compiled binary and final runtime image",
+    "record a vulnerability-database identity and repeat the manual advisory review"
+  ],
+  "limitations": [
+    "The source SBOM includes development and test ecosystems and can overstate runtime exposure.",
+    "SBOM scanners do not prove call-path reachability, exploitability, or absence of undeclared dependencies.",
+    "No application source, node binary, runtime image, or real-chain behavior exists in A1.",
+    "The scanner database snapshot was not exposed, so these results are a dated observation rather than reproducible zero-risk proof."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "kind": "icloud-notes-topic-index",
+  "account": "iCloud",
+  "form": "#[cluster]_[specific_tag]  — one token, no spaces, underscore between cluster and tag and inside compounds",
+  "example": "#work_system_NotGod",
+  "principle": "Topic index, not house. Folder is the room; hashtag is cluster_topic.",
+  "clusters": {
+    "work_system": ["NotGod", "AntiGod", "Registerial_Monad", "Admissibility", "Field_Manual", "Glossary", "Segment"],
+    "para_real": ["Para_Real", "Topologicracy", "Phenomenology", "Mirrorality", "Pornotheology"],
+    "lyric": ["Cadence", "Lyric", "Poem", "Aullido"],
+    "ledger": ["Allocations", "Daily_Entry", "Journal"],
+    "prose": ["Essay", "Open_Discourse", "Dialogue", "Spanish", "Notebook", "Preface", "Reading"],
+    "process": ["Model_Reply", "Draft", "List"],
+    "world": ["Court", "FOC", "Clinic", "Household", "Lionel", "Accounts", "Workshop", "Agentastic", "Gallery", "Practice", "Marketing", "Inbox"]
+  }
+}

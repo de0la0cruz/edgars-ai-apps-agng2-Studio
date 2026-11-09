@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:sector9:install-authorization:1.0",
+  "title": "Sector 9 install authority readback",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "protocol", "issuedAtUtc", "expiresAtUtc", "rootId", "endpointSubject", "workflowId", "taskId", "epochId", "fence", "ledgerHeadSequence", "aenStatusSha256", "acceptedCustodySha256", "packageManifestSha256", "operations", "externalSurfaceEffectsAuthorized", "source"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR9_INSTALL_AUTHORIZATION_READBACK"},
+    "protocol": {"const": "AGNG-SECTOR9-PEER-FABRIC/1.0.0"},
+    "issuedAtUtc": {"type": "string", "format": "date-time"},
+    "expiresAtUtc": {"type": "string", "format": "date-time"},
+    "rootId": {"const": "G0"},
+    "endpointSubject": {"type": "string"},
+    "workflowId": {"type": "string", "minLength": 1, "maxLength": 128},
+    "taskId": {"type": "string", "minLength": 1, "maxLength": 128},
+    "epochId": {"type": "string", "minLength": 1, "maxLength": 128},
+    "fence": {"type": "integer", "minimum": 1},
+    "ledgerHeadSequence": {"type": "integer", "minimum": 0},
+    "aenStatusSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "acceptedCustodySha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "packageManifestSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "operations": {"type": "array", "minItems": 1, "maxItems": 1, "uniqueItems": true, "items": {"enum": ["INSTALL", "ACTIVATE", "CUTOVER", "ROLLBACK"]}},
+    "externalSurfaceEffectsAuthorized": {"const": false},
+    "source": {"const": "AEN_MCP_READBACK_REQUIRES_ROOT_RECHECK"}
+  }
+}

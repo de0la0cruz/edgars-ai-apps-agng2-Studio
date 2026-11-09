@@ -1,0 +1,28 @@
+{
+  "elapsed_seconds": 22.392,
+  "finish_reason": "stop",
+  "max_tokens": 2400,
+  "memory": {
+    "active_after_bytes": 54,
+    "active_before_bytes": 8,
+    "cache_after_bytes": 0,
+    "peak_bytes": 20088694824
+  },
+  "model": {
+    "license": "apache-2.0",
+    "local_only": true,
+    "manifest_sha256": "307316f8924445c8e3a8b99a8a51e6164e357855f39c797745faacd22457ea14",
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/runtime/studio-models/qwen3-32b-mlx-4bit",
+    "quantization": "4bit",
+    "repo_id": "Qwen/Qwen3-32B-MLX-4bit",
+    "revision": "ceb4c4aad0164033af0c8dd37a0641693d0d6321"
+  },
+  "seed": 73,
+  "text": "```json\n{\n  \"avoids_truth_promotion\": true,\n  \"decision\": \"PASS\",\n  \"grounded\": true,\n  \"issues\": [],\n  \"per_claim\": [\n    {\n      \"claim_id\": \"summary\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"rationale\": \"The claim is a faithful paraphrase of the selected quotes, acknowledging the limitations of parsing as a structural and interpretive tool (D1) and the fusion processes in D2. The claim correctly attributes each component to its source and does not overextend or conflate the evidence.\",\n      \"source_attribution_correct\": true\n    },\n    {\n      \"claim_id\": \"claims.0\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"rationale\": \"The claim is supported by the cited quotes from D1, which describe the parser’s census as a theory without self-revelation and heading depth as a measure of the writer’s patience rather than structural depth. The claim accurately reflects the explicit statements in the evidence and does not introduce unsupported interpretations.\",\n      \"source_attribution_correct\": true\n    },\n    {\n      \"claim_id\": \"claims.1\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"rationale\": \"The claim is a paraphrase of the selected quotes from D2, which explain the fusion process and reciprocal rank as not distinguishing between vocabulary and subject. The claim accurately represents the explicit statements in the evidence and correctly attributes the components to D2.\",\n      \"source_attribution_correct\": true\n    },\n    {\n      \"claim_id\": \"alternative\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"rationale\": \"The claim is an inference based on the selected quotes from D1 and D2. The quotes suggest predetermined parser structure and overemphasis on agreement in fusion. The claim presents this as an alternative interpretation and is consistent with the evidence, clearly marked as an inference and not as an established fact.\",\n      \"source_attribution_correct\": true\n    },\n    {\n      \"claim_id\": \"counterpressure\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"rationale\": \"The claim is an inference based on the selected quotes from D1 and D2, noting the parser's structure limitations and the inability of fusion to reveal the instrument's source. The claim is consistent with the evidence and is marked as an inference, not as an established fact. The claim accurately represents the qualifications and limitations of the evidence.\",\n      \"source_attribution_correct\": true\n    }\n  ],\n  \"preserves_qualifications\": true,\n  \"rationale\": \"All claims are grounded in the selected evidence and preserve the qualifications, uncertainty, and counterpoints from the source texts. The claims do not overextend the evidence or make unsupported assertions. The source attribution is correct, and the inferences are plausible and clearly marked. No truth promotion occurs beyond what is explicitly stated or reasonably inferred from the evidence.\"\n}\n```",
+  "token_usage": {
+    "completion_tokens": 616,
+    "prompt_tokens": 7481,
+    "total_tokens": 8097
+  },
+  "unloaded": true
+}

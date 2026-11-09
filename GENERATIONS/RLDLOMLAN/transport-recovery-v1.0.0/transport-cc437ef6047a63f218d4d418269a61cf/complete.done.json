@@ -1,0 +1,45 @@
+{
+  "artifacts": [
+    {
+      "bytes": 415,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/transport-recovery-v1.0.0/transport-cc437ef6047a63f218d4d418269a61cf/complete.started.json",
+      "sha256": "3e8b1b51e24aa36e0da4768f648270505a52cdccc05fa849dd460394bae06f98"
+    },
+    {
+      "bytes": 15803,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/transport-recovery-v1.0.0/transport-cc437ef6047a63f218d4d418269a61cf/result.md",
+      "sha256": "1e096e404d96ea5091f75ec6a1e1864233e6b0a5b6141ef28fb452c897f439ed"
+    },
+    {
+      "bytes": 11737,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/transport-recovery-v1.0.0/transport-cc437ef6047a63f218d4d418269a61cf/result.json",
+      "sha256": "e9b71dac8b3c27a62446d56a7d8fb4b4782cb04ecfb3bf35ec863a21abded48e"
+    }
+  ],
+  "at": "2026-10-31T16:50:50.980047+00:00",
+  "elapsed_seconds": 0.433,
+  "execution_mode": "LOCAL_DETERMINISTIC",
+  "new_model_calls": 0,
+  "plan": {
+    "bytes": 28261,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/transport-recovery-v1.0.0/transport-cc437ef6047a63f218d4d418269a61cf/plan.json",
+    "sha256": "ed2cb36239704774f64deab02d65ee07abfa3f7f766e1c47935d22780801e90a"
+  },
+  "predecessors": [
+    {
+      "bytes": 2700,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/transport-recovery-v1.0.0/transport-cc437ef6047a63f218d4d418269a61cf/audit.done.json",
+      "sha256": "3731ec8bd88bcc0a1b95a15eb35ece68814b13773bbf1c579bdbf31629a135d3"
+    },
+    {
+      "bytes": 1471,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/transport-recovery-v1.0.0/transport-cc437ef6047a63f218d4d418269a61cf/register.done.json",
+      "sha256": "f5f854e8f7aac0b20d8572e61000dcaaa3deccc3c869cbbf577bef61a95a0eb8"
+    }
+  ],
+  "recovery_id": "transport-cc437ef6047a63f218d4d418269a61cf",
+  "result": {
+    "terminal": "CERG_TRANSPORT_RECOVERY_COMPLETE"
+  },
+  "stage": "complete"
+}

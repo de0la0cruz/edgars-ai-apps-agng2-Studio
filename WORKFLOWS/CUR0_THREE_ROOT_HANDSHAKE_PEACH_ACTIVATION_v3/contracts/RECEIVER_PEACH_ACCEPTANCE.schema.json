@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:receiver-peach-acceptance:v3",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "offerId", "offerSha256", "payloadSha256", "correlationId", "semanticIdempotencyKey", "receiverRoot", "receiverRole", "receiverEpoch", "verdict", "exactBytesVerified", "recipientAndEpochMatched", "acceptedBeforeExpiry", "authorityAndScopeMatched", "transportEffectCount", "semanticOutcomeEstablished", "emittedAtUtc", "secretMaterialIncluded"],
+  "properties": {
+    "schemaVersion": {"const": "3.0.0"}, "documentClass": {"const": "RECEIVER_PEACH_ACCEPTANCE"}, "offerId": {"type": "string", "minLength": 1}, "offerSha256": {"$ref": "#/$defs/sha"}, "payloadSha256": {"$ref": "#/$defs/sha"}, "correlationId": {"type": "string", "minLength": 1}, "semanticIdempotencyKey": {"$ref": "#/$defs/sha"},
+    "receiverRoot": {"enum": ["CUR0", "A0", "C0", "G0"]}, "receiverRole": {"type": "string", "minLength": 1}, "receiverEpoch": {"type": ["string", "integer"]}, "verdict": {"const": "VERIFIED_ACCEPTED"}, "exactBytesVerified": {"const": true}, "recipientAndEpochMatched": {"const": true}, "acceptedBeforeExpiry": {"const": true}, "authorityAndScopeMatched": {"const": true}, "transportEffectCount": {"const": 0}, "semanticOutcomeEstablished": {"const": false}, "emittedAtUtc": {"type": "string", "format": "date-time"}, "secretMaterialIncluded": {"const": false}
+  },
+  "$defs": {"sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

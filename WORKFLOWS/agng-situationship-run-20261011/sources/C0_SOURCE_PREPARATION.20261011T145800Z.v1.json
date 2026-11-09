@@ -1,0 +1,124 @@
+{
+  "schema": "agng.situationship.source-preparation-receipt/1.0",
+  "created_at": "2026-10-11 14:56:49 UTC",
+  "legal_root": "C0",
+  "endpoint_subject": "agentastic://44AFE989-590C-49C5-91FC-2662076DA6FD/5EEDAC42-9329-4519-9F89-38E3A21134BD/C0",
+  "epoch": {
+    "epoch_id": "epoch_local_20260813_9cb592af",
+    "fence": 1,
+    "status": "CURRENT"
+  },
+  "task_id": "task_cd275de8aced428f8348a282a862cc07",
+  "workflow_id": "wf_0869644d71af484596873a786c6a594c",
+  "owner_request_id": "req_649f7ada7cef4bcca0c199d284042ef1",
+  "owner_approval": {
+    "seq": 7738,
+    "event_id": "evt_09142e35bd1e457092c54f7b99d81f06",
+    "event_hash": "e34f9c9d9638eb5070ddc6282ac4218e4a7aeffb17f94ee242dbdd6aca308438"
+  },
+  "custody": {
+    "accepted_seq": 7742,
+    "tokens": [
+      {
+        "token_id": "ct_753c09bb50f744d48b435c0b5c85f875",
+        "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/CERG-R(ASe)LDLOMLAN SOURCE",
+        "mode": "READ",
+        "fence": 4453,
+        "state": "ACCEPTED",
+        "expires_at": "2026-10-11T16:33:50.116Z"
+      },
+      {
+        "token_id": "ct_b0ebadcdef064a15916cfdf525054fa6",
+        "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-owner-survey-20261011/execution-request-20261011",
+        "mode": "READ",
+        "fence": 4454,
+        "state": "ACCEPTED",
+        "expires_at": "2026-10-11T16:33:50.116Z"
+      },
+      {
+        "token_id": "ct_ec6c9daafaa544799482fbb22ee82362",
+        "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/sources",
+        "mode": "WRITE",
+        "fence": 4455,
+        "state": "ACCEPTED",
+        "expires_at": "2026-10-11T16:33:50.116Z"
+      },
+      {
+        "token_id": "ct_e0a3c0550f314ba4bcd0cf1d3369b346",
+        "resource": "fs:/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/knowledge/corpus/source-archive.v1.json",
+        "mode": "READ",
+        "fence": 4456,
+        "state": "ACCEPTED",
+        "expires_at": "2026-10-11T16:33:50.116Z"
+      }
+    ]
+  },
+  "decision": "SOURCE_PACKET_FROZEN_WITH_SCOPED_ADMISSIONS",
+  "terminal": "C0_SOURCE_PREPARATION_WRITTEN_NOT_RESEARCH_OR_GENERATION_COMPLETE",
+  "manifest": {
+    "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-run-20261011/sources/SOURCE_PACKET_MANIFEST.v1.json",
+    "sha256": "0005e10f2431967a28a6149aa89bd034d906a5056668633db8d753084727e447"
+  },
+  "counts": {
+    "admittedRecords": 16,
+    "externalRecords": 11,
+    "uniqueAdmittedCorpusFiles": 3,
+    "ownerSurveyRecords": 1,
+    "derivativeOnlyRecords": 1,
+    "unadmittedRecords": 8,
+    "frozenWitnesses": 4,
+    "exactLocalWindows": 10,
+    "archiveMetadataFiles": 328
+  },
+  "verification": {
+    "source_checks_file": "SOURCE_CHECKS.v1.json",
+    "checks": 233,
+    "failures": [],
+    "selectedSourceBytesUnchanged": true,
+    "archiveMetadataChanges": [],
+    "unselectedSourceBodiesHashed": false,
+    "authorSelfCheckOnly": true,
+    "independentAuditCompleted": false
+  },
+  "execution": {
+    "researchStarted": false,
+    "generationStarted": false,
+    "engineStarted": false,
+    "paidProviderCalled": false,
+    "laneInjected": false,
+    "sourceWritten": false,
+    "registryWritten": false,
+    "graphRebuilt": false,
+    "iCloudExported": false
+  },
+  "provenance": [
+    "DIRECT_CODEX_OWNER_REVIEW_DRAFT",
+    "NOT_S26_AUDITED",
+    "NOT_CANONICAL",
+    "NOT_GRAPH_ADMITTED"
+  ],
+  "holds": {
+    "path1Hold": true,
+    "s26RecordedStop": "STOP_THIS_AUDIT_BOUND_RUNTIME_SELECTION_NOT_DEFINED",
+    "s26BoundaryRevalidatedByC0SourceTask": false,
+    "productGreen": false,
+    "productLive": false,
+    "runtimeAdmitted": false,
+    "canonical": false
+  },
+  "remainingGates": [
+    "Configured A0+G0 transport quorum for this C0 source task",
+    "G0 task_1d04f66bb321445bbc548c816393b1f4 actual boundary confirmation under G0 identity/custody",
+    "C0 Research task then exact independent A0 Research acceptance",
+    "C0 Generation task then distinct independent A0 Generation acceptance",
+    "C0 verified local delivery and Owner review"
+  ],
+  "observedSiblingStatus": {
+    "A0Current": false,
+    "G0Current": false,
+    "G0BoundaryTask": "READY",
+    "atLedgerSeq": 7745
+  },
+  "nextExact": "A0_G0_VERIFY_SOURCE_PACKET_TRANSPORT_AND_G0_COMPLETE_APPROVED_BOUNDARY_THEN_C0_RESEARCH_ONLY_WHEN_READY",
+  "note": "This receipt is source-preparation evidence, not task quorum closure, independent audit, Research acceptance, Generations completion, or S26/runtime authority."
+}

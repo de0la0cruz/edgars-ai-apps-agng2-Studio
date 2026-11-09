@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "FORK_A_STEP5_IMMUTABLE_DEPLOYMENT_INTENT_DRAFT",
+  "status": "DISCOVERY_REQUIRED_NOT_AUTHORIZED_FOR_EFFECT",
+  "deploymentId": null,
+  "authorizationSha256": null,
+  "step3ResultSha256": null,
+  "step4AcceptanceSha256": null,
+  "acceptedCandidateSha256": null,
+  "source": {"commitOid": null, "treeOid": null, "clean": null},
+  "targets": {"localHostId": null, "productionHome": null, "supabaseProjectRef": null, "supabaseUrl": null, "netlifySiteId": null, "netlifyProductionUrl": null, "serviceManager": null},
+  "topology": "INDEPENDENT_VALIDATOR_PRODUCTION_WITH_HARDWARE_OR_MULTISIG_CUSTODY_AND_OUTBOUND_BRIDGE",
+  "artifacts": {"binarySha256": null, "genesisSha256": null, "migrationSetSha256": null, "productionBuildSha256": null, "serviceConfigSha256": null, "rollbackPlanSha256": null, "productionCustodyManifestSha256": null, "validatorSetManifestSha256": null},
+  "canary": {"sourceAllocationClass": "DEVNET_LIQUIDITY_FIXTURE", "destinationAllocationClass": "DEVELOPER_CONTRIBUTOR_ALLOCATION", "denom": "aagng", "amountBaseUnits": "1", "maximumFeeBaseUnits": "1000000000000", "idempotencyKey": null},
+  "rollback": {"previousNetlifyDeployId": null, "maintenanceModeTested": false, "bridgeFreezeTested": false, "databaseRollbackMode": null, "chainResetForbidden": true},
+  "createdAtUtc": null,
+  "expiresAtUtc": null
+}

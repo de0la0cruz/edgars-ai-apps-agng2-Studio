@@ -1,0 +1,156 @@
+{
+  "cleanup_verified": true,
+  "duration_api_ms": 37009,
+  "elapsed_seconds": 37.162,
+  "error_codes": [],
+  "finish_reason": "stop",
+  "format_repair_performed": false,
+  "formatter_schema_errors": 0,
+  "invocation": {
+    "bytes": 6231,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.0/web-0c560b70aa21bd21458b4bf6194aab3d/critique.0.claude-transport.invocation.json",
+    "sha256": "e05c84fb4bac0c082fcc1c5b840aa359e35de8930af7d2c5c9940b7c336849ad"
+  },
+  "leader_reaped": true,
+  "model_id": "claude-opus-5-5",
+  "model_messages": 1,
+  "provider": "anthropic_claude_cli",
+  "reported_cli_turns": 2,
+  "review_profile": {
+    "api_provider": "firstParty",
+    "auth_method": "claude.ai",
+    "budget_usd_list": 2,
+    "builtin_plugins": [
+      "cc-plugin-agents-md",
+      "cc-plugin-plugin-authoring"
+    ],
+    "cli": {
+      "bytes": 275988512,
+      "path": "/Users/edgardelacruz/Library/Application Support/agng2 Studio/runtime/npm/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe",
+      "sha256": "6b5ec691195e551b02c41df9f7d723f4ea61eaa03c2df90acefe3736f1aeb620",
+      "version": "2.1.312"
+    },
+    "disable_slash_commands": true,
+    "effort": "high",
+    "environment_controls": {
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "8192",
+      "CLAUDE_CODE_MAX_RETRIES": "0",
+      "DISABLE_AUTOUPDATER": "1"
+    },
+    "environment_keys": [
+      "PATH",
+      "HOME",
+      "USER",
+      "LOGNAME",
+      "SHELL",
+      "TMPDIR",
+      "LANG"
+    ],
+    "input_limit_bytes": 131072,
+    "managed_policy_guard": {
+      "contents_read": false,
+      "paths": [
+        "/Library/Application Support/ClaudeCode/managed-settings.json",
+        "/Library/Application Support/ClaudeCode/managed-settings.d",
+        "/Library/Application Support/ClaudeCode/managed-mcp.json",
+        "/Library/Managed Preferences/edgardelacruz/com.anthropic.claudecode.plist",
+        "/Library/Managed Preferences/com.anthropic.claudecode.plist",
+        "/Users/edgardelacruz/.claude/remote-settings.json"
+      ],
+      "policy_overrides": false,
+      "present": false,
+      "rule": "all-known-pinned-macos-policy-paths-absent-v1"
+    },
+    "max_format_repairs": 1,
+    "max_model_messages": 2,
+    "max_output_tokens": 8192,
+    "max_total_output_tokens": 16384,
+    "max_turns": 2,
+    "mcp_servers": [],
+    "model_id": "claude-opus-5-5",
+    "no_chrome": true,
+    "no_session_persistence": true,
+    "output_format": "stream-json",
+    "output_limit_bytes": 1048576,
+    "permission_mode": "dontAsk",
+    "permission_prompts": "none",
+    "provider": "anthropic_claude_cli",
+    "remote_identity_scope": "Hosted service model identifier, not a pinned weight snapshot.",
+    "reported_cli_turns": [
+      2,
+      3
+    ],
+    "retries": 0,
+    "review_schema_sha256": "13f981f22801b004447e646d328b3445c276096630455ac44b93e5788b19c8ed",
+    "safe_mode": true,
+    "schema": "cerg-studio-claude-review-profile-v2",
+    "setting_sources": [],
+    "subscription_type": "max",
+    "system_prompt_sha256": "34b57459ba1a3224902f118ced5ab07c204280acc054688184081555776dcc89",
+    "timeout_seconds": 540,
+    "tools": [
+      "StructuredOutput"
+    ],
+    "verbose": true
+  },
+  "same_process_group": true,
+  "stderr_eof": true,
+  "stdout_eof": true,
+  "text": "{\n  \"avoids_truth_promotion\": true,\n  \"decision\": \"PASS\",\n  \"grounded\": true,\n  \"issues\": [],\n  \"per_claim\": [\n    {\n      \"claim_id\": \"summary\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"rationale\": \"D1Q001 supports the statement that record 81433 is an 'AGNG2 OWNER QUESTIONNAIRE'. D1Q009 and D1Q029 show nodes from READ_ONLY_PILOT_EVIDENCE_INDEX.schema.json with \\\"_origin\\\":\\\"ast\\\" at locator /payload/item/stdout, record 96887, so 'command stdout listing AST-derived nodes' is a bounded inference that the limitations qualify by saying the issuer is unknown. I scanned all selected windows and found none of the queried terms (e.g. apprestakingliquid, vaultbuilder, intermediaries). The conclusion about the premise is limited to 'these excerpts'. Both records have the same D1 source_relative_path.\",\n      \"source_attribution_correct\": true\n    },\n    {\n      \"claim_id\": \"claims.0\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"rationale\": \"D1Q001 gives the AGNG2 owner questionnaire title and the primary question about 'unknown unknowns of the relationships among the para-real, the mixed, and the real'. D1Q007 names the deliverable as 'Generations', lists aphorisms, aporias, metas, claims, protected/generated voids and short essays, and says 'This is not to be written as a monograph.' Shortening 'protected voids' and 'generated voids' to 'voids' keeps the meaning. The record and pointer attribution is correct.\",\n      \"source_attribution_correct\": true\n    },\n    {\n      \"claim_id\": \"claims.1\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"rationale\": \"D1Q009 shows label commitOid and \\\"_origin\\\":\\\"ast\\\". D1Q028 shows netlifyEvidence with source_file .agng/fork-a-step5-deployment-v1-payload-exact/schemas/READ_ONLY_PILOT_EVIDENCE_INDEX.schema.json. D1Q031 shows publicBundleSecretScan with the same source_file and _origin ast, and D1Q032 shows independentAudit. Each label named in the claim has its own quoted node, and the file path is quoted in full. The stdout pointer for record 96887 matches the locators.\",\n      \"source_attribution_correct\": true\n    },\n    {\n      \"claim_id\": \"alternative\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"rationale\": \"D1Q028, D1Q029, D1Q031 and D1Q032 show these labels as node IDs of the form '..._schema_json_ref_<name>', with file_type 'concept' and _origin 'ast'. That supports reading them as $ref/schema-structure names extracted by an AST pass. The claim offers the 'pilot required this evidence' reading only as something the labels 'could be read as'. Its denial that any scan, audit or Netlify deployment was carried out or passed is correctly bounded, because the quotes contain only names. Describing them as schema property names is a plausible bounded inference from a JSON schema file, and the claim does not add any execution or outcome facts.\",\n      \"source_attribution_correct\": true\n    },\n    {\n      \"claim_id\": \"counterpressure\",\n      \"grounded\": true,\n      \"issues\": [],\n      \"rationale\": \"D1Q007 states 'This is not to be written as a monograph.' D1Q008 begins 'Nevertheless, the completed body should collectively attain the conceptual density, evidentiary sufficiency, internal architecture, and breadth of a monograph' and ends 'enough arti'. The claim keeps the contrast between the two sentences, lists all four qualities correctly, and accurately notes that the passage is cut off without guessing what the missing requirements are.\",\n      \"source_attribution_correct\": true\n    }\n  ],\n  \"preserves_qualifications\": true,\n  \"rationale\": \"I checked all five claims against their admissible quotes and against all eight selected windows, which come from a single D1 file. The draft credits the content to records 81433 and 96887 with the right pointers (/payload/content/0/text and /payload/item/stdout), and those match each span's native locator and source_relative_path. None of the queried staking or website terms appear in any selected window, and the summary limits that absence claim to these excerpts. The paraphrases of the questionnaire and of the schema-node listing keep the subjects and relations the quotes give. The two INFERENCE claims are marked as inferences and stay within bounds: one gives an alternative reading of the evidence labels and denies that they show any execution, and the other reports the 'not a monograph' instruction together with its 'Nevertheless' qualification and notes that the passage is cut off. No claim invents a causal link, names the wrong source, or presents something as more certain than the quotes allow. The candidate limitations also note that the passages are truncated, that no session commentary is included, and that the counter-context search was only lexical.\"\n}\n",
+  "token_usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 24230,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 24230,
+    "cache_read_input_tokens": 1174,
+    "fallback_credit": null,
+    "inference_geo": "global",
+    "input_tokens": 2,
+    "iterations": [],
+    "output_tokens": 3914,
+    "output_tokens_details": {
+      "thinking_tokens": 2158
+    },
+    "server_tool_use": {
+      "web_fetch_requests": 0,
+      "web_search_requests": 0
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  },
+  "total_cost_usd_list": 0.2723628,
+  "transport_artifacts": [
+    {
+      "bytes": 60700,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.0/web-0c560b70aa21bd21458b4bf6194aab3d/critique.0.claude-transport.request.json",
+      "sha256": "a502bef4d24a1367aa8abaf6d79568c7499b41cefdee17e451e9186accf78b32"
+    },
+    {
+      "bytes": 6231,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.0/web-0c560b70aa21bd21458b4bf6194aab3d/critique.0.claude-transport.invocation.json",
+      "sha256": "e05c84fb4bac0c082fcc1c5b840aa359e35de8930af7d2c5c9940b7c336849ad"
+    },
+    {
+      "bytes": 409,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.0/web-0c560b70aa21bd21458b4bf6194aab3d/critique.0.claude-transport.transport.json",
+      "sha256": "5e55d511ff0bf137ba9349320d2282a236d7a022bac4bf2a21795ff94c34b866"
+    },
+    {
+      "bytes": 32011,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.0/web-0c560b70aa21bd21458b4bf6194aab3d/critique.0.claude-transport.stdout.jsonl",
+      "sha256": "37f598f37566cf41b7bc5af2eee27d33c1d6c31cd61d2de7686609c1e911cbcd"
+    },
+    {
+      "bytes": 0,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.0/web-0c560b70aa21bd21458b4bf6194aab3d/critique.0.claude-transport.stderr.raw",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 72,
+      "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.0/web-0c560b70aa21bd21458b4bf6194aab3d/critique.0.claude-transport.started.json",
+      "sha256": "248ab60938cd1e15c699ff5431ca7bbca35b7612360c6fc4ec59fb7afe571ef9"
+    }
+  ]
+}

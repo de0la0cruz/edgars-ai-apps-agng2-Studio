@@ -1,0 +1,15 @@
+{
+  "schema_version": "agng-source-boundary-extension-manifest-v1",
+  "extensions": [
+    {
+      "extension_id": "agng-notgod-v5-c18-source-boundary-extension-v1",
+      "version": "1.0.0",
+      "base_contract_id": "audited-corpus17-v1",
+      "extended_contract_id": "audited-corpus18-v1",
+      "filename": "notgod-v5-c18-extension.v1.json",
+      "sha256": "6b3dd12ffff4d70edcc6b46e04b27a4b9950493e22d6b96782bb16a0908d0efd",
+      "bytes": 1631,
+      "default_enabled": true
+    }
+  ]
+}

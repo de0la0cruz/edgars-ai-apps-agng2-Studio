@@ -1,0 +1,74 @@
+{
+  "schema": "agng.sector13b.resource-policy.v1",
+  "host_profile_status": "UNBOUND_REQUIRES_PHYSICAL_HOST_CANARY",
+  "expected_host_class": "APPLE_SILICON_M4_16GB",
+  "measurements_required": [
+    "PHYSICAL_MEMORY_BYTES",
+    "MEMORY_PRESSURE_STATE",
+    "VM_PAGE_CLASSES",
+    "SWAP_USED_AND_DELTA_BYTES",
+    "PROCESS_RESIDENT_AND_PRIVATE_BYTES",
+    "MODEL_IDENTITY_QUANTIZATION_CONTEXT_AND_BATCH",
+    "NEO4J_HEAP_PAGECACHE_AND_PEAK",
+    "SPARK_JVM_PYTHON_AND_TEMPORARY_PEAK",
+    "LANCEDB_VECTOR_FOOTPRINT",
+    "FREE_DISK_AND_TEMPORARY_HIGH_WATER",
+    "CPU_LOAD_AND_ELAPSED_TIME",
+    "THERMAL_STATE_WHERE_AVAILABLE"
+  ],
+  "inherited_spark_profile": {
+    "master": "local[2]",
+    "driver_memory": "2g",
+    "shuffle_partitions": 8,
+    "driver_max_result_size": "BIND_BOUNDED_VALUE_DURING_HOST_PROFILE",
+    "stop_after_receipt": true,
+    "automatic_increase_forbidden": true
+  },
+  "phases": [
+    "STEADY_GRAPH_QUERY",
+    "OLLAMA_EMBED_BATCH",
+    "OLLAMA_GENERATION",
+    "MLX_DENSE",
+    "SPARK_CATALYSIS",
+    "MAINTENANCE_COMPACTION"
+  ],
+  "default_exclusive_heavy_set": [
+    "OLLAMA_GENERATION",
+    "MLX_DENSE",
+    "SPARK_CATALYSIS",
+    "MAINTENANCE_COMPACTION"
+  ],
+  "coexistence_requires_measured_successor_profile": true,
+  "admission_gates": [
+    "HOST_AND_WORKLOAD_PROFILE_CURRENT",
+    "REQUIRED_MEASUREMENTS_PRESENT",
+    "MEMORY_PRESSURE_NOT_CRITICAL",
+    "SYSTEM_RESERVE_SATISFIED",
+    "DISK_RESERVE_SATISFIED",
+    "SWAP_DELTA_WITHIN_PROFILE",
+    "EXCLUSIVE_LOCK_AVAILABLE",
+    "PRIOR_WRITER_EFFECT_NOT_UNKNOWN",
+    "CHECKPOINT_AND_ABORT_PATH_PROVED"
+  ],
+  "unbound_values": {
+    "system_reserve_bytes": null,
+    "maximum_swap_delta_bytes": null,
+    "minimum_free_disk_bytes": null,
+    "neo4j_heap_bytes": null,
+    "neo4j_pagecache_bytes": null,
+    "ollama_profiles": [],
+    "mlx_profiles": [],
+    "phase_timeouts_seconds": {}
+  },
+  "fixed_8b_model_ceiling_is_constitutional": false,
+  "fixed_memory_partition_is_constitutional": false,
+  "degradation_order": [
+    "REDUCE_BATCH",
+    "SERIALIZE_PHASES",
+    "REDUCE_OPTIONAL_CONTEXT_WITH_DISCLOSURE",
+    "USE_SMALLER_ALREADY_ADMITTED_PROFILE",
+    "QUEUE_LOW_PRIORITY_WORK",
+    "TYPED_INSUFFICIENCY"
+  ],
+  "silent_degradation_forbidden": true
+}

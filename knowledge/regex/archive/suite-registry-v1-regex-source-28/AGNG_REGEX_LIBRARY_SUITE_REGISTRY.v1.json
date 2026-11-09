@@ -1,0 +1,538 @@
+{
+  "schema_version": "agng-regex-library-suite-registry-v1",
+  "registry_id": "agng-regex-library-suite-registry",
+  "registry_version": "1.0.0",
+  "created": "2026-08-19",
+  "title": "AG:NG synthetic REGEX Library / Suite / Registry",
+  "authorization": {
+    "basis": "owner_direct_instruction",
+    "authorized_on": "2026-08-19",
+    "instruction": "Archive C01–C18 (the pinned contract, including C18 NotGod v5). Do not keep those layers as the live foundation. Update the foundations from all 28 files in REGEX SOURCE. The 28-file corpus is the new foundation for the synthetic REGEX Library / Suite / Registry. Compose the archived C01–C18 in as archived history, not as the live pin."
+  },
+  "register_discipline": {
+    "category_regex_or_anchored_cooccurrence": true,
+    "anchor_families": [
+      "AG:NG",
+      "para-real",
+      "monad",
+      "archive"
+    ],
+    "corpus_names_are_lexical_correspondences_not_truth_verdicts": true,
+    "no_fifteenth_category": true,
+    "no_generic_article_noun_promotion": true
+  },
+  "live_foundation": {
+    "kind": "regex_source_28",
+    "source_folder": "REGEX SOURCE",
+    "file_count": 28,
+    "path": "REGEX SOURCE",
+    "overlay_id": "regex-source-28-calibration",
+    "overlay_version": "1.0.0",
+    "overlay_sha256": "8f82577a8e95c9cb46e88dadb5717d0c59c1d86026991d2d0302b1a7e2106408",
+    "overlay_path": "knowledge/regex/source-folder/regex-source-28-calibration.v1.json",
+    "sources": [
+      {
+        "filename": "AntiGod v1.txt",
+        "sha256": "a668f86a9f666b520f43f25823b65239e419d5f3bd3ca9c573b46088d392599a",
+        "bytes": 392974,
+        "unicode_logical_line_count": 6215,
+        "word_count": 55080,
+        "family": "antigod_volume",
+        "path": "REGEX SOURCE/AntiGod v1.txt"
+      },
+      {
+        "filename": "AntiGod v2.txt",
+        "sha256": "a9004c349c0181c9c3158a2610787c78c56403490f2fa157aa546db2d076f837",
+        "bytes": 314432,
+        "unicode_logical_line_count": 4464,
+        "word_count": 46743,
+        "family": "antigod_volume",
+        "path": "REGEX SOURCE/AntiGod v2.txt"
+      },
+      {
+        "filename": "AntiGod v3.txt",
+        "sha256": "8eb60023c19ae3b4795231d6dcf9619113bab67d60b5962cd3521fb595d90537",
+        "bytes": 172222,
+        "unicode_logical_line_count": 5634,
+        "word_count": 25805,
+        "family": "antigod_volume",
+        "path": "REGEX SOURCE/AntiGod v3.txt"
+      },
+      {
+        "filename": "AntiGod v4.txt",
+        "sha256": "1e6a8c1f75d47eeae902fa6600c8258c1a92761deaf365931d5a482a35441677",
+        "bytes": 148540,
+        "unicode_logical_line_count": 6025,
+        "word_count": 22859,
+        "family": "antigod_volume",
+        "path": "REGEX SOURCE/AntiGod v4.txt"
+      },
+      {
+        "filename": "AntiGod v5.txt",
+        "sha256": "ca3038e9a18fbaae13c87ce529cab707eccff7318bc48a0b135fc1d017ab34ec",
+        "bytes": 149761,
+        "unicode_logical_line_count": 5155,
+        "word_count": 22314,
+        "family": "antigod_volume",
+        "path": "REGEX SOURCE/AntiGod v5.txt"
+      },
+      {
+        "filename": "Holobrain and Hologenesis 11May2025 2.txt",
+        "sha256": "56a671af729360c17ab5ada6c1b91a041714a66122727d9a376256c159760626",
+        "bytes": 1265393,
+        "unicode_logical_line_count": 33613,
+        "word_count": 180579,
+        "family": "holobrain_hologenesis",
+        "path": "REGEX SOURCE/Holobrain and Hologenesis 11May2025 2.txt"
+      },
+      {
+        "filename": "Holobrain and Hologenesis 11May2025.txt",
+        "sha256": "318bc61c34160d3b99df8d5df1fe6470080a4203b83488ad0fc88fd664ef01ac",
+        "bytes": 1618891,
+        "unicode_logical_line_count": 48638,
+        "word_count": 229391,
+        "family": "holobrain_hologenesis",
+        "path": "REGEX SOURCE/Holobrain and Hologenesis 11May2025.txt"
+      },
+      {
+        "filename": "JS VIII Book 1 Holographic Bitcoin 17Apr2025.txt",
+        "sha256": "18b0440e01cb92fabb3981e0afa20afa5ff0c427cf10a4ed52dc4ea8610ef6dc",
+        "bytes": 1314235,
+        "unicode_logical_line_count": 12660,
+        "word_count": 189648,
+        "family": "holographic_bitcoin",
+        "path": "REGEX SOURCE/JS VIII Book 1 Holographic Bitcoin 17Apr2025.txt"
+      },
+      {
+        "filename": "NotGod v1.txt",
+        "sha256": "eb5301661ad1bf2cbd5204444105ad96205d8ea0bf41b25968cb360589f72df7",
+        "bytes": 421875,
+        "unicode_logical_line_count": 2467,
+        "word_count": 70872,
+        "family": "notgod_volume",
+        "path": "REGEX SOURCE/NotGod v1.txt"
+      },
+      {
+        "filename": "NotGod v2.txt",
+        "sha256": "43c15a9778a1994e416aa829c5a62bbcceb7aeea902e74f7578cf3c0f0578632",
+        "bytes": 488871,
+        "unicode_logical_line_count": 1735,
+        "word_count": 83934,
+        "family": "notgod_volume",
+        "path": "REGEX SOURCE/NotGod v2.txt"
+      },
+      {
+        "filename": "NotGod v3.txt",
+        "sha256": "fdefa93e935a28a880de5b9174a474145ab414f16d14ce60fa9bf7a421253da0",
+        "bytes": 348865,
+        "unicode_logical_line_count": 3385,
+        "word_count": 56892,
+        "family": "notgod_volume",
+        "path": "REGEX SOURCE/NotGod v3.txt"
+      },
+      {
+        "filename": "NotGod v4.txt",
+        "sha256": "8dc6bea54ee31a65ca2e429a7bce98d52bf64b34f678ea8b3f8f36d29a7cf5d2",
+        "bytes": 429415,
+        "unicode_logical_line_count": 4371,
+        "word_count": 72281,
+        "family": "notgod_volume",
+        "path": "REGEX SOURCE/NotGod v4.txt"
+      },
+      {
+        "filename": "NotGod v5.txt",
+        "sha256": "e67c839fee6badb983118190b483ea8f50c2e1c81d0635f273923076156267e8",
+        "bytes": 464097,
+        "unicode_logical_line_count": 2161,
+        "word_count": 80277,
+        "family": "notgod_volume",
+        "path": "REGEX SOURCE/NotGod v5.txt"
+      },
+      {
+        "filename": "NotGod v6.txt",
+        "sha256": "24a2fbbf8a71b3f1fe4420eb3830057999ac5aefa75e72a555e08308c3d5de42",
+        "bytes": 451095,
+        "unicode_logical_line_count": 3582,
+        "word_count": 74686,
+        "family": "notgod_volume",
+        "path": "REGEX SOURCE/NotGod v6.txt"
+      },
+      {
+        "filename": "NotGod v7.txt",
+        "sha256": "e82f129d72f1056e766eea9272cebc25234d5d76448fcd8af3a19a7fec4b0229",
+        "bytes": 352964,
+        "unicode_logical_line_count": 7975,
+        "word_count": 51066,
+        "family": "notgod_volume",
+        "path": "REGEX SOURCE/NotGod v7.txt"
+      },
+      {
+        "filename": "NotGod v8.txt",
+        "sha256": "1da6305a19464f202e54167377ca01447b8dead6a51d61fa8734546150a1bb73",
+        "bytes": 227610,
+        "unicode_logical_line_count": 3205,
+        "word_count": 37213,
+        "family": "notgod_volume",
+        "path": "REGEX SOURCE/NotGod v8.txt"
+      },
+      {
+        "filename": "TET and Holobrain 1May2025 4.txt",
+        "sha256": "e88fb523bd87f34642923e048c8936d6389d213fa90c1bed766afecf8b4175ce",
+        "bytes": 3525258,
+        "unicode_logical_line_count": 99805,
+        "word_count": 479066,
+        "family": "tet_holobrain_join",
+        "path": "REGEX SOURCE/TET and Holobrain 1May2025 4.txt"
+      },
+      {
+        "filename": "Transcendent Encryption Theory Summary in many Parts EDelacruz 29Apr2025.txt",
+        "sha256": "1674b43dbe84b0b679d9294cf71d6c95e73a71516b1cf7c87eed7b415477bfa6",
+        "bytes": 195257,
+        "unicode_logical_line_count": 4102,
+        "word_count": 24620,
+        "family": "tet_summary",
+        "path": "REGEX SOURCE/Transcendent Encryption Theory Summary in many Parts EDelacruz 29Apr2025.txt"
+      },
+      {
+        "filename": "•  AntiGod_ - ⁻⁻NotGod  •, v1.txt",
+        "sha256": "b6765fff3cc8c4b6cf3472546d814295a3d936fb963701991e93bab1a3a0651b",
+        "bytes": 220066,
+        "unicode_logical_line_count": 6488,
+        "word_count": 35587,
+        "family": "joined_agng_volume",
+        "path": "REGEX SOURCE/•  AntiGod_ - ⁻⁻NotGod  •, v1.txt"
+      },
+      {
+        "filename": "•  AntiGod_ - ⁻⁻NotGod  •, v10.txt",
+        "sha256": "2a9034145e880ad5e341ff176cd64f750f95b4fded43fdbfd93a713088032679",
+        "bytes": 202911,
+        "unicode_logical_line_count": 4263,
+        "word_count": 27657,
+        "family": "joined_agng_volume",
+        "path": "REGEX SOURCE/•  AntiGod_ - ⁻⁻NotGod  •, v10.txt"
+      },
+      {
+        "filename": "•  AntiGod_ - ⁻⁻NotGod  •, v2.txt",
+        "sha256": "c5cbb08667133739888b9f49c15e7a45b139620a591172e4b2d3ab30268db133",
+        "bytes": 392510,
+        "unicode_logical_line_count": 3278,
+        "word_count": 57258,
+        "family": "joined_agng_volume",
+        "path": "REGEX SOURCE/•  AntiGod_ - ⁻⁻NotGod  •, v2.txt"
+      },
+      {
+        "filename": "•  AntiGod_ - ⁻⁻NotGod  •, v3.txt",
+        "sha256": "a450d4f0222ce64324108c07379c1ff7ea6fe34db5637ec66684fa077760f2f6",
+        "bytes": 579632,
+        "unicode_logical_line_count": 2717,
+        "word_count": 82409,
+        "family": "joined_agng_volume",
+        "path": "REGEX SOURCE/•  AntiGod_ - ⁻⁻NotGod  •, v3.txt"
+      },
+      {
+        "filename": "•  AntiGod_ - ⁻⁻NotGod  •, v4.txt",
+        "sha256": "bb4f02026a05341926dc0d13045300eede8f3947981a8059925624fa00057b36",
+        "bytes": 301160,
+        "unicode_logical_line_count": 4935,
+        "word_count": 43884,
+        "family": "joined_agng_volume",
+        "path": "REGEX SOURCE/•  AntiGod_ - ⁻⁻NotGod  •, v4.txt"
+      },
+      {
+        "filename": "•  AntiGod_ - ⁻⁻NotGod  •, v5.txt",
+        "sha256": "e71968e9e97507a81c7a3e9b1eea6f9b7f0759aa997acd23042d7e79b92948cf",
+        "bytes": 243718,
+        "unicode_logical_line_count": 5252,
+        "word_count": 35078,
+        "family": "joined_agng_volume",
+        "path": "REGEX SOURCE/•  AntiGod_ - ⁻⁻NotGod  •, v5.txt"
+      },
+      {
+        "filename": "•  AntiGod_ - ⁻⁻NotGod  •, v6.txt",
+        "sha256": "596949c3b01206b9c945855fec0d6afb0a21e4d7049c2a82475696a6e4614fb7",
+        "bytes": 219565,
+        "unicode_logical_line_count": 5659,
+        "word_count": 31388,
+        "family": "joined_agng_volume",
+        "path": "REGEX SOURCE/•  AntiGod_ - ⁻⁻NotGod  •, v6.txt"
+      },
+      {
+        "filename": "•  AntiGod_ - ⁻⁻NotGod  •, v7.txt",
+        "sha256": "cfc440d870c9fe6417f80c2cbaded13242a040ab8b683a7e33b53604421df4d0",
+        "bytes": 201151,
+        "unicode_logical_line_count": 6874,
+        "word_count": 28125,
+        "family": "joined_agng_volume",
+        "path": "REGEX SOURCE/•  AntiGod_ - ⁻⁻NotGod  •, v7.txt"
+      },
+      {
+        "filename": "•  AntiGod_ - ⁻⁻NotGod  •, v8.txt",
+        "sha256": "7ac631404c2848588e59251a5881653b0213d9b9678d1c7b79ad5f10253a27aa",
+        "bytes": 252630,
+        "unicode_logical_line_count": 7428,
+        "word_count": 34322,
+        "family": "joined_agng_volume",
+        "path": "REGEX SOURCE/•  AntiGod_ - ⁻⁻NotGod  •, v8.txt"
+      },
+      {
+        "filename": "•  AntiGod_ - ⁻⁻NotGod  •, v9.txt",
+        "sha256": "1216883838b8f6ac0433f4e9db625fc9d6f5801dfd764c46a9d4c292a3e03789",
+        "bytes": 249904,
+        "unicode_logical_line_count": 5850,
+        "word_count": 35539,
+        "family": "joined_agng_volume",
+        "path": "REGEX SOURCE/•  AntiGod_ - ⁻⁻NotGod  •, v9.txt"
+      }
+    ]
+  },
+  "archived_history": {
+    "archive_id": "c01-c18-pinned-contract",
+    "archive_version": "1.0.0",
+    "status": "archived_not_live_pin",
+    "path": "knowledge/regex/archive/c01-c18",
+    "catalog": "knowledge/regex/archive/c01-c18/C01_C18_ARCHIVED_PINNED_CONTRACT.v1.json",
+    "catalog_sha256": "3c12d1bfb1b7702d3b5658324d0373a2340b157e2c56f30f836256cae723b4ad",
+    "catalog_bytes": 10467,
+    "former_contract_id": "audited-corpus18-v1",
+    "source_count": 18,
+    "includes_c18_notgod_v5": true,
+    "c18_filename": "NotGod v5.docx",
+    "c18_source_sha256": "9c012801d5717227c639c310f822bb494a946be68a05d779813a3dfa414c0618",
+    "sources": [
+      {
+        "corpus_id": "C01",
+        "phase": "seed",
+        "filename": "AntiGod v1 8.txt",
+        "source_format": "txt",
+        "word_count": 55056,
+        "unicode_logical_line_count": 6215,
+        "source_sha256": "854d33d785ce23d985599aa9978e0d3a138837eb248a87f3d7a5c92985961b6f",
+        "analysis_sha256": "854d33d785ce23d985599aa9978e0d3a138837eb248a87f3d7a5c92985961b6f"
+      },
+      {
+        "corpus_id": "C02",
+        "phase": "seed",
+        "filename": "AntiGod v2 6.txt",
+        "source_format": "txt",
+        "word_count": 46522,
+        "unicode_logical_line_count": 4464,
+        "source_sha256": "6b767ce3883da17333eedd927558b0c409920e4953db86bb62947fc0de86ce73",
+        "analysis_sha256": "6b767ce3883da17333eedd927558b0c409920e4953db86bb62947fc0de86ce73"
+      },
+      {
+        "corpus_id": "C03",
+        "phase": "seed",
+        "filename": "NotGod v1 3(1).docx",
+        "source_format": "docx",
+        "word_count": 70879,
+        "unicode_logical_line_count": 1837,
+        "source_sha256": "d152c2dfee5ca4df51c9e7d5ee87f2f385f8d7532afe48ecb62012368fc608b6",
+        "analysis_sha256": "221ffde5958a8f276dd189ac5e284d96415803f44d00631ff5520a9cf4ee651d"
+      },
+      {
+        "corpus_id": "C04",
+        "phase": "seed",
+        "filename": "NotGod v2 3(1).docx",
+        "source_format": "docx",
+        "word_count": 83936,
+        "unicode_logical_line_count": 1220,
+        "source_sha256": "dec510f4a83fcef2e8687072fdb88842feed631d2f74ecccefb409be5d8e0e8c",
+        "analysis_sha256": "d1227709c76fac3430eb80f5f43f7fcdfe0d3e751cc74f3e51cb372335448e8f"
+      },
+      {
+        "corpus_id": "C05",
+        "phase": "seed",
+        "filename": "NotGod v3 4(1).docx",
+        "source_format": "docx",
+        "word_count": 56895,
+        "unicode_logical_line_count": 2300,
+        "source_sha256": "0c19f64b439d2cabb16d025c1b7937850e508b63fae3b8741b1400063a845e6f",
+        "analysis_sha256": "9f82783499db490d89e2667db20b28b513fd39090dda6d8c33169f82fb23f730"
+      },
+      {
+        "corpus_id": "C06",
+        "phase": "seed",
+        "filename": "NotGod v4(2).docx",
+        "source_format": "docx",
+        "word_count": 72279,
+        "unicode_logical_line_count": 2821,
+        "source_sha256": "15a81ae63ebd8ab9e4793ce136da898a95dc70806675691d4373028847d632f5",
+        "analysis_sha256": "9d05730e03f1d9eb436776828c9933dce5eb04f233f4ed88d0db3a7ed7215882"
+      },
+      {
+        "corpus_id": "C07",
+        "phase": "seed",
+        "filename": "NotGod v6(1).docx",
+        "source_format": "docx",
+        "word_count": 74683,
+        "unicode_logical_line_count": 2762,
+        "source_sha256": "b7b5fbc44ee855d43fcb76b7f2a36c04f933c319971642785d281a7180a8cc39",
+        "analysis_sha256": "3422a011137ecb85c423895dd034c4643418ed6882ec761a212a59c4a4b144e2"
+      },
+      {
+        "corpus_id": "C08",
+        "phase": "seed",
+        "filename": "NotGod v7.docx",
+        "source_format": "docx",
+        "word_count": 51069,
+        "unicode_logical_line_count": 4963,
+        "source_sha256": "68dfd827c494136192729b26fda72911d2978f53c7b34e7959599fbae3f24f07",
+        "analysis_sha256": "623157a246de2d5c7448c1c1076aeca23acbe767b8ade5a4c1b01e9a33d2962c"
+      },
+      {
+        "corpus_id": "C09",
+        "phase": "seed",
+        "filename": "NotGod v8.docx",
+        "source_format": "docx",
+        "word_count": 37212,
+        "unicode_logical_line_count": 2724,
+        "source_sha256": "159f1a5f5fc97eb5d8481dabc410aad8de705622ab2fe8e1cf96e84d27bf2fdf",
+        "analysis_sha256": "fb2690cf7b2edbdc92e56e088945f3a9b0818f6363bb8e9da3869bae91d98b7b"
+      },
+      {
+        "corpus_id": "C10",
+        "phase": "later",
+        "filename": "•AntiGod__NotGod• v1.txt",
+        "source_format": "txt",
+        "word_count": 35586,
+        "unicode_logical_line_count": 6488,
+        "source_sha256": "0177e7eae427b87aa8cee6e6cff1d4cd82f92533ae186e507d5302ad085630f6",
+        "analysis_sha256": "0177e7eae427b87aa8cee6e6cff1d4cd82f92533ae186e507d5302ad085630f6"
+      },
+      {
+        "corpus_id": "C11",
+        "phase": "later",
+        "filename": "•AntiGod__NotGod•, v2 3.txt",
+        "source_format": "txt",
+        "word_count": 57260,
+        "unicode_logical_line_count": 3278,
+        "source_sha256": "115dce5379c0754e95b8a906967f0bf9e8f9626806c5e49807ddce32c14bb0e1",
+        "analysis_sha256": "115dce5379c0754e95b8a906967f0bf9e8f9626806c5e49807ddce32c14bb0e1"
+      },
+      {
+        "corpus_id": "C12",
+        "phase": "later",
+        "filename": "AntiGod v3 3.txt",
+        "source_format": "txt",
+        "word_count": 25755,
+        "unicode_logical_line_count": 5634,
+        "source_sha256": "820defa2b04b277a81e0a848e4fa0f4662744e868bd2e569a9cdceb028f652b9",
+        "analysis_sha256": "820defa2b04b277a81e0a848e4fa0f4662744e868bd2e569a9cdceb028f652b9"
+      },
+      {
+        "corpus_id": "C13",
+        "phase": "later",
+        "filename": "AntiGod v3 4.txt",
+        "source_format": "txt",
+        "word_count": 25755,
+        "unicode_logical_line_count": 5634,
+        "source_sha256": "820defa2b04b277a81e0a848e4fa0f4662744e868bd2e569a9cdceb028f652b9",
+        "analysis_sha256": "820defa2b04b277a81e0a848e4fa0f4662744e868bd2e569a9cdceb028f652b9"
+      },
+      {
+        "corpus_id": "C14",
+        "phase": "later",
+        "filename": "•AntiGod__NotGod•, v3 6(1).txt",
+        "source_format": "txt",
+        "word_count": 82399,
+        "unicode_logical_line_count": 2717,
+        "source_sha256": "692f9249d69890c4efba6948ff8fc64e2d7ccecaaa8f6c867c5206b4db9b0170",
+        "analysis_sha256": "692f9249d69890c4efba6948ff8fc64e2d7ccecaaa8f6c867c5206b4db9b0170"
+      },
+      {
+        "corpus_id": "C15",
+        "phase": "later",
+        "filename": "AntiGod v4 5.txt",
+        "source_format": "txt",
+        "word_count": 22847,
+        "unicode_logical_line_count": 6025,
+        "source_sha256": "acb35c325a6a4fa28727fab6f8193ff8887d9b4648ac52e7d68bb5f890f925d5",
+        "analysis_sha256": "acb35c325a6a4fa28727fab6f8193ff8887d9b4648ac52e7d68bb5f890f925d5"
+      },
+      {
+        "corpus_id": "C16",
+        "phase": "later",
+        "filename": "•AntiGod__NotGod•, v4 2(1).txt",
+        "source_format": "txt",
+        "word_count": 21769,
+        "unicode_logical_line_count": 744,
+        "source_sha256": "e75456e23ef6167f2ab25f9475abb66687cefc575b66ef36fc4231c9148cc116",
+        "analysis_sha256": "e75456e23ef6167f2ab25f9475abb66687cefc575b66ef36fc4231c9148cc116"
+      },
+      {
+        "corpus_id": "C17",
+        "phase": "later",
+        "filename": "AntiGod v5.txt",
+        "source_format": "txt",
+        "word_count": 22262,
+        "unicode_logical_line_count": 5155,
+        "source_sha256": "d663cba90b9ac8be1755612f166c8d4c56fd3ba014a68597226a17041415eeef",
+        "analysis_sha256": "d663cba90b9ac8be1755612f166c8d4c56fd3ba014a68597226a17041415eeef"
+      },
+      {
+        "corpus_id": "C18",
+        "phase": "seed",
+        "filename": "NotGod v5.docx",
+        "source_format": "docx",
+        "word_count": 80211,
+        "unicode_logical_line_count": 1014,
+        "source_sha256": "9c012801d5717227c639c310f822bb494a946be68a05d779813a3dfa414c0618",
+        "analysis_sha256": "7aee688de3f15fe4dbb9a29df41c31576c19a952f4199a411f61652ff12db4a9"
+      }
+    ]
+  },
+  "suite": {
+    "composition_note": "Load the 28-file REGEX SOURCE corpus as the live foundation. Compose archived C01–C18 as history only. The immutable 2026-07-13 database and field-modulation overlay remain byte-identical matcher layers. Seed, Corpus-17, and C18 compiled vocabulary remain historical matcher layers, not the live source pin. Hits are lexical correspondences, not truth verdicts.",
+    "layers": [
+      {
+        "order": 10,
+        "role": "immutable_base",
+        "live_source_pin": false,
+        "id": "immutable-regex-database",
+        "version": "2026-07-13",
+        "path": "knowledge/regex/Phenomenological_Differential_Topologics_Regex_Database.json",
+        "sha256": "6282609efd8f88126b6cf4d7b81e82fa49b95d1125a98b21f51aacde7c5ee9d9",
+        "bytes": 246825
+      },
+      {
+        "order": 15,
+        "role": "field_modulation_calibration",
+        "live_source_pin": false,
+        "id": "field-modulation",
+        "version": "1.0.0",
+        "path": "knowledge/regex/calibration/field-modulation.v1.json",
+        "sha256": "dfca8ee43152842d121d5711e53412a5ac7e3fbf101093545f9ab1da63225457"
+      },
+      {
+        "order": 20,
+        "role": "archived_history_compiled_vocabulary",
+        "live_source_pin": false,
+        "id": "c01-c18-pinned-contract",
+        "version": "1.0.0",
+        "path": "knowledge/regex/archive/c01-c18",
+        "note": "Former audited C01–C18 source pin, including C18 NotGod v5. Archived history only."
+      },
+      {
+        "order": 30,
+        "role": "live_foundation",
+        "live_source_pin": true,
+        "id": "regex-source-28",
+        "version": "1.0.0",
+        "path": "REGEX SOURCE",
+        "file_count": 28,
+        "overlay_id": "regex-source-28-calibration",
+        "overlay_sha256": "8f82577a8e95c9cb46e88dadb5717d0c59c1d86026991d2d0302b1a7e2106408"
+      }
+    ]
+  },
+  "load": {
+    "manifest": "knowledge/regex/library/manifest.json",
+    "registry": "knowledge/regex/library/AGNG_REGEX_LIBRARY_SUITE_REGISTRY.v1.json",
+    "module": "@agng/regex-ontology",
+    "function": "loadRegexLibrarySuiteRegistry",
+    "matcher": "new RegexOntology(loadOntologyDatabase())",
+    "app_pointer": "apps/web/lib/ontology-runtime.ts ONTOLOGY_COMPONENTS",
+    "verify": "pnpm knowledge:verify",
+    "recipe": "import { loadRegexLibrarySuiteRegistry, loadOntologyDatabase, RegexOntology } from '@agng/regex-ontology'; const library = loadRegexLibrarySuiteRegistry(); const ontology = new RegexOntology(loadOntologyDatabase());"
+  }
+}

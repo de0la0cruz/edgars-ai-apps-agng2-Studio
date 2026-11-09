@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "COSMOS_IL_STATE_MACHINE",
+  "states": ["unseen", "peeked", "processing", "capsules_staged", "capsules_emitted", "acked", "sealed"],
+  "sideStates": ["attesting", "stale", "waiting", "quarantined"],
+  "sharedStates": ["unseen", "peeked"],
+  "ownerOnlyStates": ["processing", "capsules_staged", "capsules_emitted", "acked", "sealed", "quarantined"],
+  "transitions": [
+    { "from": "unseen", "to": "peeked", "who": "any", "verb": "peek" },
+    { "from": "peeked", "to": "processing", "who": "owner", "verb": "process", "leaseSeconds": 120 },
+    { "from": "processing", "to": "capsules_staged", "who": "owner", "verb": "stage" },
+    { "from": "processing", "to": "attesting", "who": "owner", "verb": "gate-incomplete" },
+    { "from": "processing", "to": "quarantined", "who": "owner", "verb": "unknown-effect" },
+    { "from": "quarantined", "to": "processing", "who": "owner", "verb": "reprocess-after-correction" },
+    { "from": "capsules_staged", "to": "capsules_emitted", "who": "owner", "verb": "emit", "requiresAdmittedGraphChange": true },
+    { "from": "capsules_emitted", "to": "acked", "who": "owner", "verb": "ack" },
+    { "from": "acked", "to": "sealed", "who": "owner", "verb": "seal" }
+  ],
+  "lease": { "ttlSeconds": 120, "renewOnHeartbeat": true },
+  "foreignIntoOwnerOnly": "ERR_FOREIGN_INBOX",
+  "foreignNonFrontier": "ERR_HISTORY_GRAVITY",
+  "sliceHashMismatch": "REPEEK_DO_NOT_PROCESS"
+}

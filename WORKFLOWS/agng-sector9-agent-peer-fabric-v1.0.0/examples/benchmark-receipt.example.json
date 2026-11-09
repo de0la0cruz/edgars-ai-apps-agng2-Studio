@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR9_BENCHMARK_RECEIPT",
+  "createdAtUtc": "2026-08-15T14:00:00.000Z",
+  "corpusSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "sampleCount": 30,
+  "baseline": {"contextBytes": 3000000, "handoffLatencyP50Ms": 80, "handoffLatencyP95Ms": 150, "firstAgentOutputP50Ms": 250, "firstAgentOutputP95Ms": 500, "runtimeResidentPeakMb": 600},
+  "candidate": {"contextBytes": 1200000, "handoffLatencyP50Ms": 25, "handoffLatencyP95Ms": 90, "firstAgentOutputP50Ms": 120, "firstAgentOutputP95Ms": 300, "runtimeResidentPeakMb": 320},
+  "semanticMismatches": 0,
+  "unauthorizedExecutions": 0,
+  "duplicateDeliveries": 0,
+  "successfulDirectedEdges": ["A0>C0", "A0>G0", "C0>A0", "C0>G0", "G0>A0", "G0>C0"],
+  "successfulResultReturnEdges": ["A0>C0", "A0>G0", "C0>A0", "C0>G0", "G0>A0", "G0>C0"],
+  "sixEdgeSmokeGreen": true,
+  "sixEdgeResultReturnGreen": true,
+  "restartRecoveryGreen": true,
+  "runtimeMemoryPeakMb": 320,
+  "ownerApprovedRuntimeMemoryMb": 512,
+  "hostMemoryBudgetGreen": true,
+  "contextByteReductionPercent": 60,
+  "thresholdsMet": true,
+  "decision": "CUTOVER_ELIGIBLE"
+}

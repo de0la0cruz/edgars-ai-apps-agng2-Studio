@@ -1,0 +1,96 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "SECTOR_SOP_INDEX",
+  "knownPlace": "docs/operations/sector-sops/",
+  "rule": "When a sector goes GREEN, write its SOP here before wave-close. Export rehydrates LIVE rows only.",
+  "sectors": [
+    {
+      "id": "1",
+      "name": "HOST_CONTINUITY",
+      "status": "PENDING_SOP",
+      "sop": null
+    },
+    {
+      "id": "2",
+      "name": "IDENTITY",
+      "status": "PENDING_SOP",
+      "sop": null
+    },
+    {
+      "id": "3",
+      "name": "PATH1",
+      "status": "PENDING_SOP",
+      "sop": null
+    },
+    {
+      "id": "4",
+      "name": "SUPABASE",
+      "status": "PENDING_SOP",
+      "sop": null
+    },
+    {
+      "id": "5",
+      "name": "CALIBRATION",
+      "status": "PENDING_SOP",
+      "sop": null
+    },
+    {
+      "id": "6",
+      "name": "EMBEDDING",
+      "status": "PENDING_SOP",
+      "sop": null
+    },
+    {
+      "id": "7",
+      "name": "NETLIFY",
+      "status": "PENDING_SOP",
+      "sop": null
+    },
+    {
+      "id": "8",
+      "name": "JOINED_PRODUCT",
+      "status": "PENDING_SOP",
+      "sop": null
+    },
+    {
+      "id": "9",
+      "name": "COSMOS",
+      "status": "PENDING_SOP",
+      "sop": null
+    },
+    {
+      "id": "10",
+      "name": "EXECUTABLE_TRUTH",
+      "status": "PENDING_SOP",
+      "sop": null
+    },
+    {
+      "id": "11",
+      "name": "DUAL_HOST_MIRROR_FABRIC",
+      "status": "LIVE",
+      "sop": "docs/operations/sector-sops/S11_EIGHTEEN_LANE_SOP.v1.md",
+      "machine": "docs/operations/sector-sops/S11_EIGHTEEN_LANE_SOP.v1.json",
+      "admitted": "req_62ea98e0f9974f268f85ad52f02f6aa8",
+      "aen_seq": 5573,
+      "loop": "docs/operations/sector-sops/S11_COMPLEMENT_LOOP.v1.md",
+      "dest_bind": "docs/operations/sector-sops/S11_AIR_DEST_BIND.SOP.v1.md",
+      "dest_bind_machine": "docs/operations/sector-sops/S11_AIR_DEST_BIND.SOP.v1.json",
+      "hop_ssh": "docs/operations/sector-sops/S11_GROK_BOT_HOP_AND_SSH.SOP.v1.md",
+      "hop_ssh_machine": "docs/operations/sector-sops/S11_GROK_BOT_HOP_AND_SSH.SOP.v1.json",
+      "computer_use": "docs/operations/sector-sops/S11_18_LANE_COMPUTER_USE.SOP.v1.md",
+      "computer_use_status": "v1 LIVE"
+    },
+    {
+      "id": "12",
+      "name": "REGEX_ASTSP_SSE",
+      "status": "INSTALLED_NOT_ACTIVATED",
+      "sop": null
+    },
+    {
+      "id": "12.5",
+      "name": "AIR_AEN_PUBLICATION_RING",
+      "status": "INSTALLED_NOT_ACTIVATED",
+      "sop": null
+    }
+  ]
+}

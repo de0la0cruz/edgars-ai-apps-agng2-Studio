@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.agng.local/sector14/1.0.0/stale-slot-directive-gap-closure.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema", "assurance_profile", "protocol", "state", "reason",
+    "slot_id", "host_id", "boot_session_id", "slot_directive_digest",
+    "slot_directive_admission_receipt_digest", "slot_execution_binding_receipt_digest",
+    "slot_execution_provenance_evidence_digest", "persisted_evidence_manifest_digest",
+    "persisted_slot_plan_digest", "persisted_partial_phase_digests",
+    "previous_root_state_digests", "next_root_state_digests", "root_gap_receipt_digests",
+    "aggregate_gap_receipt_digest", "consumed_cadence_index", "deadline_monotonic_ns",
+    "observed_monotonic_ns", "observed_utc", "interval_ns", "allowed_lateness_ns",
+    "missed_intervals", "successor_slot_id", "successor_slot_directive_digest",
+    "successor_slot_directive_admission_receipt_digest",
+    "successor_cadence_index", "successor_deadline_monotonic_ns",
+    "g0_writer_binding_digest", "no_public_commitment"
+  ],
+  "properties": {
+    "schema": {"const": "agng.sector14.stale-slot-directive-gap-closure.v1"},
+    "assurance_profile": {"const": "HOST_ASSISTED_HARDWARE_BACKED_ATTESTATION_NOT_CONFIDENTIAL_TEE"},
+    "protocol": {"const": "AGNG-SECTOR14-STALE-SLOT-DIRECTIVE-GAP-CLOSURE/1.0"},
+    "state": {"const": "STALE_EXECUTION_BINDING_RED_GAP_DURABLY_CLOSED"},
+    "reason": {"const": "STALE_EXECUTION_BINDING"},
+    "slot_id": {"type": "string", "minLength": 1},
+    "host_id": {"type": "string", "minLength": 1},
+    "boot_session_id": {"type": "string", "minLength": 1},
+    "slot_directive_digest": {"$ref": "#/$defs/digest"},
+    "slot_directive_admission_receipt_digest": {"$ref": "#/$defs/digest"},
+    "slot_execution_binding_receipt_digest": {"$ref": "#/$defs/digest"},
+    "slot_execution_provenance_evidence_digest": {"$ref": "#/$defs/digest"},
+    "persisted_evidence_manifest_digest": {"$ref": "#/$defs/nullableDigest"},
+    "persisted_slot_plan_digest": {"$ref": "#/$defs/nullableDigest"},
+    "persisted_partial_phase_digests": {"$ref": "#/$defs/nullableRootDigests"},
+    "previous_root_state_digests": {"$ref": "#/$defs/rootDigests"},
+    "next_root_state_digests": {"$ref": "#/$defs/rootDigests"},
+    "root_gap_receipt_digests": {"$ref": "#/$defs/rootDigests"},
+    "aggregate_gap_receipt_digest": {"$ref": "#/$defs/digest"},
+    "consumed_cadence_index": {"$ref": "#/$defs/decimal"},
+    "deadline_monotonic_ns": {"$ref": "#/$defs/decimal"},
+    "observed_monotonic_ns": {"$ref": "#/$defs/decimal"},
+    "observed_utc": {"$ref": "#/$defs/utc"},
+    "interval_ns": {"$ref": "#/$defs/positiveDecimal"},
+    "allowed_lateness_ns": {"$ref": "#/$defs/decimal"},
+    "missed_intervals": {"$ref": "#/$defs/positiveDecimal"},
+    "successor_slot_id": {"type": "string", "minLength": 1},
+    "successor_slot_directive_digest": {"$ref": "#/$defs/digest"},
+    "successor_slot_directive_admission_receipt_digest": {"$ref": "#/$defs/digest"},
+    "successor_cadence_index": {"$ref": "#/$defs/positiveDecimal"},
+    "successor_deadline_monotonic_ns": {"$ref": "#/$defs/positiveDecimal"},
+    "g0_writer_binding_digest": {"$ref": "#/$defs/digest"},
+    "no_public_commitment": {"const": true}
+  },
+  "$defs": {
+    "digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "nullableDigest": {"oneOf": [{"$ref": "#/$defs/digest"}, {"type": "null"}]},
+    "decimal": {"type": "string", "pattern": "^(0|[1-9][0-9]*)$"},
+    "positiveDecimal": {"type": "string", "pattern": "^[1-9][0-9]*$"},
+    "utc": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d{3})?Z$"},
+    "rootDigests": {
+      "type": "object", "additionalProperties": false, "required": ["A0", "C0", "G0"],
+      "properties": {"A0": {"$ref": "#/$defs/digest"}, "C0": {"$ref": "#/$defs/digest"}, "G0": {"$ref": "#/$defs/digest"}}
+    },
+    "nullableRootDigests": {
+      "type": "object", "additionalProperties": false, "required": ["A0", "C0", "G0"],
+      "properties": {"A0": {"$ref": "#/$defs/nullableDigest"}, "C0": {"$ref": "#/$defs/nullableDigest"}, "G0": {"$ref": "#/$defs/nullableDigest"}}
+    }
+  }
+}

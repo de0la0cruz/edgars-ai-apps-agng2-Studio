@@ -1,0 +1,22 @@
+{
+  "schema_version": "agng-c01-c18-archive-manifest-v1",
+  "archive_id": "c01-c18-pinned-contract",
+  "archive_version": "1.0.0",
+  "status": "archived_history_not_live_foundation",
+  "archived_on": "2026-08-19",
+  "catalog": {
+    "filename": "C01_C18_ARCHIVED_PINNED_CONTRACT.v1.json",
+    "sha256": "3c12d1bfb1b7702d3b5658324d0373a2340b157e2c56f30f836256cae723b4ad",
+    "bytes": 10467,
+    "source_count": 18,
+    "includes_c18_notgod_v5": true
+  },
+  "snapshots": [
+    {
+      "filename": "notgod-v5-c18-extension.v1.json",
+      "sha256": "6b3dd12ffff4d70edcc6b46e04b27a4b9950493e22d6b96782bb16a0908d0efd",
+      "bytes": 1631,
+      "role": "byte_identical_c18_extension_snapshot"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "error_type": "ModuleNotFoundError",
+  "frames": [
+    {
+      "file": "worker.py",
+      "function": "<module>",
+      "line": 43
+    },
+    {
+      "file": "worker.py",
+      "function": "main",
+      "line": 17
+    },
+    {
+      "file": "runtime.py",
+      "function": "verify_plan",
+      "line": 146
+    },
+    {
+      "file": "runtime.py",
+      "function": "dependency_identity",
+      "line": 69
+    }
+  ]
+}

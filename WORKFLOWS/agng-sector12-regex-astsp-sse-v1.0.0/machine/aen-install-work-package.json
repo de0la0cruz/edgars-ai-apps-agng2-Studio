@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "AEN_WORK_PACKAGE",
+  "workPackageId": "AGNG-SECTOR12-REGEX-ASTSP-SSE-V1",
+  "title": "Install and activate the independent Regular Exchange, ASTsp, and SSE protocol",
+  "status": "PROPOSED_NOT_ADOPTED_NOT_ACTIVE",
+  "executionMode": "WRITE_FORWARD",
+  "leadership": {
+    "implementation": "MINI/C0",
+    "operationsAndRegistrar": "MINI/G0",
+    "audit": "MINI/A0",
+    "approval": ["MINI/A0", "MINI/C0", "MINI/G0"]
+  },
+  "scope": {
+    "in": [
+      "independent Regular Exchange projection",
+      "AST structural evidence",
+      "local semantic embeddings registry",
+      "hybrid retrieval receipts",
+      "candidate-only synthesis",
+      "agent adoption"
+    ],
+    "out": [
+      "mutation of Regular Expression registry",
+      "automatic source-note edits",
+      "new independent application/UI",
+      "unapproved model downloads",
+      "external deployment/publication/signing/broadcast",
+      "authority changes to prior sectors"
+    ]
+  },
+  "entryGates": [
+    "CURRENT_OWNER_AUTHORIZATION",
+    "CURRENT_AEN_EPOCH_AND_FENCE",
+    "EXACT_PACKAGE_MANIFEST",
+    "SOURCE_REGISTRY_SHA256_MATCH",
+    "CURRENT_ONTOLOGY_COMPONENT_MANIFEST",
+    "PRECHANGE_BACKUP_AND_BASELINE"
+  ],
+  "workOrders": [
+    {
+      "id": "S12-WO-C0-INTEGRATION",
+      "custodian": "MINI/C0",
+      "deliverables": ["additive source code", "database mapping", "tests", "rollback"],
+      "mayApprove": false
+    },
+    {
+      "id": "S12-WO-G0-REGISTRAR",
+      "custodian": "MINI/G0",
+      "deliverables": ["single-writer service", "index receipts", "embedding binding", "canary measurements"],
+      "mayApprove": false
+    },
+    {
+      "id": "S12-WO-A0-AUDIT",
+      "custodian": "MINI/A0",
+      "deliverables": ["parity report", "epistemic audit", "evaluation report", "activation recommendation"],
+      "mayApprove": false
+    }
+  ],
+  "completionRequires": [
+    "NO_SOURCE_REGISTRY_OR_CORPUS_MUTATION",
+    "EXACT_PROJECTION_PARITY",
+    "MODEL_DIGEST_AND_DIMENSION_LOCK",
+    "ALL_CITATIONS_REVISION_BACKED",
+    "REAL_WORLD_ACCEPTANCE_PASS",
+    "ROLLBACK_PROVED",
+    "THREE_MINI_ROOT_ATTESTATIONS",
+    "OWNER_AUTHORIZED_AEN_ACTIVATION"
+  ],
+  "externalEffectsAuthorizedByThisDocument": false
+}

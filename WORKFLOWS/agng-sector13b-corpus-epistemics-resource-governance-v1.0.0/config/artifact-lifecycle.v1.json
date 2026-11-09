@@ -1,0 +1,44 @@
+{
+  "schema": "agng.sector13b.artifact-lifecycle.v1",
+  "classes": [
+    "HOT_ACTIVE",
+    "WARM_REFERENCED",
+    "COLD_IMMUTABLE",
+    "REBUILDABLE_CACHE",
+    "QUARANTINED_UNKNOWN",
+    "SUPERSEDED_VISIBLE"
+  ],
+  "never_cache_classes": [
+    "PRIMARY_SOURCE",
+    "SOURCE_MIRROR",
+    "MANIFEST",
+    "RECEIPT",
+    "APPROVAL",
+    "ADMISSION",
+    "FINALITY",
+    "UNKNOWN_EFFECT_QUARANTINE"
+  ],
+  "deduplication": {
+    "byte_identical_content_may_share_blob": true,
+    "all_citation_identities_preserved": true,
+    "logical_records_merged_by_similarity": false
+  },
+  "compaction": {
+    "manifest_selected_scope_required": true,
+    "active_reference_scan_required": true,
+    "recovery_ancestry_check_required": true,
+    "store_specific_permit_required": true,
+    "receipt_required": true,
+    "generic_cleanup_may_run_delta_vacuum": false
+  },
+  "recursion_firewall": {
+    "owner_source_successor_required": true,
+    "derivative_ancestry_preserved": true,
+    "descendant_independent_support_for_ancestor_default": false,
+    "explicit_reception_or_revision_query_may_cross": true,
+    "automatic_canon_promotion": false
+  },
+  "closed_artifact_overwrite": false,
+  "changed_inputs_create_successor": true,
+  "unknown_effect_retains_reservation": true
+}

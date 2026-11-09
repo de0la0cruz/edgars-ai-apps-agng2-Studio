@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.1",
+  "documentClass": "C0_OWNER_MOBILE_HOST_DOCTOR",
+  "mode": "READ_ONLY",
+  "checkedAtUtc": "2026-08-14T12:45:00.000Z",
+  "state": "HOST_PREFLIGHT_BLOCKED",
+  "checks": [
+    {
+      "id": "NODE_VERSION",
+      "pass": true,
+      "required": true,
+      "observed": "22.13.1"
+    },
+    {
+      "id": "SSH_HOSTKEY_PIN",
+      "pass": false,
+      "required": true,
+      "observed": {
+        "expectedConfigured": false,
+        "observed": "UNAVAILABLE"
+      }
+    }
+  ],
+  "requiredFailureIds": ["SSH_HOSTKEY_PIN"],
+  "noAenDatabaseReadPerformed": true,
+  "noExternalEffectPerformed": true
+}

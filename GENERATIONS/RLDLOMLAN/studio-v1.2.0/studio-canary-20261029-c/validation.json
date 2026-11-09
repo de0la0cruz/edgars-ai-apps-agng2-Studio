@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "bytes": 2889,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.2.0/studio-canary-20261029-c/candidate.final.json",
+    "sha256": "672c12cfcbd5e7da93063e437f3bef7749c493cd27a2a23c1e2eafeb4fe6dc2f"
+  },
+  "canonical_admission": false,
+  "checks": [
+    "five_real_lens_results",
+    "exact_source_revisions",
+    "exact_span_membership",
+    "closed_candidate_schema",
+    "raw_generation_identity",
+    "stage_artifact_hashes",
+    "spark_worker_gone_before_mlx",
+    "embedding_worker_unloaded_before_mlx"
+  ],
+  "independent_semantic_audit": false,
+  "result": "PASS",
+  "run_id": "studio-canary-20261029-c",
+  "semantic_truth_verified": false
+}

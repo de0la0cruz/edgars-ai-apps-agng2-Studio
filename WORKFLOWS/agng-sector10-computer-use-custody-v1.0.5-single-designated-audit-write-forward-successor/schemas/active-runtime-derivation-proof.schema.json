@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/active-runtime-derivation-proof.v1.json",
+  "title": "Sector 10 ACTIVE startup derivation re-verification proof",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "terminal", "configCanonicalSha256", "activeConfigSha256", "candidateConfigSha256", "packageManifestSha256", "authorizationRecordSha256", "ownerPublicKeySha256", "packageVerificationSha256", "candidateConfigPath", "authorizationPath", "ownerPublicKeyPath", "admissionSha256", "startAdmissionSha256", "materializationReceiptSha256", "startPermitSha256", "cutoverReceiptSha256", "materializationProofPath", "startAdmissionProofPath", "startPermitPath", "cutoverProofPath", "historicalAuthorizationWindowReverified", "startupBasis", "currentStartAdmissionEstablished", "externalEffectsAuthorized", "activeRuntimeProvenanceSha256"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR10_ACTIVE_RUNTIME_DERIVATION_PROOF"},
+    "terminal": {"const": "ACTIVE_RUNTIME_SIGNED_DERIVATION_REVERIFIED"},
+    "configCanonicalSha256": {"$ref": "#/$defs/sha256"},
+    "activeConfigSha256": {"$ref": "#/$defs/sha256"},
+    "candidateConfigSha256": {"$ref": "#/$defs/sha256"},
+    "packageManifestSha256": {"$ref": "#/$defs/sha256"},
+    "authorizationRecordSha256": {"$ref": "#/$defs/sha256"},
+    "ownerPublicKeySha256": {"$ref": "#/$defs/sha256"},
+    "packageVerificationSha256": {"$ref": "#/$defs/sha256"},
+    "candidateConfigPath": {"$ref": "#/$defs/absolutePath"},
+    "authorizationPath": {"$ref": "#/$defs/absolutePath"},
+    "ownerPublicKeyPath": {"$ref": "#/$defs/absolutePath"},
+    "admissionSha256": {"$ref": "#/$defs/sha256"},
+    "startAdmissionSha256": {"$ref": "#/$defs/sha256"},
+    "materializationReceiptSha256": {"$ref": "#/$defs/sha256"},
+    "startPermitSha256": {"$ref": "#/$defs/sha256"},
+    "cutoverReceiptSha256": {"oneOf": [{"$ref": "#/$defs/sha256"}, {"type": "null"}]},
+    "materializationProofPath": {"$ref": "#/$defs/absolutePath"},
+    "startAdmissionProofPath": {"$ref": "#/$defs/absolutePath"},
+    "startPermitPath": {"$ref": "#/$defs/absolutePath"},
+    "cutoverProofPath": {"$ref": "#/$defs/absolutePath"},
+    "historicalAuthorizationWindowReverified": {"const": true},
+    "startupBasis": {"enum": ["DURABLE_POST_DRAIN_ACTIVE_START_PERMIT", "PRIOR_SUCCESSFUL_CUTOVER_RECEIPT"]},
+    "currentStartAdmissionEstablished": {"type": "boolean"},
+    "externalEffectsAuthorized": {"const": false},
+    "activeRuntimeProvenanceSha256": {"$ref": "#/$defs/sha256"}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"startupBasis": {"const": "PRIOR_SUCCESSFUL_CUTOVER_RECEIPT"}}, "required": ["startupBasis"]},
+      "then": {"properties": {"cutoverReceiptSha256": {"$ref": "#/$defs/sha256"}, "currentStartAdmissionEstablished": {"const": false}}}
+    }
+  ],
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "absolutePath": {"type": "string", "pattern": "^/", "maxLength": 4096}
+  }
+}

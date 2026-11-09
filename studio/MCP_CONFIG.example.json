@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "agng-navigation-studio": {
+      "command": "/REPLACE_WITH_ACTUAL_EXTRACTED_PATH/agng2 Studio/studio/mcp-navigation.sh",
+      "args": []
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aen.local/schemas/owner-mobile-executive-delegation-revocation-v2.0.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "documentClass",
+    "action",
+    "delegationId",
+    "reason",
+    "revokedAtUtc"
+  ],
+  "properties": {
+    "schemaVersion": { "const": "2.0" },
+    "documentClass": { "const": "OWNER_MOBILE_EXECUTIVE_DELEGATION_REVOCATION" },
+    "action": { "const": "REVOKE_OWNER_MOBILE_EXECUTIVE_DELEGATION" },
+    "delegationId": { "type": "string", "pattern": "^omd_[0-9a-f]{32}$" },
+    "reason": { "type": "string", "minLength": 1, "maxLength": 240, "pattern": "^[^\\u0000\\r\\n]+$" },
+    "revokedAtUtc": { "type": "string", "format": "date-time" }
+  }
+}

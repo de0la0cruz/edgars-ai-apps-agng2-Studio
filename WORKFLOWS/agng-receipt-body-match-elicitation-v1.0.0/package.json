@@ -1,0 +1,16 @@
+{
+  "name": "agng-receipt-body-match-elicitation",
+  "version": "1.0.0",
+  "description": "LOOK-only elicitation gate: BODY_MATCH_REQUIRED + pins → match-receipt. Not an actuator.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "verify": "node scripts/verify-package.mjs",
+    "look-match": "node scripts/look-match.mjs",
+    "check": "npm test && npm run verify"
+  }
+}

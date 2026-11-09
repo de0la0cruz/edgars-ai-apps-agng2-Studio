@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/owner-activation-key-generation-receipt.v1.json",
+  "title": "Sector 10 procedural Owner activation-key generation receipt",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "terminal", "keyId", "candidateConfigSha256", "publicKeySpkiSha256", "privateKeyFileSha256", "privateKeyPath", "publicKeyPath", "canonicalAenOwnerKeyEstablished", "privateKeyValueDisclosed", "externalEffectsAuthorized"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "documentClass": {"const": "SECTOR10_OWNER_ACTIVATION_KEY_GENERATION_RECEIPT"},
+    "terminal": {"const": "PROCEDURAL_OWNER_ACTIVATION_KEY_WRITTEN_PRIVATE_LOCAL_ONLY"},
+    "keyId": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._:@+-]{2,127}$"},
+    "candidateConfigSha256": {"$ref": "#/$defs/sha256"},
+    "publicKeySpkiSha256": {"$ref": "#/$defs/sha256"},
+    "privateKeyFileSha256": {"$ref": "#/$defs/sha256"},
+    "privateKeyPath": {"$ref": "#/$defs/absolutePath"},
+    "publicKeyPath": {"$ref": "#/$defs/absolutePath"},
+    "canonicalAenOwnerKeyEstablished": {"const": false},
+    "privateKeyValueDisclosed": {"const": false},
+    "externalEffectsAuthorized": {"const": false}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "absolutePath": {"type": "string", "pattern": "^/", "maxLength": 4096}
+  }
+}

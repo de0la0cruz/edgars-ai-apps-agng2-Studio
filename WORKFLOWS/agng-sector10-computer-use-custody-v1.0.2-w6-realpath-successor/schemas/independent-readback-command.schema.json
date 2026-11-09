@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.agng/schemas/sector10/independent-readback-command.v1.json",
+  "title": "Executable Sector 10 SUBMIT_READBACK payload",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["readbackId", "leaseId", "verifierRootId", "verifierEndpointId", "protocolEpoch", "outcome", "operationIntentSha256", "expectedPoststateSha256", "resources", "readbackSha256", "independenceEvidenceSha256", "aenBindingSha256", "observedAtUtc", "expiresAtUtc"],
+  "properties": {
+    "readbackId": {"type": "string", "pattern": "^readback_[0-9a-f]{32}$"},
+    "leaseId": {"type": "string", "pattern": "^lease_[0-9a-f]{32}$"},
+    "verifierRootId": {"enum": ["A0", "C0", "G0"]},
+    "verifierEndpointId": {"type": "string", "pattern": "^[A-Za-z][A-Za-z0-9:/.?&=_+-]{1,1023}$"},
+    "protocolEpoch": {"type": "string", "minLength": 1, "maxLength": 256},
+    "outcome": {"enum": ["LOCAL_POSTSTATE_ESTABLISHED", "KNOWN_NONCOMMIT", "COMMITTED"]},
+    "operationIntentSha256": {"$ref": "#/$defs/sha256"},
+    "expectedPoststateSha256": {"$ref": "#/$defs/sha256"},
+    "resources": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["resourceId", "fence"],
+        "properties": {
+          "resourceId": {"type": "string", "minLength": 1, "maxLength": 256},
+          "fence": {"type": "integer", "minimum": 0}
+        }
+      }
+    },
+    "readbackSha256": {"$ref": "#/$defs/sha256"},
+    "independenceEvidenceSha256": {"$ref": "#/$defs/sha256"},
+    "aenBindingSha256": {"$ref": "#/$defs/sha256"},
+    "observedAtUtc": {"type": "string", "format": "date-time"},
+    "expiresAtUtc": {"type": "string", "format": "date-time"}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  }
+}

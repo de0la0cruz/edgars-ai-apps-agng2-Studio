@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:peach:execution-result-reference:v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "endpointId", "messageId", "messageSha256", "semanticIdempotencyKey", "correlationId", "executionId", "status", "resultPath", "resultSha256", "authoritativeReadbackPath", "authoritativeReadbackSha256", "committedExternalEffectCount", "unknownExternalEffectCount", "requestedTerminalReached", "secretMaterialIncluded", "completedAtUtc"],
+  "properties": {
+    "schemaVersion": {"const": "1.0.0"}, "documentClass": {"const": "PEACH_EXECUTION_RESULT_REFERENCE"}, "endpointId": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]{1,31}$"}, "messageId": {"type": "string"}, "messageSha256": {"$ref": "#/$defs/sha"}, "semanticIdempotencyKey": {"$ref": "#/$defs/sha"}, "correlationId": {"type": "string"}, "executionId": {"type": "string", "minLength": 8}, "status": {"enum": ["COMMITTED_TERMINAL", "NOT_COMMITTED", "WAITING_FOR_REPLY", "BLOCKED_EXTERNAL_CONFIRMATION", "UNKNOWN_QUARANTINED"]}, "resultPath": {"type": "string", "minLength": 1}, "resultSha256": {"$ref": "#/$defs/sha"}, "authoritativeReadbackPath": {"type": "string", "minLength": 1}, "authoritativeReadbackSha256": {"$ref": "#/$defs/sha"}, "committedExternalEffectCount": {"type": "integer", "minimum": 0}, "unknownExternalEffectCount": {"type": "integer", "minimum": 0}, "requestedTerminalReached": {"type": "boolean"}, "secretMaterialIncluded": {"const": false}, "completedAtUtc": {"type": "string", "format": "date-time"}
+  },
+  "$defs": {"sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

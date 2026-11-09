@@ -1,0 +1,19 @@
+{
+  "schema_version": "agng-reading-protocol-manifest-v1",
+  "protocols": [
+    {
+      "protocol_id": "agng-corpus17-reading-protocol-v1",
+      "version": "1.0.0",
+      "filename": "corpus17-reading-protocol.v1.json",
+      "sha256": "929a01c0666f238582c7bcbcf1f5c23a5522c277c8c45f8fe2f621f464c1d76b",
+      "default_enabled": false
+    },
+    {
+      "protocol_id": "agng-corpus18-reading-protocol-v2",
+      "version": "2.0.0",
+      "filename": "corpus18-reading-protocol.v2.json",
+      "sha256": "3679c40940d2e7db78d875f23805087161fc18e3c29f9e71096f0fbc0c8d80c7",
+      "default_enabled": true
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:root-pair-endpoint-readback:v2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "readbackId", "endpointRoot", "endpointRole", "authenticatedEndpoint", "sourceStoreIdentitySha256", "pairState", "pairStateSha256", "readbackEffectCount", "rawSecretCount", "emittedAtUtc", "expiresAtUtc"],
+  "properties": {
+    "schemaVersion": {"const": "2.0.0"},
+    "documentClass": {"const": "ROOT_PAIR_ENDPOINT_READBACK"},
+    "readbackId": {"type": "string", "minLength": 1},
+    "endpointRoot": {"enum": ["CUR0", "A0", "C0", "G0"]},
+    "endpointRole": {"const": "PARTY_ENDPOINT"},
+    "authenticatedEndpoint": {"const": true},
+    "sourceStoreIdentitySha256": {"$ref": "#/$defs/sha"},
+    "pairState": {"$ref": "#/$defs/pairState"},
+    "pairStateSha256": {"$ref": "#/$defs/sha"},
+    "readbackEffectCount": {"const": 0},
+    "rawSecretCount": {"const": 0},
+    "emittedAtUtc": {"type": "string", "format": "date-time"},
+    "expiresAtUtc": {"type": "string", "format": "date-time"}
+  },
+  "$defs": {
+    "sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "pairState": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["canonicalRootPair", "parties", "programEpochId", "programEpochState", "epochGeneration", "fenceTokenSha256", "revisionHighWater", "previousEventSha256", "finalAtomicTransactionId", "handshakeSubjectSha256", "handshakeState", "custodyAllocationSubjectSha256", "custodyState", "terminalOrGateLeafSha256", "materializationIntentSha256", "materializationResultSha256", "localHandshakeSubjectCount", "localCustodySubjectCount", "liveHandshakeCount", "liveCustodyTransferCount", "formalDagTransitionCommitCount", "currentAtReadback", "unknownOrQuarantined", "rawSecretCount"],
+      "properties": {
+        "canonicalRootPair": {"enum": ["CUR0_A0", "CUR0_C0", "CUR0_G0"]},
+        "parties": {"type": "array", "minItems": 2, "maxItems": 2, "uniqueItems": true, "items": {"enum": ["CUR0", "A0", "C0", "G0"]}},
+        "programEpochId": {"type": "string", "minLength": 1},
+        "programEpochState": {"const": "CURRENT_LIVE"},
+        "epochGeneration": {"type": "integer", "minimum": 1},
+        "fenceTokenSha256": {"$ref": "#/$defs/sha"},
+        "revisionHighWater": {"type": ["integer", "string"]},
+        "previousEventSha256": {"$ref": "#/$defs/sha"},
+        "finalAtomicTransactionId": {"type": "string", "minLength": 1},
+        "handshakeSubjectSha256": {"$ref": "#/$defs/sha"},
+        "handshakeState": {"const": "CURRENT_LIVE"},
+        "custodyAllocationSubjectSha256": {"$ref": "#/$defs/sha"},
+        "custodyState": {"const": "CURRENT_LIVE"},
+        "terminalOrGateLeafSha256": {"$ref": "#/$defs/sha"},
+        "materializationIntentSha256": {"$ref": "#/$defs/sha"},
+        "materializationResultSha256": {"$ref": "#/$defs/sha"},
+        "localHandshakeSubjectCount": {"const": 1},
+        "localCustodySubjectCount": {"const": 1},
+        "liveHandshakeCount": {"const": 3},
+        "liveCustodyTransferCount": {"const": 3},
+        "formalDagTransitionCommitCount": {"const": 1},
+        "currentAtReadback": {"const": true},
+        "unknownOrQuarantined": {"const": false},
+        "rawSecretCount": {"const": 0}
+      }
+    }
+  }
+}

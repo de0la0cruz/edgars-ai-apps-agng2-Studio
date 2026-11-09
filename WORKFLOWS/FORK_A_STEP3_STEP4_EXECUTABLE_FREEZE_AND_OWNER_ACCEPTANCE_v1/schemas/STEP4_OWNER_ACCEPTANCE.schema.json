@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:fork-a:step4:owner-acceptance:v1",
+  "title": "Fork A Step 4 Detached Owner Acceptance",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "status", "decision", "owner", "candidateIdentity", "digestSet", "lineage", "semanticConfirmation", "supersession", "nonEffectBoundary", "ownerIdentityAndTime", "routing", "affirmation", "ownerSignatureOrAcceptanceToken"],
+  "properties": {
+    "schemaVersion": {"const": "1.0.0"},
+    "documentClass": {"const": "OWNER_FORK_A_STEP4_DETACHED_EXACT_EXECUTABLE_FREEZE_ACCEPTANCE"},
+    "status": {"const": "ACCEPT_EXACT_EXECUTABLE_VALUE_PROFILE_FREEZE_ONLY"},
+    "decision": {"const": "ACCEPT_EXACT_EXECUTABLE_VALUE_PROFILE_FREEZE_ONLY"},
+    "owner": {"const": "Edgar de la Cruz"},
+    "candidateIdentity": {"type": "object", "minProperties": 5},
+    "digestSet": {"type": "object", "minProperties": 9},
+    "lineage": {"type": "object", "minProperties": 4},
+    "semanticConfirmation": {"type": "object", "minProperties": 6},
+    "supersession": {"const": "The old prepare-only acceptance c791ee7d… / ef11d419… is explicitly superseded for executable use and is not silently reused."},
+    "nonEffectBoundary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["install", "start", "sign", "broadcast", "cutover", "publicRpc", "funding"],
+      "properties": {
+        "install": {"const": false},
+        "start": {"const": false},
+        "sign": {"const": false},
+        "broadcast": {"const": false},
+        "cutover": {"const": false},
+        "publicRpc": {"const": false},
+        "funding": {"const": false}
+      }
+    },
+    "ownerIdentityAndTime": {"type": "object", "required": ["ownerIdentity", "directOwnerChannel", "timestamp", "immutableAcceptanceId", "candidateMode"]},
+    "routing": {"type": "object", "required": ["c0Destination", "g0Destination", "cur0Destination", "deliveryIsAcceptance"]},
+    "affirmation": {"const": "I verified the exact listed bytes and accept only this immutable executable value-profile freeze. This acceptance creates no runtime, credential, signer, deployment, broadcast, installation, or cutover authority. Any changed digest requires a new Step-4 acceptance."},
+    "ownerSignatureOrAcceptanceToken": {"type": "object", "required": ["scheme", "token", "authorizationSha256", "canonicalAcceptanceBodySha256"]}
+  }
+}

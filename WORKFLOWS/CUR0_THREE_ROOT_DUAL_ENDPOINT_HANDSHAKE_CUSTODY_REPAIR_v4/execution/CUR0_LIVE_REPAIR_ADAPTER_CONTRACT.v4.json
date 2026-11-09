@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "4.0.0",
+  "documentClass": "CUR0_DUAL_ENDPOINT_LIVE_REPAIR_ADAPTER_CONTRACT",
+  "effectMode": "LIVE",
+  "authenticatedRoot": "CUR0",
+  "missingOperationDisposition": "IMPLEMENT_IN_SCOPE_AND_RESUME_SAME_RUN",
+  "unknownDisposition": "QUARANTINE_KEYS_AND_RECONCILE_BEFORE_RESUME",
+  "requiredCapabilities": [
+    "read_and_hash_local_and_icloud_evidence_without_secret_export",
+    "append_only_hash_chained_journal_and_tip",
+    "read_cur0_control_plane_and_pair_subject_preimages",
+    "send_and_receive_exact_byte_peach",
+    "compile_party_specific_materialization_intents",
+    "invoke_authenticated_a0_c0_g0_party_store_cas",
+    "separate_g0_party_and_external_executor_stores",
+    "reconcile_or_create_successor_epoch_atomically",
+    "emit_root_pair_endpoint_readback_v2",
+    "request_open_verdict_canonical_attestation",
+    "validate_completion_bundle"
+  ],
+  "forbiddenShortcuts": [
+    "treat_peach_as_semantic_or_custody_effect",
+    "treat_filename_or_digest_mention_as_subject_possession",
+    "use_heterogeneous_endpoint_readback_classes",
+    "pre_specify_required_verdict",
+    "allow_party_self_verification",
+    "use_g0_external_receipt_as_g0_party_materialization",
+    "increment_global_counts_during_counterparty_mirroring",
+    "silently_rewrite_stale_epoch_or_status_bytes",
+    "loop_more_than_two_verifier_attempts_per_pair",
+    "place_secrets_in_artifacts"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.1",
+  "documentClass": "AGNG_IOS_SHORTCUT_BLUEPRINT",
+  "shortcutName": "AGNG_C0_OwnerAction",
+  "buildStatus": "BUILD_REQUIRED",
+  "transport": "OPENSSH_OVER_TAILSCALE",
+  "sshServer": "ROOT_CONFIGURED_MACOS_OPENSSH_NOT_TAILSCALE_SSH",
+  "sshAccount": "_agngmobile",
+  "rootTrustRequired": true,
+  "statusProjectionAuthoritative": false,
+  "automaticTrustRotation": false,
+  "inputGrammar": "MODE||C0-YYYYMMDDThhmmssZ-32hex",
+  "steps": [
+    "split_and_validate_input",
+    "tailscale_get_status",
+    "tailscale_connect_if_needed",
+    "verify_expected_account",
+    "optional_ping_edgars_air",
+    "ssh_inspect_strict_request_id",
+    "display_server_read_request_and_authority_warning",
+    "choose_status_and_only_server_allowed_route",
+    "construct_strict_json_response",
+    "encode_unpadded_base64url",
+    "ssh_submit_strict_request_id_and_base64url",
+    "display_server_projection_not_aen_authority"
+  ],
+  "forbidden": [
+    "arbitrary SSH script",
+    "shell interpolation of body",
+    "aenmesh owner approve",
+    "Netlify, Supabase, Cosmos, or provider command",
+    "writing outside the forced gateway",
+    "claiming that Pushover or phone approval establishes E4",
+    "installing or rotating trust or SSH keys"
+  ],
+  "installationTerminal": "SHORTCUT_INSTALLED_SMOKE_GREEN_ONLY_AFTER_OWNER_BUILD_EXPORT_HASH_AND_DEVICE_TEST"
+}

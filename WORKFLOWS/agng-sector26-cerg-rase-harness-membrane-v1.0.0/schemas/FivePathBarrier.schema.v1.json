@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "agng.cerg-rase-harness-membrane.FivePathBarrier.v1",
+  "title": "FivePathBarrier",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "status", "run_id", "wave_set_id", "source_snapshot_sha256", "witness_id",
+    "revision_id", "source_sha256", "descriptors", "exact_terminal_count",
+    "typed_insufficiency_count"
+  ],
+  "properties": {
+    "status": {"enum": ["FIVE_EXACT_TERMINALS", "TYPED_INSUFFICIENCY"]},
+    "run_id": {"type": "string", "minLength": 1},
+    "wave_set_id": {"type": "string", "minLength": 1},
+    "source_snapshot_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "witness_id": {"type": "string", "minLength": 1},
+    "revision_id": {"type": "string", "minLength": 1},
+    "source_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "descriptors": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "items": {"$ref": "RasePathDescriptor.schema.v1.json"}
+    },
+    "exact_terminal_count": {"type": "integer", "minimum": 0, "maximum": 5},
+    "typed_insufficiency_count": {"type": "integer", "minimum": 0, "maximum": 5}
+  }
+}

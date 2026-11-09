@@ -1,0 +1,222 @@
+{
+  "allowed_span_ids": [
+    "Sbc165640690b83414f83c1ac",
+    "Se5c831a39f91941ea666bf25",
+    "Sf81a87d855a88bd145faddca",
+    "Sda62503335aa9f47e4c49e36",
+    "S601fc85a7e5cc0f78b09316b",
+    "S26517f041d1975d80ab99db2",
+    "S40d0e31cac508186a7b7fe8c",
+    "S7518cc7b7a6c3c6f9d045bd0",
+    "S93a7c7f0b1fc6b43cb901885",
+    "S145b1b8cc5e4294a6236b0ed",
+    "S4d8ca0595fbf2c4a89b0dc7a",
+    "Sf7e6bff683b719e4e11ddfb8",
+    "S0695855fe158b0a9c2b165ad",
+    "S1b940dfff2a8292c1854100f",
+    "S9779fa39c55dafd607004e24",
+    "S3e91785f2cda992f5096be1e",
+    "S282157b721dc155cc43e9b3d",
+    "S0e068e57487e8be9d476f7bd",
+    "S279b1095e22d4d34e90676e1",
+    "S1ce2279f7719a1916e607d54",
+    "Seed5789eb4a3a44c7cb6b807",
+    "Se63f8666f417273691e5d982",
+    "S9a1ac178db017381d8cb50ea",
+    "S86bef80604f164c93924414d",
+    "Scae20d269fcb9ee1a03cb203",
+    "Sc57212f17512e479d36a3da1",
+    "S673d9d10ac553ca511fed8c0",
+    "S3c15cbf0ff5a363f083a9f9a",
+    "Sfda87871251fd129da522602",
+    "Sc932ef31e8ac6a5f5c4f9e8c",
+    "Sa3477f5d6e862fbba63da676",
+    "S746c39436e5d528d0973dccb",
+    "S3d8bc4dfa0537c627e09fc10",
+    "S8b4f36279bad69c12f5f3a30",
+    "S79b83268b6e74206fbc35e29",
+    "S3b6b657a40069066570dd13a",
+    "S097a421b28c2911f2cbc4ba4",
+    "S359c37bc52982f7bdf0022d4",
+    "S2922461b84d385c8af789a82",
+    "S4f8515bd5970b2b3d45d1f73",
+    "S5f17e0ec6cc32d464efbb2eb",
+    "S92c4433726d2d07fc488c7c9",
+    "S4f60ffd63b9ac12cd7fc8eee",
+    "S026ebb12398f2ecf56b5b66f",
+    "Se6afa9c3ae35a41223be5599",
+    "Se29984500d3263f3a507c842"
+  ],
+  "candidate": {
+    "alternative": {
+      "evidence": [
+        {
+          "quote": "magic, magus, from Old Persian maguš, member of a priestly caste (< \"mighty one\"). […] ‌‌men-1 To think; with derivatives referring to various qualities and states of mind and thought.",
+          "quote_id": "D3Q019",
+          "span_id": "S3d8bc4dfa0537c627e09fc10"
+        },
+        {
+          "quote": "Median tribe, but no satisfactory Indo-European etymology of the word magu–",
+          "quote_id": "D1Q007",
+          "span_id": "S40d0e31cac508186a7b7fe8c"
+        },
+        {
+          "quote": "has been suggested, and therefore some scholars suppose that it was “an",
+          "quote_id": "D1Q008",
+          "span_id": "S7518cc7b7a6c3c6f9d045bd0"
+        },
+        {
+          "quote": "to Émile Benveniste, the term magu– signified a member of a particular social",
+          "quote_id": "D1Q010",
+          "span_id": "S145b1b8cc5e4294a6236b0ed"
+        }
+      ],
+      "kind": "INFERENCE",
+      "span_ids": [
+        "S3d8bc4dfa0537c627e09fc10",
+        "S40d0e31cac508186a7b7fe8c",
+        "S7518cc7b7a6c3c6f9d045bd0",
+        "S145b1b8cc5e4294a6236b0ed"
+      ],
+      "text": "The AHD and Iranica statements on magus can be read as different levels of confidence rather than a flat contradiction. The AHD hedges its link from maguš to magh- with 'possibly'. S10 (Iranica) says only that no 'satisfactory' Indo-European etymology has been suggested. S10 also reports scholarly disagreement: some scholars suppose an 'aboriginal addition to Median society' (Frye), while Benveniste reads magu– as a social-class term in proto-Iranian."
+    },
+    "claims": [
+      {
+        "evidence": [
+          {
+            "quote": "[From Middle English magi, magi, from Latin magī, pl. of magus, sorcerer, magus, from Greek magos, from Old Persian maguš; see magh- in the Appendix of Indo-European roots.]",
+            "quote_id": "D3Q012",
+            "span_id": "Sfda87871251fd129da522602"
+          },
+          {
+            "quote": "Derivatives include kin, king, jaunty, genius, pregnant1, gingerly, and nature. […] ‌‌magh- To be able, have power. Derivatives include dismay, might1, machine, and magic. […] Possibly suffixed form *magh-u‑.",
+            "quote_id": "D3Q018",
+            "span_id": "S3d8bc4dfa0537c627e09fc10"
+          },
+          {
+            "quote": "magic, magus, from Old Persian maguš, member of a priestly caste (< \"mighty one\"). […] ‌‌men-1 To think; with derivatives referring to various qualities and states of mind and thought.",
+            "quote_id": "D3Q019",
+            "span_id": "S3d8bc4dfa0537c627e09fc10"
+          }
+        ],
+        "kind": "PARAPHRASE",
+        "span_ids": [
+          "Sfda87871251fd129da522602",
+          "S3d8bc4dfa0537c627e09fc10"
+        ],
+        "text": "In D3, S04 (AHD, 'magus') traces magus through Latin magī and Greek magos to Old Persian maguš and points to magh-. S06 (AHD Indo-European appendix) glosses magh- as 'to be able, have power', lists magic among its derivatives, and gives 'possibly suffixed form *magh-u-' for maguš, 'member of a priestly caste'."
+      },
+      {
+        "evidence": [
+          {
+            "quote": "2. Psychiatry An abnormal psychological state characterized by symptoms such as elation, high energy and activity level, racing thoughts, irritability, and rapid speech, typically occurring in people with bipolar disorder.",
+            "quote_id": "D3Q014",
+            "span_id": "Sa3477f5d6e862fbba63da676"
+          },
+          {
+            "quote": "[…] [Middle English, madness, from Late Latin, from Greek maniā; see men-1 in the Appendix of Indo-European roots.]",
+            "quote_id": "D3Q015",
+            "span_id": "Sa3477f5d6e862fbba63da676"
+          },
+          {
+            "quote": "magic, magus, from Old Persian maguš, member of a priestly caste (< \"mighty one\"). […] ‌‌men-1 To think; with derivatives referring to various qualities and states of mind and thought.",
+            "quote_id": "D3Q019",
+            "span_id": "S3d8bc4dfa0537c627e09fc10"
+          }
+        ],
+        "kind": "PARAPHRASE",
+        "span_ids": [
+          "Sa3477f5d6e862fbba63da676",
+          "S3d8bc4dfa0537c627e09fc10"
+        ],
+        "text": "In D3, S05 (AHD, 'mania') gives a psychiatry sense: an abnormal state with elation, high energy, racing thoughts, irritability and rapid speech, 'typically occurring in people with bipolar disorder'. It derives the word from Greek maniā and refers to men-1, which S06 glosses 'to think'."
+      }
+    ],
+    "counterpressure": {
+      "evidence": [
+        {
+          "quote": "Soc. And of madness there were two kinds; one produced by human infirmity, the other was a divine release of the soul from the yoke of custom nd convention. […] Soc.",
+          "quote_id": "D2Q003",
+          "span_id": "S0e068e57487e8be9d476f7bd"
+        },
+        {
+          "quote": "The divine madness was subdivided into four kinds, prophetic, initiatory, poetic, erotic, having four gods presiding over them;",
+          "quote_id": "D2Q004",
+          "span_id": "S0e068e57487e8be9d476f7bd"
+        },
+        {
+          "quote": "People with the disorder have manic episodes or unusually elevated moods in which the person might feel excessively happy, irritable, or “up,” with a marked increase in activity level compared to their usual self.",
+          "quote_id": "D2Q010",
+          "span_id": "S1ce2279f7719a1916e607d54"
+        },
+        {
+          "quote": "2. Psychiatry An abnormal psychological state characterized by symptoms such as elation, high energy and activity level, racing thoughts, irritability, and rapid speech, typically occurring in people with bipolar disorder.",
+          "quote_id": "D3Q014",
+          "span_id": "Sa3477f5d6e862fbba63da676"
+        }
+      ],
+      "kind": "INFERENCE",
+      "span_ids": [
+        "S0e068e57487e8be9d476f7bd",
+        "S1ce2279f7719a1916e607d54",
+        "Sa3477f5d6e862fbba63da676"
+      ],
+      "text": "Several sources use the word 'madness' or 'mania', but that shared wording does not show that inspiration and clinical mania are the same thing. In S13 (Phaedrus), Socrates sets 'human infirmity' apart from a 'divine release of the soul' and splits the divine kind into four, each presided over by a god. S14 (NIMH) and the AHD psychiatry sense instead describe manic episodes as clinical mood states within bipolar disorder."
+    },
+    "limitations": [
+      "Spirit: in the selected S02 (AHD 'spirit') excerpt, the history stops at Latin spīritus and spīrāre, 'to breathe'. No PIE root is named. The S06 entry for pneu- covers Greek pneuma, 'breath, wind, spirit', but none of the selected passages links spīritus to pneu-.",
+      "Sphinx: the selected S09 (Oxford Learner's) excerpt derives the word via Latin from Greek Sphinx, 'apparently' from sphingein 'draw tight'. No PIE root for sphinx appears in any selected passage.",
+      "Genius and ingenious: S07 and S08 (AHD) both point to genə-, and S06 lists genius among its derivatives. The selected S07 excerpt, however, says only 'from Latin' and does not give the Latin intermediate form for genius.",
+      "The LSJ excerpts S11 (ψυχή) and S12 (δαίμων) give senses with cited passages but no etymology. They do not trace either Greek word to English spirit or to a PIE root.",
+      "The museum excerpts S15 and S16 (Metropolitan Museum) and S17 (Walters Art Museum) describe sphinx imagery, myth and uses. They do not discuss the word's origin.",
+      "All four packets are excerpts with '[…]' marking omissions. Text left out between the selected windows was not supplied, so nothing can be concluded about it. This is a choice of what was selected, not an extraction failure."
+    ],
+    "summary": {
+      "evidence": [
+        {
+          "quote": "[From Middle English magi, magi, from Latin magī, pl. of magus, sorcerer, magus, from Greek magos, from Old Persian maguš; see magh- in the Appendix of Indo-European roots.]",
+          "quote_id": "D3Q012",
+          "span_id": "Sfda87871251fd129da522602"
+        },
+        {
+          "quote": "Median tribe, but no satisfactory Indo-European etymology of the word magu–",
+          "quote_id": "D1Q007",
+          "span_id": "S40d0e31cac508186a7b7fe8c"
+        },
+        {
+          "quote": "Soc. And of madness there were two kinds; one produced by human infirmity, the other was a divine release of the soul from the yoke of custom nd convention. […] Soc.",
+          "quote_id": "D2Q003",
+          "span_id": "S0e068e57487e8be9d476f7bd"
+        },
+        {
+          "quote": "[…] Word Originlate Middle English: via Latin from Greek Sphinx, apparently from sphingein ‘draw tight’.",
+          "quote_id": "D4Q004",
+          "span_id": "S4f8515bd5970b2b3d45d1f73"
+        }
+      ],
+      "kind": "INFERENCE",
+      "span_ids": [
+        "Sfda87871251fd129da522602",
+        "S40d0e31cac508186a7b7fe8c",
+        "S0e068e57487e8be9d476f7bd",
+        "S4f8515bd5970b2b3d45d1f73"
+      ],
+      "text": "The four packets hold different kinds of evidence. D3 has dictionary etymology: the American Heritage Dictionary (AHD) entries S02–S08 trace English words and refer some of them to PIE roots. D1 has historical interpretation: S10 (Encyclopaedia Iranica, 'Magi') says no satisfactory Indo-European etymology of magu– has been suggested. D2 has S13, Plato's Phaedrus, which separates human madness from divine madness. D4 has S09 (Oxford Learner's Dictionaries), which derives sphinx only 'apparently' from sphingein."
+    }
+  },
+  "canonical_derivation": false,
+  "provider": "anthropic_claude_cli",
+  "raw_generation": {
+    "bytes": 12166,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/generation.0.raw.json",
+    "sha256": "bafa0c1f87520fa5210f350b6724fd26e9e10032b51cf95d02737c084c57adf6"
+  },
+  "run_id": "web-4612c6b5762f2f92f4ff6581482a3a91",
+  "schema": "cerg-studio-candidate-v1",
+  "selection": {
+    "bytes": 87025,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.2/web-4612c6b5762f2f92f4ff6581482a3a91/selection.json",
+    "sha256": "c075d7c87170b3d580406bc55f5217bab5486b2adbf8f628a8604c09fe78702a"
+  },
+  "status": "PROPOSED_NOT_CANONICAL_NOT_APPROVED"
+}

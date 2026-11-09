@@ -1,0 +1,59 @@
+node_modules/
+/node_modules
+node_modules.incomplete/
+.pnpm-store/
+.next/
+.netlify/
+dist/
+coverage/
+playwright-report/
+test-results/
+.env
+.env.local
+.env.*.local
+!.env.example
+/apps/cloud-web/netlify/manual-targets.local.json
+/apps/cloud-web/netlify/manual-artifacts.local.json
+/apps/cloud-web/netlify/artifacts.local/
+/apps/cloud-web/netlify/safe-release.local/
+/apps/cloud-web/next-env.d.ts
+*.log
+.DS_Store
+tmp/
+data/
+/var/continuity/
+
+# AEN runtime material is generated outside the repository. These repository-local
+# fallbacks are denied so validator/wallet keys, consensus state, snapshots,
+# databases/WAL, witnesses, prover traces, and temporary proof material cannot be
+# admitted accidentally.
+/.aen/
+/aen/runtime/
+/aen/runtime.local/
+/aen/keys/
+/aen/state/
+/aen/cache/
+/aen/db/
+/aen/wal/
+/aen/snapshots/
+/aen/backups/
+/aen/witnesses/
+/aen/prover-traces/
+/aen/proof-tmp/
+/aen/secret-broadcasts/
+
+# Preserve but never treat the iCloud conflict copy as an authoritative package lock.
+/pnpm-lock 2.yaml
+
+# Root key material. Private keys must never enter git history.
+# /aen/keys/ above covers the validator path; AEN per-root keys live here too.
+.agng/state/sector9/keys/
+**/*.private.pem
+**/*.private.key
+*.p12
+*.pfx
+
+# Credential-bearing env backups, e.g. .env.env.bak-pre-xai-refresh-20260806.
+# The .env / .env.local / .env.*.local patterns above do not match these names.
+.env.*
+!.env.example

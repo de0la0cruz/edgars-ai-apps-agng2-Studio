@@ -1,0 +1,145 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector13b/frozen-probe-evaluation.v1.json",
+  "title": "FrozenProbeEvaluation",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "documentClass",
+    "receiptType",
+    "evaluation_id",
+    "run_id",
+    "source_snapshot_digest",
+    "probe_set_digest",
+    "thresholds_digest",
+    "observations_digest",
+    "profile_digests",
+    "metrics",
+    "item_results",
+    "zero_tolerance_failures",
+    "llm_judge",
+    "nonregression",
+    "status",
+    "terminal",
+    "missList",
+    "effects",
+    "record_digest"
+  ],
+  "properties": {
+    "schema": { "const": "agng.sector13b.frozen-probe-evaluation.v1" },
+    "documentClass": { "const": "S13B_08_FROZEN_PROBE_EVALUATION" },
+    "receiptType": { "const": "SHADOW_EVALUATION" },
+    "evaluation_id": { "type": "string", "minLength": 1 },
+    "run_id": { "type": "string", "minLength": 1 },
+    "source_snapshot_digest": { "$ref": "#/$defs/sha256" },
+    "probe_set_digest": { "$ref": "#/$defs/sha256" },
+    "thresholds_digest": { "$ref": "#/$defs/sha256" },
+    "observations_digest": { "$ref": "#/$defs/nullableSha256" },
+    "profile_digests": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/sha256" },
+      "uniqueItems": true
+    },
+    "metrics": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/metric" }
+    },
+    "item_results": { "type": "array", "items": { "$ref": "#/$defs/itemResult" } },
+    "zero_tolerance_failures": { "type": "array", "items": { "type": "string" } },
+    "llm_judge": { "$ref": "#/$defs/judge" },
+    "nonregression": { "enum": ["PASS", "FAIL", "NOT_COMPARABLE"] },
+    "status": { "enum": ["PASS", "FAIL", "BLOCKED"] },
+    "terminal": { "type": "string", "minLength": 1 },
+    "missList": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+    "effects": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["write", "sourceMutation", "registryMutation", "canonMutation", "greenClaim", "liveStamp"],
+      "properties": {
+        "write": { "type": "boolean" },
+        "sourceMutation": { "const": false },
+        "registryMutation": { "const": false },
+        "canonMutation": { "const": false },
+        "greenClaim": { "const": false },
+        "liveStamp": { "const": false }
+      }
+    },
+    "record_digest": { "$ref": "#/$defs/sha256" }
+  },
+  "$defs": {
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "nullableSha256": {
+      "anyOf": [
+        { "$ref": "#/$defs/sha256" },
+        { "type": "null" }
+      ]
+    },
+    "metric": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["metric_id", "family", "value", "unit", "sample_count", "threshold_status"],
+      "properties": {
+        "metric_id": { "type": "string", "minLength": 1 },
+        "family": { "type": "string", "minLength": 1 },
+        "value": { "type": "number" },
+        "unit": { "type": "string", "minLength": 1 },
+        "sample_count": { "type": "integer", "minimum": 0 },
+        "threshold_status": { "enum": ["PASS", "FAIL", "UNBOUND"] }
+      }
+    },
+    "itemResult": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "set",
+        "observed",
+        "sourceLocatorIntegrity",
+        "sourceLocatorCode",
+        "sourceSpanDigest",
+        "abstained",
+        "allowedAbstention",
+        "disallowedAbstention",
+        "evidenceClassMatch",
+        "relationStatusMatch",
+        "citationMatch",
+        "unsupportedUpgrade",
+        "outcomeCorrect"
+      ],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "set": { "enum": ["calibration", "holdout"] },
+        "observed": { "type": "boolean" },
+        "sourceLocatorIntegrity": { "type": "boolean" },
+        "sourceLocatorCode": { "type": "string", "minLength": 1 },
+        "sourceSpanDigest": { "$ref": "#/$defs/nullableSha256" },
+        "abstained": { "type": "boolean" },
+        "allowedAbstention": { "type": "boolean" },
+        "disallowedAbstention": { "type": "boolean" },
+        "evidenceClassMatch": { "$ref": "#/$defs/nullableBoolean" },
+        "relationStatusMatch": { "$ref": "#/$defs/nullableBoolean" },
+        "citationMatch": { "type": "boolean" },
+        "unsupportedUpgrade": { "type": "boolean" },
+        "outcomeCorrect": { "type": "boolean" }
+      }
+    },
+    "nullableBoolean": {
+      "anyOf": [
+        { "type": "boolean" },
+        { "type": "null" }
+      ]
+    },
+    "judge": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["used", "advisory_only", "self_judge_only", "profile_digest"],
+      "properties": {
+        "used": { "const": false },
+        "advisory_only": { "const": true },
+        "self_judge_only": { "const": false },
+        "profile_digest": { "$ref": "#/$defs/nullableSha256" }
+      }
+    }
+  }
+}

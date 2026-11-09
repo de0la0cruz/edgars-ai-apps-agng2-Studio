@@ -1,0 +1,79 @@
+{
+  "schema": "agng.s26.claude-successor-closure.v1",
+  "version": "0.1.0-candidate",
+  "parent_manifest_sha256": "03da26cd28f0bc176db157f47d88cde371499b96a4c89732ae773c6ffec79d7f",
+  "ownerApprovalEventSha256": "908a47746403f27d4895001e4e2c247a037edaafaa7d1304c43b85aa884c1187",
+  "files": [
+    {
+      "path": "CONTRACT_PROPOSAL.v1.json",
+      "sha256": "55614831e536dbbfe2bc8a5b6cabd859468a689d2fcac4ccc287e4ea6ed59ad7",
+      "bytes": 1687
+    },
+    {
+      "path": "README.md",
+      "sha256": "bf4ee2f36b3d162eb8f20679b60214464c77862d9c613b94c2d2e7be0c753dbd",
+      "bytes": 7232
+    },
+    {
+      "path": "cerg-claude.py",
+      "sha256": "81e8028f0c81831ad6f8468e63d44b5756880d84f0a7f542e28a496b6e065342",
+      "bytes": 1863
+    },
+    {
+      "path": "client.py",
+      "sha256": "51c420c2cec126285400da3cba8d8fca590a4dc7c2ac9a143d885c5a61d43086",
+      "bytes": 3905
+    },
+    {
+      "path": "closure.py",
+      "sha256": "2dcbc7ea2860f429415a49dad4a8850f683cadcf63c8f235869a7309acf28e02",
+      "bytes": 2225
+    },
+    {
+      "path": "http_worker.py",
+      "sha256": "c21c73c3f174e2632b8c2e33ebb7c6cd32f42eb8245ab0826730b9bfdc14dc24",
+      "bytes": 1554
+    },
+    {
+      "path": "runtime.py",
+      "sha256": "2d6b8727439d888ec5706ed5bc54cf2cee9ae2e624a4396d7ae1febbbc0eb5cb",
+      "bytes": 25200
+    },
+    {
+      "path": "tests.py",
+      "sha256": "049afccdb6532dc79e7f14e4c25228537f9d29f9ee6299ba37c3f82064c61cfc",
+      "bytes": 20676
+    }
+  ],
+  "readOnlyTestAndContractDependencies": [
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.1.0/tests/test_continuation.py",
+      "sha256": "c5eb95f186195cdcfe98f2fd8789a5f557d1068d6cd2216aa315969fcde50813",
+      "bytes": 13057
+    },
+    {
+      "path": "WORKFLOWS/agng-sector26-cerg-playable-runtime-v1.1.0/tests/fixtures_h5.py",
+      "sha256": "87a49f61aa4c64781dbd96911ad43e63570b59d86484234e0302d2107a6da69b",
+      "bytes": 7240
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/tests/test_playable_admission.py",
+      "sha256": "98989c83bc28eba92adce0cb8e7058ad2d60084b37c4da0fcd5a09e0713cb4ef",
+      "bytes": 14402
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/docs/B10_INTEGRATION_ACCEPTANCE.md",
+      "sha256": "9551304a9452d82ab2f51fdbc49d1f2398c303fb8803a5135234b306aae821af",
+      "bytes": 1960
+    },
+    {
+      "path": "WORKFLOWS/agng-sector13-g-rag-op-constitutional-v2.7.0-cerg-full-run-product/docs/COMPATIBILITY_MATRIX.md",
+      "sha256": "692a5a0b361509b1160980ef3ddfe551059e4fd7c5049616112b3ec8a3c3d249",
+      "bytes": 2106
+    }
+  ],
+  "green": false,
+  "live": false,
+  "admitted": false,
+  "integrated": false
+}

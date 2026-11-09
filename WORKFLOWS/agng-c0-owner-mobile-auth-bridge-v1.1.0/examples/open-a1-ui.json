@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.1",
+  "documentClass": "C0_OWNER_MOBILE_OPEN_SPEC",
+  "mode": "BINARY",
+  "effectClass": "A1_UI_PEN_REQUEST",
+  "subjectSummary": "Bounded dashboard copy change in the ordinary UI pen; no deploy",
+  "allowedRoutes": ["ROUTE:A1", "ROUTE:A0,A1"],
+  "suggestedRoute": "ROUTE:A1",
+  "priority": 0,
+  "pushSafe": false,
+  "a1": {
+    "eligible": true,
+    "terminalId": "612102C2-CF69-4FF1-9047-79B3168E6129",
+    "accountableRoot": "A0",
+    "dispatcher": "G0",
+    "workOrderId": "REPLACE_WITH_CURRENT_WORK_ORDER_ID",
+    "leaseId": "REPLACE_WITH_CURRENT_LEASE_ID",
+    "fence": 1,
+    "allowedPaths": ["apps/web/src/components/HandshakeOperations.tsx"],
+    "allowedPathsSha256": "47b971583f107612f9f8d0d6985f548a69fd54a71067621a4b1dddf9a85b3069"
+  }
+}

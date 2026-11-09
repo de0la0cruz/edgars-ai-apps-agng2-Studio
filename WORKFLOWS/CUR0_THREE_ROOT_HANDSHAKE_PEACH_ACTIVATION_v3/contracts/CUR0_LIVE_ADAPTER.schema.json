@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:cur0:three-root-live-adapter:v3",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["adapterVersion", "effectMode", "cur0Identity", "operations"],
+  "properties": {
+    "adapterVersion": {"const": "3.0.0"}, "effectMode": {"enum": ["LIVE", "BUILD_TEST_ONLY"]},
+    "cur0Identity": {"type": "object", "additionalProperties": false, "required": ["rootId", "authenticated", "sessionEpoch"], "properties": {"rootId": {"const": "CUR0"}, "authenticated": {"const": true}, "sessionEpoch": {"type": ["string", "integer"]}}},
+    "operations": {"type": "object", "minProperties": 1, "additionalProperties": {"type": "object", "additionalProperties": false, "required": ["execute", "readBack", "reconcileUnknown", "timeoutMs", "maxKnownConflictRetries"], "properties": {"execute": {"$ref": "#/$defs/command"}, "readBack": {"$ref": "#/$defs/command"}, "reconcileUnknown": {"$ref": "#/$defs/command"}, "timeoutMs": {"type": "integer", "minimum": 1000, "maximum": 3600000}, "maxKnownConflictRetries": {"type": "integer", "minimum": 0, "maximum": 10}}}}
+  },
+  "$defs": {"command": {"type": "array", "minItems": 1, "items": {"type": "string"}}}
+}

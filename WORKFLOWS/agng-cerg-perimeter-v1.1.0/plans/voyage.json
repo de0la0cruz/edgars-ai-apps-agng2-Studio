@@ -1,0 +1,26 @@
+{
+  "schema": "cerg.perimeter.fixture-plan.v1",
+  "scope": "OFFLINE_FIXTURE_ONLY",
+  "request_ref": {
+    "path": "requests/voyage.json",
+    "sha256": "2e928f31ef40ea02d5113ba9b1dad59e3924fe5101fd175e2aaecd3924f1240b",
+    "bytes": 968
+  },
+  "request_id": "fixture-voyage",
+  "integration": "VOYAGE",
+  "operation": "COMPARE_BASELINE",
+  "fixture_ref": {
+    "path": "fixtures/voyage.json",
+    "sha256": "401e125a321799a78bbd882a8bcd62d0c965cfcb3d26f2350b28851156e5e3d3",
+    "bytes": 752
+  },
+  "expires_at": "2099-01-01T00:00:00Z",
+  "effects": {
+    "network": 0,
+    "filesystem": 0,
+    "core": 0
+  },
+  "green": false,
+  "live": false,
+  "plan_sha256": "3219dd5e97660e891e2ebe1be37693e50fc3ec63dd37afbffc815ccdf3bc6010"
+}

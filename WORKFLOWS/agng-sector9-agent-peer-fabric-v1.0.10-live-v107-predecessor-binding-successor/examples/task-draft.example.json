@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR9_TASK_ENVELOPE",
+  "protocol": "AGNG-SECTOR9-PEER-FABRIC/1.0.0",
+  "messageId": "s9msg_0123456789abcdef0123456789abcdef",
+  "taskId": "s9task_0123456789abcdef0123456789abcdef",
+  "createdAtUtc": "2026-08-15T12:00:00.000Z",
+  "expiresAtUtc": "2026-08-15T13:00:00.000Z",
+  "senderRoot": "C0",
+  "recipientRoots": ["A0"],
+  "riskClass": "READ_ONLY",
+  "effectClass": "LOCAL_PROVIDER_INVOCATION",
+  "hopCount": 0,
+  "aen": {
+    "workflowId": "workflow_sector9_example",
+    "workOrderId": "sector9-independent-audit",
+    "aenTaskId": "task_sector9_example",
+    "epochId": "epoch_local_20260813_9cb592af",
+    "epochFence": 1,
+    "ledgerHeadSequence": 1,
+    "aenStatusSha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "authorityState": "AEN_TASK_READY_OR_RUNNING_WITH_ACCEPTED_CUSTODY",
+    "custody": [{"tokenId": "ct_sector9_example_read", "tokenSha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc", "resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2", "mode": "READ", "fence": 1, "revision": 0, "expiresAtUtc": "2026-08-15T13:00:00.000Z"}]
+  },
+  "task": {
+    "summary": "Verify the immutable Sector 9 example.",
+    "objectiveSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "scopeSha256": "5f7afefa093917385558d4628230f31508b74b8a724385cd4cba7d55394e4e40",
+    "scopes": ["fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2:READ"],
+    "dependsOn": [],
+    "concurrencyKeys": ["sector9-example-read"],
+    "expectedTerminal": "SECTOR9_EXAMPLE_VERIFIED",
+    "receiptQuorum": 2
+  },
+  "contextRefs": [
+    {"layer": "L0", "sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd", "uncompressedBytes": 512, "codec": "br", "required": true},
+    {"layer": "L1", "sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "uncompressedBytes": 768, "codec": "br", "required": true}
+  ]
+}

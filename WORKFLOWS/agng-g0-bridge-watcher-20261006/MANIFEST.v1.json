@@ -1,0 +1,18 @@
+{
+  "schema": "agng.g0-ping-watcher.manifest.v1",
+  "implementation": "READ_ONLY_MCP_OBSERVER_WITH_SCOPED_ROUTER_NOTIFICATION",
+  "files": {
+    "bridge-client.mjs": "765d8f7c5e574232d31df5b1116015490a12b7a9dd7b18527986fc396f752a28",
+    "watcher.mjs": "8415c681f174b993969fab19d3895abb2bf3c0dd58ba542f0e3fc68438eade76",
+    "notify-g0.mjs": "c1f1d0bba434100b5c209debdf9e7c3fd3061fa6cdc3a08c8b579a7c3a2b6136",
+    "cli.mjs": "c46e2205e229b50c5749161ccfd73cf19afd63c1f56793fed041afc7bec9209c",
+    "watcher.test.mjs": "4bd156d35b6af892d353063cb4fc77ca2ccbdeee42a4bd86911e66063ee7e622",
+    "README.md": "2a89dfefc57b01698a2e8d8a0ffd0ae3949552d3c0b5fa0b396fb0c56484d8d6"
+  },
+  "green": false,
+  "live": false,
+  "admitted": false,
+  "integrated": false,
+  "generationComplete": false,
+  "path1Hold": true
+}

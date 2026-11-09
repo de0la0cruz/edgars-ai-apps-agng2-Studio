@@ -1,0 +1,17 @@
+{
+  "kind": "capsule",
+  "performative": "UNLOCK",
+  "owner_lane": "L-D",
+  "from_lane": "L-A",
+  "to_lanes": ["L-D"],
+  "source_message_id": "msg_A01",
+  "instruction": "Run wt:S1. You own this incoming.",
+  "compile_ready": true,
+  "lane_addressed": true,
+  "dispatchable": true,
+  "slice_hash": "example",
+  "effects_on_process": [],
+  "confidence": 0.88,
+  "hop": 0,
+  "admitted_graph_changed": true
+}

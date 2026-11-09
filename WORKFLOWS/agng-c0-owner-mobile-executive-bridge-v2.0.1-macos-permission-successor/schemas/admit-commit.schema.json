@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aen.local/schemas/c0-owner-mobile-admit-commit-v2.0.json",
+  "title": "Admission commit binding",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["documentClass", "requestId", "admissionSha256", "signedDecisionSha256", "committedAtUtc"],
+  "properties": {
+    "documentClass": { "const": "C0_OWNER_MOBILE_ADMIT_COMMIT" },
+    "requestId": { "type": "string", "pattern": "^C0-[0-9]{8}T[0-9]{6}Z-[0-9a-f]{32}$" },
+    "admissionSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "signedDecisionSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "committedAtUtc": { "type": "string", "format": "date-time" }
+  }
+}

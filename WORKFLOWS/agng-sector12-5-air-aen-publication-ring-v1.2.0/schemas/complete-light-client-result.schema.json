@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "agng://sector12.5/complete-light-client-result/1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "status", "completeLightClient", "productInclusionProven", "gate4Pass", "green", "live", "trustingPeriodSeconds", "policySha256", "witnessResponseCount", "trustedHeight", "target", "witnesses", "errorCode"],
+  "properties": {
+    "schemaVersion": { "const": "1.0" },
+    "documentClass": { "const": "SECTOR12_5_COMPLETE_LIGHT_CLIENT_RESULT" },
+    "status": { "enum": ["COMPLETE_LIGHT_CLIENT_VERIFIED_OFFLINE_EXECUTION", "COMPLETE_LIGHT_CLIENT_VERIFICATION_FAILED_CLOSED"] },
+    "completeLightClient": { "type": "boolean" },
+    "productInclusionProven": { "const": false },
+    "gate4Pass": { "const": false },
+    "green": { "const": false },
+    "live": { "const": false },
+    "trustingPeriodSeconds": { "const": 86400 },
+    "policySha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "witnessResponseCount": { "type": "integer", "minimum": 0, "maximum": 2 },
+    "trustedHeight": { "type": "integer", "minimum": 0 },
+    "target": { "$ref": "#/$defs/headerEvidence" },
+    "witnesses": { "type": "array", "maxItems": 2, "items": { "$ref": "#/$defs/headerEvidence" } },
+    "errorCode": { "type": ["string", "null"] }
+  },
+  "$defs": {
+    "headerEvidence": {
+      "type": ["object", "null"],
+      "properties": {
+        "height": { "type": "integer", "minimum": 1 },
+        "blockHash": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "appHash": { "type": "string", "pattern": "^[0-9a-f]*$" },
+        "validatorsHash": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "nextValidatorsHash": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+      },
+      "required": ["height", "blockHash", "appHash", "validatorsHash", "nextValidatorsHash"],
+      "additionalProperties": false
+    }
+  }
+}

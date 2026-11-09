@@ -1,0 +1,152 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentClass": "SIX_AGENT_SYNCHRONY_ENDPOINT_MAP",
+  "protocol": "AGNG-SIX-AGENT-SYNCHRONY/1.0.0",
+  "status": "REFERENCES_ADMITTED_SECTOR11_FACTS_NOT_A_NEW_TOPOLOGY",
+  "secretMaterialIncluded": false,
+  "privateKeysCopied": false,
+  "doesNotActivateSector11": true,
+  "canonicalProjectRoot": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2",
+  "hostProof": {
+    "hostRole": "MINI",
+    "proofClass": "ADMITTED_SECTOR11_INSPECTION_PLUS_LIVE_MATCH",
+    "sector11HostBindingFile": {
+      "path": "WORKFLOWS/agng-sector11-dual-host-mirror-fabric-v1.0.0/config/host-binding.template.json",
+      "status": "BINDING_DRAFT_NOT_ACTIVE",
+      "liveBoundFile": null
+    },
+    "admittedInspection": {
+      "path": ".agng/inbox/a0/G0_TO_A0_SECTOR11_V100_FAIL_CLOSED_INSPECTION.20260825T0144Z.v1.json",
+      "sha256": "de5d942b4877780d7bc6e02bee658c489e2f8dbcba19b62f94366eaeaa4b1198",
+      "issuedBy": "MINI/G0",
+      "recordedHostRole": "MINI",
+      "recordedComputerName": "Edgar’s Mac mini",
+      "recordedLocalHostName": "Edgars-Mac-mini",
+      "recordedWorktreeAbsPath": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2",
+      "recordedWorktreeMode": "CANONICAL"
+    },
+    "liveMatch": {
+      "computerName": "Edgar’s Mac mini",
+      "localHostName": "Edgars-Mac-mini",
+      "osUser": "edgardelacruz",
+      "gitToplevel": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2",
+      "agentasticWorkspacePath": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2",
+      "matchesInspection": true
+    },
+    "insufficientAlone": [
+      "hardwareModel",
+      "hostnameResemblance",
+      "providerBrand",
+      "currentDirectory"
+    ]
+  },
+  "sector11": {
+    "packageRelativePath": "WORKFLOWS/agng-sector11-dual-host-mirror-fabric-v1.0.0",
+    "protocol": "AGNG-SECTOR11-DUAL-HOST-MIRROR/1.0.0",
+    "manifestSha256File": "WORKFLOWS/agng-sector11-dual-host-mirror-fabric-v1.0.0/MANIFEST.sha256",
+    "manifestSha256FileDigest": "5bef60f851c1ad234445de8ed8b7d2e17d825c6e384ecf9679e8ec9b50daf205",
+    "policyRelativePath": "WORKFLOWS/agng-sector11-dual-host-mirror-fabric-v1.0.0/config/policy.v1.0.json",
+    "policySha256": "f3fb7c8a0b5d0d859a4f1625aced477d61e876e01c97972122d5506abbb578c5",
+    "agentsReadFirstSha256": "9406c1da50b3981507d480e5d52ef6dec220f55ab1dcf10655e6d661c136a617",
+    "activationStatus": "PACKAGE_VERIFIED_CANDIDATE_NOT_ACTIVE",
+    "boundTopology": null,
+    "activationRecord": null,
+    "auditFailClosed": {
+      "path": ".agng/inbox/a0/G0_TO_A0_SECTOR11_AUDIT_ONLY_FAIL_CLOSED.20260825T1135Z.v1.json",
+      "sha256": "4f958dafd28b081127184ffe314004d3eb729d9aae4990fbfd274b1c06e9b952"
+    }
+  },
+  "roleMap": {
+    "liveTriadMapRelativePath": ".agentastic/role-map.v5-triad.json",
+    "liveTriadMapSha256": "96b13287d4be66bd70b90237f26780289b983f2aabddb829a5c7ef0c06ebc13e",
+    "status": "CURRENT_TRIAD_SOURCE_TOPOLOGY",
+    "terminalUuidsInFile": [],
+    "sixChildrenInFile": false,
+    "roleMapLatestPathFile": ".agentastic/role-map-LATEST.path",
+    "roleMapLatestPathSha256": "792869d5e83a4bc9da72e93783f23d681bbe165179dbb09e0404275f21c88393",
+    "roleMapLatestPathPointsTo": "/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/.agentastic/role-map.v4.json",
+    "roleMapLatestPathStale": true,
+    "didNotFollowAsBindSource": true,
+    "historicalV4RelativePath": ".agentastic/role-map.v4.json",
+    "historicalV4Sha256": "8efc2734df2d35c9f9103db8cf3b9631be31f1f4c108ee5eed7018e623a102c5"
+  },
+  "pairs": [
+    {
+      "logicalId": "A0",
+      "mini": "MINI/A0",
+      "air": "AIR/A0",
+      "miniTerminal": {
+        "terminalId": "A13C28C4-8C65-43ED-9842-F693D31FDF47",
+        "observedTitle": "AGNG-A0-EXEC setup",
+        "bindingStatus": "OBSERVED_LIVE_NOT_SECTOR11_BOUND",
+        "workspaceId": "B092552C-B715-40D9-9B3F-7C86235D2BCC",
+        "worktreePath": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2"
+      },
+      "airTerminal": {
+        "terminalId": null,
+        "bindingStatus": "PARKED_AIR_HOST_BINDING_REQUIRED"
+      }
+    },
+    {
+      "logicalId": "C0",
+      "mini": "MINI/C0",
+      "air": "AIR/C0",
+      "miniTerminal": {
+        "terminalId": "6C4A3432-B257-4EF3-AFBC-7F3731AC5AFD",
+        "observedTitle": "AGNG-C0-EXEC",
+        "bindingStatus": "OBSERVED_LIVE_NOT_SECTOR11_BOUND",
+        "workspaceId": "B092552C-B715-40D9-9B3F-7C86235D2BCC",
+        "worktreePath": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2"
+      },
+      "airTerminal": {
+        "terminalId": null,
+        "bindingStatus": "PARKED_AIR_HOST_BINDING_REQUIRED"
+      }
+    },
+    {
+      "logicalId": "G0",
+      "mini": "MINI/G0",
+      "air": "AIR/G0",
+      "miniTerminal": {
+        "terminalId": "40B5979C-1626-4720-ACC8-4AC80810F60C",
+        "observedTitle": "AGNG-G0-EXEC",
+        "bindingStatus": "OBSERVED_LIVE_NOT_SECTOR11_BOUND",
+        "workspaceId": "B092552C-B715-40D9-9B3F-7C86235D2BCC",
+        "worktreePath": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2"
+      },
+      "airTerminal": {
+        "terminalId": null,
+        "bindingStatus": "PARKED_AIR_HOST_BINDING_REQUIRED"
+      }
+    }
+  ],
+  "children": {
+    "rule": "UNCHANGED_SECTOR11_BIND_OR_PARK",
+    "thisOverlayDoesNotBindOrWakeChildren": true,
+    "observedLiveMiniTitlesNotBoundByThisOverlay": [
+      {"logicalIdFromTitle": "A1", "terminalId": "5A86AB5E-7E54-4F2B-AAA2-1D5E124ADE2B"},
+      {"logicalIdFromTitle": "A3", "terminalId": "88B7AE21-610C-45C1-8F73-71DCAFF1B132"},
+      {"logicalIdFromTitle": "C1", "terminalId": "2F92BD3D-B8FC-4CFB-81B3-09570B064ACD"},
+      {"logicalIdFromTitle": "C2", "terminalId": "FEF3133A-F8AF-48A5-8691-9163500BF8F7"},
+      {"logicalIdFromTitle": "G1", "terminalId": "1D7F30B9-D4E6-4A5B-AF47-FB5AD7DDC474"},
+      {"logicalIdFromTitle": "G4", "terminalId": "1F64D332-A5BF-49D3-827E-FB2CCDA663CF"}
+    ]
+  },
+  "installerSession": {
+    "isOneOfSixRoots": false,
+    "terminalId": "312F8EB7-4894-4563-B5DF-38515E541BC3",
+    "workspaceId": "B092552C-B715-40D9-9B3F-7C86235D2BCC",
+    "instancePid": 654,
+    "grokAgent": true,
+    "aenRootIdSet": false,
+    "note": "Trusted Mini project-root Agentastic session used to install the overlay. Identity is not inferred as MINI/G0 from provider brand."
+  },
+  "airAuthority": {
+    "aenRoot": false,
+    "canonicalWrite": false,
+    "publish": false,
+    "approve": false,
+    "deploy": false,
+    "externalEffect": false
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "candidate": {
+    "bytes": 7608,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.0/web-bad358c6635e55093ca2da5c29ee9549/candidate.final.json",
+    "sha256": "a46b3ec6eeb02548c92fa1e6c079a652a1b93b23fb00529d90a6d877069a2b9e"
+  },
+  "raw": {
+    "bytes": 12070,
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/GENERATIONS/RLDLOMLAN/studio-v1.3.0/web-bad358c6635e55093ca2da5c29ee9549/audit.0.raw.json",
+    "sha256": "edd84a1c989dbc3bacdcb3694770cf3615737185ffd86b5a4d0bdf2f49d55334"
+  },
+  "review": {
+    "avoids_truth_promotion": true,
+    "decision": "REVISE",
+    "grounded": false,
+    "issues": [
+      "counterpressure: the paraphrase of D1Q053 leaves out 'about these three registers'. That widens the source's object from what the corpus says about the para-real, the mixed and the real to everything the corpus says.",
+      "counterpressure: the paraphrase of D1Q053 leaves out the condition 'once their semantic relations are treated as a system'. That turns a conditional aim into an unconditional one, so a source qualification is lost.",
+      "counterpressure: D1Q053 comes from section 2 of the questionnaire (the primary question), not from section 3 (the final deliverable). The hedged link to the deliverable is acceptable, but the claim should say that the framing describes the run's object."
+    ],
+    "per_claim": [
+      {
+        "claim_id": "summary",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q054 says 'The final deliverable is Generations, produced as a structured series of' the seven listed forms, followed by 'This is not to be written as a monograph.' D1Q055 says 'Nevertheless, the completed body should collectively attain' monograph-level density, evidentiary sufficiency, internal architecture and breadth. The summary repeats the list exactly. It rightly notes that the source says 'final', not 'next'. It frames 'rule out the monograph as a written form' with 'seems', and it keeps the 'collectively' and 'completed body' contrast. The span containing these quotes is the AGNG2 owner questionnaire in the cited D1 path, so the attribution is correct.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.0",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q054 states 'The final deliverable is Generations, produced as a structured series of: aphorisms, aporias, metas, claims, protected voids, generated voids, short essays.' The claim restates the subject (final deliverable), what it is (Generations) and the full seven-item list faithfully, adding nothing and dropping nothing. The quote is from the questionnaire span in the cited D1 path.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "claims.1",
+        "grounded": true,
+        "issues": [],
+        "rationale": "D1Q054 contains 'This is not to be written as a monograph.' D1Q055 contains 'Nevertheless, the completed body should collectively attain the conceptual density, evidentiary sufficiency, internal architecture, and breadth of a monograph.' The claim keeps the negation, the 'nevertheless' contrast, the word 'collectively', 'completed body' as the subject, the 'should' and all four named qualities. It is a faithful attributed paraphrase of the D1 questionnaire span.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "alternative",
+        "grounded": true,
+        "issues": [],
+        "rationale": "The claim rests on D1Q055's 'the completed body should collectively attain' and D1Q054's 'not to be written as a monograph'. It is marked as a different reading ('On this reading'). It reads 'collectively' as applying the standard to the whole body rather than to each item, which is a plausible bounded interpretation. It ends by noting that the passage does not say whether individual items carry their own standard, which matches the truncated quote. It does not contradict the source's roles or conditions.",
+        "source_attribution_correct": true
+      },
+      {
+        "claim_id": "counterpressure",
+        "grounded": false,
+        "issues": [
+          "The paraphrase drops 'about these three registers' from D1Q053, which widens the catalogue's object to everything the corpus says.",
+          "The paraphrase drops the condition 'once their semantic relations are treated as a system', so a conditional aim becomes an unconditional one.",
+          "The claim does not say that D1Q053 describes the run's object (section 2), not the deliverable section."
+        ],
+        "rationale": "D1Q055 ends with 'It should contain enough arti', which supports the statement that the window breaks off mid-sentence; 'may be missing' is properly hedged. D1Q053, however, reads 'not simply to catalogue what the corpus already says about these three registers, but to discover what the corpus makes possible to ask once their semantic relations are treated as a system.' The claim gives this as 'not simply to catalogue what the corpus already says, but to discover what the corpus makes it possible to ask'. That drops the three-register restriction and the systemic condition, which changes both the object and the condition of the quoted statement. Because a qualification is lost and the scope is widened, this clause does not faithfully keep the quoted relationship.",
+        "source_attribution_correct": true
+      }
+    ],
+    "preserves_qualifications": false,
+    "rationale": "I checked all eight selected windows. Seven are copies of retrieve_asrr code and do not support any claim; the draft's limitations say so. The only substantive source is span S70c6adcca04d0a5c6af83baf, in the D1 rollout jsonl. That span holds the AGNG2 owner questionnaire, so the questionnaire is correctly identified as content within that path.\n\n- summary, claims.0, claims.1 and alternative are supported by D1Q054 and D1Q055. Those quotes cover: Generations as the 'final' deliverable; the seven listed forms; 'This is not to be written as a monograph'; and 'Nevertheless ... collectively attain' monograph-level density, evidentiary sufficiency, internal architecture and breadth. The draft keeps the contrast between these two statements and correctly ties the collective standard to 'the completed body'.\n- The inference claims are hedged ('seems', 'On this reading') and stay within the quotes.\n- counterpressure accurately reports that the text is cut off mid-sentence. However, its paraphrase of D1Q053 drops the restriction to 'these three registers' and the condition 'once their semantic relations are treated as a system'. This widens the scope and removes a qualification, so the claim does not fully preserve the quoted relationship. REVISE is required."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agng.local/schemas/sector12/spark-candidate.v1.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "candidateId", "queryId", "createdAtUtc", "status", "content", "contentSha256", "evidenceChunkIds", "provenance", "boundaries", "candidateSha256"],
+  "properties": {
+    "schemaVersion": { "const": "1.0" },
+    "documentClass": { "const": "SECTOR12_SPARK_CANDIDATE" },
+    "candidateId": { "type": "string", "pattern": "^spark_[0-9a-f]{32}$" },
+    "queryId": { "type": "string", "pattern": "^qry_[0-9a-f]{32}$" },
+    "status": { "const": "PROPOSED_NOT_CANONICAL_NOT_APPROVED" },
+    "content": { "type": "string", "minLength": 1 },
+    "contentSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "evidenceChunkIds": { "type": "array", "minItems": 2, "uniqueItems": true, "items": { "type": "string", "pattern": "^chunk_[0-9a-f]{32}$" } },
+    "provenance": { "type": "array", "minItems": 2, "items": { "type": "object" } },
+    "boundaries": { "type": "object" }
+    ,"candidateSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$", "description": "Digest of the canonical candidate record before this digest field is attached." }
+  }
+}

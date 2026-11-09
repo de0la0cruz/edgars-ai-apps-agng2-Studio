@@ -1,0 +1,68 @@
+{
+  "workflow": {
+    "title": "Sector 9 v1.0.7 A4/B3 installed-closure source successor",
+    "intent": "Create and independently audit one immutable v1.0.7 source successor from manifest-sealed v1.0.5. Add exact canonical peer-registry receipt binding and one root-bound fixed three-case rollback-lineage regression runner. This embedded source workflow grants no install, restart, runtime lease, provider wake, preferred-transport promotion, or external effect."
+  },
+  "work_orders": [
+    {
+      "key": "sector9-v107-a4-b3-source-closure",
+      "title": "Implement, source-freeze, and independently audit the bounded v1.0.7 source closure",
+      "allocation_mode": "OWNER_ONLY",
+      "receipt_quorum": 2,
+      "waves": [
+        {
+          "ordinal": 1,
+          "title": "C0 bounded implementation and immutable source freeze",
+          "lanes": [
+            {"key": "c0-implementation-source-freeze", "title": "C0 repair implementer and source freezer"}
+          ],
+          "tasks": [
+            {
+              "key": "sector9-v107-c0-implementation-source-freeze",
+              "lane": "c0-implementation-source-freeze",
+              "title": "Implement and freeze the exact v1.0.7 A4/B3 source closure",
+              "description": "Verify immutable v1.0.5 manifest 81b689ec276cabb44c2ed46e6a347abd2c78192af7c53876d2f3f08c92aea7e1. Add peerRegistrySha256 over exact canonical peer-registry bytes, strict post-write regular single-link reread and card/public-key binding, and one installed-path runner exposing exactly the three ordered rollback-lineage cases. Preserve the existing pre-lease-health entrypoint and protocol. Run npm test and npm run verify without dependency installation and freeze exact changed-file digests. Do not submit, install, restart, open leases, invoke a provider, promote preferred transport, or perform an external effect.",
+              "preferred_root": "C0",
+              "risk": "LOCAL_HIGH",
+              "receipt_quorum": 2,
+              "depends_on": [],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.5-rollback-lineage-freshness-successor", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.10-live-v107-predecessor-binding-successor", "mode": "WRITE"},
+                {"resource": "artifact:sector9-v105-source-freeze", "mode": "READ"},
+                {"resource": "process:sector9-v107-package-tests", "mode": "EXECUTE"},
+                {"resource": "artifact:sector9-v107-c0-source-freeze", "mode": "WRITE"}
+              ]
+            }
+          ]
+        },
+        {
+          "ordinal": 2,
+          "title": "A0 independent exact-byte and fail-closed audit",
+          "lanes": [
+            {"key": "a0-independent-source-audit", "title": "A0 independent repair auditor"}
+          ],
+          "tasks": [
+            {
+              "key": "sector9-v107-a0-independent-source-audit",
+              "lane": "a0-independent-source-audit",
+              "title": "Independently audit the immutable v1.0.7 source successor",
+              "description": "After C0 source-freeze closes, independently verify the v1.0.5 and v1.0.7 manifests, exact changed-file allowlist, peer-registry receipt binding, post-write strict reread, and fixed three-case runner. Run npm test and npm run verify without dependency installation. This is the one designated semantic audit for this exact source tuple; peers provide transport receipts only. Publish an A0 audit receipt or typed non-success without mutating source or live runtime.",
+              "preferred_root": "A0",
+              "risk": "LOCAL_LOW",
+              "receipt_quorum": 2,
+              "depends_on": ["sector9-v107-c0-implementation-source-freeze"],
+              "scopes": [
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.5-rollback-lineage-freshness-successor", "mode": "READ"},
+                {"resource": "fs:/Users/edgardelacruz/Desktop/Codex/2026-07-13/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-sector9-agent-peer-fabric-v1.0.9-verifier-consistent-current-binding-successor", "mode": "READ"},
+                {"resource": "artifact:sector9-v107-c0-source-freeze", "mode": "READ"},
+                {"resource": "process:sector9-v107-a0-package-tests", "mode": "EXECUTE"},
+                {"resource": "artifact:sector9-v107-a0-source-audit", "mode": "WRITE"}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

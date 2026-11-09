@@ -1,0 +1,110 @@
+{
+  "schema": "agng.owner-survey.documentation-preparation.v1",
+  "documentClass": "DOCUMENTATION_PREPARATION_RECEIPT_NOT_RUNTIME",
+  "createdAtUtc": "2026-10-11T12:51:32.272Z",
+  "createdBy": "Codex documentation author",
+  "decision": "SURVEY_PREPARED_RESEARCH_DISCOVERY_ONLY_RUNTIME_NOT_STARTED",
+  "packageRoots": [
+    "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/WORKFLOWS/agng-situationship-owner-survey-20261011",
+    "/Users/edgardelacruz/Library/Mobile Documents/com~apple~CloudDocs/AGNG_Situationship_Owner_Survey_20261011"
+  ],
+  "files": [
+    {
+      "path": "OWNER_SEED.txt",
+      "bytes": 606,
+      "sha256": "840753f97561a342083d0c629e2aed7826af63bf4248aa299c6a7ec7b3a41bcd"
+    },
+    {
+      "path": "OWNER_SURVEY.txt",
+      "bytes": 18123,
+      "sha256": "0d9992986920d47c4f4b310d7c1776d1c25baf8eaebd0e9ab663ffe3156ae888"
+    },
+    {
+      "path": "RESEARCH_PREPARATION.txt",
+      "bytes": 13274,
+      "sha256": "ac884f592dc6a0cd7ca051315edbcb085152a214f219293ad2b83cc8e9817d11"
+    },
+    {
+      "path": "RUNTIME_AND_AUDIT_PLAN.txt",
+      "bytes": 7202,
+      "sha256": "517d09cda4839f49da2825e304a881315268d4c37463cd08929c031bc9b79160"
+    },
+    {
+      "path": "SOURCE_RECORD_TEMPLATE.json",
+      "bytes": 1280,
+      "sha256": "78199f287aea77592bd8a5c657a9c5f229166694e4048e6f2d20c748273bedbd"
+    }
+  ],
+  "preservedOperationalPins": {
+    "WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/docs/CERG_RASE_LDLOMLAN_HARNESS_MEMBRANE_INTEGRATION_BLUEPRINT.v3.1.md": "0171b572e4e49a92deb2ce29b226847387c0b773bb2ccfb96398210f87a5e7e5",
+    "WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/docs/CERG_RASE_LDLOMLAN_HARNESS_MEMBRANE_INTEGRATION_BLUEPRINT.v2.5.md": "5e36fa47d564829f942d62bc04452f2e068df173d7ecd8636bc043370660acac",
+    "WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/receipts/G0_RUNTIME_SELECTION_AUDIT_BIND.20260929T184022Z.v1.json": "613de6dff4ca652c43b0ac1166c3b71b6776786fd9595e171c9a0d13b25e2efd",
+    "knowledge/corpus/source-archive.v1.json": "b60cd2e34a185dfa2de10c4d1c254c8ca58f8b5a6f0697ec22349e06c7287bc9",
+    "WORKFLOWS/agng-sector13a-rldlomlan-generation-routing-v1.0.0/BIND.HOST.json": "89dd9fb0c1d5e20b57370b02fc4ed6bd5e99a6c72d181a85e62e7a1370318e9c"
+  },
+  "inputBasis": "Final Owner survey and separate execution directives in current conversation; repeated versions deduplicated",
+  "readOnlyPreflight": {
+    "aenCallerRoot": "C0",
+    "epoch": {
+      "epoch_id": "epoch_local_20260813_9cb592af",
+      "fence": 1,
+      "status": "CURRENT"
+    },
+    "triadState": "NOT_GREEN",
+    "currentRoots": [
+      {
+        "root_id": "A0",
+        "current_at_audit_time": false,
+        "last_attested_at": "2026-10-06T16:19:32.185Z"
+      },
+      {
+        "root_id": "C0",
+        "current_at_audit_time": false,
+        "last_attested_at": "2026-10-09T18:44:16.906Z"
+      },
+      {
+        "root_id": "G0",
+        "current_at_audit_time": false,
+        "last_attested_at": "2026-10-07T11:50:59.603Z"
+      }
+    ],
+    "graphify": "UNAVAILABLE_UNDER_CONFIGURED_SIZE_CAP",
+    "observedRuntimeStop": "STOP_THIS_AUDIT_BOUND_RUNTIME_SELECTION_NOT_DEFINED"
+  },
+  "checks": {
+    "documentationCopiesByteIdentical": true,
+    "ownerSeedParagraphs": 8,
+    "sourceRecordTemplateJsonParsed": true,
+    "requiredScopeMarkersPresent": true,
+    "listedOperationalPinsUnchanged": true
+  },
+  "coverage": {
+    "ownerSeedPreserved": true,
+    "corpusPhilosophicalBodiesReviewed": 0,
+    "externalPassageRecordsReviewed": 5,
+    "externalRecordsUnresolved": 2,
+    "admittedSources": 0,
+    "fullResearchOutputProduced": false,
+    "generationEntriesProduced": 0,
+    "comprehensiveResearchComplete": false
+  },
+  "status": {
+    "passClaimed": false,
+    "green": false,
+    "live": false,
+    "admitted": false,
+    "integrated": false,
+    "canonical": false,
+    "independentAuditCompleted": false,
+    "runtimeStarted": false,
+    "engineStarted": false,
+    "taskClaimed": false,
+    "ledgerWritten": false,
+    "sourceMutated": false,
+    "graphMutated": false,
+    "providerCliCalled": false,
+    "icloudRemoteSyncVerified": false
+  },
+  "nextExact": "OWNER_REVIEW_PREPARED_SCOPE_THEN_ESTABLISH_RUN_SPECIFIC_ADMISSION_OR_EXPLICIT_DIRECT_FALLBACK",
+  "limitation": "This is a local documentation receipt, not an AEN ExecutionReceipt, task completion, source admission, independent audit, or a new runtime selection."
+}

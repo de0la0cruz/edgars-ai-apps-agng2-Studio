@@ -1,0 +1,28 @@
+{
+  "elapsed_seconds": 24.08,
+  "finish_reason": "stop",
+  "max_tokens": 4096,
+  "memory": {
+    "active_after_bytes": 54,
+    "active_before_bytes": 8,
+    "cache_after_bytes": 0,
+    "peak_bytes": 20966664244
+  },
+  "model": {
+    "license": "apache-2.0",
+    "local_only": true,
+    "manifest_sha256": "307316f8924445c8e3a8b99a8a51e6164e357855f39c797745faacd22457ea14",
+    "path": "/Users/edgardelacruz/Desktop/agng2/agng2 Studio/runtime/studio-models/qwen3-32b-mlx-4bit",
+    "quantization": "4bit",
+    "repo_id": "Qwen/Qwen3-32B-MLX-4bit",
+    "revision": "ceb4c4aad0164033af0c8dd37a0641693d0d6321"
+  },
+  "seed": 3,
+  "text": "```json\n{\n  \"summary\": {\n    \"evidence_ids\": [\n      \"D1Q001\",\n      \"D2Q003\"\n    ],\n    \"kind\": \"PARAPHRASE\",\n    \"text\": \"The first document discusses the parser as a theoretical instrument, and the second document addresses the fusion of multiple surfaces, emphasizing the challenges and assumptions in textual analysis.\"\n  },\n  \"claims\": [\n    {\n      \"evidence_ids\": [\n        \"D1Q001\",\n        \"D1Q004\",\n        \"D1Q006\"\n      ],\n      \"kind\": \"INFERENCE\",\n      \"text\": \"The first document describes the parser as an instrument with no way to state its own theory, and the census is the only public form of that theory, read as counts and believed as structure.\"\n    },\n    {\n      \"evidence_ids\": [\n        \"D2Q003\",\n        \"D2Q004\",\n        \"D2Q010\"\n      ],\n      \"kind\": \"INFERENCE\",\n      \"text\": \"The second document discusses how four surfaces are fused because four were available, and the generated is kept disjoint from the given by path and by proof.\"\n    }\n  ],\n  \"alternative\": {\n    \"evidence_ids\": [\n      \"D1Q011\",\n      \"D2Q007\"\n    ],\n    \"kind\": \"INFERENCE\",\n    \"text\": \"An alternative view is that these aphorisms could be interpreted as highlighting the limitations of automated parsing and the need for careful handling of textual evidence rather than advocating for structured methods.\"\n  },\n  \"counterpressure\": {\n    \"evidence_ids\": [\n      \"D1Q011\",\n      \"D2Q011\"\n    ],\n    \"kind\": \"INFERENCE\",\n    \"text\": \"The documents themselves caution against assuming that precision in position or rank equates to truth or accuracy, highlighting the distinction between inference and evidence.\"\n  },\n  \"limitations\": [\n    \"The documents do not address how to handle ambiguous or contradictory evidence when multiple interpretations are possible.\",\n    \"They do not provide explicit guidance on the practical implementation of their theoretical principles.\",\n    \"The distinction between instrument and inference remains abstract without concrete examples.\",\n    \"The documents assume a reader already familiar with the technical terms and concepts used.\"\n  ]\n}\n```",
+  "token_usage": {
+    "completion_tokens": 499,
+    "prompt_tokens": 11022,
+    "total_tokens": 11521
+  },
+  "unloaded": true
+}

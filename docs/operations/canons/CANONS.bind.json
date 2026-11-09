@@ -1,0 +1,49 @@
+{
+  "schema": "agng.canons.bind/1.0",
+  "role": "AUTHORITY",
+  "at": "2026-09-13T18:16:33.048Z",
+  "canons": [
+    {
+      "name": "RLDLOMLAN.EXPANSION.CANON.v1.md",
+      "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/docs/operations/canons/RLDLOMLAN.EXPANSION.CANON.v1.md",
+      "sha256": "631f661514df09289411e0125b19301849bd00e5cd5572b747947b88fad397f1",
+      "courier": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.context/ax/RLDLOMLAN.EXPANSION.CANON.v1.md"
+    },
+    {
+      "name": "CERG.SEVEN_MODULES.CANON.v1.md",
+      "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/docs/operations/canons/CERG.SEVEN_MODULES.CANON.v1.md",
+      "sha256": "f90ec33620ea84e756afbdd5300ed787db091e702c209ac5a1987aefc4741a42",
+      "courier": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.context/ax/CERG.SEVEN_MODULES.CANON.v1.md"
+    },
+    {
+      "name": "CERG_RASE_LDLOMLAN.COMPLETE_NAME.CANON.v1.md",
+      "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/docs/operations/canons/CERG_RASE_LDLOMLAN.COMPLETE_NAME.CANON.v1.md",
+      "sha256": "2d2c47347b1cd25275948061c6e92d81f55c311183f0e39a6f7cbe6b7e3c4c91",
+      "courier": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.context/ax/CERG_RASE_LDLOMLAN.COMPLETE_NAME.CANON.v1.md"
+    },
+    {
+      "name": "AGNG_RLDLOMLAN_RASE_CERG_NOMENCLATURE_CANON.v1.md",
+      "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/docs/operations/canons/AGNG_RLDLOMLAN_RASE_CERG_NOMENCLATURE_CANON.v1.md",
+      "sha256": "b5ac2041bd1e95fd7e6237b7b9601f9f325cfdbe3417efb83319943a0301e1d7",
+      "courier": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.context/ax/AGNG_RLDLOMLAN_RASE_CERG_NOMENCLATURE_CANON.v1.md"
+    },
+    {
+      "name": "LDLOMLAN_WRITE_FORWARD_PARALLEL_CERG.CANON.v1.md",
+      "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/docs/operations/canons/LDLOMLAN_WRITE_FORWARD_PARALLEL_CERG.CANON.v1.md",
+      "sha256": "8aeca7600d3710089bed8496304ccc5a638b18ddf774b89c26c737cd275a1795",
+      "courier": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.context/g0/LDLOMLAN_WRITE_FORWARD_PARALLEL_CERG.CANON.v1.md"
+    },
+    {
+      "name": "SHARED_SOURCE_ARCHIVE.CANON.v1.md",
+      "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/docs/operations/canons/SHARED_SOURCE_ARCHIVE.CANON.v1.md",
+      "sha256": "3935c0285fd82ce30c9535d65c99820554c776bdf91d2ca9a69c2cc079813050",
+      "courier": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.context/capp0/source-archive-canon-20260913T181633Z/SHARED_SOURCE_ARCHIVE.CANON.v1.md"
+    },
+    {
+      "name": "source-archive.v1.json",
+      "path": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/knowledge/corpus/source-archive.v1.json",
+      "sha256": "b9b521dde28a4619c936792572f30c5290d66aa8655c27a9fd88aeab8d65d9a0",
+      "courier": "/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/.context/capp0/source-archive-canon-20260913T181633Z/source-archive.v1.json"
+    }
+  ]
+}

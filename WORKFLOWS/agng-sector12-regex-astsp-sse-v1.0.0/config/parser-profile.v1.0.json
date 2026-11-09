@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0",
+  "documentClass": "SECTOR12_PARSER_PROFILE",
+  "markdownAndText": {
+    "engine": "agng-portable-markdown-astsp-v1",
+    "commonMarkConformant": false,
+    "supported": [
+      "headings",
+      "frontmatter",
+      "fenced_code",
+      "paragraphs",
+      "blockquotes",
+      "list_items",
+      "typed_statements",
+      "explicit_bracket_relations"
+    ]
+  },
+  "fullCommonMarkAdapter": {
+    "recommended": "remark-parse/mdast",
+    "status": "OPTIONAL_HOST_INTEGRATION"
+  },
+  "sourceCodeAdapter": {
+    "recommended": "Tree-sitter through the existing packages/document-processing boundary; ast-grep for reviewed structural queries and rewrites",
+    "status": "HOST_LANGUAGE_BINDING_REQUIRED",
+    "regexFallbackAllowed": false
+  }
+}

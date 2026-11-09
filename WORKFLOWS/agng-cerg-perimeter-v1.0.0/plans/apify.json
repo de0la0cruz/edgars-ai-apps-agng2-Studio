@@ -1,0 +1,26 @@
+{
+  "schema": "cerg.perimeter.fixture-plan.v1",
+  "scope": "OFFLINE_FIXTURE_ONLY",
+  "request_ref": {
+    "path": "requests/apify.json",
+    "sha256": "b00b9951407f07eb822bea8ae276aaff2537854f67dd39016d648c120db87b84",
+    "bytes": 968
+  },
+  "request_id": "fixture-apify",
+  "integration": "APIFY",
+  "operation": "FREEZE_CANDIDATE",
+  "fixture_ref": {
+    "path": "fixtures/apify.json",
+    "sha256": "3dba5ccfefa6f75420488048e3299cc1a579593f7c356c52c6eb75ce38d1b990",
+    "bytes": 642
+  },
+  "expires_at": "2099-01-01T00:00:00Z",
+  "effects": {
+    "network": 0,
+    "filesystem": 0,
+    "core": 0
+  },
+  "green": false,
+  "live": false,
+  "plan_sha256": "17851d9b802ffab724f48e06563b9c90251925f1e672f747987eb39d8920fa90"
+}

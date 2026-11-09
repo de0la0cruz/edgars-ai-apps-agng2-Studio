@@ -1,0 +1,315 @@
+{
+  "schema_version": "1.0.0",
+  "document_class": "PACKAGE_MANIFEST",
+  "manifest_id": "C0_CURSOR_GROK_THREE_PAIR_CUSTODY_SUCCESSOR_ADDENDUM_V1",
+  "package_name": "C0_CURSOR_GROK_THREE_PAIR_CUSTODY_SUCCESSOR_ADDENDUM_v1",
+  "generated_at_utc": "2026-08-10T23:42:14Z",
+  "status": "SCHEMA_SOURCE_PASS_NOT_LIVE_AUTHORITY",
+  "analysis_only": true,
+  "schema_source_only": true,
+  "live_authority_or_execution_granted": false,
+  "activation_requires_actual_current_direct_owner_authority_guards_and_committed_live_registry_cas_records": true,
+  "raw_secret_or_credential_count": 0,
+  "live_external_effect_authority_count": 0,
+  "strict_handshake_sequence": [
+    "CLAUDE_CURSOR",
+    "CURSOR_CODEX",
+    "CURSOR_GROK"
+  ],
+  "later_pair_or_party_permitted": false,
+  "live_custody_mode": "ACTIVE_STANDBY_ONLY",
+  "frozen_source_inventory_count_before_sidecars": 27,
+  "markdown_source_count": 6,
+  "json_source_count": 21,
+  "non_template_source_document_count": 9,
+  "local_template_source_count": 18,
+  "required_detached_source_sidecar_count": 7,
+  "required_detached_source_sidecar_paths": [
+    "00_OWNER_Comprehensive_Three_Pair_Ratification_and_Execution_Addendum.v1.md.sha256",
+    "00_OWNER_FULL_CONTEXT_THREE_PAIR_SCHEMA_ACTIVATION_WORK_ORDER.v1.md.sha256",
+    "Base_Two_Pair_Import_and_Delta_Coverage_Matrix.v1.md.sha256",
+    "C0_Cursor_Grok_Third_Handshake_and_Three_Pair_Custody_Successor.v1.md.sha256",
+    "Current_Cursor_Grok_Integration_Notes.v1.md.sha256",
+    "README.md.sha256",
+    "work_order/FULL_CONTEXT_THREE_PAIR_SCHEMA_ACTIVATION_WORK_ORDER.v1.json.sha256"
+  ],
+  "payload_entry_count": 34,
+  "payload_total_bytes": 1424939,
+  "payload_aggregate_input_format": "<sha256><two spaces><byte_count><two spaces><relative_path><LF>, entries sorted by relative_path",
+  "payload_aggregate_sha256": "50f29edd99ed6248a1f2c5b8ebdbf0b8b4b5f962dbd8d532b93c902ee7d5f694",
+  "detached_checksum_byte_format": "<lowercase_sha256><two spaces><same_directory_target_basename><LF>",
+  "self_reference_policy": "PACKAGE_MANIFEST.v1.json and PACKAGE_MANIFEST.v1.json.sha256 are excluded from the payload aggregate; the external archive and its sidecar are also excluded.",
+  "sealed_base_anchors": {
+    "package_manifest_sha256": "7a7d8197f9f6cbb477286ad2d7bf2a0d3c6e3184e4c4d81e4a893406e957bb20",
+    "payload_aggregate_sha256": "d979c5e62fd302efc230c3a4c1b92a954781dc0f8f67ddf2af98df9f73eeb630",
+    "archive_sha256": "6b9701bf43d1714a1a69b01a2c0c905d02f5debb3d089173b0b6cd87ea7b3d0c",
+    "source_inventory_sha256": "5211028af1cbff833d6b69c84580d22276353f83dbf6acd9934e3b07d9575f14",
+    "template_inventory_sha256": "5768385c0a6bf3c47594fb474410b2bca64f939347a83cef235d5e42115acb5f",
+    "base_must_remain_byte_identical": true,
+    "base_live_authority_import_count": 0
+  },
+  "live_schema_closure": {
+    "specialized_successor_class_count": 41,
+    "identity_admitted_support_class_count": 14,
+    "successor_only_class_count": 13,
+    "exact_union_class_count": 68,
+    "sets_pairwise_disjoint": true,
+    "compiled_live_class_set_sha256": "227a007c7e0ef5b3a1beb18babbddeb11cada7098959239cc6bc277835ea9043",
+    "work_order_live_class_count": 0,
+    "work_order_source_is_outside_the_68_class_set": true,
+    "schema_identity_is_record_issuance_authority": false
+  },
+  "frozen_source_anchors": {
+    "schema_specialization_map_sha256": "3b26065ded10e4986c0e4653dd9f50779b9fa280ed0980f77e37528b8038766c",
+    "human_activation_work_order_sha256": "cdfff546ea5c0357e3f70162950ae46bf13f52af85ac64ab2970b007fe39f40e",
+    "machine_activation_work_order_sha256": "92d0fc18436c800a0c37e8f2ddfb23c68b81153ad549eb04386d234ab7b063c2",
+    "owner_successor_intent_template_sha256": "c027f6a9d1c8afa34290ef6aa7b49422c098107801a47f186b26596d3e16678d",
+    "program_policy_template_sha256": "49b7755fdc3168b7e8466263c431223e8ae4e4b4ded7b52d333f7dc524bf6894",
+    "runtime_activation_template_sha256": "253943c7ab3bb18ec728a951fa8fd16a9095adf9da3dc5c70ca2edd5d6ce98d5",
+    "terminal_template_sha256": "e641a47d510d2217f5ffe39ecd9ef15712dc342700bf129ba2b55ef51a60e7f4",
+    "cursor_grok_share_template_sha256": "ea266c396dc1d63a685db493c9717d6cd1ee5e349e5e798c265b579cb000ba87"
+  },
+  "archive_contract": {
+    "manifest_sidecar_path": "PACKAGE_MANIFEST.v1.json.sha256",
+    "external_archive_path": "../C0_CURSOR_GROK_THREE_PAIR_CUSTODY_SUCCESSOR_ADDENDUM_v1.tar.gz",
+    "external_archive_sidecar_path": "../C0_CURSOR_GROK_THREE_PAIR_CUSTODY_SUCCESSOR_ADDENDUM_v1.tar.gz.sha256",
+    "archive_digest_and_byte_count_are_intentionally_absent_from_this_manifest_to_avoid_self_reference": true,
+    "archive_regular_file_count": 36,
+    "archive_directory_count": 5,
+    "archive_member_symlink_count": 0,
+    "archive_member_hardlink_alias_count": 0,
+    "regular_file_mode": "0644",
+    "directory_mode": "0755",
+    "member_mtime_epoch_seconds": 0,
+    "member_uid": 0,
+    "member_gid": 0,
+    "reference_toolchain": "GNU_tar_1.35__gzip_1.12__GNU_coreutils_sha256sum_9.4",
+    "deterministic_archive_command_from_package_parent": "tar --sort=name --mtime=@0 --owner=0 --group=0 --numeric-owner --format=gnu --mode=u+rwX,go+rX,go-w -cf - C0_CURSOR_GROK_THREE_PAIR_CUSTODY_SUCCESSOR_ADDENDUM_v1 | gzip -n -9 > C0_CURSOR_GROK_THREE_PAIR_CUSTODY_SUCCESSOR_ADDENDUM_v1.tar.gz"
+  },
+  "entries": [
+    {
+      "path": "00_OWNER_Comprehensive_Three_Pair_Ratification_and_Execution_Addendum.v1.md",
+      "role": "owner_ratification_and_execution_addendum",
+      "bytes": 12699,
+      "sha256": "87fbe64c0577cea1df7ea8c18e99f93a1120317690c9b83fdf8edb3754891e49"
+    },
+    {
+      "path": "00_OWNER_Comprehensive_Three_Pair_Ratification_and_Execution_Addendum.v1.md.sha256",
+      "role": "detached_sha256_checksum",
+      "bytes": 142,
+      "sha256": "889f5ee82f70618141cc330ff4fcc5518eca3d88a54f335534f59b344678ccdf"
+    },
+    {
+      "path": "00_OWNER_FULL_CONTEXT_THREE_PAIR_SCHEMA_ACTIVATION_WORK_ORDER.v1.md",
+      "role": "nonauthoritative_full_context_activation_work_order",
+      "bytes": 37303,
+      "sha256": "cdfff546ea5c0357e3f70162950ae46bf13f52af85ac64ab2970b007fe39f40e"
+    },
+    {
+      "path": "00_OWNER_FULL_CONTEXT_THREE_PAIR_SCHEMA_ACTIVATION_WORK_ORDER.v1.md.sha256",
+      "role": "detached_sha256_checksum",
+      "bytes": 134,
+      "sha256": "d00e2ce97688c6565d3835999a2b8f92f3cd822d4de5fbc47b9ef77d7f83d247"
+    },
+    {
+      "path": "Base_Two_Pair_Import_and_Delta_Coverage_Matrix.v1.md",
+      "role": "base_import_and_successor_delta_coverage_matrix",
+      "bytes": 15599,
+      "sha256": "23ccad8eb89dfe7a116bf0a13b66bfbe795d14bc054eeb8797e8fd95798a612e"
+    },
+    {
+      "path": "Base_Two_Pair_Import_and_Delta_Coverage_Matrix.v1.md.sha256",
+      "role": "detached_sha256_checksum",
+      "bytes": 119,
+      "sha256": "206cd86e393321abaa3c0a1937c8d09f92a1cfbeb414c9afafe8a8c2d3bda475"
+    },
+    {
+      "path": "C0_Cursor_Grok_Third_Handshake_and_Three_Pair_Custody_Successor.v1.md",
+      "role": "canonical_three_pair_gap_analysis_and_critical_path",
+      "bytes": 56614,
+      "sha256": "9a1433e1075f1230304c961fa36351774256f77e72873ab5c5ba070ca184921f"
+    },
+    {
+      "path": "C0_Cursor_Grok_Third_Handshake_and_Three_Pair_Custody_Successor.v1.md.sha256",
+      "role": "detached_sha256_checksum",
+      "bytes": 136,
+      "sha256": "f34e93cb13fcd81e5bbb163dc12f2ec5a8b1cf89852f50fd8a76d181ac3e34dd"
+    },
+    {
+      "path": "Current_Cursor_Grok_Integration_Notes.v1.md",
+      "role": "current_cursor_grok_integration_notes",
+      "bytes": 4356,
+      "sha256": "3498ec3913dd5068defa457ffb4b1074c208950d1d3a8a38d37b4331865c6422"
+    },
+    {
+      "path": "Current_Cursor_Grok_Integration_Notes.v1.md.sha256",
+      "role": "detached_sha256_checksum",
+      "bytes": 110,
+      "sha256": "7be6593f883fbecb6fd64cf430afebdb1acf379c939e27f074638bf23af0beee"
+    },
+    {
+      "path": "README.md",
+      "role": "package_use_read_order_and_template_law",
+      "bytes": 9585,
+      "sha256": "4fc960cf0e552df6c9385d1005d3d35e290418128c7dad89d04069fc44efc484"
+    },
+    {
+      "path": "README.md.sha256",
+      "role": "detached_sha256_checksum",
+      "bytes": 76,
+      "sha256": "dafa4e8ddae8060bfda50313e0355c4fa7837cf8e729c6513f9196433c1eac4a"
+    },
+    {
+      "path": "base/SEALED_TWO_PAIR_BASE_IMPORT_MANIFEST.v1.json",
+      "role": "sealed_two_pair_base_import_manifest",
+      "bytes": 19884,
+      "sha256": "40e4facb0da1822be084ca9bdbe52ebf895f0fd4e95e01613728b0f2858b6d32"
+    },
+    {
+      "path": "schemas/THREE_PAIR_SCHEMA_SPECIALIZATION_MAP.v1.json",
+      "role": "exact_semantic_specialization_requirements_map",
+      "bytes": 515116,
+      "sha256": "3b26065ded10e4986c0e4653dd9f50779b9fa280ed0980f77e37528b8038766c"
+    },
+    {
+      "path": "templates/BASE_PACKAGE_DEPENDENCY_VERIFICATION_RECEIPT.template.json",
+      "role": "non_authoritative_fillable_template",
+      "bytes": 10802,
+      "sha256": "891d2b8a1228b9de93951baf11c5578a006bb8ce2f60a191648d4ca92c172501"
+    },
+    {
+      "path": "templates/CURSOR_GROK_CUSTODY_SHARE_ADMISSION_RECEIPT.template.json",
+      "role": "non_authoritative_fillable_template",
+      "bytes": 35995,
+      "sha256": "ea266c396dc1d63a685db493c9717d6cd1ee5e349e5e798c265b579cb000ba87"
+    },
+    {
+      "path": "templates/GROK_EXECUTION_RUNTIME_PREFLIGHT_RECEIPT.template.json",
+      "role": "non_authoritative_fillable_template",
+      "bytes": 80454,
+      "sha256": "62574dc594f0573bd98b4a31cfc9ca086875d4b75711c9ad19e12f655e25f064"
+    },
+    {
+      "path": "templates/GROK_GREEN_BOOK_ADMISSION_RECEIPT.template.json",
+      "role": "non_authoritative_fillable_template",
+      "bytes": 67498,
+      "sha256": "eb30f4df32642c263f53b13ddcc1ce6bfa2b8e2adf1845b0aa2f79aa442b884b"
+    },
+    {
+      "path": "templates/GROK_OPERATIONAL_AUTHORITY_ADMISSION_RECEIPT.template.json",
+      "role": "non_authoritative_fillable_template",
+      "bytes": 47804,
+      "sha256": "e3f78ae5df8ea2491dfb9bd337cd913026a34ba4cd2ec49ef321385e6e151728"
+    },
+    {
+      "path": "templates/GROK_PROVIDER_ROUTE_READINESS_RECEIPT.template.json",
+      "role": "non_authoritative_fillable_template",
+      "bytes": 81753,
+      "sha256": "d4ae631ba446b6f7a861e28836e115df8fc4bd459fb1f7298572e34977710dde"
+    },
+    {
+      "path": "templates/GROK_READONLY_CALIBRATION_EVIDENCE_MANIFEST.template.json",
+      "role": "non_authoritative_fillable_template",
+      "bytes": 75822,
+      "sha256": "9d96a724cbdedc083c932d2d0a5d8cac8c05c4e830f0a4b56e00751a1a80b09c"
+    },
+    {
+      "path": "templates/OWNER_COMPREHENSIVE_THREE_PAIR_RATIFICATION_RECEIPT.template.json",
+      "role": "non_authoritative_fillable_template",
+      "bytes": 22955,
+      "sha256": "193d02bb152830eaa07fb936740b29f406d4446acd8be9cf910d874ed5c67065"
+    },
+    {
+      "path": "templates/OWNER_PAIR_OPERATIONAL_CLOSE_ORDER.template.json",
+      "role": "non_authoritative_fillable_template",
+      "bytes": 8495,
+      "sha256": "81ba03a9d3c73eb859a07d8f2e3aa635e3f59cbb0f2aef80d5ae81233c4080e4"
+    },
+    {
+      "path": "templates/OWNER_PAIR_SEAL_START_ORDER.template.json",
+      "role": "non_authoritative_fillable_template",
+      "bytes": 7931,
+      "sha256": "fbe71bacbb723cde80648ab54fdfb49b69f4650e0f611d6be56c70505524d292"
+    },
+    {
+      "path": "templates/OWNER_THREE_PAIR_PROGRAM_EPOCH_SUCCESSOR_INTENT.template.json",
+      "role": "non_authoritative_fillable_template",
+      "bytes": 47009,
+      "sha256": "c027f6a9d1c8afa34290ef6aa7b49422c098107801a47f186b26596d3e16678d"
+    },
+    {
+      "path": "templates/RESTORED_CAPACITY_ATTESTATION_RECEIPT.template.json",
+      "role": "non_authoritative_fillable_template",
+      "bytes": 69521,
+      "sha256": "358a1998cec476890053602d661fe48b09ee3d8d758c9620af461aaa9b341072"
+    },
+    {
+      "path": "templates/THREE_PAIR_BOUNDED_CUSTODY_TERMINAL_RECEIPT.template.json",
+      "role": "non_authoritative_fillable_template",
+      "bytes": 26454,
+      "sha256": "e641a47d510d2217f5ffe39ecd9ef15712dc342700bf129ba2b55ef51a60e7f4"
+    },
+    {
+      "path": "templates/THREE_PAIR_PROGRAM_CUSTODY_CONTROL_POLICY.template.json",
+      "role": "non_authoritative_fillable_template",
+      "bytes": 35957,
+      "sha256": "49b7755fdc3168b7e8466263c431223e8ae4e4b4ded7b52d333f7dc524bf6894"
+    },
+    {
+      "path": "templates/THREE_PAIR_PROGRAM_RUNTIME_ACTIVATION_RECEIPT.template.json",
+      "role": "non_authoritative_fillable_template",
+      "bytes": 32569,
+      "sha256": "253943c7ab3bb18ec728a951fa8fd16a9095adf9da3dc5c70ca2edd5d6ce98d5"
+    },
+    {
+      "path": "templates/THREE_PAIR_ROLE_AND_CAPACITY_SUCCESSOR_RECEIPT.template.json",
+      "role": "non_authoritative_fillable_template",
+      "bytes": 12117,
+      "sha256": "7524a4cedb0c1f39e4d04841f642cf0f928dc1e67f2ab6182b9c2c1091dfecf1"
+    },
+    {
+      "path": "templates/THREE_PAIR_SCHEMA_SPECIALIZATION_ADMISSION_RECEIPT.template.json",
+      "role": "non_authoritative_fillable_template",
+      "bytes": 24407,
+      "sha256": "e6f5819038b45ebc170fb9471b8b688f6f68467c0a3feda46f181b279774a423"
+    },
+    {
+      "path": "templates/TWO_TO_THREE_PAIR_PROGRAM_EPOCH_TRANSITION_RECEIPT.template.json",
+      "role": "non_authoritative_fillable_template",
+      "bytes": 27703,
+      "sha256": "2e938ad618cab259bc135346b00bd6af9bc2f5cc12dc6db5958822ce16db746e"
+    },
+    {
+      "path": "work_order/FULL_CONTEXT_THREE_PAIR_SCHEMA_ACTIVATION_WORK_ORDER.v1.json",
+      "role": "nonauthoritative_machine_readable_activation_work_order",
+      "bytes": 37693,
+      "sha256": "92d0fc18436c800a0c37e8f2ddfb23c68b81153ad549eb04386d234ab7b063c2"
+    },
+    {
+      "path": "work_order/FULL_CONTEXT_THREE_PAIR_SCHEMA_ACTIVATION_WORK_ORDER.v1.json.sha256",
+      "role": "detached_sha256_checksum",
+      "bytes": 127,
+      "sha256": "da2d1b1361aae29c33319da505f05a09410cdc0498941faf8e3a28c69b9a2df5"
+    }
+  ],
+  "validation_assertions": {
+    "frozen_source_path_set_matches_the_work_order_exactly": true,
+    "payload_path_set_is_exact_and_entries_are_lexically_sorted": true,
+    "payload_entry_hash_or_byte_count_mismatch_count": 0,
+    "source_sidecar_format_or_target_mismatch_count": 0,
+    "manifest_or_manifest_sidecar_payload_entry_count": 0,
+    "external_archive_or_archive_sidecar_payload_entry_count": 0,
+    "strict_source_json_parse_mismatch_count": 0,
+    "duplicate_json_key_count": 0,
+    "null_json_value_count": 0,
+    "local_template_projection_pin_mismatch_count": 0,
+    "sealed_base_hash_mismatch_count": 0,
+    "semantic_requirement_or_binding_mismatch_count": 0,
+    "compiled_live_class_set_overlap_count": 0,
+    "retained_semantic_audit_p0_count": 0,
+    "retained_semantic_audit_p1_count": 0,
+    "source_symlink_count": 0,
+    "source_hardlink_alias_count": 0,
+    "source_bytes_alone_prove_live_activation": false
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agng:fork-a:step5:handoff:v1",
+  "title": "Fork A Step 5 Readiness and Authorization Handoff",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "documentClass", "status", "step3ResultSha256", "step4AcceptanceSha256", "acceptedExecutableCandidateDigest", "liveEffectAuthorized", "separateStep5OwnerGoRequired", "criticalPath", "securityBoundary", "nextActions"],
+  "properties": {
+    "schemaVersion": {"const": "1.0.0"},
+    "documentClass": {"const": "FORK_A_STEP5_READINESS_AND_AUTHORIZATION_HANDOFF"},
+    "status": {"const": "STEP5_READINESS_PACKET_CREATED_NOT_AUTHORIZED_FOR_LIVE_EFFECT"},
+    "step3ResultSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "step4AcceptanceSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "acceptedExecutableCandidateDigest": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "liveEffectAuthorized": {"const": false},
+    "separateStep5OwnerGoRequired": {"const": true},
+    "criticalPath": {"type": "array", "minItems": 7, "items": {"type": "string"}},
+    "securityBoundary": {"type": "object", "minProperties": 5},
+    "nextActions": {"type": "array", "minItems": 5, "items": {"type": "string"}}
+  }
+}

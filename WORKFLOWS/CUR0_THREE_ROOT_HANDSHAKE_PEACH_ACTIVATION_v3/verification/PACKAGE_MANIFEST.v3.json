@@ -1,0 +1,175 @@
+{
+  "schemaVersion": "3.0.0",
+  "documentClass": "CUR0_THREE_ROOT_HANDSHAKE_PEACH_ACTIVATION_PACKAGE_MANIFEST",
+  "status": "LIVE_EXECUTION_AUTHORIZED_PACKAGE_BYTES_FROZEN_NOT_LIVE_STATE",
+  "accountableRoot": "CUR0",
+  "sourcePackageEffectCount": 0,
+  "packageBytesProveLiveHandshakeCount": 0,
+  "packageBytesProveLiveCustodyTransferCount": 0,
+  "liveExecutionAuthorized": true,
+  "canonicalRootPairsInSealedOrder": [
+    "CUR0_A0",
+    "CUR0_C0",
+    "CUR0_G0"
+  ],
+  "payloadEntryCount": 31,
+  "payloadTotalBytes": 562739,
+  "payloadAggregateSha256": "dac90f14ebbb1f3c6fdc7f44740981cbd2be5b515a991dde35f33fcf2e229544",
+  "entries": [
+    {
+      "path": "OWNER_DIRECT_CUR0_THREE_HANDSHAKE_ACTIVATION_AUTHORIZATION.v3.md",
+      "bytes": 7059,
+      "sha256": "d4d5943a2f1c22515bccb5061ab7e0d630710a6cf8dd9ea915be509f8a3ce344"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2553,
+      "sha256": "0a8c5f8788d867fff5cef7dcc91fe1872428b661327485351773b4556198c1e2"
+    },
+    {
+      "path": "bin/bootstrap-cur0-run.mjs",
+      "bytes": 7878,
+      "sha256": "2a1e6defd40dfc183b07935b6e7a18cd4fb64a29033f815e346b4d7f5bd0b6cf"
+    },
+    {
+      "path": "bin/build-deterministic-archive.mjs",
+      "bytes": 1781,
+      "sha256": "f2beb4918339942f89f8ff54a91128319f9a9ade7f15c8f079930c8a8298958b"
+    },
+    {
+      "path": "bin/build-package-manifest.mjs",
+      "bytes": 2817,
+      "sha256": "94953213e241d8f7b88f726c9a75f3558188599ee5029cff080650933e0106e3"
+    },
+    {
+      "path": "bin/create-live-adapter-skeleton.mjs",
+      "bytes": 1863,
+      "sha256": "30ffb97b983431fadd9ea33038caa3e364fa707639c4a1b70378d42375989873"
+    },
+    {
+      "path": "bin/lib.mjs",
+      "bytes": 6144,
+      "sha256": "dba3e8e74f2833d060e5ed40a6102ff39252af80ca642b64be62c2f4aeb267ae"
+    },
+    {
+      "path": "bin/mock-adapter.mjs",
+      "bytes": 3387,
+      "sha256": "34fa21c29633d90d8f706a0df31e0019926bf231a62cf7212458c7e916ef5819"
+    },
+    {
+      "path": "bin/run-cur0-peach-waves.mjs",
+      "bytes": 16816,
+      "sha256": "44fba942118523c6b994668cfa78646e07cea3a2d069e957536dff007ff389e5"
+    },
+    {
+      "path": "bin/self-test.mjs",
+      "bytes": 3669,
+      "sha256": "3e72788bf1ac99bb19798a09aa63e5e6b7472f7805da213c8b8b6687d96b1dc5"
+    },
+    {
+      "path": "bin/verify-package.mjs",
+      "bytes": 11759,
+      "sha256": "7f4d7a1b6ecb9c8b1b196bb152cd12df7e40eecb50dfa9aa031c6f8d9fe6e96f"
+    },
+    {
+      "path": "contracts/BLOCKED_EXTERNAL_CONFIRMATION.schema.json",
+      "bytes": 1250,
+      "sha256": "3eba7d2322b3aabee8033b6e73e6b29a6bcc806fe16c4be63eb639aee88c20ab"
+    },
+    {
+      "path": "contracts/CUR0_LIVE_ADAPTER.schema.json",
+      "bytes": 1232,
+      "sha256": "c7fda6539cd275ead3301adc670f6d185c8c348e050df482d8c17f4f6f13b133"
+    },
+    {
+      "path": "contracts/CUR0_PEACH_WORK_ORDER_OFFER.schema.json",
+      "bytes": 1554,
+      "sha256": "f52f85941f784b9020c80089766886ffab5008c77be14499dc73d38b183ef2a3"
+    },
+    {
+      "path": "contracts/CUR0_THREE_ROOT_COMPLETION_RECEIPT.schema.json",
+      "bytes": 2557,
+      "sha256": "a3c90846bc6d2415fdc55da4ff729ee8ed3cc973e10d34b36ec48de49a6973b7"
+    },
+    {
+      "path": "contracts/PARTY_RESULT_OFFER.schema.json",
+      "bytes": 1619,
+      "sha256": "c7daebf881645a4f8fae75f1cdfcb8cf056f7a612aacad133c0adb49336cefbd"
+    },
+    {
+      "path": "contracts/RECEIVER_PEACH_ACCEPTANCE.schema.json",
+      "bytes": 1545,
+      "sha256": "1bd94e5616cf09ab4d3c7af1241e1e3a37f61f7152ec1e9f553015a30c4ff03c"
+    },
+    {
+      "path": "contracts/ROOT_CHILD_INHERITANCE_BINDING.schema.json",
+      "bytes": 1594,
+      "sha256": "7a590e36eaf53e9cbc0778a45d074e00443c3b4ffe7c4d45ae08d9c079c5133b"
+    },
+    {
+      "path": "contracts/ROOT_HANDSHAKE_CUSTODY_ATOMIC_READBACK.schema.json",
+      "bytes": 2548,
+      "sha256": "a3a41d3a4e00dbd7e569d896fd89a95c8c5503a6f7ad27329520cc59553ad527"
+    },
+    {
+      "path": "dependencies/C0_CURSOR_GROK_THREE_PAIR_LIVE_ACTIVATION_EXECUTION_ENVELOPE_v2.tar.gz",
+      "bytes": 432436,
+      "sha256": "488d33eaadfe178135b86826dc0593e285d0745c7595d415e0f108c96e2ff021"
+    },
+    {
+      "path": "dependencies/C0_CURSOR_GROK_THREE_PAIR_LIVE_ACTIVATION_EXECUTION_ENVELOPE_v2.tar.gz.sha256",
+      "bytes": 137,
+      "sha256": "13f75154dc5517fce198ceb75b95b365069302f5151a337c1e0a28c9ef80f663"
+    },
+    {
+      "path": "dependencies/C0_MODUS_OPERANDI_COVERAGE_TO_CLOSURE_v1.tar.gz",
+      "bytes": 30561,
+      "sha256": "9cce6575f9fc45c851e6f70128be852da425c50392dd5bdfde8e53ac57e929ae"
+    },
+    {
+      "path": "dependencies/C0_MODUS_OPERANDI_COVERAGE_TO_CLOSURE_v1.tar.gz.sha256",
+      "bytes": 114,
+      "sha256": "827fb85d483f8411454351b6e2256f6d705d2219b4cd57a79621c2cb5fb3bb76"
+    },
+    {
+      "path": "execution/CUR0_PEACH_WAVE_WORKFLOW.v3.md",
+      "bytes": 2502,
+      "sha256": "f9e5362ca4e04bb75423b0f83a1f6cd21b0328b9ac191bdbbaf2f18dfb848734"
+    },
+    {
+      "path": "execution/CUR0_THREE_ROOT_HANDSHAKE_MACHINE_ORDER.v3.json",
+      "bytes": 10509,
+      "sha256": "50a0f7a37b42655051e696b65c142867ac5d4db71f1d186704e9e3eb2d612e14"
+    },
+    {
+      "path": "execution/PASTE_THIS_TO_CUR0.v3.md",
+      "bytes": 1774,
+      "sha256": "24acea8bb1bfc5ad66b63a5a0fa625bebf0a57390c68283cd74197b426bf0ea2"
+    },
+    {
+      "path": "execution/ROOT_PAIR_CANONICALIZATION_MAP.v3.json",
+      "bytes": 1369,
+      "sha256": "673ec5434276ec19de198c57fe5c8243b9037913a1eca151a81c7e27741d2136"
+    },
+    {
+      "path": "templates/PARTY_RESULT_OFFER.draft.json",
+      "bytes": 824,
+      "sha256": "af244ba812dce9abf48a9daa13b6ffa46f1bc042a0951be12eb7ed01c87fdbbe"
+    },
+    {
+      "path": "templates/PEACH_WORK_ORDER_OFFER.draft.json",
+      "bytes": 797,
+      "sha256": "8e281bec2606493abc63968afd72a0e96c4c7f3620f83ccdf6204d54a25a0f9b"
+    },
+    {
+      "path": "templates/RECEIVER_PEACH_ACCEPTANCE.draft.json",
+      "bytes": 798,
+      "sha256": "55ae55cf0803a17d0abb6f21046067205a9322b01bf3a742a857fa9a2e76301b"
+    },
+    {
+      "path": "verification/PACKAGING_RECIPE.v3.json",
+      "bytes": 1293,
+      "sha256": "77510b2c83a56919915c4ea81fb551d3373954b48caa625c46c91ef6677c3f2b"
+    }
+  ]
+}

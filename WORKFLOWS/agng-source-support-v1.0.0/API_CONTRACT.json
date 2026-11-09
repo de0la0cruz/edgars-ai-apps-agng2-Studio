@@ -1,0 +1,124 @@
+{
+  "schema": "cerg-source-support-api-v1",
+  "package": "cerg_sources",
+  "version": "1.0.0",
+  "functions": {
+    "list_sources(repo)": "List all original entries, ZIP containers and bounded recursively discovered leaves. Metadata only; no OCR/ASR or general parser invocation.",
+    "ensure_extraction(repo, source_id)": "Return immutable {receipt,receipt_ref}; verify existing cache or run isolated bounded local extraction. Source ID is 64 lowercase hexadecimal characters. An explicit prepare may retry failed extraction. Empty receipts remain unavailable for selection.",
+    "reverify_extraction(envelope, repo)": "Rehash original root, every member in chain, normalized text and locator map, profile and receipt. Return the same verified envelope. Never extract or repair.",
+    "iter_blocks(envelope)": "Stream blocks with <=1400 Unicode characters. Byte and line ranges refer exclusively to normalized derivative, never fabricated original positions.",
+    "profile_identity(repo_optional)": "Bind source-support code and fixed dependency installation manifest. No model call. Default repository inferred from installed package location."
+  },
+  "catalog_row": {
+    "source_id": "sha256 of domain-separated logical_key",
+    "display_name": "safe relative root/member chain display",
+    "logical_key": "canonical JSON string containing root relative path and ordered member path strings",
+    "original": {
+      "relative_path": "archive-relative original root file",
+      "sha256": "64hex original bytes digest",
+      "bytes": "integer"
+    },
+    "detected_format": "content-signature-aware format identifier",
+    "status": "selectable|container|metadata|pending",
+    "selectable": "boolean; checksums may be selected as metadata evidence, system files may not",
+    "reason": "null or bounded metadata-only reason code",
+    "evidence_class": "SOURCE_TEXT|OCR_TEXT|TRANSCRIPT|METADATA_ONLY|NON_CONTENT|CONTAINER",
+    "chain": [
+      {
+        "member_path": "exact relative member name",
+        "sha256": "64hex or null until prepare",
+        "bytes": "integer",
+        "detected_format": "format identifier"
+      }
+    ],
+    "parent_source_id": "immediate containing ZIP source_id, or null for originals",
+    "ancestor_source_ids": "ordered containing source IDs from root ZIP to immediate parent; use for browser container navigation",
+    "extraction_status": "not_prepared|complete|partial|empty|unsupported|failed for the current profile",
+    "extraction_receipt_sha256": "64hex current immutable receipt digest or null",
+    "extraction_warnings": "bounded fixed extraction omission codes"
+  },
+  "envelope": {
+    "receipt": "manifest below",
+    "receipt_ref": {
+      "path": "absolute private manifest path",
+      "sha256": "64hex",
+      "bytes": "integer"
+    }
+  },
+  "receipt": {
+    "schema": "cerg-source-extraction-v1",
+    "source_id": "64hex",
+    "display_name": "catalog display name",
+    "logical_key": "catalog logical_key",
+    "original": {
+      "relative_path": "root file path",
+      "sha256": "64hex",
+      "bytes": "integer"
+    },
+    "chain": [
+      {
+        "member_path": "exact member path",
+        "sha256": "required64hex",
+        "bytes": "integer",
+        "detected_format": "format identifier"
+      }
+    ],
+    "leaf": {
+      "sha256": "64hex",
+      "bytes": "integer",
+      "detected_format": "format identifier"
+    },
+    "profile": "profile_identity() result",
+    "text": {
+      "path": "private text.utf8 path",
+      "sha256": "64hex",
+      "bytes": "integer"
+    },
+    "locators": {
+      "path": "private locators.jsonl path",
+      "sha256": "64hex",
+      "bytes": "integer"
+    },
+    "coverage": {
+      "blocks": "integer",
+      "characters": "integer",
+      "lines": "integer",
+      "original_bytes": "integer",
+      "leaf_bytes": "integer",
+      "methods": [
+        "extractor/method labels"
+      ],
+      "omissions": [
+        "bounded explicit typed omission records"
+      ],
+      "complete_text_extraction": "boolean; never asserts full visual/audio semantics"
+    },
+    "status": "complete|partial|empty|unsupported"
+  },
+  "block": {
+    "block_id": "stable host digest identifier",
+    "start_byte": "normalized UTF-8 start offset",
+    "end_byte": "normalized UTF-8 exclusive end offset",
+    "line_start": "normalized one-based line",
+    "line_end": "normalized one-based line",
+    "text": "exact normalized UTF-8 span, 1..1400 characters",
+    "native_locator": {
+      "kind": "source_lines|pdf_page|docx_paragraph|docx_table_cell|json_pointer|jsonl_record|html_block|svg_element|rtf_paragraph|pages_paragraph|image_ocr|audio_segment|video_frame|metadata_line",
+      "format_specific_fields": "page/paragraph/OOXML part/table/row/column/pointer/source line/timestamp/bbox/confidence as applicable; never execute source content"
+    },
+    "quality": "TEXT_EXTRACTED|OCR_DERIVED|ASR_DERIVED|METADATA_ONLY"
+  },
+  "storage": "runtime/studio-extractions/<source_id>/<original.sha256>/<profile.sha256>/text.utf8 + locators.jsonl + receipt.json",
+  "dependency_manifest": "runtime/studio-source-support/toolchain.json, binding parser-files.json, native-files.json, requirements lock, OCR data, ASR files and sandbox bootstrap profile",
+  "parser_interpreter": "runtime/studio-source-support/env/bin/python",
+  "guards": [
+    "Original archive bytes never written",
+    "No cloud/model-provider requests",
+    "Parser child denies network and writes outside private staging/cache",
+    "CPU/wall/output bounds and owned process-group teardown",
+    "Signature-aware ZIP nesting and path/collision/symlink/encryption/expanded-byte/ratio/depth guards",
+    "No source executable evaluation, macros, remote links, HTML/SVG script execution",
+    "No giant JSON object maps or full 1GB text buffers",
+    "Raw extraction stays private; only explicitly selected bounded evidence reaches generation"
+  ]
+}
