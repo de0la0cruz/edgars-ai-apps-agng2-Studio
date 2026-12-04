@@ -18,6 +18,14 @@
 
 ## Commands
 
+For new video or podcast narration, use ElevenLabs Creator through the designated
+Chrome operator. Keep the edition's assigned English or French text and female
+or male narrator. Run `bin/agng-narration voice --language fr --gender female`
+to look up a narrator, or `bin/agng-narration --help` to stage or verify an
+edition. Check the named voice in Chrome and preserve the original download
+with the episode. The Studio Sapp0 dashboard tracks script, audio and video
+review separately.
+
 Use Node 24 and pnpm 11. `pnpm test:all` is the full definition-of-done check. Common focused commands are `pnpm typecheck`, `pnpm test`, `pnpm build`, `pnpm test:e2e`, `pnpm db:migrate`, and `pnpm knowledge:verify`.
 
 ## Non-negotiable invariants
